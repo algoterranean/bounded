@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMConditionalWord.lean:17:53: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [PCMGateWord.gateWord, ̲asBit,̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMConditionalWord.lean:28:26: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMConditionalWord.gate_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConditionalWord.ifWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

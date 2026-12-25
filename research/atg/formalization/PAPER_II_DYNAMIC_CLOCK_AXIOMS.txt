@@ -1,0 +1,3 @@
+'ATG.PaperII.DynamicClock.eventually_coeff_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicClock.degree_from_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicClock.native_prefix_clock' depends on axioms: [propext, Classical.choice, Quot.sound]

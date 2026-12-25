@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMTraceStateAt.actualState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceStateAt.liveAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceStateAt.terminalAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceStateAt.live_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceStateAt.terminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

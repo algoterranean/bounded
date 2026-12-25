@@ -1,0 +1,58 @@
+# PI-206 · Exact order-aware gap-polynomial contraction for sparse congruence
+
+Cycle 506. Dependencies [L492](../results/L/cycle492.md), [L484](../results/L/cycle484.md), [G487](../results/G/cycle487.md), [PI-205](canonical_color498.md), [PI-203](padded_type482.md), [Z505](../results/Z/cycle505.md). This addresses the gap between L492's exact *ordered-type feasibility* and its exact labeled counting. Neither an actual small decomposition nor a nonzero contraction of every real stage is assumed. Original marked native v1, all36 rows, true origins, unread append-only output, arbitrary verifying answer, inclusive Q and fixed D unchanged.
+
+## 1. High-level factor graph and conditional numeric gaps
+
+Use L492's actual high-level sparse comparator graph with whole finite colors, Boolean bits, active flag, genuine formulas and equality/adjacent-key constraints. Each factor depends only on its color variables' order/equality type and Boolean values. All dummy colors are literal copies of an original named color, not arbitrary absolute numerical constants. Keep deterministic comparator record/copy factors complete, and every actual formula/constraint. No factor may inspect the binary representation or test a numeric successor/distance; thus this applies to L492's high-level order-only encoding, **not** the PI205 restricted-growth canonical prefix-max factors. Any bit-level factor is grouped into its exact high-level deterministic comparison/copy semantics before using the theorem; omitted internal deterministic Boolean gates are uniquely reconstructed, not counted as arbitrary values.
+
+Fix a charged supplied nice tree decomposition of this high-level factor graph with maximum bag size w (total whole color and Boolean variables), and every genuine factor tested in a containing bag. A factor node may have the same bag as its child; leaves and root may be empty. Let M be total number of color variables including actual internal copy wires, B number of Boolean variables (including actual high-level gate bits), S total explicit syntax/decomposition size. Standard insertion/deletion of variables along edges and binary joins produce such nice decomposition with polynomial overhead when a charged decomposition is given; no automatic actual small width claim.
+
+For a bag ordered type σ with b distinct ordered color classes and fixed Boolean bits, a concrete numeric realization has anchor colors a_1<...<a_b in the palette {0,...,K−1}. Define numerical gaps
+    g_0=a_1,
+    g_i=a_(i+1)−a_i−1 (1≤i<b),
+    g_b=K−1−a_b.
+For b=0 the sole gap is g_0=K. All gaps nonnegative and K=b+Σ_i g_i. A gap records available colors strictly between consecutive shared anchors (or outside extremes); ordered type alone does not record these capacities.
+
+Let M_(v,σ)(g_0,...,g_b) be the number of assignments to nonbag color/Boolean variables in the subtree of v that extend this concrete bag assignment and satisfy all factors assigned in that subtree. It depends only on the given gaps and ordered type. More precisely
+    M_(v,σ)(g)=Σ_r c_(v,σ,r) ∏_(i=0)^b binom(g_i,r_i),
+where each c is a nonnegative integer and Σ r_i≤M (indeed ≤number of internal color variables in that subtree). This follows directly by grouping assignments by the exact set of distinct non-anchor colors they use in each gap. For any chosen r_i-element subset of a gap, order-preserving relabeling to any other such subset fixing all anchor colors gives a bijection of valid subtree assignments, because every factor depends solely on ordered type and Boolean bits. The coefficient counts these assignments for one fixed chosen set per gap, using **all** chosen colors. This argument is purely finite and does not require arbitrary global solutions of the actual PV stage. Crucially it counts reuse of a color by two private variables, and does not force distinct private subtree colors as feasibility gluing may do.
+
+## 2. Exact recurrence in the nonnegative binomial basis
+
+All recurrences use actual complete factors. Impossible local factor sets the polynomial to zero, otherwise retains the child count. A factor is checked simply on its ordered type and Boolean assignment. Empty leaf polynomial is 1. At an introduction of a Boolean bag variable, its value is already fixed by the parent type and the child count is pulled back by restriction. At forgetting that Boolean variable, sum the two matching child messages. An introduced color variable equal to a preexisting anchor (respectively a forgotten variable whose class remains represented) likewise preserves the gap list and merely restricts (respectively sums compatible child types).
+
+Only three nontrivial numeric operations remain.
+
+**Introduce a new distinct anchor.** Parent type adds a new anchor color between two old anchors, or at an extreme. The corresponding child gap x is replaced by two parent gaps u,v plus the new anchor itself: x=u+1+v. A color used in the child but not its bag may equal this newly introduced anchor; that is allowed because the variable itself was not present in the child scope. Thus substitute x=u+1+v in every child binomial factor:
+    binom(u+1+v,r)=Σ_(i+j+h=r, h∈{0,1}) binom(u,i)binom(v,j)binom(1,h).
+This is just Vandermonde with the singleton anchor. Omitting that +1 would incorrectly forbid child assignments that use the newly introduced actual color in a private component.
+
+**Forget a last representative of a color class.** For a given parent type, sum over all compatible child types; if the forgotten color equals an existing parent anchor, no new gap operation is needed. Otherwise the child has a distinct anchor in some parent gap x. Sum over every possible actual color in that gap, whose left/right remaining counts are u and x−1−u:
+    Σ_(u=0)^(x−1) binom(u,i)binom(x−1−u,j) = binom(x,i+j+1).
+Combinatorial proof: pick i+j+1 distinct colors in the whole gap; the (i+1)-st chosen color is the forgotten anchor, i chosen private colors are below, j above. Thus no factor x is overcounted or lost; x=0 terms correctly vanish for a new class. Sum across all possible placement gaps and child type choices, including its equal-to-existing-anchor options.
+
+**Join.** For identical bags with a fixed concrete anchor realization, child internal variable sets are disjoint by running intersection; every factor has been charged once. Conditional assignments can independently use the same non-anchor numeric color (not prohibited unless an actual cross-factor scope forces it, in which case it is handled by a bag). Hence multiply child polynomials, not force private-color disjointness. In each gap use the positive expansion
+    binom(x,i)binom(x,j)=Σ_(k=max(i,j))^(i+j) M(i,j,k) binom(x,k),
+    M(i,j,k)=binom(k,i)binom(i,i+j−k).
+Indeed select a k-color union, choose its i-color first subset, and choose i+j−k of those i to share with the second subset; the latter also includes every color outside the first subset. This counts all possible overlap correctly. It is exactly the issue missed if existence-based ordered gluing (private colors always distinct) is used as a counting method.
+
+Z505 checks the forget/introduce identities and a nonnegative recurrence for the overlap coefficient in pinned Lean; the displayed simple combinatorial closed form for M(i,j,k) is justified above independently, not asserted Lean-formalized.
+
+These operations preserve nonnegative integer coefficients in binomial product basis and are deterministic exact finite computations. Degree increases by at most one when forgetting a genuinely new anchor; joins add degrees; introduce substitutions do not increase total degree. Starting at leaf degree0 yields degree≤M and the sharper internal-variable count. Boolean forgetting doubles choices but does not increase color degree. Thus the coefficient interpretation from §1 and actual numeric counts are recovered by induction.
+
+## 3. Root polynomial gives actual quotient spectrum
+
+At empty root, the one gap x=K produces
+    Z(K)=Σ_(k=0)^M a_k binom(K,k)
+for the actual high-level sparse full graph. The deterministic circuit semantics (all comparator record bits/copy fields determined from original term colors and actual relation bits, dummy fields copy a term) implies that every internal color anywhere is one of the n original term colors and that each satisfying original colored diagram extends uniquely. Thus Z(K) is precisely L492's labeled count of the original stage for every ordinary K≥1, so
+    Z(K)=Σ_(k=1)^n z_k (K)_k = Σ_(k=1)^n (k! z_k) binom(K,k).
+Uniqueness of polynomial coefficients in the binomial basis gives a_k=k!z_k up to n, and zero for k>n (and zero for k=0 for nonempty named terms). Equivalently for any fixed k chosen labels, each genuine unlabeled k-class diagram admits k! bijective assignments of names to these labels, each determining original and high-level auxiliary values. The division by k! is exact. Hence the order-aware high-level sparse representation recovers the same genuine quotient spectrum as G487 partition algebra or PI205's different canonical numerical encoding. No need to use canonical successor constraints inside order-only bags, nor to evaluate separately at each K for interpolation. Either count positive iff genuine finite stage satisfiable at K≥n. All-stage positivity remains the actual unresolved bare PV₁ nonproof target.
+
+The algorithm enumerates at most Bell(w)w!2^w=exp(O(w log(w+2))) ordered types per bag. For b anchors, total-degree≤M coefficient vector has at most binom(M+b+1,b+1) entries. Dense convolution and substitution in b+1 gap coordinates cost at most (M+1)^{O(w+1)} per type/message operation, times polynomial actual decomposition/syntax and exp(O(w log(w+2))) type choices. For actual arithmetic charge, each nonnegative coefficient bounded by evaluating the conditioned count at all gaps M+1 (all basis values ≥1), where palette K≤w+(w+1)(M+1), and total assignments≤K^M2^B. Hence its bit length polynomial in charged input (O(M log((w+1)(M+2))+B)). Fixed w gives polynomial total work for supplied decomposition; **growing w does not give same FPT bound as L492 feasibility**. The count algorithm is XP in w on dense basis, not claimed exp(O(w log w))poly(S), no bound that all actual sorting graphs have small width. Sparse coefficient support may help but is not guaranteed. L500's explicit bitonic graph obstruction reinforces this limitation.
+
+## 4. Scope, count-to-proof and uses
+
+This theorem is a weighted tensor dynamic program with exact numeric gap accounting. It preserves actual original constraints, allows shared private color coincidences that feasibility gluing could ignore, and produces nonnegative binomial coefficients. A zero root count means no actual colored satisfying assignment, but the coefficient calculation alone is not a short literal EF proof without proof certificates. For K≥n the underlying ordered-type existence recurrence is exact (L492) and when zero it provides the impossible-type certificate for E501. Its proof size depends on actual decomposition and high-level factors as independently shown there, not on a conjectured general counting-to-proof conversion. Conversely positive count of one stage yields a finite genuine partial diagram, not an all-stage construction or an effectively coherent infinite path.
+
+[Finite controls](../experiments/gap506.py) implement the three binomial basis operations, exact conditioned ordered-type nice-tree recursion on small explicit order/equality/Boolean factor graphs and deterministic two-key comparator copy factors, compare with brute finite K assignments, verify exact quotient polynomial and private-color overlap counts. This is not a solution of actual full PV stages.

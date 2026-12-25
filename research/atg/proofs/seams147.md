@@ -1,0 +1,49 @@
+# PI-148 · Movable boundaries for two-sided reversible trials
+
+Cycles 146–147, PI. Native marked [v1](../results/Z/cycle32.md). Use [PI-147](local144.md)'s monitor and disjoint trials and [X145b](../results/X/cycle145.md)'s two-sided range and path geometry. Compare [PI-125](unit110.md), [PI-126](path111.md), [PI-143](trial134.md). The goal is to charge neither every reversal nor a whole long region used only once.
+
+## Statement
+
+Fix a logarithmic R≥2 and polynomial unary P≥R in m+k+2. Start both work coordinates at relative zero at each launch, on arbitrary contents. Include through the first halt, monitor stop or movement outside [−P,P] on either tape. A supplied polynomial monitor can also observe dispatch boundaries. Require an ordinary step between trials. Let s and r count logical updates and regular dispatches per trial. Each tape has a virtual cursor x starting at zero that moves one step toward its logical head p after each dispatch. Use these original-trace statistics.
+
+* D is the larger absolute exit displacement |p|, zero on a halt.
+* For each tape the right boundary starts at u=R. Count the first excursion of x across edge (u−1,u) and back. On return raise u by R and look for the next excursion across the **new** edge. For the left start at l=−R and count completed trips from l to l−1 and back, decreasing l by R after each. Add the four counts to get C.
+* For a tape with no initial certificate of its left origin, replace its left count by ceil(max(0,−min x)/R). A certificate is an exact distance up to P+R+3 or a sound lower bound that large. The ordinary saturating lower-bound monitor of [E119a](../results/E/cycle119.md) suffices when applicable. It need not always succeed. It is updated even during trials, using the logical moves.
+
+A uniform polynomial native compiler preserves every halting verdict and output in at most
+
+    t − Σ(s−r) + 2000 Σ(R(1+C)+D).
+
+Each r has the ordinary PI-126 score bound with interval discount R−1, charging input moves, emissions and the last step. A funded rule below guarantees no slowdown. This includes independent movements, any number of reversals and arbitrary later access to both tapes. A false boundary count, damaged old trit or overrun falsifies the claim.
+
+## Two coordinate systems
+
+Use the virtual cut a=x or x+1. Cache [a−R,a+R) in control. A virtual slot i left of a stores logical i−R. A slot i≥a stores logical i+R. The slot's physical address depends solely on the current boundaries:
+
+    i<l          i−R
+    l≤i<u        i
+    i≥u          i+R.
+
+Thus outside the central interval everything is initially in place. Load the cache at a=x=0 and the central slots [−R,R) by reading the raw interval [−2R,2R), using restoring probes on the left. Copy central values only after obtaining all the data. Ignore nonexisting slots below the true wall since i<a there and their data are dummies. Where a real exterior left slot has address below the wall, keep its value in control. There are at most R such slots and their initial data are dummies. Synchronize the real physical head to the stated address clipped at the physical wall. With a certificate the controller can make every decision by relative arithmetic. At a virtual slot kept in control preserve the physical scan untouched. A virtual scan below the real origin is never required.
+
+Without a certificate use ordinary [X145b](../results/X/cycle145.md) extension on the left only. On first virtual entrance into x=l−1, with a=l, move the real head to x directly. Before dispatch there read the raw block [l−2R,l−R), copying to [l−R,l) and lowering l by R. Probe every possibly clipped site, including the lowest. This reveals the true origin if needed. During a left extension no inaccessible real slot needs to be read. If the run ends there before extension, the cursor may still be treated as just outside with cut l. All subsequent uses of the right boundary are unaffected.
+
+## Regular computation and movement
+
+Start |p−x|≤R−1. Reading virtual slot x completes [x−R,x+R]. Simulate through the first input displacement, emission, halt, monitor or range stop, or p=x±R on either tape. All earlier scans are represented, and the true wall if in range is known. Apply all writes through that row. Move x one toward p. On a right step write logical x−R to the old slot and set a′=x+1. On left or stay write logical x+R and set a′=x. Retain the central 2R entries at the new cut. As in X145 this restores all lag bounds. The regular update performs the virtual writes, the first required physical motion, the input movement and any emission. On a halt accept or reject on this very step. No later head alignment is required.
+
+On ordinary edges physical travel fits one update. On a boundary edge spend at most R additional updates preserving all intervening trits and idling other heads and output. A clipped address in control may turn a left step into a stay or a return into a longer movement, always within this bound. On a return from u to u−1 the cut is now u. **Every exterior slot at i≥u is raw again**, since it stores i+R at i+R. Read the R values in [u+R,u+2R) into control before copying to [u,u+R). Raise u by R. The cursor at u−1 is unchanged. On return from l−1 to l the cut is l. Every slot i<l is again raw, including dummy entries at missing physical addresses. Copy the previous block into the central representation, omitting unreal targets, and lower l by R. If only a lower bound on launch position is known, the block copy may extend beyond that certificate. Use the budgeted restoring probes through the lowest source and remember any newly located wall, as in X147a. The extra three sites in the launch bound cover a departing regular move. A partial crossing cannot require a new certificate or a search. All other slots retain their addresses.
+
+During these extra operations the logical monitor does not advance. The virtual cursor trajectory is therefore identical to the greedy one. To see r≤V, peel the final dispatch and any dispatch ending in a charged input or emission singly. At a remaining window event take the longest suffix moving the corresponding cursor in that direction. Its signed lag is R−1 at the end and nonpositive before the suffix. The labeled logical displacement pays for the entire suffix with discount R−1. This is [PI-126](path111.md)'s backward proof on the virtual cursors. Precompute each regular dispatch by deterministic local simulation up to an event or repetition. Only O(R) symbols, the original and monitor states and polynomially bounded coordinates and flags are retained. This includes the exceptional control slots, temporary copies and wall offsets. All combinations, 36 rows per state, shifted halts and full destination widths are polynomial.
+
+## Exit cost
+
+After a live exit return each virtual cursor to zero without any logical changes. Use the same exchanges. An unfinished exterior excursion returns across its boundary just once. Omit growth on this cleanup. For an unextended unknown left entrance use the one inward step with cut l directly. Set the cut to zero by a stay at zero. All exteriors are now raw again. Restore the central slots by the outward shifts of X145b from farthest to nearest on each side. Then install the cache and move to the true p. At a known wall only real destinations matter. Unknown left clipping was determined through the represented region. The target p has already been reached logically, so final travel from zero stays on real cells.
+
+At most 2C+8 boundary edges are traversed including cleanup on the mapped sides. At most C new blocks are installed. Use ≤50R updates per new block including locating each trit, any probe, block copy and repositioning. The scan and installation at launch fit 100R per tape. On a live exit |x|≤D+R. Restoration of all central intervals, including outward positioning, uses at most 50R per central block and no more than C+4 such blocks across the tapes. Two rewinds and two final positioning walks add ≤4D+10R, apart from already counted boundary edges. This fits the claimed bound even if extra services are serialized. No cost proportional to the farthest position reached during a single returning excursion on either mapped side occurs.
+
+For a safe version use a saturated balance from genuine earlier savings as in PI-147. Deduct 2000R on admission for fixed costs. Before every dispatch require at least 2000(D+4R), with D at that boundary. The new D can increase by at most 2R and at most two counts can increment. Credit s′−1 for a dispatch of length s′ and deduct 2000R per count increment. Stop if the next reserve is unavailable, paying 2000D on live exit. A cap 10000(P+R+2) exceeds all necessary reserves. Prepay admission and the first reserve together. These are accounting debits for complete trials. They need not pay each physical movement in its order within a trial.
+
+## What changes
+
+Repeated shallow crossing of a fixed boundary costs only one growth there. A trial consisting of a long rightward trip, a long leftward trip and return near launch has C bounded independently of both lengths on the certified implementation. A fixed-radius two-sided layout would have charged the peak. If there are many alternating long excursions the cost instead saturates by the number of distinct R-blocks reached. There is no guarantee that this savings statistic suffices. Use the same [A99](../results/A/cycle99.md) comparison as PI-147. A proved positive margin transfers under PB, and FP and T-verified versions separately require effective selection and verified hypotheses. In T the array identities and the accounting proof are guarded inductions on explicit traces as in [PI-89](induction65.md). Neither the availability of startup savings nor the elimination of input saturation follows.

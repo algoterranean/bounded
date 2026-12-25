@@ -1,0 +1,16 @@
+'PaperI.PrefixGeneric.represented_formula_slotsI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.formula_global_raw_reverseI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.fixed_formula_raw_bridgeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.mod_marker_forcingI' does not depend on any axioms
+'PaperI.PrefixGeneric.mod_noSE' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixGeneric.modMajorant_boundsI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.modFormula_given_lengthI' depends on axioms: [propext]
+'PaperI.PrefixGeneric.modFormula_Holds_MOD_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.mod_prefix_raw_compilerI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.std_modWidth_value' does not depend on any axioms
+'PaperI.PrefixGeneric.std_modMajorant_value' does not depend on any axioms
+'PaperI.PrefixGeneric.std_mod_expandI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.std_mod_wellI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixGeneric.std_mod_emitted_word_exactI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.std_mod_common_literal_exactI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixGeneric.std_modCommonCompiler_sat' depends on axioms: [propext, Classical.choice, Quot.sound]

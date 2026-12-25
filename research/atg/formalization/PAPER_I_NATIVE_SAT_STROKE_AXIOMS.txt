@@ -1,0 +1,3 @@
+'PaperI.NativeSATStroke.one_stroke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATStroke.strokes_length' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATStroke.stroke_scan' depends on axioms: [propext, Classical.choice, Quot.sound]

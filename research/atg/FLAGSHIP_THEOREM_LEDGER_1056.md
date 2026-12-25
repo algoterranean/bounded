@@ -1,0 +1,5 @@
+# Cycle1056 flagship claim ledger
+I: actual full subpower and proper union models attached, legal guarded/default normalized original lower nonproof; verify exact standard truth and hypothesis-specific reverse nonproof. 
+II: actual 14/16 native kernels verified previously; row-stream emitter and permit validator still being closed, no unconditional PCM claim.
+III: actual compact hierarchy and effectivity done. Actual primitive-recursive native Boolean evaluator and explicit bound verified; check final Turing equivalence. Ordinary halting lower for D and K actual theorem sets now owner-checked, combine with D exact upper.
+Final owner check: actual original Paper I subpower joint countermodel and proper union/stage nonproof, including bridge implication. Conditional independence under stated standard semantic hypothesis. Paper III exact D full theorem degree F(A_S)≡T S⊕H; native Boolean lower and primitive rational point checker/codec/cutoff verified. K H lower only, not full K oracle upper.

@@ -1,0 +1,61 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIINativePhysicalLayout ===
+'ATGPaperIIINativePhysicalLayout.located_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.located_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.located_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.segments_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.width_suc' does not depend on any axioms
+'ATGPaperIIINativePhysicalLayout.head_inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.cell_inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.field_located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.field_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalLayout.field_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativePhysicalCover ===
+'ATGPaperIIINativePhysicalCover.located_tag' depends on axioms: [propext]
+'ATGPaperIIINativePhysicalCover.divmod_quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalCover.parse_head_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalCover.parse_cell_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePhysicalCover.field_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeRailBound ===
+'ATGPaperIIINativeRailBound.req_physical_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRailBound.native_clause_conjunction_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRailBound.native_clause_selected_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRailBound.native_all_bit_DNF_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRailBound.TV0_native_physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeFieldExact ===
+'ATGPaperIIINativeFieldExact.field_choice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeFieldTruth ===
+'ATGPaperIIINativeFieldTruth.addr_raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeFieldTruth.const_truth' does not depend on any axioms
+'ATGPaperIIINativeFieldTruth.copy_truth' depends on axioms: [propext]
+'ATGPaperIIINativeFieldTruth.field_truth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeShapePreserve ===
+'ATGPaperIIINativeShapePreserve.tape_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeShapePreserve.init_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeShapePreserve.shape_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeInvariant ===
+'ATGPaperIIINativeInvariant.railShape_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeInvariant.railComplement_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeInvariant.invariant_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeInvariant.TV0_native_good_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativePackedProject ===
+'ATGPaperIIINativePackedProject.rawRank_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePackedProject.rank_size_model' does not depend on any axioms
+'ATGPaperIIINativePackedProject.packed_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePackedProject.TV0_native_packed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+3ddaa907b8bfb85b8ed3de12020fba62b92a040b84d3aeb4652874077409b2f3  research/atg/formalization/PaperIIINativePhysicalLayout.lean
+00a024e42b2fa04e654704dc41e10d902e51d845577156c114c508a9f0699ccc  research/atg/formalization/PaperIIINativePhysicalCover.lean
+a6c0234cd1614304fdf4a0d89ab008ea7a55c687a26d673db0fb2f1c2e5b521d  research/atg/formalization/PaperIIINativeRailBound.lean
+2f1755d91dee95033319f7e58b805ffa3fcb750cd3120faf3234931b7f6dd4a4  research/atg/formalization/PaperIIINativeFieldExact.lean
+fce423e5381ab03a4ff434392d3d2dad36c27ade9bf2be9446004218f0b9e82c  research/atg/formalization/PaperIIINativeFieldTruth.lean
+e7643e4ec0e17bf2fe3368c342f16c6b10a7f927b0d92bb048f84f4014d69902  research/atg/formalization/PaperIIINativeShapePreserve.lean
+5498f1f8a187f4642dc9898780c29918ea06c81d3141239d4fb6670b00a7cf78  research/atg/formalization/PaperIIINativeInvariant.lean
+1899d6756153853ce221beeb6caa9190f2baf6b0cb1e6c051e38d9b72502d3d9  research/atg/formalization/PaperIIINativePackedProject.lean

@@ -1,0 +1,594 @@
+{
+  "formation_codes": {
+    "0": "base:0",
+    "B604": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+    "Bit598": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+    "G604": "3cc69ccaf9b01f410b0e43b1b65a01272b7a0b262ca7b4035bf983aea20ca621",
+    "H0604": "5faf9e734dfc18d146bba5f9a06a1152a90f6edf54430d8c0c70f96ab230257b",
+    "H1604": "86408e9cb0bddc02fe51286689a199c146a2aba148d624079c0a9d406d7738bd",
+    "LSBRec604": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+    "S": "base:S",
+    "add": "base:add",
+    "len": "base:len",
+    "msp": "base:msp",
+    "mul": "base:mul",
+    "smash": "base:smash"
+  },
+  "schema": "pv-ground-provenance-v1",
+  "schemas": {
+    "J06.formation.B604.def": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "term_definition",
+      "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.formation.Bit598.def": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "term_definition",
+      "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "i"
+              }
+            ],
+            "fun": "Bit598"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "i"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "i"
+      ]
+    },
+    "J06.formation.G604.def": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "term_definition",
+      "formation_code": "3cc69ccaf9b01f410b0e43b1b65a01272b7a0b262ca7b4035bf983aea20ca621",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              }
+            ],
+            "fun": "G604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.formation.H0604.def": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "term_definition",
+      "formation_code": "5faf9e734dfc18d146bba5f9a06a1152a90f6edf54430d8c0c70f96ab230257b",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              },
+              {
+                "var": "z"
+              }
+            ],
+            "fun": "H0604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    "J06.formation.H1604.def": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "term_definition",
+      "formation_code": "86408e9cb0bddc02fe51286689a199c146a2aba148d624079c0a9d406d7738bd",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              },
+              {
+                "var": "z"
+              }
+            ],
+            "fun": "H1604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    "J06.formation.LSBRec604.base": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "rec_base_guarded",
+      "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  }
+                ],
+                "fun": "G604"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  }
+                ],
+                "fun": "G604"
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.formation.LSBRec604.bound": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "rec_bound",
+      "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+      "formula": {
+        "args": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              }
+            ],
+            "fun": "LSBRec604"
+          },
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              }
+            ],
+            "fun": "B604"
+          }
+        ],
+        "rel": "le"
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.formation.LSBRec604.even": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "rec_even_guarded",
+      "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "var": "y"
+                      },
+                      {
+                        "args": [
+                          {
+                            "var": "x"
+                          },
+                          {
+                            "var": "y"
+                          }
+                        ],
+                        "fun": "LSBRec604"
+                      }
+                    ],
+                    "fun": "H0604"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "var": "y"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "B604"
+                  }
+                ],
+                "rel": "le"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "var": "y"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "var": "y"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H0604"
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.formation.LSBRec604.odd": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+      "def2_2_schema": "rec_odd_guarded",
+      "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "var": "y"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "var": "y"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "var": "y"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "var": "y"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    }
+  },
+  "signature": {
+    "const": [
+      "0"
+    ],
+    "fun": {
+      "B604": 2,
+      "Bit598": 2,
+      "G604": 1,
+      "H0604": 3,
+      "H1604": 3,
+      "LSBRec604": 2,
+      "S": 1,
+      "add": 2,
+      "len": 1,
+      "msp": 2,
+      "mul": 2,
+      "smash": 2
+    },
+    "rel": {
+      "le": 2
+    }
+  }
+}

@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMKernelClosure.mark_pairRaw' depends on axioms: [propext]
+'ATG.PaperII.PCMKernelClosure.qClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMKernelClosure.producerFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMKernelClosure.positiveP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMKernelClosure.tailP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMKernelClosure.permitP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMKernelClosure.concrete_pcm_lcc_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

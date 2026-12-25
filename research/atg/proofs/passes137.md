@@ -1,0 +1,33 @@
+# PI-145 · Reuse the actual return passages
+
+Cycle 137. Full marked [v1](../results/Z/cycle32.md) and inclusive Q. Compare [R120](../results/R/cycle120.md), [PI-134](passive120.md) and [R129](../results/R/cycle129.md). Use any satisfying assignment. Follow e until a verified replacement can finish at least as early as any successful continuation. No tagged simulation or forced extra scan enters this repair.
+
+## Alternative under ordinary PB
+
+Let m be full marked length, k≥1, L,M≥0 unary, z=m+k+L+M+2 and g=bitlength(z). There is a polynomial b in z, fixed using the first-miss polynomial. Apply [PI-118](unknown95.md) to e with horizon b. Unless we already have k distinct misses, retain the guarded list B of fewer than k witnessed misses through b. Write n for length, v for maximum name (zero for the empty word), T for completed updates before first scanning the right sentinel while live. Inspect only through Q.
+
+On long listed words n>L with v≤M and T finite group by identical n,T,v and identical output string so far. Give each group its witnessed assignments in packets of at most g, in any fixed polynomial-time order. Start packet one at the first right sentinel on the original run. End each packet at the first subsequent live scan of the opposite sentinel, and begin the next one there. Call the test successful if at such an arrival some candidate in that packet verifies on this word, extends the current emission prefix of length p and, with t completed updates,
+
+    t + max(1,v−p) ≤ Q(n).
+
+A missing arrival fails that packet. There is no promise on the work heads or intervening input walk.
+
+Under PB obtain either k distinct genuine errors of e in a common polynomial horizon, or an actual long listed miss with v>M, no first scan, or failure of the scheduled test. In particular Many follows on a class with polynomial bounds L,M in m+k for which all long listed misses pass. For groups of size ≤g one timely return still compatible with the supplied assignment suffices. This is a condition on lists actually reached. An incompatible pre-sentinel output against a supplied answer instead gives k errors by [D94b](../results/D/cycle94.md), extending by the opposite unit even for an excess bit. A wrong early halt on a long positive gives k extensions preserving failure by PI-134.
+
+## Selection without a length table
+
+During original execution observe the first right scan with [D101a](../results/D/cycle101.md)'s short counter, the largest name through M by R120, and a trie of all eligible candidate prefixes. Disable intervention on overflow or leaving the trie. Simultaneously count net input displacement from zero, correcting left clips, and completed updates, modulo a common prime. At the first scan these residues are n+1 and T modulo that prime. All counters update on original transitions including output. Short words continue directly.
+
+For listed finite pairs choose a prime dividing no nonzero coordinate difference. Fewer than 2k² differences of O(log(b+2)) bits rule out at most O(k² log(b+2)) primes in total. Testing small primes as in [Z115b](../results/Z/cycle115.md) gives one of size polynomial in z and bitlength(b+2). Thus the residues, v and trie node select exactly the intended group on listed eligible words. At collisions on other inputs a report still needs actual verification. No counter through b is stored in the table.
+
+## Check a packet without interrupting computation
+
+Use R120 in the direction of the passage. Report only complete three-bit token crossings from one side to the other. In reverse, restore the bits to token order. A backward clause close starts a new clause with empty mask. A backward literal terminator starts a counter, incremented on backward strokes and decremented on forward ones. At a backward sign with active counter add the satisfying rows to the clause union. A backward open with active clause intersects the survivors with this union. At either end clear the corresponding partial state, restarting only on a fresh inward crossing from the designated side. Backtracking that discards a partial literal or clause forces a fresh traversal before leaving across its far side. Complete repeated contributions are idempotent. Thus on reaching the opposite wall every clause was fully tested. The true maximum is already known. Use ordinary forward R120 on alternate packets. Masks require 2^O(g) states. The union trie is updated on every actual emission including the starting sentinel action.
+
+At the destination scan, before executing that row, if a survivor extends the emitted prefix, emit its suffix immediately, accepting on its last bit or on this scan if empty. Always take a report. There is no clock check. The indicated cost is minimal for any successful live continuation with the same prefix and maximum. An earlier report also finishes no later than any eligible later one since t and t−p never decrease. If none report, take the original row including any emission, movement or halt and change packet at no extra time. A halt on arrival leaves no scan. This proves preservation even off list, through the last allowed update.
+
+## Guard and uniformity
+
+For short listed words check [D94a](../results/D/cycle94.md) compatibility at n+1. A conflict gives a batch directly on e. Otherwise insert the simultaneous D94d short patch around this table, preserving every unlisted success. Its short comparison agrees with e on all emissions tested. This need not pay for a trie of long formulas. With all 36 rows, state products, answer chains and new destination widths the marked bound is a fixed polynomial in z and bitlength(b+2). Choose b=z^c with c sufficiently large to dominate PB of that bound for every z≥2, since powers of c and log z are absorbed. Construction time also charges the full b and PI-118 queries.
+
+A PB reply now falls through b. If outside B, success preservation makes it a genuine e error, triggering the retained PI-118 query family. If inside, it evades the tests stated above. The first outcome uses a polynomial potentially larger than b. An FP selector gives the alternative effectively. For a T-verified selector check masks by length induction on explicit token crossings, residues by the supplied polynomial scan, and timing by comparing the recorded runs. Prime searches can use the verified bounded choice argument where available or require a verified separating modulus as an explicit premise. Use [PI-89](induction65.md) on the resulting guarded implications. Verified batches still need verified coverage and bounds. See [R137](../results/R/cycle137.md) for the independent review and earlier partial returns. Nothing forces e to return or remain compatible after the first scan.

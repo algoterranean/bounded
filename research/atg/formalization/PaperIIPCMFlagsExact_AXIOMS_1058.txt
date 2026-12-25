@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMFlagsExact.lean:51:10: warning: This simp argument is unused:
+  decode_complete
+
+Hint: Omit it from the simp argument list.
+  simp [d̵e̵c̵o̵d̵e̵_̵c̵o̵m̵p̵l̵e̵t̵e̵,̵all_encoded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMFlagsExact.lean:59:10: warning: This simp argument is unused:
+  decode_complete
+
+Hint: Omit it from the simp argument list.
+  simp [d̵e̵c̵o̵d̵e̵_̵c̵o̵m̵p̵l̵e̵t̵e̵,̵any_encoded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMFlagsExact.all_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFlagsExact.any_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

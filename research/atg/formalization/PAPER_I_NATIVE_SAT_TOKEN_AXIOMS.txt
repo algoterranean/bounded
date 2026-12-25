@@ -1,0 +1,6 @@
+'PaperI.NativeSATToken.action_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.action_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.action_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.inputSymbol_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.read_token' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.read_token_word' depends on axioms: [propext, Classical.choice, Quot.sound]

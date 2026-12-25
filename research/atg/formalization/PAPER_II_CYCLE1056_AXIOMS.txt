@@ -1,0 +1,98 @@
+'ATG.PaperII.TraceSectorEmit.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSectorEmit.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSectorEmit.emitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSectorEmit.prefix_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSectorEmit.sector_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceSectorLayout.lean:41:36: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  simp [digit,̵h̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.TraceSectorLayout.singleton_flatMap' depends on axioms: [propext]
+'ATG.PaperII.TraceSectorLayout.heads_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSectorLayout.cells_bits' does not depend on any axioms
+'ATG.PaperII.TraceSectorLayout.out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:76:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:76:16: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:90:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:93:29: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:104:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceInputHead.lean:104:16: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.TraceInputHead.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceInputHead.nonzero_symbol' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceInputHead.not_right' depends on axioms: [propext]
+'ATG.PaperII.TraceInputHead.false_tail' does not depend on any axioms
+'ATG.PaperII.TraceInputHead.leftRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceInputHead.restoreRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceInputHead.rightRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceInputHead.returnRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceInputHead.emit_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceSectorMany.lean:49:29: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵f̵l̵a̵t̵M̵a̵p̵_̵m̵a̵p̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵[̲L̲i̲s̲t̲.̲f̲l̲a̲t̲M̲a̲p̲_̲m̲a̲p̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲ 1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.TraceSectorMany.scanMany' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceRowHelpers.lean:43:47: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [digit, ̲appendAction,h̵e̵,̵ ̲List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.TraceRowHelpers.const_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceRowHelpers.const_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceRowHelpers.backTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceRowPrefix.prefixSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceWorkFields.workSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceDecisionRow.lean:33:123: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceDecisionRow.lean:53:145: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceDecisionRow.lean:57:147: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIITraceDecisionRow.lean:58:25: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.TraceDecisionRow.range_getD' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceDecisionRow.heads_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceDecisionRow.cells_layout' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceDecisionRow.decisionRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceScratchPreserve.after_frame' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceScratchPreserve.scratch_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceSearchOutput.outputSegment' depends on axioms: [propext, Classical.choice, Quot.sound]

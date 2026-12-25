@@ -1,0 +1,7 @@
+'ATG.TwoSorted.HullEmbedding.named_selector_closure' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.push_image' depends on axioms: [Quot.sound]
+'ATG.TwoSorted.HullEmbedding.finite_selector_suffices' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.term_preservation' depends on axioms: [propext]
+'ATG.TwoSorted.HullEmbedding.bounded_absoluteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.universal_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.comprehension_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

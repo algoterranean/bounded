@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMParamLoop.lean:120:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMParamLoop.lean:120:31: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.PCMParamLoop.bodyCyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamLoop.growCyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamLoop.loop' depends on axioms: [propext, Classical.choice, Quot.sound]

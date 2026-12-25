@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMBoolWordFull.compile_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBoolWordFull.arbitrary_routine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBoolWordFull.boolWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBoolWordFull.lift_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBoolWordFull.emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBoolWordFull.full_emit' depends on axioms: [propext, Classical.choice, Quot.sound]

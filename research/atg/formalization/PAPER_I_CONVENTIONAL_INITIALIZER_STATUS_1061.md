@@ -1,0 +1,18 @@
+# Cycle 1061: genuine single-tape capacity and grid-column expansion
+
+Previous cycle's actual fullMachine prepared native trace execution remains unchanged. This cycle builds the physical fresh input initializer in pieces.
+
+## Checked
+
+- PaperIConventionalCapacity (3): reuses the repository's actual proved measureMachine_polyBounded theorem. Specifically budgetPoly d = clockPolynomial d + 1, exact evaluation (n+2)^d+1. A concrete conventional PNP.TM exists with polynomial accepting run from actual fresh binary input to an equivalent tape containing original raw input retained after its left mark and the exact unary budget marks to its right. The planned grid width n+(n+2)^d+1 covers every elapsed t≤(n+2)^d and the native right input sentinel.
+- PaperIConventionalInsertOne (4): actual six-state PNP.TM inserts one physical symbol (temporary one) immediately after a blank cursor, preserving the complete remaining mixed nonblank suffix including mark and the blank terminator. Proof is literal carry, forward ripple, reverse scan and halt, exactly 2*rest.length+5 physical transitions.
+- PaperIConventionalInsert (2): fixed repetition and explicit physical polynomial count, including fixed eleven insertions. Output is correct actual tape with 11 added cells, original suffix preserved.
+- PaperIConventionalReplace (4): actual compiled writer, fixed twelve-symbol replacement. It erases the selected source symbol, inserts eleven further cells using preceding machine, writes the twelve physical symbols, preserves all remaining raw/mark suffix and exterior, and halts at next unread source symbol with tape equivalent to exact output. Explicit bound replaceTime n = 11*(2*(n+11)+5)+15.
+
+- PaperIConventionalExpandLoop (4): actual fixed conventional PNP.TM loops over every raw nonblank suffix symbol, selecting its physical column from real scanned zero/one/mark, returning from each fixed replacement branch to the same controller. The actual loop preserves arbitrary encoded prefix/exterior, transforms complete raw bit/mark source suffix into exact columns and writes right boundary mark. Bound source.length*(replaceTime source.length+1)+1.
+
+17 verified declarations. The complete fresh-input initializer still requires left origin markers and suffix rewind composition, initial-grid equality, and sequencing the resulting initializer with prepared fullMachine and the actual budget machine. The two unverified candidate modules InitPrelude and InitHome are archived as .lean.draft (not counted as checked code). Those concern origin and rewind/final geometry, not semantic substitute proofs. All these require checked physical proofs; length or polynomial capacity alone does not supply them. No conventional full inP claim this cycle. The native standard implication independence remains unaffected.
+
+## Original source dependencies
+
+Six additional source files in pnp_frozen_extra1061/PNP were copied byte-for-byte from original src and checked with SHA256SUMS, covering actual Repeat, FiniteDispatch and VerifierToNP (including original proved NTMCombinators). Portable builder build_pnp_init1061.py uses both the original Cycle1058 pnp_frozen and this supplementary exact tree. It builds original imports in dependency order using pinned Lean 4.26.0; no extra mathematics was added to those original sources. Use python research/atg/formalization/build_pnp_init1061.py /tmp/pnp1058 from repository root. The initializer primitive modules above can be checked by ordinary pinned core Lean with LEAN_PATH containing this output. Prior Mathlib native modules are not needed for those four primitive files.

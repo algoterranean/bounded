@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMCompleteLog.numericRound_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.numericRound_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_conflict_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_conflict_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_numeric_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.macroLog' depends on axioms: [propext, Quot.sound]

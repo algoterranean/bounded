@@ -1,0 +1,10 @@
+'ATG.PaperII.SaturatedSourceHull.equ_refl' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.equ_symm' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.equ_trans' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.rep_source' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.rep_saturate' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.repNat_saturate' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.sats_same' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.sats_source' does not depend on any axioms
+'ATG.PaperII.SaturatedSourceHull.canonical_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SaturatedSourceHull.saturated_total' depends on axioms: [propext, Classical.choice, Quot.sound]

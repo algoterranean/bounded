@@ -1,0 +1,73 @@
+import PaperIISourceV0Comprehension1070
+import PaperIISourceOrdinaryVerifier1069
+import PaperIStandardClocked
+/-! Exact old-language quantifier bridges for the unrestricted raw SAT
+and marker relations, on the actual represented source reduct. Ordinary
+SAT uses a genuine represented assignment as its unbounded string
+witness; no identification with coordinate-wise existential is made. -/
+set_option maxHeartbeats 1200000
+namespace ATG.PaperII.SourceOldSAT1070
+open ATG.TwoSorted ATG.TwoSorted.FullFormula
+open ATG.PaperII ATG.PaperII.SourceModel ATG.PaperII.SaturatedSourceHull
+open ATG.PaperII.LiteralVPVSourceHull ATG.PaperII.LiteralFormulaCoord
+open ATG.PaperII.SourceOldBinding1069 ATG.PaperII.SourceFiniteEnv1070
+open ATG.PaperII.SourceV0Comprehension1070 ATG.PaperII.SourceOrdinaryVerifier1069
+open ATG.PaperII.TypedNativeTotal ATG.PaperII.MarkedTypedBridge
+open ATG.GrammarVPVSorted
+open ATG.StandardV0
+open PaperI.ActualDecisionSyntax PaperI.OrdinaryVerifier PaperI.StandardClocked
+noncomputable section
+abbrev Bits:=PaperI.Native.Bits
+
+theorem std_markedI (F:Car .str):MarkedI stdCanonical F↔marked F:=by
+  rw [std_marked_exact]
+  constructor
+  · rintro ⟨r,hr⟩
+    unfold marked
+    rw [hr]
+    simp [PaperI.Native.mark]
+  · intro h
+    exact ⟨rawOf F,congrArg Subtype.val (marked_raw F h).symm⟩
+
+theorem old_marked_coord (U:Large Bits)(g:Nat→Routine)(cl:CNClosed U g)(F:TRep U g .str):
+    MarkedI (oldModel U g cl) (qrep F.1 F.2)↔ U.mem (fun x=>marked (F.1 x)):=by
+  let Z:TRep U g .num:=chooseRep (oldModel U g cl).zero
+  have h:=all_old_bounded U g cl markedFormula (fun _=>Z) (fun _=>F)
+  have hm:Eval (oldModel U g cl) (qN (fun _=>Z)) (qS (fun _=>F)) markedFormula↔
+      MarkedI (oldModel U g cl) (qrep F.1 F.2):=
+    markedFormula_semI _ (old_satisfies_V0 U g cl) _ _
+  rw [hm] at h
+  refine h.trans ⟨?_,?_⟩
+  · intro hh
+    apply U.mono _ hh
+    intro x hx
+    exact (std_markedI _).mp ((markedFormula_semI stdCanonical std_satisfies_V0 _ _).mp hx)
+  · intro hh
+    apply U.mono _ hh
+    intro x hx
+    exact (markedFormula_semI stdCanonical std_satisfies_V0 _ _).mpr ((std_markedI _).mpr hx)
+
+theorem old_positive_coord (U:Large Bits)(g:Nat→Routine)(cl:CNClosed U g)(d:TRep U g .num):
+    (oldModel U g cl).le (oldModel U g cl).one (qrep d.1 d.2)↔ U.mem (fun x=>0<d.1 x):=by
+  let S:TRep U g .str:=chooseRep (defaultCar U g cl .str)
+  have h:=all_old_bounded U g cl (.le .one (.var 0)) (fun _=>d) (fun _=>S)
+  change (oldModel U g cl).le (oldModel U g cl).one (qrep d.1 d.2)↔
+    U.mem (fun x=>1≤d.1 x) at h
+  exact h.trans ⟨fun he=>U.mono (fun _ hh=>Nat.lt_of_lt_of_le (by decide : 0<1) hh) he,fun he=>U.mono (fun _ hh=>Nat.succ_le_iff.mpr hh) he⟩
+
+theorem old_sat_coord (U:Large Bits)(g:Nat→Routine)(cl:CNClosed U g)(F:TRep U g .str):
+    OrdinarySatI (oldModel U g cl) (qrep F.1 F.2)↔TypedSAT U g F.1:=by
+  constructor
+  · rintro ⟨A,hA⟩
+    let R:=chooseRep A
+    rw [←chooseRep_eq A] at hA
+    exact ⟨R.1,R.2,(old_verifier_coord U g cl F R).mp hA⟩
+  · rintro ⟨a,ha,hv⟩
+    exact ⟨qrep a ha,(old_verifier_coord U g cl F ⟨a,ha⟩).mpr hv⟩
+
+#print axioms std_markedI
+#print axioms old_marked_coord
+#print axioms old_positive_coord
+#print axioms old_sat_coord
+end
+end ATG.PaperII.SourceOldSAT1070

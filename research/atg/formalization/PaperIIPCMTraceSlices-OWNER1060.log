@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMTraceDims.rankRaw_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.rowRaw_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.traceShape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

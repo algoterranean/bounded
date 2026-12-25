@@ -1,0 +1,8 @@
+'ATG.PaperII.SourcePrefixBudget.crude_stage' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.crude_list' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.source_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.family_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.list_degree_bound' depends on axioms: [propext]
+'ATG.PaperII.SourcePrefixBudget.list_crude_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.fixed_prefix_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePrefixBudget.elected_prefix_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMVerifyClauses.flag_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyClauses.literalsFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyClauses.openRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyClauses.closeRead' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,47 @@
+'ATG.PaperII.SourceSearchTwin.row_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.initial_cfg' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.actual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.step_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.row_decode_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.code_decode' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.header_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedCells.cell_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedCells.packed_header' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.packed_data' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCells.store' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.preserve' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.packed_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCells.blank_origin' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.upd_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.st_room' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.action_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.fix_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.origin_le' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.first_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.extra_le' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.extra_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.flags_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.header_origin' depends on axioms: [propext]
+'ATG.PaperII.SourcePackedMachine.header_fix' depends on axioms: [propext]
+'ATG.PaperII.SourcePackedMachine.move_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.move_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.origin_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.flags_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.leftFlags_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMacro.macro_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMacro.frontier_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedBridge.ordinary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedBridge.actual_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedBridge.literal_source_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.supported_zero' does not depend on any axioms
+'ATG.PaperII.SourcePackedCleanupCells.supported_write' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.supported_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.delete_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.clear_origin' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.boundary_blank' depends on axioms: [propext, Quot.sound]

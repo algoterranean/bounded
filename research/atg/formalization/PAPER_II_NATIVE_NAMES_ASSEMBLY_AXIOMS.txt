@@ -1,0 +1,7 @@
+'ATG.PaperII.NativeNamesAssembly.verifierFromFormula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeNamesAssembly.literal_independence_from_verifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeNamesAssembly.literal_independence_from_old_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

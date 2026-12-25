@@ -1,0 +1,1070 @@
+Pinned Lean 4.26.0; independent Cycle1048 targeted new-source replay; exact previous inventory preserved.
+Prior 567 modules 6064 declarations; changed []
+Current 621 modules 6438 named theorem declarations, 54 new, 374 new declarations.
+
+ GuardedEffectiveDischarge.lean 74e5bd09d0bf843dfd661eba0db8a154360285568dbb339d2542a1070d008c73 5 PASS independent
+'ATG.GuardedResourcePrograms.compact_effective_lower_necessity' depends on axioms: [propext,
+ Classical.choice,
+'ATG.GuardedResourcePrograms.compact_effective_rect_of_complete' depends on axioms: [propext,
+ Classical.choice,
+'ATG.GuardedResourcePrograms.finite_antichain_axiomatizable_necessity' depends on axioms: [propext,
+ Classical.choice,
+'ATG.GuardedResourcePrograms.finite_antichain_axiomatizable_of_complete' depends on axioms: [propext,
+ Classical.choice,
+
+ GuardedExactParetoEffectivity.lean 30061114ee808e9a86e5d7cc0604c5e3e40f69be2dd840bb814ad60dc037b908 1 PASS independent
+'ATG.GuardedResourcePrograms.actualPareto_effective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedPowerAxiomEnumeration.lean 504f58e91d1403b06e2269214df1253e552f59878d71bf35d8c2d0997f3b01d9 7 PASS independent
+'ATG.GuardedResourcePrograms.powerAxiomEmit_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.powerAxiomEmit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.closedTwoPrime_godelEnumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.finite_antichain_axiomatizable_exact' depends on axioms: [propext,
+ Classical.choice,
+
+ GuardedRankCodeEnumeration.lean 8af36f986613e3b6f87a1a4fd4eb10fba5e634f586f0fe2b2fdc27bb2748ff82 13 PASS independent
+'ATG.GuardedResourcePrograms.numeralCode_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.log2_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.rankRaw_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.rankSize_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.trueIndices_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.fixedOneCode_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.fixedOneCode_exact' depends on axioms: [propext, Quot.sound]
+
+ GuardedVariableModulusCode.lean ed2c1dcde1a047147724e4375e5ec947c9715e17792cac34137518b7edc973d3 8 PASS independent
+'ATG.GuardedResourcePrograms.evalNT_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.evalBT_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.nativeOnlyTemplate_exact' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedResourcePrograms.nativeOnlySpec_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedVariableProbeCode.lean d54583fbfc6553800c2d0cddfb317094465333c0b3ef55dbeed2b20025fa70bf 10 PASS independent
+'ATG.GuardedResourcePrograms.nativeOnlySwap_exact' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedResourcePrograms.variableNativeCode_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.variableClosedCode_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.variableClosedCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardFailure.lean 5dd594a0f54a43776701726edb9f6967ac2f30e9bff4ceac12e7177e696d455d 2 PASS independent
+'PaperI.HardNative.supplied_final_failure' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.hard_failure_extracts_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardNativeBehavior.lean db1ad8b0be5b576e26f02d6c6a36b91c73b346b2f1e3b0114ed0bc84337a272f 15 PASS independent
+'PaperI.HardNative.trieNode_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.move_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.move_still' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.trie_data_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_trie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.trie_long_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_long_enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathVertex_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.path_next_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_long_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.path_last_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_long_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_freeze' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.long_clock_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardNativeExtraction.lean fc0990abc1bada20101cc017f896e9e5a8ea72aeeaa956c3941a4a3c9db6d3f0 5 PASS independent
+'PaperI.HardNative.supplied_rows_runAt' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.supplied_packed_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.supplied_path_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.supplied_clock_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathRead_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardNativeMachine.lean 18a71f574ca21e68a4e2ad3e74c890ba84a73e9f412a894e8534afe9fc0b4074 16 PASS independent
+'PaperI.HardNative.trieEnd_pos' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathBase_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.qpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.trie_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.emit_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.path_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.row_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.marked_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.marked_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.row_lookup' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.cfg_scan' does not depend on any axioms
+'PaperI.HardNative.cfg_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.cfg_apply' does not depend on any axioms
+'PaperI.HardNative.cfg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.emit_decode' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.path_decode' depends on axioms: [propext, Quot.sound]
+
+ PaperIHardNativeScale.lean 44cac09efd5b9ee66102c16b17db9503f220737e943668ba32d6d3cfd4abbbb5 5 PASS independent
+'PaperI.HardNative.exp_room' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.hardLayout_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_code_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_code_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_code_long_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardNativeShort.lean 6c8e421900ba74f8265e85213bc0f994e47e0b33e81e6bd74629029f7f65af65 15 PASS independent
+'PaperI.HardNative.beValue_snoc' depends on axioms: [propext]
+'PaperI.HardNative.trieNode_take' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.trieNode_full' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.trieNode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardwired_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardwired_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardwired_short_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.emit_next_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.emit_last_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.short_enter_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_short_enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.append_bit' does not depend on any axioms
+'PaperI.HardNative.runAt_short_emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.runAt_short_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_short_success_all_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardPathCNF.lean 83a3d37d917192d431aca274fb16fc438c11869b40c1e3fd4feb8289f637ab0e 11 PASS independent
+'PaperI.HardNative.pathIndex_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.clause_fold_max_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.formula_fold_max_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.formulaWidth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathCNF_name_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathAssignment_bit' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathLiteral_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathAssignment_verifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.extractedAssignment_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.extractedAssignment_verifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardPathComprehension.lean 2a91a500dfc7115d630aab6cc4b366c15b68ecceb59c12a331a8544ce8b06f1e 2 PASS independent
+'PaperI.HardNative.pathExtract_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathExtract_represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIHardPathUnique.lean b54d9a9ad7d0bbd5912f42a18e6198e073a833bae765afa7dc5525e7f0d882df 6 PASS independent
+'PaperI.HardNative.pathLit_get' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_root_mem' depends on axioms: [propext]
+'PaperI.HardNative.pathCNF_excl_mem' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_trans_mem' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathCNF_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterActualSlot.lean 8d12362136017325f5d2895c410b992fd26ffaeea1cab255f89555a7924927f7 10 PASS independent
+'ATGPaperIIIInterpreterSchedule.streamTime_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.streamRaw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.streamWidth_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_slot_exec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_layer_source_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_slot_dest_keep_nonput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterActualSource.lean 28e6990e24ffc71f743467f7c0f21bea0414073713fc99028eda17dba5513e62 3 PASS independent
+'ATGPaperIIIInterpreterSchedule.actual_layer_source_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_read_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_rewindInit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterAllCommands.lean ba4b8355d37f09d17139e71e4a6eb49a246166b4c4be0d322b8788826760cb60 4 PASS independent
+'ATGPaperIIIInterpreterAllCommands.first_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.command_dest_valid' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.checkpoint_good_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.all_command_checkpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterChronology.lean 67dd2fba876f18b4e199798f7575fdf48a981c3e83ca3f31e9d0e14b9095e8da 7 PASS independent
+'ATGPaperIIIInterpreterChronology.B_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.B_data_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.rule_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.command_time_next' depends on axioms: [propext]
+'ATGPaperIIIInterpreterChronology.raw_command_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.command_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.before_commit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterCommandCheckpoint.lean 78949ed2a05e4da5f432bdf8ee4da6b7707ebb7a6311c9f1253c85e355dd79ff 5 PASS independent
+'ATGPaperIIIInterpreterCheckpoint.transfer_work_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCheckpoint.command_input_right' does not depend on any axioms
+'ATGPaperIIIInterpreterCheckpoint.B_command_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCheckpoint.command_time_zero' depends on axioms: [propext]
+'ATGPaperIIIInterpreterCheckpoint.command_time_end' depends on axioms: [propext]
+
+ PaperIIIInterpreterCommandView.lean 2143ed34f494fc95efe3fe7333c0decbb971979e720de75d447790a5d790614c 7 PASS independent
+'ATGPaperIIIInterpreterSchedule.cmdBit_sem' depends on axioms: [propext]
+'ATGPaperIIIInterpreterSchedule.cmdAcc_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.readIndex_eval' does not depend on any axioms
+'ATGPaperIIIInterpreterSchedule.readAcc_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.readIndex_suc' does not depend on any axioms
+'ATGPaperIIIInterpreterSchedule.readIndex_begin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.readIndex_end' depends on axioms: [propext]
+
+ PaperIIIInterpreterFlags.lean 8543555c3e5b44546bc1d77713a3e623585becce2e20b5c9f6637b58e3ea19fb 10 PASS independent
+'ATGPaperIIIInterpreterSchedule.actual_state_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.roleCodes_spec' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.accCodes_spec' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.role_at_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.acc_at_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.value_at_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.cell_at_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.cell_real_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterFold.lean de23d603c385998b4af1fbf3bc2bcbc908c0ec0ee79f83d46272b88e7351e068 8 PASS independent
+'ATGPaperIIIInterpreterSchedule.eval_onlyW' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.foldAnd_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.foldOr_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.below_suc_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.andPrefix_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.orPrefix_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.and_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.or_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterGateAssembly.lean c60bbbd9e38925b5aa6bf8c1ca03372430c3fa8b5fb63b0ef827166fbaf89a17 9 PASS independent
+'ATGPaperIIIInterpreterSchedule.initial_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layer_source_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.read_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.put_lt_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layer_dest_after_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.next_checkpoint_acc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.checkpointLaws_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.mcvp_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterInitMemory.lean ff25ff6bcf3130c5c53678b6559682e8ef04bd5a50910339165d136dbcc26c87 2 PASS independent
+'ATGPaperIIIInterpreterInitMemory.initial_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInitMemory.first_checkpoint_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterLogical.lean 69d94aacf6049d6d6220f73f929dc77b73002d5a16478ba2ff240e4962d8bd02 10 PASS independent
+'ATGPaperIIIInterpreterSchedule.cmdRole_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.cmdCell_sem' depends on axioms: [propext]
+'ATGPaperIIIInterpreterSchedule.cmdValue_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.checkpoint_cmdValue' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.segmentEq_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_value_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layerStart_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layerStart_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layer_slot_addr' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterMemory.lean 22540723b1b181f284d1d24f5ee592e20e770f215d247d470702e8caa13b970b 7 PASS independent
+'ATGPaperIIIInterpreterMemory.sameWork_refl' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.sameWork_trans' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.head_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterMemory.input_unique' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.same_pair_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterMemory.pair_transport' depends on axioms: [propext]
+'ATGPaperIIIInterpreterMemory.no_work_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterOpcodeCheck.lean d8ddd75ee89b4ffc78a0b5a932a526c5a3ecefedc46870c00799dce728dac160 4 PASS independent
+'ATGPaperIIIInterpreterOpcodeCheck.sensor_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterOpcodeCheck.host_sensor_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterOpcodeCheck.opBit_word' depends on axioms: [propext]
+'ATGPaperIIIInterpreterOpcodeCheck.encoded_opcode_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterSlotArithmetic.lean c8498c8ad95fa4a31dcde428f58be2309d942ad2329d725aafa17ab1604d3815 10 PASS independent
+'ATGPaperIIIInterpreterSchedule.layerSize_swap' depends on axioms: [propext]
+'ATGPaperIIIInterpreterSchedule.swap_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.swap_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.put_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.read_index_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.rewind_index_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.layer_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.segment_value_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.init_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterSlotExecution.lean 14cbc72e4abf731aeea98f1574c021be5ca15eb2008f8a9778b07b9308529165 2 PASS independent
+'ATGPaperIIIInterpreterSlotExecution.stream_raw_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSlotExecution.encoded_slot_exec' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIIInterpreterWorkEffects.lean b32a9c30de5572be60548e0c792627103c3b45a42ede9db927cfffd6e7e376f2 10 PASS independent
+'ATGPaperIIIInterpreterSchedule.action_copy_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.action_write_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.action_other_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_dest_exact' does not depend on any axioms
+'ATGPaperIIIInterpreterSchedule.flags_bounds' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.source_write_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.dest_write_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_source_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_dest_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_swap_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMBufferedWrapper.lean 214dbc143e390070bdcbe69132657a51736735abe76dfe4ac5d9136c1d9ac82d 1 PASS independent
+'ATG.PaperII.PCMBufferedWrapper.actual_buffered_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMClockedPackedOutput.lean 63595b7577d531c5a747724cef83666e15a4f5bc918637083593846bd5e86ee9 2 PASS independent
+'ATG.PaperII.PCMClockedPackedOutput.exact_stop_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockedPackedOutput.full_run_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMConjunctionFull.lean 055f0ab4b0dd3fe4fdc250849dca80275f028b14acffc2f760da548460f06e9d 7 PASS independent
+'ATG.PaperII.PCMConjunctionFull.source_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.target_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.source_conjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.arbitrary_routines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.conjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMOutputDrain.lean 9b035dac1577f7a18910b741e85da6969962391cdcff04d58d22206aa543ec8a 5 PASS independent
+'ATG.PaperII.PCMOutputDrain.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOutputDrain.emitAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMOutputSkip.lean 935697257392579e618f643e529a7702736f40ca3aa8987418ad331f2dbfd9dc 5 PASS independent
+'ATG.PaperII.PCMOutputSkip.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOutputSkip.skipAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMQuadConjunction.lean 92fc8487fcb53df69ee85750b3f3fce5e978d875862a7d3eb73806f1e4f6548d 10 PASS independent
+'ATG.PaperII.PCMQuadConjunction.combinedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMQuadConjunction.shape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMQuadConjunction.firstMirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMQuadConjunction.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMQuadConjunction.secondMirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMRemaining1048.lean ba6ec1c6373d178118f234fbd2dbf9c885fa7e6f3a07d0c385926f8bf829e36d 1 PASS independent
+'ATG.PaperII.PCMRemaining1048.Remaining.to1047' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRemaining1048.concrete_pcm_lcc_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMSearchBuffer.lean 487ef0a735668953ee867422c52904bb28089b543ce80f26a16b92c9ed69d4e1 10 PASS independent
+'ATG.PaperII.PCMSearchBuffer.buffer_append' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMSearchBuffer.step_buffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchBuffer.exact_buffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMSearchDecode.lean 5ac8ffec3cb991e8e2479cb7b9e4860096be4e76360cd9eed9eb21fda257e09f 5 PASS independent
+'ATG.PaperII.PCMSearchDecode.raw_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMSearchDecode.row_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMSearchDecode.code_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMSearchDecode.parsed_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchDecode.decode_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIISourcePackedBridge.lean 042b5858466ef09b20f35f509a8c16e93a52c8c1f7a3e1cfb44d2e10cb3047f4 3 PASS independent
+'ATG.PaperII.SourcePackedBridge.ordinary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedBridge.actual_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedBridge.literal_source_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIISourcePackedCells.lean a125a1057894b3c51bcfc73e9889d4b946f98ce5e3e1a1bb657f1b17612689e9 10 PASS independent
+'ATG.PaperII.SourcePackedCells.header_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedCells.cell_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedCells.packed_header' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.packed_data' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCells.store' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.preserve' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.packed_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCells.blank_origin' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCells.upd_lt' does not depend on any axioms
+
+ PaperIISourcePackedCleanupCells.lean dc8ada3d53d804d739ae91d01e8a5df8bc49f0b58bd3392c93211d32b045c192 6 PASS independent
+'ATG.PaperII.SourcePackedCleanupCells.supported_zero' does not depend on any axioms
+'ATG.PaperII.SourcePackedCleanupCells.supported_write' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.supported_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.delete_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.clear_origin' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedCleanupCells.boundary_blank' depends on axioms: [propext, Quot.sound]
+
+ PaperIISourcePackedMachine.lean ea3d2dad835199cfa8ad51e65e42db23980a452b22d862ff00484c6d13734dde 12 PASS independent
+'ATG.PaperII.SourcePackedMachine.st_room' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.action_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.fix_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.origin_le' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.first_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.extra_le' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.extra_lt' does not depend on any axioms
+'ATG.PaperII.SourcePackedMachine.flags_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.header_origin' depends on axioms: [propext]
+'ATG.PaperII.SourcePackedMachine.header_fix' depends on axioms: [propext]
+'ATG.PaperII.SourcePackedMachine.move_macro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMachine.move_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIISourcePackedMacro.lean f054905c421300e2f7ab737e5c25eab0af819c4386d80ec7f04f2d150106d807 2 PASS independent
+'ATG.PaperII.SourcePackedMacro.macro_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedMacro.frontier_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIISourcePackedRun.lean a5bed1b16a0845e5fa16debfcae667d7c055320eaffb39359cb7b249eb94b3e0 7 PASS independent
+'ATG.PaperII.SourcePackedRun.origin_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.flags_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.leftFlags_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedRun.phase3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIISourceSearchTwin.lean 99d1d831f681d92a5cb51e284b5b2114082bd0c0160a4b9d9b35837f89b67182 7 PASS independent
+'ATG.PaperII.SourceSearchTwin.row_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.initial_cfg' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.actual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.step_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.row_decode_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSearchTwin.code_decode' depends on axioms: [propext, Quot.sound]
+
+ PaperINativeSATCarry.lean 221b48f9c79519fd313dba926eeae649a9f52bbdb9598a96dc7c96784b729066 8 PASS independent
+'PaperI.NativeSATCarry.tape_read_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCarry.tape_set_append' depends on axioms: [propext]
+'PaperI.NativeSATCarry.carry_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCarry.carry_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCarry.carry_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCarry.nextBits_length' depends on axioms: [propext]
+'PaperI.NativeSATCarry.carry_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCarry.carry_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperINativeSATCode.lean db7e85342786d60d1743308b13122aa34680c2db7777f7fd8bb18da63be624db 6 PASS independent
+'PaperI.NativeSATCode.native_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.native_parses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.start_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.action_unclamped' depends on axioms: [propext]
+'PaperI.NativeSATCode.tick_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperINativeSATInit.lean 5b07ff205f9a3196fb8f977c16464d3b6ce99d4be08e9473e54ca05b44bd7525 6 PASS independent
+'PaperI.NativeSATInit.tape_set_extend' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATInit.data_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.start_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperINativeSATStroke.lean ec311830af06a683eebb603f52887f05a38e58320f6efc6e1613d0f11c5c3b5a 3 PASS independent
+'PaperI.NativeSATStroke.one_stroke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATStroke.strokes_length' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATStroke.stroke_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperINativeSATTape.lean c8f5a6e0bfc37b89b3ec46fe11867464b8a51d84652022b8b1a6d76c7b8f3d02 12 PASS independent
+'PaperI.NativeSATTape.tape_origin' does not depend on any axioms
+'PaperI.NativeSATTape.tape_bit' depends on axioms: [propext]
+'PaperI.NativeSATTape.tape_end' depends on axioms: [propext]
+'PaperI.NativeSATTape.tape_positive' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.tape_good' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.input_nonzero' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.input_at_end' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.step_rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.rewind_to_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.rewind_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.input_reset_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.input_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperINativeSATToken.lean 449ea23e517755934a3f8e9ca28c11195d024c66a5f6d31b18b9c46e23b0787d 6 PASS independent
+'PaperI.NativeSATToken.action_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.action_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.action_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.inputSymbol_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.read_token' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATToken.read_token_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIOrdinaryVerifier.lean 3ffcbb200088d837f08e3e408018def8ae8dc7b12770ba430e7f52694b5673f4 11 PASS independent
+'PaperI.OrdinaryVerifier.ordinary_eval_nonempty' depends on axioms: [propext]
+'PaperI.OrdinaryVerifier.ordinary_sat_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.marker_addr_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.mRaw_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinaryRawSatFull_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.OrdinaryVerifier.OrdinaryUDecFormula_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.OrdinaryTDecFormula_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_TDec_UDec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_refute_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_actual_full_subpower_countermodel' depends on axioms: [propext,
+ Classical.choice,
+'PaperI.OrdinaryVerifier.ordinary_actual_full_subpower_nonproof' depends on axioms: [propext,
+ Classical.choice,
+
+=== Final source hashes (complete frozen twentythird-pass inventory) ===
+9b999aadc9c9b9d6b55b79724825b437c1763d9b1124c1679b21bab2cdafe080   4 AnchorCollision.lean
+0c13b638fed7fd952c1f899cce17ecfc8735d8dc926fde80f8601c35651ce56b   9 ArbitraryFieldChecks.lean
+4c671be9d3ffec49602d782a67df63adb617ef413c7c46437752d479bb49c648  22 BilinearPath.lean
+fd3fcf30552d8d5b6fbcda44f94f5b7de336b84a7a84ff6c4e0a5565b5ef946b   7 BooleanCharacterError.lean
+bf07ac5735231932171bbdf439eea55afc45b803f239e52ccac02392415b798f  14 BooleanFieldApprox.lean
+66e3570e09c11fbd0b2e4a600a701e9c9036b7fc8489ef4057020fc6c45dd7ed   4 BooleanTensorBasis.lean
+f52fff884398362661424e3f3e5fb3b2a884246cc853b01b6b2869416fff9596   3 BooleanTensorLower.lean
+a64fc1ace61026bc91d208952aacdfb2c90f4f6d1a9b673494632c45da04d3f3  14 BooleanTensorSpan.lean
+f52ba8234471bbc7cf59f121e6ee85921374d6cd011676e49f2d10f3704ed572   4 BoundedCanonicalTransfer.lean
+616f584869555cb63a2395c072d09083d9a6772216d69f97b62b50b797d16f6c  38 BoundedCircuitComposition.lean
+65d31d27636f8a47f7726e963152b9d1c31cfeb19b2d39287fe456c0003e7b6a  24 BoundedFormulaCircuit.lean
+ec34c10e84ec606e417f6d69cd4587de35f6391e642ee11769f9575e30b47b16   8 BoundedSelectorEval.lean
+f34b032d9363744466d7febcc84b294658638528c1e5e7c97d68aae0182cdf4a   3 CanonicalChoiceHull.lean
+24370c6851780d404a45ec6bf2411a0ac9d7b31c63633377ef7511d7626c930c   2 CanonicalChoiceOmission.lean
+6db64d1075852c0b94e323bcc43e560f82a6ffaf6a05692d1681acf34619e4ce  36 CanonicalStrings.lean
+ee2e013552fc0662d73191afaf138c6a6d29358e2fa9b6222c1b6fc510af8b09   4 CanonicalV0Proof.lean
+fc52fc0b68b232de33afeb3c74ee283e98edf9e2fe500219e00e1b8469f19858   7 CentralBinomialBounds.lean
+f06d8ea461bee9983aeb4859ad6de732270061c25fd2be198d2be2bfa419f604  17 ChoiceHull.lean
+b5fc6170259f2db051cae82f6bf9e8d908671ae22c8ff9e56ae3b3a573835684   3 ChoiceHullCountable.lean
+e819edd6e2738169bc991a7e5dbeaad341b38d4ca6d759b442c2c223698dd1de   3 CoatomDiagonal.lean
+5df15fbfdaa45ac00925919c5f453226d53673120066585fd622d16410d70a63   2 ConflictFamily.lean
+f64541442a3150dde13eed240e421a4745b59aff3ce53230d3f1c0f859b8621a   3 CoordinateNativeModTransfer.lean
+51c1b91b8157be952cc3b2f88b2d1a39ed4393c79c4b8d80bd49afc1225d76c7  16 CoordinateResourceHull.lean
+235906d5da37d4b7cc7f7a326060c66576e6f6708a2d8136607bfda73f1b0af0  10 CoordinateResourceModel.lean
+988957bd071d47a5aaeac6ddff2cf419b9358b93076c9afe7c78cb45a45c4f0e  18 CoordinateResourcePrograms.lean
+c456728da577049a0991825a246c444f83f623f6b75b7e17a036ba8443229359   6 CoordinateSelector.lean
+31e022eb2cf9201b781aff1f198da7ae69394bb3f2f594acc36030aa7b4c9768   4 FiberTypeRestriction.lean
+6801e5415c7ffbd4a42e810423cab821d5db9ee59d5d9c2192c10168cd8fef22  10 FiniteFieldChecks.lean
+5126cd0d457d99df2f77d9947256888aae7d44544abfd4eae099105bc32b46cc  15 FiveBoundedRecord.lean
+97299468695eb98263def1cc9cbd43b025c8c821633934e01f3fb444e58533b5   9 FiveFlatCode.lean
+63a235a6fb73d54883eeb2906970158041159fe22ce675652b3588b4b61a42be  13 FivePowerDegree.lean
+507189b8b1bf9d82de59dd7d46278203dc4ad6c685bf877aa128c800e5cc2e54   8 FivePowerPath.lean
+08322690fa688e1cd3a1125e447c2ca483f7a082903f86f1fe0f93e07f288d95   5 FivePowerQuotient.lean
+e147d0c5b0bef8621cad33ceb1b7138558ea25f8c958a97004280b0cd078fe00   5 FiveRecordConsequences.lean
+d61b92013e6a872bfe70261fcedc9f3397c979f5157ee1a7edf5bb916740dcfa  18 FiveRecordModel.lean
+2bcf55b08aaba61a9e7834f68e3ad3775a1649b1de2462ca947b5da4fee94836  11 FiveSquaringRecord.lean
+2a62a07926dd24cda7514b3df03fbca3d137d294678cd360404f25f9583a13f2   2 GrammarArbitraryCYK.lean
+f00f4f9964127c5962c2eb09ebfab95a2c6685c5804a593d2cf8c3c0ae90a594   9 GrammarBounded.lean
+3284147c75b032f736010eada6f5265784eaf5d67332364984d6d890684594e1   7 GrammarBundle.lean
+8d182dfd8c31eea27f185e36e7c94b506dc9abc3957adfd4c348c0b9d544ac00  15 GrammarBundleCut.lean
+6b0cd7b14b68b84385fc078a144c46e526e48e549acb83236b7ac7170123b365  11 GrammarCYK.lean
+0e3fa596cbb18e92b0cf08bb2f231f147f4fa8cc3e70bfe5982a9635826265fd   7 GrammarCYKAlgorithm.lean
+587fe4b672f4463b7fd2e5555d97d3c9778d0809cdf52d814a125afcf0941701  16 GrammarCYKCost.lean
+fdf5a8b32454e7ece0b95213fbe420cd17b19c3bbf8c8a892e2f9603b921e187  18 GrammarClosed.lean
+0b277e927e9064ac11c511fff02894e91c8cbbfde1edc67626a6ec753ba15052   6 GrammarClosedFail.lean
+b059e2251d15230112eb2b3780638e5839a0786d796ae43b184c74a03fcf2a1b   8 GrammarClosedTree.lean
+fec6c33f5941eafef6b58cbcb4453bccd5e414d0fdab8405a03bf6fa0150a5cc   9 GrammarCut.lean
+6d4ca6a948ea24e16eba62b27c6f1c8378adbc853883c018fb9344fbaa43a4f0  11 GrammarField.lean
+a2e57a09aacb4269966580f4a7b05c8dd97ad6b677b4fc48ae6536e4b8491750   4 GrammarListCheck.lean
+06074fa2669502de9d12b901b4c17959b2d6ee9e56175f36b153de37cd7ba8c6   7 GrammarLowerStandard.lean
+33318cac8b61bbd6141a900b82c74c6f22df99c40ee00ddc395df4ebcccaa3b5   6 GrammarNamedBridge.lean
+f9419549e2e145d7b768ddc5a94ea9a72b77bf34afed40b21e03170ea14a7096   8 GrammarNamedModel.lean
+8f584afa67b65d0c226bbcc24331a5c66a7874ea510038a4f30ca7d6380a1f20  10 GrammarNamedSentence.lean
+36de469cde70b943419f0b12f1ea177531f99fce24997d1547d3c7d94736321f   5 GrammarPackedFields.lean
+015739d0ae20271a0ffc8c70576495a618b33a208287dade0a36e3a15dcbd441   5 GrammarParseCorrect.lean
+45dfcee01c9486f9cacf2cdd1e999b1c66f5f8059303b431d70bd79d924cfdd4   1 GrammarParseFormula.lean
+edf4a98271999ef9abb2294ebd1254570bd96d45fe90b09aae5b4d7104026aac  10 GrammarParseNodes.lean
+c3121781b8db4cbb1b3074ee868956e91df363f1e857e90bd4912bf3e746822f   9 GrammarParsePacked.lean
+70ce071f6c8ccdc7d28afa6b148c58d0f4521a0346889be5d0660d4846947919  18 GrammarPhysicalRows.lean
+bd0ee6b5a6e6b86002243f106c89cacd008067999274a7921181d35514cc6ddd   4 GrammarProjection.lean
+0d1abe9dcde449b3f99ce8f014048fbac88093a4e2f7621fc5b5a0c0a2c2cb09  12 GrammarPumping.lean
+df0c3f0c360eecd689447c565e03c96bc2d468381e165b2e8c5b5cbdf51b2557   3 GrammarRecordCheck.lean
+66b43fc078d8a3ba522d269e3aafbf9aaa1f34cbabdd80e7c88bf9ac441a487e  22 GrammarRecords.lean
+bc5802ab4e86e7c077b04c716b96da633bb01654629adf97933cefe48a316958   7 GrammarRuleProjection.lean
+b7d8378e160648bf8ed30f3d0ae121b7413f9f59b14ab8048a4f1db8cb9ed552   6 GrammarTreeBundle.lean
+109d5bb2cf703ca313e17acf37d753356b9b58ce7160708f9df17b327c95820b  13 GrammarVPVAllFormedNamed.lean
+68d8ae9ded42447c72c9aea116f2f0f72e3b54a9c585466321194b676df6cfc1  11 GrammarVPVAxiomSchemas.lean
+bdd004872809a7cc015673f0a3c78044b90bd73db9430401fe4b60d48b60d4b8   6 GrammarVPVBase.lean
+02adb9ca5f9c29740506766d8eb6676b3008c43b2963a373933026e946524f55   9 GrammarVPVBoundedCompiler.lean
+b219ecb7fe39d1d347b1648ffac6e4e84de0b9404b55e21a161bf33e44607592   4 GrammarVPVCodedLK.lean
+426210c9d5c855571810733d93e06645d802054e8d069e2292391b2ceabe6a98   3 GrammarVPVCodedSourceLK.lean
+40c8109d5bc63778482da7d8f09c33b0a25dbcd96ccbd93ff2d6c1244fa5c72f   9 GrammarVPVCodedSubstitution.lean
+ab96a65c3f91583f743ed401ee3743f8df1bed6db6ab1c2790299088663954d7   6 GrammarVPVFormation.lean
+88b3acf3914166996bd90c50dc55afe66fc19ec05662843549c912cbe89ab69a  14 GrammarVPVFormedCYK.lean
+8d73f79f72d61e0f4d60e4dd8c2865ac3279c006073101acdf6e3f0fd8cc83f0   9 GrammarVPVFormedExtract.lean
+cf792f80e559938348afd92cb29b2656543c6482244ddc67733a40590f5de44d  11 GrammarVPVFormedField.lean
+45bd04086e2bdef8d5cef2855748bce99b51f74b0cbeed6bf410f51ed003f7ed  10 GrammarVPVFormedPower.lean
+3243fede84e1acc365e7a27ee9cc001b674abba2b049282eba84f406d9930009   8 GrammarVPVFormedProjection.lean
+8024388c16ac75ec1de6a3ba370e8d93cec2841f03ba174158d2100437b81baa  11 GrammarVPVFormedRawCYK.lean
+fd05f32817c629ac6ed0b0ed369d71a71abce2b1c966593de5f9d72508fdd1ff   5 GrammarVPVFormedRow.lean
+86b5c355b04c477a5dec25f626c630f5fd6b38818d2e3d7bb81ae61d7694e047   7 GrammarVPVFormedValid.lean
+c1c872bcc1938ef44b7eb5fb8ac1bbff3a88f1786c8004bdbc23caff52bbb0f4   6 GrammarVPVFormedWidth.lean
+ae2a0052621b227d9a07ec63e848aa6ed1c8aa516d89b865315d9272acd8dd42   6 GrammarVPVLK.lean
+0af374691e07d04b03699a8fcd9f9bb97235cc5cd7bc188cd7f08992ebdf5fcf  11 GrammarVPVLanguage.lean
+ccdb1de23ae5b0e0762630a7cbe163adbebb25aeb46d9e1ac8828b6ef2cf17fe   9 GrammarVPVLiteralAxioms.lean
+96931ef2771517f3af0ca36ea523997cf0452a5fc9211f798f237c9369cf8eb7   1 GrammarVPVLiteralBase.lean
+e97676f9678a60a6a612e06cb536b1b15d7e0b441c191dcb436f973c7aca4ab2   7 GrammarVPVNamed.lean
+d159b9cce104f9c52cf55f5835a3a5da012a744f61414d7aeeacfce647385607  16 GrammarVPVProofSemantics.lean
+5b831a9feb87ce5b166b5062725b55cbb0ca5b5c4dff02f95559b1ecbda3de78  18 GrammarVPVSchemes.lean
+c4299465cadd81cfef0ab71dbef1e6083fb5798be47154d35324ea37a8fc433b   6 GrammarVPVSorted.lean
+51922942790e0bd0d67376fb671e1f23920dadaed343e8ac438bb109f927a368   5 GrammarVPVTextbookLK2.lean
+93d135d004864b0054a9254ed02cc5e9031d5f5c7cf907c38297133afb50a352  18 GrammarVPVTextbookSyntax.lean
+7f392db74b2e3bc68d46da15e83e91a15a01e29bc02a939394f2fce5388d2958   5 GrammarVPVTextbookTheory.lean
+c1fc8d2de741b297911df68aee026c1bc7047e74e3e7a6e113f950135dae5358   7 GrammarVPVTheory.lean
+540c14e72929f29adb61e278614e51c48a2961cc120da8fb8b0dbdc59dfe404d   4 GrammarVPVUniversalSourceLK.lean
+d779361a9d93b879c18271f54d4dc9a4dc262894e168ff9065735b9e6afdb311   4 GrammarWholeFormula.lean
+619d248fb91e36345f02b3bb6c6e0f0d207bf87cc41042f6ed8c9ed171fcd787   6 GrammarWidth.lean
+c8f239852f8fb6711d325fd62cfa4f9675f0f69ae718f7cfa42452075ea90a6d   7 GuardedActualCatalan.lean
+2cad4baf4898bb077dfb68cdcb26a70151cfb7c14eb585ed472a31113f92e1c3   9 GuardedActualProofEnumeration.lean
+7fd28010bf0bffb6b8466bb40af9b3f6e47d39e6f1b75b94bf0bbcfe62f2aca5   3 GuardedAdviceAppointment.lean
+9a2fe79bb7c325dd16e52ed90171d1a9b5d8d7182121b47664949cc4011ad7d2   3 GuardedAdviceAvoidance.lean
+af4df5befd5ca28d7e98c4b820b9b825898a146356a1bc39969aa10b90ba3c30  12 GuardedAdviceEncoding.lean
+3bcb191e86d7cf55486de67152fa58679e842073b4c4cd6c5fbe3d224122fdde   5 GuardedAdviceEnumerate.lean
+5abaf9484c150bd578cf13b8c0421d287485516c8e52b16891821494d215c630   8 GuardedAdviceFamily.lean
+03f75917a7a7729fb6d9252c558a7bdb76c2039c263c533bd7b312bd44a66bb1  14 GuardedAdviceHull.lean
+c0e512ec075f614fd422b217f697a4411d6d7cfa2c6effccbf499a97a2e43b9c  10 GuardedAdviceModClosure.lean
+64a8c8fe08a974baad3d5480c737072a6b264fd1da6e192461e786cbc382385d   8 GuardedAdviceModStep.lean
+f3137bf71ead7372c5522ac6849661ad2868bc3b34987a5014bc282397fa4322   4 GuardedAdviceModel.lean
+a7a520b65edef7962da21ba20bfa40cc835ef04a5d8be16cc20329a5c7bfc024   3 GuardedAdvicePrograms.lean
+b6a40dcdcc30fdc43269b73ae0b45fdbbaaf70326de3245ee3833f0461046298  10 GuardedAdviceSeedModel.lean
+e233072e62ded1c5210dade399d0a240f2c089949c8c3ab87beb4fea3d803135   6 GuardedAdviceTerminalPullback.lean
+aa5d8a2e7cf4ba49721774aa13222b0442d2e7f00937be94032f106dc7da0b50   2 GuardedAdviceUniversal.lean
+233b8fd57f64691746b86e5f74a5d80500a62cf4978e043625868f42c3bf0cc8  19 GuardedAmbientHull.lean
+121216901c0e47462a12a5119b1ab41492073c925d371763e5728293dcd56230   4 GuardedAmbientModel.lean
+230eb3b278f9beedd4aef70ad6f1ecc7414f2f75bbe4df248065e94f0bfec23f   5 GuardedApproxComputable.lean
+aa649c77c145c5174f8364802488c37acf96a05397c7aefe39dc142e60eeff57   6 GuardedApproximationCuts.lean
+2338fba34db2c81a2bda266c59dc5fe8f0a16986df777cd71a6c988f66d41c94   3 GuardedBareParetoClosure.lean
+27134b6bf1a733566baa93e5fea1d87c6bd2ebba5b94d6a46debe11eb8e3423c   8 GuardedBareRealCuts.lean
+fc69b1f49458ec9e16c9aec2294604cfc5f444df64c170ff58b737b2851d4475  13 GuardedBaseEnumeration.lean
+893e3554a197ea621ff1178576d10b61d1793450f1b7e0a629a8ed455db3a22b   9 GuardedBoundEnumeration.lean
+02fdd1015b0660b1771f6e7f4866307c60bbbca2b549116649d5e6e355565275   5 GuardedChoiceCNF.lean
+f7cde6d27e0318ecd1b5688e2eaf9cd76bc205aa670a2be46a4049904e6e1ab8  13 GuardedClosedAntichain.lean
+45627418b63ab220aa44a7fe82fd1eec43e90fb3f48aeff510e2e088084d24ee  17 GuardedClosedSentence.lean
+70bf1e26b89636c8f577d333222e3a7a25acb4e88e232e1d85983cb9c8315711  13 GuardedClosedShift.lean
+fc015c604ffb03136c21be83703b596a646af30445fed32cc8e974e6e8b5d48e   4 GuardedClosedTwoPrime.lean
+c95f34e333346e9b9efdb80d6152340d580f49fb942dff4c1cbd17b3e470b7bc  22 GuardedCompactBoxConverse.lean
+db4f1680bc6f758675d67a0b2edabb1306ca93c015fae0bb295ae703992b3b31   8 GuardedCompactBoxEnumeration.lean
+e64aa7713a7efe6f984f7606a1e7eaaa222360888ccbc8cc2ac5e8e2d51aacd7  11 GuardedCompactBoxes.lean
+3941cb1b61e3ebf08a42188225f8eeacdedb708b0c100ef48fb75d4128ee628a   3 GuardedCompactClauses.lean
+bfcd89bfe0d35de0a239b3f717de2ee79f92ff7988944818b64571f6d37a6167   9 GuardedCompactEffective.lean
+01dcc157d87320f420218470ea707d3219912939f1ad15ef01c8bf753386694c   9 GuardedCompactFiber.lean
+dd943f3f4e8be752db48318490d12056702413cd66032c0f110d3765edf603bf  13 GuardedCompactJoins.lean
+e4b17b9bef63da839d0c952080c9aa51ca24ca6298fb03ba6397d607baadc8f7   5 GuardedCompactNonfinite.lean
+ebba90a0d487c3e944d67f22ed8c826548bb2d3080926e25cab70d3222b9f16d   8 GuardedCompactOrder.lean
+93e1e03baba0f1b9baf1b6bf846b3f603bc746bdd580d4c49631e7217cc0f9a0  10 GuardedCompactPresentation.lean
+7d12b012b49b63afbc732e2b047531760c8ac7cce93437d235323017869ba55f   1 GuardedConditionalUnion.lean
+149a7223a187b530a03fabbc3bd1f1ec7e2aa20a9c218d84df88af61bf0fcb70   5 GuardedCrossSemanticOrder.lean
+397982c1057f58b01bfa003d6cbd3073a3502316691ca27fdf17619f2a7851ef   3 GuardedCrossedMeet.lean
+d92075ce7984c2bf7a295ecdba3b867e3a288d57031d7bbbc934139523a7ed79   4 GuardedCrossedProfile.lean
+6cd8442bac4c78e3f1fe67f42141ad97ff5ea1a40bb3516fa3ba073f82b6a1ba   5 GuardedDivisorSpectra.lean
+1cd8829dbc0b69f50cd98809eee80ded03ea06b8a6fc71ad06ec3121dd790f72  19 GuardedDualAmbientHull.lean
+cce2b14e435a7a1c915dabdf0b2987c132b9cff4808ee1607628826480995e3f   3 GuardedDualAmbientModel.lean
+6a6bdbb9ab60c05dd4d8cc1140e68409acb3577ed0ad2bce0e15c5fb400949ad   1 GuardedDualCapFamilies.lean
+689a8ef06ab8afec811022c7ae8b2f92d8f63c33848224721f74ec7eb6f6c602   0 GuardedDualCheckedFamily.lean
+c6743fe1abf919e8cd83f7485f1031be02349ca03597773379fac5aa3aabd225   4 GuardedDualCommonSeed.lean
+e93118a58cfb730112315dd165d3eae039a045a88c5372ade507c368ba948a07   3 GuardedDualFiber.lean
+8897d373d55479032d20ba4846bb3334c472b2451b260512808cccf2b5d03ca7   1 GuardedDualFiberLower.lean
+d1f916ab0ebc339aaa603457a30400e390c1791e9d88e4155ce1bd38b0d11d40   3 GuardedDualFiniteAvoid.lean
+d3fb4d8c3e1f4005349e267f5fd22a9b9120c34137bf0b64ccf5510221f1b032   2 GuardedDualFiniteSeed.lean
+de03429a31f02bfaad11ba017fe3bc161cfb3537114bbbfa521295d0aa5e9f69   2 GuardedDualJointTheorem.lean
+ade2599e962e3b4e8536b783da84ebd57bf1f6dad0094be0c600c24bde896679   4 GuardedDualOmission.lean
+b2e141bef14a1fcc1f2ecf622768863305fb2bd39f814ccf10edd697381dacd8   7 GuardedDualPrograms.lean
+f15f8e115708fb74cc1f1f6fe058792f06e95ae3bc61cb99852abdd1b7499feb   6 GuardedDualScaleChoice.lean
+f92965d932b2afe87d7287882b911cb884c18c11055e220375a3426bb446db84   5 GuardedDualScaleParameters.lean
+457271828111841b3d328b3b3402741c76dc2550afc788c571229309d3e2154b   5 GuardedDualSourceModel.lean
+c1d7bf19c63bcc6da6b87248fb7e848418bf8f1e663d4a6285f6389a2a3e9deb   3 GuardedEffectiveCuts.lean
+74e5bd09d0bf843dfd661eba0db8a154360285568dbb339d2542a1070d008c73   5 GuardedEffectiveDischarge.lean
+a83983fcdc9601cc0dfc73515e8df0b0a371138a9707a278eef8cbadad9c2e0f   5 GuardedEffectivePresentation.lean
+3d389712e7892f431e3f1e6dc44a040a616f4deec8738c53ec6a45264c67fe94   8 GuardedEffectivityCardinality.lean
+e388dd6e60bb049b40e07ae92c76a2bab0ef413b17656d8d814152cc98f50abf   1 GuardedElapsedSlack.lean
+30061114ee808e9a86e5d7cc0604c5e3e40f69be2dd840bb814ad60dc037b908   1 GuardedExactParetoEffectivity.lean
+96bc85b0e7df5bba8d655661597242d3fbbc178c930ce5842d4b16f50962a1cc  19 GuardedExactScope.lean
+540e8f91b2d70e684d9ced283eec490031a2f17e75e46e252c0ccbe9465d5201   4 GuardedExpandCode.lean
+3f7eabd7d578fbdb76ec8847cc0153765700c8a11d6bfc9228614d285be1005d   2 GuardedFamilyLower.lean
+a8366270db6ab79968f95186ef163623b3a358330b8eabeb709d7fab4e641d67   2 GuardedFiniteAxiomatizable.lean
+f031475345f48755257dd648307c82ca7b051a2c9ab209908d1a69db148234ec   1 GuardedFiniteComplete.lean
+d585d37e3dcc85a946f1d8e5273ffaa6dff44e8571389c13113b0c6e7c1801b2  10 GuardedFiniteEffectivity.lean
+4c90bf7a1d95cfef399e19e6c1140c65c95399cc1a30ef846c533a893565c19f   8 GuardedFiniteEnumeration.lean
+c64f183d803196638c0fae52c893d643aadb3aec8ec867cc3088730225923d1b   7 GuardedFinitePatterns.lean
+1c00b918ee7d3536838cab36bad2922a1a3a520abb6dcb7da1957df2d96d28b3   6 GuardedFixedOmission.lean
+f8fd2b67bce218c22bfe81ad8cc287b1447caff48a63c64b136f58144f8cee3d  10 GuardedFixedScanner.lean
+431eab50e7ab7e656a2e57cc4dcf5d58cd80cf15cb4038321b628fb656501f98   4 GuardedFormulaFamilies.lean
+d0142bdfea578ba1e20b22798dcf6abe64d405a1810cfa08f495b4713adb4fbb  14 GuardedFormulaSubstitution.lean
+18a4c246286696bb13acf382f419e36a469ba9fe37bf95d3589efe96f5396db7   5 GuardedFullEnumeration.lean
+3a50faeca92e96b7bfbe53821d900470bea9a1c75a791271ee54b6157a73ee3c  11 GuardedGateCompiler.lean
+c9eafb77ddfd0ade028408a790ac152bf59712cf84b1652f5cb3cd1b0809af09   0 GuardedGateFamilies.lean
+d3326b98f176c59e6bd9d1292d125e42e77d6e3a81af6585ad9a89a706601b01   8 GuardedGateNetwork.lean
+1c60392a9c397799a455b5f3dbe16b2ad71c6cef90abf1d188d6c33da84f1cb0  18 GuardedGodelCode.lean
+f31a1cc9ffc956c08f7359d0b4089c378086c0ca92900610727d8e90f5cb1452   4 GuardedGroupResidue.lean
+77abeb12465c37494dda227d45350e1e79e19d93323f46194044f55b68cc3ec4   8 GuardedGroupShift.lean
+beb4c078b51fb3d7ec8cbc1a3b3067cff865d469b1da9801634d54684b4d92c1   6 GuardedHybridLower.lean
+be0cacc64e0e83b57c0199d34586019e00fc3bd164613552cfecbe3c5c8121d6   5 GuardedHybridNetwork.lean
+105d726e3533c6739b0ea31194149c9c2d43f4fdb897e67d04d4c74326df21ff   3 GuardedHybridScale.lean
+66143ebca2bac6b2aafef3ff6467c91efaee82caabd25ddbb51513f3ccbc6439   2 GuardedJointBand.lean
+4e767fd1ce92bd38ceea81dc079b68973431002a98b90ad5736a20174f6587b8   4 GuardedLiteralPrefixModel.lean
+85b1e1e6f4a70566c1e980b39ea3805c492b5686209b1ef1fb1bd8a66cde060c   3 GuardedLowerStrict.lean
+c6801b338874dd45a2765a4f920fe1b57fa13310025c885c2d3903e2e783f036   6 GuardedMixedClauses.lean
+075e584b4e8cf6c9c6ad091dcd11c215273dd8598ff39a7bcc691b299ec03adb   6 GuardedMixedSemanticBounds.lean
+322ecfd3a42c27e69a2dcaf17d490d93641e532f6f3ddc6cfda33edc4a197c3e   8 GuardedModProgram.lean
+63602e34298980c8a63ac993dcbfbfa03e4991cdb380f0d2e62854de4c05f0f0   5 GuardedModProjection.lean
+a6c90ff34f97b6751aa43aa67da6da93c546fb665a7cd25f627b98232c929811   8 GuardedModuloCompilerCoordinates.lean
+e62b7d21bedebcfa85b522d00282193742634161660d9f5d185af5bf541ecdf2  11 GuardedModuloCompilerCorrect.lean
+b9b81145b04560d62627c4a652ce0d02db5b7a11df9885e795f02e2a741d1d93   2 GuardedModuloCompilerDecision.lean
+8f4b5abef08b9e155d2f5a538678169cfafbe1ed017c0d58625f3f3a282f0fa1  10 GuardedModuloCompilerFamily.lean
+d9a60394475e0957376d225793fa5bf49d980a30495bbff4e5a2f0c75162495a   3 GuardedModuloCompilerTheory.lean
+df8e8b877431c416c67ae23e18677d992041884ea3c7a4ab27bb57b9e5ddcd5d  30 GuardedNativeCodeOperations.lean
+cb73a12eeecd597fe00fdef5a224eace125ef20e68572b693d81619d4b9c2bc2   6 GuardedNativeFamily.lean
+11a67899a95d8cce0c9fae62d529308a9c0bcb937105d2cc02ddb6316c6d4613  11 GuardedNoncompactMeet.lean
+55328df5dff8cc185a1e16b606a55030a79b34f6fad6a12c20b2655d306f81af   3 GuardedNonfinite.lean
+08d82c7c733d01335d7697b050839777a9ec20ade7b9a5edf463c545205bbd93   4 GuardedNumericProofRows.lean
+810fee57a0ba8a4a72a43ae60ea83d17e10d01748b2d1e9af36265a37b5ff6a8   1 GuardedNumericProofRowsExact.lean
+22488f68b4f45d4d4ac13dc4400feff5abc1b838c964fd28c708b525f2384103  13 GuardedOrbitCover.lean
+5aa566b9e0d7c678bd86c457b821d0c95139c65e7cbc6018c09303c01bc7a764  13 GuardedOrdinaryRectCover.lean
+e71b216308746f21da71f71e2db39e7add72d16cee7b0c73fcce12abf9094407   2 GuardedOriginalUpperStrict.lean
+8f150d0e718b0eaa26038e2fdb040923e4e71913c0e738b598591b113d812628   3 GuardedPackedWitness.lean
+5c4516c0dbe165c49bb50befbd2c692a419343e829a56d55ffa9511ad36bcf70   7 GuardedParetoApproximation.lean
+a2550fc547b19cb33ae22aed1a399ed03c510b0fcdef343d50481428e9e8105c  15 GuardedParetoGrid.lean
+0180bb9d81436a67aeb29313d091412d6b8f2f0f554e67080cb6f33f3126669b   3 GuardedPortfolioLower.lean
+72847680d50ce5ff8a34a2b3229696c8f8ae734df2772014b151adf575e9ed87   2 GuardedPortfolioSeed.lean
+504f58e91d1403b06e2269214df1253e552f59878d71bf35d8c2d0997f3b01d9   7 GuardedPowerAxiomEnumeration.lean
+95a027937e1467ca2008bac201c11811dcc737ac55f1d4dbc75b085e08b8fb8d   7 GuardedPrefixSmallGate.lean
+f721f2309fc83472fae1da3f92b9f6ebd7939fced846073e19c649f540fc40a0  15 GuardedPrefixTruthTable.lean
+f2bbfc0e75de3bedd18d388f1231d8007eb0d745a35facdd7c79a261784fd7cf   9 GuardedPrimeOnlyPresentation.lean
+30587fe16f8bda142b412d71e7e0552cbba158c4259df1be6f5d8939229f70d5   4 GuardedProgramFamilies.lean
+7b7a7aa86772030b1b6a45c047931bf72db78601e5bb91691f5b7639764f64dd   1 GuardedProofEnumerationBridge.lean
+f74b40fe83a5c3985fb3167411dd897f8d42545f0e8349d37793c9f0c211c105   8 GuardedProofRowCode.lean
+4bb54eb7f14e9f6cb1d429792e2db36180f5330f10ac7c194bf272534f0d3de9   6 GuardedProofRows.lean
+0b132ddb0961edc6e9cd19f2d7cbfdbd8b16c10cc9fae3948bfec68794e28938   7 GuardedProofSearch.lean
+fec224f472565bf9689407eddcacf6c573bfff4a8e99b0a1cadf2708ac740d69   4 GuardedPropositionalPatterns.lean
+a88ec93a930b81d4fe3aa02ff2659ec6bea3fd9e0aefe754c6383020db0817e6   4 GuardedPureChain.lean
+b2fcc052f33d65940315fc20ec37f17495c725919533a0e0f4283cc02aecaec5   2 GuardedPureEndpoint.lean
+d7ea8ae6e86ee4b8f7d6c4a4214102f5a3fca8c2dd099a4d9eab5209f139a0af   5 GuardedPureGuard.lean
+257b91f324de57953f2906dba5c028fdd95a9871dbe0040c8fc1848f404174f6   2 GuardedPureModModel.lean
+eb9796f6b5d3a5844cdfc225d259eec91ff14a2826b144b0f732f87f5924f926   9 GuardedPureModProgram.lean
+bd0a618b5487db35f0ae5c595feba8cd4d808e2600d11bc2131cab9865f1af4b   3 GuardedPurePrograms.lean
+8af36f986613e3b6f87a1a4fd4eb10fba5e634f586f0fe2b2fdc27bb2748ff82  13 GuardedRankCodeEnumeration.lean
+32406c9592aedd10e05e0bd8d51a3b65681674057260d9a2f724c4dd55e44a58   5 GuardedRationalScales.lean
+df4d8d278ab797e13b58c191716fe3571b46945383219d4dde75ba6d4ae21c48   2 GuardedRationalSeed.lean
+476cb11cfcec62b25be90aeb312b65e1a3c9b911b5ebfe461d27007f0ac4a41e   5 GuardedRealAntichain.lean
+439da04abf46dedc343b2f445617cce9b9551ecf65dd2ac8483af2622207cb11  11 GuardedRealCuts.lean
+61689e8c0509210bc9c4c0b7baedb46529682c4687364b60118b323f73dd809e   3 GuardedResourcePrograms.lean
+1d9df8732f3e02f0e1d572c44c23398aae7faff530aa9c958f11761a5e4b4dbd   7 GuardedSemanticCompactFamilies.lean
+dcf9e36f501961543a16901380dbe96e109f50b7031adf502156bc56c2cb1d46   4 GuardedSemanticEffectiveCuts.lean
+d02f11d0e9aad8ce8d5fd1891d38d9c377a23d9097b5ffd9dff5c2019ed3fbc5   4 GuardedShiftMenu.lean
+a552cd86876022ab4bc2d54f679384ebf95eb44f867ff5c63f766226e3da1506   8 GuardedShiftSubstitution.lean
+f62df7730b301e2ff430e31450725d8905f16832c270a413883028ef13899d3e   3 GuardedSourceSlack.lean
+77ee53d8c57ed7e7ecd91e13705d525f271225d7b6fb9f7917d6cb4271abdc40   9 GuardedSquareSeed.lean
+3b22fc916603bc4c5037c60bb52dfec2e8b6a8b4552a5e465e1e8cfa2a34c1bd   4 GuardedSquareTerminal.lean
+c4a59cde12f9db1011d64e84ce68824778183891cf97ff6421fab883eade06ef  12 GuardedSubpowerDiagonal.lean
+0b7329050e2a1575ac6f15abece907481c5b1c45d15eaaa23e7a515c70bf59ce   5 GuardedSubpowerRational.lean
+2571546d03b5ff80f49605e21ff2f0f84faa34cf2c8f67981866ee3ccab2e8f6   2 GuardedSubpowerSampling.lean
+d7eaf038a28d95c47223f85efb7980d67a845d4a9c97fc0b35ef0129dd873398   7 GuardedSubpowerScope.lean
+99e3930566f786f155ff4888ed90a4a36990619ff358433accd22d4b089bf4c1   2 GuardedSubpowerTerminal.lean
+1bd04301eb01ca392d6b2ae36538336139cd47d2696d94ef974b5e0c3afaca75   8 GuardedSubpowerWholeTheory.lean
+1716cf86aeb2993987c480f5259da3d3a977d5700888619829de84650891ac78  15 GuardedSubstitutionEnvironment.lean
+12de558dae8a3966b307a487362361dff1ee4fcc445498bb5fc5a158c9a1008c   3 GuardedTargetProgram.lean
+4e202a568c90945d1c30df913c6e1b0ae281bce3b4af4e10e5b4a894c8a87291  10 GuardedTermEnumeration.lean
+a23fee91d5868135be26a0bb6cdc4a59f390f50e80a6fa9422ae718a9e8873ab   6 GuardedTwoCoordinate.lean
+a985bfb4c02106ef86eeb9b746b4218ffa6abda61a457f6a8506386ff263eccf   7 GuardedTwoPrimeCuts.lean
+b8a4d2e62148406751336f7bfb7c0abcded09478e4855f52d38a39052c705517   6 GuardedTwoPrimePowerSpectra.lean
+df5e7cb8f0579c8a03b14bb7d5059856543ff43842a15c298867032bd5e9a92d   1 GuardedUpperChain.lean
+142cf02dcbc4a404021b69302951d95c617f9532c6bc8ef110524173657fda57   5 GuardedUpperSource.lean
+c435810bae07d6075da2fd2929b5cad22399f73e7a8ffb8366e906817a0c7f41   3 GuardedUpperStrict.lean
+ed2c1dcde1a047147724e4375e5ec947c9715e17792cac34137518b7edc973d3   8 GuardedVariableModulusCode.lean
+d54583fbfc6553800c2d0cddfb317094465333c0b3ef55dbeed2b20025fa70bf  10 GuardedVariableProbeCode.lean
+8e731770df65da44c0ce2adc1b67eaeddbb0d24a16c680ff44ec572ee5da3bc8   8 GuardedVerifiedErasure.lean
+9ebea0c93d2207756e9c58ed0acb5b5c6dcd6c06318f1baa3fca3e259797a541   2 LiteralFOLCompactness.lean
+2f82cd898189cb506a99f848aed76a379d81f463076cdd2c12f1cf4bd637058e   3 LiteralFOLEntailment.lean
+9394e158680a52618d8dc4c3dd0f6982fe4db10ce27ccfa8663844c2e5cffac1   3 LiteralFOLFormulaRealize.lean
+a99baf150010f44d7dd7ddd058552f05f181df815435f726661d479bc708fc9d   1 LiteralFOLSortedModels.lean
+73e071b84f91f0fdfea682a29d082b58ef38aca3e0aaca5b9ae42fe2b2d00d75  11 LiteralFOLTagAxioms.lean
+02f1404c95d52f7f4a16a28e018b17df0ddedc6dcb7c2057e34675eb5a525219  11 LiteralFOLTermRealize.lean
+dd14dbd90ef14344feceacf942435fd30e46974c0d82dc95079aa04be08008d2   0 LiteralFOLTranslate.lean
+05a00d25a4468b7c2dab8475bd4a79a846d7066a173e71f7f1e4e64d8a17bc04   2 MathlibModelTheorySmoke.lean
+cc910ff4f8ff7d69a165eec321ae6b0c101cb964361ef803c9b2a1d83a33e261   4 MixedFormulaFamilies.lean
+075fff9d31f1a172785a5ebace80076c7ce6047cc79ff3b97104d9a523e4c63c   9 MixedGateCompiler.lean
+34617544aae424f637f28090a304da6065535fce56e563c25fd2349f61f8f3f8   0 MixedGateFamilies.lean
+49c099ecfc04c1f938de38ba6f74cbea00fa3e1c5380e80202803fc6a3481634   3 MixedGateModLower.lean
+371471969b8fb3e30ef034221c43f452f9f621f7b661d0d093bb0842989be20f   7 MixedGateNetwork.lean
+f6b206328d18c593d13810a29be03e7fb6d2289e099fa06101d782e2cd9eec7a   9 MixedPortfolioLower.lean
+fc07469c97d475508ebfd7682567675f295de6d156783cf7900b140c0dbdb310   4 MixedProgramCompiler.lean
+865db667902db2e224cc37e4ff830c13ecd289575992e18699962330fadcdc37  13 MonotoneTV0.lean
+72d73c277b40db141bf73597d5765a3d3eeafe9a2407ef10afd6801837b20f7f   7 NamedHullAbsoluteness.lean
+026a4eb4c332e6f576307be0c1da160bb621abf057143fb644f9a294f2e8bf84  18 NonstandardArithmetic.lean
+cb7a27146413e627593e0108ed025a03af207bb33997c456aaf29530f6673dbc  21 NonstandardStrings.lean
+90fa73bacfa2c1b407181082afd1df36a542373ce4b0ddc0f55f7a7f03c9e132   2 OppositeModAsymptotic.lean
+574c786f54e052ed86d42dc040fda5014cf3f0fa9a22e2200ba64a90724e8a75   7 OppositeModNetwork.lean
+dfee3981b703981f7b74d7ccd23a119ab66e36dff630273e7eb3b5044833eb55 153 PaperI.lean
+b66e772fbbb889ced83d490f48653fd676f1832703e40ac305908af1ead8a615  21 PaperIActualDecisionSyntax.lean
+dec82b4a961bb6a308ebae66987f2508e09d08c5d26014a469838a29605c5e81   8 PaperIAdviceGrant.lean
+1b92bbea412932ff1a823651f0125bddadcb07cbd2f63aea2c6c73485502883d   3 PaperIAdviceSquareGrowth.lean
+cabf996c997729d5cf91fdf15cdadccc18f48a83eaa1f54f87ab3f0910f0f7ff   8 PaperIAdviceTheory.lean
+2bd8ad977e7a5f4001b2d0123e5b1da1b4c46dc153f924b94eeebe71005a409a   7 PaperIAppointmentFair.lean
+97c1f1919566bfb01b4871943a27d2eee00bac2b7ff5a9067aebe258f481b688   3 PaperIAppointmentSeed.lean
+8f0dac6f09d0524492c2821e10b69ca842eaaa0c63d7d6dd44bb7d6026c8c21a   5 PaperIClockedTerminal.lean
+f28a2236dfc2680ce1ab7186d695520c960875b77a0420648bad5b1e8e2cba8f  38 PaperIDynamicProof.lean
+5dd594a0f54a43776701726edb9f6967ac2f30e9bff4ceac12e7177e696d455d   2 PaperIHardFailure.lean
+db1ad8b0be5b576e26f02d6c6a36b91c73b346b2f1e3b0114ed0bc84337a272f  15 PaperIHardNativeBehavior.lean
+fc0990abc1bada20101cc017f896e9e5a8ea72aeeaa956c3941a4a3c9db6d3f0   5 PaperIHardNativeExtraction.lean
+18a71f574ca21e68a4e2ad3e74c890ba84a73e9f412a894e8534afe9fc0b4074  16 PaperIHardNativeMachine.lean
+44cac09efd5b9ee66102c16b17db9503f220737e943668ba32d6d3cfd4abbbb5   5 PaperIHardNativeScale.lean
+6c8e421900ba74f8265e85213bc0f994e47e0b33e81e6bd74629029f7f65af65  15 PaperIHardNativeShort.lean
+83a3d37d917192d431aca274fb16fc438c11869b40c1e3fd4feb8289f637ab0e  11 PaperIHardPathCNF.lean
+2a91a500dfc7115d630aab6cc4b366c15b68ecceb59c12a331a8544ce8b06f1e   2 PaperIHardPathComprehension.lean
+b54d9a9ad7d0bbd5912f42a18e6198e073a833bae765afa7dc5525e7f0d882df   6 PaperIHardPathUnique.lean
+cca35a2d77ab3f408facd6e9a85e4cabe1ed7df42986246c00ad67a7b2354826 113 PaperII.lean
+6d4af463c299ac421e580955e7cf8657025f6eed929f5f12da0e7a60bbdcd16a  13 PaperIIActualTotalModel.lean
+9d25a9126cd28230b25fef00f9efddebe75b55e6ea6eae523e337a1973bb21dd   5 PaperIIActualTotalSentence.lean
+7a4af40b51d428ecb8b8c02bf63f20409b123524bbc769f56e698e286538086e   6 PaperIIBoundedSearchTransfer.lean
+2300e91bc3760743253d4256700cb08797ffaf22657a29dab0d58725a21124b1   6 PaperIICanonicalBounded.lean
+459e825ff652bc7568e499bb736a0df611304ee668fd8c98ceb961de675701b5   6 PaperIICanonicalRecords.lean
+612848e8dd306eec13d80937b6a04c46b45420b52f9365a2f685cd91139ca406  56 PaperIIComparator.lean
+a4cc2da7b35c65a720934403896ba5d5650fa4ebd889534ee7aad1916bd913f7   5 PaperIIConeNative.lean
+b3602c611468a80bc4e7f12e73a73237fbb88efb666387e7f152f88349af2bad  11 PaperIIConePack.lean
+dbac23c8ab05ea27bcd898db5ec5dd57244cea10cff4df10d12b302a66c43664  15 PaperIIConePackedFilter.lean
+2e9aa24b20d0d75032c57098676570858b7cd43323de7efdba76ef7972dd20e8   4 PaperIIConeSize.lean
+21bce9db68390614f0fcca3325fb4ece16202ccc7d692a0a5bdee189159c27f3   4 PaperIIDynamicAmortized.lean
+0e53ab8dcd17ccba8b498b1740ec4c3184ba997daf797fa852e817e3838c8db5   3 PaperIIDynamicClock.lean
+a1f9309e25f6fce10b0574bb6e0c7b41b9258e7a2b9ab2299d5b6d354da84358  12 PaperIIDynamicLCC.lean
+a548dcf3469eb5f68c6304483212bc031d9f3c65375d6933aaf9fce2873af431  11 PaperIIDynamicPositive.lean
+a5ce90982a9c8439999dc02c807e9c563ac005ac7e899cac2b086ad2fdede7cd  42 PaperIIDynamicStages.lean
+72ed2397815918f95a7133b64eade00d30f17b3bbbe2a8e115ba10dc317b6840  50 PaperIIDynamicVerifier.lean
+7b1ee92fffa90fe13a476f9887a3af274851c8b9436d1aee64f29ab9db3cfe12  13 PaperIIExtension.lean
+7366731ac30c0f51ce4980283656ea5e0cef84a83a69e0ff39bc8e29eb2236b5  38 PaperIIFairProducer.lean
+dd54f555dd4d79c17ecb5217e91d76a496b9e28b37c124d1ea298bc87c429277  11 PaperIIFiniteFairIndices.lean
+1b018ddeb61fa7ee4d8870c85e1acc1ac6e73f561c4919137755cee62d726691  39 PaperIIFiniteList.lean
+c9c03a7141118f584d938ba5db1b8ac8d97a7f44b6f43f33c1d7c81e1aa65c91  10 PaperIIFirstOrderHull.lean
+9e38990f86cdeb436182db14e15ea57221706fcf2faf29f9a16bfafa602b64a4  28 PaperIIFixedInput.lean
+a3d74252c5c45794380a397bbdbdda9267742f93e4169ee4457af93039aa63e9   9 PaperIIFormedTerminalNames.lean
+6e1e0d2e9e6e9aebbc31085821d4df75e1e7bf7c5312fc2b972b9de034f051f9   9 PaperIIFormedValidName.lean
+73dfc699c4fe394facbfa6a848f3c2451b64877b73858ac8d92755b17f2e6c35   5 PaperIIFormedVerifierComplete.lean
+08425e59c63805cc8f0d20e953f538ea2d381451f1a6e7b487c6eee65240204f   4 PaperIIFormedVerifierName.lean
+ecc17d4d4426c4a2ae8d1aad7373ac2b2e79eb3975ab6a8304c1a0986b43396f   6 PaperIIFormedVerifierRecursion.lean
+e18895e968de93685c089c78cadf6c47caa6768edf2c8d0458fd486ef4fc6a9c   2 PaperIIFormedVerifierStep.lean
+dd30504752878c16d37d443df28a3cb3391fca7b0026fdc795eaf92e81113850   7 PaperIIFormedVerifierTransition.lean
+5c62d62a68d6609146f860a6fe0bc2bf2d7d7f6b80982a0b9088527bb7271123  15 PaperIIGeneratedList.lean
+415ef1ba951175a32dc79bea33fb5555e1483dc0f589a080ee9720cfa431d508  57 PaperIII.lean
+7dc2ed6dda869791f19cb367bd233c3212222e16c0cc83427cb37e80f43fba35   9 PaperIIIActualIntervalCount.lean
+9ff7cb166f6fe7af2b669f0d028bc67d46b6d1b4c85de0ff8a00121249831f38  13 PaperIIIBitGuard.lean
+615cfeeae13ea7f33f2cbd9f9e6493120170cf87bff89b34735273dcd522681b  22 PaperIIIBitGuardModel.lean
+0dcadcbd0bcf6619cbaf7abff737f2783fbc0b43ad054e62c6c774c1769ac3a7  12 PaperIIICNBare.lean
+ba66e3631b44c44ec40ce9e1d843111a1d1fa20b77ec3ed6aecdae7b3b0fa35a  10 PaperIIICNBareAppend.lean
+f7468835d8a36243d9ef45b3fc263554e3dea5c9005fc66ab09a80f3da9e5725   6 PaperIIICNBareInverse.lean
+f25c62262709a0fd7861744a5d59ef84fbe9d74ace806bc4805f9666610aa586  11 PaperIIICNBareLaws.lean
+3c17e053a2e083871f05ada1277d58edebbd9836a83261aa930475514a87cd30  28 PaperIIICNBareMask.lean
+b8d3c2ca94c69842de8f54c1b301bd00e332cc9bdaf6fcf5c2c9969271bb5224   4 PaperIIICNBareNative.lean
+d653a0185ee6538693e42a1560d17130335aa75d6d19180817421ac99a9b6b06   8 PaperIIICNBarePPow.lean
+d220485f2505d4bd6b372f3eee03d9838593331bedbad628cf4d36581e5c6ab5  14 PaperIIICNBarePadding.lean
+72ff5db12b3bb78d19d3a8f341b1588baa7f2516a8c8ecd5531293700dbeaedc  29 PaperIIICNBarePow.lean
+f27fc8921393b3642832292fecb40a7c99e7e554a38eeef8aee65a1e05fda4aa  14 PaperIIICNBareRecords.lean
+e8259a061625409e3a2875de77dcf963b9525f2b2f2618f6b495ac02cd671424   5 PaperIIICNBareTotal.lean
+69edf08ad0d91f111c00c0743b0c6c479f336f157d67a092b7694444bed5fc34  12 PaperIIICNClosedGuard.lean
+e8d9712b9169452bd3a94affb71d6219e2a8f01ef091d096557acd80ef52b2df   2 PaperIIICNExponent.lean
+cd3db10aeb3ad73f641347e4c372b6aa0bbdd86e63d61052b85c10cf53ec68e8  39 PaperIIICNExponentStd.lean
+cabedec0ffc1785438f6565f363b511f3e193bb5d5030a94b053ea26b7f7b273   2 PaperIIICRT.lean
+e1e8750958a052c548ae69efcc1a7a5d8a28756f7afff5f3e0d97c030dab5d7d  21 PaperIIICatalan.lean
+3ee67b76d228be11979965df9c665125de3ebc2cc38d73433e47a3e187d3e85a   8 PaperIIIDeductiveLattice.lean
+48ca10b58145e4dab473d65fb888ee13831323bceb1034504fa1e362317eb990  16 PaperIIIEndpointAntichain.lean
+7790304b19ba113b3d107e98c464cf3c4443a34a2edf93a18b16ce9c93516044  15 PaperIIIFiniteLatticeCard.lean
+a78da24e9e853bafd2775e4627ba4fa10c35b3a222b0ce40fc988dde04650ffa  10 PaperIIIGenericScanBlock.lean
+b07ebda42ef42116fac2b42e70a76b1395da35de3007b7b1cc0e493eaf0df378   3 PaperIIIGenericScanGlobal.lean
+19b0b1ab807eff18e0a96d0b5d43eafebbd4b491d560a0e9b8239ca5a18cd3eb   7 PaperIIIGenericScanGrant.lean
+5fdf0315ed8f12052207a7cb1789022f324b44475c6fb7ca7462dfd6cb24543d   5 PaperIIIGenericScanHost.lean
+491c012b2336a884c5de1e81321cb907ed5f361d79b13cb463705d3b359887aa   4 PaperIIIGenericScanRank.lean
+15707f775fcb9d17008a1dabf15ff80a76c6a19605416dd291c0f6e242e34441   3 PaperIIIGenericScanResidue.lean
+0163ea764d7712a360b47995185e267e57aa0e9f7c53bec1de8dea6251f04048   1 PaperIIIGenericScanRows.lean
+a4433c7524931cb48520960485d055143eb1517432cbf8eb918d9ed1ffddf341   3 PaperIIIGenericScanSource.lean
+33dd66f9c88dfb7afb865b96d1a2010b3ef8bc5c0a51516655760fd9e884399f  10 PaperIIIGenericScanStep.lean
+8d12362136017325f5d2895c410b992fd26ffaeea1cab255f89555a7924927f7  10 PaperIIIInterpreterActualSlot.lean
+28e6990e24ffc71f743467f7c0f21bea0414073713fc99028eda17dba5513e62   3 PaperIIIInterpreterActualSource.lean
+ba4b8355d37f09d17139e71e4a6eb49a246166b4c4be0d322b8788826760cb60   4 PaperIIIInterpreterAllCommands.lean
+12a604c33adc75612bd1b1e49d3b6f5769122fdfc76a12e4b43864aff5188db5   7 PaperIIIInterpreterCheckpoint.lean
+67dd2fba876f18b4e199798f7575fdf48a981c3e83ca3f31e9d0e14b9095e8da   7 PaperIIIInterpreterChronology.lean
+05d2a2a219dcab8593da6855f125ba6387ad4cf9ecd9718a6c8cf6dfd3807e47  10 PaperIIIInterpreterCode.lean
+78949ed2a05e4da5f432bdf8ee4da6b7707ebb7a6311c9f1253c85e355dd79ff   5 PaperIIIInterpreterCommandCheckpoint.lean
+2143ed34f494fc95efe3fe7333c0decbb971979e720de75d447790a5d790614c   7 PaperIIIInterpreterCommandView.lean
+eb4be99e0dc914478318f97a486a9683d70d971980224d0901b46d9d634ad424   4 PaperIIIInterpreterCover.lean
+8543555c3e5b44546bc1d77713a3e623585becce2e20b5c9f6637b58e3ea19fb  10 PaperIIIInterpreterFlags.lean
+de23d603c385998b4af1fbf3bc2bcbc908c0ec0ee79f83d46272b88e7351e068   8 PaperIIIInterpreterFold.lean
+c60bbbd9e38925b5aa6bf8c1ca03372430c3fa8b5fb63b0ef827166fbaf89a17   9 PaperIIIInterpreterGateAssembly.lean
+5ada56cef59d56fce6bdea4c212f2c8de2e864a007e1e22638435d976c1c2d9f   6 PaperIIIInterpreterGrant.lean
+fa2f08f63754c71aeae538373ae9ced8b577d3074cb4ac738cad77167997760b   2 PaperIIIInterpreterHost.lean
+ff25ff6bcf3130c5c53678b6559682e8ef04bd5a50910339165d136dbcc26c87   2 PaperIIIInterpreterInitMemory.lean
+757622360fcafa45bef78bd3462256eee3e81716a6820672c2678f8d34bb44e8   6 PaperIIIInterpreterInput.lean
+c0568a554247996300b53854e59b1a119a57a833acde68823c32cdc6c64b356d   9 PaperIIIInterpreterInstruction.lean
+d648afc193f910eafc27d6b88644bca6717c4bba827092aab280db2f87e9b759   2 PaperIIIInterpreterLive.lean
+69d94aacf6049d6d6220f73f929dc77b73002d5a16478ba2ff240e4962d8bd02  10 PaperIIIInterpreterLogical.lean
+22540723b1b181f284d1d24f5ee592e20e770f215d247d470702e8caa13b970b   7 PaperIIIInterpreterMemory.lean
+d8ddd75ee89b4ffc78a0b5a932a526c5a3ecefedc46870c00799dce728dac160   4 PaperIIIInterpreterOpcodeCheck.lean
+6162f7122aec86f79c47f1fdb3521db344257d1076105cd13faaf03638eeeec2   6 PaperIIIInterpreterOpcodes.lean
+4d8d369bf2125c7dc06320e49bdd1b9a99e1dcf142940776477bffe54b319404   7 PaperIIIInterpreterPartition.lean
+a2e6ca5ceb5bdb5dadcf4da9f8562705c754a7c2d2b47667df48cae9f750f17d   8 PaperIIIInterpreterResource.lean
+6d49f0defd9f9209e6d3103f4bd0fa86348cf89594daa22705c1b09be5b15c98   2 PaperIIIInterpreterRuleStep.lean
+391e9d523d0b97a9ec503a6a29471f68e041900399d83425c8c6b65c4be114c9  13 PaperIIIInterpreterSchedule.lean
+c8498c8ad95fa4a31dcde428f58be2309d942ad2329d725aafa17ab1604d3815  10 PaperIIIInterpreterSlotArithmetic.lean
+14cbc72e4abf731aeea98f1574c021be5ca15eb2008f8a9778b07b9308529165   2 PaperIIIInterpreterSlotExecution.lean
+4847975a02dd369065bd7c5db4d592f0f9d46cadfea37ec2a9bba57994cbdf41   3 PaperIIIInterpreterStream.lean
+79cd22bad3f8669de785c093debcde5ef6d618fb98125d5cbee59e11a35839db   3 PaperIIIInterpreterStreamTrace.lean
+b32a9c30de5572be60548e0c792627103c3b45a42ede9db927cfffd6e7e376f2  10 PaperIIIInterpreterWorkEffects.lean
+69f7a721f0a766c5315f862cd855d6881ca182580c42942ac545eb576eecacc6  12 PaperIIILiteralLatticeCard.lean
+ab038b0b81346fe5efafcbd39d473624b1fffb9d02dbd59c78362cbca27945ce   8 PaperIIILiteralPointTheory.lean
+7093827bf28c0a5a021cc60d0e1af73c99a8bac76c90804d0a5f8f8b8db6196d   3 PaperIIIMCVPDNF.lean
+eb6e40d9f4423272416baf9fb4129d091b3a3540aaf5ea662ce75d51c05ce10c   1 PaperIIIMCVPDNFIteration.lean
+169766e55ace6ad4c246e1644bd355b5b9a73e958c1239a54951f3c184b76fd6   9 PaperIIIMCVPDNFWires.lean
+2ea8dcfc29dd8f42741d493a2b8afa20b6d99454cc330be006ddf1b30a588f56  10 PaperIIIMCVPNand.lean
+a47117e6afb1bdfff941215e1a3d299f18127850ea629c849c9722456e92126a   3 PaperIIIMCVPNandLiteral.lean
+a220361ca4865868ad77b960eea8d162840871b399d58933a5a0a05bb7735d2a   3 PaperIIIMCVPNandRows.lean
+3d6b8a60024e0bda471a30e86831d3010a4202f2365593e92316ec6693e32f70  48 PaperIIIMarked.lean
+f7bf6ef21e8c60d9982136954282e667c301e152b153c72411d725a748d3ab6b  29 PaperIIIModEntail.lean
+a7ddcf2a9b746c93a2cd0a2a524211d3efab4b8a4a7a34d06f26313000cacab4  30 PaperIIIModNative.lean
+12a6ad83a431a1bf4079a83570857c45f87251dc40c61d75c5f7db8b4554e9cf  13 PaperIIIModSyntax.lean
+ab0bea154ca52dd6f6fb36cd40c4ea31880a881c3fb3b37fdb1bbdadbdf14cb4  15 PaperIIIModTheory.lean
+940f9d81e0ec8f56d2ad4b5b4ae899afb5661bfde9a080e1c0afbe6f709e86ce  58 PaperIIINative.lean
+5c1bf9cd597c20f5d7c1a06cd505bf740957d7e5579da7cbaa3cc7c4a68dd4cc   2 PaperIIINativeAllDNF.lean
+b40ee08b33ae11fd7ef0ffc97562d13e59767263047024d38daf1d9df08ef175   3 PaperIIINativeAllEdge.lean
+97788dd467f5f2ba911440659cc06e63ed6a53bb687bf1ff6ee95b759a773e0a   3 PaperIIINativeCeiling.lean
+d65745720f58e59c1ce4a42c019ad480a5332211bdaca17733030b3ad8eaae19   3 PaperIIINativeCeilingCuts.lean
+3d37610958293fadf68c916782b67abb37eba880944dd17b7801967f715cd59d   1 PaperIIINativeCeilingInterval.lean
+6381f9435cfb8476baabe4a26de588b6bf57aa46edaa43c26e46b65120d495a7   2 PaperIIINativeCheckerAccept.lean
+cceb2653692e1d6bd1fceb8168b7d90e44abd84744a5ff9389e22908bc2f4c25   2 PaperIIINativeCheckerLive.lean
+b7380030bcfa8e80bb05c0dd00fc87068c621bb721209e3dc58b44db8d15d4ba   1 PaperIIINativeCheckerRule.lean
+b4d964ed8d8698c184c7cd96e210a014ad91bc13d058a6c30702bacb9c845db8   8 PaperIIINativeDynamicChecker.lean
+2f1755d91dee95033319f7e58b805ffa3fcb750cd3120faf3234931b7f6dd4a4   1 PaperIIINativeFieldExact.lean
+681ee8a8130a63027f6c590f0fd442c498f4ddaebb2cabfc12781bcc7a9abacd   1 PaperIIINativeFieldFormula.lean
+fce423e5381ab03a4ff434392d3d2dad36c27ade9bf2be9446004218f0b9e82c   4 PaperIIINativeFieldTruth.lean
+5498f1f8a187f4642dc9898780c29918ea06c81d3141239d4fb6670b00a7cf78   4 PaperIIINativeInvariant.lean
+b733df85d766eb8d661169ef3c6727af59205c30cb1d4f4cbf0e79c6bd619af6   2 PaperIIINativeIteration.lean
+34ec60eaed29488059ebf662bac285491efb4a1b48551ca11a30b32218368bd8  19 PaperIIINativeOnly.lean
+71047e18fb4809db0345dd209bffa47942549f47c2d26b35861311b79226a17c   1 PaperIIINativeOnlyStandard.lean
+9ca4b4bda557d084531a8ac483cc1255c16de6728c7df7e1b32a03157546d8c2   4 PaperIIINativePackedLocal.lean
+1899d6756153853ce221beeb6caa9190f2baf6b0cb1e6c051e38d9b72502d3d9   4 PaperIIINativePackedProject.lean
+00a024e42b2fa04e654704dc41e10d902e51d845577156c114c508a9f0699ccc   5 PaperIIINativePhysicalCover.lean
+3ddaa907b8bfb85b8ed3de12020fba62b92a040b84d3aeb4652874077409b2f3  10 PaperIIINativePhysicalLayout.lean
+7e7ebf9d6f4a28b178eda263f8a97c0deb4bcf39db43587bb8509a5d25e25ab4   9 PaperIIINativePlan.lean
+ed12e7984895cb92fd316c521373ac8cf898ebd01fa78b91e7aa9bbd9c4c9891   4 PaperIIINativePlanFormula.lean
+a6c0234cd1614304fdf4a0d89ab008ea7a55c687a26d673db0fb2f1c2e5b521d   5 PaperIIINativeRailBound.lean
+3961038f7acc685fdecdb1590343423d7c2e94de7265e1cb515ae43c22773b95   6 PaperIIINativeRawWidth.lean
+a84ef46c91dbca162194391c08053214b12d6129223b806e35dea3b8b6ac1b1c   5 PaperIIINativeRuleLookup.lean
+2624b362e0e0730dcee2a23d71aaf3bb90865c83493650e9cd6f367d62825b3c  23 PaperIIINativeScanFormula.lean
+12c9a2125bb09d8317459baf5a440c0a3b2bed84aec3525a5c3ce7a372089fe2   7 PaperIIINativeSelector.lean
+461c962a0f954bc4c8c124c7585d41cb93e970b58929ece9e652879df9c52707   3 PaperIIINativeSelectorDNF.lean
+7dcccef312f6c724b5c6d477b8ee196f489d9522cde15c9ed202ba8f096f58bf   3 PaperIIINativeSelectorEdge.lean
+9a7e819db1affe02f6cf4c1fac43b1d042148aa9fc4a2ebe1c00daaa5236caea   3 PaperIIINativeSelectorEdgeSound.lean
+cefec8e63343ed00700dc330d82002c55caf191e282d9743edf6248932f6a66f   1 PaperIIINativeShape.lean
+e7643e4ec0e17bf2fe3368c342f16c6b10a7f927b0d92bb048f84f4014d69902   3 PaperIIINativeShapePreserve.lean
+911d67be117071cb27604e3b8d37183f30609c652b344f0d9f365640cebf24f2   1 PaperIIINativeStateDNF.lean
+797e8c676a7f5146b9abe5b5ed0c08bc7b66e907238363054ceaf763aa147041   1 PaperIIINativeStateEdge.lean
+f08c31decacc91eb6f215cc50ca8c3c87b261f96c310d2b434992d86ed58871e   4 PaperIIINativeStateOr.lean
+18602cd58db0a898c6c780bdf6f4423fd62887fbef7390fe6e536224142a055c   5 PaperIIINativeStaticChecker.lean
+94b0c27fb76fee849e07637dce380a1719fd543b7c23d467090254b2f25ac9ac  10 PaperIIINativeWidth.lean
+b7f81e22ff06cb9bbc143a10d8f1af054aa2a77df5aff9b8ff9cd1779ae76212  13 PaperIIIPureBitLength.lean
+d89ee36e4cd602d007bc2d43c331ac77dc6b445cff8de6f0456f138161ae5496  48 PaperIIITrace.lean
+bbb5929d74c39468a3f3b70d398b927fb49c56566ca69b9d5bb6150a7823a6aa  38 PaperIIIV0Arith.lean
+216cd2f4dd553cae5abda88a9467b945138d46e76825931233d1e05d2c299e63  21 PaperIIIV0Mod.lean
+f068d4d01dec79c8b442a3b6a8da06836c723126afa3965b08ec9208858ca14c  13 PaperIIIV0MoreArith.lean
+d7c75c03f1e2adc7256a3dd7e475a5d7b9d855f41f67f897f64996a0482866ee  64 PaperIIKeyMove.lean
+fa37cc72dc9c02b37325e3a9eeb16fb5d976bbfc1795dcdc5937a609f3a714f4  11 PaperIILiteralCandidate.lean
+37ae27c1290921219c90b037b7b31ca0d87c5139c5c7239a285d832e013f0aa9   1 PaperIILiteralCoordNonproof.lean
+f7820979950068af390a90edd0a7c76d7d4da53e280b48f6c6089d5782c0ee0b   3 PaperIILiteralFormulaCoord.lean
+a1d5a7abc0b786e0b1cd5af16c3beb2552abc262e56c263ffe7aa36f3f37dbd8  17 PaperIILiteralGenerator.lean
+1b6a70dd7cbce42fe0d6bad61a7421a03682a932e56947610889d06455c8f0c6   8 PaperIILiteralNativeSentence.lean
+a026ad48a245469b4118946a6e8208541b70d018e9c904043e916e48f28258a4  10 PaperIILiteralStandardSeparation.lean
+7be0bd6d99e2eada3eb50fab118800855d28519e50a30b30d83858d44f6c731b  13 PaperIILiteralVPVSourceHull.lean
+c781e2ad8423f59697c9e248bbb8f7118195fae3e64314559aa49a2b81568803  61 PaperIILiteralVerifier.lean
+be4587365ffcaf188a0ee945ef602864888ec43752f5d63620e2c4fe37aa1cb6  37 PaperIILoader.lean
+53893b4d5965d854d654fd52481068cc0b91934e4d1ba05c61a0a6d04af30ce6   7 PaperIIMarkedTypedBridge.lean
+f71f5377f3ab57e608ace44ab773ade21778b6b858b3c7d080538fb780be2350  26 PaperIINativeLCC.lean
+1deb0ae902d338121eddba1ae6502459117a6da6eedc4309969f3350d79e8225   3 PaperIINativeNamesAssembly.lean
+bdfa44f88853785821a1cf961b13cb7e0d5f407b705b1af675393fb3bb12cde2  31 PaperIINormalizedCleanup.lean
+c4ead82e2364cc5c23bb2672df4fcf6028b7fcdec8ed507bcf5d654e66444ed1   9 PaperIINormalizedFair.lean
+1cf1d0307c7666f882d0dde513e7eeccba0c0778351d9b2bff6511c59dec19de  27 PaperIINormalizedSearch.lean
+aaa01605fe1b14c1819918838b011cff67c47a48ef2782790e2937a5cdfd8b2d  10 PaperIIOldBoundedCompiler.lean
+f9899798214d1880a59e735abaae25c2e41a1a127f968b0d10283cc76a159886  35 PaperIIPCM.lean
+b132daca1988edc0c4650198bf63dd5dc715edccd271aefde017d72f845c6f6b   6 PaperIIPCMBackSector.lean
+99b6f7a522b5532c0a30f67ca4e9f2b88d51b03c11c230553987386080571c37   6 PaperIIPCMBatch.lean
+e7e3937d16917a4eff3f6e7d33fd2c0de0955e6f2e17e3e9d2eadb24ce282921  11 PaperIIPCMBoolWord.lean
+51e67b7e77e20d9eba94d9b35f3ded0d41cb77e11df67daed1a436cc21f94c25   8 PaperIIPCMBoolWordFull.lean
+214dbc143e390070bdcbe69132657a51736735abe76dfe4ac5d9136c1d9ac82d   1 PaperIIPCMBufferedWrapper.lean
+3a362db75713a41247bdb15070c04ba324f59bf1f486ff3780328e976d6606a5   2 PaperIIPCMChecker.lean
+6b0c374a4606c99cf53e287c211b4835a0c7f244f06638b8bcb52bb09726314f   6 PaperIIPCMCheckerWord.lean
+97e65b6e2d6c39400a2967d9744c2db4a4663af9dc9bc3885029a67b669db748   0 PaperIIPCMClockControls.lean
+99c7b8efb4e909ba911dbf70b29a8e0fd13036328cd4d0ee61199c3cb0835c27  19 PaperIIPCMClockSplice.lean
+2c04466465f61eb7821d4e4ef8cccf6d9d901b9db5c6cdf876e739d03afce1b8   8 PaperIIPCMClocked.lean
+7ffca16bdcf33496550b645ce0cdad5b4d1f433fa409ad4acdf49fc6e4453955  11 PaperIIPCMClockedChecker.lean
+63595b7577d531c5a747724cef83666e15a4f5bc918637083593846bd5e86ee9   2 PaperIIPCMClockedPackedOutput.lean
+c3f56ea722d0450ffdd8d9a0f764498463ec88b54ab81b40a90f8a75ed51521b   5 PaperIIPCMClosure.lean
+9c97200ca5c22f6f90d5ce4fc0a2001b121af5ab1ab6bf98c75373fab546b025   6 PaperIIPCMCompleteLog.lean
+aeb97d5b1c4a1b7388db6d5c1a42857d9444545cc1926003075ea72d7173fd28  11 PaperIIPCMConjunction.lean
+055f0ab4b0dd3fe4fdc250849dca80275f028b14acffc2f760da548460f06e9d   7 PaperIIPCMConjunctionFull.lean
+a584703e7d6d1f8d65052e0d9a8e57ea7b8b58b3e5db1eec8932792a3dde37a3   7 PaperIIPCMCounter.lean
+d038829c4d07a73fea7a9cd8fdc9a897c77fd14ddce73294fa2904a7663aa8b1  19 PaperIIPCMCutoff.lean
+ea01c65325a51c6d1afedd05febf98495932d0dfb8e2055a2d66882676aeb328   7 PaperIIPCMDecisionCounter.lean
+4dfd78f6f39eaed529f1c23a20135f452de27ad79bbd7eb50177de4dca66c642   5 PaperIIPCMDecisionFull.lean
+72d084ab6e510412daee25faad95be6a20fd3990e8f06da7c140311f7334cca7   7 PaperIIPCMDecisionTwin.lean
+bedd5eb79c4a046a1cbcf24a4ce78c7cdd3f57c1425acf365ff5dc69f8a164a8  11 PaperIIPCMDovetail.lean
+6f1b5b1adb39ab34f6f75a77d85a494bb0939c820469567728285f31768b878c  10 PaperIIPCMEnum.lean
+cf1fceeba51a6a50688f797b81c368d6258ed448099419f8f9452cac64b5532d  32 PaperIIPCMEquality.lean
+28041657f00bdd30d9ce0403b1335a91f378074039aa8f583a0b27207fc9b241   3 PaperIIPCMEqualityWord.lean
+32b2a71d990a926524e0bc677b93569d455a363705d15e8e2adc2314506bc467   3 PaperIIPCMEvents.lean
+07ad507c39cfdb94281d21b4844f5946f1f4b8c14317d2918cfba74c470233f7   6 PaperIIPCMExecutable.lean
+7954bf9b1c3d30a25341cd17aba06d5a03870e4349ab923c0dae8d34e1a5c0f4  17 PaperIIPCMFiniteClock.lean
+db4de25508cd7f1937a376665eae3f9ac5377050b385615b27a2cd6b44b46fe4   2 PaperIIPCMFiniteComposition.lean
+c5ee1c5a17c6647582ed26861e45b51d91feac7fb0d954cc306a177d66cf1c4a   9 PaperIIPCMFiveSector.lean
+0cbdaee9e8e444e4162a6f9b094cd1eb3d373941cd8a323272302f5168701c3f   7 PaperIIPCMFiveWrites.lean
+351c002cabb4600adb92f7d367de11cacb07693b0c6282ae334cbd0b479fd592  10 PaperIIPCMFullClockWrapper.lean
+61ae77e90db6062219b4e09518a56ddfa6892fcd8523268abb750ae3532805be   8 PaperIIPCMFullDecode.lean
+6af1fa4e485fc3a2a049fec37931c8c25a9a6b4db3dd447d34d9df2305bf1528  10 PaperIIPCMIdentity.lean
+6bd15011359579683d4273015168a98aa441cda81f977e240302f835ef038f95  17 PaperIIPCMInitPacked.lean
+0c614569bdfec71d3f5ac4b995fa748819e8570ec4294684afed5216c932dcef  12 PaperIIPCMKernelClosure.lean
+9dbb8f46e5d77531f5b3c20d6848a1fea0f2ba0bf8a58569e364cd59c1b35e86  23 PaperIIPCMLeft.lean
+27bbb62ffbd1687113b7e311d582bf82e58944eaf3784394207ee8332eb84a5b  10 PaperIIPCMLinkPasses.lean
+1f664f21d9f55b890d187d61d87d2a765b07be42d44033177ef40be89f648565   9 PaperIIPCMLiteralLearner.lean
+8e35e4714801f4e26e245592467d03d823051bc98c75303db8e127724b4dce25   7 PaperIIPCMMarker.lean
+5571b34912ad509b1a6437fd5013c4303cd107562cd880fcfcaf87156348a260   4 PaperIIPCMModel.lean
+02f4e5d9af42f83b641f7961d9682fa1fd65c2f1fe11cbdc5d1f0cf16d805635   5 PaperIIPCMNativeCert.lean
+ebbc7eb474bcfce1dabf85aafb96daaab015fc5d06dcac41c00bdcfff30eb317   8 PaperIIPCMNumericTrace.lean
+9b035dac1577f7a18910b741e85da6969962391cdcff04d58d22206aa543ec8a   5 PaperIIPCMOutputDrain.lean
+935697257392579e618f643e529a7702736f40ca3aa8987418ad331f2dbfd9dc   5 PaperIIPCMOutputSkip.lean
+ace0811fc9c0215a385242e41140ec0f5bd7e8418980af450384ed0378d9ced2   3 PaperIIPCMPCode.lean
+abee4e80b5a4ff18f8ee924477cd4dff5f654c2702a4b99d9f595a09adaf999b   7 PaperIIPCMPayload.lean
+bc6a04eaada728ce895d310e57cfa30d35ec2226c9c243612efcd87ffc472bfd  30 PaperIIPCMPolynomialClock.lean
+882eff082bd9868dc8aa639dd2243ae8e00ddc2527c547b60b9f7126ba770142  15 PaperIIPCMPreCommit.lean
+92fc8487fcb53df69ee85750b3f3fce5e978d875862a7d3eb73806f1e4f6548d  10 PaperIIPCMQuadConjunction.lean
+2caf84ab9c08ccf5b02085470597eb0c0fee60c18a1b8fe2c2faecb94c6c1cde   1 PaperIIPCMRemaining1041.lean
+2e13127f8ecbdbd2c5fb67ee2f59d2d115520cd254fb08d2870a8bfc394ee99c   1 PaperIIPCMRemaining1047.lean
+ba6ec1c6373d178118f234fbd2dbf9c885fa7e6f3a07d0c385926f8bf829e36d   1 PaperIIPCMRemaining1048.lean
+1fbfd6fd4efe85950405693ae020568d74b96c8037262b61f2df7612c277edc0   1 PaperIIPCMRemainingKernels.lean
+e01ebddb11c870241287068f3de6746b4d66d0b962b8364017b8e2a5d7a0cfba  10 PaperIIPCMResource.lean
+e3960cf42d38888494816aa1e6b53788920a4fe961aab1a386fdd9274b331e34   4 PaperIIPCMReuseTwin.lean
+cc0e0c8f18c13602e588ba112780d7cb05204d7fe0401d03938ef60c1c86be1f   6 PaperIIPCMRewindTwin.lean
+60cc495e2850de2f81ac64b552926be7e25aef5fe2ffc785ac45f4e74b6ac66c  29 PaperIIPCMRight.lean
+487ef0a735668953ee867422c52904bb28089b543ce80f26a16b92c9ed69d4e1  10 PaperIIPCMSearchBuffer.lean
+5ac8ffec3cb991e8e2479cb7b9e4860096be4e76360cd9eed9eb21fda257e09f   5 PaperIIPCMSearchDecode.lean
+331c289ae1144f5ecc7b447dbf2c799cf98522d78fcb870174a659e09784b0cf   6 PaperIIPCMSearchTwin.lean
+f64571993df802a11021d4e1a1a700a697446491cc88775353649a45fc6c7bf8   6 PaperIIPCMSimulatedPrefix.lean
+4c96ae7711d9e70597566a8dcd493c3df8c423adb36c49068c46398232b2bf62  20 PaperIIPCMSizeSynthesis.lean
+804886bcb353e23f0e0440348c77b17af4001a1a8777b0088149c27568181d71  15 PaperIIPCMSourceSimulator.lean
+db2ce3417335d46c8f10221b16e9b21939505ee90a0b589374a36b2b2b09e8b9   7 PaperIIPCMStreaming.lean
+240c2dd0a411d154c334f58a1c6f9662baf74979c787108460dece0ef83325c6  18 PaperIIPCMStrip.lean
+616d45f6480d61c664e5ef1d7d185262dbfe4c7f93dc435c3c9ba39e01592ef7   8 PaperIIPCMTimedSimulator.lean
+101adbfba64b8e88468bacac2e88469bd16abda62308da2f17439e8a74979345   5 PaperIIPCMTwinEmbed.lean
+cc5e944753c6d8fa46c04e5b84b396e91ce16d1ef50a8e73fe7d32cf40f7e02f  12 PaperIIPCMTwoClockWrapper.lean
+f552bbadbfa92380be38098ffaebd844a53e81942adc8acdabf425f1774490a9  32 PaperIIPCMVirtualSector.lean
+0dde0b3b82c511f02c098a1e8202c12b42105f607d45e85a54fc3215e06356ac   4 PaperIIRecursiveBoundedMatrix.lean
+4013e9d4024f91afd0c44726039c57b600a43c0ad41356ce58ab7a86c4fd3561  10 PaperIISaturatedSourceHull.lean
+3defe8184c2e0ba92ef92ead301d1773e789f9bdc471d393b4eac0c3c79d9ebe   1 PaperIISourceBoundedLCC.lean
+7c174a1fd79b0d5f12f72289afa89b48e587639f36aa81d93ebb934fe3fe5c96   3 PaperIISourceClosureAudit.lean
+e1e75cab93e33077c1ea5433c538704952f053cbe8c4294d7636ea5da0941948   5 PaperIISourceCodeBudget.lean
+d47c7fb05a99740408f5dd457a2f734cb7ac4dc2d78bbc8e27ba1a19c3fde5f6  11 PaperIISourceDegree.lean
+e7829b93fbe73e2d85555d9ef09a66dc402decfea416436d6546611556fcd18d   7 PaperIISourceEnumeration.lean
+e6add99132c9f9592faa8eff578f410e4408ace0ade42d0c88302791ecda0de4   5 PaperIISourceLCC.lean
+3bba439498a11e76e7297abc5bb82c274cad44f848012d5b3edf03ddb2129261   9 PaperIISourceMarkerClosure.lean
+1e8cbb96f3c1133223d2c9ad60249bde7d671c131293a193fb14093a30fb6259   9 PaperIISourceModel.lean
+539af69417172ec986adede8c11a91689cb02b0c5d1aa31c96ac93b9551113ad   6 PaperIISourceNecessity.lean
+0c4bd1a5ff0416afdd31ef606c90e570703931a35a0f563df0075accaaa0e00c   8 PaperIISourceOutputRoutine.lean
+37a62005e1e7ed8d06ca7433f36e86781c0ab9e056dd08279ae751c995410c52  11 PaperIISourceOutputTransform.lean
+042b5858466ef09b20f35f509a8c16e93a52c8c1f7a3e1cfb44d2e10cb3047f4   3 PaperIISourcePackedBridge.lean
+a125a1057894b3c51bcfc73e9889d4b946f98ce5e3e1a1bb657f1b17612689e9  10 PaperIISourcePackedCells.lean
+dc8ada3d53d804d739ae91d01e8a5df8bc49f0b58bd3392c93211d32b045c192   6 PaperIISourcePackedCleanupCells.lean
+ea3d2dad835199cfa8ad51e65e42db23980a452b22d862ff00484c6d13734dde  12 PaperIISourcePackedMachine.lean
+f054905c421300e2f7ab737e5c25eab0af819c4386d80ec7f04f2d150106d807   2 PaperIISourcePackedMacro.lean
+a5bed1b16a0845e5fa16debfcae667d7c055320eaffb39359cb7b249eb94b3e0   7 PaperIISourcePackedRun.lean
+0ab31e090abb91fc647d8f0166a7d6a6b042d22e396fb15714189ec21500023d   8 PaperIISourcePrefixBudget.lean
+4c3a3466e2928ed59e097bc73f3a03d630731fa45cda39a9a4abbf2c8ea9c7a3  10 PaperIISourceQuotient.lean
+128ea3cc96869fa254343442f5799697c5a92bf3ce637ed50ce2b2800d9bccd8   4 PaperIISourceReducedClosure.lean
+99d1d831f681d92a5cb51e284b5b2114082bd0c0160a4b9d9b35837f89b67182   7 PaperIISourceSearchTwin.lean
+1a6f6b2835d5387ea853fd2d76fb5a4dcf105a756438dacad23cf09e1c9612ac  14 PaperIISourceSizeEnvelope.lean
+2eec37aa0059e3990840e2dde79174079cb8881572fcca86ddde95ee3de14127  20 PaperIISourceStageAdequacy.lean
+8df1326b45f5f91f438452a63aac307a0bff08cc014e700eeb077e2b804d760d   9 PaperIISourceUnaryClosure.lean
+ea20c14f17f1a78165442dfcde97ba910238b4df4d360cbfbad65c784235f96b   6 PaperIIStandardNativeDecision.lean
+a64196bc9af748b20c5db74110306d0957a3496749292008d28b576ab99564d4   2 PaperIITypedNativeTotal.lean
+25175807181c56b2686dbd2a1af7c30c665c342e3b9eb930b0dd6f8d051bc777  34 PaperILiveProof.lean
+8d7bc3d9c452dc657828f98c67d8e0462c4bbcb5950e511dda015a4710c47ea1  31 PaperINativeFormula.lean
+221b48f9c79519fd313dba926eeae649a9f52bbdb9598a96dc7c96784b729066   8 PaperINativeSATCarry.lean
+db7e85342786d60d1743308b13122aa34680c2db7777f7fd8bb18da63be624db   6 PaperINativeSATCode.lean
+5b07ff205f9a3196fb8f977c16464d3b6ce99d4be08e9473e54ca05b44bd7525   6 PaperINativeSATInit.lean
+ec311830af06a683eebb603f52887f05a38e58320f6efc6e1613d0f11c5c3b5a   3 PaperINativeSATStroke.lean
+c8f5a6e0bfc37b89b3ec46fe11867464b8a51d84652022b8b1a6d76c7b8f3d02  12 PaperINativeSATTape.lean
+449ea23e517755934a3f8e9ca28c11195d024c66a5f6d31b18b9c46e23b0787d   6 PaperINativeSATToken.lean
+3ffcbb200088d837f08e3e408018def8ae8dc7b12770ba430e7f52694b5673f4  11 PaperIOrdinaryVerifier.lean
+084aa17826dbd53217921c026770e4863e6c35f16928fffef6f1a58a1a34ccf2  47 PaperIPrefixAcquire.lean
+1517dd562124ff24b2e35ed7166ea029c1a221e874798e72bd4c4186bbd02d7b  71 PaperIPrefixAssemble.lean
+484abf8b2c747c270b48045b01ad107173cd64b3909d13689dcd96df4cbfa588  58 PaperIPrefixAssignment.lean
+360899bb0b13b80ccd590166a1a74cafc245c015a0db0eb0fbbb43f4e0521587  30 PaperIPrefixBudget.lean
+466a0359ca7e66e0c61d0bb8cf6499b89af5170e862f08d71480b0f807123519  56 PaperIPrefixCNF.lean
+fa89fdaf857ebdcea8d4412bcd98db5af36647d00613f731c1ccb4d213ca39f9  16 PaperIPrefixGeneric.lean
+fb6b74e8c783b509a90dc38d164ee0f5f8bd3daa7a4ffcee2dc1b2dfdcbcf019  66 PaperIPrefixInternal.lean
+5baa25813c8b5eea6f58999cffe7ca6bbb81a02d86a03fa7d87255d98d54bf46  39 PaperIPrefixPopulate.lean
+8715989676be1e15dd3b9f6e7f0c6e43d694fd7f295b41ad562a1786254c2f85  67 PaperIPrefixRecord.lean
+e6d59f88891e5b265964cf91551a481258999d65a8a7973dbb87fd2cd6c0d22c  41 PaperIPrefixReverse.lean
+73153f7410ed6f39c0963642d1c368c67e3b585345e7584fb01d5648578fbdb1  35 PaperIPrefixStandard.lean
+53250599d7588017db5f5abfa8e1b0776404b63d6febba4f8469ce64f7c066db  70 PaperIPrefixTokens.lean
+45c372ea99980ffa687353fc806842371a00bd0d941f6ff3617a896b218ecf62  48 PaperIPrefixVerifier.lean
+bac8f3af6f995bffab0615d5dfe43d98286c56425e19ea8da8834c28db989dbb  34 PaperIRankFormula.lean
+ba92f3b2a3c93d0ab9a681a48545312b9d7da7c3dae2042d0361449c954d934e   2 PaperIStandardSATBound.lean
+0749b93b5094230e9862662966d80fc82408233b90fe7b1b111b11c11921c443   4 PaperIStandardUDec.lean
+21644f36e2826a26ec18b098b9f9f7ff0d9891b2a7b9b88dad2cf6c9feca395f   9 PaperISubpowerAvoidance.lean
+9b5e25a2a25c5e984b941f2ed4801afc28f858ff8325e1640baa05e268f173b1   9 PaperITerminalAmbient.lean
+1baa93f5e3345212cbc8271d5639f3d4a1fe2a9e90f79913eb0d4415caf79642  11 PaperITerminalFormula.lean
+affd4f0bb48f3fedae7a59885bd0c2713d3f8f5ac1454352483222956d5d80a0  32 PaperITransitionProof.lean
+f2d9e6f99b49bba5f1e26a72d0fa2352505a9590befbe756fd06183712bbaca1   7 PolynomialApproxComposition.lean
+762be24a4be3515e70424465dedc1c991005a456231f69cb8e0f0ae1d4ca86f6   4 PowerCut.lean
+dd6e03f3af7412c57fbfb089f3e9835b9c7b59174f3b3708371260d4c58be912   4 PowerCutProof.lean
+5455dbb297cf299cbc1dc1038d92b5f8f5d8a482481242065dfd8b3036ccf53e  13 PowerGrammarHorizon.lean
+5451f2209bccd9654e32f5e3b87cfd74374f6b5162b2364933eeb34b4da56209  14 PrimeCharacterField.lean
+df4575da5957c7191f9ba6be3631eedc8f5966b0b008f6474730734aee1b55e0   4 PrimePowerHullIndependence.lean
+d29e9acc5fa09af5a34d7611f2a2b3a2fc7bad9d529ca513f421458ae662efd0  12 ProjectiveModPrefix.lean
+26ed21cbf627c1977cf099df77ac23b0be7789680641b2d0daddef02c600940f   7 ProjectiveModRankOne.lean
+8998fd78e200f05c9ba72c0b04c044416c0d3139f5d413fe50bcc9023cb06117   3 RankOneCertificateOrdinary.lean
+bd6cac1eb3e5979c63d5ac1cd92472eb80e358a119b5899356078ad4e25e0444   5 RankOneModCertificate.lean
+b8969c38c17c4394e6ddd8a8ebb1188b78916e3af5ef4c08db663ed82ef4640f   3 RankOneModIndependence.lean
+b054aede62c7ec787601002189092a67f1c6b0dd6f798c1e5c383842cebefd27  19 RankOneStability.lean
+41ed1a32034a22d5cf5dd07513cc1060bf0ddb7095842465182b2d4edc7c03aa   5 RelativeCoatom.lean
+d9d78249885e6d8c280d00db2ff6c183d8000c845cc29ff273abcfd1c170e0f0   7 ResidueCharacterApprox.lean
+a523656b780344170e9cb040ce3a4d679cde1b42065e7d04c40cb2ac41ca7f18   4 ShiftedResidueBits.lean
+32e418bea9c8a052a9f3c64d54b899ea676210253d4ffefafbbddb375a1e919d  16 SparsePLSPoint.lean
+25f0033e550a9bb380c68f907a6f860d98ee925f44515b556bb0d350f842528d  11 StandardV0.lean
+f94f3327cdf9305fd657432ae834743c3e52b21215268bd6c5e6428eb58ea50a   3 TV0ActualMCVP.lean
+39ebf3595710d5c92153d573874328de498cbd21ee958e28651742a4749bdb9b   4 TV0ActualMod.lean
+8d0b0348573ff70177a3d586dfda7fd32bf00a2cb280da5d365d36d5ae40cd20   3 TV0ActualModRows.lean
+a48b1ac8fd646501784b89a644fde41f88548d14422e43b135ceb4145a346885   8 TV0ActualPair.lean
+3715f16456cf746ae882446cf052d747da1026f921468a76fafd2119fe76b282   7 TV0ClosedMixedPareto.lean
+c2c3341d6b5cfdcbe5c3d050e64ab6ac0be18b5d864d63a6fb87f97b5cbc0f39   2 TV0ClosedSemanticInterval.lean
+58dfa3e128923724240f32da6ed980420538aae2a3d5c235dd3cc38fc2233353   3 TV0MixedModularCeiling.lean
+27106ca59f81e673e7d15db2a13ba0e85acc5e768d5c0e8408fb23a4762b4c6b   5 TV0MixedSemanticOrder.lean
+cdd59ca88c0c212e9c1d5e17a6cc4206bed262c4080d44c91a90998fea4881e7  26 TwoSortedProof.lean
+7411d6f88d45141152130c46f4cbcb26c5d076adddbbe1c39f44e3ba6ea5138c   9 TwoSortedSemantics.lean
+b8377101f7fbbec1f004408938a3c480f79898294975c4f0df7dd174ce1df2a0   5 UniqueCoverIdeal.lean
+cf0594fd6b76cbda9427f95ae8a6ce0f36a15c873a54da8ff85016f65b441a23   8 UnweightedAnchor.lean
+eb2eec7fe146f8247f898c4fe4f39edb0186c1853dca4eeb383c5ae4956e13ff   5 V0Syntax.lean
+2bb5fec988c8b7200d5d028fa88fb41b27c040abf2fff44fffdf00e838b5f4bc   2 WitnessGateDiagonal.lean

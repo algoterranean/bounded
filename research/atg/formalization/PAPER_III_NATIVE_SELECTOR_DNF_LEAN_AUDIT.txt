@@ -1,0 +1,60 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIINativeRuleLookup ===
+'ATGPaperIIINativeRuleLookup.actionAtM_nv' does not depend on any axioms
+'ATGPaperIIINativeRuleLookup.fixed_dest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRuleLookup.fixed_action_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRuleLookup.fixed_rule_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRuleLookup.fixed_rule_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeSelector ===
+'ATGPaperIIINativeSelector.symbol_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelector.symbol_unique' depends on axioms: [propext]
+'ATGPaperIIINativeSelector.pairRead_unique' depends on axioms: [propext]
+'ATGPaperIIINativeSelector.hot_eq' does not depend on any axioms
+'ATGPaperIIINativeSelector.head_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelector.selected_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelector.selected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeShape ===
+'ATGPaperIIINativeShape.literalShape_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeSelectorDNF ===
+'ATGPaperIIINativeSelectorDNF.digit_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelectorDNF.selected_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelectorDNF.selected_dnf_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeSelectorEdge ===
+'ATGPaperIIINativeSelectorEdge.req_eval' depends on axioms: [propext]
+'ATGPaperIIINativeSelectorEdge.selectorKey_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeSelectorEdge.nativeSelectorAnd_sem' depends on axioms: [propext]
+exit=0
+=== PaperIIINativeSelectorEdgeSound ===
+'ATGPaperIIINativeSelectorEdgeSound.native_edge_at_descriptor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeSelectorEdgeSound.native_clause_conjunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeSelectorEdgeSound.native_clause_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeStateOr ===
+'ATGPaperIIINativeStateOr.staticFormula_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeStateOr.fixedDestTable_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeStateOr.destFormula_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeStateOr.dest_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeStateEdge ===
+'ATGPaperIIINativeStateEdge.nativeStateOr_sem' depends on axioms: [propext, Quot.sound]
+exit=0
+=== PaperIIINativeStateDNF ===
+'ATGPaperIIINativeStateDNF.native_state_bit_DNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+a84ef46c91dbca162194391c08053214b12d6129223b806e35dea3b8b6ac1b1c  research/atg/formalization/PaperIIINativeRuleLookup.lean
+12c9a2125bb09d8317459baf5a440c0a3b2bed84aec3525a5c3ce7a372089fe2  research/atg/formalization/PaperIIINativeSelector.lean
+cefec8e63343ed00700dc330d82002c55caf191e282d9743edf6248932f6a66f  research/atg/formalization/PaperIIINativeShape.lean
+461c962a0f954bc4c8c124c7585d41cb93e970b58929ece9e652879df9c52707  research/atg/formalization/PaperIIINativeSelectorDNF.lean
+7dcccef312f6c724b5c6d477b8ee196f489d9522cde15c9ed202ba8f096f58bf  research/atg/formalization/PaperIIINativeSelectorEdge.lean
+9a7e819db1affe02f6cf4c1fac43b1d042148aa9fc4a2ebe1c00daaa5236caea  research/atg/formalization/PaperIIINativeSelectorEdgeSound.lean
+f08c31decacc91eb6f215cc50ca8c3c87b261f96c310d2b434992d86ed58871e  research/atg/formalization/PaperIIINativeStateOr.lean
+797e8c676a7f5146b9abe5b5ed0c08bc7b66e907238363054ceaf763aa147041  research/atg/formalization/PaperIIINativeStateEdge.lean
+911d67be117071cb27604e3b8d37183f30609c652b344f0d9f365640cebf24f2  research/atg/formalization/PaperIIINativeStateDNF.lean

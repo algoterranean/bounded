@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMCertFront1057.shape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertFront1057.shape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

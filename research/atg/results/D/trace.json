@@ -1,0 +1,49 @@
+{
+  "k": 1,
+  "X": "000010100101001",
+  "trace": [
+    {
+      "index": 0,
+      "m": 9809,
+      "window": 9811,
+      "y": "11111111111111100000111001010010",
+      "run": [
+        true,
+        "1",
+        1
+      ],
+      "verified_failure": true,
+      "projected": "0",
+      "valid_projection": false
+    },
+    {
+      "index": 1,
+      "m": 10422,
+      "window": 10424,
+      "y": "11111111111111100000111001010010",
+      "run": [
+        true,
+        "1",
+        1
+      ],
+      "verified_failure": true,
+      "projected": "0",
+      "valid_projection": false
+    },
+    {
+      "index": 0,
+      "m": 9809,
+      "window": 9811,
+      "y": "11111111111111100000111001010010",
+      "run": [
+        true,
+        "1",
+        1
+      ],
+      "verified_failure": true,
+      "projected": "0",
+      "valid_projection": false
+    }
+  ],
+  "unique_queries": 2
+}

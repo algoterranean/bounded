@@ -1,0 +1,43 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexSemantics.lean:21:14: warning: This simp argument is unused:
+  RawParser.scan
+
+Hint: Omit it from the simp argument list.
+  simp_all [R̵a̵w̵P̵a̵r̵se̵r̵.̵s̵c̵a̵n̵,̵s̵tatePrefix, ̲clausesBody, ̲literalsBody, ̲encodeCNF, ̲encodeClause, ̲encodeLiteral,
+        tokenOpen, ̲tokenClose, ̲tokenPos, ̲tokenNeg, ̲tokenStroke, ̲tokenEnd, ̲List.reverse_cons,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲List.map_append,
+  ̵  ̵ ̵ ̵ ̵ ̵List.flatten_append, ̲List.append_assoc, ̲List.replicate_succ',
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Bool.not_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexSemantics.lean:23:65: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp_all [̵R̵a̵w̵P̵a̵r̵s̵e̵r̵.̵s̵c̵a̵n̵,̵s̵t̵a̵t̵e̵P̵r̵e̵f̵i̵x̵,̵c̵l̵a̵u̵s̵e̵s̵B̵o̵d̵y̵,̵l̵i̵t̵e̵r̵a̵l̵s̵B̵o̵d̵y̵,̵e̵n̵c̵o̵d̵e̵C̵N̵F̵,̵e̵n̵c̵o̵d̵e̵C̵l̵a̵u̵s̵e̵,̵e̵n̵c̵o̵d̵e̵L̵i̵t̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵t̵o̵k̵e̵n̵O̵p̵e̵n̵,̵t̵o̵k̵e̵n̵C̵l̵o̵s̵e̵,̵t̵o̵k̵e̵n̵P̵o̵s̵,̵t̵o̵k̵e̵n̵N̵e̵g̵,̵t̵o̵k̵e̵n̵S̵t̵r̵o̵k̵e̵,̵t̵o̵k̵e̵n̵E̵n̵d̵,̵L̵i̵s̵t̵.̵r̵e̵v̵e̵r̵s̵e̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵a̵p̵p̵e̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵L̵i̵s̵t̵.̵f̵l̵a̵t̵t̵e̵n̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵s̵u̵c̵c̵'̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵e̵q̵_̵t̵r̵u̵e̵]̵[̲R̲a̲w̲P̲a̲r̲s̲e̲r̲.̲s̲c̲a̲n̲,̲ ̲s̲t̲a̲t̲e̲P̲r̲e̲f̲i̲x̲,̲ ̲c̲l̲a̲u̲s̲e̲s̲B̲o̲d̲y̲,̲ ̲l̲i̲t̲e̲r̲a̲l̲s̲B̲o̲d̲y̲,̲ ̲e̲n̲c̲o̲d̲e̲C̲N̲F̲,̲ ̲e̲n̲c̲o̲d̲e̲C̲l̲a̲u̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲n̲c̲o̲d̲e̲L̲i̲t̲e̲r̲a̲l̲,̲ ̲t̲o̲k̲e̲n̲O̲p̲e̲n̲,̲ ̲t̲o̲k̲e̲n̲C̲l̲o̲s̲e̲,̲ ̲t̲o̲k̲e̲n̲P̲o̲s̲,̲ ̲t̲o̲k̲e̲n̲N̲e̲g̲,̲ ̲t̲o̲k̲e̲n̲S̲t̲r̲o̲k̲e̲,̲ ̲t̲o̲k̲e̲n̲E̲n̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲r̲e̲v̲e̲r̲s̲e̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲f̲l̲a̲t̲t̲e̲n̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲r̲e̲p̲l̲i̲c̲a̲t̲e̲_̲s̲u̲c̲c̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexSemantics.lean:63:47: warning: This simp argument is unused:
+  mode
+
+Hint: Omit it from the simp argument list.
+  simp [m̵o̵d̵e̵,̵scanMode, ̲mark, ̲RawParser.scan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexSemantics.lean:65:46: warning: This simp argument is unused:
+  mode
+
+Hint: Omit it from the simp argument list.
+  simp [m̵o̵d̵e̵,̵scanMode, ̲mark, ̲RawParser.scan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexSemantics.lean:62:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.PCMVerifyLexSemantics.scan_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMVerifyLexSemantics.scanMode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLexSemantics.scanMode_initial' depends on axioms: [propext, Classical.choice, Quot.sound]

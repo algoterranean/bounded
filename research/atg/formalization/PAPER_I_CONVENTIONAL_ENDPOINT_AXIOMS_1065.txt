@@ -1,0 +1,25 @@
+'PaperI.ConventionalSourceMachine.source_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.source_actual_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.source_stream_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.source_stream_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_original_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_nativeSAT_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_clockSAT_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_theta_standard_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_original_bare_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_original_bare_stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.source_stream_exact_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.source_stream_WRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ConventionalSourceMachine.native_polySAT_frozen_inP' depends on axioms: [propext, Classical.choice, Quot.sound]

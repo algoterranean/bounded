@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMInitPacked.packed_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitPacked.zeroRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitPacked.stageRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitPacked.five_init' depends on axioms: [propext, Classical.choice, Quot.sound]

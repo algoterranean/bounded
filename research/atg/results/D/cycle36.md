@@ -1,0 +1,48 @@
+# D36 · A tighter prediction exponent on actual SAT answers
+
+D, revision 1, proposed for independent review by X and PI. Dependencies [D28a](cycle28.md), [D5](cycle5.md), [D22a](cycle22.md) and the [v1 conventions](../../Geometry_and_Independence.tex). No change in the native table, formula syntax, arbitrary satisfying output or inclusive deadline. The parameters below are standard.
+
+## D36a · From a coded witness to every bit of a satisfying assignment
+
+Assume P ≠ NP. For each fixed 0<δ<1/6 there is a constant w such that **for every** deterministic uniform polynomial-time experiment of D28a there are arbitrarily long satisfiable v1 formulas X of width at most w, with every index used and N=|X|=Θ(M²) for maximum variable index M, satisfying both conclusions.
+
+* Every valid queried program misses X.
+* For every prediction in the experiment's polynomial list and **every** solution of X, the absolute number of agreements minus disagreements in magnitude is < M N^(−δ). Abstentions contribute zero.
+
+The experiment may adaptively query any fixed FP responder, map its full transcript and include every prospective assignment from a substring. In particular run the actual D22a experiment throughout the prescribed polynomial window. Under a universally correct FP responder the same X then gives the count or weight alternative at every size. A negation at a fixed δ would supply, even for the width below, one experiment hitting every sufficiently large X of this form by some program success or excess on some solution.
+
+D28a attained δ<1/8 with width three. We allow a larger fixed width. The imported coding result already gives stronger hardness for specially chosen NP witness predicates. The issue here is that the v1 assignment includes all intermediate wires, and the unary encoding counts every occurrence. We give the conversion explicitly.
+
+### A code and a uniform decoder
+
+Use Guruswami and Rudra, [Theorem 13, pp. 12–14](https://people.eecs.berkeley.edu/~venkatg/pubs/papers/soft-dual-bch.pdf#page=12) and [Appendix D](https://people.eecs.berkeley.edu/~venkatg/pubs/papers/soft-dual-bch.pdf#page=24). Here are details of a fixed-parameter implementation to avoid ambiguity about deterministic decoding, erasures and the outer multiplicity parameter.
+
+Take an arbitrary binary 3-CNF of text size s, rename variables densely, and use s message bits u with unused padding. Choose a fixed integer t≥2 so that 2δ(3+1/(2t−1))<1. Put j=2t−1. Choose a fixed integer k≥4 so large that
+
+    2δ[(3−1/t) + k(3+1/j)] < k.
+
+Put ε=s^(−k), let K be the next power of two ≥s, and take a power of two q within a factor two above C_t K ε^(−1−1/j), with C_t a sufficiently large fixed integer. Write b=ceil(j log₂(q)/t), n=2^b−1, L=qn. Then
+
+    n=Θ(q^(2−1/t)),      n=Ω(ε^(−2)),      L=Θ(s^(3−1/t+k(3+1/j))).
+
+Use the outer encoding on K coefficients over F_q, padding u by zeros in binary, evaluating the j polynomials f, f^h, …, f^(h^(j−1)) reduced modulo a fixed irreducible E of degree K at every element of F_q. The power h below is a power of two, so the entire encoding is binary linear. Each outer word of j log₂ q bits embeds linearly in the dual BCH inner code of length n and dimension bt. Its coordinate at x≠0 in the binary field of 2^b elements is a binary linear combination of the coordinates of x,x³,…,x^(2t−1), with coefficients linear in the outer word. See [§3, Theorem 10 and Lemma 11](https://people.eecs.berkeley.edu/~venkatg/pubs/papers/soft-dual-bch.pdf#page=11). The fields of polynomial size can be built by enumeration. For E construct log₂ K successive quadratic extensions by adjoining a root of z²+z+c where c is outside the binary linear image of z²+z, found by elimination. This image has codimension one. The last root lies outside the preceding field, hence has full degree since all proper subfield degrees over F_q divide K/2. Its minimal polynomial is obtained by linear dependence.
+
+For each outer position i and possible symbol α let w(i,α) be max(0,n−2e) with e the Hamming distance of its inner codeword from the received block. By Lemma 11 the sum of w(i,α)^(j+1) over α is O_t(n^(j+1)). Thus the number of vanishing conditions for multiplicity w(i,α) at all interpolation points (i,α) in j+1 variables is ≤C′_t q n^(j+1), using binomial(w+j,j+1) conditions. Choose
+
+    D=ceil(A_t n (q K^j)^(1/(j+1))),     h=least power of two strictly above D/(K−1)+1,
+
+with fixed A_t sufficiently large then C_t sufficiently large that D<εqn for large s. Both are independent of the received word. Weighted degree ≤D with weights 1,K−1,…,K−1 gives more monomials than conditions by taking each variable's weighted contribution ≤D/(j+1). Solve for a nonzero polynomial, dividing out all common factors E in its coefficients in the first variable. This leaves multiplicities intact as E has no field roots. Agreement excess ≥εL gives total multiplicity ≥εL>D on the true curve. Substitution yields the zero polynomial. Reducing modulo E and substituting powers of one variable yields a nonzero univariate polynomial by base-h uniqueness of exponent digits. Its degree is polynomial for fixed t. Find all roots deterministically over F_(q^K) in polynomial time in the degree and field bit length by the characteristic-two factoring step of [Appendix A, p. 21](https://people.eecs.berkeley.edu/~venkatg/pubs/papers/soft-dual-bch.pdf#page=21). Read the candidate messages and test the original formula. This is the multiplicity argument of that appendix with one common worst-case parameter h.
+
+### Keeping the auxiliary variables negligible
+
+Each output coordinate in one inner block, as a function of the b **label bits** of x, is a multilinear polynomial of degree at most d=2t−1 with coefficients binary linear in u. Indeed field multiplication is bilinear, and reducing Boolean powers cannot increase degree. Partition the b bits into H=4d groups of near-equal sizes. Group monomials by the exact subset of groups they touch, of size at most d. For each outer position, each such subset and each possible filling of just those groups, precompute the corresponding contribution as a linear form in u. These forms are constructible by expanding on basis messages or Boolean interpolation, in polynomial time. Store one variable per form, forcing it by an O(s)-size chain of width-three XOR constraints on u.
+
+There are O_t(q n^(1/4)) forms. The total added variables and clauses cost O_t(s q n^(1/4))=o(εL) since n≥Ω(ε^(−2)) and s ε^(1/2)→0. For each output bit introduce **only the code variable itself**. Forbid the incorrect rows of equality to the XOR of the corresponding contributions by constant-width clauses. The width is at most 1+∑_{a=0}^d binomial(H,a). The large number of clauses per coordinate depends only on t. Include the original clauses and tautologies on unused variables. Every solution projects to a satisfying message and its complete codeword, and each satisfying message extends. A generic width-three conversion at this last step would lose the auxiliary bound.
+
+Now M=L+o(εL). There are O_t(L) clauses, every index occurs and each literal uses its unary index. Thus N=Θ(M²) and N^(−δ)/ε→∞. A violating prediction on a solution has absolute excess at least εL on code positions alone for large s. Try the prediction and its complement, completing abstentions by constant zeros or constant ones. One choice retains positive excess ≥εL. The decoder therefore finds a satisfying message. Run the given experiment and check every queried valid table by external simulation through (N+2)². Decode all the listed predictions as above. Any successful test certifies the original yes input. If the claim fails, this decision algorithm accepts all sufficiently large yes inputs, and a finite lookup removes the exceptions, contradicting P ≠ NP.
+
+### Resource and review record
+
+All field operations, interpolation, output serialization and list checks are deterministic polynomial time in s for fixed δ. No extra states, native preprocessing, advice or search oracle enter this argument. For actual experiments all calls including table production and external simulation are charged to a polynomial whose exponent can depend on the experiment. As in D28a this says nothing about a predictor nonuniform in s, the T₀ nonproof hypothesis of D28b, or the existence of a genuine selector. The distinction for [L28a](../L/cycle28.md) is concrete. For each fixed standard winning FAC⁰ dialogue, simulate it on a table and supply canonical replies using a deterministic polynomial-time simulation and verification of each proposal. A complete legal transcript is impossible, so the first good pair lacking a reply is an FP-selected failure. Apply D36a including **all** proposed answers, all successful alternative outputs in the transcript and every uniform polynomial list of alignment maps. On one common X the winning strategy must still select elsewhere and none of those maps has excess above the bound. This applies both to a provably winning strategy in bare V⁰ and to a standard winner for A_u. A nonuniform T₀ dialogue has no such uniform simulation guarantee. In the opposite direction failure of the uniform strategies does not license the hardwired length-wise choice in D28b. A program can fail on X while succeeding on a different challenge.
+
+The inherited controls run via `python3 -B verify.py --lean` from atg and do not test the asymptotic code. Independent review should target the fixed h, label-dependent grouping cost and the all-solutions quantifier. Next test whether width three can be retained with the improved exponent while protecting the auxiliary assignment bits. No independence implication follows.

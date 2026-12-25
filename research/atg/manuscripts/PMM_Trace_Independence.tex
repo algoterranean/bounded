@@ -1,0 +1,452 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\AC}{\mathsf{AC}^{0}}
+\newcommand{\V}{\mathsf{V}^{0}}
+\newcommand{\TV}{\mathsf{TV}^{0}}
+\newcommand{\PMM}{\operatorname{PMM}}
+\newcommand{\Tr}{\operatorname{Trace}}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\Succ}{\operatorname{Succ}}
+\newcommand{\Fail}{\operatorname{Fail}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\Pclass}{\mathsf{P}}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\bits}{\operatorname{bl}}
+\title{Simultaneous Connectivity Switching and the Unprovability of a Quadratic SAT-Search Lower Bound in Intermediate Trace Theories}
+\author{Patrick Sullivan\thanks{Author attribution is a placeholder for private review; this version has not been submitted.}}
+\date{Working manuscript, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We adapt the connectivity switching argument of Beame, Impagliazzo, and Pitassi to simultaneous evaluation of a family of bounded-width disjunctions on a layered perfect-matching promise. The resulting common vertex-query decision tree gives a size lower bound for iterated permutation matrix multiplication against polynomial-size bounded-depth circuits with unbounded AND, OR, unary NOT and arbitrary additional Boolean gates of subpolynomial fan-in. We apply the bound to a positive, complete-trace formulation of a fixed-quadratic SAT-search lower-bound sentence in the two-sorted language of bounded arithmetic. For a single fixed interpreter, we construct a strictly increasing rationally indexed chain of trace-totality theories between $\V$ and $\TV$. The bare positive sentence is unprovable in every proper stage and in their union; indeed it remains unprovable after adjoining all separately fixed-machine subpower-prefix trace grants of the indicated syntactic type. Assuming $\Pclass\ne\NP$ (or the standard truth of the particular quadratic search lower bound), this yields two-sided independence throughout the proper stages. Neither unprovability at the $\TV$ endpoint nor extension to theories with unbounded parity or threshold gates, nor the single-sorted $\mathsf{PV}_1$ lower-bound problem, is claimed.
+\end{abstract}
+
+\section{Introduction and statement of the results}
+Questions about the provability of complexity lower bounds depend on the exact sentence, as well as on the ambient theory. In this paper the particular sentence requires each deterministic machine to have a satisfiable input on which the machine misses a fixed deadline, \emph{together with the entire failing computation}. We call this sentence $L^+$, and do not give it a separate upper bound on the length of its witness. It is not a negative assertion that no successful computation tableau exists; in weak theories those formulations need not have the same provability status.
+
+We distinguish three results. First, a simultaneous version of the Beame--Impagliazzo--Pitassi connectivity switching argument \cite{bip} gives a single short vertex-direction-query decision tree for a family of disjunctions on the layered perfect-matching promise. Second, this yields a robust nonuniform circuit size lower bound even if arbitrary Boolean functions of subpolynomial fan-in are available as primitive gates. Finally, a term-hull construction and an exactly clocked native machine family transfer this bound to a positive SAT-search lower-bound sentence.
+
+\begin{theorem}[Circuit obstruction]\label{thm:circuit-intro}
+Let $k=k(N)\to\infty$, with $k\leq\log_2 N$. On $k$ permutations of $[N]$ given by their one-hot permutation matrices, deciding whether their product sends $1$ to $1$ cannot be done by polynomial-size, fixed-depth nonuniform circuits using unbounded AND, OR, unary NOT, and arbitrary Boolean gates of fan-in $N^{o(1)}$. The size bound counts gates and wires but need not count the description of a small gate's truth table. More precisely, for every fixed depth and polynomial size exponent, and every common bound $K(N)=N^{o(1)}$ on all additional gate fan-ins, such circuits fail at all sufficiently large $N$, including any unbounded sequence of sizes.
+\end{theorem}
+
+The second result uses a fixed ordinary interpreter $B$, explicitly described in Section~\ref{sec:hierarchy}. Put $T_0=\V$ and $T_\alpha=\V+B_\alpha$ for rational $0<\alpha\leq1$, where $B_\alpha$ grants prefixes through a bit-length guard. The endpoint is $T_1=\TV$ (the latter is the polynomial-time two-sorted theory characterized by bounded bit recursion or monotone circuit evaluation in \cite{cn}).
+
+\begin{theorem}[Hierarchy and bare positive nonprovability]\label{thm:main-intro}
+In the original two-sorted language, the theories $T_\alpha$ are strictly ordered by their rational indices $0\leq\alpha\leq1$. Every proper stage, and the union of all proper stages, fails to prove $L^+$. The latter nonprovability also holds in $\V$ augmented by all separately fixed-machine trace-prefix axioms with standard subpower demands and pure bounded-number functional graphs as described in Section~\ref{sec:hull}. These are unconditional nonprovability results. If the standard quadratic lower bound is true, in particular if $\Pclass\ne\NP$, none of these sound theories proves $\neg L^+$ either.
+\end{theorem}
+
+The first theorem is a statement about a rich but restricted circuit class. It does not include unbounded parity or threshold gates. The second theorem is about a dense indexed chain of particular theories, not a density characterization of the entire theory interval. It concerns the bare positive complete-trace statement, not general proof independence of SAT lower bounds. The full-trace endpoint has not been treated by the nonprovability argument. We make no identification of this theorem with a single-sorted $\mathsf{PV}_1$ nonprovability statement.
+
+\paragraph{Relation to existing work.}
+The layered permutation model, restriction distribution, encoding of independent terms, and single-disjunction switching proof used below are those of Beame, Impagliazzo and Pitassi \cite{bip}, Sections~2--5, especially Lemmas~3.1, 3.3 and 5.1. The modification is the simultaneous requirement on individually unresolved disjunctions, with a child tag for each stage of the decoder and one common evaluation tree. Rossman's formula size--depth tradeoffs for iterated sub-permutation matrix multiplication \cite{rossman} are closely related; their gate model and full versus sub-permutation promise should not be conflated with our larger primitive gate family on full permutations. For the bounded-arithmetic background we use Cook and Nguyen \cite{cn}. Pich \cite[Sections~5--6, Proposition~6.1 and Corollary~6.1]{pich} already distinguishes positive existential computation-witness formulations from universal computation assertions and proves fixed polynomial-size circuit lower-bound and circuit-equivalence nonprovability in $\V$ at sufficiently large exponents. His witnesses attach a hard computation to a candidate circuit independently of the SAT question at a fixed input length. Our claim is therefore not the first positive-trace nonproof in $\V$: its distinct setting is the single variable native table with fixed quadratic clock, an unbounded challenge length, and the proper-stage extensions. Chen et al. \cite[Section~5.2.1, Theorem~52 and Lemma~56]{locality} use simultaneous ordinary bit restrictions to simplify the inputs of arbitrary local oracle gates for a different circuit lower bound. An ordinary bit restriction need not preserve the layered perfect-matching promise. The graph-promise switching argument here instead preserves perfect matchings and adds child-index advice to the graph-specific BIP encoding; we do not claim the first restriction argument for arbitrary gates. Carmosino, Kabanets, Kolokolova and Oliveira's work on LEARN-uniformity \cite{learn} concern different circuit formulations and proof systems. Oliveira and Santhanam \cite[Corollary~5.4]{majority} likewise study local arbitrary oracles with modular gate bases, establishing a locality obstruction for Majority rather than the full-permutation promise studied here. Scale-sensitive bounded-arithmetic constructions also precede this work: M\"uller \cite{muller} studies polylogarithmic cuts in models of $\V$ (changing the model universe), and Ghasemloo and Cook \cite{ghasemloo} introduce typed quantitative theories for subexponential bounded-depth Frege translations. Our chain uses old-language prefix axioms for a single interpreter, without changing the universe or introducing input/output types. Oliveira's survey \cite{oliveira} puts such metamathematical questions in a broader context; its open problems 4.3 and 4.4 concern $\mathsf{PV}_1$ provability of other lower bounds, not the result of this paper. The arguments here are provided for review without an assertion of literature priority.
+
+\section{Layered perfect matchings and simultaneous switching}
+Fix integers $N,k\geq1$. The promise class $\GG(N,k)$ has $k+1$ layers labeled $0,\ldots,k$, each with $N$ vertices, and a perfect matching from each layer to its successor. The input variables indicate directed edges between consecutive layers. Each full graph is the disjoint union of $N$ paths of length $k$. A restriction $\rho\in\RR(N,k,\ell)$ leaves $\ell$ vertices free in each layer, fixes perfect matchings between the remaining vertices, and forbids matching edges across the free and fixed parts. All choices of the free vertex sets and complement matchings are equally likely. The residual promise is $\GG(\ell,k)$ after relabeling. A vertex-direction query gives a vertex's unique predecessor or successor (when it exists); all incompatible incident edges are then known to be absent.
+
+A term is a set of positive edges and evaluates to one if all its edges belong to the full graph. We use only terms consistent with the promise. A width-$r$ disjunction is an OR of such terms with at most $r$ edges each; neither the number of terms nor the time required to enumerate them is bounded. Empty terms and empty disjunctions have their usual Boolean values. A vertex-query decision tree of height at most $r$ gives a width-$r$ disjunction by taking the revealed edges on its accepting branches; the same holds for its complement by using its rejecting branches.
+
+Write a restriction also for its known positive edges. A partial set $E$ of known edges is consistent if it extends to a full graph. We use the following independence convention, as in \cite[Section~5]{bip}.
+
+\begin{definition}[Consistency and independence]
+A collection $C_1,\ldots,C_s$ of terms is jointly $E$-consistent if $E\cup \bigcup_a C_a$ extends to a graph in $\GG(N,k)$. It is $E$-independent if:
+\begin{enumerate}
+\item any edge shared by two distinct selected terms is in $E$;
+\item no edges outside $E$ from distinct selected terms are on the same path in the graph consisting of those two edges and $E$.
+\end{enumerate}
+Terms of distinct disjunctions are distinguished by their disjunction labels.
+\end{definition}
+
+\begin{lemma}[Simultaneous connectivity switching]\label{lem:switch}
+Let $f_1,\ldots,f_J$ be fixed width-$r$ disjunctions on $\GG(N,k)$, where $r,J\geq1$. Suppose $s\geq1$, $1\leq\ell\leq N$, $s\leq N/3$, and $4r^2s^2k<\ell$. There is an absolute constant $C$ such that, for uniform $\rho\in\RR(N,k,\ell)$, except with probability at most
+\begin{equation}\label{eq:switch}
+\left(\frac{CJr(2k)^r\ell^{r+1}}{N}\right)^s,
+\end{equation}
+one vertex-direction-query decision tree of height at most $4r^2s$ computes \emph{all} $J$ outputs on the residual promise. In particular, any Boolean function of these outputs is computable by a tree of the same height, without expanding that Boolean function into a formula.
+\end{lemma}
+\begin{proof}
+We give the bad-event count and then the common evaluation tree. Call a restriction $\rho$ bad if some consistent collection $T$ of edges in its free part and $s$ selected terms $C_a$ with child labels $j_a\in[J]$ satisfy:
+\begin{enumerate}
+\item the terms are jointly consistent and independent relative to $E=\rho\cup T$;
+\item for every $a$, $C_a$ belongs to the disjunction $f_{j_a}$ and $f_{j_a}$ is not forced true under $E$.
+\end{enumerate}
+The consistency premise implies that each selected child is not forced false either. Each selected term has an edge not in $E$, so two occurrences of the very same edge-set term, even under different child labels, cannot both be selected independently. Crucially, the second condition is applied to each chosen child; requiring the union of the disjunctions to be unresolved does not suffice.
+
+Fix a deterministic choice of one badness witness for each bad restriction. Set
+\[
+ T'=T\cap\Bigl(\bigcup_{a=1}^{s}C_a\Bigr),
+ \qquad U=\Bigl(\bigcup_{a=1}^{s} C_a\Bigr)\setminus\rho.
+\]
+Deleting the unused edges of $T$ preserves consistency and cannot introduce a connection between previously independent term edges. Shared term edges in $T$ are retained in $T'$. Also, no chosen child becomes forced true when its promise is enlarged. Thus the witness remains valid relative to $\rho\cup T'$. We have $T'\subseteq U$ and $|U|\leq rs$. The components of $U$ are partial paths among free vertices. All edges of a given component outside $T'$ belong to at most one selected term: otherwise two closest differently labeled outside edges would be connected by edges in $T'$, contradicting independence.
+
+Say a complete graph $G$ \emph{encodes} a bad $\rho$ if it extends $\rho\cup U$ and places the separate components of $U$ on distinct complete paths. Let $p\leq rs$ be the number of components. Extend them in a fixed order to full paths, avoiding all vertices of the other components and already extended paths. At every extension step there are at least $\ell-p$ choices. There are $pk-|U|$ such steps, then $((\ell-p)!)^k$ ways to match remaining vertices. No two of these constructions yield the same full graph: its component extensions and leftover matchings specify each choice. Consequently the number of encodings for each bad restriction is at least
+\begin{align*}
+ (\ell-p)^{pk-|U|}((\ell-p)!)^k
+ &\geq (1-p/\ell)^{pk}\frac{(\ell!)^k}{\ell^{|U|}}\\
+ &\geq e^{-1}(\ell!)^k\ell^{-rs}.
+\end{align*}
+For the first inequality use $\ell!/(\ell-p)!\leq\ell^p$; for the last use $4p^2k<\ell$ and $(1-x)\geq e^{-2x}$ for $0\leq x\leq1/2$. This is the encoding lower count of the single-disjunction proof.
+
+Now fix a full graph $G$. Compatible restrictions are in bijection with choices of $\ell$ of its $N$ full paths to leave free. We recover $s$ distinct free paths of an encoded bad restriction from $G$ and short advice. At each stage at least one original selected term survives in the current partially deleted graph, because deletion of a recovered path outside $T'$ destroys at most one selected term. Indeed a full path meets at most one component of $U$, and its edges outside $T'$ (if any from selected terms) belong to at most one selected term. Fix an order on the terms of each child independent of $\rho$ and $G$.
+
+The decoder takes the following advice at each stage:
+\begin{enumerate}
+\item the label of a child with a surviving selected term, at most $J$ possibilities;
+\item a position in that child's first term still wholly contained in the current graph, specifying an edge outside $\rho\cup T'$ (at most $r$ choices);
+\item the layer positions of precisely the $T'$ edges on the complete path of this edge in the original $G$.
+\end{enumerate}
+Step 2 is possible because the chosen child is not forced true under $\rho\cup T'$, so its first contained term has some edge outside that set. Its path lies in the free part and has not been recovered previously, since all edges on previous paths other than their $T'$ edges were deleted. Retain the designated edges from item 3 and delete all the other edges of this recovered path. Repeat $s$ times; the survival property ensures the required advice exists at each stage. The decoder does not need to know $\rho$ or $T'$ in advance. It uses the supplied labels, positions and lists to choose paths, which are then recorded as free.
+
+Each selected path is distinct. Across all stages at most $rs$ layer indices are used for item 3 since $|T'|\leq rs$. For a fixed $G$ the number of advice descriptions is bounded by
+\[
+ (C_1 Jr)^s(2k)^{rs},
+\]
+where an absolute $C_1$ covers the continuation and termination bits that delimit the lists. To specify the restriction itself it suffices to identify its other $\ell-s$ free paths among the $N-s$ paths not already recovered. Thus the number of bad restrictions encoded by $G$ is at most
+\[
+ (C_1 Jr)^s(2k)^{rs}\binom{N-s}{\ell-s}.
+\]
+Using the uniformly counted incidence pairs $(\rho,G)$ with $G$ extending $\rho$, the proportion of bad restrictions is at most
+\begin{align*}
+ e\ell^{rs}(C_1 Jr)^s(2k)^{rs}
+ \frac{\binom{N-s}{\ell-s}}{\binom N\ell}
+ &\leq e\left(\frac{3C_1Jr(2k)^r\ell^{r+1}}{2N}\right)^s,
+\end{align*}
+because every restriction has $(\ell!)^k$ completions, and every complete graph has $\binom N\ell$ compatible restrictions. This implies \eqref{eq:switch} with a larger absolute constant. Compared with \cite[Lemma~5.1]{bip}, the decoding cost is multiplied by only $J^s$.
+
+It remains to exhibit one tree on any nonbad restriction. Given the known edges $\rho\cup T_i$ after a stage, set aside all children whose values are already forced. If any remain, choose a maximal jointly consistent and independent collection of terms from all unresolved children. Every such term has an unknown edge; since $\rho$ is not bad, the collection has fewer than $s$ terms. Its terms involve at most $2rs$ vertices. Query predecessor and successor of each such vertex, or, if it lies on a known partial path, query the missing predecessor and successor at the endpoints of its path. Query only edges within the residual promise, and omit known or unavailable queries. There are at most $4rs$ queries.
+
+For clarity, the progress argument is local to term edges, regardless of the child label. A selected term that remains consistent gains an unknown edge: an endpoint query reveals or contradicts one of its unknown edges. An unselected consistent term from an unresolved child failed to extend the maximal collection. If it conflicts with a selected term, an appropriate predecessor or successor query either discovers its conflicting edge or contradicts it. If it is dependent, it has an unknown edge shared with a selected term, or its unknown edge is linked to a selected unknown edge through a known path. The shared-edge query or the appropriate endpoint query of the known path again reveals the edge or makes it inconsistent. In the conflict and dependence cases all edges used as the competing term edges lie outside the known set: conflict with an already known edge was impossible by consistency. Thus every still-consistent term in every still-unresolved child gains at least one known edge per stage. Previously forced children remain forced. After at most $r$ stages all surviving terms are fully determined, so all disjunction outputs are determined. The total height of the common tree is at most $4r^2s$.
+
+The choices at a node depend only on known information and the finite fixed descriptions of the disjunctions. Hence this is a legal decision tree, although its construction and number of leaves may be arbitrarily expensive. Applying any Boolean function to its output vector only relabels leaves.
+\end{proof}
+
+\section{Robust size lower bound for iterated permutations}
+For $G\in\GG(N,k)$ let $\PMM(N,k)$ be the indicator that vertex $1$ in layer $0$ reaches vertex $1$ in layer $k$. Equivalently this is the $(1,1)$ entry of the Boolean product of the $k$ permutation matrices.
+
+\begin{proof}[Proof of Theorem~\ref{thm:circuit-intro}]
+Suppose there is a fixed-depth circuit of depth $D$ and size at most $N^c$ computing the fixed-endpoint indicator. By permuting input names in the first and last layers, make all $N^2$ endpoint indicators with $N^2$ copies of the same circuit, of size at most $N^{C}$ for a fixed $C$, increasing it to absorb fixed polynomial factors. The maximum fan-in $K(N)=N^{o(1)}$ of arbitrary additional gates is unchanged. It is enough to restrict these circuits together.
+
+We proceed through their levels, beginning with $N_0=N$, $\delta_0=1$ and $r_0=1$. Input bits and their complements are determined by a single vertex-direction query, hence have query height at most $r_0$. At stage $i$ the residual width is $N_i=N^{\delta_i+o(1)}$, and previous gates have decision trees of height at most a constant $r_i$. For the next level put
+\[
+ \ell_i=\left\lfloor N_i^{1/[4(r_i+1)]}\right\rfloor,
+ \quad \delta_{i+1}=\frac{\delta_i}{4(r_i+1)},
+ \quad s_i=\left\lceil\frac{8(C+2)}{\delta_i}\right\rceil,
+ \quad r_{i+1}=4r_i^2s_i .
+\]
+All constants $\delta_i,s_i,r_i$ are chosen before $N$ and depend only on $C$ and $D$. For large $N$, the hypotheses of Lemma~\ref{lem:switch} hold for $s_i,r_i,k,\ell_i$, since $k\leq\log N$ and $\ell_i$ is polynomially large in $N$.
+
+At an arbitrary gate with at most $K(N)$ inputs, use the disjunction representation of its children's current trees and apply the simultaneous lemma. Its failure probability is bounded by
+\[
+ \left(\frac{C_0K(N) r_i(2k)^{r_i}\ell_i^{r_i+1}}{N_i}\right)^{s_i}
+ \leq N_i^{-s_i/2}
+\]
+for all large $N$. Here $K(N)=N_i^{o(1)}$, $k=O(\log N)$, and the power of $\ell_i$ contributes at most $N_i^{1/4}$. For an unbounded OR, combine all child disjunctions into a single width-$r_i$ disjunction and use the lemma with $J=1$. For an AND, use the corresponding union for complements and reverse the final value. For a NOT gate, reverse the leaf values. A union bound over all at most $N^C$ gates shows that one restriction makes every new gate a tree of height at most $r_{i+1}$, because $N^C N_i^{-s_i/2}<1$ for large $N$. Further restrictions preserve the height bounds on earlier gates; the residual promise is again exactly a layered perfect matching problem. Induction completes the restriction to width $N_D=N^{\delta_D+o(1)}>1$, where all endpoint outputs have decision trees of height at most the fixed constant $r_D$.
+
+Choose any free source and target in the first and last residual layers. There is a completion connecting them. Run its proposed tree. Because $k\to\infty$, eventually $k>r_D$, and some matching layer was not queried in either direction. In that layer swap the images of two vertices, one on the connected source path and one on a different path. This changes the final target of the source, while leaving every previous query answer unchanged. A deterministic tree must take the same branch on both completions, a contradiction.
+\end{proof}
+
+This argument is insensitive to the Boolean truth tables at the additional small gates; it bounds the common number of disclosed edges needed to evaluate their child families. It does not extend directly to an arbitrary unbounded parity or threshold gate, since $J$ could then be polynomial rather than subpolynomial and the displayed restriction estimate could fail. The result is a size obstruction rather than a degree lower bound.
+
+\section{The fixed-clock SAT-search formulation}\label{sec:machine}
+We specify the exact model to avoid changing the meaning of the fixed deadline by an unspecified simulation factor. Binary word lengths are in bits and logarithms are base two unless otherwise stated.
+
+\paragraph{CNF and supplied witness.}
+The three-bit tokens $000,001$ open and close a clause. Tokens $010,011$ stand for positive and negative signs, $100$ is a unary index stroke and $101$ ends the literal. A literal is a sign followed by $i\geq1$ strokes and the terminator. A raw formula is a concatenation of clauses with zero or more literals; a nonempty formula must begin with an open token and end with a close token, with no partial or reserved tokens. The empty formula is true and an empty clause false; duplicates and tautologies are allowed. Malformed words are not formulas. A verifying assignment $a$ has exactly one bit for each index up to the greatest named index, or zero bits when no index occurs, and makes every clause true. A raw pair is $1^{|F|}0Fa$. We denote its validity by $V(F,a)$.
+
+\paragraph{Programs.}
+A raw program starts with $1^q0$, $q\geq1$. States $0,\ldots,q-1$ are live with initial state zero; $q,q+1$ are accept and reject. There are two right-infinite work tapes, initially blank, with alphabet blank, 0, 1 and their heads initially at cell zero. The input is read-only, with alphabet left sentinel, 0, 1, right sentinel, and its head starts on the left sentinel. A prohibited boundary move stalls. Output is append-only and unobservable.
+
+Each live state has exactly $4\cdot3^2=36$ rows indexed in the above lexicographic scan order. Each row is a big-endian $b=\lceil\log_2(q+2)\rceil$-bit destination and six two-bit fields: two writes, the three head moves, and the output action. The codes $00,01,10$ enumerate the respective stated symbol list, left/stay/right, and none/0/1. The code $11$ is invalid. Invalid destinations, missing rows, invalid symbols and trailing bits invalidate the program. Unreachable rows are allowed. The raw table length is
+\[
+ m=q+1+36q(b+12).
+\]
+An action can append a bit and halt on the same update. Invalid table codes are modeled as a frozen rejecting computation.
+
+\paragraph{Deadline and success.}
+On raw input $F$ of length $n\geq0$ require verified acceptance by update $Q(n)=(n+2)^2$ inclusive. The challenged program receives only $F$, not a supplied assignment. Success means halting in acceptance with \emph{some} verifying output; it need not equal the supplied $a$. Freeze all fields of halted computations through the designated step, including last-step emissions.
+
+\paragraph{Logical encoding.}
+Use the Cook--Nguyen two-sorted language \cite{cn}, numbers measured by their numerical values for circuit input budgets. Represent a binary word by the set of its one positions indexed from zero followed by a one-marker at the end; its length including the marker is the last marked position plus one. The empty set is an invalid marked word. Logical $E,Y$ encode a raw table and raw pair respectively, with markers stripped by the checks. Malformed $Y$ fails $\Good(Y)$; use a default $n=0$ where extraction fails.
+
+Let $\Sigma^B_0$ denote the formulas having bounded number quantifiers and no string quantifiers. All the following checks are of this syntactic form.
+\begin{itemize}
+\item $\Good(Y)$ parses the unary length field and formula tokens, takes the index of a literal as the difference between bounded sign and terminator positions divided by the fixed token width, obtains the greatest index by a bounded maximum and checks the assignment length. Every clause interval contains an agreeing literal. The local adjacency grammar is open to sign or close, sign to stroke, stroke to stroke or terminator, terminator to sign or close, and close to open or the end of the word.
+\item $\Tr(E,Y,Z,t)$ checks a complete deterministic tableau from time zero through time $t$. Include a static width certificate with rows for $0,\ldots,q+1$ of width $b\leq q+2$, starting at all zero and incrementing without overflow; the last row has a leading one. This enforces the exact width $b$ and enables bounded comparisons of live destinations to state numbers. Missing or zero headers use $q=1$ for a dummy certificate and the invalid rejecting branch. Row validity is then a bounded offset check of the entire table. A row of the dynamic tableau has one-hot state, input-head position in $0,\ldots,n+1$, both work-head positions in $0,\ldots,t$, the two work symbols for each cell through $t$, one-hot output length and the output bits through $t$. Unused fields are zero or blank. A fixed polynomial pairing, e.g. $(u+v)^2+u$ iterated a fixed number of times with type tags, packs the fields; impose a fixed polynomial ceiling on the encoded tableau length in $|E|+|Y|+t+2$ that exceeds all paired field addresses and the terminal marker. The initial row and every transition check are bounded local field tests, including stalling, freezing, unchanged cells, and the emitted bit on a halting update. The active work positions and output length are at most the current time.
+\item $\Succ(E,Y,Z)$ checks the designated full trace and verified acceptance, using the output length and bits of the last row and the original formula. This inspects the returned tableau, not a separately computed trace.
+\end{itemize}
+The static certificate requirement uses binary increment and a leading-bit condition, not an unrestricted exponentiation axiom. On the standard numbers the checked tableau is unique in its semantic fields and always exists at any finite requested time. In particular every supplied trace agrees with actual dynamics, whether or not a trace is constructible in a given weak theory.
+
+The sentence of interest is
+\begin{equation}\label{eq:lplus}
+ L^+:\quad \forall E\,\exists Y,Z\;
+ [\Good(Y)\wedge \Tr(E,Y,Z,Q(n))\wedge\neg\Succ(E,Y,Z)].
+\end{equation}
+The extracted $n$ is the raw formula length in $Y$. There is no displayed upper bound on $Y$ or its dependence on $E$. For reference the pure negative version would be $L^-:\ \forall E\exists Y[\Good(Y)\wedge\forall Z\neg\Succ(E,Y,Z)]$. We do not substitute $L^-$ for \eqref{eq:lplus}. Let $L_2$ denote the ordinary failure assertion corresponding to the exact actual native machines, namely that every raw program has a raw pair $(F,a)$ satisfying $V(F,a)$ on which it fails to return a verifying assignment by the deadline. Standard existence and uniqueness of finite traces give equivalence of $L^+$, $L^-$ and $L_2$ in the standard interpretation, not necessarily within $\V$.
+
+\begin{proposition}\label{prop:truth}
+If $\Pclass\ne\NP$, then $L_2$ and hence $L^+$ are true in the standard interpretation.
+\end{proposition}
+\begin{proof}
+If a fixed valid program succeeded on every satisfiable raw formula, an ordinary polynomial-time algorithm would simulate this fixed program through the prescribed quadratic number of transitions and test the resulting output for verified acceptance. For an unsatisfiable formula no output verifies. Arbitrary ordinary CNF inputs reduce to the raw encoding by dense variable renaming followed by unary index encoding, of polynomial bit length. The algorithm would therefore decide SAT in polynomial time. No assumption about all possible polynomial-time algorithms being representable at the particular native clock is used in this direction.
+\end{proof}
+
+\section{Subpower trace grants and the term-hull obstruction}\label{sec:hull}
+We now work externally over the two-sorted structure of numbers and finite sets and use all polynomially bounded nonuniform functions of a specified class. This is a model construction, not an assertion that these nonuniform functions are named or provably total in the original arithmetic.
+
+For a fixed $0\leq\alpha<1$ let $\mathcal C_\alpha$ consist of polynomial-size, constant-depth, polynomial-output circuit families with unbounded AND, OR, unary NOT, and arbitrary Boolean gates of fan-in at most $\exp(C(\log(u+2))^\alpha)$ for a constant $C$ depending on the family. Here $u$ is the total budget for numeric arguments (unary) and string lengths; take bounded fan-in for $\alpha=0$. We also use $\mathcal C_{<1}$, defined with the bound $u^{o(1)}$ for each separate family, not a single common rate. All sizes include the output length (or its unary representation for a number), and families are allowed constants and zero-padded length-tagged data. They need no uniformity or truth-table complexity requirement.
+
+\begin{lemma}[Hereditary model and witnessing]\label{lem:hull}
+Expand the standard two-sorted structure $\mathcal S$ by all named functions in either of these classes. Consider any elementary extension $\mathcal M$ and the term-generated two-sorted substructure $\mathcal H$ on parameters from $\mathcal M$. Then $\mathcal H$ satisfies $\V$ and is absolute for $\Sigma^B_0$ formulas in the expanded function language. True universal closures of such formulas hold in $\mathcal H$. If a theory $T$ in the original language holds in all these hulls and $T$ proves
+\[
+ \forall X\exists Y_1,\ldots,Y_j\ \varphi(X,Y_1,\ldots,Y_j)
+ \quad (\varphi\in\Sigma^B_0),
+\]
+a finite list of tuples of named-function terms covers all standard $X$, and there is a witness function in the specified circuit class.
+\end{lemma}
+\begin{proof}
+Fixed compositions preserve the classes because all intermediate lengths and numerical values are bounded by fixed polynomials. A polynomial change of budget changes only the constant in the stretched-log bound, or preserves a subpower bound. In the subpower class a maximum over finitely many family bounds is still subpower. For bounded-number formulas, bounded number quantifiers expand to polynomial numbers of gates at fixed depth; tests of length and unary arithmetic are ordinary constant-depth Boolean computations (one can select among all polynomially many tuples of unary numerical inputs). Parallel length-case selection implements all fixed arithmetic and string-packing tests. Least numerical witnesses of any such fixed bounded-number formula, with a default off the existence premise, are again named functions: compute the truth values in parallel and select the minimal passing index. Consequently truth of bounded-number subformulas is preserved between $\mathcal H$ and $\mathcal M$ by induction on formulas; in the quantification step the least numerical witness belongs to $\mathcal H$. This relies on a fixed formula, never on running an arbitrary variable code.
+
+Comprehension is witnessed by the parallel bit function for each bounded-number formula, with the true string length computable by choosing the last one-position (or zero). Bounded-number induction follows by finding any first counterexample below a supplied failure index. The remaining basic axioms of $\V$ are inherited by universality or bounded-number absoluteness. All universal closures of bounded-number truths likewise descend from $\mathcal M$.
+
+If no finite list of terms covers every standard input, add a new constant $c$ and the failure of $\varphi$ for every named-function term tuple evaluated at $c$ to the elementary diagram of $\mathcal S$. Finite satisfiability follows from the lack of any covering list. Compactness gives an elementary extension satisfying these failures. Its term hull generated by $c$ models $T$ and contains no witness for the displayed theorem, by absoluteness, contradiction. Thus finitely many candidate terms suffice. Evaluate them in parallel, inspect the fixed bounded-number tests, and return the first passing tuple. This selection remains in the same class by closure. No output length bound was required in the original formula; the bound follows from the named terms.
+\end{proof}
+
+A \emph{separate fixed-machine prefix grant} fixes a standard valid program $P$ and uses a pure bounded-number graph for a prefix time $f(n)$, total and functional on the standard relevant inputs, with $0\leq f(n)\leq Q(n)$. It asserts that the execution tableau of $P$ exists through that time for the stipulated pure input guard. In our subpower version assume $f(n)=n^{o(1)}$ (equivalently, $f(n)\leq n^\varepsilon$ eventually for every $\varepsilon>0$). The function need not be monotone. Every dynamic tableau bit at length $n$ depends on at most the first $f(n)$ raw input bits, since the input head starts at the left sentinel and moves by at most one cell per step. Static fields for $P$ are fixed or copied. For fixed lengths and offsets, one arbitrary small gate gives each dynamic output bit; the pure graph of the selected time is a bounded-number check, and ordinary parallel length selection packs the entire polynomial-length trace. Indeed $\max_{n\leq u}f(n)=u^{o(1)}$: for each $\varepsilon>0$ bound all sufficiently large $n$ by $n^\varepsilon$ and absorb the finitely many remaining values. Therefore the canonical prefix-witness function for each separate grant belongs to $\mathcal C_{<1}$, and Lemma~\ref{lem:hull} shows that its trace existence assertion descends to the hull. This also holds for separately fixed stretched-log prefix guards with time $\exp(O((\log u)^\alpha))$ in $\mathcal C_\alpha$. Crucially this is not one uniform axiom supplying traces for arbitrary variable programs of unrestricted length.
+
+\begin{theorem}[All separate subpower grants]\label{thm:subpower}
+Let $T$ be $\V$ with all the separate fixed-machine subpower prefix grants just specified, and optionally all true universal closures of pure bounded-number formulas. Then $T\nvdash L^+$. Under the truth assumption of Proposition~\ref{prop:truth}, or merely the standard truth of $L_2$, $L^+$ is independent of $T$.
+\end{theorem}
+\begin{proof}
+The hull of $\mathcal C_{<1}$ realizes $T$, as just shown. A proof of $L^+$ would therefore supply a witness function in this circuit class by Lemma~\ref{lem:hull}; its bounded tests check that the supplied trace is exact, rather than computing that trace. We reduce iterated permutation multiplication to this witness function.
+
+Let $W$ run through powers of two and prepare programs with $q=W^2$ states, $h=\lfloor\log_2(q)/4\rfloor$, and $k=\lfloor\log_2 W/2\rfloor$. In the first part of a table install a binary trie through $h$ input bits. For each raw word of length at most $h$ that is a satisfiable formula, hardwire a verifying assignment, which has length at most the formula length. There is no algorithmic claim for this choice of constants: the family of tables is nonuniform. Starting from the physical left sentinel, move right in update one and scan one input bit per subsequent update. If a right sentinel is encountered by the trie, run the selected output chain and accept (reject if there is no verifying assignment). Even allowing a separate dispatch and final accept update, this takes at most $2n+3\leq(n+2)^2$ for $n\leq h$, including the empty word. Storing the trie and separate output chains uses $O((h+1)2^h)=o(q)$ live states.
+
+If bit $h+1$ exists, enter vertex one of a state-layered permutation chain at update $h+2$. The chain contains $k$ arbitrary width-$W$ permutations. For a state in layer $j$ representing vertex $v$, the table row moves to the vertex prescribed by $\pi_{j+1}(v)$ in the next layer, independently of the scan triple. Hence at update $h+2+k$ the live terminal state identifies the product endpoint. Reject on the next update. These $O((k+1)W)=o(q)$ states fit the reserved table; pad with legal unreachable rows. No output is emitted on long inputs and the work heads and cells can remain untouched. Each transition observes the actual input sentinel or bit, with input head legally stalled or moving at most one cell. For every $n>h$ the final reject update $h+3+k$ is before or on $Q(n)$. Thus every genuine full failing trace on a good input is from the long branch, and its live endpoint field is present.
+
+The marked code has size $m+1=\operatorname{poly}(W)$ with $m=q+1+36q(b+12)$. The map from one-hot permutation matrices to the code is an ordinary constant-depth polynomial-size Boolean serializer: every variable destination bit of a chain row is the OR over a fixed subset of its one-hot row entries, while trie, action, padding and layout bits are constants. All $36$ rows per state are supplied; this is not an oracle model with variable-size instructions. Apply the hypothetical witness function to this code, check the conjunction in \eqref{eq:lplus} if necessary, and project the indicator of endpoint one at update $h+2+k$ from the supplied tableau. The one-hot field and time index are known at each size; packing or length cases can be selected in constant depth and polynomial size. The result computes $\PMM(W,k)$ on its full permutation promise.
+
+Because $m=\operatorname{poly}(W)$, the resulting fixed-depth polynomial-size circuit has arbitrary gate fan-in $W^{o(1)}$. This contradicts Theorem~\ref{thm:circuit-intro}. Nonprovability is unconditional. All the axioms of $T$ are true in the standard interpretation, including the prefix grants, so truth of $L_2$ excludes a proof of the negation by soundness, as does $\Pclass\ne\NP$ by Proposition~\ref{prop:truth}.
+\end{proof}
+
+\begin{remark}
+The argument relies on the complete positive trace witness; the hard family deliberately rejects every long challenge. An ordinary refuter that need not supply a trace has no difficulty selecting a long positive tautology for these particular programs. Thus no unrestricted polynomial-time refuter obstruction, no proof about the pure negative sentence, and no transfer to a theory with all polynomial-time functions follow merely by erasing the trace predicate.
+\end{remark}
+
+\section{A dense hierarchy of same-interpreter prefix theories}\label{sec:hierarchy}
+We construct the chain in Theorem~\ref{thm:main-intro}. Write $\bits(v)$ for the ordinary binary bit length of a number, zero when $v=0$. This is available as a total functional bounded-number graph in the language of $\V$: use the bounded graph $D(i,z)$ of $z=2^i$ from bounded arithmetic, with its successor and product laws (the bounded exponent construction in \cite[Section~3.3.3, Exercise~3.53; Chapter~VIII, Corollary~8.77]{cn}). For $v>0$ find the largest witnessed power at most $v$, or the first witnessed power $z$ with $z\leq v<2z$, by bounded search. If no such crossing occurs, bounded induction using doubling supplies a witnessed power below $v$ at every exponent up to $v+1$, contradicting the lower bound on the powers. The crossing exponent plus one is $\bits(v)$; the zero case is separate. Subsequent uses of exponent laws need only powers bounded by explicit polynomial expressions in numeric input parameters, not total unbounded exponentiation. Equivalently the bit-length graph can be obtained by a bounded maximum from the number-sort BIT predicate of \cite{cn}.
+
+For a rational $\alpha=p/d\in(0,1]$ with positive standard integers $p,d$, use the pure bounded-number guard
+\[
+ G_\alpha(r,x) :\quad r\leq x\ \wedge\ \bits(r)^d\leq\bits(x)^p .
+\]
+Here $x\geq1$, and only the constants $p,d$ vary between axioms.
+
+\subsection{The interpreter and trace grants}
+Let $C_0$ be the raw 24-bit clause $(x_1\vee\neg x_1)$ and $C_1$ the reverse literal order $(\neg x_1\vee x_1)$. Their sixth bits (one-based) are respectively 0 and 1. For a string $X$ and positive number $x$ use the concatenation of $x$ blocks $C_{X(i)}$, for $0\leq i<x$ and absent bits of $X$ read as zero. This is a tautological word of raw length $24x$, with maximum index one and supplied assignment 1. It is constructed by bounded comprehension. The first update is the move off the left sentinel.
+
+Define a single fixed interpreter $B$, independent of $p,d$. The following ten commands are encoded by distinct four-bit opcodes in the displayed order (each bit-parameter command contributes two opcodes):
+\begin{center}
+\begin{tabular}{ll}
+$\mathrm{Load}(b)$ & write $b$ on source, move its head right;\\
+$\mathrm{BackS}$ & move source head left;\\
+$\mathrm{Begin}(b)$ & select AND if $b=1$, OR if $b=0$; set accumulator to $b$;\\
+$\mathrm{Read}(b)$ & if $b=1$, combine the scanned source bit into the accumulator;\\
+ & in either case move source head right;\\
+$\mathrm{Put}$ & write accumulator to destination and move its head right;\\
+$\mathrm{BackD}$ & move destination head left;\\
+$\mathrm{Swap}$ & exchange source and destination roles.
+\end{tabular}
+\end{center}
+The source and destination are initially work tapes A and B, with a role flag in control; unmentioned cells or heads are unchanged. An unused opcode is a no-op, and a blank in a data read defaults to zero. Encode a command by four tautology blocks, so it occupies 96 input bits. On every data bit the input advances right. Control keeps the phase mod 96 and the bits read at positions 6, 30, 54, 78, executing the associated action on the 96th bit only. On the right sentinel in any phase emit one 1-bit and accept. All listed actions require at most one unit motion per head and two writes; use unchanged scanned symbols for preservation. Thus this is one finite valid native table, with all $36$ rows per state completed (unneeded scan cases use fixed legal defaults). On every nonempty word of the block family it succeeds at $24x+2$, including incomplete trailing commands; none of those partial commands has any work action. Its supplied verifying assignment is precisely its single emitted bit.
+
+The axiom $B_\alpha$ grants the prefix tableau for this exact table $B$ through time $1+24r$ on the encoded good pair, whenever $G_\alpha(r,x)$. It is an unconditioned prefix grant under that guard, not a grant conditional on an available success tableau. It is true in the standard model. When $r=0$ the prefix is the first sentinel update. The time is allowed by the native deadline because $r\leq x$.
+
+\begin{lemma}[Polynomial padding of the guard]\label{lem:padding}
+For fixed $D\geq1$ there exists a fixed $K$ such that $\V$ proves, for $x\geq r\geq1$,
+\[
+ G_\alpha(r,x)\ \,\wedge\,\ r'\leq(2r+2)^D
+ \quad\Longrightarrow\quad G_\alpha(r',(2x+2)^K).
+\]
+\end{lemma}
+\begin{proof}
+By the bounded power graph the powers $2^{\bits(r)}$ and $2^{\bits(x)}$ have witnesses bounded by $2r$ and $2x$, respectively; comparisons to the predecessor powers follow from the crossing definition. In particular $2r+2\leq4r<2^{\bits(r)+2}$, and raising this witnessed upper bound to the fixed power $D$ gives $\bits(r')\leq D(\bits(r)+2)\leq3D\bits(r)$ if $r'>0$. All required powers, including the lower threshold, follow by the product and descent laws applied to the bounded witnesses. On the other hand $(2x+2)^K\geq(2^{\bits(x)})^K$ gives $\bits((2x+2)^K)\geq K\bits(x)$. Take $K\geq D$ with $K^p\geq(3D)^d$. Then $r'\leq(2x+2)^K$ and
+\[
+ \bits(r')^d\leq (3D)^d\bits(r)^d
+ \leq K^p\bits(x)^p
+ \leq \bits((2x+2)^K)^p.
+\]
+For $r'=0$ the bit-length inequality is immediate. All exponentiations in this derivation are comparisons with witnessed powers bounded by the displayed polynomial bounds; there is no use of a total unbounded exponential function.
+\end{proof}
+
+\subsection{Simulation by the same interpreter}
+For each fixed valid standard program $E$ let $E_\alpha$ be the corresponding prefix grant on the same tautology block family with $E$ in place of $B$. We also use a scheme $U_{\alpha,C}$ (one axiom for each standard constant $C\geq1$) allowing variable code $E$ on any marked raw pair of formula length $n$ and requiring actual prefix time $t$ under
+\[
+ n\leq x,\quad t\leq Q(n),\quad
+ G_\alpha(t,x),\quad |E|\leq(2t+2)^C .
+\]
+Here $x$ is a supplied host-size parameter; the requested trace is of the original program on its original raw input, not on the padded interpreter's input. We may restrict the grant to $\Good$ or allow all unambiguous pairs with a specified malformed-pair default.
+
+\begin{lemma}[Same interpreter transfer]\label{lem:comp}
+For any rational $0<\alpha\leq1$ in the stated language, $\V+B_\alpha$ proves every $E_\alpha$ and $U_{\alpha,C}$ separately. In particular it is deductively equivalent to $\V+\{E_\alpha:E\text{ a fixed valid standard program}\}$.
+\end{lemma}
+\begin{proof}
+We describe the required bounded comprehensions and inductions. A trace request through $t\geq1$ has work positions and output length at most $t$. The input head is at most $\min(n+1,t)$. For the active configuration use one-hot state and head arrays, read-only symbols for input positions $0,\ldots,t+1$ with the actual sentinel positions determined by comparison with $n$, both ternary work arrays through $t$, and the output fields through $t$. Bits beyond the right sentinel are unused; no later input bits are guessed or supplied. Under the code guard the static table and state array have size polynomial in $t$. The width certificate of Section~\ref{sec:machine} is constructible from bounded digit and power witnesses through $2(q+1)$ using increment and leading-bit conditions; select valid table or frozen rejecting default by bounded tests. For zero time all fields of the initial trace, including the static certificate, can be supplied directly by bounded comprehension.
+
+The next dynamic row is a constant-depth Boolean circuit of polynomial size in the size of this active representation. To construct it, for each output-position bit use the fixed bounded-number formula testing the preceding state, head indices, scanned symbols, the corresponding row, new destination, new head or unchanged tape cell, and output action. The halt branch copies the row. Each subformula becomes bounded gates over its number ranges, with fixed numerical comparisons wired as constants and previous-row bit accesses as literal inputs. Alignment uses a constant number of copy layers. Replace each literal by a positive/negative pair and carry two complementary rails, taking the De Morgan dual for the second rail. The resulting circuit is monotone and all wiring predicates and initial rails are defined by bounded comprehension; the numerical loops of active simulation are polynomial in $t$, not $x^c$. The initialization of raw data only uses the first $t$ bits (or true walls). Unroll this fixed transition circuit through $t$ steps. Include static data as copies and use spare constant gates to make the monotone circuit layered with common width $g$ and depth $a$, both bounded by a fixed polynomial in $t$. No existential trace is used to generate the wiring. When a circuit-value array is supplied, bounded induction with that array as parameter verifies rail complementarity and the transition invariant, including stalling, frozen halts and last-step append.
+
+We give the exact execution of a dense layered monotone circuit by $B$. Let initial values be $I(u)$, gate types $A(z+1,v)$ (AND versus OR), and edge indicators $D(z,u,v)$ from row $z$ to row $z+1$, with $u,v<g$ and $z<a$. Issue $g$ loads of $I(u)$ followed by $g$ back-source commands. For every layer, and for every gate $v$ in it, issue
+\[
+ \mathrm{Begin}(A(z+1,v)),\quad
+ (\mathrm{Read}(D(z,u,v)))_{u<g},\quad
+ \mathrm{BackS}^{g},\quad\mathrm{Put}.
+\]
+At the end of the layer issue $g$ back-destination commands and one swap. The number of commands is
+\[
+ M=2g+a(2g^2+3g+1).
+\]
+All opcode bits and their layout are produced by bounded comprehension via these explicit indices. At time $1+96(2g+z(2g^2+3g+1))$ the source tape is the circuit row $z$, with both heads at zero. This invariant is proved by bounded induction in a supplied interpreter tableau. Within a gate, after $u$ reads the accumulator is the fold of the selected source values below $u$ (AND starts at one, OR at zero). The source row is undisturbed, return moves restore its head, and \texttt{Put} appends the computed bit. At the layer end the destination head returns to zero and swap makes its values the source. All operations are fixed 96-step segments, whose command effects can be checked by fixed unrolling of the corresponding rows, including the initial sentinel update. These are bounded-number inductions with the single interpreter trace parameter, not induction on existence of a growing sequence of trace strings. They apply also to empty fan-in and empty numerical ranges.
+
+The command stream occupies $r'=4M$ blocks. Since $g,a$ are polynomial in $t$, $r'\leq(2t+2)^D$ for a fixed $D$ (depending on the fixed code-size exponent $C$), with a harmless padding command if the stream is empty. By Lemma~\ref{lem:padding}, $G_\alpha(r',(2x+2)^K)$ follows from the original guard. Construct this padded tautology word with the command stream at its start and request the prefix through $1+24r'=1+96M$. Every circuit checkpoint occurs before the padding is needed, and $B_\alpha$ supplies the whole interpreter prefix. Extract the active trace's semantic rows from the circuit-value checkpoints and re-pack them by bounded comprehension into the required original tableau, preserving the original input positions and static fields, filling inactive work cells with blanks and output padding with zeros. The earlier transition invariant is exactly the target trace test. Thus $U_{\alpha,C}$ follows with the original input and clock unchanged.
+
+For $E_\alpha$ take $t=1+24r$, a fixed standard code size, and use the same padding lemma with a host budget that also dominates $24x$. The case $r=0$ is a directly supplied constant number of steps. Conversely, the scheme of separate fixed programs includes $B$ itself. Hence the claimed equivalence holds in the original language.
+\end{proof}
+
+\begin{proposition}[Endpoint]\label{prop:endpoint}
+$\V+B_1=\TV$ as deductive theories in the two-sorted language.
+\end{proposition}
+\begin{proof}
+At $\alpha=1$ the choice $r=x$ satisfies the guard. The dense-layer command stream just constructed, with $x=r=4M$ blocks (and one harmless padding command if needed), supplies the whole monotone layered circuit-value array by bounded comprehension. Thus $\V+B_1$ proves MCVP, the monotone layered circuit value axiom. Conversely bounded bit recursion constructs the dynamic trace of arbitrary valid tables and their static certificate: number rows chronologically so that each recurrence bit depends only on earlier rows, and construct the static increment certificate separately. The update predicates are the bounded formulas specified in Section~\ref{sec:machine}, and bounded induction with the resulting array verifies the initial and next-row conditions, work-position and output bounds. Replicate, truncate or reindex the array by comprehension to obtain any $B_1$ trace. The equivalences $\TV=\V+\Sigma^B_0\text{-BIT-REC}=\V+\mathrm{MCVP}$ are the characterizations in \cite[Chapter~VIII, Corollary~8.41 and Theorem~8.44]{cn}. These two implications give the stated endpoint equality.
+\end{proof}
+
+\subsection{Strictness by a finite-field calculation}
+We give the proof details because no general robust circuit obstruction at the parity or threshold level is asserted here.
+
+\begin{lemma}[Approximate parity obstruction]\label{lem:parity}
+Suppose $r=r(x)\to\infty$ and a Boolean circuit family has size polynomial in $x$, constant depth, and arbitrary-gate fan-in at most $\exp(O((\log x)^\alpha))$ for one fixed $\alpha<1$, alongside AND/OR/NOT. If $r\geq\exp(c(\log x)^\beta)$ for some $c>0$, $\beta>\alpha$, such a family cannot compute parity on $r$ independent bits. For $\alpha=0$ use bounded extra fan-in.
+\end{lemma}
+\begin{proof}
+Work over $\mathbb F_3$. For an OR of Boolean inputs use the polynomial $1-\prod_{j=1}^{\ell}(1-a_j^2)$, where the $a_j$ are independent uniformly random linear forms in those inputs. On an all-zero input it is exactly zero; on any fixed nonzero input it agrees with OR except with probability $3^{-\ell}$. Take complements for AND and use $1-z$ for NOT. For an arbitrary Boolean gate of fan-in $K$, multilinear interpolation on its Boolean cube has degree at most $K$. Choosing $\ell=O(\log x)$ makes the total probability of any incorrect gate, when applied to its true input values, at most $1/8$ by a union bound. Composition therefore yields a polynomial of degree
+\[
+ d_*\leq(K+O(\log x))^{O(1)}=o(\sqrt r)
+\]
+that, for some choice of coefficients, agrees with parity on at least $7/8$ of its inputs by averaging. In the bounded fan-in case the degree is polylogarithmic.
+
+Convert Boolean inputs and parity output to sign coordinates $z_i\in\{-1,1\}$ in $\mathbb F_3$ by affine transformations, writing $R$ for the resulting low-degree polynomial and $\prod_i z_i$ for parity in sign convention. Choose $j=\lfloor r/2\rfloor-d_*-1$. The space of multilinear polynomials of degree at most $j$ has dimension $\sum_{i\leq j}\binom ri=(1/2-o(1))2^r$, since $d_*=o(\sqrt r)$ and central binomial coefficients are $O(2^r/\sqrt r)$. Vanishing at each error point gives at most $2^r/8$ homogeneous linear constraints, so there is a nonzero such multilinear polynomial $H$ vanishing on the error set. On the sign cube,
+\[
+ HR=H\prod_{i=1}^r z_i .
+\]
+Reducing by $z_i^2=1$, the left-hand side has degree at most $j+d_*$. The right-hand side has only monomials of degree at least $r-j$, with nonzero coefficients because multiplying by all variables complements monomial supports bijectively. Since $j+d_*<r-j$, uniqueness of the multilinear character expansion on the sign cube contradicts this identity. Uniqueness follows from the invertibility of the two-point evaluation matrix over $\mathbb F_3$ and its tensor powers.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main-intro}, hierarchy and independence]
+For rational $\alpha=p/d<\beta=a/b$ in $(0,1]$, the guard implication follows within $\V$ by raising $\bits(r)^d\leq\bits(x)^p$ to the fixed exponent $b$ and using $pb\leq ad$ and the nonnegative bit lengths (handle zero separately). It gives $T_\alpha\subseteq T_\beta$. The lower inclusions from $T_0=\V$ are immediate.
+
+Fix $0\leq\alpha<\beta\leq1$. The term hull of $\mathcal C_\alpha$ realizes $T_\alpha$: for each guarded interpreter prefix the active raw input has length at most $24r=\exp(O((\log x)^\alpha))$, so the named small gates supply its canonical tableau, with all field lengths polynomially bounded in $x$. Its trace check descends as in Lemma~\ref{lem:hull}. For $\alpha=0$ there is no grant to supply. These hulls also realize optional true universal bounded-number sentences.
+
+Let $P$ be the fixed parity program on the same tautological block family. Its control advances one bit per update, maintains phase mod 24 and flips a parity flag iff the sixth bit of a block is 1. The flag at time $1+24r$ is the parity of the first $r$ data bits; a right sentinel has any fixed legal halting action. All work can remain untouched. By Lemma~\ref{lem:comp}, $T_\beta$ proves $P_\beta$. Suppose $T_\alpha$ proved the same grant. Use Lemma~\ref{lem:hull} to obtain a witness function for its pure bounded trace test (return a dummy when the guard is false). At standard sizes $x\to\infty$ choose $r=2^{\lfloor\bits(x)^\beta\rfloor-1}$, which fits $r\leq x$ and satisfies $G_\beta(r,x)$ at all sufficiently large $x$. Vary the first $r$ bits of $X$ freely, padding the remaining coordinates below $x$ with zeros and setting $X(x)=1$ outside the encoded blocks to force $|X|=x+1$. The input budget is polynomial in $x$. Reading the parity state at $1+24r$ produces circuits forbidden by Lemma~\ref{lem:parity}. Thus $T_\alpha\nvdash P_\beta$, and in particular $T_\alpha\nvdash B_\beta$. Every inclusion is strict. The rational indices form a dense order, and no finite proof in the proper-stage union can derive the endpoint grant because every finite collection of its stages lies in one larger proper stage. Proposition~\ref{prop:endpoint} identifies the endpoint.
+
+For $0<\alpha<1$, the trace axiom $B_\alpha$ is realized by the subpower hull of Lemma~\ref{lem:hull}: under the guard the number of read bits is $O(\exp((\log x)^\alpha))=x^{o(1)}$ at host budget $x$, and the interpreter is fixed. This is the same polynomially packed canonical trace construction used for separately fixed-machine subpower grants. One hull realizes all proper $B_\alpha$ together. Theorem~\ref{thm:subpower} therefore gives $T_\alpha\nvdash L^+$ and nonprovability in the union, including $T_0$. Truth and soundness establish exactly the claimed conditional two-sided independence.
+\end{proof}
+
+\section{Semantic comparison, limitations and open questions}
+No additional circuit or average-case hardness assumption is needed for two-sided independence: standard truth of the native quadratic statement $L_2$ suffices, and $\Pclass\ne\NP$ is a sufficient premise. The proof of nonprovability never uses $\Pclass\ne\NP$. It uses a code family whose long branch computes a permutation product in its trace but then rejects. Thus it is an obstruction to selecting polynomial-size explicit failing witnesses by the witnessing functions of these weak theories, not a native time lower bound for the search task under arbitrary polynomial computation.
+
+The following standard-model comparison concerns an optional length guard. It is not used for Theorem~\ref{thm:main-intro}; we record the argument because a semantic equivalence does not automatically imply a weak-theory proof equivalence.
+
+\begin{proposition}[Standard semantics of finite floors]\label{prop:semantic}
+In the standard model, $L_2$ is equivalent to the assertion that every program has witnessed failures of arbitrarily large raw formula length. Hence adjoining a length constraint that is eventually satisfied for each fixed program does not change standard truth. The same applies to the positive complete-trace versions.
+\end{proposition}
+\begin{proof}
+It suffices to show that if a valid table $e$ has only finitely many failed positive raw words, then an actual native table succeeds on every positive word. Let $D$ be the finite set of all such failures and fix a verifying answer $a_F$ for each. If $e$'s emitted word through update $|F|+1$ on an $F\in D$ is not a prefix of $a_F$, construct an arbitrarily long failing word of $e$ as follows. Extend $F$ by repeated copies of a unit clause whose variable is a conflicting output index and whose sign agrees with $a_F$. If the emitted word instead extends $a_F$ with a bit at a fresh index, choose that index and the opposite sign for the appended unit; extend the supplied assignment accordingly. The first $|F|+1$ updates on any such extension see exactly the same symbols and preserve the irrevocably emitted conflict (or frozen halt). Any verifying output on the extension disagrees with the conflicting bit. The extension is positive and its length can be arbitrarily large, contrary to finiteness of $D$. Hence each answer in this finite dictionary is compatible with the emitted prefix.
+
+Now compile a finite binary trie for the dictionary. During matching data scans move the physical input head right one cell per update, simulating $e$ in product control with a virtual input head. Unit speed ensures that its virtual head cannot be ahead of the physical one. The trie control stores the entire matching raw prefix, so the scanned virtual bit is available without extra tape operations. Simulate the two work heads and cells and the output exactly; hold any simulated halt, recording its verdict and freezing its computations until a match or mismatch is resolved. On a right sentinel at the end of a listed word, at update $n+2$, stop the simulation before that update. The output through $n+1$ is compatible with the dictionary answer, so enter a finite chain emitting the remaining suffix and accepting. This finishes by $2n+2\leq Q(n)$, including the empty input, with the append and final accept combined or a silent accept on the sentinel for an empty suffix.
+
+If the trie mismatches, or if the sentinel is unlisted, hold the physical head at that position. The stored prefix and the scanned mismatch symbol suffice to continue the virtual simulation until the virtual head reaches that position. At equality switch to direct simulation on the same transition; if equality never occurs continue virtually, as all observed symbols remain in the stored prefix. Release any held halt immediately at the mismatch, or obey a subsequent halt on its own update. This release is by update $n+2\leq Q(n)$ for any unlisted word; the actual output is preserved. All control, virtual positions during the bounded matching phase, dictionary data, saturation count of emitted bits, and the finitely many suffix chains are finite. Unlisted successes of $e$ are preserved with the same deadline and physical work-tape updates. Thus the compiled valid table succeeds on every satisfiable word. The argument also covers an empty dictionary and arbitrary invalid-program defaults (which plainly have arbitrarily long failures).
+
+If $L_2$ holds, no perfect table exists, so no table can have finitely many failed positive words by the preceding construction. At each finite length there are finitely many raw words. There must therefore be witnessed failures at unbounded lengths. The converse is immediate. Standard existence and uniqueness of complete finite traces extend the conclusion to their positive formulations.
+\end{proof}
+
+An explicit blacklist of all words through a large cutoff can have exponentially many entries in the cutoff. Thus the finite-compilation argument cannot be silently used as a bounded-theory proof of a growing length-floor equivalence. Our central theorem avoids this issue by addressing the bare statement directly.
+
+The restriction argument also permits the following mixed formulations, distinct from $L^-$:
+\[
+ \forall E\exists Y,P\,
+ [\Good(Y)\wedge\Tr(E,Y,P,n+g(n))\wedge\forall Z\neg\Succ(E,Y,Z)]
+\]
+where $g$ has a pure bounded-number total functional graph, is nonnegative, nondecreasing and unbounded in the standard model, and $n+g(n)\leq Q(n)$. For completeness the modification of the proof is as follows. Choose $k=\min(\lfloor\log_2 W/2\rfloor,g(h)-2)$, ignoring finitely many small sizes, so the endpoint is already visible by the requested time for every long good input. If a finite term list always supplied a long good input with a checked prefix, the same endpoint circuit contradiction would hold; hence by compactness one obtains a hull with a parameter in the hard family of nonstandard size omitting every such term pair. The elementary extension can name the family as an extra relation, not entering comprehension. Short actual successful traces on the fixed trie, independent of the permutations, are available from an ordinary nonuniform $\AC$ term: at fixed table size hardwire every one of the polynomially many short-word traces, select by raw input equality, and use the fixed static certificate and polynomial layout. Its standard universal correctness condition descends by bounded-number absoluteness (with the family predicate restricted to the tuples under consideration). Thus short good words in the hull have a genuine supplied successful trace, so the negative tail cannot become vacuous. This yields the same conditional mixed-sentence independence on the proper stages. It does not yield nonprovability for the pure negative statement with no prefix.
+
+The main circuit obstruction fails to cover unbounded parity or threshold primitives, and the full-trace theory includes the polynomial-time evaluator for iterated permutations. Accordingly the theorem gives no nonprovability at $\mathsf V^0(2)+B_\alpha$, at $\mathsf VTC^0$, at $\TV$, or at the single-sorted $\mathsf{PV}_1$. It also does not prove the nonexistence of polynomial-time refuters on the actual raw model. Open questions include strengthening the gate obstruction while preserving the layered graph promise, and finding a genuinely different witness obstruction for full polynomial-time theories. These questions are logically separate from the fixed-program trace-totality hierarchy established here.
+
+\begin{thebibliography}{99}
+\small\setlength{\itemsep}{2pt}
+\bibitem{bip}
+P. Beame, R. Impagliazzo, and T. Pitassi.
+Improved depth lower bounds for small distance connectivity.
+\emph{Computational Complexity}, 7 (1998), 325--345.
+\href{https://homes.cs.washington.edu/~beame/papers/stconn-journal.pdf}{Author PDF}.
+
+\bibitem{rossman}
+B. Rossman.
+Formula size--depth tradeoffs for iterated sub-permutation matrix multiplication.
+\emph{Electronic Colloquium on Computational Complexity}, Report TR24-107, 2024.
+\href{https://eccc.weizmann.ac.il/report/2024/107/}{Technical report}.
+
+\bibitem{cn}
+S. Cook and P. Nguyen.
+\emph{Logical Foundations of Proof Complexity}.
+Cambridge University Press, 2010.
+\href{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}{Book draft with the cited chapter numbering}.
+
+\bibitem{pich}
+J. Pich.
+Circuit lower bounds in bounded arithmetics.
+\emph{Annals of Pure and Applied Logic}, 166(1) (2015), 29--45.
+\href{https://doi.org/10.1016/j.apal.2014.08.004}{DOI};
+\href{https://www2.karlin.mff.cuni.cz/~pich/clbaapal.pdf}{author preprint}.
+
+\bibitem{learn}
+M. L. Carmosino, V. Kabanets, A. Kolokolova, and I. C. Oliveira.
+LEARN-uniform circuit lower bounds and provability in bounded arithmetic.
+In \emph{62nd IEEE Symposium on Foundations of Computer Science (FOCS 2021)}.
+\href{https://eccc.weizmann.ac.il/report/2021/095/}{Preprint TR21-095}.
+
+\bibitem{oliveira}
+I. C. Oliveira.
+Meta-mathematics of computational complexity theory.
+\href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}, 2025.
+
+\bibitem{locality}
+L. Chen, S. Hirahara, I. C. Oliveira, J. Pich, N. Rajgopal, and R. Santhanam.
+Beyond natural proofs: Hardness magnification and locality.
+In \emph{Innovations in Theoretical Computer Science (ITCS 2020)}, LIPIcs 151, article 70.
+\href{https://drops.dagstuhl.de/storage/00lipics/lipics-vol151-itcs2020/LIPIcs.ITCS.2020.70/LIPIcs.ITCS.2020.70.pdf}{Conference paper}.
+\bibitem{majority}
+I. C. Oliveira and R. Santhanam.
+Majority is incompressible by $\mathsf{AC}^0[p]$ circuits.
+In \emph{30th Conference on Computational Complexity (CCC 2015)}.
+\href{https://www.pure.ed.ac.uk/ws/portalfiles/portal/19475092/Oliveira_Santhanam_2014_Majority_is_incompressible_by_AC0_p_circuits.pdf}{Author/institution copy}.
+
+\bibitem{muller}
+S. M\"uller.
+Polylogarithmic cuts in models of $V^0$.
+2012.
+\href{https://www.cs.toronto.edu/~smueller/Polylog%20Cuts.pdf}{Author manuscript}.
+
+\bibitem{ghasemloo}
+S. Ghasemloo and S. Cook.
+Theories for subexponential-size bounded-depth Frege proofs.
+In \emph{Computer Science Logic (CSL 2013)}.
+\href{https://drops.dagstuhl.de/opus/volltexte/2013/4204/pdf/24.pdf}{Conference paper}.
+\end{thebibliography}
+\end{document}

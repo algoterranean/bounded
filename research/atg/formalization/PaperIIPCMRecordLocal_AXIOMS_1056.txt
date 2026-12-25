@@ -1,0 +1,11 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMRecordLocal.lean:31:12: warning: This simp argument is unused:
+  PCMRecordHot.hotShape_exact
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵P̵C̵M̵R̵e̵c̵o̵r̵d̵H̵o̵t̵.̵h̵o̵t̵S̵h̵a̵p̵e̵_̵e̵x̵a̵c̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMRecordLocal.hotField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordLocal.hotField_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordLocal.tritShape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordLocal.tritShape_exact' depends on axioms: [propext]

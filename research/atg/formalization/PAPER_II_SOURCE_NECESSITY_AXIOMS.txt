@@ -1,0 +1,6 @@
+'ATG.PaperII.SourceNecessity.negative_data_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceNecessity.certificate_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceNecessity.negative_certificate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceNecessity.negative_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceNecessity.native_verdict_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceNecessity.hull_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]

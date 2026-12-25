@@ -1,0 +1,24 @@
+'ATG.PaperIPumpingNested1076.nested_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIPumpingNested1076.larger_run_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingDecomposition1076.pumping_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingDecomposition1076.decomposition_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingForwardAssembly1076.check_node_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingForwardAssembly1076.EXP_implies_Full_of_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIPumpingForwardAssembly1076.actual_pumping_equivalence_of_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIPumpingCopyLabels1076.routed_label_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingCopyLabels1076.routed_preserves_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingCopyLabels1076.copied_label_mfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingCopyLabels1076.edge_preserves_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootLabel1076.first_slot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootLabel1076.root_origin_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootCases1076.root_origin_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootPlacement1076.outside_root_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootPlacement1076.inner_root_zero_placement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIPumpingRootPlacement1076.context_root_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRootMerged1076.actual_merged_root' depends on axioms: [propext, Classical.choice, Quot.sound]

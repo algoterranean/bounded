@@ -1,0 +1,49 @@
+research/atg/formalization/PaperIIICantorCompactKernel.lean:405:4: warning: Try `simp at hbad` instead of `simpa using hbad`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATGPaperIIICantorCompactKernel.rate_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fracLE_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.validBox_den' does not depend on any axioms
+'ATGPaperIIICantorCompactKernel.fiberIndex_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberIndex_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberIndex_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_endpoint_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_endpoint_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexRat_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexBox_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexRat_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexBox_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexBox_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexRat_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexBox_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fracLT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fracLT_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.compFrac_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.compFrac_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.pointBoxAvoid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.pointBoxAvoid_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberTailAvoid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberTailAvoid_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberIndex_pointAvoid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberTailAvoid_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberTailAvoid_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_avoid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberPrefixCert_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberSearchTest_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberSearch_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.CEAbsent_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberPrefixCert_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberPrefixCert_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.fiberSearch_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.CEAbsent_implies_cantorFiber_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.indexBox_avoid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_boxes_imply_CEAbsent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIICantorCompactKernel.cantorFiber_box_effectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

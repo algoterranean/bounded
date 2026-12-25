@@ -1,0 +1,53 @@
+# R710 — Actual fair-prefix literal SAT and streaming stable-ID extension
+
+Dependencies [R702](cycle702.md), [R694](cycle694.md), [G703](../G/cycle703.md), [G711](../G/cycle711.md), [L708](../L/cycle708.md). Work on exact already emitted actual conditional source prefixes and genuine new ground substitutions, not arbitrary synthetic SAT. All new paper root status conditional as in prior R694/R702. No cofinal stage SAT or proof of original L₂. Larger 81-record emission and checked SAT complete.
+
+## 1. Verified actual 30-record stable prefix is Boolean SAT
+
+Input actual R702 encoded manifest and gzip metadata: u702_prefix_encoded_manifest.json, u702_prefix_stage.json.gz, u702_prefix_stage.cnf. This preserves the 28-record R694 actual Stream stage prefix and adds two genuine H ground records. Counts 30 records, 81 terms, 3,360 variables, 256,355 clauses. Used existing solve602.py (Sympy DPLL under 90s cap). SAT returned full assignment, saved u702_prefix_model710.json; all 256,355 clauses checked again after reloading. Exact DIMACS SHA256 4345ed8a69a2b2e2a7c1b315cf76a8d91affeeeebb86cfea48d11a4f98c7ada9. G711 independently uses this assignment for actual support. This is a genuine Boolean SAT certificate for emitted conditional finite ground constraints, not a standard numeric evaluation of c.
+
+Also implemented optional [sat710.py](../../experiments/ground_stage/sat710.py), using system native libz3.so.4 via documented C API Boolean AST and SAT tactic, no network install. It independently checked actual 30-stage satisfying assignment against same literal DIMACS (output temporary test file). Any later backend UNSAT is diagnostic without checked refutation; SAT always validated clause-by-clause and persisted with exact digest.
+
+## 2. Exact stable incremental streaming emitter
+
+Existing eager E597 stores all triples' full provenance ASTs in Python dictionaries. Full R702 five-round prefix 81 records has127 distinct terms and 3 choose(127,3)=1,000,125 transitivity clauses alone. Even 30 stage metadata raw is hundreds MB, gzip ~6MB. [incremental710.py](../../experiments/ground_stage/incremental710.py) streams only new clauses to ordered gzip JSONL while retaining old full metadata by explicit parent reference+DIMACS SHA and full old record/hash prefix. It emits complete DIMACS including identical old clause lines, and delta manifest with full terms, variable metadata, record list, prior/new clause counts, manifest/review SHA, conditional authentication. Stable original variable and clause IDs preserved. Delta and parent suffice to reconstruct every full literal clause metadata; no loss of source ASTs or provenance. This avoids retaining every new huge clause key/body in memory.
+
+Correctness relative to actual E597 build:
+- Check old metadata clause IDs and literal rows against prior DIMACS, exact record hash prefix, term set inclusion.
+- Prepopulate old variables with exact keys/IDs. Generate all equality pair variables and relation variables in same E597 canonical term/atom ordering, allocating new IDs only. Preserve actual existing gate function; old gate variable bypasses emission of its already present defining clauses.
+- New reflexivity iff its term new. New transitivity orientation iff at least one of triple terms new; all old triple orientations already present. New function congruence iff at least one of its application terms new. New relation congruence iff at least one of the relation atoms new. These iff facts follow exact E597 construction on all collected terms/relations, not an approximation or deletion of constraints.
+- Enumerate only those genuinely new rows in the same E597 global order, then actual new theorem/type-root units and recursively generated new gates in manifest order. New IDs start old_clause_count+1. Old rows never reordered. Each new metadata row has same literal provenance key, duplicate literal contraction and ID order as E597. No skipped wide constraints.
+- Full CNF header recomputed from final variable/new clause counts. Existing metadata not reauthored; full stage represented as parent metadata plus new ordered delta rows.
+
+Actual independent replay from R694 28-record to existing R702 30-record stage emitted exactly 27,758 new clauses. Every emitted metadata row compared **object-for-object** with original eager E597 stage, every variable/term/root record identical, entire full DIMACS **byte-for-byte** identical SHA above. This validates the same construction on an actual nontrivial prefix, not generic assurance. Artifacts r710_replay30/delta_manifest.json, delta_clauses.jsonl.gz and full stage.cnf.
+
+The direct 30→81 stable extension completed in r710_fair81 using exact five-round R702 manifest and registry: 127 terms, 8,220 variables, 1,001,220 clauses, 744,865 appended literal rows. Full DIMACS SHA256 e82b9d9193933c29d0afd727ef88f5f311998996e5f5516d3bb63c44b16486a2. Full CNF, complete ordered new-row provenance gzip and exact delta manifest retained. Native libz3 SAT returned and independent full literal checker accepted every one of 1,001,220 clauses; model r710_fair81/model.json binds this digest. Finite semantic native completion is L708 independently.
+
+## 3. Exact missing finder-bound projection roots selected by G711
+
+G711 finds in full verified 30 model that actual direct stream finder comparison z≤y is false (relation literal3109), although separate recursive bound relation z≤Finder694ParserB(c,Pstar(c),y) literal3108 is true. Actual bound projection helper is formed term returning y; the defining equation at this specific tuple was not selected in the finite stage. The equality variable E(B,y)=2830 exists and is false. Likewise parser actual equality at (c,c,c) variable1045 false. This is a literal root omission, not contradiction to actual PV standard theorem or 30-stage SAT. Real E597 relation congruence transports bound after B=y; G711 identifies exact stream congruence clause228549, which with reflexivity and asserted bound yields direct comparison true.
+
+[target710.py](../../experiments/ground_stage/target710.py) selects exactly two genuine **literal** instances of J06.formation.Finder694ParserB.def (shared prior-only bound projection) using the existing original bound root substitutions:
+- e=p=y=c: Finder694ParserB(c,c,c)=c, existing equality1045.
+- e=c,p=Pstar694(c),y=SmallClock606(c,p): Finder694ParserB(c,p,y)=y, existing equality2830.
+
+Exact source/formula/substitution verified against actual finder694_basis, retained conditional provenance and independent review status. No new terms, variables or gates in either root. Thus exact E597 extension appends precisely two assertion units (IDs256356 and256357) to preserved 30 CNF, no change to any old row. Target stage32 uses actual 32-record manifest. The old checked SAT assignment fails both new roots, as expected. This is a meaningful concrete induction-source closure gap: actual chosen root-bound formula does not necessarily follow the intended standard projection until its literal definition or authentic equivalent root is included. Targeted32 returned SAT with newly persisted full witness in r710_target32/model.json; native libz3 and independent literal checker accepted 3,360 variables, 256,357 clauses, SHA256 f41681f5e8df5ae52d392a6eb6a47582aa219d909370a15971979ae70398d8e8. Thus specific genuine definition repair is feasible for this finite stage. G711 independently checks direct-relation forcing and support. Conditional status preserved; no arbitrary-root extension theorem.
+
+## 4. Exact larger source dependency and native completion
+
+Full five-round actual R702 fair5 manifest 81 records =72 pv_instance, 8 type_exclusion, 1 type_valid. All 41 actual H sources included, actual selected R694 parser and Stream T_A, generated R702 nontrivial open formula T_A and literal generated finder bound, actual finite fair substitutions and types. The eight excluded term values are syntactically exact:
+
+    2, T598(c), Pstar694(c), Pred606(c), 0, c,
+    u702_1ff4caad8dff2257d71a6760889edf4cb0b81e2f444d42e05b4b389d63b64624 (actual generated nullary zero), S(0).
+
+2 is genuine empty marked pair; 0 and 1 malformed/non-Good; generated nullary zero equals 0 by actual definition; T598 reads only actual first append high bit and chooses opposite-sign one-unit checking pair; Pstar694 repeats positive unit |c| times, positive witness1 (exact source term R694); Pred(c) and c are actual numeric arithmetic terms, not opaque oracle, but their raw pair meaning depends on actual marked c code. Thus this finite exclusion menu has extremely simple dependence, unlike arbitrary future true FP terms. L708 independently constructed actual standard q41 native table with three padding variants covering all eight terms on its genuine raw inputs (including c/Pred validity/Good structure), under the same inclusive Q and output rules. With genuine paper-source theorems true in standard model, that real finite completion yields an actual standard interpretation satisfying these finite records. Conditional external authentication label unchanged; a standard semantic proof here is separate from emitting a complete Boolean solver witness. No arbitrary future menu coverage theorem follows.
+
+## 5. Current larger checks and limitations
+
+- 30 exact whole conditional CNF SAT and checked full assignment, as above.
+- Targeted32 literal CNF verified SAT (3,360/256,357), full persisted new model; actual two bound projection roots added.
+- Full81 literal stable CNF emission complete (8,220/1,001,220), ordered delta/provenance persisted; native libz3 SAT completed under 90s cap, full persisted and independently checked Boolean model. The all-81 standard finite native completion is independently justified by L708, not a claim based on a partial delta file.
+- Compact-delta metadata is not itself proof authentication, only exact literal source/CNF provenance with parent hash and explicit new rows.
+- A finite sequence or a genuine single table solving a finite menu cannot yield cofinal support for all actual term exclusions and all authentic universal roots. Even finite models found by SAT can be nonstandard symbolic quotient valuations. Original fixed L₂ independence remains open.
+
+Independent quotient check [check710.py](../../experiments/ground_stage/check710.py) also passed the complete 81-record compact delta stage: 127 actual terms, 73 equality classes, 117 distinct function keys, 14 relation keys, 76 formula gates, all 81 roots checked (72 pv_instance, 8 type_exclusion, 1 type_valid), all 1,001,220 clauses. This validates the full symbolic partial model independently of solver and streaming metadata format. It is a finite conditional witness only.

@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMIndexGate.wire_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexGate.selectGated_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

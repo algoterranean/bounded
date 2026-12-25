@@ -1,0 +1,224 @@
+{
+  "reference_matches_expected": true,
+  "rows": 36,
+  "boundary_trace": [
+    [
+      1,
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        "^",
+        "_",
+        "_"
+      ],
+      [
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      2,
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "^",
+        "0",
+        "1"
+      ],
+      [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    ],
+    [
+      3,
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        "$",
+        "_",
+        "_"
+      ],
+      [
+        3,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      4,
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        "$",
+        "0",
+        "1"
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "clocks": [
+    [
+      0,
+      3,
+      "accept",
+      "",
+      3
+    ],
+    [
+      0,
+      4,
+      "accept",
+      "",
+      4
+    ],
+    [
+      0,
+      5,
+      "timeout",
+      "",
+      4
+    ],
+    [
+      15,
+      288,
+      "accept",
+      "1",
+      288
+    ],
+    [
+      15,
+      289,
+      "accept",
+      "1",
+      289
+    ],
+    [
+      15,
+      290,
+      "timeout",
+      "",
+      289
+    ]
+  ],
+  "invalid_tables": 12,
+  "nonbinary_prefix_accepted_only_by_reference": "x1111111111111100000111001010010",
+  "short_verifier_cases": 458745,
+  "random_codes": 300,
+  "seed": 73019,
+  "escapes": {
+    "planted": "000010100101001",
+    "other": "000011100101001",
+    "tautology": "000010100101011100101001",
+    "same_witness_distinct_failures": [
+      "000010100101001",
+      "000010100101001000010100101001"
+    ]
+  },
+  "padded_one_step": [
+    [
+      1,
+      506
+    ],
+    [
+      2,
+      1011
+    ],
+    [
+      3,
+      1624
+    ],
+    [
+      16,
+      9809
+    ],
+    [
+      64,
+      43841
+    ]
+  ],
+  "transport": [
+    {
+      "bits": 1,
+      "coordinate_charge": 1,
+      "copy": 7,
+      "retain": 5
+    },
+    {
+      "bits": 2,
+      "coordinate_charge": 4,
+      "copy": 10,
+      "retain": 7
+    },
+    {
+      "bits": 8,
+      "coordinate_charge": 64,
+      "copy": 28,
+      "retain": 19
+    },
+    {
+      "bits": 64,
+      "coordinate_charge": 4096,
+      "copy": 196,
+      "retain": 131
+    },
+    {
+      "bits": 256,
+      "coordinate_charge": 65536,
+      "copy": 772,
+      "retain": 515
+    }
+  ],
+  "fresh_tuple": {
+    "m": 506,
+    "width": 2024,
+    "n": 6160050,
+    "deadline": 37946240642704,
+    "record_length": 50952912162865947,
+    "probe_order": [
+      0,
+      0,
+      2
+    ],
+    "unqueried_output": 1,
+    "planted": 3
+  }
+}

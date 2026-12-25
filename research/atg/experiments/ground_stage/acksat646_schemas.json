@@ -1,0 +1,2210 @@
+{
+  "J06.formation.AckPackBound646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckPackBound646",
+          "args": [
+            {
+              "var": "U"
+            }
+          ]
+        },
+        {
+          "fun": "smash",
+          "args": [
+            {
+              "fun": "smash",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "smash",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "3381987c0cfda88727f967db84dc976eebc90ca474d7d4588335fd31bf231fc6",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckRowB646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckRowB646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "AckPackBound646",
+          "args": [
+            {
+              "var": "U"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "d080cf049ae123ad5af5f0bb375be745af27c6103ec07988e767195c74c48de0",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckBaseG646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckBaseG646",
+          "args": [
+            {
+              "var": "U"
+            }
+          ]
+        },
+        {
+          "fun": "Cap606",
+          "args": [
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "fun": "len",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "83a2863db96cdd0d0b674c83fa6bcb5adc62421bbc6717eda3b7ad1d849250bd",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckBaseH646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y",
+      "z"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckBaseH646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            },
+            {
+              "var": "z"
+            }
+          ]
+        },
+        {
+          "fun": "If606",
+          "args": [
+            {
+              "fun": "Lt606",
+              "args": [
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "y"
+                    }
+                  ]
+                },
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "Cap606",
+              "args": [
+                {
+                  "fun": "add",
+                  "args": [
+                    {
+                      "var": "z"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "PowRec606",
+                          "args": [
+                            {
+                              "fun": "mul",
+                              "args": [
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "U"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "y"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "AckPackBound646",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "AckPackBound646",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "fun": "Cap606",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "y"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "len",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckPackBound646",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "var": "z"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "c6214bf0068523aef5b86b9daa406d0812f48f3a2f1b5e0f9408eb8ded1e979d",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckBase646.bound": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "rel": "le",
+      "args": [
+        {
+          "fun": "AckBase646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "AckRowB646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "19eefcf9eb6b31bbdb2fc321c703f3530f0d770e20c84b68469a53579fe0b914",
+    "def2_2_schema": "rec_bound"
+  },
+  "J06.formation.AckBase646.base": {
+    "kind": "pv_instance",
+    "vars": [
+      "U"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckBaseG646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            },
+            {
+              "fun": "AckRowB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckBase646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "fun": "AckBaseG646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "19eefcf9eb6b31bbdb2fc321c703f3530f0d770e20c84b68469a53579fe0b914",
+    "def2_2_schema": "rec_base_guarded"
+  },
+  "J06.formation.AckBase646.even": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            },
+            {
+              "rel": "le",
+              "args": [
+                {
+                  "fun": "AckBaseH646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "fun": "AckBase646",
+                      "args": [
+                        {
+                          "var": "U"
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckRowB646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckBase646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "mul",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckBaseH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckBase646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "19eefcf9eb6b31bbdb2fc321c703f3530f0d770e20c84b68469a53579fe0b914",
+    "def2_2_schema": "rec_even_guarded"
+  },
+  "J06.formation.AckBase646.odd": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckBaseH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckBase646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckRowB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckBase646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckBaseH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckBase646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "19eefcf9eb6b31bbdb2fc321c703f3530f0d770e20c84b68469a53579fe0b914",
+    "def2_2_schema": "rec_odd_guarded"
+  },
+  "J06.formation.AckNextG646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckNextG646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "r"
+            }
+          ]
+        },
+        {
+          "fun": "Cap606",
+          "args": [
+            {
+              "fun": "Slice606",
+              "args": [
+                {
+                  "var": "r"
+                },
+                {
+                  "fun": "mul",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "len",
+                          "args": [
+                            {
+                              "var": "U"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "Cap606",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        },
+                        {
+                          "fun": "len",
+                          "args": [
+                            {
+                              "var": "U"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "len",
+                      "args": [
+                        {
+                          "var": "U"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckPackBound646",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckPackBound646",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "len",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "7b8c9a90fde502cd6d5b1c91858c08b308fd9295e279cf5051c9f4ab6eea6e3d",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckNextH646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r",
+      "y",
+      "z"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckNextH646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "r"
+            },
+            {
+              "var": "y"
+            },
+            {
+              "var": "z"
+            }
+          ]
+        },
+        {
+          "fun": "If606",
+          "args": [
+            {
+              "fun": "Lt606",
+              "args": [
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "y"
+                    }
+                  ]
+                },
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "Cap606",
+              "args": [
+                {
+                  "fun": "add",
+                  "args": [
+                    {
+                      "var": "z"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "PowRec606",
+                          "args": [
+                            {
+                              "fun": "mul",
+                              "args": [
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "U"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "y"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "AckPackBound646",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "AckPackBound646",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "fun": "Cap606",
+                          "args": [
+                            {
+                              "fun": "Slice606",
+                              "args": [
+                                {
+                                  "var": "r"
+                                },
+                                {
+                                  "fun": "mul",
+                                  "args": [
+                                    {
+                                      "fun": "S",
+                                      "args": [
+                                        {
+                                          "fun": "len",
+                                          "args": [
+                                            {
+                                              "var": "U"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "fun": "Cap606",
+                                      "args": [
+                                        {
+                                          "fun": "Slice606",
+                                          "args": [
+                                            {
+                                              "var": "z"
+                                            },
+                                            {
+                                              "fun": "mul",
+                                              "args": [
+                                                {
+                                                  "fun": "S",
+                                                  "args": [
+                                                    {
+                                                      "fun": "len",
+                                                      "args": [
+                                                        {
+                                                          "var": "U"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "fun": "len",
+                                                  "args": [
+                                                    {
+                                                      "var": "y"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "fun": "S",
+                                              "args": [
+                                                {
+                                                  "fun": "len",
+                                                  "args": [
+                                                    {
+                                                      "var": "U"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "fun": "AckPackBound646",
+                                              "args": [
+                                                {
+                                                  "var": "U"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "fun": "AckPackBound646",
+                                              "args": [
+                                                {
+                                                  "var": "U"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "fun": "len",
+                                          "args": [
+                                            {
+                                              "var": "U"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "fun": "S",
+                                  "args": [
+                                    {
+                                      "fun": "len",
+                                      "args": [
+                                        {
+                                          "var": "U"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "fun": "AckPackBound646",
+                                  "args": [
+                                    {
+                                      "var": "U"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "fun": "AckPackBound646",
+                                  "args": [
+                                    {
+                                      "var": "U"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "fun": "len",
+                              "args": [
+                                {
+                                  "var": "U"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckPackBound646",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "var": "z"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "a45949324091ab0ab13848f4fe4bb6413371bbfe8ba9f7179d7ee9286df8cb9f",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckNextB646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r",
+      "y"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckNextB646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "r"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "AckPackBound646",
+          "args": [
+            {
+              "var": "U"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "80ec989f8da82ea8be56cb4e5989e3b76bd458b9d7d3d581e61599a6fd546e18",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckNext646.bound": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r",
+      "y"
+    ],
+    "formula": {
+      "rel": "le",
+      "args": [
+        {
+          "fun": "AckNext646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "r"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "AckNextB646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "r"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "8b0f1478c2c244a5db27251cf6938e01e6a816a5f0b5bb9fb2db40b78d596533",
+    "def2_2_schema": "rec_bound"
+  },
+  "J06.formation.AckNext646.base": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckNextG646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                }
+              ]
+            },
+            {
+              "fun": "AckNextB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckNext646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "fun": "AckNextG646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "8b0f1478c2c244a5db27251cf6938e01e6a816a5f0b5bb9fb2db40b78d596533",
+    "def2_2_schema": "rec_base_guarded"
+  },
+  "J06.formation.AckNext646.even": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            },
+            {
+              "rel": "le",
+              "args": [
+                {
+                  "fun": "AckNextH646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "r"
+                    },
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "fun": "AckNext646",
+                      "args": [
+                        {
+                          "var": "U"
+                        },
+                        {
+                          "var": "r"
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckNextB646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "r"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckNext646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "fun": "mul",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckNextH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckNext646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "r"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "8b0f1478c2c244a5db27251cf6938e01e6a816a5f0b5bb9fb2db40b78d596533",
+    "def2_2_schema": "rec_even_guarded"
+  },
+  "J06.formation.AckNext646.odd": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "r",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckNextH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckNext646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "r"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckNextB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckNext646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckNextH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "r"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckNext646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "r"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "8b0f1478c2c244a5db27251cf6938e01e6a816a5f0b5bb9fb2db40b78d596533",
+    "def2_2_schema": "rec_odd_guarded"
+  },
+  "J06.formation.AckOuterG646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckOuterG646",
+          "args": [
+            {
+              "var": "U"
+            }
+          ]
+        },
+        {
+          "fun": "AckBase646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "U"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "538cd458bbe446d973b2662f2b197737ff99e77aa941fcfb885b679dfdf25663",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckOuterH646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y",
+      "z"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckOuterH646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            },
+            {
+              "var": "z"
+            }
+          ]
+        },
+        {
+          "fun": "AckNext646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "z"
+            },
+            {
+              "var": "U"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "916b233948f869333366f25b7b5d75d655e083f0935ba88030d35154ca350501",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckOuter646.bound": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "rel": "le",
+      "args": [
+        {
+          "fun": "AckOuter646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "AckRowB646",
+          "args": [
+            {
+              "var": "U"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "0ae93e375d3d7287f5cf268a8081a2648e7a06ac5a492a6c2c6e56814ba23ded",
+    "def2_2_schema": "rec_bound"
+  },
+  "J06.formation.AckOuter646.base": {
+    "kind": "pv_instance",
+    "vars": [
+      "U"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckOuterG646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            },
+            {
+              "fun": "AckRowB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckOuter646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "fun": "AckOuterG646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "0ae93e375d3d7287f5cf268a8081a2648e7a06ac5a492a6c2c6e56814ba23ded",
+    "def2_2_schema": "rec_base_guarded"
+  },
+  "J06.formation.AckOuter646.even": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            },
+            {
+              "rel": "le",
+              "args": [
+                {
+                  "fun": "AckOuterH646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "fun": "AckOuter646",
+                      "args": [
+                        {
+                          "var": "U"
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckRowB646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckOuter646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "mul",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckOuterH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckOuter646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "0ae93e375d3d7287f5cf268a8081a2648e7a06ac5a492a6c2c6e56814ba23ded",
+    "def2_2_schema": "rec_even_guarded"
+  },
+  "J06.formation.AckOuter646.odd": {
+    "kind": "pv_instance",
+    "vars": [
+      "U",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "AckOuterH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckOuter646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckRowB646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "AckOuter646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckOuterH646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "AckOuter646",
+                  "args": [
+                    {
+                      "var": "U"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "0ae93e375d3d7287f5cf268a8081a2648e7a06ac5a492a6c2c6e56814ba23ded",
+    "def2_2_schema": "rec_odd_guarded"
+  },
+  "J06.formation.AckDiag646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "H",
+      "U"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckDiag646",
+          "args": [
+            {
+              "var": "H"
+            },
+            {
+              "var": "U"
+            }
+          ]
+        },
+        {
+          "fun": "Slice606",
+          "args": [
+            {
+              "fun": "AckOuter646",
+              "args": [
+                {
+                  "var": "U"
+                },
+                {
+                  "var": "H"
+                }
+              ]
+            },
+            {
+              "fun": "mul",
+              "args": [
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "len",
+                      "args": [
+                        {
+                          "var": "U"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "Cap606",
+                  "args": [
+                    {
+                      "fun": "len",
+                      "args": [
+                        {
+                          "var": "H"
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "len",
+                      "args": [
+                        {
+                          "var": "U"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "AckPackBound646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            },
+            {
+              "fun": "AckPackBound646",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "c7038534abeb977fc849e6d304bed44335778193fb08cd6a4ba6a60d779d9b6c",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.AckClock646.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "a",
+      "H",
+      "U"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "AckClock646",
+          "args": [
+            {
+              "var": "a"
+            },
+            {
+              "var": "H"
+            },
+            {
+              "var": "U"
+            }
+          ]
+        },
+        {
+          "fun": "Eq606",
+          "args": [
+            {
+              "fun": "PowSat630",
+              "args": [
+                {
+                  "var": "a"
+                },
+                {
+                  "fun": "len",
+                  "args": [
+                    {
+                      "var": "U"
+                    }
+                  ]
+                },
+                {
+                  "fun": "AckDiag646",
+                  "args": [
+                    {
+                      "var": "H"
+                    },
+                    {
+                      "var": "U"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "len",
+              "args": [
+                {
+                  "var": "U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "24a2de9937ecc35c410ee78486baa2aadd00af823ecd80b6437a47099c528362",
+    "def2_2_schema": "term_definition"
+  }
+}

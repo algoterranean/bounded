@@ -1,0 +1,12 @@
+'ATG.PaperII.LiteralStandardSeparation.std_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.std_marked_sat' depends on axioms: [propext]
+'ATG.PaperII.LiteralStandardSeparation.std_literal_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.literal_standard_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.LiteralStandardSeparation.literal_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]

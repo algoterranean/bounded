@@ -1,0 +1,8 @@
+'PaperI.AdviceTheory.hull_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.finite_env_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.adequate_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.hull_satisfies_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.hull_terminal_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.std_native_grant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.std_satisfies_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceTheory.terminal_independence_if_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,204 @@
+{
+  "binding": {
+    "dimacs_sha256_raw": "4d985df35ab4a65169d96bca6fa64d1e47b5556e272d18e3ad7e8e7f08a207f6",
+    "manifest_sha256_raw": "1704d1843aba2fc33f5ecda2ead0c4e078710dca4c5acfc2ac76e97d8e543e13",
+    "supplied_input_manifest_sha256": "52e3a5f297b5ba4c12d8ad3e2ccea3ba3675e06b87e3eaf7eddf343b2d85d9ce"
+  },
+  "certificate": {
+    "dual_support": [
+      [],
+      [
+        1
+      ],
+      [
+        26
+      ],
+      [
+        50
+      ],
+      [
+        73
+      ],
+      [
+        95
+      ],
+      [
+        116
+      ],
+      [
+        136
+      ],
+      [
+        155
+      ],
+      [
+        173
+      ],
+      [
+        178
+      ],
+      [
+        190
+      ],
+      [
+        196
+      ],
+      [
+        206
+      ],
+      [
+        207
+      ],
+      [
+        221
+      ],
+      [
+        235
+      ],
+      [
+        246
+      ],
+      [
+        248
+      ],
+      [
+        260
+      ],
+      [
+        271
+      ],
+      [
+        281
+      ],
+      [
+        290
+      ],
+      [
+        298
+      ],
+      [
+        304
+      ],
+      [
+        305
+      ],
+      [
+        310
+      ],
+      [
+        311
+      ],
+      [
+        314
+      ],
+      [
+        316
+      ],
+      [
+        320
+      ],
+      [
+        323
+      ],
+      [
+        325
+      ],
+      [
+        328
+      ],
+      [
+        329
+      ],
+      [
+        332
+      ],
+      [
+        333
+      ],
+      [
+        335
+      ],
+      [
+        337
+      ],
+      [
+        340
+      ],
+      [
+        406
+      ],
+      [
+        443
+      ],
+      [
+        466
+      ],
+      [
+        472
+      ],
+      [
+        477
+      ],
+      [
+        481
+      ],
+      [
+        483
+      ],
+      [
+        487
+      ],
+      [
+        490
+      ],
+      [
+        493
+      ],
+      [
+        495
+      ],
+      [
+        498
+      ],
+      [
+        501
+      ],
+      [
+        503
+      ],
+      [
+        504
+      ],
+      [
+        505
+      ]
+    ],
+    "kind": "constant_outside_span"
+  },
+  "schema": "g599-macaulay-certificate-v1",
+  "scope": "Boolean certificate only; PV axiom provenance not authenticated by this checker",
+  "stats": {
+    "active_monomial_rows": 56,
+    "all_literal_multiplier_columns": 110,
+    "basis_monomials": 506,
+    "clauses": 12371,
+    "constant_augmented_rank_producer": 56,
+    "full_ambient_packed_basis_bits_bound": 30855,
+    "gaussian_column_xors": 0,
+    "generated_columns": 55,
+    "k": 1,
+    "limits": {
+      "max_basis": 150000,
+      "max_columns": 1000000,
+      "max_expansion": 65536,
+      "max_packed_bits": 1073741824,
+      "max_term_visits": 16000000
+    },
+    "max_column_expansion_terms": 2,
+    "n": 505,
+    "out_of_order_clauses": 12316,
+    "rank_producer": 55,
+    "solve_seconds": 0.0149,
+    "worst_case_packed_basis_bits": 6105
+  }
+}

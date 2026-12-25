@@ -1,0 +1,113 @@
+{
+  "stage": "finder694_parser_stage/stage.json",
+  "conclusion_formula": {
+    "eq": [
+      {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "const": "c"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "c"
+          }
+        ],
+        "fun": "CnfRec606"
+      },
+      {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "const": "c"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "CnfInit606"
+      }
+    ]
+  },
+  "conclusion_literal": 1020,
+  "assumption": -1020,
+  "proof": [
+    {
+      "clause_id": 42754,
+      "unit": 1055
+    },
+    {
+      "clause_id": 42770,
+      "unit": 1060
+    },
+    {
+      "clause_id": 42771,
+      "unit": 1010
+    },
+    {
+      "clause_id": 42775,
+      "unit": 1061
+    },
+    {
+      "clause_id": 42757,
+      "unit": 1056
+    },
+    {
+      "clause_id": 42769,
+      "unit": 1059
+    },
+    {
+      "clause_id": 42762,
+      "unit": 1057
+    },
+    {
+      "clause_id": 42763,
+      "unit": 1054
+    },
+    {
+      "clause_id": 42764,
+      "unit": 987
+    },
+    {
+      "clause_id": 42765,
+      "unit": 1058
+    },
+    {
+      "clause_id": 42774,
+      "unit": 999
+    },
+    {
+      "clause_id": 42758,
+      "unit": -1051
+    },
+    {
+      "clause_id": 42760,
+      "conflict": true
+    }
+  ],
+  "scope": "Local unit propagation under assumption; conditional paper-root provenance; not whole-stage UNSAT."
+}

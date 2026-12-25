@@ -1,0 +1,253 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\Clock}{\operatorname{Clock}}
+\newcommand{\Early}{\operatorname{EarlyAccept}}
+\title{Conditional Independence of a Succinctly Clocked Full SAT-Search Statement Across Bounded Arithmetic}
+\author{ATG research project\quad\textnormal{(working research note)}}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a direct nonprovability argument for one exact full formulation of
+$\mathsf P\ne\mathsf{NP}$ in every finite level of Buss's bounded-arithmetic
+hierarchy and its union. The formulation uses a succinct cofinal family of
+polynomial degrees: its clock comparator saturates at the supplied elapsed
+time, so no huge exponent or full padded run is materialized. Higher-level
+KPT witnesses admit fixed-level polynomial-hierarchy oracle algorithms.
+Their ordinary deterministic simulations have elementary time bounds over
+the finite extracted interaction. A parametrically self-identifying native
+machine computes those candidates and reuses the supplied genuine witnesses.
+Its actual short accepting counterreplies fit the succinct clock for a
+sufficiently large index. All KPT disjuncts are then false. Nonprovability is
+unconditional; conditional independence follows under $\mathsf P\ne\mathsf{NP}$.
+The result concerns this precise succinct-exponent statement, not arbitrary
+standard-equivalent formulations, the original fixed quadratic lower bound,
+or PA/ZFC.
+\end{abstract}
+
+\section{The actual full statement}
+
+Fix the original marked native SAT-search model: a deterministic finite
+source table with two ternary work tapes at true blank origins, read-only
+raw input and sentinels, unread append-only output, and inclusive terminal
+steps. A marked positive pair $Y$ gives a raw formula $F$ and a genuine
+verifying assignment $a$. The actual Good test checks satisfaction using
+the original encoding. The machine sees the raw $F$, not $a$. Let
+$\Early(E,Y,U,Z)$ check the complete actual run through its first
+accepting halt at elapsed native time $\tau=|U|\geq1$, all previous rows
+live, and actual emitted output verifies $F$. The trace test includes
+the full table/static width certificate, genuine initial rows, all
+actual updates including terminal append, and its own verifying output,
+not equality to the supplied $a$. It is polynomial-time in the supplied
+record lengths.
+
+Define in ordinary mathematics
+\[
+ d_0=1,\qquad d_{m+1}=2^{d_m},\qquad
+ Q_m(n)=(n+2)^{d_m}.
+\]
+Each fixed $m$ gives a genuine fixed polynomial clock in raw length
+$n$, and the integer degrees are cofinal. The parameter $m$ is represented
+by the length of a word $D$. The following actual comparator checks
+$\tau\leq Q_m(n)$ without computing the full tower or full clock.
+
+\begin{lemma}[Short clock comparator]
+For supplied $a\geq2,\tau\geq1,D$, the relation $\tau\leq a^{d_{|D|}}$
+is decidable in time polynomial in their actual representation sizes.
+\end{lemma}
+\begin{proof}
+Write $s_M(x)=\min(M,x)$. Binary repeated squaring and capped
+multiplication compute $P(a,M,b)=s_M(a^b)$ using only values at most
+$M$. Indeed the even step squares the preceding capped value;
+the odd step multiplies one more $a$ before capping. The elementary
+identity $s_M(xy)=s_M(s_M(x)s_M(y))$ for nonnegative integers justifies
+those steps. The intermediate product uses at most the sum of the
+input bit lengths before its cap, so the algorithm is polynomial in
+the supplied binary lengths.
+
+Compute $q_0=1$ (or $s_\tau(1)$), and for $j=0,\ldots,|D|-1$
+put $q_{j+1}=P(2,\tau,q_j)$. Inductively $q_j=s_\tau(d_j)$:
+when $d_j<\tau$ the preceding exponent is exact; otherwise both
+the actual next tower and $2^\tau$ reach the cap. Finally check
+$P(a,\tau,q_{|D|})=\tau$. If $d_m\geq\tau$ the truncated exponent
+still suffices since $a\geq2$; otherwise it is exact. All intermediate
+values and all exponent inputs are bounded by $\tau$ except the
+supplied base. There are only $|D|$ capped tower steps. This proves
+the stated ordinary computational bound, not existence of an
+uncapped tower within a weak theory.
+\end{proof}
+
+Let $\Clock(a,\tau,D)$ denote that fixed FP comparator. Use the precise
+original numeric/word coding and a fixed bounded-arithmetic definition
+of these polynomial-time tests. The new full succinct-exponent sentence is
+\begin{equation}\label{theta}
+\Theta:=\forall E,D\ \exists Y
+\left[
+ \Good(Y)\wedge\forall U,Z\,
+ \neg\bigl(|U|\geq1\wedge
+ \Clock(n(Y)+2,|U|,D)\wedge\Early(E,Y,U,Z)\bigr)
+\right].
+\end{equation}
+There is no demanded certificate of the full value $d_m$, or of
+$Q_m(n)$, anywhere in this statement.
+
+\begin{theorem}[Full finite hierarchy]
+For each fixed $i\geq1$, $T_2^i\nvdash\Theta$ and $S_2^i\nvdash\Theta$
+in the indicated exact one-sorted original-language representation.
+Their increasing union also does not prove $\Theta$.
+The nonprovability does not assume $\mathsf P\ne\mathsf{NP}$.
+The exact corresponding all-outer-string RSUV representation is likewise
+unprovable in each finite $V^i,TV^i$ and their increasing unions.
+\end{theorem}
+
+\section{Proof-sensitive finite witnessing}
+
+Fix an ordinary $i\geq1$ and suppose $T_2^i$ proves the entire single
+sentence (\ref{theta}). We do not specialize $m$ before extracting
+witnesses. Buss's account of the KPT witnessing theorem, Theorem 22,
+allows the unbounded $\forall x\exists y\forall z$ prefix with a
+$\Sigma_{i+2}^b$ matrix, giving finitely many functions definable at
+the $\Sigma_{i+1}^b$ level; Theorem 18 identifies their standard
+computational class with $\mathsf{FP}^{\Sigma_i^p}$.
+See \cite[pp. 19--21, Theorems 18, 21 and 22]{buss}.
+Equivalently use the conservative universal function expansion of
+$T_2^i$ described there. The fixed FP matrix of (\ref{theta})
+has a bounded $\Delta_1^b/\Sigma_1^b$ representation by the usual FP
+definability theorem in $S_2^1$. Thus it fits the actual witnessing
+hypotheses. Word tuples are encoded with a fixed polynomial-time
+framing. No conservation of arbitrary unbounded sentences to
+bare $\PV$ is being used.
+
+The extracted functions $h_1,\ldots,h_k$ have fixed algorithms, fixed
+oracle levels and fixed complexity constants. Their standard
+KPT disjunction is universally true, with candidates
+\[
+ Y_j=h_j(E,D,H_1,\ldots,H_{j-1}),\qquad H_j=(U_j,Z_j).
+\]
+Every one of the fixed $\mathsf{FP}^{\Sigma_i^p}$ algorithms admits an
+ordinary deterministic simulation in $2^{\operatorname{poly}(L)}$ time:
+a fixed PH-level query has polynomial-length quantified strings
+with a fixed number of alternations, which can be exhaustively
+evaluated; the oracle machine makes polynomially many queries.
+Thus no actual native oracle or collapse of PH is assumed.
+
+\section{Self-code, finite simulations and domination}
+
+Use an explicit ordinary polynomial-time constructor $C(p,s,D)$ for
+a native table that initializes its genuine work tapes with the fixed
+program and its literal parameters $s,D$, then executes a fixed
+universal two-work-tape interpreter. Ordinary polynomial interpreter
+overhead suffices; charge all physical rows and state widths in
+the actual serialized table. Let $p$ compute the exact marked code of
+$C(s,s,D)$ from its own supplied descriptor $s,D$ and run the stage
+loop below. Fix $s$ to be the code of $p$. On a given $m$ use an
+actual word $D$ of length $m$ and native machine
+$E_m=C(s,s,D)$. It computes its own exact marked table using the
+deterministic source constructor, so the use of self-code requires
+no unrestricted efficient fixed-point theorem.
+
+On its actual raw input $F$, the program computes the extracted
+candidates in order with the full literal prior replies. If $Y_j$
+is Good and its raw formula $F_j$ is the current input, the machine
+outputs the term-supplied genuine verifying assignment and accepts.
+An invalid candidate gets a fixed dummy counterreply. For a Good
+nonmatch, simulate this same exact compiled machine on $F_j$ to
+actual terminal acceptance; use its real elapsed time word $U_j$
+and complete checked early trace $Z_j$ as the deterministic reply.
+
+This recursion terminates by external induction on the fixed finite
+query index. Execution on $F_j$ either matches an earlier duplicate
+positive candidate with a genuinely verifying output, or recomputes
+the identical earlier replies and matches $j$ before attempting
+its own reply. Earlier nested simulations are already known to
+terminate. Canonical replies are independent of current external input
+except that a match halts before generating its own reply. Replies
+are defined even when the real elapsed time exceeds the intended
+clock; the comparator need not yet hold during the induction.
+
+Charge literal table construction, actual term computations, native
+execution and interpreter overhead, all earlier recomputations,
+short-trace recording and actual word lengths. There is a fixed
+$C$ depending on the hypothetical proof and implementations such that
+the finite-stage costs can be bounded by
+\[
+ S_0\leq(m+C)^C,\qquad
+ S_j\leq 2^{(m+S_{j-1}+C)^C}.
+\]
+Indeed the fixed oracle-term algorithms now have ordinary deterministic
+exponential-in-polynomial cost in their fully represented arguments;
+all earlier matching-run simulations and actual trace recordings
+have polynomial overhead in their already bounded runtimes.
+For fixed $k$, this is a tower of fixed height in a polynomial of $m$.
+
+Write $T_0(x)=x$ and $T_{r+1}(x)=2^{T_r(x)}$. For sufficiently
+large inputs each above recurrence adds at most two tower levels,
+so $S_k\leq T_h(m+C')$ for some fixed $h,C'$. But
+$d_m=T_m(1)=T_h(T_{m-h}(1))$, and $T_{m-h}(1)$ eventually strictly
+exceeds any fixed polynomial of $m$. Choose standard $m$ large
+after the hypothetical single proof. Every actual accepting time
+then satisfies $\tau_j\leq S_k<2^{d_m}\leq(n_j+2)^{d_m}$.
+The genuine short trace and actual comparator make the matrix false
+on each Good candidate, and the other candidates fail Good.
+This contradicts the universal standard truth of the extracted KPT
+disjunction.
+
+Thus $T_2^i$ cannot prove the exact sentence for any fixed $i$.
+The result for $S_2^i$ follows by inclusion; any finite proof in
+their union lies at some finite level. No proof-dependent change of
+the statement, enormous intermediate exponent, or efficient oracle
+access was used. This proves one-sorted nonprovability.
+
+\section{Truth, two-sorted levels, and limitations}
+
+Each standard fixed $m$ specifies one polynomial time bound. If a
+given native source solves every positive formula within its bound,
+simulate and verify its output to decide the NP-complete original
+raw SAT language in polynomial time. Thus P not equal NP implies
+the sentence. Conversely a polynomial-time SAT-search algorithm
+can be compiled into a single fixed native source, and some standard
+$m$ gives a cofinal degree dominating its runtime constants for all
+raw input sizes. Every positive pair then admits a genuine accepted
+early run, falsifying (\ref{theta}). Standard truth is exactly
+$\mathsf P\ne\mathsf{NP}$.
+
+For the corresponding exact all-outer-string two-sorted formula, use the
+fixed bounded original-language representation of the FP checker.
+The RSUV interpretations for $V^i$ versus $S_2^i$ and $TV^i$ versus
+$T_2^i$ are described by Cook--Nguyen \cite[Introduction and
+Section 8.7]{cooknguyen}. Under the actual interpretation the unbounded
+outer words become unbounded first-order numbers; the interior
+bounded formula has some finite bounded complexity level after
+eliminating BIT by its bounded definition. If a finite $V^i/TV^i$ proof
+existed, its actual interpreted proof would lie in some
+$S_2^i/T_2^i$. Enlarge to a finite $T_2^j$ if necessary to encompass
+the fixed bounded formula's alternation complexity for KPT. Its
+standard decoded matrix is the same FP relation. Apply the preceding
+argument. No arbitrary unbounded conservation is used. Lower
+levels follow by inclusion, as do both increasing unions.
+
+Combining nonprovability with standard truth and soundness gives
+independence, assuming $\mathsf P\ne\mathsf{NP}$, in the precise
+hierarchies and corresponding representations. The proof is not
+a solution of P versus NP. It does not assert that the ordinary
+explicit exponent statement, the fixed quadratic lower-bound
+sentence, or every standard-equivalent expression has the same
+proof-theoretic behavior. The succinct degree parameter is a
+different, cofinal representation chosen so ordinary elementary
+candidate simulations fit a genuine search budget. No PA/ZFC
+nonprovability or novelty claim is made by this working note.
+
+\begin{thebibliography}{9}
+\bibitem{buss} S. Buss, \emph{Bounded Arithmetic and Propositional Proof Complexity}, Theorems 18, 21--22.
+\url{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/marktoberdorf95/paper.pdf}
+\bibitem{cooknguyen} S. Cook and P. Nguyen, \emph{Logical Foundations of Proof Complexity}, draft, Introduction and Section 8.7.
+\url{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}
+\end{thebibliography}
+\end{document}

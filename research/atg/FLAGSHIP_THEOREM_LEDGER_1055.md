@@ -1,0 +1,9 @@
+# Flagship exact Lean status at Cycle 1055
+
+- I. Prior trace-independent clock-free decision results and proper cuts remain. Native circuit depth obstruction is now actual, not assumed; exact full HardFinite/PathOmission extraction, joint same hull packed successor and original L_j+ guarded projection need individual checking.
+- II. Prior actual conditional theorem envelope and 13/16 native kernels. Remaining verify, permit, produce still require their complete kernel signatures, not merely positive correctness or component proofs.
+- III. Actual dense rational chain, strict spectra, companion prime chains, finite mixed/D and K Boolean patterns, finite lattice operations, exact fiber counts and compact continuum complete. Actual K compact canonical c.e. effectivity is closed by checked modules; D continuum selection degree lower and rational-point uniform halting query checked. Full Turing equality requires both upper reduction and standard halting hardness, as separate obligations. The previous abstract and operative manuscript scope stays unchanged until these are closed.
+
+Checked main advances at owner freeze: I actual represented arbitrary hard successor now checked; II unrestricted verifier now checked (14/16); III actual K compact effectivity plus genuine Mathlib theorem degree sandwich, S ≤T F(A_S) ≤T S⊕H. Exact equality still needs ordinary halting representability lower bridge; Boolean upper needs explicit finite truth assignment computation.
+
+**Final I:** HardFinite is PROVEN from explicit quantified SmallAtScale (H on every exponential host scale), with one global host exponent. It feeds the actual same-hull countermodel theorem. Do not relocate the open obligation back to finite omission; now attach the actual full intended theory via cap domination and prove original guarded/normalized L_j+ bridge and standard truth condition.

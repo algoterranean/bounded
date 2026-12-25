@@ -1,0 +1,5 @@
+'ATG.PaperII.SourceCodeBudget.source_code_exact' depends on axioms: [propext]
+'ATG.PaperII.SourceCodeBudget.source_code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceCodeBudget.code_q_le_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceCodeBudget.state_literal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceCodeBudget.compiled_literal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

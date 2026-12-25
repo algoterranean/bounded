@@ -1,0 +1,66 @@
+'PaperI.PrefixInternal.mval_C' does not depend on any axioms
+'PaperI.PrefixInternal.mpow_val' depends on axioms: [propext]
+'PaperI.PrefixInternal.mspan_val' depends on axioms: [propext]
+'PaperI.PrefixInternal.childT_val' depends on axioms: [propext]
+'PaperI.PrefixInternal.env_child_val' depends on axioms: [propext]
+'PaperI.PrefixInternal.env_lift_val' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixInternal.env_bound_val' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixInternal.mroot_exact' does not depend on any axioms
+'PaperI.PrefixInternal.mterm_val' depends on axioms: [propext]
+'PaperI.PrefixInternal.mterm_trace' depends on axioms: [propext]
+'PaperI.PrefixInternal.nv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.two_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.tree_conj_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.tree_disj_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.expandM_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mspec_const' does not depend on any axioms
+'PaperI.PrefixInternal.mspec_atom' does not depend on any axioms
+'PaperI.PrefixInternal.mleaf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mspec_updateν' does not depend on any axioms
+'PaperI.PrefixInternal.mspec_boundChild' does not depend on any axioms
+'PaperI.PrefixInternal.two_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.acquire_model_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.acquire_native_model_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mul_oneI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.one_le_of_posI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.pos_of_one_leI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mul_posI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.span_posI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.span_stepI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.span_monoI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.child_loI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.child_hiI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.inside_disjointI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.root_insideI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mspec_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mparam_child' does not depend on any axioms
+'PaperI.PrefixInternal.mparam_root_unique' does not depend on any axioms
+'PaperI.PrefixInternal.spec_child_insideI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.root_ne_childI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mspec_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.pad_equationI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.pad_uniqueI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.pad_totalI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.prefix_uniqueI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.doubleI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.square_sucI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.triangular_totalI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.prefix_totalI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.recordArithmetic_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.recordArithmetic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mval_plus' does not depend on any axioms
+'PaperI.PrefixInternal.mval_times' does not depend on any axioms
+'PaperI.PrefixInternal.mval_N' does not depend on any axioms
+'PaperI.PrefixInternal.mval_zero' does not depend on any axioms
+'PaperI.PrefixInternal.mval_one' does not depend on any axioms
+'PaperI.PrefixInternal.mrecordField_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixInternal.nv_eq_iffI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixInternal.fields_pickI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mfield_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mgateCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.tree_eval_localI' does not depend on any axioms
+'PaperI.PrefixInternal.gate_root_native_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.trace_projection_v0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mGateRel_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixInternal.mrecord_formula_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

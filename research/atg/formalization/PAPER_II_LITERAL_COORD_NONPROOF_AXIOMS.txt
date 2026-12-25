@@ -1,0 +1,1 @@
+'ATG.PaperII.LiteralCoordNonproof.literal_nonproof_of_coord' depends on axioms: [propext, Classical.choice, Quot.sound]

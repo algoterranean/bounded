@@ -1,0 +1,61 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarClosed.lean:92:54: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵o̵n̵S̵,̵o̵u̵t̵e̵r̵S̵,̵S̵,̵p̵u̵s̵h̵,̵h̵i̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲o̲n̲S̲,̲ ̲o̲u̲t̲e̲r̲S̲,̲ ̲S̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲i̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarClosed.lean:120:58: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵o̵n̵S̵,̵i̵n̵n̵e̵r̵S̵,̵S̵,̵p̵u̵s̵h̵,̵h̵i̵4̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵5̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲o̲n̲S̲,̲ ̲i̲n̲n̲e̲r̲S̲,̲ ̲S̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲i̲4̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarClosed.lean:201:31: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵g̵r̵a̵m̵S̵,̵h̵i̵,̵S̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲g̲r̲a̲m̲S̲,̲ ̲h̲i̲,̲ ̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarClosed.lean:206:37: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵p̵r̵o̵j̵S̵,̵S̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲r̲o̲j̲S̲,̲ ̲S̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarClosed.grammar_invariant' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.std_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.std_total_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.cut_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.cut_total_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.N_total_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.N_total_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.outerN_eq' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.outerS_eq' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.innerN_eq' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.innerS_eq' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.validAt_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.totalAt_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.marker_eval' does not depend on any axioms
+'ATG.GrammarClosed.failAt_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.totalSentence_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.N_total_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosed.N_fail_semantics' depends on axioms: [propext, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarClosedFail.lean:57:122: warning: This simp argument is unused:
+  GG
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵S̵,̵s̵r̵,̵I̵n̵i̵t̵i̵a̵l̵E̵m̵b̵e̵d̵d̵i̵n̵g̵.̵s̵I̵m̵a̵g̵e̵,̵c̵a̵n̵o̵n̵i̵c̵a̵l̵I̵n̵c̵l̵u̵s̵i̵o̵n̵,̵S̵r̵e̵p̵,̵d̵C̵u̵t̵,̵A̵T̵G̵.̵G̵r̵a̵m̵m̵a̵r̵C̵u̵t̵.̵l̵i̵t̵e̵r̵a̵l̵G̵r̵a̵m̵m̵a̵r̵,̵w̵C̵e̵r̵t̵C̵u̵t̵,̵t̵C̵u̵t̵,̵b̵C̵u̵t̵,̵G̵G̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵5̵,̵h̵g̵,̵h̵c̵]̵[̲c̲u̲t̲S̲,̲ ̲s̲r̲,̲ ̲I̲n̲i̲t̲i̲a̲l̲E̲m̲b̲e̲d̲d̲i̲n̲g̲.̲s̲I̲m̲a̲g̲e̲,̲ ̲c̲a̲n̲o̲n̲i̲c̲a̲l̲I̲n̲c̲l̲u̲s̲i̲o̲n̲,̲ ̲S̲r̲e̲p̲,̲ ̲d̲C̲u̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲A̲T̲G̲.̲G̲r̲a̲m̲m̲a̲r̲C̲u̲t̲.̲l̲i̲t̲e̲r̲a̲l̲G̲r̲a̲m̲m̲a̲r̲,̲ ̲w̲C̲e̲r̲t̲C̲u̲t̲,̲ ̲t̲C̲u̲t̲,̲ ̲b̲C̲u̲t̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲g̲,̲ ̲h̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarClosed.std_fail_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.cut_eval_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.cut_arbitrary_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.cut_fail_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.N_fail_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosed.N_fail_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

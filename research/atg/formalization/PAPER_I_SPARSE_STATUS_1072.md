@@ -1,0 +1,11 @@
+# Cycle 1072 Rev941 sparse native separation
+Pinned Lean 4.26.0, six exact owner PASS modules, 55 named theorems, no sorryAx, frozen for independent audit. Uses original search native 36-scan tables and fixed block b=[false]. Does NOT close thm:sparse yet.
+
+- PaperISparseEnumeration1072 (11): exact MSB payload 1^r0ev, positive coefficient and invalid rejecting default, surjective index on all original literal raw E and c>0, candidate lengths and positive coefficient bound; distinguished zero word F_j=0^(2^(j+2)); actual D_s Boolean opposite real Native.step at c(n+2)^s, invalid table actual frozen reject. Standard actual diagonal error and simulation cap ≤(n+2)^(s+1). This is the semantic standard predicate, not yet a verified fixed reference native program R_s.
+- PaperISparseCounterCode1072 (8): concrete legal sparse A_J table, threshold=16, binary counter carry/rewind, terminal zero-run chain, finite hardwired D_s labels; exact q=2J+36 and actual marked code length.
+- PaperISparseCounterCarry1072 (14): real native physical growable increment, blank-origin invariant, actual writing into first blank, exact scan increment length 2*trail(a)+2 and exact next input head/tape.
+- PaperISparseAmortization1072 (10): exact one-digit potential identity, counter value/length, uniform bound elapsed≤4m+2*ones(initial), complete repeated native input advance through zero data.
+- PaperISparseCounterInit1072 (11): actual fixed threshold prefix and physical binary-16 initialization, exact 28 native updates before long counter scan.
+- PaperISparseLongScan1072 (1): complete actual long all-zero input from initial configuration through first arrival at right sentinel, correct numeric counter n, elapsed≤4n independent of J. Uniform any tape capacity T>n.
+
+Remaining: exact EOF zero-run test and stored verdict equality, early sentinel/nonzero mismatch termination and bound, genuine fixed universal native R_s implementing actual D_s at fixed polynomial degree, actual horizon/model/complete-history assembly and literal H_s and ¬T_s proof independence. Current theorem only establishes all-zero long scan through right sentinel, not full terminal verdict correctness or clock adherence. No new geometry or alternative language was used.

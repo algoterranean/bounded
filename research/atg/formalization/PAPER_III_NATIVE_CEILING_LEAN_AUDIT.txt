@@ -1,0 +1,21 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIINativeStaticChecker.canonical_rank_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeStaticChecker.rank_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeStaticChecker.full_code_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeStaticChecker.static_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeStaticChecker.TV0_native_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCeiling.word_matrix_model' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeCeiling.general_grant_check_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeCeiling.TV0_native_fixed_grant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCeilingCuts.TV0_guarded_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCeilingCuts.TV0_bareRealCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCeilingCuts.TV0_barePareto_theorems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCeilingInterval.singlePrime_strict_semantic_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+18602cd58db0a898c6c780bdf6f4423fd62887fbef7390fe6e536224142a055c  PaperIIINativeStaticChecker.lean
+97788dd467f5f2ba911440659cc06e63ed6a53bb687bf1ff6ee95b759a773e0a  PaperIIINativeCeiling.lean
+d65745720f58e59c1ce4a42c019ad480a5332211bdaca17733030b3ad8eaae19  PaperIIINativeCeilingCuts.lean
+3d37610958293fadf68c916782b67abb37eba880944dd17b7801967f715cd59d  PaperIIINativeCeilingInterval.lean
+ad9bf45fbba13f6f93cc6634ed4216274e1470945185dc312de68b4428d1084a  verify_paperIII_native_ceiling.sh

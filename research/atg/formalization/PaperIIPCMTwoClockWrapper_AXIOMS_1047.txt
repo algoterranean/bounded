@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMTwoClockWrapper.clock_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTwoClockWrapper.init_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTwoClockWrapper.full_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTwoClockWrapper.timer_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTwoClockWrapper.handoff' depends on axioms: [propext, Classical.choice, Quot.sound]

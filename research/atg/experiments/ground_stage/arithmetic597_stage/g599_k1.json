@@ -1,0 +1,156 @@
+{
+  "binding": {
+    "dimacs_sha256_raw": "20e6143e1aff734f9cb0f1c8351ac2c94a5843e0271cdc6a0708e42461b37dba",
+    "manifest_sha256_raw": "2c9e849eca6d9d67977b0bcff71cd081fdf51029f8f8afecde10ffa709d2128c",
+    "supplied_input_manifest_sha256": "d32faaa03526f4d4e5b3f18d955fe81e9424dd879afcc95ba81a50ce63d54ae4"
+  },
+  "certificate": {
+    "dual_support": [
+      [],
+      [
+        1
+      ],
+      [
+        26
+      ],
+      [
+        50
+      ],
+      [
+        73
+      ],
+      [
+        95
+      ],
+      [
+        116
+      ],
+      [
+        136
+      ],
+      [
+        155
+      ],
+      [
+        173
+      ],
+      [
+        178
+      ],
+      [
+        190
+      ],
+      [
+        196
+      ],
+      [
+        206
+      ],
+      [
+        207
+      ],
+      [
+        221
+      ],
+      [
+        235
+      ],
+      [
+        246
+      ],
+      [
+        248
+      ],
+      [
+        260
+      ],
+      [
+        271
+      ],
+      [
+        281
+      ],
+      [
+        290
+      ],
+      [
+        298
+      ],
+      [
+        304
+      ],
+      [
+        305
+      ],
+      [
+        310
+      ],
+      [
+        311
+      ],
+      [
+        314
+      ],
+      [
+        316
+      ],
+      [
+        320
+      ],
+      [
+        323
+      ],
+      [
+        325
+      ],
+      [
+        328
+      ],
+      [
+        329
+      ],
+      [
+        332
+      ],
+      [
+        333
+      ],
+      [
+        335
+      ],
+      [
+        337
+      ],
+      [
+        340
+      ]
+    ],
+    "kind": "constant_outside_span"
+  },
+  "schema": "g599-macaulay-certificate-v1",
+  "scope": "Boolean certificate only; PV axiom provenance not authenticated by this checker",
+  "stats": {
+    "active_monomial_rows": 40,
+    "all_literal_multiplier_columns": 78,
+    "basis_monomials": 341,
+    "clauses": 7020,
+    "constant_augmented_rank_producer": 40,
+    "full_ambient_packed_basis_bits_bound": 14820,
+    "gaussian_column_xors": 0,
+    "generated_columns": 39,
+    "k": 1,
+    "limits": {
+      "max_basis": 150000,
+      "max_columns": 1000000,
+      "max_expansion": 65536,
+      "max_packed_bits": 1073741824,
+      "max_term_visits": 16000000
+    },
+    "max_column_expansion_terms": 2,
+    "n": 340,
+    "out_of_order_clauses": 6981,
+    "rank_producer": 39,
+    "solve_seconds": 0.0105,
+    "worst_case_packed_basis_bits": 3081
+  }
+}

@@ -1,0 +1,46 @@
+'ATG.PaperII.SourceSectorReset.pass_length' depends on axioms: [propext]
+'ATG.PaperII.SourceSectorReset.pass_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorReset.pass_untouched' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceSectorReset.pass_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorReset.pass_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorReset.pass_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorReset.pass_preserve_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIISourceSectorResetRun.lean:31:42: warning: This simp argument is unused:
+  PCMRight.set_same
+
+Hint: Omit it from the simp argument list.
+  simp [̵S̵o̵u̵r̵c̵e̵S̵e̵c̵t̵o̵r̵R̵e̵s̵e̵t̵.̵a̵c̵t̵i̵o̵n̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵P̵C̵M̵R̵i̵g̵h̵t̵.̵s̵e̵t̵_̵s̵a̵m̵e̵]̵[̲S̲o̲u̲r̲c̲e̲S̲e̲c̲t̲o̲r̲R̲e̲s̲e̲t̲.̲a̲c̲t̲i̲o̲n̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲]̲ at h0 h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.SourceSectorResetRun.own_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorResetRun.phase_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorResetRun.start_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorResetRun.pair_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorResetRun.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceSectorResetRun.sector_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.separated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.packed_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.at_sector' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.reset_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.back_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetFive.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedResetReady.reset_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedTwinLift.lift_cfg' does not depend on any axioms
+'ATG.PaperII.SourcePackedTwinLift.live_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedTwinLift.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedTwinLift.exact_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourcePackedTwinLift.terminal_in_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIISourceGeneratedFullPacked.lean:64:17: warning: This simp argument is unused:
+  beq_eq_false_iff_ne
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵b̵e̵q̵_̵e̵q̵_̵f̵a̵l̵s̵e̵_̵i̵f̵f̵_̵n̵e̵]̵[̲h̲,̲ ̲h̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.SourceGeneratedFullPacked.generated_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceGeneratedContinuation.generated_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceGeneratedContinuation.generated_reset_anyhead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.SourceGeneratedContinuation.continue_twin' depends on axioms: [propext, Classical.choice, Quot.sound]

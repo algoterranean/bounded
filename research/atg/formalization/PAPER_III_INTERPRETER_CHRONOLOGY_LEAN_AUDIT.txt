@@ -1,0 +1,41 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIIInterpreterMemory.sameWork_refl' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.sameWork_trans' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.head_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterMemory.input_unique' does not depend on any axioms
+'ATGPaperIIIInterpreterMemory.same_pair_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterMemory.pair_transport' depends on axioms: [propext]
+'ATGPaperIIIInterpreterMemory.no_work_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.B_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.B_data_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.rule_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.command_time_next' depends on axioms: [propext]
+'ATGPaperIIIInterpreterChronology.raw_command_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.command_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterChronology.before_commit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCheckpoint.transfer_work_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCheckpoint.command_input_right' does not depend on any axioms
+'ATGPaperIIIInterpreterCheckpoint.B_command_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCheckpoint.command_time_zero' depends on axioms: [propext]
+'ATGPaperIIIInterpreterCheckpoint.command_time_end' depends on axioms: [propext]
+'ATGPaperIIIInterpreterOpcodeCheck.sensor_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterOpcodeCheck.host_sensor_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterOpcodeCheck.opBit_word' depends on axioms: [propext]
+'ATGPaperIIIInterpreterOpcodeCheck.encoded_opcode_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.first_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.command_dest_valid' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.checkpoint_good_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterAllCommands.all_command_checkpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInitMemory.initial_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInitMemory.first_checkpoint_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSlotExecution.stream_raw_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSlotExecution.encoded_slot_exec' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+22540723b1b181f284d1d24f5ee592e20e770f215d247d470702e8caa13b970b  PaperIIIInterpreterMemory.lean
+67dd2fba876f18b4e199798f7575fdf48a981c3e83ca3f31e9d0e14b9095e8da  PaperIIIInterpreterChronology.lean
+78949ed2a05e4da5f432bdf8ee4da6b7707ebb7a6311c9f1253c85e355dd79ff  PaperIIIInterpreterCommandCheckpoint.lean
+d8ddd75ee89b4ffc78a0b5a932a526c5a3ecefedc46870c00799dce728dac160  PaperIIIInterpreterOpcodeCheck.lean
+ba4b8355d37f09d17139e71e4a6eb49a246166b4c4be0d322b8788826760cb60  PaperIIIInterpreterAllCommands.lean
+ff25ff6bcf3130c5c53678b6559682e8ef04bd5a50910339165d136dbcc26c87  PaperIIIInterpreterInitMemory.lean
+14cbc72e4abf731aeea98f1574c021be5ca15eb2008f8a9778b07b9308529165  PaperIIIInterpreterSlotExecution.lean
+dbf4d2a0ba4f3f7b1dbf6ab12e0b3d1358896178aeda9ccfb3a7d219667e76d9  verify_paperIII_interpreter_chronology.sh

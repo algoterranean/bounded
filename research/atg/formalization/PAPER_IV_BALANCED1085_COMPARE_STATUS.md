@@ -1,0 +1,14 @@
+# C1085 — literal normalized binary LOC comparator, both directions
+
+Nine new modules, 32 named theorems, all owner compiled PASS under Lean4.26/Mathlib. No old files changed. Exact axiom report and checksums included. Depends on the literal comparator emitter/exact semantic/marker-safe fill modules from paper2.
+
+* Compare (8): actual V0 bounded induction establishes strict unsigned lexical comparison for represented words (including nonstandard widths), scanning low-to-high and overwriting the prefix iff the new bit differs. Four XOR/AND gates per bit: d=A xor B; e=B xor old; f=d and e; next=old xor f. A is candidate cost, B current cost. Both state boundaries false imply non-improvement. Exact optional three-gate mux and fixed-output semantics.
+* CompareFinite (10): exact finite little-endian unsigned value equivalence, actual LOC optimality (cost current <= cost candidate) and original normalized neighbor fixed point; no alternative optimum definition.
+* CostProjection (5): literal selector-to-cost-bit formula, actual V0 comprehension collecting selected cost bits, and unique actual selector decoding. Derives lexical non-improvement for arbitrary actual selected-output four-gate traces.
+* SelectedOptimal (2), CmpOptimal (1): SelectedLess is greatest differing actual selected cost-wire index, independent of auxiliary cost-string encoding. Exact emitted CmpTrace implies not SelectedLess in every actual V0 model. Standard canonical finite-set trailing-zero trimming does not alter cost decoding.
+* CmpStd (1): under correct selected circuit output semantics in the standard model, not SelectedLess is exactly the original finite LOC.optimal condition (explicit circuit output correspondence premise).
+* CompareState (3): actual bounded comprehension constructs correct comparison-state Q for every represented index, including nonstandard widths, and yields zero start/end if no strict improvement.
+* CmpTraceComplete (1): actual old-coordinate preservation and exact new aux values jointly entail literal comparator CmpTrace, using actual selected input wires and Q recurrence.
+* CmpFillComplete (1): cmp_trace_extend takes any actual old valuation U with bit0 true and no strict selected-cost improvement, old max/layout and selector WF; constructs actual enlarged W satisfying canonical VLayout, preserving every coordinate <=rp and actual CmpTrace. Uses the previously verified marker-safe aux fill, so there is no hidden assumption of arbitrary new string availability.
+
+The completed comparator extension is exact both directions within the formalized bounded model apparatus. The user-level LOC-to-geometric independence claim still requires root's combined source-circuit and geometric interpretation results and any target-level hardness or independence proof; this comparator alone is not such a separation.

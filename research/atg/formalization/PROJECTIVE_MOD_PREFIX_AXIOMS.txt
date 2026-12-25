@@ -1,0 +1,23 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/ProjectiveModPrefix.lean:103:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/ProjectiveModPrefix.lean:103:142: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/ProjectiveModPrefix.lean:103:142: warning: 'simp [hb]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.ProjectiveModPrefix.t_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.entry_zero_or_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.row_onehot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.selected_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.selected_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.toPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.ofPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.ofPrefix_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.of_to_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.to_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.point_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.modLocal_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.standard_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.point_prefix_word' depends on axioms: [propext, Classical.choice, Quot.sound]

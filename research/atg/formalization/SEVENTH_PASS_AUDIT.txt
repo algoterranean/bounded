@@ -1,0 +1,1942 @@
+Independent seventh-pass replay: 58 prior frozen modules recompiled plus all 18 new final targets, isolated dependency imports, repeated previous F5 dependencies and preliminary core replays. All final sources exit 0.
+Pinned Lean 4.26.0, Mathlib 2df2f0150c275ad53cb3c90f7c98ec15a56a1a67.
+76 modules, 1486 theorem declarations; 1484 actual printed dependency reports, 1446 unique names. No custom proof axioms or verified errors.
+Baseline is verify_sixthpass.sh; combined target replays complete exactly verify_seventhpass.sh scope.
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+
+>>> TwoSortedSemantics.lean
+'ATG.TwoSorted.term_local' depends on axioms: [propext]
+'ATG.TwoSorted.formula_local' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.finite_truth_iff' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.InitialEmbedding.term_preservation' depends on axioms: [propext]
+'ATG.TwoSorted.InitialEmbedding.bounded_absoluteness' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.universal_descent' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.theory_descent' depends on axioms: [propext, Quot.sound]
+
+>>> BoundedSelectorEval.lean
+'ATG.BoundedSelectorEval.tn_correct' depends on axioms: [propext]
+'ATG.BoundedSelectorEval.test_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_fits' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.comp_length' depends on axioms: [propext]
+'ATG.BoundedSelectorEval.comp_bit' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.find_range_min' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_min_or_default' depends on axioms: [propext, Quot.sound]
+
+>>> BoundedFormulaCircuit.lean
+'ATG.BoundedFormulaCircuit.depth_mono' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.depth_le' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.both_holds' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.either_holds' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.iff_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.tv_correct' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.bits_ext' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.compile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.both_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.either_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.compile_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.fan_mono' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.both_fan' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.either_fan' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.tv_bound' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.compile_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.firstGate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.firstGate_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.mux_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.mux_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.mux_fan' does not depend on any axioms
+
+>>> BoundedCircuitComposition.lean
+'ATG.BoundedCircuitComposition.subst_correct' does not depend on any axioms
+'ATG.BoundedCircuitComposition.subst_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.subst_fan' does not depend on any axioms
+'ATG.BoundedCircuitComposition.trunc_agree' depends on axioms: [propext]
+'ATG.BoundedCircuitComposition.truncate_succ' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.caseMux_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.caseMux_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.caseMux_fan' does not depend on any axioms
+'ATG.BoundedCircuitComposition.bit_above' depends on axioms: [propext]
+'ATG.BoundedCircuitComposition.bit_last' depends on axioms: [propext]
+'ATG.BoundedCircuitComposition.lengthGate_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.lengthGate_depth' does not depend on any axioms
+'ATG.BoundedCircuitComposition.lengthGate_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.tv_local' depends on axioms: [propext]
+'ATG.BoundedCircuitComposition.compile_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableFormula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableFormula_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.variableFormula_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.firstGate_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.selectGate_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableSelector_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableSelector_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.firstGate_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.selectGate_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.variableSelector_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.compGate_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableComp_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.variableComp_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.variableComp_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.numWord_bit' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.augmented_numTag' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.augmented_agree' depends on axioms: [propext]
+'ATG.BoundedCircuitComposition.holds_congr' does not depend on any axioms
+'ATG.BoundedCircuitComposition.composedFormula_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.composedSelector_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.composedComp_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCircuitComposition.sum_bound' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedCircuitComposition.node_bound' depends on axioms: [propext, Quot.sound]
+
+>>> TwoSortedProof.lean
+'ATG.TwoSorted.FullFormula.holds_subst' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.holds_weakN' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.holds_weakS' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.holds_instN' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.holds_instS' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.holds_expand' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.ctx_cons' depends on axioms: [propext]
+'ATG.TwoSorted.FullFormula.ctx_weakN' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.ctx_weakS' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.derives_mono' does not depend on any axioms
+'_private.TwoSortedProof.0.ATG.TwoSorted.FullFormula.support_merge' depends on axioms: [propext]
+'_private.TwoSortedProof.0.ATG.TwoSorted.FullFormula.support_map' does not depend on any axioms
+'_private.TwoSortedProof.0.ATG.TwoSorted.FullFormula.support_map2' depends on axioms: [propext]
+'ATG.TwoSorted.FullFormula.derives_finite_support' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.FullFormula.theorem_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.FullFormula.countermodel_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.FullFormula.actual_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.FullFormula.finite_stage_support' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.FullFormula.directed_union_provable' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.eval_renameTerm' depends on axioms: [propext]
+'ATG.TwoSorted.eval_subTerm' depends on axioms: [propext]
+'ATG.TwoSorted.sub_pushN' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.sub_pushSN' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.sub_pushSS' depends on axioms: [Quot.sound]
+'ATG.TwoSorted.eval_subBound' depends on axioms: [propext, Quot.sound]
+
+>>> V0Syntax.lean
+'ATG.TwoSorted.V0.eval_lt' does not depend on any axioms
+'ATG.TwoSorted.V0.eval_iffB' does not depend on any axioms
+'ATG.TwoSorted.V0.comp_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.V0.satisfies_base' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.V0.base_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperI.lean
+507
+23331
+true
+true
+(1, [true], true)
+(49, true, some true, some true)
+'PaperI.trace_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.trace_truncate' depends on axioms: [propext, Quot.sound]
+'PaperI.trace_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.first_terminal_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.min_mul_cap' depends on axioms: [propext, Quot.sound]
+'PaperI.capped_eq' depends on axioms: [propext, Quot.sound]
+'PaperI.capped_clock_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.clock_cert_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.boundary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.appointment_refutation' depends on axioms: [propext, Quot.sound]
+'PaperI.finite_appointments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.run_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.dfa_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.splice_terminal' depends on axioms: [propext, Quot.sound]
+'PaperI.horizon_standard_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.aparse_length' depends on axioms: [propext, Quot.sound]
+'PaperI.aparse_complete' depends on axioms: [propext, Quot.sound]
+'PaperI.gparse_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.gparse_horizon' depends on axioms: [propext, Quot.sound]
+'PaperI.next_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.no_power_between' depends on axioms: [propext, Quot.sound]
+'PaperI.power_language_no_once_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.visible_pump_forces_exponentiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.finite_correct_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.residue_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.residue_step' depends on axioms: [propext, Quot.sound]
+'PaperI.residue_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.cyclic_dfa_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.product_prefix_extract' depends on axioms: [propext, Quot.sound]
+'PaperI.product_error_extract' depends on axioms: [propext, Quot.sound]
+'PaperI.modular_prefix_init' depends on axioms: [propext, Quot.sound]
+'PaperI.modular_prefix_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.residue_convolution' does not depend on any axioms
+'PaperI.finite_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.horizon_arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.search_scans' does not depend on any axioms
+'PaperI.Native.decision_scans' does not depend on any axioms
+'PaperI.Native.unmark_mark' depends on axioms: [propext]
+'PaperI.Native.unmark_exact' depends on axioms: [propext]
+'PaperI.Native.empty_marker_invalid' does not depend on any axioms
+'PaperI.Native.header_write' depends on axioms: [propext]
+'PaperI.Native.header_exact' depends on axioms: [propext]
+'PaperI.Native.beBits_length' depends on axioms: [propext]
+'PaperI.Native.beValue_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.beBits_value' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.width_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.width_lower' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rankRows_ok' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rank_forces_width' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rowFrom_length' depends on axioms: [propext]
+'PaperI.Native.rowOK_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.parseRaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_rank' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.scanCode_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rowIndex_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.invalid_frozen' does not depend on any axioms
+'PaperI.Native.terminal_frozen' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.origin_initial' does not depend on any axioms
+'PaperI.Native.inputSymbol_bound' does not depend on any axioms
+'PaperI.Native.moveHead_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.moveHead_left_boundary' does not depend on any axioms
+'PaperI.Native.moveInput_right_boundary' depends on axioms: [propext]
+'PaperI.Native.moveInput_bound' depends on axioms: [propext]
+'PaperI.Native.appendAction_length' depends on axioms: [propext]
+'PaperI.Native.step_append_only' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decision_no_output' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.terminal_append_is_actual' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.actualRule_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actualRule_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.chain_check_exact' depends on axioms: [propext]
+'PaperI.Native.checkRows_exact' depends on axioms: [propext]
+'PaperI.Native.chain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkRows_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.makeChain_length' depends on axioms: [propext]
+'PaperI.Native.makeChain_head' does not depend on any axioms
+'PaperI.Native.makeChain_valid' depends on axioms: [propext]
+'PaperI.Native.concrete_trace_exists' depends on axioms: [propext]
+'PaperI.Native.term_clock_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.getD_mem' depends on axioms: [propext]
+'PaperI.Native.valid_getD' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.valid_set' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.initial_inv' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.inv_mono' does not depend on any axioms
+'PaperI.Native.inv_scanned' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.inv_applyRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.inv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.chain_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_trace_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.one_cell_write' depends on axioms: [propext]
+'PaperI.Native.oneHot_length' depends on axioms: [propext]
+'PaperI.Native.oneHot_get' depends on axioms: [propext]
+'PaperI.Native.oneHot_findIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.decodeHot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.decodeTrit_encode' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decodeList_map' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decodeWire_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkRank_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceMachine_valid' depends on axioms: [propext]
+'PaperI.Native.traceMachine_invalid' depends on axioms: [propext]
+'PaperI.Native.invalid_machine_initial_freeze' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceQ_usable' depends on axioms: [propext]
+'PaperI.Native.legal_initial_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireTrace_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decision_chain_empty' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.checked_wire_roundtrip_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actual_wire_trace_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.codec_take_append' depends on axioms: [propext]
+'PaperI.Native.codec_drop_append' depends on axioms: [propext]
+'PaperI.Native.listCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.listCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.wireCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.encodeWire_packable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.unpackTrace_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packTrace_length' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.checkPacked_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rankRows_packable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_roundtrip_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actual_packed_trace_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.traceQ_le' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceMachine_q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.getD_take' depends on axioms: [propext]
+'PaperI.Native.restrict_cell' depends on axioms: [propext]
+'PaperI.Native.restrict_initial' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_scan' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_rule' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_applyRow' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_step' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.chain_take' does not depend on any axioms
+'PaperI.Native.chain_map_commutes' depends on axioms: [propext]
+'PaperI.Native.checked_trace_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_project_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.widen_cell' depends on axioms: [propext]
+'PaperI.Native.widen_initial' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_scan' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_rule' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_applyRow' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_step' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.chain_append_last' depends on axioms: [propext]
+'PaperI.Native.checked_trace_extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_trace_common_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_extend_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkClockVals_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedClock_sound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedClock_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.packedClock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.packedClock_length' depends on axioms: [propext, Quot.sound]
+
+>>> PaperINativeFormula.lean
+'PaperI.NativeFormula.min_relation' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.clockFormula_semantics' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.marker_split' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.fixedBits_decode_total' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.listCodec_getD' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.clock_row_bit' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.row_decode_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.decodeList_exists' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.decodeList_length' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.decodeList_nth' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.clockLocal_checker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.clockFormula_checker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.eval_natTerm' does not depend on any axioms
+'PaperI.NativeFormula.eval_natTerm_expanded' does not depend on any axioms
+'PaperI.NativeFormula.bodyFormula_semantics' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.beValue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.slice_bit' depends on axioms: [propext]
+'PaperI.NativeFormula.slice_length' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.bits_eq_of_getD' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.mark_getD_data' depends on axioms: [propext]
+'PaperI.NativeFormula.two_bit_legal' depends on axioms: [propext]
+'PaperI.NativeFormula.rankWord_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.rankWord_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.dest_slice' depends on axioms: [propext]
+'PaperI.NativeFormula.action_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.all_actions_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeFormula.bodyLocal_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.bodyFormula_parser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeFormula.clockFormula_scoped' depends on axioms: [propext]
+'PaperI.NativeFormula.natTerm_scoped' does not depend on any axioms
+'PaperI.NativeFormula.bodyFormula_scoped' depends on axioms: [propext, Quot.sound]
+
+>>> PaperIRankFormula.lean
+'PaperI.RankFormula.value_false' depends on axioms: [propext]
+'PaperI.RankFormula.value_true' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.inc_lengths' depends on axioms: [propext]
+'PaperI.RankFormula.inc_values' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.inc_of_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.inc_has_pivot' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.replicate_of_all' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.inc_of_pivot' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.increment_iff_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankFormula_semantics' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.rankPrefix_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankPrefix_read' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.rankPrefix_row_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankLocal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankFormula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.fullCodeFormula_semantics' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.headered_bit' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.headered_first' depends on axioms: [propext]
+'PaperI.RankFormula.recover_header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankPrefix_same_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.fullLocal_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.parsed_header_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.fullCodeFormula_parser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.renameSterm_eval' depends on axioms: [propext]
+'PaperI.RankFormula.renameSformula_eval' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.staticFormula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.rankFormula_scoped' depends on axioms: [propext]
+'PaperI.RankFormula.fullCodeFormula_scoped' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.staticFormula_scoped' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.moveFormula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.inputMoveFormula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RankFormula.dynRowSize_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.twoBitFormula_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.RankFormula.dynamicBodyFormula_scoped' depends on axioms: [propext, Quot.sound]
+
+>>> PaperIDynamicProof.lean
+'PaperI.DynamicProof.append_getD_left' depends on axioms: [propext]
+'PaperI.DynamicProof.append_getD_right' depends on axioms: [propext]
+'PaperI.DynamicProof.wireEncode_layout' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.packed_row_bit' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.row_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_state_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_input_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.headCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.cellCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.headPart_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.cellPart_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_head_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_cell_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_outLen_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wire_outBit_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.rowState_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.rowInput_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.rowHead_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.rowCell_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.rowOutLen_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.rowOutBit_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.packed_state_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.packed_input_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.packed_head_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.packed_cell_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.packed_outLen_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.packed_outBit_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.rowBaseN_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.shapeFormula_semantics' depends on axioms: [propext, Quot.sound]
+'PaperI.DynamicProof.hotAt_transport' depends on axioms: [Quot.sound]
+'PaperI.DynamicProof.pairAt_transport' does not depend on any axioms
+'PaperI.DynamicProof.packed_shape_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.hotAt_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.pairAt_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.literal_shape_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.wireShape_decode_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.literal_shape_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.DynamicProof.all_literal_shapes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperII.lean
+'ATG.PaperII.emptyCNF_checks' does not depend on any axioms
+'ATG.PaperII.emptyMarkedCNF_checks' does not depend on any axioms
+'ATG.PaperII.emptyClause_semantic_reject' depends on axioms: [propext]
+'ATG.PaperII.cappedValue_eq' depends on axioms: [propext]
+'ATG.PaperII.capped_clock_iff' depends on axioms: [propext]
+'ATG.PaperII.Large.not_both' does not depend on any axioms
+'ATG.PaperII.Large.all_list' depends on axioms: [propext]
+'ATG.PaperII.compatible_no_both' does not depend on any axioms
+'ATG.PaperII.coverage_polarity' does not depend on any axioms
+'ATG.PaperII.lcc_gives_exact_polarities' does not depend on any axioms
+'ATG.PaperII.exact_polarities_give_lcc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.lcc_iff_exact_polarities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.firstVerdict_some_mem' depends on axioms: [propext]
+'ATG.PaperII.firstVerdict_exists_of_mem' depends on axioms: [propext]
+'ATG.PaperII.firstVerdict_correct' depends on axioms: [propext]
+'ATG.PaperII.positive_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.negative_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.lcc_finite_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.reduction_preserves_witness' does not depend on any axioms
+'ATG.PaperII.reduction_preserves_negative' does not depend on any axioms
+'ATG.PaperII.firstValid_verifies' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.finite_portfolio_obstruction' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.finite_protected_disjunction_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.reduction_blocks_protected_extension' does not depend on any axioms
+'ATG.PaperII.nonreduction_excludes_specialized_acceptance' does not depend on any axioms
+'ATG.PaperII.strict_cone_of_no_least' does not depend on any axioms
+'ATG.PaperII.hard_portfolio_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Large.finite_index' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.blacklist_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.anchor_certificate_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.record_onset' does not depend on any axioms
+'ATG.PaperII.initial_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.bounded_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.unbounded_progress_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.infinite_records_unbounded_after' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.bounded_progress_finite_records' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ioUS_implies_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.two_model_unprovability' does not depend on any axioms
+'ATG.PaperII.RawParser.scan_strokes' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_literal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_literals' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_clause' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_clauses' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_encoding' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.parse_sound' does not depend on any axioms
+'ATG.PaperII.RawParser.parse_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.parse_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.formula_encoding_injective' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.stripMarker_iff' depends on axioms: [propext]
+'ATG.PaperII.RawParser.verify_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.stroke_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.literal_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.clauseFold_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.clauseWidth_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.formulaFold_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.formulaWidth_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.verifying_assignment_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.oneHot_length' depends on axioms: [propext]
+'ATG.PaperII.ClockRecord.rectangle_rows' depends on axioms: [propext]
+'ATG.PaperII.ClockRecord.rectangle_cells' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.cappedValue_le' depends on axioms: [propext]
+'ATG.PaperII.ClockRecord.oneHot_get' depends on axioms: [propext]
+'ATG.PaperII.ClockRecord.rectangle_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.oneHot_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ClockRecord.clock_check_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.clock_record_exists_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.localValues_unique' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ClockRecord.clock_local_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.readUnaryHeader_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawParser.readPair_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawParser.readPair_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawParser.readPair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawParser.goodPair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Selector.foldMax_ge_init' depends on axioms: [propext]
+'ATG.PaperII.Selector.foldMax_ge_mem' depends on axioms: [propext]
+'ATG.PaperII.Selector.foldMax_le' depends on axioms: [propext]
+'ATG.PaperII.Selector.literal_lt_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.width_le' depends on axioms: [propext]
+'ATG.PaperII.Selector.width_disj' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.semantic_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.lit_take' depends on axioms: [propext]
+'ATG.PaperII.Selector.body_take' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.restrict_verifies' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.absent_selector_left' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.absent_selector_right' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_extract' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.inject_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.inject_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.inject_lit' depends on axioms: [propext]
+'ATG.PaperII.Selector.inject_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_inject_left' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_inject_right' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.encode_length' depends on axioms: [propext]
+'ATG.PaperII.Selector.clause_count_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.rawLength_append' depends on axioms: [propext]
+'ATG.PaperII.Selector.prepend_clause_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.guarded_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_exact_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_polynomial_size' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.marked_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.marked_disj_extract' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.marked_disj_inject_left' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.marked_disj_inject_right' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.disj_sat_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_project' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_inject' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_sat_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_clause_count' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_length_count' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.rawLength_disj' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_resource' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Selector.family_polynomial_size' depends on axioms: [propext, Quot.sound]
+
+>>> PaperIINativeLCC.lean
+'ATG.PaperII.NativeLCC.rows_check' depends on axioms: [propext]
+'ATG.PaperII.NativeLCC.rows_length' depends on axioms: [propext]
+'ATG.PaperII.NativeLCC.last_output_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.search_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.search_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.decision_yes_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.decision_no_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.search_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.decision_yes_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.pair_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.triple_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.candidate_yes' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.candidate_no' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.verdict_has_native_candidate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.stageR_ticks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.stage_native_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.firstAt_verdict' depends on axioms: [propext]
+'ATG.PaperII.NativeLCC.firstAt_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.positive_stage_actual_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.negative_stage_actual_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeLCC.stage_majorant' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.prefix_majorant' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.total_out' depends on axioms: [propext]
+'ATG.PaperII.NativeLCC.candidate_link' depends on axioms: [propext]
+'ATG.PaperII.NativeLCC.verdict_link' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeLCC.real_native_lcc_prefix' depends on axioms: [propext, Quot.sound]
+
+>>> PaperIILoader.lean
+'ATG.PaperII.Loader.blocks_length' depends on axioms: [propext]
+'ATG.PaperII.Loader.blocks_chunk' depends on axioms: [propext]
+'ATG.PaperII.Loader.rowBits_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.bodyBits_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.rowDecode' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.rowFrom_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.bodyRows_roundtrip' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.serialize_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.trit_lt' does not depend on any axioms
+'ATG.PaperII.Loader.loadRow_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.shiftRow_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_row_actual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_shifted_row' depends on axioms: [propext]
+'ATG.PaperII.Loader.tapeLoaded_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.tapeLoaded_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.initial_loading' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loading_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loading_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loadRowsAux_getD' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_prefix_actual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.compiled_loader_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_code_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_code_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.shifted_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.continuation_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.continuation_start' depends on axioms: [propext]
+'ATG.PaperII.Loader.continuation_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.makeChain_getD_at' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.makeChain_splice' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.compiled_whole_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loaded_start_inv' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loadRowsAux_length' depends on axioms: [propext]
+'ATG.PaperII.Loader.compiled_first_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.compiled_clock_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIII.lean
+'ATGPaperIII.incl_refl' does not depend on any axioms
+'ATGPaperIII.incl_trans' does not depend on any axioms
+'ATGPaperIII.pred_ext' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.seed_mono' does not depend on any axioms
+'ATGPaperIII.thy_mono' does not depend on any axioms
+'ATGPaperIII.spectrum_extensive' does not depend on any axioms
+'ATGPaperIII.spectrum_mono' does not depend on any axioms
+'ATGPaperIII.thy_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.spectrum_idempotent' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.theory_order_iff_seed_in_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.theory_order_iff_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.cut_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_atomCompact' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.dominance_iff_upward' does not depend on any axioms
+'ATGPaperIII.common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.common_union' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.upward_union' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.upward_max' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_conjCompact' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.choose_bad_atoms' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.compact_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.common_clause_theorem' does not depend on any axioms
+'ATGPaperIII.semantic_finite_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_failure' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.semantic_arbitrary_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_in_directed' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.directed_closure' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.Intervals.join_left' depends on axioms: [propext]
+'ATGPaperIII.Intervals.join_right' depends on axioms: [propext]
+'ATGPaperIII.Intervals.join_least' depends on axioms: [propext]
+'ATGPaperIII.Intervals.crossed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.endpoint_join' depends on axioms: [propext]
+'ATGPaperIII.Intervals.profile_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.count_one' does not depend on any axioms
+'ATGPaperIII.Intervals.count_two' does not depend on any axioms
+'ATGPaperIII.Intervals.count_three' does not depend on any axioms
+'ATGPaperIII.Intervals.count_four' does not depend on any axioms
+'ATGPaperIII.Intervals.count_five' does not depend on any axioms
+'ATGPaperIII.left_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.right_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.spectrum_fixed_meet' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.selected_order' does not depend on any axioms
+'ATGPaperIII.selected_common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.selected_common_membership' does not depend on any axioms
+'ATGPaperIII.finite_tail_query' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_query_continuity' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.listSet_append' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.listSet_pairMax' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_normal_form' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.normalize_nonempty' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.Intervals.sorted_endpoints_iff_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.endpoints_injective' depends on axioms: [propext]
+'ATGPaperIII.iterate_add' depends on axioms: [propext]
+'ATGPaperIII.equal_state_delete' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_dfa_splice_contradiction' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.supplied_run_unique' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.intersectRecognizer' depends on axioms: [propext]
+
+>>> PaperIIITrace.lean
+'ATGPaperIIITrace.bitNat_le' does not depend on any axioms
+'ATGPaperIIITrace.carry_decompose' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.combined_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.radix_mod' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.combine_step' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.primePower_exists' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.bitlen_positive' depends on axioms: [propext]
+'ATGPaperIIITrace.bitlen_bracket' depends on axioms: [propext]
+'ATGPaperIIITrace.BLGraph_total' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.BLGraph_unique' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.bitlen_le_of_lt_pow' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.bitlen_ge_of_pow_le' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.polynomial_host_padding' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.exists_padding_constant' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.guard_monotone' depends on axioms: [propext]
+'ATGPaperIIITrace.full_guard' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.clause0_length' does not depend on any axioms
+'ATGPaperIIITrace.clause1_length' does not depend on any axioms
+'ATGPaperIIITrace.blockBit_sixth' does not depend on any axioms
+'ATGPaperIIITrace.sensorBit_eq' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.completed_start' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.completed_checkpoint' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.completed_sixth' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.completed_other' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.rawAt_eq' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.rawAt_step' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.rawAt_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.sensor_at_block' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.block_effect' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.grant_divisor' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.grant_primePower' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.grant_primePower_iff' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.execute_append' depends on axioms: [propext]
+'ATGPaperIIITrace.execute_reads' depends on axioms: [propext]
+'ATGPaperIIITrace.execute_backS' depends on axioms: [propext]
+'ATGPaperIIITrace.execute_backD' depends on axioms: [propext]
+'ATGPaperIIITrace.gateStream_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.gate_macro_correct' depends on axioms: [propext]
+'ATGPaperIIITrace.gateList_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.layerStream_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.gates_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.layer_macro_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.initialStream_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.loads_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.initial_macro_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.allLayers_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.circuitStream_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.opcode_budget' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.combine' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.primePower' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.project' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.dataIndex' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.completed' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.rawFromPrefix' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIITrace.prefixFromRaw' depends on axioms: [propext, Quot.sound]
+
+>>> PaperIIINative.lean
+'ATGPaperIIINative.sym_bit' does not depend on any axioms
+'ATGPaperIIINative.code_bound' does not depend on any axioms
+'ATGPaperIIINative.decode_encode' does not depend on any axioms
+'ATGPaperIIINative.word_length' does not depend on any axioms
+'ATGPaperIIINative.decoder_word' depends on axioms: [propext]
+'ATGPaperIIINative.write_same' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.write_bit' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.command_physical' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.scan_nonfinal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.run_append' depends on axioms: [propext]
+'ATGPaperIIINative.prefix_physical' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.proj_withDecoder' does not depend on any axioms
+'ATGPaperIIINative.final_scan' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.word_split' does not depend on any axioms
+'ATGPaperIIINative.preword_length' depends on axioms: [propext]
+'ATGPaperIIINative.preword_decode' depends on axioms: [propext]
+'ATGPaperIIINative.final_fields' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.physical_word' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rawStream_length' depends on axioms: [propext]
+'ATGPaperIIINative.physical_stream' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlDecode_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.symNum_bound' does not depend on any axioms
+'ATGPaperIIINative.inputNum_bound' does not depend on any axioms
+'ATGPaperIIINative.symDecode_num' does not depend on any axioms
+'ATGPaperIIINative.inputDecode_num' does not depend on any axioms
+'ATGPaperIIINative.symNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.inputNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowAt_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.destNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.digits_length' depends on axioms: [propext]
+'ATGPaperIIINative.digitValue_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.digits_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.rowBits_length' depends on axioms: [propext]
+'ATGPaperIIINative.every_row_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.row_fields_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.actual_destination_width' does not depend on any axioms
+'ATGPaperIIINative.rowTable_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowTable_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.row_bits_total' depends on axioms: [propext]
+'ATGPaperIIINative.rawTable_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.row_slice' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.raw_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.initialControl_num' depends on axioms: [propext]
+'ATGPaperIIINative.initial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.terminal_freeze' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.right_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.commandRow_live' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.dataRow_live' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.scan_head' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.input_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.native_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.native_stream_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.nativeSteps_last' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.supplied_history' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.supplied_stream_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIIMarked.lean
+'ATGPaperIIIMarked.values_eq' depends on axioms: [propext]
+'ATGPaperIIIMarked.lowerRow_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.width_eq' does not depend on any axioms
+'ATGPaperIIIMarked.rowWidth_eq' does not depend on any axioms
+'ATGPaperIIIMarked.body_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.raw_split' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.parse_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.rowFrom_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.rowFrom_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.bodyRows_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.rowtable_len' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.bodyRows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.parse_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.parse_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.parse_mark_generic' depends on axioms: [propext]
+'ATGPaperIIIMarked.parse_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.code_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.tape_read' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.tape_write' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.inputNum_read' does not depend on any axioms
+'ATGPaperIIIMarked.head_move' depends on axioms: [propext]
+'ATGPaperIIIMarked.output_move' depends on axioms: [propext]
+'ATGPaperIIIMarked.scanned_work' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.row_index' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.actual_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.lower_update' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.lower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.lower_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.move_le' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.native_head_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.native_heads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.iter_last' does not depend on any axioms
+'ATGPaperIIIMarked.iter_makeChain' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.native_iter_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.checked_rows_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.supplied_packed_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.rowSource_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.rowHeads_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.packed_macro_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.fold_congr' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.gate_congr' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.layer_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.circuit_correct' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.packed_circuit_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMarked.circuit_prefix_split' depends on axioms: [propext]
+'ATGPaperIIIMarked.take_layers_valid' does not depend on any axioms
+'ATGPaperIIIMarked.layer_checkpoint_time' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMarked.packed_layer_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIIModSyntax.lean
+'ATGPaperIIIModSyntax.nextRel_arith' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.modFormula_semantics' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.rowWord_shape' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.rowWord_bit' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.rowWord_marker' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.rowWord_good' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.modLocal_prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModSyntax.modLocal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModSyntax.modFormula_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModSyntax.prefix_formula' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.carryWord_data' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModSyntax.carryWord_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModSyntax.literal_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIIModNative.lean
+'ATGPaperIIIModNative.scanRow_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.modRow_idx' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.fields_word_length' depends on axioms: [propext]
+'ATGPaperIIIModNative.rowWord_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.encode_fields_roundtrip' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.row_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.body_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.table_slice' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.bodyRows_exact' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.modRows_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.modRows_length' depends on axioms: [propext]
+'ATGPaperIIIModNative.modCode_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.host_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.host_bit' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.blank_scan' does not depend on any axioms
+'ATGPaperIIIModNative.zero_tape_set' does not depend on any axioms
+'ATGPaperIIIModNative.blank_apply' does not depend on any axioms
+'ATGPaperIIIModNative.mod_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.actual_blank_rule' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.mod_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.mod_step_actual' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.chain_nth' depends on axioms: [propext]
+'ATGPaperIIIModNative.raw_sensor_eq' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.raw_of_checked_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.packed_scan_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.makeChain_from_rows' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModNative.rowsFromRaw_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.packedFromRaw_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.literal_to_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModNative.packed_to_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIIModEntail.lean
+'ATGPaperIIIModEntail.scoped_mod' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.modAt_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.carrySpec_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.carryLocal_eq' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.combineSpec_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.rect_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.rect_unique' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.prefix_cast_rows' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.combineLocal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.composition_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.comprehension_of_satisfies' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.evalNatTerm_generic' depends on axioms: [propext]
+'ATGPaperIIIModEntail.carry_build' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.combine_build' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.modAt_general' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.modality_get' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.compose_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.power_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.projSpec_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.projLocal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.proj_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.proj_build' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModEntail.projection_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.compose_guarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.projection_guarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.product_guarded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.primePower_guarded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModEntail.bounded_true_satisfies' does not depend on any axioms
+'ATGPaperIIIModEntail.product_base_entails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> GrammarRecords.lean
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:135:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:217:50: warning: This simp argument is unused:
+  take_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲d̲r̲o̲p̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵,̵h̵v̵h̲r̲,̲ ̲h̲v̲ 0 h̵q̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲q̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:217:61: warning: This simp argument is unused:
+  drop_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲t̲a̲k̲e̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵,̵h̵v̵h̲r̲,̲ ̲h̲v̲ 0 h̵q̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲q̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:223:50: warning: This simp argument is unused:
+  take_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲d̲r̲o̲p̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵.̵1̵,̵h̵v̵h̲r̲.̲1̲,̲ ̲h̲v̲ b h̵r̵.̵2̵.̵1̵,̵h̵v̵h̲r̲.̲2̲.̲1̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲v̲ c h̵r̵.̵2̵.̵2̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲r̲.̲2̲.̲2̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:223:61: warning: This simp argument is unused:
+  drop_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲t̲a̲k̲e̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵.̵1̵,̵h̵v̵h̲r̲.̲1̲,̲ ̲h̲v̲ b h̵r̵.̵2̵.̵1̵,̵h̵v̵h̲r̲.̲2̲.̲1̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲v̲ c h̵r̵.̵2̵.̵2̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲r̲.̲2̲.̲2̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecords.lean:304:30: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [List.cons_append,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵] at hheader
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarRecords.replicate_add' depends on axioms: [propext]
+'ATG.GrammarRecords.field_length' depends on axioms: [propext]
+'ATG.GrammarRecords.field_value' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.field_room' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.encodeRule_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.gRules_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.take_field' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.drop_field' depends on axioms: [propext]
+'ATG.GrammarRecords.decodeRule_encode' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.body_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.decodeRows_body' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.readHeader_exact' depends on axioms: [propext]
+'ATG.GrammarRecords.decodeGrammar_noeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.code_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.code_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.rule_count' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.terminal_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.binary_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.grammar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> AnchorCollision.lean
+'AnchorCollision.collision_has_alternative' does not depend on any axioms
+'AnchorCollision.relative_unique' does not depend on any axioms
+'AnchorCollision.relative_positive' does not depend on any axioms
+'AnchorCollision.relative_negativeMap' does not depend on any axioms
+'AnchorCollision.relative_negative' does not depend on any axioms
+
+>>> UniqueCoverIdeal.lean
+'UniqueCoverIdeal.negative_cover_reduces' does not depend on any axioms
+'UniqueCoverIdeal.addable_cover_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniqueCoverIdeal.exact_principal' does not depend on any axioms
+'UniqueCoverIdeal.maximal_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniqueCoverIdeal.addable_cover_principal_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FiberTypeRestriction.lean
+'FiberTypeRestriction.minimum_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberTypeRestriction.minimal_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberTypeRestriction.pointwise_uniform' depends on axioms: [propext, Quot.sound]
+'FiberTypeRestriction.pointwise_pruning' depends on axioms: [propext, Quot.sound]
+
+>>> RelativeCoatom.lean
+'RelativeCoatom.relative_downward' does not depend on any axioms
+'RelativeCoatom.relative_join' does not depend on any axioms
+'RelativeCoatom.outside_join_anchor' does not depend on any axioms
+'RelativeCoatom.relative_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelativeCoatom.protectedFallback' does not depend on any axioms
+'RelativeCoatom.coatom_from_descents' does not depend on any axioms
+
+>>> NamedHullAbsoluteness.lean
+'ATG.TwoSorted.HullEmbedding.named_selector_closure' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.push_image' depends on axioms: [Quot.sound]
+'ATG.TwoSorted.HullEmbedding.finite_selector_suffices' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.term_preservation' depends on axioms: [propext]
+'ATG.TwoSorted.HullEmbedding.bounded_absoluteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.universal_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.HullEmbedding.comprehension_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> ChoiceHull.lean
+'ATG.TwoSorted.ChoiceHull.select_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.comprehend_correct' depends on axioms: [Classical.choice]
+'ATG.TwoSorted.ChoiceHull.nTerm_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.sTerm_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.nList_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.sList_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.finite_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_selector_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_witness_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_bounded_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.term_scope_mono' does not depend on any axioms
+'ATG.TwoSorted.ChoiceHull.formula_scope_mono' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.term_has_scope' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.formula_has_scope' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_all_bounded_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_universal_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.actual_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> MathlibModelTheorySmoke.lean (Mathlib)
+FirstOrder.Language.Ultraproduct.sentence_realize.{u, v, u_1, u_2} {α : Type u_1} {M : α → Type u_2} {u : Ultrafilter α}
+  {L : Language} [(a : α) → L.Structure (M a)] [∀ (a : α), Nonempty (M a)] (φ : L.Sentence) :
+  (↑u).Product M ⊨ φ ↔ ∀ᶠ (a : α) in ↑u, M a ⊨ φ
+FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable.{u, v} {L : Language} {T : L.Theory} :
+  T.IsSatisfiable ↔ T.IsFinitelySatisfiable
+FirstOrder.Language.Theory.isSatisfiable_directed_union_iff.{u, v, u_1} {L : Language} {ι : Type u_1} [Nonempty ι]
+  {T : ι → L.Theory} (h : Directed (fun x1 x2 => x1 ⊆ x2) T) :
+  Language.Theory.IsSatisfiable (⋃ i, T i) ↔ ∀ (i : ι), (T i).IsSatisfiable
+'FirstOrder.Language.Ultraproduct.sentence_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.MathlibModelTheory.finite_stages_give_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MathlibModelTheory.nested_stages_give_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> NonstandardArithmetic.lean (Mathlib)
+'ATG.NonstandardArithmetic.elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardArithmetic.realizes_true_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardArithmetic.genuine_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardArithmetic.proper_polynomial_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardArithmetic.P_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardArithmetic.P_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> NonstandardStrings.lean (Mathlib)
+'ATG.NonstandardStrings.bounded_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.ambient_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.cut_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.cut_absoluteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.cut_universal_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.retained_in_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.omitted_not_in_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NonstandardStrings.raw_extensionality_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> CoordinateSelector.lean (Mathlib)
+'ATG.CoordinateSelector.raw_eq_std' does not depend on any axioms
+'ATG.CoordinateSelector.selected_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.selected_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.selected_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.omit_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.common_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> CanonicalStrings.lean (Mathlib)
+'ATG.CanonicalStrings.Basic.basic_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonicalCut_V0_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.nonstandard_canonical_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonical_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.cut_last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.cut_extensionality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.trim_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canon_ext' depends on axioms: [propext, Quot.sound]
+'ATG.CanonicalStrings.trimS_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.trimS_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> BoundedCanonicalTransfer.lean (Mathlib)
+'ATG.BoundedCanonicalTransfer.stringRep_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCanonicalTransfer.stringAt_push' depends on axioms: [Quot.sound]
+'ATG.BoundedCanonicalTransfer.canonical_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedCanonicalTransfer.bounded_witness_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> CanonicalV0Proof.lean (Mathlib)
+'ATG.CanonicalStrings.exact_basic_schema' does not depend on any axioms
+'ATG.CanonicalStrings.canonicalCut_satisfies_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonicalCut_V0_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonicalCut_V0_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PowerCut.lean (Mathlib)
+'ATG.PowerCut.table_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PowerCut.standard_power_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerCut.coordinate_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PowerCut.cut_no_power_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PowerCutProof.lean (Mathlib)
+'ATG.PowerCut.powerCheck_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerCut.standard_power_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerCut.cut_power_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerCut.power_sentence_unprovable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> StandardV0.lean (Mathlib)
+'ATG.StandardV0.std_absoluteness' depends on axioms: [propext, Quot.sound]
+'ATG.StandardV0.std_number_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.std_L1' depends on axioms: [propext, Quot.sound]
+'ATG.StandardV0.std_L2' depends on axioms: [propext, Quot.sound]
+'ATG.StandardV0.std_SE' depends on axioms: [propext, Quot.sound]
+'ATG.StandardV0.std_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.std_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.std_satisfies_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.canonical_standard_power_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.power_sentence_neg_unprovable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.StandardV0.PowerSentence_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> MonotoneTV0.lean (Mathlib)
+'ATG.MonotoneTV0.standard_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.cut_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.cut_mcvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.std_mcvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.cut_satisfies_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.std_satisfies_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.PowerSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MonotoneTV0.table_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIIModTheory.lean (Mathlib)
+'ATGPaperIIIModTheory.modFormula_scoped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.stdModel_listModel' does not depend on any axioms
+'ATGPaperIIIModTheory.matrix_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.prefix_exists' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModTheory.rowWord_canon' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModTheory.standard_MOD_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.cut_MOD_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.cut_MOD_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.std_MOD_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.cut_satisfies_TV0PlusMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.std_satisfies_TV0PlusMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.canonical_trueBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.standard_trueBounded' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIModTheory.canonical_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIModTheory.mod_sentence_same' does not depend on any axioms
+
+>>> PowerGrammarHorizon.lean (Mathlib)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PowerGrammarHorizon.lean:21:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PowerGrammarHorizon.binaryTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.binaryTable_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.poly_pair_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.binary_table_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.P2num_free' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2Raw_standard' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2Raw_cut_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.odd_divisor_of_power' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.odd_divisor_characterization' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2num_standard' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.self_le_two_pow' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.polynomial_below_grammar_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.cut_length_below_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> GrammarCut.lean (Mathlib)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:78:12: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  simp [L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵hlt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:92:10: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  simp [L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:118:63: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵←̵ ̵h̵n̵l̵,̵h̵i̵]̵s̲i̲m̲p̲ ̲[̲←̲ ̲h̲n̲l̲,̲ ̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarCut.code_canon' depends on axioms: [propext]
+'ATG.GrammarCut.code_size_bound' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCut.poly_add_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.poly_mul_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.literal_grammar_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.marked_zero_word' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCut.zero_marked_bits' depends on axioms: [propext]
+'ATG.GrammarCut.grammar_recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.actual_code_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> GrammarCYK.lean (Mathlib)
+'ATG.GrammarCYK.coordinate_root_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.cut_P2_complete_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.complete_table_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.coordinate_complete_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.slice_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYK.slice_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.derive_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.split_derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> GrammarBounded.lean (Mathlib)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:38:16: warning: This simp argument is unused:
+  List.getElem?_take
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵i̵c̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵t̵a̵k̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵d̵r̵o̵p̵,̵h̵]̵[̲s̲l̲i̲c̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲d̲r̲o̲p̲,̲ ̲h̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:38:35: warning: This simp argument is unused:
+  List.getElem?_drop
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵i̵c̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵t̵a̵k̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵d̵r̵o̵p̵,̵h̵]̵[̲s̲l̲i̲c̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲t̲a̲k̲e̲,̲ ̲h̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:48:43: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [evalTerm, ̲stdModel, ̲push, ̲if_pos,i̵f̵_̵n̵e̵g̵,̵ Nat.zero_ne_one, Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:48:51: warning: This simp argument is unused:
+  Nat.zero_ne_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵v̵a̵l̵T̵e̵r̵m̵,̵s̵t̵d̵M̵o̵d̵e̵l̵,̵p̵u̵s̵h̵,̵i̵f̵_̵p̵o̵s̵,̵i̵f̵_̵n̵e̵g̵,̵ ̵N̵a̵t̵.̵z̵e̵r̵o̵_̵n̵e̵_̵o̵n̵e̵,̵[̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲s̲t̲d̲M̲o̲d̲e̲l̲,̲ ̲p̲u̲s̲h̲,̲ ̲i̲f̲_̲p̲o̲s̲,̲ ̲i̲f̲_̲n̲e̲g̲,̲ Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:198:31: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [evalTerm, ̲stdModel, ̲if_n̵e̵g̵,̵i̵f̵_̵pos, ̲Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarBounded.cut_literal_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.accept_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.cut_accept_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.formula_cut_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.matrix_cut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.Check.unique' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarBounded.supplied_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.singleton_false_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.matrix_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> ChoiceHullCountable.lean (Mathlib)
+'ATG.TwoSorted.ChoiceHull.numTerm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.strTerm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TwoSorted.ChoiceHull.hull_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> CanonicalChoiceHull.lean (Mathlib)
+'ATG.CanonicalChoiceHull.actual_hull_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.actual_hull_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.retainedBound_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> CanonicalChoiceOmission.lean (Mathlib)
+'ATG.CanonicalChoiceHull.diagonal_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.diagonal_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> PaperIIExtension.lean (Mathlib)
+'ATG.PaperII.Extension.extBasis_neBot' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Extension.basis_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.all_failed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Extension.extension_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.reduction_obstructs_consistency' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Extension.obstruction_gives_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.native_extension_iff_no_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.full_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.full_consistency_iff_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.full_extension_iff_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.local_guard_cover_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Extension.local_guard_no_reduction_full_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+>>> PaperIIICRT.lean (Mathlib)
+'ATGPaperIIITrace.crtPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIITrace.grant_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIITrace.grant_crt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> BilinearPath.lean (Mathlib)
+'ATG.BilinearPath.lift_link' depends on axioms: [propext]
+'ATG.BilinearPath.lift_bridge' depends on axioms: [propext]
+'ATG.BilinearPath.lift_terminal' depends on axioms: [propext]
+'ATG.BilinearPath.path_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.pure_binary_path_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.homogeneous_path_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.pure_binary_path_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.v_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.u_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.w2_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.w0_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.ends_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.link_power' depends on axioms: [propext]
+'ATG.BilinearPath.link_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.bridge_v_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.bridge_u_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.bridge_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.terminal_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.terminal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.binary_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BilinearPath.chain_power' depends on axioms: [propext]
+'ATG.BilinearPath.terminal_tower' depends on axioms: [propext]
+
+>>> RankOneStability.lean (Mathlib)
+'ATG.RankOneStability.bits_signed' depends on axioms: [propext]
+'ATG.RankOneStability.signed_bits_image' depends on axioms: [propext, Quot.sound]
+'ATG.RankOneStability.standard_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.threshold_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.and_relative_truth' does not depend on any axioms
+'ATG.RankOneStability.or_relative_truth' does not depend on any axioms
+'ATG.RankOneStability.signed_sq' depends on axioms: [propext]
+'ATG.RankOneStability.outer_rankone' depends on axioms: [propext]
+'ATG.RankOneStability.recover' depends on axioms: [propext, Quot.sound]
+'ATG.RankOneStability.flip_signed' depends on axioms: [propext]
+'ATG.RankOneStability.flip_at' depends on axioms: [propext]
+'ATG.RankOneStability.flip_of_ne' depends on axioms: [propext]
+'ATG.RankOneStability.energy_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.incident_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.flip_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.local_iff_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.coordinate_stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.positive_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneStability.negative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> UnweightedAnchor.lean (Mathlib)
+'ATG.UnweightedAnchor.sum_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.UnweightedAnchor.signed_sum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.UnweightedAnchor.total_odd_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.UnweightedAnchor.pure_plus_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.UnweightedAnchor.pure_minus_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.UnweightedAnchor.forced_minus' depends on axioms: [propext, Quot.sound]
+'ATG.UnweightedAnchor.forced_plus' depends on axioms: [propext, Quot.sound]
+'ATG.UnweightedAnchor.coherent_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> SparsePLSPoint.lean (Mathlib)
+'ATG.SparsePLSPoint.projective_iff' depends on axioms: [propext, Quot.sound]
+'ATG.SparsePLSPoint.normalized_point_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SparsePLSPoint.sq_eq' does not depend on any axioms
+'ATG.SparsePLSPoint.addF_zero_iff' does not depend on any axioms
+'ATG.SparsePLSPoint.chart_guard' does not depend on any axioms
+'ATG.SparsePLSPoint.same_anchor' depends on axioms: [propext]
+'ATG.SparsePLSPoint.row_iff' depends on axioms: [propext]
+'ATG.SparsePLSPoint.rows_iff_compute' depends on axioms: [propext]
+'ATG.SparsePLSPoint.compute_length' depends on axioms: [propext]
+'ATG.SparsePLSPoint.read_zero' depends on axioms: [propext, Quot.sound]
+'ATG.SparsePLSPoint.gate_zero' depends on axioms: [propext, Quot.sound]
+'ATG.SparsePLSPoint.compute_zero' depends on axioms: [propext, Quot.sound]
+'ATG.SparsePLSPoint.nonzero_chart' depends on axioms: [propext, Quot.sound]
+'ATG.SparsePLSPoint.normalized_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SparsePLSPoint.normalized_improves' depends on axioms: [propext]
+'ATG.SparsePLSPoint.finite_fixed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FiniteFieldChecks.lean (Mathlib)
+'ATG.FiniteFieldChecks.fiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.repeatedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.repeated_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.indicator_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.testOR_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.testOR_failure_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.testOR_error_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.linear_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.linear_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.orPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiniteFieldChecks.orPoly_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FivePowerDegree.lean (Mathlib)
+'ATG.FivePowerDegree.five_minus_one_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.five_pow_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_pow_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_square_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_square_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FivePowerQuotient.lean (Mathlib)
+'ATG.FivePowerQuotient.residue_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.quotient_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.two_binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.three_binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FivePowerPath.lean (Mathlib)
+'ATG.FivePowerPath.characteristic_five_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.path_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.path_degree_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.path_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.polynomial_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.witness_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.witness_binomial_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerPath.witness_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FiveFlatCode.lean (Mathlib)
+'ATG.FiveFlatCode.coeffPoly_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.coeffPoly_degree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.modulus_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.flat_witness_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_modulus_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_root_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_flat_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_flat_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+>>> FiveSquaringRecord.lean (Mathlib)
+'ATG.FiveSquaringRecord.record_implies_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.record_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.coeffPoly_monomial_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.powRow_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.powRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.quotientRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.actual_squaring_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.records_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.quotients_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.exact_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.record_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: all sixth-pass source modules compiled. Inspect axiom audit and status for actual theorem scope.
+
+
+>>> CoreTarget (independent target replay)
+>>> PaperITransitionProof.lean
+>>> PaperIIComparator.lean
+'ATG.PaperII.Comparator.cmpRow_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.code_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.symbol_lt' does not depend on any axioms
+'ATG.PaperII.Comparator.tape_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.tape_getD' depends on axioms: [propext]
+'ATG.PaperII.Comparator.tape_preserve' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.scanned_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.actual_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.apply_cmp' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.start_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.input_at' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.match_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.equal_end_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.mismatch_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.common_bounds' depends on axioms: [propext]
+'ATG.PaperII.Comparator.common_prefix' depends on axioms: [propext]
+'ATG.PaperII.Comparator.common_boundary' depends on axioms: [propext]
+'ATG.PaperII.Comparator.cmpRows_getD' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.matching_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.compare_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.compare_prefix_index' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.cmpTrace_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.cmpTrace_live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.cmpTrace_elapsed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewindRow_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewindCode_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewind_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewind_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewind_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewindRows_getD' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewindRows_length' depends on axioms: [propext]
+'ATG.PaperII.Comparator.rewind_shifted_row' depends on axioms: [propext]
+'ATG.PaperII.Comparator.rewind_shifted_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewound_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewound_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.comparator_initial_inv' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.rewind_whole_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewindTrace_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewindTrace_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewindTrace_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.rewindTrace_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.literal_rewind_entry' depends on axioms: [propext]
+'ATG.PaperII.Comparator.literalComparator_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.literalComparator_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.literalComparator_elapsed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.literalComparator_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.pow_linear_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.literalComparator_clock' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.literalComparator_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.branch_live_id' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.branch_code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.branch_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.branch_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Comparator.branch_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Comparator.compare_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> PaperIIIV0Arith.lean
+>>> PaperIIIV0Mod.lean
+>>> PaperIIIBitGuard.lean
+>>> CoatomDiagonal.lean
+'CoatomDiagonal.incompatible_sides' does not depend on any axioms
+'CoatomDiagonal.diagonal_contradiction' does not depend on any axioms
+'CoatomDiagonal.strict_intermediate' does not depend on any axioms
+CORE TARGET REPLAY PASS
+
+
+
+>>> IFinal (independent target replay)
+'PaperI.TransitionProof.literal_input_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_freeze_bits' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.literal_freeze_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_initial_bits' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.packed_initial_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_step_split' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.freezeN_equals_formula' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.literal_terminal_step_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_terminal_step_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.decodeTrit_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.decodeList_canonical' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.decodeHot_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.decodeWire_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.getD_map_in' depends on axioms: [propext]
+'PaperI.TransitionProof.hotAt_oneHot' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.pairAt_beBits_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.encoded_shape_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.wire_shape_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.wire_shape_terminal_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.initial_wire_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_initial_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_next_input_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_next_state_bits' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.parsed_action_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_next_input_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.parsed_dest_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_next_state_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_output_bits' depends on axioms: [propext, Quot.sound]
+'PaperI.TransitionProof.literal_decision_output' depends on axioms: [propext]
+'PaperI.TransitionProof.literal_output_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_read_work_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.TransitionProof.literal_read_work_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+>>> IIIFinal (independent target replay)
+>>> PaperIIIV0Arith.lean
+'ATGPaperIIIV0Arith.basic_facts' depends on axioms: [propext]
+'ATGPaperIIIV0Arith.le_refl' does not depend on any axioms
+'ATGPaperIIIV0Arith.le_suc' does not depend on any axioms
+'ATGPaperIIIV0Arith.not_suc_le_self' does not depend on any axioms
+'ATGPaperIIIV0Arith.neq_suc_self' does not depend on any axioms
+'ATGPaperIIIV0Arith.suc_le_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.suc_le_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.le_of_suc_le_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.le_suc_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.bounded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.induction_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.suc_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_cancel_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_cancel_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.le_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.le_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_le_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_le_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.add_strict_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.strict_le_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.le_strict_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.nv_suc' does not depend on any axioms
+'ATGPaperIIIV0Arith.nv_le' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Arith.nv_ne' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Arith.nv_strict' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Arith.numeral_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.numeral_strict_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.nv_add' does not depend on any axioms
+'ATGPaperIIIV0Arith.nv_mul' does not depend on any axioms
+'ATGPaperIIIV0Arith.scale_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.one_scale' does not depend on any axioms
+'ATGPaperIIIV0Arith.suc_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.scale_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.rect_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Arith.rect_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> PaperIIIV0Mod.lean
+'ATGPaperIIIV0Mod.numeral_eq' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Mod.numeral_le' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Mod.numeral_lt' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Mod.mod_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.carry_semantics' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIV0Mod.combine_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.combine_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.combined_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.length_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.combine_sem_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.composition_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.proj_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.projected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.projection_sem_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.projection_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.composition_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.projection_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.compose_guarded_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.projection_guarded_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.product_guarded_iff_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIV0Mod.primePower_guarded_iff_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> PaperIIIBitGuard.lean
+'ATGPaperIIIBitGuard.blFormula_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.blLocal_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIBitGuard.blWord_bit' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.blWord_good' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.blWitness_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIBitGuard.bl_scoped' depends on axioms: [propext]
+'ATGPaperIIIBitGuard.blAt_standard' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.powTerm_eval' does not depend on any axioms
+'ATGPaperIIIBitGuard.guard_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIBitGuard.guard_env' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.H_semantics' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIBitGuard.H_product_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIBitGuard.H_power_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+III FINAL REPLAY PASS
+
+
+
+>>> GrammarPumping (independent target replay)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarPumping.lean:28:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GrammarPumping.power_language_nonempty_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.size_pos' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.word_length' depends on axioms: [propext]
+'ATG.GrammarPumping.Tree.toDerive' does not depend on any axioms
+'ATG.GrammarPumping.fromDerive' does not depend on any axioms
+'ATG.GrammarPumping.Tree.path_bound' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.path_valid' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.replace_on_path' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.repeat_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.long_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.no_power_between_double' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.power_language_not_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+>>> GrammarTarget (independent target replay)
+>>> GrammarLowerStandard.lean
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarLowerStandard.lean:75:22: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  simp only [he,̵O̵p̵t̵i̵o̵n̵.̵b̵i̵n̵d̵_̵s̵o̵m̵e̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarLowerStandard.lean:89:25: warning: This simp argument is unused:
+  pure
+
+Hint: Omit it from the simp argument list.
+  simp only [p̵u̵r̵e̵,̵Option.some.injEq, ̲Prod.mk.injEq] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarLowerStandard.decodeRule_valid' does not depend on any axioms
+'ATG.GrammarLowerStandard.decodeRows_valid' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarLowerStandard.decodeGrammar_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.append_marker' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarLowerStandard.marked_word_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.decoded_CYK_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.decoded_CYK_no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> GrammarField.lean
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarField.lean:20:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarField.lean:29:6: warning: `List.take_succ` has been deprecated: Use `List.take_add_one` instead
+'ATG.GrammarField.value_snoc' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.prefix_zero' does not depend on any axioms
+'ATG.GrammarField.prefix_step' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.prefix_monotone' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.fieldMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.FieldLocal.correct' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.addr_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldMatrix_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> GrammarWidth.lean
+'ATG.GrammarWidth.widthMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarWidth.WidthLocal.correct' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarWidth.widthTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthTable_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthTable_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthMatrix_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> GrammarRecordCheck.lean
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecordCheck.lean:50:83: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [List.drop_drop, ̲List.head?_eq_getElem?, ̲List.getElem?_drop, ̲Nat.add_zero,̵N̵a̵t̵.̵z̵e̵r̵o̵_̵a̵d̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecordCheck.lean:54:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GrammarRecordCheck.fieldCertificate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecordCheck.decodeRule_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecordCheck.decodeRule_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRAMMAR TARGET REPLAY PASS
+
+
+
+>>> FiveTarget (independent target replay)
+>>> FivePowerDegree.lean
+'ATG.FivePowerDegree.five_minus_one_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.five_pow_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_pow_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_square_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_square_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_root_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.two_root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerDegree.three_root_degree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FivePowerQuotient.lean
+'ATG.FivePowerQuotient.residue_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.quotient_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.two_binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FivePowerQuotient.three_binomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FiveFlatCode.lean
+'ATG.FiveFlatCode.coeffPoly_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.coeffPoly_degree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.modulus_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.flat_witness_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_modulus_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_root_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_flat_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveFlatCode.exact_flat_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FiveSquaringRecord.lean
+'ATG.FiveSquaringRecord.record_implies_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.record_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.coeffPoly_monomial_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.powRow_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.powRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.quotientRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.actual_squaring_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.records_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.quotients_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.exact_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveSquaringRecord.record_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FiveBoundedRecord.lean
+'ATG.FiveBoundedRecord.formula_standard' depends on axioms: [propext, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/FiveBoundedRecord.lean:159:31: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  simp [coeff_monomial,h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/FiveBoundedRecord.lean:169:29: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  simp [coeff_monomial,h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.FiveBoundedRecord.read_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.mark_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.sameMod_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.actual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.coeff_polyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.degree_polyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.coeff_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.coeff_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.coeff_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.modulus_degree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.accumulator_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.decoded_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.decoded_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.check_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FiveRecordModel.lean
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/FiveRecordModel.lean:130:31: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵g̵,̵w̵i̵t̵n̵e̵s̵s̵D̵a̵t̵a̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵z̵e̵r̵o̵]̵[̲g̲,̲ ̲w̲i̲t̲n̲e̲s̲s̲D̲a̲t̲a̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/FiveRecordModel.lean:133:57: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [g, ̲witnessData, ̲if_neg (by decide : ¬1 ̲= ̲0),i̵f̵_̵p̵o̵s̵ r̵f̵l̵,̵Nat.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/FiveRecordModel.lean:139:81: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵g̵,̵w̵i̵t̵n̵e̵s̵s̵D̵a̵t̵a̵,̵i̵f̵_̵n̵e̵g̵[̲g̲,̲ ̲w̲i̲t̲n̲e̲s̲s̲D̲a̲t̲a̲,̲ ̲i̲f̲_̲n̲e̲g̲ (by decide : ¬̵2̵=̵0̵)̵,̵i̵f̵_̵n̵e̵g̵¬̲2̲ ̲=̲ ̲0̲)̲,̲ ̲i̲f̲_̲n̲e̲g̲ (by decide : ¬̵2̵=̵1̵)̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵z̵e̵r̵o̵]̵¬̲2̲ ̲=̲ ̲1̲)̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.FiveBoundedRecord.encode_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encoded_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encode_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encR_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encQ_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encF_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.encF_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.accumulator_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.data_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.sameMod_of_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.standard_check_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.check_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.check_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.std_five_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.cut_no_five_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.cut_five_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.FiveSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> FiveRecordConsequences.lean
+'ATG.FiveBoundedRecord.pair_ge_left' depends on axioms: [propext, Quot.sound]
+'ATG.FiveBoundedRecord.pair_ge_right' depends on axioms: [propext, Quot.sound]
+'ATG.FiveBoundedRecord.check_stored_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.formula_stored_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.FiveSentence_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+F5 LITERAL TARGET REPLAY PASS
+
+
+
+>>> BooleanTensorLower (independent target replay)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/BooleanTensorLower.lean:76:28: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/BooleanTensorLower.lean:82:28: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.BooleanTensorLower.vanishing_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanTensorLower.vanishing_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanTensorLower.complement_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+>>> POLYNOMIAL_APPROX_COMPOSITION_AXIOMS.txt (independent final source replay)
+'ATG.PolynomialApproxComposition.subPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.subPoly_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.global_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.approximation_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.outside_bad_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.badSeeds_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.error_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+>>> ARBITRARY_FIELD_CHECKS_AXIOMS.txt (independent final source replay)
+'ATG.ArbitraryFieldChecks.shift_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.shift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.shift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.uniformDotEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.uniformRepeatedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.failure_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.wideOr_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.wideOr_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.wideOr_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.wideOr_nonzero_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ArbitraryFieldChecks.wideOr_error_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+>>> BOOLEAN_FIELD_APPROX_AXIOMS.txt (independent final source replay)
+'ATG.BooleanFieldApprox.and_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.sub_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.and_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.mod_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.mod_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.degreeBound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.network_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.wideOr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.and_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.network_local_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.network_error_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.count_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.choose_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BooleanFieldApprox.one_seed_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FINAL SOURCE SHA256 and declared theorem count
+7411d6f88d45141152130c46f4cbcb26c5d076adddbbe1c39f44e3ba6ea5138c   9 TwoSortedSemantics.lean
+ec34c10e84ec606e417f6d69cd4587de35f6391e642ee11769f9575e30b47b16   8 BoundedSelectorEval.lean
+65d31d27636f8a47f7726e963152b9d1c31cfeb19b2d39287fe456c0003e7b6a  24 BoundedFormulaCircuit.lean
+616f584869555cb63a2395c072d09083d9a6772216d69f97b62b50b797d16f6c  38 BoundedCircuitComposition.lean
+cdd59ca88c0c212e9c1d5e17a6cc4206bed262c4080d44c91a90998fea4881e7  26 TwoSortedProof.lean
+eb2eec7fe146f8247f898c4fe4f39edb0186c1853dca4eeb383c5ae4956e13ff   5 V0Syntax.lean
+dfee3981b703981f7b74d7ccd23a119ab66e36dff630273e7eb3b5044833eb55 153 PaperI.lean
+8d7bc3d9c452dc657828f98c67d8e0462c4bbcb5950e511dda015a4710c47ea1  31 PaperINativeFormula.lean
+bac8f3af6f995bffab0615d5dfe43d98286c56425e19ea8da8834c28db989dbb  34 PaperIRankFormula.lean
+f28a2236dfc2680ce1ab7186d695520c960875b77a0420648bad5b1e8e2cba8f  38 PaperIDynamicProof.lean
+affd4f0bb48f3fedae7a59885bd0c2713d3f8f5ac1454352483222956d5d80a0  32 PaperITransitionProof.lean
+cca35a2d77ab3f408facd6e9a85e4cabe1ed7df42986246c00ad67a7b2354826 113 PaperII.lean
+f71f5377f3ab57e608ace44ab773ade21778b6b858b3c7d080538fb780be2350  26 PaperIINativeLCC.lean
+be4587365ffcaf188a0ee945ef602864888ec43752f5d63620e2c4fe37aa1cb6  37 PaperIILoader.lean
+612848e8dd306eec13d80937b6a04c46b45420b52f9365a2f685cd91139ca406  56 PaperIIComparator.lean
+415ef1ba951175a32dc79bea33fb5555e1483dc0f589a080ee9720cfa431d508  57 PaperIII.lean
+d89ee36e4cd602d007bc2d43c331ac77dc6b445cff8de6f0456f138161ae5496  48 PaperIIITrace.lean
+940f9d81e0ec8f56d2ad4b5b4ae899afb5661bfde9a080e1c0afbe6f709e86ce  58 PaperIIINative.lean
+3d6b8a60024e0bda471a30e86831d3010a4202f2365593e92316ec6693e32f70  48 PaperIIIMarked.lean
+12a6ad83a431a1bf4079a83570857c45f87251dc40c61d75c5f7db8b4554e9cf  13 PaperIIIModSyntax.lean
+a7ddcf2a9b746c93a2cd0a2a524211d3efab4b8a4a7a34d06f26313000cacab4  30 PaperIIIModNative.lean
+f7bf6ef21e8c60d9982136954282e667c301e152b153c72411d725a748d3ab6b  29 PaperIIIModEntail.lean
+bbb5929d74c39468a3f3b70d398b927fb49c56566ca69b9d5bb6150a7823a6aa  38 PaperIIIV0Arith.lean
+216cd2f4dd553cae5abda88a9467b945138d46e76825931233d1e05d2c299e63  21 PaperIIIV0Mod.lean
+9ff7cb166f6fe7af2b669f0d028bc67d46b6d1b4c85de0ff8a00121249831f38  13 PaperIIIBitGuard.lean
+66b43fc078d8a3ba522d269e3aafbf9aaa1f34cbabdd80e7c88bf9ac441a487e  22 GrammarRecords.lean
+9b999aadc9c9b9d6b55b79724825b437c1763d9b1124c1679b21bab2cdafe080   4 AnchorCollision.lean
+b8377101f7fbbec1f004408938a3c480f79898294975c4f0df7dd174ce1df2a0   5 UniqueCoverIdeal.lean
+31e022eb2cf9201b781aff1f198da7ae69394bb3f2f594acc36030aa7b4c9768   4 FiberTypeRestriction.lean
+41ed1a32034a22d5cf5dd07513cc1060bf0ddb7095842465182b2d4edc7c03aa   5 RelativeCoatom.lean
+e819edd6e2738169bc991a7e5dbeaad341b38d4ca6d759b442c2c223698dd1de   3 CoatomDiagonal.lean
+72d73c277b40db141bf73597d5765a3d3eeafe9a2407ef10afd6801837b20f7f   7 NamedHullAbsoluteness.lean
+f06d8ea461bee9983aeb4859ad6de732270061c25fd2be198d2be2bfa419f604  17 ChoiceHull.lean
+05a00d25a4468b7c2dab8475bd4a79a846d7066a173e71f7f1e4e64d8a17bc04   2 MathlibModelTheorySmoke.lean
+026a4eb4c332e6f576307be0c1da160bb621abf057143fb644f9a294f2e8bf84  18 NonstandardArithmetic.lean
+cb7a27146413e627593e0108ed025a03af207bb33997c456aaf29530f6673dbc  21 NonstandardStrings.lean
+c456728da577049a0991825a246c444f83f623f6b75b7e17a036ba8443229359   6 CoordinateSelector.lean
+6db64d1075852c0b94e323bcc43e560f82a6ffaf6a05692d1681acf34619e4ce  36 CanonicalStrings.lean
+f52ba8234471bbc7cf59f121e6ee85921374d6cd011676e49f2d10f3704ed572   4 BoundedCanonicalTransfer.lean
+ee2e013552fc0662d73191afaf138c6a6d29358e2fa9b6222c1b6fc510af8b09   4 CanonicalV0Proof.lean
+762be24a4be3515e70424465dedc1c991005a456231f69cb8e0f0ae1d4ca86f6   4 PowerCut.lean
+dd6e03f3af7412c57fbfb089f3e9835b9c7b59174f3b3708371260d4c58be912   4 PowerCutProof.lean
+25f0033e550a9bb380c68f907a6f860d98ee925f44515b556bb0d350f842528d  11 StandardV0.lean
+865db667902db2e224cc37e4ff830c13ecd289575992e18699962330fadcdc37  13 MonotoneTV0.lean
+ab0bea154ca52dd6f6fb36cd40c4ea31880a881c3fb3b37fdb1bbdadbdf14cb4  15 PaperIIIModTheory.lean
+5455dbb297cf299cbc1dc1038d92b5f8f5d8a482481242065dfd8b3036ccf53e  13 PowerGrammarHorizon.lean
+fec6c33f5941eafef6b58cbcb4453bccd5e414d0fdab8405a03bf6fa0150a5cc   9 GrammarCut.lean
+6b0cd7b14b68b84385fc078a144c46e526e48e549acb83236b7ac7170123b365  11 GrammarCYK.lean
+f00f4f9964127c5962c2eb09ebfab95a2c6685c5804a593d2cf8c3c0ae90a594   9 GrammarBounded.lean
+0d1abe9dcde449b3f99ce8f014048fbac88093a4e2f7621fc5b5a0c0a2c2cb09  12 GrammarPumping.lean
+06074fa2669502de9d12b901b4c17959b2d6ee9e56175f36b153de37cd7ba8c6   7 GrammarLowerStandard.lean
+6d4ca6a948ea24e16eba62b27c6f1c8378adbc853883c018fb9344fbaa43a4f0  11 GrammarField.lean
+619d248fb91e36345f02b3bb6c6e0f0d207bf87cc41042f6ed8c9ed171fcd787   6 GrammarWidth.lean
+df0c3f0c360eecd689447c565e03c96bc2d468381e165b2e8c5b5cbdf51b2557   3 GrammarRecordCheck.lean
+b5fc6170259f2db051cae82f6bf9e8d908671ae22c8ff9e56ae3b3a573835684   3 ChoiceHullCountable.lean
+f34b032d9363744466d7febcc84b294658638528c1e5e7c97d68aae0182cdf4a   3 CanonicalChoiceHull.lean
+24370c6851780d404a45ec6bf2411a0ac9d7b31c63633377ef7511d7626c930c   2 CanonicalChoiceOmission.lean
+7b1ee92fffa90fe13a476f9887a3af274851c8b9436d1aee64f29ab9db3cfe12  13 PaperIIExtension.lean
+cabedec0ffc1785438f6565f363b511f3e193bb5d5030a94b053ea26b7f7b273   2 PaperIIICRT.lean
+4c671be9d3ffec49602d782a67df63adb617ef413c7c46437752d479bb49c648  22 BilinearPath.lean
+b054aede62c7ec787601002189092a67f1c6b0dd6f798c1e5c383842cebefd27  19 RankOneStability.lean
+cf0594fd6b76cbda9427f95ae8a6ce0f36a15c873a54da8ff85016f65b441a23   8 UnweightedAnchor.lean
+32e418bea9c8a052a9f3c64d54b899ea676210253d4ffefafbbddb375a1e919d  16 SparsePLSPoint.lean
+6801e5415c7ffbd4a42e810423cab821d5db9ee59d5d9c2192c10168cd8fef22  10 FiniteFieldChecks.lean
+63a235a6fb73d54883eeb2906970158041159fe22ce675652b3588b4b61a42be  13 FivePowerDegree.lean
+08322690fa688e1cd3a1125e447c2ca483f7a082903f86f1fe0f93e07f288d95   5 FivePowerQuotient.lean
+507189b8b1bf9d82de59dd7d46278203dc4ad6c685bf877aa128c800e5cc2e54   8 FivePowerPath.lean
+97299468695eb98263def1cc9cbd43b025c8c821633934e01f3fb444e58533b5   9 FiveFlatCode.lean
+2bcf55b08aaba61a9e7834f68e3ad3775a1649b1de2462ca947b5da4fee94836  11 FiveSquaringRecord.lean
+5126cd0d457d99df2f77d9947256888aae7d44544abfd4eae099105bc32b46cc  15 FiveBoundedRecord.lean
+d61b92013e6a872bfe70261fcedc9f3397c979f5157ee1a7edf5bb916740dcfa  18 FiveRecordModel.lean
+e147d0c5b0bef8621cad33ceb1b7138558ea25f8c958a97004280b0cd078fe00   5 FiveRecordConsequences.lean
+f2d9e6f99b49bba5f1e26a72d0fa2352505a9590befbe756fd06183712bbaca1   7 PolynomialApproxComposition.lean
+0c13b638fed7fd952c1f899cce17ecfc8735d8dc926fde80f8601c35651ce56b   9 ArbitraryFieldChecks.lean
+bf07ac5735231932171bbdf439eea55afc45b803f239e52ccac02392415b798f  14 BooleanFieldApprox.lean
+f52fff884398362661424e3f3e5fb3b2a884246cc853b01b6b2869416fff9596   3 BooleanTensorLower.lean

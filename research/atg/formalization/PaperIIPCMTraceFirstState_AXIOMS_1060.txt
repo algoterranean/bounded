@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMTraceFirstState.firstTerminal_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceFirstState.flags_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceFirstState.firstTerminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

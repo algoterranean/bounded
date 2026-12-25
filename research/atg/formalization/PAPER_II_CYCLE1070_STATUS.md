@@ -1,0 +1,6 @@
+# Cycle 1070 owner verification: actual literal TV0 reduct
+
+- PaperIIFormedMCVP.lean (10 printed proofs): a genuine intrinsic CN formation code with bounded comprehension and bounded recursion implements the exact Cook–Nguyen Def.8.43 MCVP history. Each step preserves earlier rows and adds the genuine gate row obtained from actual E/G/I input strings using the literal polynomial pair address. For arbitrary g,d,E,G,I, run_table proves exact canonical MonotoneTV0.table equality at supplied depth d, including d=0 and g=0. No opaque polynomially bounded truth function or pre-supplied history is used.
+- PaperIISourceMCVP1070.lean (5 printed proofs): the source model's actual formed closure produces a represented MCVP history for every old-language numerical/string parameter environment. Pointwise exact matrix truth transfers by the previously verified bounded coordinate lemma and actual old canonical source reduct. old_mcvp proves the literal MCVP axiom, and old_satisfies_TV0 combines with the parent's checked full old V0 satisfaction to prove literal TV0 satisfaction.
+
+All 15 owner-checked prints use only standard Lean axioms; source frozen for separate audit. Actual independence still uses separately verified model satisfaction of the exact old conventional SAT sentence and standard-model transfer; no claim from these two modules alone.

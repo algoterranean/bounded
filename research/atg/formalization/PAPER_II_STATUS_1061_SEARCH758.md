@@ -1,0 +1,13 @@
+# Cycle 1061 – actual dynamic rank validation and final output projection
+
+Five owner native/exact component modules fully checked, manifest PAPER_II_CYCLE1061_SHA256_SEARCH758.txt (standard Lean axioms only).
+
+* RankSlices: actual static rank prefix extracted from the original flat marked supplied trace. Each rank row uses dynamic physical slice at i*width(q) and the actual parameterized native table over q+2 rows. suppliedRanks_exact matches encode R from successful original unpackTrace. No copy of an alleged rank table.
+* RankTable: independent native expected binary rank using actual runtime q width and unary index, verified bridge padded/beBits emitter; genuine native expectedRanks table with exact encode(rankRows q). rankCheck compares the actual supplied rank table to independent canonical generation, and rankCheck_exact equals original checkRank q R on successful unpackTrace. checkRank_unique proves exact equality to canonical rankRows, including original leading bit condition.
+* TraceOutputSlice: actual search wire suffix after state/input/work heads/cells, literal length and padded output fields; payload and shape are native WRep/BRep with exact original wire codec.
+* DecodeOutputLink: exact decoded search Config.output and canonical physical width/padding from the original decodeWire result.
+* TraceFinalOutput: actual final-row native output extraction lastPayload_rep/exact linked to the original actual decoded Config.output. lastMarked and lastRaw native exact iff original unmark succeeds with precisely that raw output. No validity assumed solely because output is readable.
+
+Preparing native certificate semantics Facts and NumericExact, conditional on actual RowsExact full row checker and DataExact normalized physical input. Those dependencies are supplied independently by other agents and exact composition remains pending final replay. Full permit/produce not asserted.
+
+Sixth/seventh owner modules completed: CertificateNativeFacts all exact shared helpers (raw original code/input/certificate projections, checkedRoutine exact clock/rows, unpack successful checkedRows, finalAccept, outputWord, prior-live/firstAcceptBool), all owner Lean PASS. CertificateNumericExact.numericGate_exact and nativeFirstAcceptKernel exact original unbounded-search firstAccept (no polynomial cutoff or clock rectangle required), under independently discharged RowsExact and DataExact. This is the native WRep kernel of the actual originally supplied certificate, not a bare asserted result. Root separately composes those with its checked actual full row validator and exact normalized data projection.

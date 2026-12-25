@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMNativeCert.checkedRows_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNativeCert.terminal_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNativeCert.make_terminal_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNativeCert.decision_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNativeCert.search_sound' depends on axioms: [propext, Quot.sound]

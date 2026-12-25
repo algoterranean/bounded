@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMFullDecode.raw_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFullDecode.row_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFullDecode.code_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFullDecode.parsed_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullDecode.no_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullDecode.decode_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullDecode.routine_wrapper' depends on axioms: [propext, Classical.choice, Quot.sound]

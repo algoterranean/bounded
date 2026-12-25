@@ -1,0 +1,93 @@
+59187dfa93c9ebd48221665b64fd5177444a36a94c97ce45939dc5be970bffd2  PaperIIControllerUnaryDivision.lean
+ea5477724f9108f23149f73c00659ea6ba8193ab00a5c4416510c6665399d19c  PaperIIControllerWordOps.lean
+b59abbcd3ff04320818b36b543d1f240805c389b3d4e5249d37833a3570aadec  PaperIIControllerStripDispatch.lean
+c798ef5a3467dc4ba5aa522ce48380a5f98c05d94a71f9f303e3491567686473  PaperIIControllerStripEmit.lean
+aacbfdc780d451cae0f838263ad2a50991e6a8a86ce1f78195c4aa785f4a4f4c  PaperIIControllerStripCode.lean
+c0c53d465a5ceeae66aee3981408e2f6c0f2665c7e91615c5c6a892792f8a16f  PaperIIControllerSearchBuffer.lean
+f037091845601245062c584e6c0c73ba838a3a485dde115995c2f85557b83d58  PaperIIControllerSuppressNative.lean
+'ATG.PaperII.ControllerUnaryDivision.quotient_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.least_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.quotient_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.remainder_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.remainder_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.divConst_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.modConst_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.divConst_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerUnaryDivision.modConst_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerWordOps.times_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.minU_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.widthOf_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.binary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.readDest_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.readDest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerWordOps.qSearch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerStripNative.newCount_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.dispatch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.live_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.sourceRow_mem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ControllerStripNative.oldRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.oldDest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.act_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+research/atg/formalization/PaperIIControllerStripEmit.lean:83:80: warning: 'decide' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/formalization/PaperIIControllerStripEmit.lean:83:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/formalization/PaperIIControllerStripEmit.lean:82:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/formalization/PaperIIControllerStripEmit.lean:84:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.ControllerStripNative.emitRow_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.outVal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.filter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.liveBits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.flushBits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.emitRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerStripNative.serialize_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.rowBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.body_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStripNative.stripRoutine_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerSearchBuffer.rowBitsNative_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.oldRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.noOut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.rowBits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.serialize_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.rowBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.body_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSearchBuffer.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerSuppressNative.emitRow_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.oldRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.emitRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.serialize_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.rowBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.body_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSuppressNative.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+056e1faf28350b4a5ce7d445cd11a1bb1f94573fd5821d4920825e9d310da5f6  PaperIIControllerSourceAtFinish.lean
+research/atg/formalization/PaperIIControllerSourceAtFinish.lean:104:50: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [̵c̵h̵o̵s̵e̵n̵,̵s̵e̵l̵,̵h̵V̵,̵h̵,̵O̵p̵t̵i̵o̵n̵.̵i̵s̵S̵o̵m̵e̵_̵s̵o̵m̵e̵,̵B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵e̵q̵,̵i̵f̵_̵t̵r̵u̵e̵,̵h̵I̵n̵p̵u̵t̵,̵h̵f̵[̲c̲h̲o̲s̲e̲n̲,̲ ̲s̲e̲l̲,̲ ̲h̲V̲,̲ ̲h̲,̲ ̲O̲p̲t̲i̲o̲n̲.̲i̲s̲S̲o̲m̲e̲_̲s̲o̲m̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲h̲I̲n̲p̲u̲t̲,̲ ̲h̲f̲ _ _ _ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ControllerSourceAtFinish.decode_act' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.suppress_retract' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.suppress_spec_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.chosen_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.chosen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.rawChosen_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.rawChosen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.sourceCode_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerSourceAtFinish.sourceCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

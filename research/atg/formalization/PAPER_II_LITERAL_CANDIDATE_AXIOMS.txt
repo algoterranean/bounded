@@ -1,0 +1,11 @@
+'ATG.PaperII.LiteralCandidate.total_budget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralCandidate.stage_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.stage_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.positive_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.negative_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.candidate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.stage_budget' does not depend on any axioms
+'ATG.PaperII.LiteralCandidate.portfolio_states' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralCandidate.portfolio_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.portfolio_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralCandidate.stage_small' depends on axioms: [propext, Quot.sound]

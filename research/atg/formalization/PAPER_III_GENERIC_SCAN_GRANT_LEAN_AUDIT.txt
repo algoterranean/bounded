@@ -1,0 +1,39 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIIGenericScanGlobal ===
+'ATGPaperIIIGenericScanGlobal.time_eq' depends on axioms: [propext]
+'ATGPaperIIIGenericScanGlobal.checkpoint_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGlobal.checkpoint_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIGenericScanResidue ===
+'ATGPaperIIIGenericScanResidue.residue_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanResidue.checkpoint_unique_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanResidue.scan_residue_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIGenericScanHost ===
+'ATGPaperIIIGenericScanHost.fixedOne_model' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanHost.fixedWord_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanHost.markedCode_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanHost.host_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanHost.host_sensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIGenericScanGrant ===
+'ATGPaperIIIGenericScanGrant.bracket_string_rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGrant.pureGuard_string_rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGrant.grant_check_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanGrant.scan_time_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGrant.mod_zero_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGrant.fixed_scan_implies_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanGrant.fixed_scan_implies_closedNativeH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+=== PaperIIIGenericScanSource ===
+'ATGPaperIIIGenericScanSource.exact_literal_grant' does not depend on any axioms
+'ATGPaperIIIGenericScanSource.exact_fixed_grant_implies_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanSource.all_fixed_grants_imply_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+b07ebda42ef42116fac2b42e70a76b1395da35de3007b7b1cc0e493eaf0df378  research/atg/formalization/PaperIIIGenericScanGlobal.lean
+15707f775fcb9d17008a1dabf15ff80a76c6a19605416dd291c0f6e242e34441  research/atg/formalization/PaperIIIGenericScanResidue.lean
+5fdf0315ed8f12052207a7cb1789022f324b44475c6fb7ca7462dfd6cb24543d  research/atg/formalization/PaperIIIGenericScanHost.lean
+19b0b1ab807eff18e0a96d0b5d43eafebbd4b491d560a0e9b8239ca5a18cd3eb  research/atg/formalization/PaperIIIGenericScanGrant.lean
+a4433c7524931cb48520960485d055143eb1517432cbf8eb918d9ed1ffddf341  research/atg/formalization/PaperIIIGenericScanSource.lean

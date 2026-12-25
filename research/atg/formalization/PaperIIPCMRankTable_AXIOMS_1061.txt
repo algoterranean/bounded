@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMRankTable.expectedRank_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankTable.expectedRank_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankTable.expectedRanks_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankTable.expectedRanks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankTable.checkRank_unique' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRankTable.rankCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankTable.rankCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

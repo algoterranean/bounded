@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMTwinEmbed.embed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTwinEmbed.until_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

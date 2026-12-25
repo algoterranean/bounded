@@ -1,0 +1,5 @@
+# Cycle 1053 flagship theorem scope
+- Paper I: genuine exact simultaneous PMM bad-restriction counting bound, actual lower fiber and upper decoder fully instantiated. Full nonbad shared decision tree/circuit switching and whole joint negative clocked model still open.
+- Paper I actual same-hull partial integration: named lower pullback, reserved terminal refutation, concrete joined hard generator under finite HardFinite; genuine variable native compiler and coordinate correspondence.
+- Paper II: unrestricted boolComp fully verified; 12/16 native programming kernels. Actual table cyclic chronology and verifier components; verify/table/permit/produce remain unless final source list says otherwise.
+- Paper III: actual full rational path density and order, true compact Cantor fiber computable axiomatization criterion and continuum same cuts, original B-source joint disjunction/finite pattern exact necessity/sufficiency and positive Boolean fragment, bare K source equivalence and exact spectra/order. No arbitrary intermediate-theory classification or intrinsic conservation law.

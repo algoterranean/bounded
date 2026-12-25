@@ -1,0 +1,11 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMFlagsFull.lean:29:17: warning: This simp argument is unused:
+  hlen
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵c̵a̵n̵,̵h̵l̵e̵n̵,̵e̵m̵i̵t̵]̵[̲s̲c̲a̲n̲,̲ ̲e̲m̲i̲t̲]̲ at hr ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMFlagsFull.scan_encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFlagsFull.count_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFlagsFull.all_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFlagsFull.any_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

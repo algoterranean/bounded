@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMStrip.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMStrip.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMStrip.second_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMStrip.good_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMStrip.bad_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMStrip.strip_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMConjunctionFull.source_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.target_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.source_conjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.arbitrary_routines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunctionFull.conjunction' depends on axioms: [propext, Classical.choice, Quot.sound]

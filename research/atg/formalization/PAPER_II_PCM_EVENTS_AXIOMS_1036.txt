@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMFiniteLog.readNumeric_exact' depends on axioms: [propext]
+'ATG.PaperII.PCMFiniteLog.answered_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFiniteLog.answered_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFiniteLog.toEvents' depends on axioms: [propext, Quot.sound]

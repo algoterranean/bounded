@@ -1,0 +1,175 @@
+import PaperIIPCMDescriptor
+import PaperIIPCMClockIndexed
+import PaperIIPCMLiteralLearner
+set_option maxHeartbeats 2000000
+namespace ATG.PaperII.PCMEventFront
+open PaperI.Native PCMKernelClosure PCMRecordFields PCMEnum ConePack
+open PCMRecordCompose PCMDescriptor
+
+/-- Exact syntactic certificate validity. This is intentionally weaker
+than clock/trace validity; the literal numeric first-accept decoder does
+not impose a bounded clock on its supplied clock list. -/
+def certSyntax (w:Word):Bool:=arity 4 w && (decode (nth 3 w)).isSome
+
+theorem certSyntax_rep : BRep certSyntax :=
+  PCMConjunctionFull.conjunction _ _ (arity_rep 4)
+    (PCMBooleanComp.boolComp _ _ PCMListSemantics.listOK_rep (nth_rep 3))
+
+theorem certSyntax_exact (w:Word):
+    certSyntax w=true ↔ (PCMCheckerWord.decodeCert w).isSome=true := by
+  unfold certSyntax
+  cases he:decode w with
+  | none=>
+    have h:arity 4 w=false:=Bool.eq_false_iff.mpr (fun h=>by
+      obtain ⟨ls,_,hh⟩:=(arity_decode _ _).mp h
+      rw [he] at hh
+      contradiction)
+    simp [h,PCMCheckerWord.decodeCert,he,Bind.bind,Option.bind]
+  | some ls=>
+    by_cases hl:ls.length=4
+    · obtain ⟨a,b,c,d,rfl⟩:∃ a b c d:Word, ls=[a,b,c,d]:=by
+        cases ls with
+        | nil=>simp at hl
+        | cons a ls=>
+          cases ls with
+          | nil=>simp at hl
+          | cons b ls=>
+            cases ls with
+            | nil=>simp at hl
+            | cons c ls=>
+              cases ls with
+              | nil=>simp at hl
+              | cons d ls=>
+                have e:ls=[]:=by simpa using hl
+                exact ⟨a,b,c,d,by rw [e]⟩
+      have ha:arity 4 w=true:=(arity_decode _ _).mpr ⟨_,rfl,he⟩
+      have h3:nth 3 w=d:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by simp)
+      cases e:decode d <;> simp [ha,h3,PCMCheckerWord.decodeCert,he,e,Bind.bind,Option.bind]
+    · have ha:arity 4 w=false:=Bool.eq_false_iff.mpr (fun h=>by
+        obtain ⟨l,hh,he'⟩:=(arity_decode _ _).mp h
+        rw [he] at he'
+        exact hl ((Option.some.inj he') ▸ hh))
+      have hnone:PCMCheckerWord.decodeCert w=none:=by
+        unfold PCMCheckerWord.decodeCert
+        rw [he]
+        cases ls with
+        | nil=>rfl
+        | cons a ls=>
+          cases ls with
+          | nil=>rfl
+          | cons b ls=>
+            cases ls with
+            | nil=>rfl
+            | cons c ls=>
+              cases ls with
+              | nil=>rfl
+              | cons d ls=>
+                cases ls with
+                | nil=>exact False.elim (hl rfl)
+                | cons e ls=>rfl
+      simp [ha,hnone]
+
+def conflictSyntax (w:Word):Bool:=
+    arity 8 w && certSyntax (nth 5 w) && certSyntax (nth 6 w) && certSyntax (nth 7 w)
+
+theorem conflictSyntax_rep : BRep conflictSyntax :=
+  PCMConjunctionFull.conjunction _ _
+    (PCMConjunctionFull.conjunction _ _
+      (PCMConjunctionFull.conjunction _ _ (arity_rep 8)
+        (PCMBooleanComp.boolComp _ _ certSyntax_rep (nth_rep 5)))
+      (PCMBooleanComp.boolComp _ _ certSyntax_rep (nth_rep 6)))
+    (PCMBooleanComp.boolComp _ _ certSyntax_rep (nth_rep 7))
+
+theorem conflictSyntax_exact (w:Word):
+    conflictSyntax w=true ↔ (PCMLiteralLearner.decodeConflict w).isSome=true := by
+  unfold conflictSyntax
+  cases he:decode w with
+  | none=>
+    have h:arity 8 w=false:=Bool.eq_false_iff.mpr (fun h=>by
+      obtain ⟨ls,_,hh⟩:=(arity_decode _ _).mp h
+      rw [he] at hh
+      contradiction)
+    simp [h,PCMLiteralLearner.decodeConflict,he,Bind.bind,Option.bind]
+  | some ls=>
+    by_cases hl:ls.length=8
+    · have ha:arity 8 w=true:=(arity_decode _ _).mpr ⟨_,hl,he⟩
+      have hs:ls=[ls[0],ls[1],ls[2],ls[3],ls[4],ls[5],ls[6],ls[7]]:=by
+        apply List.ext_getElem
+        · simp [hl]
+        · intro j hj hj'
+          have h:j=0∨j=1∨j=2∨j=3∨j=4∨j=5∨j=6∨j=7:=by omega
+          rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl <;> rfl
+      have h5:nth 5 w=ls[5]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      have h6:nth 6 w=ls[6]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      have h7:nth 7 w=ls[7]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      have hd:decode w=some [ls[0],ls[1],ls[2],ls[3],ls[4],ls[5],ls[6],ls[7]]:=he.trans (congrArg some hs)
+      simp only [ha,true_and,Bool.and_eq_true,certSyntax_exact,h5,h6,h7,PCMLiteralLearner.decodeConflict,hd,Bind.bind,Option.bind]
+      cases a:PCMCheckerWord.decodeCert ls[5] <;> cases b:PCMCheckerWord.decodeCert ls[6] <;> cases c:PCMCheckerWord.decodeCert ls[7] <;> simp [a,b,c]
+    · have ha:arity 8 w=false:=Bool.eq_false_iff.mpr (fun h=>by
+        obtain ⟨l,hh,he'⟩:=(arity_decode _ _).mp h
+        rw [he] at he'
+        exact hl ((Option.some.inj he') ▸ hh))
+      have hnone:PCMLiteralLearner.decodeConflict w=none:=by
+        unfold PCMLiteralLearner.decodeConflict
+        rw [he]
+        split
+        · rename_i a b c d e f g h heq
+          exact False.elim (hl (by simp [heq]))
+        · rfl
+      simp [ha,hnone]
+
+/-- A two-field event must have a syntactically decoded numeric
+certificate, even when that certificate later fails firstAccept.
+The learner emits no conflict from a malformed second field. -/
+def eventSyntax (w:Word):Bool:=
+    conflictSyntax (nth 0 w) &&
+      (arity 1 w || (arity 2 w && certSyntax (nth 1 w)))
+
+theorem eventSyntax_rep : BRep eventSyntax :=
+  PCMConjunctionFull.conjunction _ _ (PCMBooleanComp.boolComp _ _ conflictSyntax_rep (nth_rep 0))
+    (PCMBooleanClosure.disjunction _ _ (arity_rep 1)
+      (PCMConjunctionFull.conjunction _ _ (arity_rep 2)
+        (PCMBooleanComp.boolComp _ _ certSyntax_rep (nth_rep 1))))
+
+theorem eventSyntax_exact (w:Word):
+    eventSyntax w=true ↔
+      (∃ p,decode w=some [p] ∧ (PCMLiteralLearner.decodeConflict p).isSome=true) ∨
+      (∃ p n,decode w=some [p,n] ∧ (PCMLiteralLearner.decodeConflict p).isSome=true ∧
+        (PCMCheckerWord.decodeCert n).isSome=true) := by
+  unfold eventSyntax
+  rw [Bool.and_eq_true,conflictSyntax_exact,Bool.or_eq_true,Bool.and_eq_true,certSyntax_exact]
+  constructor
+  · rintro ⟨hp,ha|⟨ha,hn⟩⟩
+    · obtain ⟨ls,hl,he⟩:=(arity_decode _ _).mp ha
+      have h:ls=[ls[0]]:=by
+        apply List.ext_getElem
+        · simp [hl]
+        · intro i hi h' 
+          have : i=0:=by omega
+          subst i; rfl
+      have hx:nth 0 w=ls[0]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      exact Or.inl ⟨_,he.trans (congrArg some h),by simpa [hx] using hp⟩
+    · obtain ⟨ls,hl,he⟩:=(arity_decode _ _).mp ha
+      have h:ls=[ls[0],ls[1]]:=by
+        apply List.ext_getElem
+        · simp [hl]
+        · intro i hi h'
+          have : i=0∨i=1:=by omega
+          rcases this with rfl|rfl <;> rfl
+      have hx:nth 0 w=ls[0]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      have hy:nth 1 w=ls[1]:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by omega)
+      exact Or.inr ⟨_,_,he.trans (congrArg some h),by simpa [hx] using hp,by simpa [hy] using hn⟩
+  · rintro (⟨p,he,hp⟩|⟨p,n,he,hp,hn⟩)
+    · have hx:nth 0 w=p:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by simp)
+      exact ⟨by simpa [hx] using hp,Or.inl ((arity_decode _ _).mpr ⟨_,rfl,he⟩)⟩
+    · have hx:nth 0 w=p:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by simp)
+      have hy:nth 1 w=n:=by rw [←decode_sound _ _ he];exact nth_encode _ _ (by simp)
+      exact ⟨by simpa [hx] using hp,Or.inr ⟨(arity_decode _ _).mpr ⟨_,rfl,he⟩,by simpa [hy] using hn⟩⟩
+
+#print axioms certSyntax_rep
+#print axioms certSyntax_exact
+#print axioms conflictSyntax_rep
+#print axioms conflictSyntax_exact
+#print axioms eventSyntax_rep
+#print axioms eventSyntax_exact
+end ATG.PaperII.PCMEventFront

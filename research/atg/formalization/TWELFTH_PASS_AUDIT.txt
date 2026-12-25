@@ -1,0 +1,640 @@
+Lean 4.26.0 pinned; independent Cycle1037 targeted new-source replay; exact previous independently verified inventory preserved.
+Prior 152 modules 2460 declarations; changed []
+Current 190 modules 2836 named theorem declarations, 38 new, 376 new declarations.
+
+ GrammarCYKAlgorithm.lean 0e3fa596cbb18e92b0cf08bb2f231f147f4fa8cc3e70bfe5982a9635826265fd 7 PASS independent
+'ATG.GrammarCYKAlgorithm.power2Raw_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.decisions_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_lookup' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKAlgorithm.cell_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.cykMember_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GrammarCYKCost.lean 587fe4b672f4463b7fd2e5555d97d3c9778d0809cdf52d814a125afcf0941701 16 PASS independent
+'ATG.GrammarCYKCost.scanAny_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.scanAny_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.scanGet_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.scanGet_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.lookupRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.lookupRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.splitRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.splitRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.ruleRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.cellRun_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.cellRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.mapRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.mapRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.keys_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.stageRun_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.stageRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GrammarNamedBridge.lean 33318cac8b61bbd6141a900b82c74c6f22df99c40ee00ddc395df4ebcccaa3b5 6 PASS independent
+'ATG.GrammarNamedBridge.decoded_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.stageBudget_mono' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarNamedBridge.actual_decoded_stage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_named_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_named_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GrammarNamedModel.lean f9419549e2e145d7b768ddc5a94ea9a72b77bf34afed40b21e03170ea14a7096 8 PASS independent
+'ATG.GrammarNamedModel.poly_fin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.poly_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.funMap_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.small_funMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.cut_models_UT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.boolVal_measure' does not depend on any axioms
+'ATG.GrammarNamedModel.apply1_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.apply2_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GrammarNamedSentence.lean 8f584afa67b65d0c226bbcc24331a5c66a7874ea510038a4f30ca7d6380a1f20 10 PASS independent
+'ATG.GrammarNamedSentence.N_term_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.oneU_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.boolVal_eq_one' does not depend on any axioms
+'ATG.GrammarNamedSentence.standard_named_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.Gsmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.std_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.cut_named_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.std_Nterm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.cut_Nterm_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.N_term_semantic_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedFamilyLower.lean 3f7eabd7d578fbdb76ec8847cc0153765700c8a11d6bfc9228614d285be1005d 2 PASS independent
+'ATG.GuardedGateCompiler.polynomial_host_bound' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedGateCompiler.impossible_guarded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedFormulaFamilies.lean 431eab50e7ab7e656a2e57cc4dcf5d58cd80cf15cb4038321b628fb656501f98 4 PASS independent
+'ATG.GuardedGateCompiler.termBound_mono' does not depend on any axioms
+'ATG.GuardedGateCompiler.widthBound_mono' does not depend on any axioms
+'ATG.GuardedGateCompiler.widthBound_growth' depends on axioms: [propext, Quot.sound]
+
+ GuardedGateCompiler.lean 3a50faeca92e96b7bfbe53821d900470bea9a1c75a791271ee54b6157a73ee3c 11 PASS independent
+'ATG.GuardedGateCompiler.small_mono' does not depend on any axioms
+'ATG.GuardedGateCompiler.liftOrd_small' does not depend on any axioms
+'ATG.GuardedGateCompiler.depth_mono' depends on axioms: [propext]
+'ATG.GuardedGateCompiler.depth_le' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedGateCompiler.fan_mono' does not depend on any axioms
+'ATG.GuardedGateCompiler.liftOrd_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateCompiler.liftOrd_depth' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedGateCompiler.liftOrd_fan' does not depend on any axioms
+'ATG.GuardedGateCompiler.both_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateCompiler.both_depth' does not depend on any axioms
+'ATG.GuardedGateCompiler.both_fan' does not depend on any axioms
+
+ GuardedGateFamilies.lean c9eafb77ddfd0ade028408a790ac152bf59712cf84b1652f5cb3cd1b0809af09 0 PASS independent
+'ATG.GuardedGateCompiler.Family.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedGateNetwork.lean d3326b98f176c59e6bd9d1292d125e42e77d6e3a81af6585ad9a89a706601b01 8 PASS independent
+'ATG.GuardedGateNetwork.eventual_guarded_gate_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.eventual_guarded_gate_impossible_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.depth_toNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.enc_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.enc_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.enc_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.pad_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateNetwork.toNetwork_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedHybridLower.lean beb4c078b51fb3d7ec8cbc1a3b3067cff865d469b1da9801634d54684b4d92c1 6 PASS independent
+'ATG.GuardedHybridNetwork.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.restrict_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.restrict_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.restrict_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.booleanApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.finite_mod_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedHybridNetwork.lean be0cacc64e0e83b57c0199d34586019e00fc3bd164613552cfecbe3c5c8121d6 5 PASS independent
+'ATG.GuardedHybridNetwork.network_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.network_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.network_local_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.network_error_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.one_seed_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedHybridScale.lean 105d726e3533c6739b0ea31194149c9c2d43f4fdb897e67d04d4c74326df21ff 3 PASS independent
+'ATG.GuardedHybridNetwork.networkSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.eventual_hybrid_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedHybridNetwork.eventual_guarded_mod_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedNativeFamily.lean cb73a12eeecd597fe00fdef5a224eace125ef20e68572b693d81619d4b9c2bc2 6 PASS independent
+'ATG.GuardedGateCompiler.guardedWord_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateCompiler.guardedWord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateCompiler.table_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedGateCompiler.nativeWordF' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedPortfolioLower.lean 0180bb9d81436a67aeb29313d091412d6b8f2f0f554e67080cb6f33f3126669b 3 PASS independent
+'ATG.GuardedResourcePrograms.hostTarget_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.checkedZeroFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.finite_guarded_portfolio_avoidance' depends on axioms: [propext,
+
+ GuardedPortfolioSeed.lean 72847680d50ce5ff8a34a2b3229696c8f8ae734df2772014b151adf575e9ed87 2 PASS independent
+'ATG.GuardedResourcePrograms.guarded_common_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedProgramFamilies.lean 30587fe16f8bda142b412d71e7e0552cbba158c4259df1be6f5d8939229f70d5 4 PASS independent
+'ATG.GuardedGateCompiler.prefixWordF' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedRationalScales.lean 32406c9592aedd10e05e0bd8d51a3b65681674057260d9a2f724c4dd55e44a58 5 PASS independent
+'ATG.GuardedRationalScales.guarded_bitlength_le' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedRationalScales.guarded_fan_le' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedRationalScales.host_bitlength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedRationalScales.target_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedRationalScales.strict_ratio_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedRationalSeed.lean df4d8d278ab797e13b58c191716fe3571b46945383219d4dde75ba6d4ae21c48 2 PASS independent
+'ATG.GuardedResourcePrograms.hostCap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.concrete_rational_guarded_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedResourcePrograms.lean 61689e8c0509210bc9c4c0b7baedb46529682c4687364b60118b323f73dd809e 3 PASS independent
+'ATG.GuardedResourcePrograms.run_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.budget_growth' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedResourcePrograms.programCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ GuardedSourceSlack.lean f62df7730b301e2ff430e31450725d8905f16832c270a413883028ef13899d3e 3 PASS independent
+'ATG.GuardedRationalScales.triple_ratio_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedRationalScales.polynomial_host_bitlength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedRationalScales.eventual_source_guard_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIConeNative.lean a4cc2da7b35c65a720934403896ba5d5650fa4ebd889534ee7aad1916bd913f7 5 PASS independent
+'ATG.PaperII.ConeNative.normalize_reject' depends on axioms: [propext]
+'ATG.PaperII.ConeNative.extract_correct' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.embed_correct' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.empty_reject' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.raw_disj_sat' depends on axioms: [propext, Quot.sound]
+
+ PaperIIConePack.lean b3602c611468a80bc4e7f12e73a73237fbb88efb666387e7f152f88349af2bad 11 PASS independent
+'ATG.PaperII.ConePack.encode_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePack.readFuel_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.readFuel_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.decode_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.decode_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.Dword_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePack.Dword_extract' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePack.Dword_embed' depends on axioms: [propext, Quot.sound]
+
+ PaperIIConePackedFilter.lean dbac23c8ab05ea27bcd898db5ec5dd57244cea10cff4df10d12b302a66c43664 15 PASS independent
+'ATG.PaperII.ConePackedFilter.slot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_ultra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_unbounded' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePackedFilter.finite_bad_all' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_old_negative' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_reflects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_preserves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_injects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_ambient_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ConePackedFilter.cone_old_positive' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConePackedFilter.full_cone_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIConeSize.lean 2e9aa24b20d0d75032c57098676570858b7cd43323de7efdba76ef7972dd20e8 4 PASS independent
+'ATG.PaperII.ConeSize.normalized_size' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.normalized_budget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.normalized_budget_packed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.Dword_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIICNBare.lean 0dcadcbd0bcf6619cbaf7abff737f2783fbc0b43ad054e62c6c774c1769ac3a7 12 PASS independent
+'ATGPaperIIICNBare.cnExp_eval_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.cn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.cn_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.cn_zero_exact' does not depend on any axioms
+'ATGPaperIIICNBare.cn_one_exact' does not depend on any axioms
+'ATGPaperIIICNBare.divmod_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.qr_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.rem_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.rem_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.ext_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.ext_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBare.ext_lt' does not depend on any axioms
+
+ PaperIIICNBareMask.lean 3c17e053a2e083871f05ada1277d58edebbd9836a83261aa930475514a87cd30 28 PASS independent
+'ATGPaperIIICNBareMask.rem_build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.rem_add_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.rem_add_multiple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.rem_product_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.rem_square_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.rem_numeral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.three_not_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow2_rem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow2_square_rem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow2_double_square_rem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow4_square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.square_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.square_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.sqrt_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.sqrt_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow4_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.pow2_sq_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_lt_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_iff_odd_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_add_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_add_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_add_doubled_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.lenBit_at_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.root_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.mask_at_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.mask_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.mask_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareMask.ppow2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIICNBarePPow.lean d653a0185ee6538693e42a1560d17130335aa75d6d19180817421ac99a9b6b06 8 PASS independent
+'ATGPaperIIICNBarePPow.pow2_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.selected_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.root_rhs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.mask_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.pow2_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.ppow2_square_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.ppow2_square_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePPow.ppow2_square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIICNBarePow.lean 72ff5db12b3bb78d19d3a8f341b1588baa7f2516a8c8ecd5531293700dbeaedc 29 PASS independent
+'ATGPaperIIICNBarePow.nv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.nv_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.one_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.two_positive' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIICNBarePow.one_le_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.mul_le_of_pos_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.mul_cancel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.mul_le_cancel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.dvd_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.one_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.dvd_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.dvd_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.two_divides_or_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.odd_not_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.odd_product_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.even_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_double_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.strong_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBarePow.pow2_square_or_double_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIICNBareRecords.lean f27fc8921393b3642832292fecb40a7c99e7e554a38eeef8aee65a1e05fda4aa 14 PASS independent
+'ATGPaperIIICNBareRecords.ppow2_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.sq_le_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.rec_step_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.ext_qlimit' does not depend on any axioms
+'ATGPaperIIICNBareRecords.prefix_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.pref_step_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.common_prefix_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.prefix_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.terminals_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.step_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.common_prefix_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.cn_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.record_pow2_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNBareRecords.cn_image_pow2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIILiteralVerifier.lean c781e2ad8423f59697c9e248bbb8f7118195fae3e64314559aa49a2b81568803 61 PASS independent
+'ATG.PaperII.LiteralVerifier.tok_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.pTok_scan' does not depend on any axioms
+'ATG.PaperII.LiteralVerifier.accepted_summary' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.tokens_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.tokens_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.scan_prefix' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.parse_eq_scan' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.foldMax_add' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.cw_cons' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.fw_cons' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.cw_reverse' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.fw_reverse' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.initial_summary' does not depend on any axioms
+'ATG.PaperII.LiteralVerifier.summary_open' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.wid_close' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.allHit_close' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.summary_close' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.summary_sign' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.summary_stroke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.wid_lit' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.lit_getD' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.wide_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.summary_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.finish_fold' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.positive_compilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.code_word_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.code_word_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.exact_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.marked_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.marked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.marked_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.marked_ticks' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.code_states' does not depend on any axioms
+'ATG.PaperII.LiteralVerifier.marked_states' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.end_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.rewind_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.prepend' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.rewind_runs' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.scan_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.actual_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.report_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.report_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.row_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.cfg_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.scanned_blank' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.actual_row' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.apply_action' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.first_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.scan_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.tok_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.bad_absorbs' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.reject_absorbs' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.bitRun_token' does not depend on any axioms
+'ATG.PaperII.LiteralVerifier.bits_eq_tokens' does not depend on any axioms
+'ATG.PaperII.LiteralVerifier.index_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVerifier.decode_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.decode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.initial_bound' depends on axioms: [propext]
+'ATG.PaperII.LiteralVerifier.read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVerifier.bitRun_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMBatch.lean 99b6f7a522b5532c0a30f67ca4e9f2b88d51b03c11c230553987386080571c37 6 PASS independent
+'ATG.PaperII.PCMBatch.suppliedDecision_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.suppliedSearch_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMBatch.batchAux_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.memberBatch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.failuresAux_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMBatch.firstFailures_sound' depends on axioms: [propext, Quot.sound]
+
+ PaperIIPCMChecker.lean 3a362db75713a41247bdb15070c04ba324f59bf1f486ff3780328e976d6606a5 2 PASS independent
+'ATG.PaperII.PCMChecker.permit_local_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMChecker.checker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMCheckerWord.lean 6b0c374a4606c99cf53e287c211b4835a0c7f244f06638b8bcb52bb09726314f 6 PASS independent
+'ATG.PaperII.PCMCheckerWord.decodeCert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.decodeCertList_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.decodePayload_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_pack_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_complete_assembled' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIIPCMCompleteLog.lean 9c97200ca5c22f6f90d5ce4fc0a2001b121af5ab1ab6bf98c75373fab546b025 6 PASS independent
+'ATG.PaperII.PCMCompleteLog.numericRound_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.numericRound_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_conflict_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_conflict_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.logAt_numeric_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCompleteLog.macroLog' depends on axioms: [propext, Quot.sound]
+
+ PaperIIPCMNativeCert.lean 02f4e5d9af42f83b641f7961d9682fa1fd65c2f1fe11cbdc5d1f0cf16d805635 5 PASS independent
+'ATG.PaperII.PCMNativeCert.checkedRows_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNativeCert.terminal_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNativeCert.make_terminal_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNativeCert.decision_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNativeCert.search_sound' depends on axioms: [propext, Quot.sound]
+
+ PaperIIPCMPCode.lean ace0811fc9c0215a385242e41140ec0f5bd7e8418980af450384ed0378d9ced2 3 PASS independent
+'ATG.PaperII.PCMPCode.numericValue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPCode.numericStep_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPCode.numericStep_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPCode.actualMacroLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ PaperIPrefixAcquire.lean 084aa17826dbd53217921c026770e4863e6c35f16928fffef6f1a58a1a34ccf2 47 PASS independent
+'PaperI.PrefixAcquire.val_powT' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_span' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_child' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_lift' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.val_boundChild' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.knownT_exact' depends on axioms: [propext]
+'PaperI.PrefixAcquire.root_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.fixed_exact' depends on axioms: [propext]
+'PaperI.PrefixAcquire.spec_const' does not depend on any axioms
+'PaperI.PrefixAcquire.spec_atom' does not depend on any axioms
+'PaperI.PrefixAcquire.leaf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.fin_two' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.bounded_fin' does not depend on any axioms
+'PaperI.PrefixAcquire.val_childT' depends on axioms: [propext]
+'PaperI.PrefixAcquire.spec_updateν' does not depend on any axioms
+'PaperI.PrefixAcquire.spec_boundChild' does not depend on any axioms
+'PaperI.PrefixAcquire.acquire_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.native_NoSE' does not depend on any axioms
+'PaperI.PrefixAcquire.unit_clause_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.pair_clause_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.range_clause_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.unit_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.pair_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.range_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_single' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_pair' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_range' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.gate_record_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.table_acquire_v0_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.native_table_v0_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.padded_desc_length' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_formula_local' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_cases' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_formula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.gateCheck_root' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_split' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_children' does not depend on any axioms
+'PaperI.PrefixAcquire.param_child' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_const' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_all' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_any' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_compile' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.span_mono_step' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.spec_bounds' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.acquired_slots_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.acquired_slots_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.acquired_native_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Final source hashes (complete frozen twelfth-pass inventory) ===
+9b999aadc9c9b9d6b55b79724825b437c1763d9b1124c1679b21bab2cdafe080   4 AnchorCollision.lean
+0c13b638fed7fd952c1f899cce17ecfc8735d8dc926fde80f8601c35651ce56b   9 ArbitraryFieldChecks.lean
+4c671be9d3ffec49602d782a67df63adb617ef413c7c46437752d479bb49c648  22 BilinearPath.lean
+fd3fcf30552d8d5b6fbcda44f94f5b7de336b84a7a84ff6c4e0a5565b5ef946b   7 BooleanCharacterError.lean
+bf07ac5735231932171bbdf439eea55afc45b803f239e52ccac02392415b798f  14 BooleanFieldApprox.lean
+66e3570e09c11fbd0b2e4a600a701e9c9036b7fc8489ef4057020fc6c45dd7ed   4 BooleanTensorBasis.lean
+f52fff884398362661424e3f3e5fb3b2a884246cc853b01b6b2869416fff9596   3 BooleanTensorLower.lean
+a64fc1ace61026bc91d208952aacdfb2c90f4f6d1a9b673494632c45da04d3f3  14 BooleanTensorSpan.lean
+f52ba8234471bbc7cf59f121e6ee85921374d6cd011676e49f2d10f3704ed572   4 BoundedCanonicalTransfer.lean
+616f584869555cb63a2395c072d09083d9a6772216d69f97b62b50b797d16f6c  38 BoundedCircuitComposition.lean
+65d31d27636f8a47f7726e963152b9d1c31cfeb19b2d39287fe456c0003e7b6a  24 BoundedFormulaCircuit.lean
+ec34c10e84ec606e417f6d69cd4587de35f6391e642ee11769f9575e30b47b16   8 BoundedSelectorEval.lean
+f34b032d9363744466d7febcc84b294658638528c1e5e7c97d68aae0182cdf4a   3 CanonicalChoiceHull.lean
+24370c6851780d404a45ec6bf2411a0ac9d7b31c63633377ef7511d7626c930c   2 CanonicalChoiceOmission.lean
+6db64d1075852c0b94e323bcc43e560f82a6ffaf6a05692d1681acf34619e4ce  36 CanonicalStrings.lean
+ee2e013552fc0662d73191afaf138c6a6d29358e2fa9b6222c1b6fc510af8b09   4 CanonicalV0Proof.lean
+fc52fc0b68b232de33afeb3c74ee283e98edf9e2fe500219e00e1b8469f19858   7 CentralBinomialBounds.lean
+f06d8ea461bee9983aeb4859ad6de732270061c25fd2be198d2be2bfa419f604  17 ChoiceHull.lean
+b5fc6170259f2db051cae82f6bf9e8d908671ae22c8ff9e56ae3b3a573835684   3 ChoiceHullCountable.lean
+e819edd6e2738169bc991a7e5dbeaad341b38d4ca6d759b442c2c223698dd1de   3 CoatomDiagonal.lean
+5df15fbfdaa45ac00925919c5f453226d53673120066585fd622d16410d70a63   2 ConflictFamily.lean
+f64541442a3150dde13eed240e421a4745b59aff3ce53230d3f1c0f859b8621a   3 CoordinateNativeModTransfer.lean
+51c1b91b8157be952cc3b2f88b2d1a39ed4393c79c4b8d80bd49afc1225d76c7  16 CoordinateResourceHull.lean
+235906d5da37d4b7cc7f7a326060c66576e6f6708a2d8136607bfda73f1b0af0  10 CoordinateResourceModel.lean
+988957bd071d47a5aaeac6ddff2cf419b9358b93076c9afe7c78cb45a45c4f0e  18 CoordinateResourcePrograms.lean
+c456728da577049a0991825a246c444f83f623f6b75b7e17a036ba8443229359   6 CoordinateSelector.lean
+31e022eb2cf9201b781aff1f198da7ae69394bb3f2f594acc36030aa7b4c9768   4 FiberTypeRestriction.lean
+6801e5415c7ffbd4a42e810423cab821d5db9ee59d5d9c2192c10168cd8fef22  10 FiniteFieldChecks.lean
+5126cd0d457d99df2f77d9947256888aae7d44544abfd4eae099105bc32b46cc  15 FiveBoundedRecord.lean
+97299468695eb98263def1cc9cbd43b025c8c821633934e01f3fb444e58533b5   9 FiveFlatCode.lean
+63a235a6fb73d54883eeb2906970158041159fe22ce675652b3588b4b61a42be  13 FivePowerDegree.lean
+507189b8b1bf9d82de59dd7d46278203dc4ad6c685bf877aa128c800e5cc2e54   8 FivePowerPath.lean
+08322690fa688e1cd3a1125e447c2ca483f7a082903f86f1fe0f93e07f288d95   5 FivePowerQuotient.lean
+e147d0c5b0bef8621cad33ceb1b7138558ea25f8c958a97004280b0cd078fe00   5 FiveRecordConsequences.lean
+d61b92013e6a872bfe70261fcedc9f3397c979f5157ee1a7edf5bb916740dcfa  18 FiveRecordModel.lean
+2bcf55b08aaba61a9e7834f68e3ad3775a1649b1de2462ca947b5da4fee94836  11 FiveSquaringRecord.lean
+2a62a07926dd24cda7514b3df03fbca3d137d294678cd360404f25f9583a13f2   2 GrammarArbitraryCYK.lean
+f00f4f9964127c5962c2eb09ebfab95a2c6685c5804a593d2cf8c3c0ae90a594   9 GrammarBounded.lean
+3284147c75b032f736010eada6f5265784eaf5d67332364984d6d890684594e1   7 GrammarBundle.lean
+8d182dfd8c31eea27f185e36e7c94b506dc9abc3957adfd4c348c0b9d544ac00  15 GrammarBundleCut.lean
+6b0cd7b14b68b84385fc078a144c46e526e48e549acb83236b7ac7170123b365  11 GrammarCYK.lean
+0e3fa596cbb18e92b0cf08bb2f231f147f4fa8cc3e70bfe5982a9635826265fd   7 GrammarCYKAlgorithm.lean
+587fe4b672f4463b7fd2e5555d97d3c9778d0809cdf52d814a125afcf0941701  16 GrammarCYKCost.lean
+fdf5a8b32454e7ece0b95213fbe420cd17b19c3bbf8c8a892e2f9603b921e187  18 GrammarClosed.lean
+0b277e927e9064ac11c511fff02894e91c8cbbfde1edc67626a6ec753ba15052   6 GrammarClosedFail.lean
+b059e2251d15230112eb2b3780638e5839a0786d796ae43b184c74a03fcf2a1b   8 GrammarClosedTree.lean
+fec6c33f5941eafef6b58cbcb4453bccd5e414d0fdab8405a03bf6fa0150a5cc   9 GrammarCut.lean
+6d4ca6a948ea24e16eba62b27c6f1c8378adbc853883c018fb9344fbaa43a4f0  11 GrammarField.lean
+a2e57a09aacb4269966580f4a7b05c8dd97ad6b677b4fc48ae6536e4b8491750   4 GrammarListCheck.lean
+06074fa2669502de9d12b901b4c17959b2d6ee9e56175f36b153de37cd7ba8c6   7 GrammarLowerStandard.lean
+33318cac8b61bbd6141a900b82c74c6f22df99c40ee00ddc395df4ebcccaa3b5   6 GrammarNamedBridge.lean
+f9419549e2e145d7b768ddc5a94ea9a72b77bf34afed40b21e03170ea14a7096   8 GrammarNamedModel.lean
+8f584afa67b65d0c226bbcc24331a5c66a7874ea510038a4f30ca7d6380a1f20  10 GrammarNamedSentence.lean
+36de469cde70b943419f0b12f1ea177531f99fce24997d1547d3c7d94736321f   5 GrammarPackedFields.lean
+015739d0ae20271a0ffc8c70576495a618b33a208287dade0a36e3a15dcbd441   5 GrammarParseCorrect.lean
+45dfcee01c9486f9cacf2cdd1e999b1c66f5f8059303b431d70bd79d924cfdd4   1 GrammarParseFormula.lean
+edf4a98271999ef9abb2294ebd1254570bd96d45fe90b09aae5b4d7104026aac  10 GrammarParseNodes.lean
+c3121781b8db4cbb1b3074ee868956e91df363f1e857e90bd4912bf3e746822f   9 GrammarParsePacked.lean
+70ce071f6c8ccdc7d28afa6b148c58d0f4521a0346889be5d0660d4846947919  18 GrammarPhysicalRows.lean
+bd0ee6b5a6e6b86002243f106c89cacd008067999274a7921181d35514cc6ddd   4 GrammarProjection.lean
+0d1abe9dcde449b3f99ce8f014048fbac88093a4e2f7621fc5b5a0c0a2c2cb09  12 GrammarPumping.lean
+df0c3f0c360eecd689447c565e03c96bc2d468381e165b2e8c5b5cbdf51b2557   3 GrammarRecordCheck.lean
+66b43fc078d8a3ba522d269e3aafbf9aaa1f34cbabdd80e7c88bf9ac441a487e  22 GrammarRecords.lean
+bc5802ab4e86e7c077b04c716b96da633bb01654629adf97933cefe48a316958   7 GrammarRuleProjection.lean
+b7d8378e160648bf8ed30f3d0ae121b7413f9f59b14ab8048a4f1db8cb9ed552   6 GrammarTreeBundle.lean
+d779361a9d93b879c18271f54d4dc9a4dc262894e168ff9065735b9e6afdb311   4 GrammarWholeFormula.lean
+619d248fb91e36345f02b3bb6c6e0f0d207bf87cc41042f6ed8c9ed171fcd787   6 GrammarWidth.lean
+3f7eabd7d578fbdb76ec8847cc0153765700c8a11d6bfc9228614d285be1005d   2 GuardedFamilyLower.lean
+431eab50e7ab7e656a2e57cc4dcf5d58cd80cf15cb4038321b628fb656501f98   4 GuardedFormulaFamilies.lean
+3a50faeca92e96b7bfbe53821d900470bea9a1c75a791271ee54b6157a73ee3c  11 GuardedGateCompiler.lean
+c9eafb77ddfd0ade028408a790ac152bf59712cf84b1652f5cb3cd1b0809af09   0 GuardedGateFamilies.lean
+d3326b98f176c59e6bd9d1292d125e42e77d6e3a81af6585ad9a89a706601b01   8 GuardedGateNetwork.lean
+beb4c078b51fb3d7ec8cbc1a3b3067cff865d469b1da9801634d54684b4d92c1   6 GuardedHybridLower.lean
+be0cacc64e0e83b57c0199d34586019e00fc3bd164613552cfecbe3c5c8121d6   5 GuardedHybridNetwork.lean
+105d726e3533c6739b0ea31194149c9c2d43f4fdb897e67d04d4c74326df21ff   3 GuardedHybridScale.lean
+cb73a12eeecd597fe00fdef5a224eace125ef20e68572b693d81619d4b9c2bc2   6 GuardedNativeFamily.lean
+0180bb9d81436a67aeb29313d091412d6b8f2f0f554e67080cb6f33f3126669b   3 GuardedPortfolioLower.lean
+72847680d50ce5ff8a34a2b3229696c8f8ae734df2772014b151adf575e9ed87   2 GuardedPortfolioSeed.lean
+95a027937e1467ca2008bac201c11811dcc737ac55f1d4dbc75b085e08b8fb8d   7 GuardedPrefixSmallGate.lean
+f721f2309fc83472fae1da3f92b9f6ebd7939fced846073e19c649f540fc40a0  15 GuardedPrefixTruthTable.lean
+30587fe16f8bda142b412d71e7e0552cbba158c4259df1be6f5d8939229f70d5   4 GuardedProgramFamilies.lean
+32406c9592aedd10e05e0bd8d51a3b65681674057260d9a2f724c4dd55e44a58   5 GuardedRationalScales.lean
+df4d8d278ab797e13b58c191716fe3571b46945383219d4dde75ba6d4ae21c48   2 GuardedRationalSeed.lean
+61689e8c0509210bc9c4c0b7baedb46529682c4687364b60118b323f73dd809e   3 GuardedResourcePrograms.lean
+f62df7730b301e2ff430e31450725d8905f16832c270a413883028ef13899d3e   3 GuardedSourceSlack.lean
+05a00d25a4468b7c2dab8475bd4a79a846d7066a173e71f7f1e4e64d8a17bc04   2 MathlibModelTheorySmoke.lean
+cc910ff4f8ff7d69a165eec321ae6b0c101cb964361ef803c9b2a1d83a33e261   4 MixedFormulaFamilies.lean
+075fff9d31f1a172785a5ebace80076c7ce6047cc79ff3b97104d9a523e4c63c   9 MixedGateCompiler.lean
+34617544aae424f637f28090a304da6065535fce56e563c25fd2349f61f8f3f8   0 MixedGateFamilies.lean
+49c099ecfc04c1f938de38ba6f74cbea00fa3e1c5380e80202803fc6a3481634   3 MixedGateModLower.lean
+371471969b8fb3e30ef034221c43f452f9f621f7b661d0d093bb0842989be20f   7 MixedGateNetwork.lean
+f6b206328d18c593d13810a29be03e7fb6d2289e099fa06101d782e2cd9eec7a   9 MixedPortfolioLower.lean
+fc07469c97d475508ebfd7682567675f295de6d156783cf7900b140c0dbdb310   4 MixedProgramCompiler.lean
+865db667902db2e224cc37e4ff830c13ecd289575992e18699962330fadcdc37  13 MonotoneTV0.lean
+72d73c277b40db141bf73597d5765a3d3eeafe9a2407ef10afd6801837b20f7f   7 NamedHullAbsoluteness.lean
+026a4eb4c332e6f576307be0c1da160bb621abf057143fb644f9a294f2e8bf84  18 NonstandardArithmetic.lean
+cb7a27146413e627593e0108ed025a03af207bb33997c456aaf29530f6673dbc  21 NonstandardStrings.lean
+90fa73bacfa2c1b407181082afd1df36a542373ce4b0ddc0f55f7a7f03c9e132   2 OppositeModAsymptotic.lean
+574c786f54e052ed86d42dc040fda5014cf3f0fa9a22e2200ba64a90724e8a75   7 OppositeModNetwork.lean
+dfee3981b703981f7b74d7ccd23a119ab66e36dff630273e7eb3b5044833eb55 153 PaperI.lean
+f28a2236dfc2680ce1ab7186d695520c960875b77a0420648bad5b1e8e2cba8f  38 PaperIDynamicProof.lean
+cca35a2d77ab3f408facd6e9a85e4cabe1ed7df42986246c00ad67a7b2354826 113 PaperII.lean
+612848e8dd306eec13d80937b6a04c46b45420b52f9365a2f685cd91139ca406  56 PaperIIComparator.lean
+a4cc2da7b35c65a720934403896ba5d5650fa4ebd889534ee7aad1916bd913f7   5 PaperIIConeNative.lean
+b3602c611468a80bc4e7f12e73a73237fbb88efb666387e7f152f88349af2bad  11 PaperIIConePack.lean
+dbac23c8ab05ea27bcd898db5ec5dd57244cea10cff4df10d12b302a66c43664  15 PaperIIConePackedFilter.lean
+2e9aa24b20d0d75032c57098676570858b7cd43323de7efdba76ef7972dd20e8   4 PaperIIConeSize.lean
+0e53ab8dcd17ccba8b498b1740ec4c3184ba997daf797fa852e817e3838c8db5   3 PaperIIDynamicClock.lean
+a1f9309e25f6fce10b0574bb6e0c7b41b9258e7a2b9ab2299d5b6d354da84358  12 PaperIIDynamicLCC.lean
+a5ce90982a9c8439999dc02c807e9c563ac005ac7e899cac2b086ad2fdede7cd  42 PaperIIDynamicStages.lean
+7b1ee92fffa90fe13a476f9887a3af274851c8b9436d1aee64f29ab9db3cfe12  13 PaperIIExtension.lean
+1b018ddeb61fa7ee4d8870c85e1acc1ac6e73f561c4919137755cee62d726691  39 PaperIIFiniteList.lean
+5c62d62a68d6609146f860a6fe0bc2bf2d7d7f6b80982a0b9088527bb7271123  15 PaperIIGeneratedList.lean
+415ef1ba951175a32dc79bea33fb5555e1483dc0f589a080ee9720cfa431d508  57 PaperIII.lean
+7dc2ed6dda869791f19cb367bd233c3212222e16c0cc83427cb37e80f43fba35   9 PaperIIIActualIntervalCount.lean
+9ff7cb166f6fe7af2b669f0d028bc67d46b6d1b4c85de0ff8a00121249831f38  13 PaperIIIBitGuard.lean
+615cfeeae13ea7f33f2cbd9f9e6493120170cf87bff89b34735273dcd522681b  22 PaperIIIBitGuardModel.lean
+0dcadcbd0bcf6619cbaf7abff737f2783fbc0b43ad054e62c6c774c1769ac3a7  12 PaperIIICNBare.lean
+3c17e053a2e083871f05ada1277d58edebbd9836a83261aa930475514a87cd30  28 PaperIIICNBareMask.lean
+d653a0185ee6538693e42a1560d17130335aa75d6d19180817421ac99a9b6b06   8 PaperIIICNBarePPow.lean
+72ff5db12b3bb78d19d3a8f341b1588baa7f2516a8c8ecd5531293700dbeaedc  29 PaperIIICNBarePow.lean
+f27fc8921393b3642832292fecb40a7c99e7e554a38eeef8aee65a1e05fda4aa  14 PaperIIICNBareRecords.lean
+e8d9712b9169452bd3a94affb71d6219e2a8f01ef091d096557acd80ef52b2df   2 PaperIIICNExponent.lean
+cd3db10aeb3ad73f641347e4c372b6aa0bbdd86e63d61052b85c10cf53ec68e8  39 PaperIIICNExponentStd.lean
+cabedec0ffc1785438f6565f363b511f3e193bb5d5030a94b053ea26b7f7b273   2 PaperIIICRT.lean
+e1e8750958a052c548ae69efcc1a7a5d8a28756f7afff5f3e0d97c030dab5d7d  21 PaperIIICatalan.lean
+3ee67b76d228be11979965df9c665125de3ebc2cc38d73433e47a3e187d3e85a   8 PaperIIIDeductiveLattice.lean
+48ca10b58145e4dab473d65fb888ee13831323bceb1034504fa1e362317eb990  16 PaperIIIEndpointAntichain.lean
+7790304b19ba113b3d107e98c464cf3c4443a34a2edf93a18b16ce9c93516044  15 PaperIIIFiniteLatticeCard.lean
+69f7a721f0a766c5315f862cd855d6881ca182580c42942ac545eb576eecacc6  12 PaperIIILiteralLatticeCard.lean
+ab038b0b81346fe5efafcbd39d473624b1fffb9d02dbd59c78362cbca27945ce   8 PaperIIILiteralPointTheory.lean
+3d6b8a60024e0bda471a30e86831d3010a4202f2365593e92316ec6693e32f70  48 PaperIIIMarked.lean
+f7bf6ef21e8c60d9982136954282e667c301e152b153c72411d725a748d3ab6b  29 PaperIIIModEntail.lean
+a7ddcf2a9b746c93a2cd0a2a524211d3efab4b8a4a7a34d06f26313000cacab4  30 PaperIIIModNative.lean
+12a6ad83a431a1bf4079a83570857c45f87251dc40c61d75c5f7db8b4554e9cf  13 PaperIIIModSyntax.lean
+ab0bea154ca52dd6f6fb36cd40c4ea31880a881c3fb3b37fdb1bbdadbdf14cb4  15 PaperIIIModTheory.lean
+940f9d81e0ec8f56d2ad4b5b4ae899afb5661bfde9a080e1c0afbe6f709e86ce  58 PaperIIINative.lean
+34ec60eaed29488059ebf662bac285491efb4a1b48551ca11a30b32218368bd8  19 PaperIIINativeOnly.lean
+71047e18fb4809db0345dd209bffa47942549f47c2d26b35861311b79226a17c   1 PaperIIINativeOnlyStandard.lean
+2624b362e0e0730dcee2a23d71aaf3bb90865c83493650e9cd6f367d62825b3c  23 PaperIIINativeScanFormula.lean
+b7f81e22ff06cb9bbc143a10d8f1af054aa2a77df5aff9b8ff9cd1779ae76212  13 PaperIIIPureBitLength.lean
+d89ee36e4cd602d007bc2d43c331ac77dc6b445cff8de6f0456f138161ae5496  48 PaperIIITrace.lean
+bbb5929d74c39468a3f3b70d398b927fb49c56566ca69b9d5bb6150a7823a6aa  38 PaperIIIV0Arith.lean
+216cd2f4dd553cae5abda88a9467b945138d46e76825931233d1e05d2c299e63  21 PaperIIIV0Mod.lean
+f068d4d01dec79c8b442a3b6a8da06836c723126afa3965b08ec9208858ca14c  13 PaperIIIV0MoreArith.lean
+d7c75c03f1e2adc7256a3dd7e475a5d7b9d855f41f67f897f64996a0482866ee  64 PaperIIKeyMove.lean
+c781e2ad8423f59697c9e248bbb8f7118195fae3e64314559aa49a2b81568803  61 PaperIILiteralVerifier.lean
+be4587365ffcaf188a0ee945ef602864888ec43752f5d63620e2c4fe37aa1cb6  37 PaperIILoader.lean
+f71f5377f3ab57e608ace44ab773ade21778b6b858b3c7d080538fb780be2350  26 PaperIINativeLCC.lean
+f9899798214d1880a59e735abaae25c2e41a1a127f968b0d10283cc76a159886  35 PaperIIPCM.lean
+99b6f7a522b5532c0a30f67ca4e9f2b88d51b03c11c230553987386080571c37   6 PaperIIPCMBatch.lean
+3a362db75713a41247bdb15070c04ba324f59bf1f486ff3780328e976d6606a5   2 PaperIIPCMChecker.lean
+6b0c374a4606c99cf53e287c211b4835a0c7f244f06638b8bcb52bb09726314f   6 PaperIIPCMCheckerWord.lean
+9c97200ca5c22f6f90d5ce4fc0a2001b121af5ab1ab6bf98c75373fab546b025   6 PaperIIPCMCompleteLog.lean
+bedd5eb79c4a046a1cbcf24a4ce78c7cdd3f57c1425acf365ff5dc69f8a164a8  11 PaperIIPCMDovetail.lean
+32b2a71d990a926524e0bc677b93569d455a363705d15e8e2adc2314506bc467   3 PaperIIPCMEvents.lean
+5571b34912ad509b1a6437fd5013c4303cd107562cd880fcfcaf87156348a260   4 PaperIIPCMModel.lean
+02f4e5d9af42f83b641f7961d9682fa1fd65c2f1fe11cbdc5d1f0cf16d805635   5 PaperIIPCMNativeCert.lean
+ace0811fc9c0215a385242e41140ec0f5bd7e8418980af450384ed0378d9ced2   3 PaperIIPCMPCode.lean
+25175807181c56b2686dbd2a1af7c30c665c342e3b9eb930b0dd6f8d051bc777  34 PaperILiveProof.lean
+8d7bc3d9c452dc657828f98c67d8e0462c4bbcb5950e511dda015a4710c47ea1  31 PaperINativeFormula.lean
+084aa17826dbd53217921c026770e4863e6c35f16928fffef6f1a58a1a34ccf2  47 PaperIPrefixAcquire.lean
+360899bb0b13b80ccd590166a1a74cafc245c015a0db0eb0fbbb43f4e0521587  30 PaperIPrefixBudget.lean
+466a0359ca7e66e0c61d0bb8cf6499b89af5170e862f08d71480b0f807123519  56 PaperIPrefixCNF.lean
+8715989676be1e15dd3b9f6e7f0c6e43d694fd7f295b41ad562a1786254c2f85  67 PaperIPrefixRecord.lean
+bac8f3af6f995bffab0615d5dfe43d98286c56425e19ea8da8834c28db989dbb  34 PaperIRankFormula.lean
+affd4f0bb48f3fedae7a59885bd0c2713d3f8f5ac1454352483222956d5d80a0  32 PaperITransitionProof.lean
+f2d9e6f99b49bba5f1e26a72d0fa2352505a9590befbe756fd06183712bbaca1   7 PolynomialApproxComposition.lean
+762be24a4be3515e70424465dedc1c991005a456231f69cb8e0f0ae1d4ca86f6   4 PowerCut.lean
+dd6e03f3af7412c57fbfb089f3e9835b9c7b59174f3b3708371260d4c58be912   4 PowerCutProof.lean
+5455dbb297cf299cbc1dc1038d92b5f8f5d8a482481242065dfd8b3036ccf53e  13 PowerGrammarHorizon.lean
+5451f2209bccd9654e32f5e3b87cfd74374f6b5162b2364933eeb34b4da56209  14 PrimeCharacterField.lean
+df4575da5957c7191f9ba6be3631eedc8f5966b0b008f6474730734aee1b55e0   4 PrimePowerHullIndependence.lean
+d29e9acc5fa09af5a34d7611f2a2b3a2fc7bad9d529ca513f421458ae662efd0  12 ProjectiveModPrefix.lean
+26ed21cbf627c1977cf099df77ac23b0be7789680641b2d0daddef02c600940f   7 ProjectiveModRankOne.lean
+8998fd78e200f05c9ba72c0b04c044416c0d3139f5d413fe50bcc9023cb06117   3 RankOneCertificateOrdinary.lean
+bd6cac1eb3e5979c63d5ac1cd92472eb80e358a119b5899356078ad4e25e0444   5 RankOneModCertificate.lean
+b8969c38c17c4394e6ddd8a8ebb1188b78916e3af5ef4c08db663ed82ef4640f   3 RankOneModIndependence.lean
+b054aede62c7ec787601002189092a67f1c6b0dd6f798c1e5c383842cebefd27  19 RankOneStability.lean
+41ed1a32034a22d5cf5dd07513cc1060bf0ddb7095842465182b2d4edc7c03aa   5 RelativeCoatom.lean
+d9d78249885e6d8c280d00db2ff6c183d8000c845cc29ff273abcfd1c170e0f0   7 ResidueCharacterApprox.lean
+a523656b780344170e9cb040ce3a4d679cde1b42065e7d04c40cb2ac41ca7f18   4 ShiftedResidueBits.lean
+32e418bea9c8a052a9f3c64d54b899ea676210253d4ffefafbbddb375a1e919d  16 SparsePLSPoint.lean
+25f0033e550a9bb380c68f907a6f860d98ee925f44515b556bb0d350f842528d  11 StandardV0.lean
+cdd59ca88c0c212e9c1d5e17a6cc4206bed262c4080d44c91a90998fea4881e7  26 TwoSortedProof.lean
+7411d6f88d45141152130c46f4cbcb26c5d076adddbbe1c39f44e3ba6ea5138c   9 TwoSortedSemantics.lean
+b8377101f7fbbec1f004408938a3c480f79898294975c4f0df7dd174ce1df2a0   5 UniqueCoverIdeal.lean
+cf0594fd6b76cbda9427f95ae8a6ce0f36a15c873a54da8ff85016f65b441a23   8 UnweightedAnchor.lean
+eb2eec7fe146f8247f898c4fe4f39edb0186c1853dca4eeb383c5ae4956e13ff   5 V0Syntax.lean
+2bb5fec988c8b7200d5d028fa88fb41b27c040abf2fff44fffdf00e838b5f4bc   2 WitnessGateDiagonal.lean

@@ -1,0 +1,12 @@
+# Cycle 1031: sixth formalization pass and intrinsic finite-field geometry
+
+Independent pinned Lean 4.26.0 review: 58 modules, 1,213 theorem declarations, including 745 manuscript-core (I 256, II 189, III 300). See formalization/REVIEW_SIXTH.md and verified audit. Counts are progress indicators, not a claim that the full flagship theorems have been formalized.
+
+* Paper I: actual packed dynamic field access and literal row shape now decode into real configurations and an actual whole row list. Adjacent native transitions and whole-checker correspondence remain open. Literal old-language CYK acceptance for the indexed doubling grammar is now evaluated in the canonical cut with genuine complete tables. Arbitrary grammar byte decoding and full grammar theorem/pumping remain open.
+* Paper II: actual native machine row serialization, genuine n-step loader, arbitrary legal continuation relocation and splice, first terminal prefix and clocked packed history. Full uniform variable-list interpreter/compiler and LCC remain open.
+* Paper III: literal modular carry, projection and CRT semantic entailment using V0 plus explicitly true universal bounded base; actual standard and canonical TV0 endpoint models satisfy fixed modulus prefix axioms. Bare V0 syntactic entailment and full named resource-closed separation remain open.
+* Resource hull: actual variable numeric/string-length selector gates and recursive formula composition, checked finite-field OR polynomial degree and exact failure fraction. Need full approximation composition, lower bound and named term hull.
+* Geometry: five actual Mathlib modules prove sharp degree 2^(n+1) for the pure mixed binary F5 path and attain that bound. The lower also holds for reducible monogenic polynomial quotients via an irreducible residue factor; flat coefficient words and explicit repeated-squaring quotient records obey the same exact lower, with matching witness. This is ordinary checked algebra, not yet a literal bounded-arithmetic cut independence theorem. The classical multiplicative order and binomial irreducibility are not asserted novel.
+* SAT: L1028 proves a recursive sparse promise-refinement dichotomy robust to all nonprincipal conditional types, and a relative coatom given a computable sequence of hard refinements. Effective selection of those refinements remains open; no deduction of PV1 unprovability from P≠NP alone.
+
+Next: target the concrete gaps with theorem-level evidence rather than count or variant proliferation.

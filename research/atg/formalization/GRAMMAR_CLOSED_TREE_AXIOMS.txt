@@ -1,0 +1,83 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseNodes.lean:25:36: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseNodes.lean:25:36: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseNodes.lean:29:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseNodes.lean:112:30: warning: This simp argument is unused:
+  Tree.size
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵o̵w̵O̵K̵,̵T̵r̵e̵e̵.̵n̵o̵d̵e̵A̵t̵,̵T̵r̵e̵e̵.̵s̵i̵z̵e̵,̵h̵a̵,̵h̵b̵i̵t̵,̵h̵R̵]̵[̲R̲o̲w̲O̲K̲,̲ ̲T̲r̲e̲e̲.̲n̲o̲d̲e̲A̲t̲,̲ ̲h̲a̲,̲ ̲h̲b̲i̲t̲,̲ ̲h̲R̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseNodes.lean:128:61: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [Tree.size,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵] at hspan
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarPumping.Tree.count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.count_exact' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.nodeAt_root' depends on axioms: [propext]
+'ATG.GrammarParseNodes.row_lift' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarParseNodes.parent_lift' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarParseNodes.leaf_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParseNodes.treeLocal_derives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParseNodes.derives_treeLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParseNodes.parent_unique' does not depend on any axioms
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParsePacked.lean:91:31: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵o̵r̵m̵a̵l̵i̵z̵e̵d̵,̵h̵b̵,̵i̵f̵_̵n̵e̵g̵]̵[̲n̲o̲r̲m̲a̲l̲i̲z̲e̲d̲,̲ ̲h̲b̲]̲ at ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarParsePacked.Encodes.shape' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarParsePacked.Shape.decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParsePacked.normalized_labels' depends on axioms: [propext]
+'ATG.GrammarParsePacked.normalized_branch' depends on axioms: [propext]
+'ATG.GrammarParsePacked.normalized_valid' depends on axioms: [propext]
+'ATG.GrammarParsePacked.normalized_fields_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParsePacked.packed_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParsePacked.packed_encodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParsePacked.full_packed_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarParseFormula.lean:97:34: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [̵N̵a̵t̵.̵l̵t̵_̵i̵f̵f̵_̵l̵e̵_̵a̵n̵d̵_̵n̵e̵,̵t̵r̵u̵e̵_̵a̵n̵d̵,̵a̵n̵d̵_̵t̵r̵u̵e̵]̵[̲N̲a̲t̲.̲l̲t̲_̲i̲f̲f̲_̲l̲e̲_̲a̲n̲d̲_̲n̲e̲,̲ ̲a̲n̲d̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarParseFormula.parseMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarParseCorrect.Encodes.bit_value' does not depend on any axioms
+'ATG.GrammarParseCorrect.PackedCheck.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParseCorrect.PackedCheck.complete' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarParseCorrect.parse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarParseCorrect.parse_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarTreeBundle.lean:34:71: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵t̵r̵e̵e̵S̵,̵s̵E̵n̵v̵,̵A̵T̵G̵.̵G̵r̵a̵m̵m̵a̵r̵P̵a̵r̵s̵e̵F̵o̵r̵m̵u̵l̵a̵.̵s̵t̵r̵E̵n̵v̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲t̲r̲e̲e̲S̲,̲ ̲s̲E̲n̲v̲,̲ ̲A̲T̲G̲.̲G̲r̲a̲m̲m̲a̲r̲P̲a̲r̲s̲e̲F̲o̲r̲m̲u̲l̲a̲.̲s̲t̲r̲E̲n̲v̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarTreeBundle.tree_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarTreeBundle.tree_nonempty_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarTreeBundle.tree_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarTreeBundle.coordinate_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarTreeBundle.coordinate_tree_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarTreeBundle.cut_tree_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosedTree.treeAt_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosedTree.targetAt_eval' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosedTree.TreeTotalSentence_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosedTree.N_tree_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarClosedTree.std_tree_total_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosedTree.cut_tree_total_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosedTree.N_tree_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarClosedTree.N_tree_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

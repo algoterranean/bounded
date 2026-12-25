@@ -1,0 +1,8 @@
+'PaperI.AdviceGrant.repNums_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.repStrs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.local_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.marked_canon' depends on axioms: [propext]
+'PaperI.AdviceGrant.parsed_canon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.coordinate_native_ante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.coordinate_native_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceGrant.actual_native_grant' depends on axioms: [propext, Classical.choice, Quot.sound]

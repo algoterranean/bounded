@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMCheckerWord.decodeCert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.decodeCertList_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.decodePayload_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_pack_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCheckerWord.R_complete_assembled' depends on axioms: [propext, Classical.choice, Quot.sound]

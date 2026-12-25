@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMRunSearchFull.cap_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRunSearchFull.source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRunSearchFull.full_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRunSearchFull.compile_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRunSearchFull.onlyMarker_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRunSearchFull.runSearch' depends on axioms: [propext, Classical.choice, Quot.sound]

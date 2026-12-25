@@ -1,0 +1,726 @@
+{
+  "real_archive_only": [
+    {
+      "h": 35,
+      "u": 32,
+      "step": 1,
+      "m": 1011,
+      "q": 2,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 24,
+      "witness": "1",
+      "witness_bits": 1,
+      "archive_before_bits": 0,
+      "preprocess_table_rows": 72,
+      "preprocess_majority_votes": 0,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          2,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 2,
+      "selection_transitions_one_run_per_attempt": 2,
+      "selection_code_bits_one_decode_per_attempt": 1011,
+      "before": {
+        "word": "0",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "after": {
+        "word": "0",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "reverse_rank": null,
+      "feature_bits_scanned": 24,
+      "lookup_read_bits": 0,
+      "lookup_address_bits": 70,
+      "score_comparisons_bits": 4,
+      "stopped": false
+    },
+    {
+      "h": 35,
+      "u": 32,
+      "step": 2,
+      "m": 15939,
+      "q": 26,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 24,
+      "witness": "0",
+      "witness_bits": 1,
+      "archive_before_bits": 52,
+      "preprocess_table_rows": 936,
+      "preprocess_majority_votes": 1,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          26,
+          true,
+          "1",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "0",
+          16,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 4,
+      "selection_transitions_one_run_per_attempt": 42,
+      "selection_code_bits_one_decode_per_attempt": 31878,
+      "before": {
+        "word": "1",
+        "chosen_distance": 1,
+        "minimum": 0
+      },
+      "after": {
+        "word": "0",
+        "chosen_distance": 0,
+        "minimum": 0
+      },
+      "reverse_rank": null,
+      "feature_bits_scanned": 48,
+      "lookup_read_bits": 52,
+      "lookup_address_bits": 140,
+      "score_comparisons_bits": 6,
+      "stopped": false
+    },
+    {
+      "h": 35,
+      "u": 32,
+      "step": 3,
+      "m": 23365,
+      "q": 36,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 24,
+      "witness": "0001",
+      "witness_bits": 4,
+      "archive_before_bits": 104,
+      "preprocess_table_rows": 1296,
+      "preprocess_majority_votes": 2,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          26,
+          true,
+          "1",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0001",
+          13,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 20,
+      "selection_transitions_one_run_per_attempt": 91,
+      "selection_code_bits_one_decode_per_attempt": 93460,
+      "before": {
+        "word": "0000",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "after": {
+        "word": "0000",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "reverse_rank": null,
+      "feature_bits_scanned": 72,
+      "lookup_read_bits": 104,
+      "lookup_address_bits": 210,
+      "score_comparisons_bits": 72,
+      "stopped": false
+    },
+    {
+      "h": 35,
+      "u": 32,
+      "step": 4,
+      "m": 33749,
+      "q": 52,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 24,
+      "witness": "0",
+      "witness_bits": 1,
+      "archive_before_bits": 162,
+      "preprocess_table_rows": 1872,
+      "preprocess_majority_votes": 12,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          26,
+          true,
+          "1",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000011100101010100101001",
+          "0",
+          7,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 22,
+      "selection_transitions_one_run_per_attempt": 317,
+      "selection_code_bits_one_decode_per_attempt": 404988,
+      "before": {
+        "word": "0",
+        "chosen_distance": 0,
+        "minimum": 0
+      },
+      "after": {
+        "word": "0",
+        "chosen_distance": 0,
+        "minimum": 0
+      },
+      "reverse_rank": 2,
+      "feature_bits_scanned": 72,
+      "lookup_read_bits": 110,
+      "lookup_address_bits": 140,
+      "score_comparisons_bits": 6,
+      "stopped": false
+    },
+    {
+      "h": 35,
+      "u": 32,
+      "step": 5,
+      "m": 48636,
+      "q": 71,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 24,
+      "witness": "0",
+      "witness_bits": 1,
+      "archive_before_bits": 214,
+      "preprocess_table_rows": 2556,
+      "preprocess_majority_votes": 16,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          26,
+          true,
+          "1",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000011100101010100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000011100101010100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000011100101011100101001",
+          "0",
+          16,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 24,
+      "selection_transitions_one_run_per_attempt": 378,
+      "selection_code_bits_one_decode_per_attempt": 680904,
+      "before": {
+        "word": "0",
+        "chosen_distance": 0,
+        "minimum": 0
+      },
+      "after": {
+        "word": "0",
+        "chosen_distance": 0,
+        "minimum": 0
+      },
+      "reverse_rank": null,
+      "feature_bits_scanned": 120,
+      "lookup_read_bits": 214,
+      "lookup_address_bits": 350,
+      "score_comparisons_bits": 4,
+      "stopped": false
+    },
+    {
+      "h": 35,
+      "u": 32,
+      "step": 6,
+      "m": 55486,
+      "q": 81,
+      "family_m": 15457204015731538164976944727729395568832675841,
+      "n": 33,
+      "witness": "1",
+      "witness_bits": 1,
+      "archive_before_bits": 266,
+      "preprocess_table_rows": 2916,
+      "preprocess_majority_votes": 20,
+      "selection_attempts": [
+        [
+          "000010100101010100101001",
+          "1",
+          26,
+          true,
+          "1",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100101011100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "0111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1001",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1011",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1101",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000010100100100100101001",
+          "1111",
+          29,
+          true,
+          "0001",
+          false
+        ],
+        [
+          "000011100101010100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000011100101010100101001",
+          "1",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000011100101011100101001",
+          "0",
+          26,
+          true,
+          "0",
+          false
+        ],
+        [
+          "000010100101010100101010100101001",
+          "1",
+          24,
+          false,
+          "",
+          true
+        ]
+      ],
+      "selection_assignment_checks": 26,
+      "selection_transitions_one_run_per_attempt": 412,
+      "selection_code_bits_one_decode_per_attempt": 832290,
+      "before": {
+        "word": "0",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "after": {
+        "word": "0",
+        "chosen_distance": 1,
+        "minimum": 1
+      },
+      "reverse_rank": null,
+      "feature_bits_scanned": 33,
+      "lookup_read_bits": 0,
+      "lookup_address_bits": 70,
+      "score_comparisons_bits": 4,
+      "stopped": true
+    }
+  ],
+  "short_mock": {
+    "h": 56,
+    "u": 256,
+    "family_m": 462039565981627664801003304561342430484793381113500331181153672451063809,
+    "calls": 65536,
+    "samples": [
+      {
+        "call": 1,
+        "n": 168,
+        "witness": "0",
+        "witness_bits": 1,
+        "archive_before_bits": 0,
+        "latest_rank": null,
+        "f": "000010100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101001"
+      },
+      {
+        "call": 2,
+        "n": 168,
+        "witness": "1",
+        "witness_bits": 1,
+        "archive_before_bits": 340,
+        "latest_rank": 1,
+        "f": "000010100101011100101010100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101011100101001"
+      },
+      {
+        "call": 256,
+        "n": 168,
+        "witness": "1",
+        "witness_bits": 1,
+        "archive_before_bits": 86700,
+        "latest_rank": 1,
+        "f": "000010100101011100101010100101010100101010100101010100101010100101010100101010100101010100101011100101011100101011100101011100101011100101011100101011100101011100101001"
+      },
+      {
+        "call": 257,
+        "n": 168,
+        "witness": "0",
+        "witness_bits": 1,
+        "archive_before_bits": 87040,
+        "latest_rank": 1,
+        "f": "000010100101011100101011100101011100101011100101011100101011100101011100101011100101011100101010100101011100101011100101011100101011100101011100101011100101011100101001"
+      },
+      {
+        "call": 65536,
+        "n": 168,
+        "witness": "1",
+        "witness_bits": 1,
+        "archive_before_bits": 22281900,
+        "latest_rank": 1,
+        "f": "000010100101011100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101010100101001"
+      }
+    ],
+    "archive_bits": 22282240,
+    "total_counts": {
+      "selection_signs": 1179648,
+      "verify_bits": 22151168,
+      "archive_write_bits": 22282240,
+      "membership_tests": 65536
+    }
+  },
+  "balanced": {
+    "histograms": 1,
+    "checked_keys": 8,
+    "trials": [
+      {
+        "assignment": "000000111",
+        "majority_distance": 3,
+        "feature_distance": 3,
+        "prior_scans": 0,
+        "n": 2070
+      },
+      {
+        "assignment": "000000000",
+        "majority_distance": 3,
+        "feature_distance": 3,
+        "prior_scans": 1,
+        "n": 2070
+      },
+      {
+        "assignment": "000111000",
+        "majority_distance": 3,
+        "feature_distance": 3,
+        "prior_scans": 1,
+        "n": 2070
+      },
+      {
+        "assignment": "000111111",
+        "majority_distance": 6,
+        "feature_distance": 3,
+        "prior_scans": 1,
+        "n": 2070
+      },
+      {
+        "assignment": "111000000",
+        "majority_distance": 3,
+        "feature_distance": 9,
+        "prior_scans": 1,
+        "n": 2070
+      },
+      {
+        "assignment": "111000111",
+        "majority_distance": 6,
+        "feature_distance": 3,
+        "prior_scans": 1,
+        "n": 2070
+      }
+    ],
+    "max_ball": 2,
+    "arithmetic_only": {
+      "h": 280,
+      "c": 2,
+      "M": 2800,
+      "u": 1099511627776,
+      "n": 1059198000
+    }
+  },
+  "covering": {
+    "six_sets_tested": 169911,
+    "seven": [
+      0,
+      1,
+      2,
+      15,
+      23,
+      27,
+      28
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+# Cycle 1058: actual PNP conventional SAT encoding bridge
+
+## Scope and result
+
+The previous Cycle 1057 unconditional implication independence is unchanged. This cycle connects the actual frozen arithmetic SAT language of the repository to the native raw SAT syntax used by Paper I. There is no replacement of the original parser, guard, word encoding, trace semantics, or verifier. Importantly, the repository's language already uses **unary** indices (PNP.Intuitionistic.SATArithmetic.CNFEncoding.literal, which invokes PrefixCode.encodeNat). Thus an index renumbering pass is not needed here. The native raw representation uses j+1 strokes for the zero-based index j. A general externally supplied binary-index CNF would still need its own conversion; that is not this repository's language.
+
+## Kernel-checked modules
+
+All below use original source dependencies, pinned Lean 4.26.0, with no extra axioms and no sorry. 33 theorem declarations in 7 modules.
+
+* PaperIConventionalDecode.lean (5): assignment-independent grammar relation with exact frozen first-occurrence index guard, accumulated clause and formula. Soundness/completeness for actual ParserSemantics.accepts, including malformed/truncated/unterminated words; assignment width guards are preserved.
+* PaperIConventionalDecoder.lean (3): executable bounded-fuel decoder, with original unary parse, exact source syntax, malformed rejection. Proves `decode_exact` iff the actual relation. Completed clauses/literals are accumulated in reverse order; this is a representation choice, not a change to satisfiability.
+* PaperIConventionalTranslate.lean (8): same-index native CNF and exact native assignment width equal to frozen formula variables. Native literal encoding length is precisely 3 times the original frozen literal; native clause encoding length precisely 3 times frozen literal aggregate plus 2-bit clause separator; resulting source formula relation size is exact. If decode succeeds, `(encodeCNF (convertFormula g)).length+5=3*w.length`.
+* PaperIConventionalSAT.lean (7): true formula evaluation equivalence for actual raw verifier and frozen Boolean semantics, bounded actual witness conversion both ways; actual SATLanguage (WordCode.code w) iff existence of a native satisfying assignment for the computed marked output on **every binary word**, including malformed. Malformed input deterministically maps to native empty clause, which no assignment verifies. `translate_size` gives `(translate w).length≤3*w.length+7`.
+* PaperIConventionalNative.lean (4): explicit unmarked raw machine input with exact terminal marker identity. `raw_translate_sat` connects actual frozen SATLanguage to actual RawParser.verify on mark(rawTranslate w). `raw_translate_size≤3*w.length+6`. Assuming actual NativePolySAT, `actual_native_frozen_decision` provides a single valid actual native C, a fixed positive d, and for each original frozen w a real first-terminal native history on rawTranslate w with elapsed bound `(3*w.length+8)^d` and correct truth against SATLanguage (WordCode.code w).
+* PaperIConventionalClass.lean (4): exact remaining physical machine obligations and actual composition using the repository's proved CleanPolyTimeFunction → polyTimeComputable theorem. No closure axiom introduced. With `sourceTransducer : CleanPolyTimeFunction rawTranslate` and `singleTapeSimulation` (actual legal five-work-tape native decision code and polynomial terminal rows compiled to PNP.TM inP), proves `frozen_language_inP : NativePolySAT → inP MachineComplexity.language`. The separate exact NPcomplete premise gives `conventional_separation_transfer` using actual PneqNP and npc_in_p_implies_p_eq_np. The NPcomplete premise is supplied by the repository's already-existing TotalSATReduction.SAT_NPcomplete; its long separate dependency chain was not rebuilt in this cycle.
+* PaperIConventionalIndependence.lean (2): under those still-unproved physical machine construction premises, plus exact frozen SAT NPcomplete and actual conventional PNP.Complexity.PneqNP, obtains original L_j+ two-sided independence in the full proper subpower theory and bare proper union. It reuses Cycle1057's native standard-truth reduction and model theorem.
+
+## Remaining machine-construction proof
+
+We have NOT proved the unconditional native-to-single-tape standard claim in Lean. Output size is not a machine time bound. The original PNP.TM uses a one-tape zipper and four symbols (zero, one, blank, mark), whereas each actual native .decision machine has read-only input with left/right sentinels and five independently moving semi-infinite trit work tapes. A finite block representation of each five-track position, markers for the five heads, input head and sentinels, and a finite controller storing the scanned symbols, provides the textbook simulator design. Its initialization, per-row read-before-write/move, left clamping, right input sentinel, and actual terminal-state preservation must be proved for that specific PNP.TM. A finite native control table is fixed, hence transition lookup can be hardwired in the simulator; initialization plus O(n+T) sweeps per simulated row gives a mathematical polynomial bound once the physical sweeps are proved. Likewise sourceTransducer needs an actual clean PNP.TM implementation of decode and same-index re-encoding, including malformed fallback and fresh-tape cleanup. Neither follows from the semantic decoder proof or length bound alone. The unconditional Paper I implication independence from Cycle1057 does not require these cross-model compiler obligations.
+
+## Reproduction
+
+The 144 original PNP source files needed by CNFSAT, CleanReductions, and MachineComplexity were built successfully from original src and copied byte-for-byte under `pnp_frozen/PNP/`. The manifest `pnp_frozen/SHA256SUMS` was verified against both original src and every retained copy (144/144).
+
+From this repository root, with official pinned Lean at .local/toolchains/lean-4.26.0-linux:
+
+```sh
+(cd research/atg/formalization/pnp_frozen && sha256sum -c SHA256SUMS)
+python research/atg/formalization/build_pnp_conventional1058.py /tmp/pnp1058
+```
+
+The Python builder recursively discovers exact PNP imports in this frozen source tree and builds them in dependency order (8 jobs, override PNP_BUILD_JOBS). For clean verification select a new empty output directory rather than reusing existing oleans. This PNP closure does not need Mathlib. Then include that output directory in LEAN_PATH along with all prior checked formalization oleans and the pinned Mathlib Lake environment; compile the seven modules in order Decode, Decoder, Translate, SAT, Native, Class, Independence. Audit complete theorem list in PAPER_I_CONVENTIONAL_AXIOMS_1058.txt. The bundled PNP source copies are dependency support, not new mathematical contributions or new Cycle1058 theorem declarations.

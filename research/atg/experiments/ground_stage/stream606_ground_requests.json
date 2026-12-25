@@ -1,0 +1,171 @@
+[
+  {
+    "id": "R606.Qprefix598.def",
+    "schema_id": "J06.formation.Qprefix598.def",
+    "substitution": {
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.FirstAppendHi598.def",
+    "schema_id": "J06.formation.FirstAppendHi598.def",
+    "substitution": {
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.FirstAppendLo598.def",
+    "schema_id": "J06.formation.FirstAppendLo598.def",
+    "substitution": {
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.T598.def",
+    "schema_id": "J06.formation.T598.def",
+    "substitution": {
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.ValidShort606.def",
+    "schema_id": "J06.formation.ValidShort606.def",
+    "substitution": {
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.Wshort606.def",
+    "schema_id": "J06.formation.Wshort606.def",
+    "substitution": {
+      "e": {
+        "const": "c"
+      },
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "R606.Final606.def",
+    "schema_id": "J06.formation.Final606.def",
+    "substitution": {
+      "e": {
+        "const": "c"
+      },
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "R606.Init606.def",
+    "schema_id": "J06.formation.Init606.def",
+    "substitution": {
+      "e": {
+        "const": "c"
+      },
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "R606.PairShape606.def",
+    "schema_id": "J06.formation.PairShape606.def",
+    "substitution": {
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "R606.Q606.def",
+    "schema_id": "J06.formation.Q606.def",
+    "substitution": {
+      "e": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "R606.Stream606.base",
+    "schema_id": "J06.formation.Stream606.base",
+    "substitution": {
+      "e": {
+        "const": "c"
+      },
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "R606.Stream606.bound",
+    "schema_id": "J06.formation.Stream606.bound",
+    "substitution": {
+      "e": {
+        "const": "c"
+      },
+      "p": {
+        "fun": "T598",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      },
+      "y": {
+        "fun": "SmallClock606",
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "fun": "T598",
+            "args": [
+              {
+                "const": "c"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

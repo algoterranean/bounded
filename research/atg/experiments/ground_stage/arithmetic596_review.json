@@ -1,0 +1,103 @@
+{
+  "entries": [
+    {
+      "id": "J06.basic.add0.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "999c8676f39064bf338e0879fcf70955345d75d34edd61c322443ec81a90463b",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.addS.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "a97c19ce2bccfa9b62f7827d8583acb9ab383f34260cf60dd3e81e501fbed7bd",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.mul0.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "d464ed45b37069ad7f3e056105c45563776411481c77285488630628dd5a9e80",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.mulS.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "336219d9f164e9d637081e227f8e3ad85a1fbfa2483ad1683214e62af85b019a",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.le0.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "be1bef10a6bb2c1c223cb16e63552ad8d111a4a234d6a4370aac91d2d99a886e",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.leS.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "42f294de61a986c04f47068ae76fa5b7aea379fb58dcab0d29e9c921a0cdd3a2",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.msp0.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "b4aa050673d3459bd24bbe9a7df2cb0bde93dad578cf949c58082e21d3cb1b11",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.mspS.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "c83d4f9ed2338562db85963b07e4e674959eee7233e34b54acac8bac81f914cd",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.len0.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "96ea69f9da1b24292928db0c767efd38dfdae98473dc90bb555d58cda1cad996",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.len_nonzero.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "95e7484bc7c5e7f6a9ad8a7190ae610b3411d2aec1ba9c331906998aaab53ba0",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.smash01.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "bf0f3cb75f6d25b3896c7fdcc1c889519722db332e58e046d96e303ba873cf22",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.smash_rec.ground-c",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "b4e1c948fd614cc58c27446a59b883e4b8e984dc011fe427f8a21146d625529d",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.le0.ground-0",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "6f124347c8eebaf77a79988a28d2f47fe6aa2f3cdfe2d6b8d8261b9b9a4e1d16",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "J06.basic.leS.ground-0",
+      "note": "Exact Je\u0159\u00e1bek 2006 Def.2.1 source-schema transcription independently matched and exact literal substitution checked. Genuine arithmetic base instance only; no complete PV stage claim.",
+      "record_sha256": "0e10469250b13f58eb8773dfabf1a5cf771a38679ae463118efcf9444e378ed8",
+      "reviewer": "Z601 independent source/substitution audit",
+      "status": "reviewed"
+    }
+  ],
+  "schema": "pv-ground-review-v1"
+}

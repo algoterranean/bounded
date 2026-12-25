@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMNumericTrace.firstAccept_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.project_get' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.firstAccept_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.firstAccept_of_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.firstAccept_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.numericCert_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNumericTrace.bound_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

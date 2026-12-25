@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\Lp}{L^+}
+\newcommand{\V}{V^0}
+\newcommand{\TV}{TV^0}
+\title{Formulation Robustness of the Conditional SAT Independence Result}
+\author{Patrick Sullivan research program\\\small ATG working research note, Cycles 388--411}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the transfer of the existing fixed-quadratic positive trace nonprovability result to several natural full polynomial-time formulations: guarded and saturated clocks, exact-three SAT search, an explicit multitape decision-error formulation, and a mixed short-prefix/negative-suffix assertion. All are standard-equivalent to $P\ne NP$ and inherit conditional independence in the previously constructed intermediate theories, at the precisely stated scopes. The purely negative weak-theory assertions and full $\TV/PV_1$ endpoint remain unresolved; we prove precise negative-formulation transfers conditional on a future endpoint nonproof, alongside further independent weak-theory results. A conditional cryptographic separation demonstrates why mere standard-model equivalence is insufficient.
+\end{abstract}
+
+\section{The quadratic base and removal of the growth artifact}
+For a marked genuine positive formula/assignment pair $Y$ of raw formula length $n$, $\mathrm{Trace}_t(E,Y,Z)$ verifies an explicit chronological native run to inclusive time $t$, with absorbing halted configurations. $\mathrm{Succ}_t$ is a genuine verified accepting run at that time. The native model is unchanged: 36 rows per state, real hidden work origins, append-only output, any verifying assignment. The established base lower bound is
+\[
+ \Lp=\forall E\,\exists Y,Z\,[\mathrm{Good}(Y)\land
+ \mathrm{Trace}_{Q(n)}(E,Y,Z)\land\neg\mathrm{Succ}_{Q(n)}(E,Y,Z)],
+ \quad Q(n)=(n+2)^2 .
+\]
+The truth of $\Lp$ follows from $P\ne NP$; its converse is not known. Earlier ATG results give unconditional nonproof of $\Lp$ in specified strictly ordered intermediate theories and their stated unions below $\TV$, conditional independence under standard truth.
+
+A direct all-exponent formula with existential unary $t=(n+2)^d$ is standard-equivalent to $P\ne NP$ but introduces an unrelated obligation to produce values at least $2^d$ for arbitrary $d$. L396 gives a polynomial-value/length cut model of $\TV$ in which such a certificate cannot exist for a nonstandard exponent. This yields a growth-based nonproof, not a solution of the fixed-quadratic endpoint. The following formulations avoid that artifact.
+
+Let $\mathrm{Pow}(a,d,t,W)$ check a supplied one-hot chain beginning at 1, multiplying by $a=n+2$ at each row and ending at $t$, with pure bounded checks. Set
+\[
+\begin{split}
+ \Lambda^+ = \forall E,d\ge1\ \exists Y\,[\mathrm{Good}(Y)\land
+ \forall t,W\ (\mathrm{Pow}(a,d,t,W)\to
+ \exists Z\,(\mathrm{Trace}_t\land\neg\mathrm{Succ}_t))].
+\end{split}
+\]
+No unbounded power certificate is demanded: it is universally supplied. Standard clocks have certificates, so this is equivalent to $P\ne NP$ in the standard model. In $\V$ instantiate $d=2$, construct its three-row certificate by bounded comprehension and obtain $\Lp$.
+ 
+For a less vacuous clock representation, use the saturated chain
+\[
+ u_0=1,\quad u_{i+1}=\min(M,a u_i),\quad t=u_d,\qquad M\ge1.
+\]
+The certificate $\mathrm{Cap}(a,d,M,t,W)$ has $(d+1)(M+1)$ one-hot bits. Define
+\[
+ \Psi^+=\forall E,d\ge1\ \exists Y\,[\mathrm{Good}(Y)\land
+ \forall M\ge1\ \exists t\le M,W,Z\,
+ (\mathrm{Cap}(a,d,M,t,W)\land\mathrm{Trace}_t\land\neg\mathrm{Succ}_t)].
+\]
+The same $Y$ must work before every cap. This ordering is essential: choosing $Y$ after the cap can make failure trivial by requiring a witness longer than the time limit. Standard equivalence follows by taking a missed word at the full clock and truncating to every shorter cap, with the full cap available as a standard integer in the reverse direction. In $\V$, choose $d=2$ and $M=Q(n)$ after $Y$; the two checked transitions force $t=Q(n)$. Thus $\Psi^+\to\Lp$. Both formulas transfer independence to the previously established $\Lp$-omitting theories. Every fixed numeral exponent $d\ge2$ also transfers by truncation of a supplied failure trace. In $\TV$, saturated-clock and finite trace totality at the supplied unary time are provable, so this specific unrelated growth hurdle is removed.
+
+\section{Specific decision and syntax translations}
+D400 gives a decision-transfer construction for an explicit five-work-tape model with Cartesian finite-state coding. Compile any original native search table into a decision machine that executes exactly $N^2$ virtual updates, $N=n+2$, captures the original unread output and verifies it on the raw input. Two unary work clocks arrange rectangular checkpoints with explicit row indices; the original two work tapes and a capture tape carry the simulated state. The decision verifier uses unary name strokes to access output bits and checks the exact maximum-name output length. All steps fit a fixed polynomial bound in $n$ (the stated conservative clock is $N^{14}$).
+
+From one supplied full decision trace, pure bounded comprehension projects the original chronological $N^2$ trace. The compiler and supplied-trace invariants rule out timeout and false YES: the machine decides YES exactly when the original run emits a genuine verifying answer. Any supplied wrong decision must therefore be a false NO on a positive formula with an exhibited satisfying assignment, yielding an original $\Lp$ witness. A natural all-exponent supplied-error-trace SAT decision sentence for this precisely specified model is standard-equivalent to $P\ne NP$ and implies $\Lp$ over the weak base by this paper proof. The actual finite controls check the compiler's schedule and captured output, not a separately mechanized $\V$ proof. Other machine encodings still require an appropriate verified translation.
+
+G399 gives an ordinary exact-three distinct-variable native 3SAT reduction with fixed raw slots, auxiliary names derived from input positions, and genuine harmless padding. Witness extension and reverse projection are bounded arithmetic operations without requiring full circuit-evaluation totality. For the restricted 3SAT \emph{search} failure variants, the direct syntactic inclusion of genuine 3SAT input witnesses in native CNF implies the unrestricted search-failure sentence. Standard equivalence follows from NP-completeness. This applies to positive guarded/capped and the mixed variants below; a decision-only or purely negative statement is not automatically covered.
+
+\section{A mixed all-exponent negative assertion with a very short prefix}
+Let $h$ be bit length, $g(n)=h(h(n+2))$ and $u(n)=n+g(n)$. PI-193 defines a full-exponent mixed assertion demanding a genuine supplied trace only through $u(n)$, then asserting universally that every rival trace to a certified polynomial clock is unsuccessful:
+\[
+\begin{aligned}
+ \Phi_{\rm mix}=\forall E,d\ge1\ \exists Y,P\,
+ &[\mathrm{Good}(Y)\land\mathrm{Trace}_{u(n)}(E,Y,P)\\
+ &\land \forall t,W,Z\,(\mathrm{Pow}(a,d,t,W)\land
+ \mathrm{Trace}_t\to\neg\mathrm{Succ}_t)].
+\end{aligned}
+\]
+It is standard-equivalent to $P\ne NP$, and the $d=2$ instance implies the earlier fixed-quadratic mixed sentence. This mixed nonproof is separate from the implication for $\Lp$.
+
+On the actual L22 hard table choose the short-trie cutoff $h_0=\Theta(\log W)$ and a matching chain of length $k=\lfloor g(h_0)/2\rfloor=\Theta(L_3(W))$, where $L_j$ denotes iterated natural logs. Every long candidate's genuine prefix reaches the actual endpoint; each short positive candidate has a literal preinstalled successful full run, reconstructed by an ordinary nonuniform circuit. For the E365/L364 fixed-depth profile hulls E349's remaining query height is at most $\exp(O(L_5(W)))$, and for PI188 grids at most $\exp(O(L_5(W)^s))$ at fixed s. These are less than k, since $\log k\asymp L_4(W)$ beats every fixed power of $L_5(W)$. Compactness excludes every long term pair with valid prefix, while the named successful short traces exclude every short pair in the negative suffix. Thus the established hierarchy and appropriate directed unions omit $\Phi_{\rm mix}$, with conditional independence on $P\ne NP$.
+
+The supplied prefix is only $n+O(\log\log n)$ rather than the full failing computation at a polynomial clock; dropping it entirely is not justified. The purely negative no-accepting-trace formula has no such endpoint information.
+
+\section{Why negative formulations cannot be treated as automatically equivalent}
+A generic recovery axiom from every negative Good pair to some actual full trace is classically equivalent to trace existence on all Good pairs: either a successful trace already exists, or use the recovery axiom. This is not a cheap weak-base addition; the fixed interpreter on tautological inputs already yields polynomial-time trace strength in the earlier PI-30/32 setting.
+
+E397 supplies a conditional concrete separation. Assume sufficiently strong nonuniform circuit-secure one-way functions, with exponentially small inversion success against the specified size regime. The actual circuit-CNF image instances of the function have genuine known preimage witnesses, and any verifying solver output gives a preimage. At a table length m, a union bound over at most $2^m$ tables yields a single common positive missed formula with polynomial-size marked encoding. Its nonuniform constant-by-length answer name is ordinary AC$^0$. For varying exponent d, the stronger stated subexponential circuit-size security gives a polynomial-output constant-by-(m,d) name and the true universal bounded negative assertion conditional on supplied clock certificates. The corresponding named weak theory proves the negative failure claim while still omitting the supplied-positive $\Lp$. No such cryptographic assumption follows here from $P\ne NP$, nor is negative provability asserted in each unextended old-language intermediate theory.
+
+
+\section{Endpoint transfer, ordinary binary tables and further robustness (Loop 21)}
+L404 establishes explicit supplied-time trace totality for the native search and specified five-tape decision model in $\TV$, via bounded-row induction in $V^1$ and positive conservation. The guarded/capped negative search sentence implies $L^+$ there by taking the ordinary fixed degree two clock and constructing its actual trace. A conventional negative decision statement excludes every correct decision trace: correct means YES on a satisfiable formula or NO on an unsatisfiable one. On D400's compiled program at degree 14 the genuine run cannot time out or give false YES, so any incorrect verdict must be NO with a satisfying witness. Project the original quadratic failure trace. Thus any future $\TV$ nonproof of $L^+$ would transfer to these precise full negative as well as positive formulations. For the specified RSUV image in $PV_1$, a proof would lift to $S^1_2(PV)$ and then $V^1$; the implication to $L^+$ followed by Z32's positive conservation gives a $PV_1$ proof of the fixed target. This is not arbitrary alternation conservation. No endpoint nonproof has been obtained.
+
+D408 gives ordinary flat binary-state tables without keep-primary coding. Every finite product-layout state is replaced by its arithmetic flat ordinal; bounded rank matrices enable literal binary destination fields. A supplied chronology translates in both directions with unchanged clock/input/actions, so the same positive supplied-decision-error transfer actually applies to this conventional ordinary encoding. G407 supplies monotone exact-three distinct-variable clauses by pairing each original variable with its complement, enforcing the pair by eight genuine monotone clauses. Fixed slots and satisfied fillers preserve bounded witness extension and projection. Both exact-distinct and monotone SAT search and ordinary supplied-decision-error variants remain standard-equivalent to $P\ne NP$ and transfer to existing weaker-theory nonproofs in the specified coding.
+
+PI194 uses the conventional eventual length quantifier $n\ge B$ for every floor $B$ (or merely $n\ge|E|$). Under $P\ne NP$, each fixed polynomial-clock search machine fails on arbitrarily long positive words: otherwise a finite exception table and the polynomial verifier decide SAT. Now supply only $1+h(h(h(n+2)))$ steps, clipped to Q, with the negative full exponent suffix. A native no-scan permutation product already running at time zero exposes the hard endpoint by that prefix on every length-eligible input. The E365/L364 and admissible-grid restriction bounds apply independently, hence conditional independence with an $O(\log\log\log n)$ actual prefix. The length guard is essential; one cannot simply drop all positive evidence from the formula.
+
+E405 proves a separate bounded-width safety-certificate result. A configuration envelope of B slots per time contains the actual start, locally maps every slot to a genuine next slot and has only unsuccessful terminal-time slots. No actual path is marked. $V^0$ proves supplied failure implies an envelope and the envelope excludes every supplied success. For B=2, prefix parity with the last reset selects the actual path in $V^0(2)$; general polynomial B is recoverable in VL by SinglePATH. A new sparse-vector switching argument excludes fixed and specified polylogarithmic envelope width throughout previously established named hulls, yielding conditional independence also for guarded/capped full exponent envelopes. Generic negative-to-bounded-envelope recovery is itself unprovable in the same hulls: a successful trace supplies a closed envelope, so such a recovery principle would give Good-envelope totality; this likewise violates the endpoint-list obstruction. Arbitrarily broad safety invariants can hide the actual path, and pure negative assertions require new arguments.
+
+\section{Scope}
+These proofs transfer conditional independence of several natural $P\ne NP$ formulations by actual weak-base implications or by a separate mixed-trace nonproof. They do not show that every standard-equivalent expression is independent, nor that every proper subtheory below $PV_1$ is covered. The original fixed-quadratic $PV_1$ and $\TV$ nonproof, unrestricted negative formulations and NoRef$_2$ remain open. This is a working note with internal proof review, not a publication or whole-proof Lean certificate.
+
+\paragraph{Research record.} PI191, L396, E397, R398, G399, D400, Z401, PI193, X403, L404, E405, R406, G407, D408, Z409, PI194 and X411; earlier native model L22, trace transfer Z32/PI32 and simultaneous restriction E349/E365.
+\end{document}
+

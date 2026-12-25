@@ -1,0 +1,48 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIIMCVPDNF ===
+'ATGPaperIIIMCVPDNF.call3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNF.gate_sem' does not depend on any axioms
+'ATGPaperIIIMCVPDNF.edge_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIMCVPDNFWires ===
+'ATGPaperIIIMCVPDNFWires.even_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.odd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.even_ne_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.odd_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.even_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.odd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.even_le_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.gate_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPDNFWires.edge_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIMCVPDNFIteration ===
+'ATGPaperIIIMCVPDNFIteration.actual_DNF_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIMCVPNand ===
+'ATGPaperIIIMCVPNand.nandAnd_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMCVPNand.nandOr_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMCVPNand.nandInit_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMCVPNand.rail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.rail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.and_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.and_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.and_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.or_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNand.or_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIMCVPNandRows ===
+'ATGPaperIIIMCVPNandRows.actual_nand_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNandRows.complementary_sem' does not depend on any axioms
+'ATGPaperIIIMCVPNandRows.actual_nand_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIIMCVPNandLiteral ===
+'ATGPaperIIIMCVPNandLiteral.literalWiring_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIMCVPNandLiteral.marked_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIMCVPNandLiteral.TV0_implies_literal_nand' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+7093827bf28c0a5a021cc60d0e1af73c99a8bac76c90804d0a5f8f8b8db6196d  research/atg/formalization/PaperIIIMCVPDNF.lean
+169766e55ace6ad4c246e1644bd355b5b9a73e958c1239a54951f3c184b76fd6  research/atg/formalization/PaperIIIMCVPDNFWires.lean
+eb6e40d9f4423272416baf9fb4129d091b3a3540aaf5ea662ce75d51c05ce10c  research/atg/formalization/PaperIIIMCVPDNFIteration.lean
+2ea8dcfc29dd8f42741d493a2b8afa20b6d99454cc330be006ddf1b30a588f56  research/atg/formalization/PaperIIIMCVPNand.lean
+a220361ca4865868ad77b960eea8d162840871b399d58933a5a0a05bb7735d2a  research/atg/formalization/PaperIIIMCVPNandRows.lean
+a47117e6afb1bdfff941215e1a3d299f18127850ea629c849c9722456e92126a  research/atg/formalization/PaperIIIMCVPNandLiteral.lean

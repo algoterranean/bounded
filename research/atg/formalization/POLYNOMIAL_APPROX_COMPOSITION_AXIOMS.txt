@@ -1,0 +1,7 @@
+'ATG.PolynomialApproxComposition.subPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.subPoly_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.global_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.approximation_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.outside_bad_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.badSeeds_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PolynomialApproxComposition.error_count' depends on axioms: [propext, Classical.choice, Quot.sound]

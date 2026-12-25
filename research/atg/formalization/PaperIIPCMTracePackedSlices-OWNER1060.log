@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMTraceDims.rank_raw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.packed_row_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.unpacked_slices' depends on axioms: [propext, Classical.choice, Quot.sound]

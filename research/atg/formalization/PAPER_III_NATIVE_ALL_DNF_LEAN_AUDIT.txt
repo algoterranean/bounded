@@ -1,0 +1,62 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIINativePlan ===
+'ATGPaperIIINativePlan.ruleFor_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.oneDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.move_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.move_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.input_move_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.input_move_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.emit_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePlan.emit_unique' depends on axioms: [propext]
+'ATGPaperIIINativePlan.plan_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativePlanFormula ===
+'ATGPaperIIINativePlanFormula.rowEq_sem' depends on axioms: [propext]
+'ATGPaperIIINativePlanFormula.ruleTable_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativePlanFormula.ruleTerm_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativePlanFormula.planTerm_sem' depends on axioms: [propext, Quot.sound]
+exit=0
+=== PaperIIINativeFieldFormula ===
+'ATGPaperIIINativeFieldFormula.fieldFormula_sem' depends on axioms: [propext, Quot.sound]
+exit=0
+=== PaperIIINativeAllEdge ===
+'ATGPaperIIINativeAllEdge.staticAt_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeAllEdge.fieldAt_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeAllEdge.nativeAllOr_sem' depends on axioms: [propext, Quot.sound]
+exit=0
+=== PaperIIINativeAllDNF ===
+'ATGPaperIIINativeAllDNF.extra_truth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeAllDNF.native_all_bit_DNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeWidth ===
+'ATGPaperIIINativeWidth.selectorKey_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.static_descriptor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.literal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.extra_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.clause_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.extra_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.raw_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.rail_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeWidth.field_extra' does not depend on any axioms
+'ATGPaperIIINativeWidth.full_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeRawWidth ===
+'ATGPaperIIINativeRawWidth.sumM_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRawWidth.head_col_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRawWidth.cell_col_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRawWidth.req_raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRawWidth.field_raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeRawWidth.full_native_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeIteration ===
+'ATGPaperIIINativeIteration.nativeInit_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeIteration.TV0_native_conditional_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+7e7ebf9d6f4a28b178eda263f8a97c0deb4bcf39db43587bb8509a5d25e25ab4  research/atg/formalization/PaperIIINativePlan.lean
+ed12e7984895cb92fd316c521373ac8cf898ebd01fa78b91e7aa9bbd9c4c9891  research/atg/formalization/PaperIIINativePlanFormula.lean
+681ee8a8130a63027f6c590f0fd442c498f4ddaebb2cabfc12781bcc7a9abacd  research/atg/formalization/PaperIIINativeFieldFormula.lean
+b40ee08b33ae11fd7ef0ffc97562d13e59767263047024d38daf1d9df08ef175  research/atg/formalization/PaperIIINativeAllEdge.lean
+5c1bf9cd597c20f5d7c1a06cd505bf740957d7e5579da7cbaa3cc7c4a68dd4cc  research/atg/formalization/PaperIIINativeAllDNF.lean
+94b0c27fb76fee849e07637dce380a1719fd543b7c23d467090254b2f25ac9ac  research/atg/formalization/PaperIIINativeWidth.lean
+3961038f7acc685fdecdb1590343423d7c2e94de7265e1cb515ae43c22773b95  research/atg/formalization/PaperIIINativeRawWidth.lean
+b733df85d766eb8d661169ef3c6727af59205c30cb1d4f4cbf0e79c6bd619af6  research/atg/formalization/PaperIIINativeIteration.lean

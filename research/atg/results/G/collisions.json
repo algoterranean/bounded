@@ -1,0 +1,376 @@
+{
+  "scans": [
+    {
+      "sites": 1,
+      "singletons": false,
+      "systems": 1,
+      "classes": 1,
+      "collision_pairs": 0,
+      "first_minimum": null
+    },
+    {
+      "sites": 1,
+      "singletons": true,
+      "systems": 2,
+      "classes": 2,
+      "collision_pairs": 0,
+      "first_minimum": null
+    },
+    {
+      "sites": 2,
+      "singletons": false,
+      "systems": 2,
+      "classes": 2,
+      "collision_pairs": 0,
+      "first_minimum": null
+    },
+    {
+      "sites": 2,
+      "singletons": true,
+      "systems": 8,
+      "classes": 6,
+      "collision_pairs": 2,
+      "first_minimum": [
+        {
+          "unit_bit_support_masks": [
+            1
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "N": 2
+        },
+        {
+          "unit_bit_support_masks": [
+            2
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "N": 2
+        }
+      ]
+    },
+    {
+      "sites": 3,
+      "singletons": false,
+      "systems": 16,
+      "classes": 16,
+      "collision_pairs": 0,
+      "first_minimum": null
+    },
+    {
+      "sites": 3,
+      "singletons": true,
+      "systems": 128,
+      "classes": 64,
+      "collision_pairs": 96,
+      "first_minimum": [
+        {
+          "unit_bit_support_masks": [
+            1
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "N": 2
+        },
+        {
+          "unit_bit_support_masks": [
+            2
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "N": 2
+        }
+      ]
+    },
+    {
+      "sites": 4,
+      "singletons": false,
+      "systems": 2048,
+      "classes": 1952,
+      "collision_pairs": 96,
+      "first_minimum": [
+        {
+          "unit_bit_support_masks": [
+            6,
+            11,
+            13
+          ],
+          "C": [
+            0,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            2,
+            0
+          ],
+          "H": [
+            0,
+            2,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "N": 8,
+          "twice_G_square": [
+            6,
+            2
+          ]
+        },
+        {
+          "unit_bit_support_masks": [
+            7,
+            9,
+            14
+          ],
+          "C": [
+            0,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            2,
+            0
+          ],
+          "H": [
+            0,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "N": 8,
+          "twice_G_square": [
+            6,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "sites": 4,
+      "singletons": true,
+      "systems": 32768,
+      "classes": 9498,
+      "collision_pairs": 65656,
+      "first_minimum": [
+        {
+          "unit_bit_support_masks": [
+            1
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "N": 2,
+          "twice_G_square": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_bit_support_masks": [
+            2
+          ],
+          "C": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "H": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "N": 2,
+          "twice_G_square": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "local_action_intersection_GF2": {
+    "A": {
+      "3": 2,
+      "5": 2,
+      "9": 4,
+      "6": 4,
+      "10": 2,
+      "12": 2,
+      "7": 1,
+      "11": 2,
+      "13": 2,
+      "14": 1,
+      "15": 1
+    },
+    "B": {
+      "3": 2,
+      "5": 2,
+      "9": 4,
+      "6": 4,
+      "10": 2,
+      "12": 2,
+      "7": 2,
+      "11": 1,
+      "13": 1,
+      "14": 2,
+      "15": 1
+    }
+  }
+}

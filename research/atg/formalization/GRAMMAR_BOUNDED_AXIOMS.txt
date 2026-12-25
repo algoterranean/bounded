@@ -1,0 +1,44 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:38:16: warning: This simp argument is unused:
+  List.getElem?_take
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵i̵c̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵t̵a̵k̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵d̵r̵o̵p̵,̵h̵]̵[̲s̲l̲i̲c̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲d̲r̲o̲p̲,̲ ̲h̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:38:35: warning: This simp argument is unused:
+  List.getElem?_drop
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵i̵c̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵t̵a̵k̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵d̵r̵o̵p̵,̵h̵]̵[̲s̲l̲i̲c̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲t̲a̲k̲e̲,̲ ̲h̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:48:43: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [evalTerm, ̲stdModel, ̲push, ̲if_pos,i̵f̵_̵n̵e̵g̵,̵ Nat.zero_ne_one, Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:48:51: warning: This simp argument is unused:
+  Nat.zero_ne_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵v̵a̵l̵T̵e̵r̵m̵,̵s̵t̵d̵M̵o̵d̵e̵l̵,̵p̵u̵s̵h̵,̵i̵f̵_̵p̵o̵s̵,̵i̵f̵_̵n̵e̵g̵,̵ ̵N̵a̵t̵.̵z̵e̵r̵o̵_̵n̵e̵_̵o̵n̵e̵,̵[̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲s̲t̲d̲M̲o̲d̲e̲l̲,̲ ̲p̲u̲s̲h̲,̲ ̲i̲f̲_̲p̲o̲s̲,̲ ̲i̲f̲_̲n̲e̲g̲,̲ Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBounded.lean:198:31: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [evalTerm, ̲stdModel, ̲if_n̵e̵g̵,̵i̵f̵_̵pos, ̲Nat.one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarBounded.cut_literal_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.accept_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.cut_accept_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.formula_cut_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.matrix_cut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.Check.unique' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarBounded.supplied_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.singleton_false_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBounded.matrix_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

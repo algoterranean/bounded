@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLexNative.lean:165:6: warning: 'change _ = cfg T (if scanBits (b :: w) s then q else q + 1) _ _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.PCMVerifyLexNative.scanBits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLexNative.scanRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLexNative.grammar_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

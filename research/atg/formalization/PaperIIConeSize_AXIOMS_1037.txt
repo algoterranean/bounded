@@ -1,0 +1,4 @@
+'ATG.PaperII.ConeSize.normalized_size' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.normalized_budget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.normalized_budget_packed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeSize.Dword_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

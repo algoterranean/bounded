@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMConjunction.firstMirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunction.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunction.secondMirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunction.combinedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMConjunction.conjunction_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

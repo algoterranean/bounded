@@ -1,0 +1,5342 @@
+[
+  {
+    "root_rec": "LSBRec604",
+    "mirror_rec": "LSBRec604Mirror686_1",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LSBRec604",
+    "mirror_rec": "LSBRec604Mirror686_2",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LSBRec604",
+    "mirror_rec": "LSBRec604Mirror686_3",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LSBRec604",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LSBRec604Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ZeroRec606",
+    "mirror_rec": "ZeroRec606Mirror686_1",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ZeroRec606",
+    "mirror_rec": "ZeroRec606Mirror686_2",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ZeroRec606",
+    "mirror_rec": "ZeroRec606Mirror686_3",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ZeroRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ZeroRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LErec606",
+    "mirror_rec": "LErec606Mirror686_1",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LErec606",
+    "mirror_rec": "LErec606Mirror686_2",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LErec606",
+    "mirror_rec": "LErec606Mirror686_3",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LErec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LErec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PredRec606",
+    "mirror_rec": "PredRec606Mirror686_1",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_1",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PredRec606",
+    "mirror_rec": "PredRec606Mirror686_2",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_2",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PredRec606",
+    "mirror_rec": "PredRec606Mirror686_3",
+    "parameters": [
+      "d"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PredRec606",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PredRec606Mirror686_3",
+          "args": [
+            {
+              "var": "d"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "SubRec606",
+    "mirror_rec": "SubRec606Mirror686_1",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "SubRec606",
+    "mirror_rec": "SubRec606Mirror686_2",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "SubRec606",
+    "mirror_rec": "SubRec606Mirror686_3",
+    "parameters": [
+      "x",
+      "k"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "SubRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PowRec606",
+    "mirror_rec": "PowRec606Mirror686_1",
+    "parameters": [
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PowRec606",
+    "mirror_rec": "PowRec606Mirror686_2",
+    "parameters": [
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PowRec606",
+    "mirror_rec": "PowRec606Mirror686_3",
+    "parameters": [
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PowRec606",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LowRec606",
+    "mirror_rec": "LowRec606Mirror686_1",
+    "parameters": [
+      "x",
+      "k",
+      "cap",
+      "clk"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LowRec606",
+    "mirror_rec": "LowRec606Mirror686_2",
+    "parameters": [
+      "x",
+      "k",
+      "cap",
+      "clk"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "LowRec606",
+    "mirror_rec": "LowRec606Mirror686_3",
+    "parameters": [
+      "x",
+      "k",
+      "cap",
+      "clk"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "LowRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "LowRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "clk"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "BERec606",
+    "mirror_rec": "BERec606Mirror686_1",
+    "parameters": [
+      "x",
+      "o",
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "BERec606",
+    "mirror_rec": "BERec606Mirror686_2",
+    "parameters": [
+      "x",
+      "o",
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "BERec606",
+    "mirror_rec": "BERec606Mirror686_3",
+    "parameters": [
+      "x",
+      "o",
+      "k",
+      "cap"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "BERec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "BERec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "o"
+            },
+            {
+              "var": "k"
+            },
+            {
+              "var": "cap"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PrefixRec606",
+    "mirror_rec": "PrefixRec606Mirror686_1",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_1",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PrefixRec606",
+    "mirror_rec": "PrefixRec606Mirror686_2",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_2",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "PrefixRec606",
+    "mirror_rec": "PrefixRec606Mirror686_3",
+    "parameters": [
+      "x"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "PrefixRec606",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "PrefixRec606Mirror686_3",
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ValidRec606",
+    "mirror_rec": "ValidRec606Mirror686_1",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ValidRec606",
+    "mirror_rec": "ValidRec606Mirror686_2",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "ValidRec606",
+    "mirror_rec": "ValidRec606Mirror686_3",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "ValidRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "ValidRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "CnfRec606",
+    "mirror_rec": "CnfRec606Mirror686_1",
+    "parameters": [
+      "e",
+      "p",
+      "raw",
+      "n",
+      "ans",
+      "al"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "CnfRec606",
+    "mirror_rec": "CnfRec606Mirror686_2",
+    "parameters": [
+      "e",
+      "p",
+      "raw",
+      "n",
+      "ans",
+      "al"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "CnfRec606",
+    "mirror_rec": "CnfRec606Mirror686_3",
+    "parameters": [
+      "e",
+      "p",
+      "raw",
+      "n",
+      "ans",
+      "al"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "CnfRec606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "CnfRec606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "raw"
+            },
+            {
+              "var": "n"
+            },
+            {
+              "var": "ans"
+            },
+            {
+              "var": "al"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "Stream606",
+    "mirror_rec": "Stream606Mirror686_1",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_1",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "Stream606",
+    "mirror_rec": "Stream606Mirror686_2",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_2",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  },
+  {
+    "root_rec": "Stream606",
+    "mirror_rec": "Stream606Mirror686_3",
+    "parameters": [
+      "e",
+      "p"
+    ],
+    "induction_variable": "y",
+    "matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "parent_matrix": {
+      "eq": [
+        {
+          "fun": "Stream606",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fun": "Stream606Mirror686_3",
+          "args": [
+            {
+              "var": "e"
+            },
+            {
+              "var": "p"
+            },
+            {
+              "const": "0"
+            },
+            {
+              "fun": "msp",
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "schema": "open-PIND on y; universally close parameters; (base AND forall y (parent_matrix -> matrix)) -> forall y matrix",
+    "provenance": "literal instance of open PIND schema, NOT an asserted unconditional equality theorem or ground root"
+  }
+]

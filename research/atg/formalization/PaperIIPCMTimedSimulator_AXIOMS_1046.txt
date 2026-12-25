@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMTimedSimulator.tick_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTimedSimulator.clocked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTimedSimulator.exact_stop' depends on axioms: [propext, Classical.choice, Quot.sound]

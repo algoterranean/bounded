@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMEquality.header_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.read_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.rewind_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.compare_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.good_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.truncated_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.missing_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEquality.eq_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

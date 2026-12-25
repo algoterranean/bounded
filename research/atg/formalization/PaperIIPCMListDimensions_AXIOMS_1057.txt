@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMListDimensions.dimension_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListDimensions.dimension_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

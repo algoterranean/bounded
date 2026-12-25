@@ -1,0 +1,663 @@
+{
+  "records": [
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.bit.0.range",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "const": "0"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "Bit598"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "id": "E605.bit.0.decomp",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.decomp",
+        "schema_sha256": "9e4113e99c9846a9b5af1c56a62eb40fb885596f464aa5e83ed690d7d96bea55",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "const": "0"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.bit.1.range",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "id": "E605.bit.1.decomp",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.decomp",
+        "schema_sha256": "9e4113e99c9846a9b5af1c56a62eb40fb885596f464aa5e83ed690d7d96bea55",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "AppendHi605"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "Bit598"
+          }
+        ]
+      },
+      "id": "E605.append.Hi.demo",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "5c241415b59a46310c75042ff2bc90adb939112b5524e2bf49375f57c93ea418",
+        "schema_id": "J06.formation.AppendHi605.def",
+        "schema_sha256": "ee1e2313d406e4b3919434bdcd7dbf71c270c96d9c9b00089ea94508c4868b83",
+        "source": "Emil Jeřábek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "q": {
+            "const": "0"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "AppendLo605"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "Bit598"
+          }
+        ]
+      },
+      "id": "E605.append.Lo.demo",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "aefe45249d1c4eaf77e6b81859651841b8f69f2bc58370658edf83e80d2a7746",
+        "schema_id": "J06.formation.AppendLo605.def",
+        "schema_sha256": "c665686b904fcc568c2ea8121be09e0fb788b0e48fc614607c298b20e5235308",
+        "source": "Emil Jeřábek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "q": {
+            "const": "0"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    }
+  ],
+  "schema": "pv-ground-stage-v1"
+}

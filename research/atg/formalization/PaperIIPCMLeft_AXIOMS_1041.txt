@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMLeft.header_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.skip_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.rewind_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.output_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.good_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.truncated_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.missing_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMLeft.left_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

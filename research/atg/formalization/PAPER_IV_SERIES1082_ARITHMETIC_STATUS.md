@@ -1,0 +1,9 @@
+# C1082 binary arithmetic witnesses needed for the literal reference checker
+Six frozen modules independently owner-compiled (54 named theorem declarations), foundations only.
+- Word: fixed-width little-endian words, exact decoding mod 2^k and input bound inverse, actual marked flattened arrays, exact raw address field retrieval, canonical word and polynomial bit length, 16 checks.
+- WordOps: genuine finite bit values and injectivity, exact no-overflow local ripple-carry adder (arbitrary supplied carry soundness and genuine construction), most-significant different-bit comparison, 12.
+- WordFormula: actual bounded old-language add/less/equal formulas on actual marked/packed rows, evaluated in literal standard list model exactly to the bit semantics. 6.
+- WordMul: exact shifted binary partial products, full 2k-bit accumulator and carry arrays, arbitrary supplied multiplication trace soundness and actual no-overflow completeness, exact quotient/remainder arithmetic relation. 11.
+- WordMulFormula: actual bounded formula for legal shifted partial bits and every local carry addition; capture avoiding substitution of addFormula at actual row coordinates. Exactly equivalent to the genuine row-check relation, 2.
+- WordMulPack: soundness of actual formula, genuine complete canonical rectangular bit witness length (3k+3)(2k+1)+1, each raw field address exact, full formula holds on selected actual word, 7.
+The full reference-log arithmetic compiler must still link the previously serialized C1079/1082 reference stage fields to these arithmetic gadgets, including capped multiplication, shifting, comparison, exact quotient/remainders, boundary constants, and model retention. The fully concrete binary reference R and BinaryRefSound/Complete are not yet proved. All arithmetic bit-width dimensions are sizes of represented binary strings, not magnitudes.

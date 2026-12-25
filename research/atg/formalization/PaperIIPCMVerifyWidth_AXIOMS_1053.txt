@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMVerifyWidth.strokeScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyWidth.marker_visits' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMVerifyWidth.signRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyWidth.endReadFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyWidth.endReadOverflow' depends on axioms: [propext, Classical.choice, Quot.sound]

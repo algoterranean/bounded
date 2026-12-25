@@ -1,0 +1,20 @@
+### PaperIIPCMParamPrefix
+'ATG.PaperII.PCMParamPrefix.pair_raw' depends on axioms: [propext]
+'ATG.PaperII.PCMParamPrefix.bits_append' depends on axioms: [propext]
+'ATG.PaperII.PCMParamPrefix.symbol_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.start_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.header_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.header_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.delimiter_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.data_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.data_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.data_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamPrefix.full_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIIPCMParamInit
+'ATG.PaperII.PCMParamInit.source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamInit.initSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIIPCMParamTail
+'ATG.PaperII.PCMParamTail.suffix_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamTail.suffix_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamTail.suffix_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamTail.tailSegment' depends on axioms: [propext, Classical.choice, Quot.sound]

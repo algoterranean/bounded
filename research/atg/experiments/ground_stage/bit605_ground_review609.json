@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "id": "E605.bit.0.range",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "958084e2ab449bf87215109f4178bad7a90ca9742a1475ae6377949bab3b69d8",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.bit.0.decomp",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "2ae526c40bc4438c7aad8edbda8e9cd2da1cd4aa89941d949912374efa56cae8",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.bit.1.range",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "cd3a226c72255c51846f140c2ce3b0a5f5f23619405f8e6b8932b52dc890f7b6",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.bit.1.decomp",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "7d0af2d68f6dc165f97c1e3473dc183a3e98b966f4ec938e98b55a3f68de0fca",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.append.Hi.demo",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "555331b33b0e7c20719e29bde68bd2139d8ccd573a17f542694faa35821da1d8",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.append.Lo.demo",
+      "note": "Actual source-formed Bit theorem conjunct (universal proof discharged and replayed) or exact formed parameterized Append helper definition; no actual Qprefix/Valid/Wrun correspondence claimed.",
+      "record_sha256": "f08e9c30acae9d7a24970fb15027e19e69fd6019481f296c20d28a83a4ee5cae",
+      "reviewer": "Z609 independent source/formation/RUP audit",
+      "status": "reviewed"
+    }
+  ],
+  "schema": "pv-ground-review-v1"
+}

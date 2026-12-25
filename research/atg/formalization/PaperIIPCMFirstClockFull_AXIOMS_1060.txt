@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMFirstClockFull.check_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFull.flags_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFull.allIndexed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFull.check_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

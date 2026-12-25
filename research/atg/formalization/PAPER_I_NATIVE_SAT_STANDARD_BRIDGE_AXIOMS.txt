@@ -1,0 +1,11 @@
+'PaperI.NativeSATStandardBridge.assignmentTrue_body' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATStandardBridge.paddedSAT_semantic' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATStandardBridge.paddedSAT_raw_parser' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATStandardBridge.native_actual_parser_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.NativeSATStandardBridge.std_native_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATStandardBridge.std_native_encoded_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATStandardBridge.standard_ordinary_UDec_of_parser' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

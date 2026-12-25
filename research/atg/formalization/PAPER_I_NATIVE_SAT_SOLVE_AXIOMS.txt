@@ -1,0 +1,9 @@
+'PaperI.NativeSATSolve.future_now' does not depend on any axioms
+'PaperI.NativeSATSolve.future_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATSolve.future_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATSolve.namesFit_length' does not depend on any axioms
+'PaperI.NativeSATSolve.exhaustive_search_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATSolve.formula_namesFit' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATSolve.native_solve_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATSolve.iter_eq_iterate' does not depend on any axioms
+'PaperI.NativeSATSolve.native_solve_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

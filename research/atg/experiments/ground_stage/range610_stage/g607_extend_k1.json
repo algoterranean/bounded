@@ -1,0 +1,92 @@
+{
+  "binding": {
+    "new": {
+      "dimacs_sha256_raw": "76b7ad5598b6ef85e22dce85be6c17757f18c1b384fbf85798ab5fec01340be5",
+      "manifest_sha256_raw": "ea8781e28c3d33fbffe1db788c6ec94fa0bfceb8994f2cea4f767f8e6ff46742",
+      "supplied_input_manifest_sha256": "552695d9eff4a3654cc11ce78382ce3e57f12825a31e0410713cff4e6088322f"
+    },
+    "old": {
+      "dimacs_sha256_raw": "4d985df35ab4a65169d96bca6fa64d1e47b5556e272d18e3ad7e8e7f08a207f6",
+      "manifest_sha256_raw": "1704d1843aba2fc33f5ecda2ead0c4e078710dca4c5acfc2ac76e97d8e543e13",
+      "supplied_input_manifest_sha256": "52e3a5f297b5ba4c12d8ad3e2ccea3ba3675e06b87e3eaf7eddf343b2d85d9ce"
+    },
+    "old_certificate_sha256": "5e7efef4e19935336776f5c61458959c51214f7413717239ffa1514301da13f5"
+  },
+  "certificate": {
+    "kind": "old_dual_extended",
+    "new_moment_support": [
+      [
+        506
+      ],
+      [
+        548
+      ],
+      [
+        599
+      ],
+      [
+        638
+      ],
+      [
+        676
+      ],
+      [
+        720
+      ],
+      [
+        767
+      ],
+      [
+        799
+      ],
+      [
+        854
+      ],
+      [
+        887
+      ],
+      [
+        901
+      ],
+      [
+        907
+      ],
+      [
+        919
+      ],
+      [
+        939
+      ],
+      [
+        944
+      ],
+      [
+        945
+      ]
+    ]
+  },
+  "schema": "g607-dual-extension-v1",
+  "scope": "extension of this fixed old dual only; actual PV authority and all-stage rank separate",
+  "stats": {
+    "active_new_moment_rows": 16,
+    "expansion_term_bound": 2,
+    "full_generated_columns": 71,
+    "full_literal_multiplier_columns": 142,
+    "incremental_columns": 16,
+    "k": 1,
+    "max_basis": 150000,
+    "max_columns": 1000000,
+    "max_packed_bits": 2147483648,
+    "max_term_visits": 16000000,
+    "new_clauses": 34698,
+    "new_n": 945,
+    "old_clauses": 12371,
+    "old_n": 505,
+    "packed_basis_bits_bound": 512,
+    "processed_incremental_columns": 16,
+    "projected_rank_so_far": 16,
+    "projection_xors": 0,
+    "seconds": 0.0632,
+    "skipped_preverified_old_only_columns": 55
+  }
+}

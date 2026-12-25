@@ -1,0 +1,36 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIINativeHostStepTransfer.common_pair_transfer' depends on axioms: [propext]
+'ATGPaperIIINativeHostStepTransfer.selected_host_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeHostStepTransfer.plan_host_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeHostStepTransfer.plan_bounds_host_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeHostStepTransfer.fieldTruth_common_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeHostStepTransfer.field_step_host_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeHostStepTransfer.native_step_host_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeZeroHostScale.unit_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeZeroHostScale.B_zero_short_host_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeZeroHostScale.B_short_host_history_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.marked_prefix_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.B_nativeEvalAt_time_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.prefix_time_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.prefix_guard_rebase' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeFixedFamilyReverse.block_time_guard_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeFixedFamilyReverse.fixed_grant_implies_block_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeFixedFamilyReverse.fixed_family_implies_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStageOrder.literal_guard_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStageOrder.B_grant_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStageOrder.B_stage_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStrictStage.B_stage_strict_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStrictStage.B_stage_proper_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterStrictStage.B_stage_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+d42849ab9ca54860f02718df15bdbf56418f09de2004a700a36ca8a4bac63a50  PaperIIINativeHostStepTransfer.lean
+c2d1c560e2e8e23b72f0104406636be7000027e8393ff950fae8b844ca0511ba  PaperIIINativeZeroHostScale.lean
+368843772f78004dd87b093fee73130cfb60e6837a899a8c2e3385fe118e98a6  PaperIIINativeArbitraryPrefixScale.lean
+ccbaa74956ff09f59e49e27cf25fe4fbbd39ce98e7b6912f98bbb558f63dccd8  PaperIIINativeFixedFamilyReverse.lean
+10389ee9becf1a5cb6559fa1eeaec53d2eebc31f19f2be8fc241879e8e91287f  PaperIIIInterpreterStageOrder.lean
+8054eb596b3d26d4ced9093403f1490839cf4b160766457e8c7b3e127a2b9278  PaperIIIInterpreterStrictStage.lean
+e1b432fa4240f5fb781929a3113bf8910b693704ac4bc7c79dc63a615e2c2853  verify_paperIII_interpreter_family_chain.sh

@@ -1,0 +1,657 @@
+{
+  "schema": "pv-ground-provenance-v1",
+  "schemas": {
+    "J06.basic.add0": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "add"
+          },
+          {
+            "var": "x"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.basic.addS": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "args": [
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "add"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.basic.le0": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "var": "x"
+          }
+        ],
+        "rel": "le"
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.basic.leS": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "iff": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "var": "x"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "and": [
+              {
+                "args": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "var": "x"
+                  }
+                ],
+                "rel": "le"
+              },
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "var": "x"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.basic.len0": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "len"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": []
+    },
+    "J06.basic.len_nonzero": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "eq": [
+                {
+                  "var": "x"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  }
+                ],
+                "fun": "len"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "var": "x"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.basic.msp0": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "var": "x"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.basic.mspS": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "args": [
+                          {
+                            "var": "y"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "var": "x"
+                          },
+                          {
+                            "args": [
+                              {
+                                "var": "y"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.basic.mul0": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "mul"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x"
+      ]
+    },
+    "J06.basic.mulS": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "args": [
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "mul"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "var": "x"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    },
+    "J06.basic.smash01": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "smash"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": []
+    },
+    "J06.basic.smash_rec": {
+      "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "eq": [
+                {
+                  "var": "x"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          },
+          {
+            "and": [
+              {
+                "eq": [
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "smash"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "var": "x"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "smash"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "args": [
+                      {
+                        "var": "y"
+                      },
+                      {
+                        "var": "x"
+                      }
+                    ],
+                    "fun": "smash"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "var": "y"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "smash"
+                      },
+                      {
+                        "args": [
+                          {
+                            "var": "y"
+                          },
+                          {
+                            "args": [
+                              {
+                                "var": "x"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "smash"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "kind": "pv_instance",
+      "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+      "vars": [
+        "x",
+        "y"
+      ]
+    }
+  },
+  "signature": {
+    "const": [
+      "0",
+      "c"
+    ],
+    "fun": {
+      "S": 1,
+      "add": 2,
+      "len": 1,
+      "msp": 2,
+      "mul": 2,
+      "smash": 2
+    },
+    "rel": {
+      "le": 2
+    }
+  }
+}

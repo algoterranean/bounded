@@ -1,0 +1,10 @@
+# Cycle 1069: intrinsic binary named POW2 and real CN comprehension
+Lean 4.26.0 / restored pinned Mathlib. Five new exact owner PASS modules, 33 named declarations, no sorryAx; all sources frozen. Independent replay requested.
+
+- BinaryPVNamedPower (12): formed Code for zero test, nonzero marker, predecessor of bit length, ordinary power-of-two predicate, raw word POW2 via product of two Boolean tests. Exact numeric semantics no opaque power primitive.
+- BinaryPVNamedPowerExact (7): exact original power2Raw Boolean output on every canonical binary word (including zero/malformed empty marker), using genuine canonical list decode; exact pointwise retained-cut theorem. The target named power and marker are complete.
+- BinaryPVIteration (6): generic intrinsic bounded iteration code, evaluating exact old step function at once per clock bit via predecessor length; explicit all-stage guard against actual formed bound. Clock sums/products yield exactly the corresponding input bitlength sum/product, via formed smash and halving; compile any polynomial sum/product expression in actual input lengths as a word clock.
+- BinaryPVComprehension (3): concrete packed bit comprehension loops once per clock bit, forms each place weight using actual smash of the predecessor, never assumes unrestricted power exponentiation; bound and exact weighted sum checked.
+- BinaryPVComprehensionExact (5): actual bit and full trimmed canonical list output exactly equals existing CN bounded comprehension for supplied formed Boolean predicate and exact length clock.
+
+No actual binary named valid grammar or CYK member code yet; no new binary N_term endpoint claim. Next use formed comparison/equality and predecessor, bounded-minimization kernel, and the existing exact CN recursive string step (with bound/truncation) to implement a concrete recursive compiler for GrammarVPVFormation.Code/CTerm/CMatrix. Unary numeric parameters must be explicitly length-encoded or tracked by original polynomial clock certificates, not loops until arbitrary binary magnitude. Existing relational binary grammar independence remains complete.

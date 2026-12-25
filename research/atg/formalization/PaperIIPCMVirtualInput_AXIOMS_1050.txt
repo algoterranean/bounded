@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMVirtualInput.virtual_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVirtualInput.input_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVirtualInput.move_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVirtualInput.step_virtual' depends on axioms: [propext, Classical.choice, Quot.sound]

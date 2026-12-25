@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMTraceOutputSlice.wire_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceOutputSlice.outPrefix_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTraceOutputSlice.suffix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceOutputSlice.fields_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceOutputSlice.payload_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceOutputSlice.shape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

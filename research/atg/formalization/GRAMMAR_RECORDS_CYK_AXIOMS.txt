@@ -1,0 +1,105 @@
+GrammarRecords.lean:135:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+GrammarRecords.lean:217:50: warning: This simp argument is unused:
+  take_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲d̲r̲o̲p̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵,̵h̵v̵h̲r̲,̲ ̲h̲v̲ 0 h̵q̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲q̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GrammarRecords.lean:217:61: warning: This simp argument is unused:
+  drop_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲t̲a̲k̲e̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵,̵h̵v̵h̲r̲,̲ ̲h̲v̲ 0 h̵q̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲q̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GrammarRecords.lean:223:50: warning: This simp argument is unused:
+  take_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲d̲r̲o̲p̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵.̵1̵,̵h̵v̵h̲r̲.̲1̲,̲ ̲h̲v̲ b h̵r̵.̵2̵.̵1̵,̵h̵v̵h̲r̲.̲2̲.̲1̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲v̲ c h̵r̵.̵2̵.̵2̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲r̲.̲2̲.̲2̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GrammarRecords.lean:223:61: warning: This simp argument is unused:
+  drop_field
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵R̵u̵l̵e̵,̵e̵n̵c̵o̵d̵e̵R̵u̵l̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵t̵a̵k̵e̵_̵f̵i̵e̵l̵d̵,̵d̵r̵o̵p̵_̵f̵i̵e̵l̵d̵,̵[̲d̲e̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲e̲n̲c̲o̲d̲e̲R̲u̲l̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲t̲a̲k̲e̲_̲f̲i̲e̲l̲d̲,̲ hv a h̵r̵.̵1̵,̵h̵v̵h̲r̲.̲1̲,̲ ̲h̲v̲ b h̵r̵.̵2̵.̵1̵,̵h̵v̵h̲r̲.̲2̲.̲1̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲v̲ c h̵r̵.̵2̵.̵2̵,̵h̵r̵,̵f̵i̵e̵l̵d̵_̵l̵e̵n̵g̵t̵h̵,̵r̵u̵l̵e̵W̵i̵d̵t̵h̵]̵h̲r̲.̲2̲.̲2̲,̲ ̲h̲r̲,̲ ̲f̲i̲e̲l̲d̲_̲l̲e̲n̲g̲t̲h̲,̲ ̲r̲u̲l̲e̲W̲i̲d̲t̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GrammarRecords.lean:304:30: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [List.cons_append,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵] at hheader
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarRecords.replicate_add' depends on axioms: [propext]
+'ATG.GrammarRecords.field_length' depends on axioms: [propext]
+'ATG.GrammarRecords.field_value' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.field_room' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.encodeRule_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.gRules_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.take_field' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.drop_field' depends on axioms: [propext]
+'ATG.GrammarRecords.decodeRule_encode' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.body_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.decodeRows_body' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.readHeader_exact' depends on axioms: [propext]
+'ATG.GrammarRecords.decodeGrammar_noeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.code_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.code_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.rule_count' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRecords.terminal_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.binary_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.derive_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecords.grammar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:78:12: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  simp [L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵hlt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:92:10: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  simp [L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCut.lean:118:63: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵←̵ ̵h̵n̵l̵,̵h̵i̵]̵s̲i̲m̲p̲ ̲[̲←̲ ̲h̲n̲l̲,̲ ̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarCut.code_canon' depends on axioms: [propext]
+'ATG.GrammarCut.code_size_bound' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCut.poly_add_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.poly_mul_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.literal_grammar_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.marked_zero_word' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCut.zero_marked_bits' depends on axioms: [propext]
+'ATG.GrammarCut.grammar_recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCut.actual_code_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.coordinate_root_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.cut_P2_complete_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.complete_table_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.coordinate_complete_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.slice_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYK.slice_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.derive_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.split_derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYK.table_check' depends on axioms: [propext, Classical.choice, Quot.sound]

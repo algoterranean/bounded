@@ -1,0 +1,7 @@
+'PaperI.StandardCNFRecovery.decode_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardCNFRecovery.cnf_data_tokens' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardCNFRecovery.clause_data_member_window' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardCNFRecovery.window_start_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardCNFRecovery.cnf_data_window_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardCNFRecovery.token_bit_std' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardCNFRecovery.recover_raw_word' depends on axioms: [propext, Classical.choice, Quot.sound]

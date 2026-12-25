@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMTotalSerial.ofSpec_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTotalSerial.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTotalSerial.to_WRep' depends on axioms: [propext, Classical.choice, Quot.sound]

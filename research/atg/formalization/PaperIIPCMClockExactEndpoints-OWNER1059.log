@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMClockExactEndpoints.belowEndpointCheck' does not depend on any axioms
+'ATG.PaperII.PCMClockExactEndpoints.belowEndpointCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockExactEndpoints.belowEndpointCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockExactEndpoints.exact_rect_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockExactEndpoints.exactEndpoints_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockExactEndpoints.exact_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]

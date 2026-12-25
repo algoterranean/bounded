@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyFull.guard_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyFull.guard_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyFull.verify' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+# PI-8a / A5 · Exponential menus at one preferred size
+
+Owner A, review requested from PI and E. Conditional on the oracle construction in [PI-8](../../proofs/oracle-barrier.md), with the tag schedule below. Model O changes both the verifier and the native table from v1. No unrelativized assumption, time lower bound for an FP selector, or claim about independence is involved.
+
+**Claim.** There exist a recursive oracle A, an absolute δ>0 and strictly increasing admissible lengths m_j, with NP^A ≠ coNP^A and a single FP^A witnessed refuter for every valid O-table, such that for all sufficiently large j
+`τ^A(m_j,m_j^j) ≥ 2^(δ m_j)`.
+The negation requires every recursive oracle with both separation and refutation, every δ>0 and every such sequence to violate the inequality infinitely often. This claim concerns one preferred size per protected epoch. For j≥3 an upper bound of 2^m follows by collecting the supplied refuter's challenges, each shorter than 256m², over all tables. The two bounds match in exponential order.
+
+### Independent charge audit
+
+Write W for total formula lengths removed from a single queue, P for the sum of tuple-address lengths in the chosen witnesses, including repeats, and T for total query bits in the initial native run. The same inequalities hold mid-batch by adding the pending mass to W on the left of the second inequality only.
+
+* Every tuple argument takes at least nine serialized bits, so 9P≤W. Zeroing unnamed positions leaves all arguments unchanged.
+* Every distinct queued formula has an incoming address of length ≥2n. Each address names one formula. Thus 2W≤T+P, giving 17P≤T and 17W≤9T. For a seed of length n replace T by 2n. A repeated empty tuple contributes no length and at most one distinct pin.
+* Every observation of an unresolved eligible record is handled in the same batch. Pin both signs before continued processing. A negative resolution is permanent because it tests all finite extensions consistent with the pins so far. Completion writes only that formula's cells, preserves every assigned bit and fills every specified index. A terminal resolution need not revisit an earlier decision. For each F, its distinct spoiled tags cost at least 2(b+|F|)+7 bits each, all from that one batch. Consequently D=2(C U^4+U+1) bounds their number for any F.
+
+The all-length estimate uses the number of programs over *all* prior sizes. At length m, at most 2^(m+1) previous and current runs contribute O(Cm⁴+1) individual pins apiece. Completed records are separate. Final seeds and short freezes in earlier intervals reached well below the new 00 addresses. Fresh x and the 01 length separation therefore survive. In the diagonal argument one must freeze the entire sparse slice even in the zero world. The original k=1 choice gives M=N+1<N+2. The revised k≥2 enumeration fixes this, since it still dominates every required polynomial eventually. The revised permanent zero pins on syntactically matching output candidates are essential too. If a native run emits 00xv without testing that address, merely choosing w≠v leaves an extension where 00xv later becomes positive and that run succeeds. The zero pin costs at most one extra address per run. With those provisions I found no outstanding charge or diagonal defect.
+
+### Dyadic schedule
+
+Retain H=C s⁴, q=2^(4H), m=m(q), U=m^j. Let L=log₂ q, a=2^(−14), and S be the largest dyadic multiple H·2^r with S^(5/4)≤a q L. Use scales h=H,2H,…,S. Assign formulas h<n≤2h to h except that the last scale serves **all** S<n≤U. Give each scale b_h=⌊h^(5/4)⌋ tag bits. Every eligible F belongs to exactly one scale, with the original 11 grammar. These b values are distinct, S=Θ((qL)^(4/5))=o(q), and b_S=Θ(qL)=Θ(m). All comparisons and floors can use integer powers.
+
+Choose the diagonal gap so b_H exceeds every previous b and all earlier incidental 11 pin lengths, and log₂ U=o(b_H) along epochs, exactly as in PI-8. In particular the immediately preceding probes have length <H. Recognize the new eligible records for first-touch throughout the interval. The audit just given applies with no scale factor, even to dependencies crossing between scales. Every other step of the construction remains unchanged, including nonuniform choice of short trie answers only after the oracle is fixed.
+
+For a nonfinal scale fewer than 2^(2h+1) formulas occur. Since 2h+1+log₂ D<b_h uniformly for h≥H eventually, choose **one** tag succeeding on every satisfiable formula in that scale. Here log₂ D=O(log U). On the final scale a menu of ≤2^⌊b_S/2⌋ formulas excludes at most 2^⌊b_S/2⌋D<2^b_S tags. Fix the earlier tags and choose one remaining final tag. We now verify simultaneous native implementation for every such choice.
+
+### Controller and budget
+
+Use the short trie through H in O((H+1)2^H) states and ≤2n+3 steps, rewinding on a long input. On every stream query classify the input by counting up to S+1 or the right sentinel, then rewind. This costs O(S) states and O(n) steps per query. The classifier needs only the scale when rewinding. The fixed table holds one packed prefix `11 1^b 0 tag` per scale. Split each prefix separately into chunks of ℓ=L/2 bits with a possibly shorter last chunk. Store them consecutively. A terminal flag is part of the selected dictionary state, never emitted. The number of chunks is at most
+`Σ_h ((2b_h+3)/ℓ+1) ≤ 8a q + O(L) < 2^k`,
+where k=L−5 and Σ h^(5/4)≤S^(5/4)/(1−2^(−5/4))<2a q L. There are O(L) scales.
+
+Tape A has k counter cells, a permanent blank separator and then the positive stream index in big-endian binary. The work heads start at the first cells. Initialize the index to 1 once. Each scale has a chain writing the k-bit starting chunk address, then returning to the first cell in k left moves from the separator. A depth-k binary tree reads the address, moving right once per bit. Its last transition selects the chunk's first dictionary state. Unused destinations may reject. For every binary suffix of lengths 1 through ℓ and each terminal flag, one dictionary state appends the first bit, leaves both heads still and enters the shorter suffix or the corresponding exit. The tree takes <2^k states and the dictionary <4·2^ℓ. The chains and counter routines take O(L²) states in total.
+
+On a nonterminal exit the head is on the separator. Move left k cells, incrementing with carry from the low end and finishing on the first cell. This takes O(k) transitions and states, using a stay step where necessary. On a terminal exit leave the counter in place. Send 1^n0F with two input scans and rewinds. Step right from the separator, send one 1 per index bit until blank, append 0, rewind to the separator, then send the index itself. Increment the index right to left. On overflow the old cells have become zeros, so write a leading 1 in their first cell and append an extra zero on the right. Return to the separator and move exactly k cells left. No carry enters the chunk field. Track the final step of the serial query and clear the buffer as in O.
+
+Tape B stores the returned stream. A length header in the same unary-length-prefixed binary format initializes a countdown beside the write position. Parsing the header by repeated scans costs O(log²(n+2)) steps. A fixed second track holds the O(log(n+2))-bit countdown, decremented and shifted right one logical cell per appended payload bit by two sweeps. Encode fixed tracks by constant-size blocks of the work alphabet. Leave a blank origin marker to rewind the stream. On completion clear the short fields on A in O(k+log(n+2)) steps and use it as scratch for the PI-1 gap decoder. No query index, output bit or tag is supplied for free. Malformed streams may reject or time out without affecting any required success.
+
+Each prefix costs O((1+b_h/ℓ)(k+ℓ))=O(b_h+L) transitions. State use is bounded by 2^k+o(q)<q, leaving room to pad with legal rows. A correct stream has O(√n) bits including the header. Total long-input time is
+`O((n+b_h+L)√n+n log(n+2))=o(n²)`
+uniformly because L=4H and b_h/n^(3/2)≤H^(−1/4). Thus the deadline is met even at the smallest covered long inputs. This proves the claim. The expensive selection of tags and short answers is existential, external to the native runs. The oracle refuter still uses 8m lookups of length (m+2)^10 plus polynomial bookkeeping.
+
+### Consequence for cumulative access
+
+Fix the final oracle, common short trie, earlier tags, array layout and padding. For each final tag use the table just constructed. Draw t≥1 independent uniform final tags with replacement. A selector may have arbitrary computation, fixed advice and access to A independent of the draw. Its **only** input-dependent information is ≤K adaptive Boolean replies about the whole t-tuple, with independent coins. It must output one pair per table of formula length ≤U. Then
+`Pr[all t pairs verify] ≤ min(1, 2^K (D/2^b_S)^t)`.
+Indeed, condition on the coins. Each of at most 2^K leaves fixes an output tuple. In each coordinate an invalid pair works nowhere, and a valid pair can refute at most D final tags. Thus the leaf can cover at most D^t tag vectors. Sum and average. The negation would be a selector exceeding this probability bound in the stated information model. For success ≥1/2 this forces K≥t(b_S−log₂ D)−1=Ω(tm). No native clocks were added. A whole-table selector can read tm bits, so this consequence does not exclude it.
+
+### Finite check and decision
+
+Run `python3 -B cycle5.py | diff - cycle5.json` from this directory with Python 3.10+ and assertions. Expected output is empty. The control uses actual O serializations of fixed one-variable conjunctions, two-bit tags, two signed parents with shared children, duplicate probes, a later read-only batch, and a separate seed. Records are represented by default streams plus explicit pins. It checks every intermediate queue potential and verifies every retained dependency after each batch. In 256 cases (768 batches), 192 parent conflicts occurred. Naively overwriting all pinned cells with canonical streams would lose 640 zero pins and 128 one pins, counted across the cases. This tests a finite scheduling invariant, with no simulation of the unbounded construction or full native controller. Next check whether one oracle epoch can support an entire interval of preferred sizes. The v1 implication remains open.

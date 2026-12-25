@@ -1,0 +1,1738 @@
+{
+  "bit_theorem_basis_sha256": "7b0357b235612b6c732d21efa09c3170adbe1f3eb765b21b4ce5e0d53ba72938",
+  "clauses": 2501,
+  "formation_basis_sha256": "6b31462cf6d9c3caf93a10c46cd0a1eb116a4a02e9b1cd830372b84aa56a7cea",
+  "fresh_generalization_constants": [
+    "c"
+  ],
+  "goal": {
+    "and": [
+      {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ],
+                "fun": "FirstAppendHi604"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ],
+                "fun": "FirstAppendHi604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ],
+                "fun": "FirstAppendLo604"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ],
+                "fun": "FirstAppendLo604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "input_clause_sha256": "dbcc9b65553415f924d06e94204a2381be3815febef863b4fe688fe86ba08bbc",
+  "input_variable_sha256": "a4b6c5a6fda68480db87aefc828eb9295c5c8dad6003dda7c11f92c143b4600f",
+  "records": [
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix604"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix604"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix604"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix604"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.range.hi",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ],
+                        "fun": "Qprefix604"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix604"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ],
+                "fun": "add"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "add"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix604"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix604"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  }
+                                ],
+                                "fun": "len"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix604"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix604"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  }
+                                ],
+                                "fun": "len"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.range.lo",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix604"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix604"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              }
+            ],
+            "fun": "FirstAppendHi604"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix604"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix604"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "Bit598"
+          }
+        ]
+      },
+      "id": "E605.compose.FirstAppendHi604",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "016b79de1eea75c808599896aec0983bdc304972d63a244e8a497ad37e0aba31",
+        "schema_id": "J06.formation.FirstAppendHi604.def",
+        "schema_sha256": "cf77dc4b05f977e143b22192a4ffc319350f4b1595318625c129ed9cb5f821b9",
+        "source": "Emil Jeřábek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              }
+            ],
+            "fun": "FirstAppendLo604"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix604"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix604"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "Bit598"
+          }
+        ]
+      },
+      "id": "E605.compose.FirstAppendLo604",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "ef32a85a4e3e72a48297c243653ee96aaa7c9d6438616e14031a689693e7d3e2",
+        "schema_id": "J06.formation.FirstAppendLo604.def",
+        "schema_sha256": "b98f900565692f0a7eb2faf410db07283a7517a6fae85e9c64e3f7b2b8f171bb",
+        "source": "Emil Jeřábek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "not": {
+          "and": [
+            {
+              "or": [
+                {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ],
+                      "fun": "FirstAppendHi604"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                },
+                {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ],
+                      "fun": "FirstAppendHi604"
+                    },
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "or": [
+                {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ],
+                      "fun": "FirstAppendLo604"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                },
+                {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ],
+                      "fun": "FirstAppendLo604"
+                    },
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "id": "E605.append.neggoal",
+      "kind": "proof_assumption",
+      "provenance": {
+        "source": "discharged proof assumption, not an axiom"
+      }
+    }
+  ],
+  "schema": "E605-append-rup-v1",
+  "steps": [
+    {
+      "clause": [
+        174
+      ],
+      "conflict_clause_id": 2482,
+      "propagation": [
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          36,
+          3
+        ],
+        [
+          52,
+          4
+        ],
+        [
+          67,
+          5
+        ],
+        [
+          81,
+          6
+        ],
+        [
+          94,
+          7
+        ],
+        [
+          106,
+          8
+        ],
+        [
+          117,
+          9
+        ],
+        [
+          127,
+          10
+        ],
+        [
+          136,
+          11
+        ],
+        [
+          144,
+          12
+        ],
+        [
+          151,
+          13
+        ],
+        [
+          157,
+          14
+        ],
+        [
+          162,
+          15
+        ],
+        [
+          166,
+          16
+        ],
+        [
+          169,
+          17
+        ],
+        [
+          171,
+          18
+        ],
+        [
+          172,
+          2483
+        ],
+        [
+          173,
+          2487
+        ],
+        [
+          152,
+          2488
+        ],
+        [
+          147,
+          2489
+        ],
+        [
+          177,
+          2501
+        ],
+        [
+          -160,
+          2490
+        ],
+        [
+          -139,
+          2491
+        ],
+        [
+          -176,
+          2496
+        ],
+        [
+          -138,
+          2317
+        ],
+        [
+          -155,
+          2415
+        ]
+      ]
+    },
+    {
+      "clause": [
+        175
+      ],
+      "conflict_clause_id": 2486,
+      "propagation": [
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          36,
+          3
+        ],
+        [
+          52,
+          4
+        ],
+        [
+          67,
+          5
+        ],
+        [
+          81,
+          6
+        ],
+        [
+          94,
+          7
+        ],
+        [
+          106,
+          8
+        ],
+        [
+          117,
+          9
+        ],
+        [
+          127,
+          10
+        ],
+        [
+          136,
+          11
+        ],
+        [
+          144,
+          12
+        ],
+        [
+          151,
+          13
+        ],
+        [
+          157,
+          14
+        ],
+        [
+          162,
+          15
+        ],
+        [
+          166,
+          16
+        ],
+        [
+          169,
+          17
+        ],
+        [
+          171,
+          18
+        ],
+        [
+          172,
+          2483
+        ],
+        [
+          173,
+          2487
+        ],
+        [
+          152,
+          2488
+        ],
+        [
+          147,
+          2489
+        ],
+        [
+          177,
+          2501
+        ],
+        [
+          174,
+          2502
+        ],
+        [
+          -164,
+          2493
+        ],
+        [
+          -140,
+          2494
+        ],
+        [
+          -176,
+          2497
+        ],
+        [
+          -137,
+          2305
+        ],
+        [
+          -149,
+          2394
+        ]
+      ]
+    },
+    {
+      "clause": [],
+      "conflict_clause_id": 2498,
+      "propagation": [
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          36,
+          3
+        ],
+        [
+          52,
+          4
+        ],
+        [
+          67,
+          5
+        ],
+        [
+          81,
+          6
+        ],
+        [
+          94,
+          7
+        ],
+        [
+          106,
+          8
+        ],
+        [
+          117,
+          9
+        ],
+        [
+          127,
+          10
+        ],
+        [
+          136,
+          11
+        ],
+        [
+          144,
+          12
+        ],
+        [
+          151,
+          13
+        ],
+        [
+          157,
+          14
+        ],
+        [
+          162,
+          15
+        ],
+        [
+          166,
+          16
+        ],
+        [
+          169,
+          17
+        ],
+        [
+          171,
+          18
+        ],
+        [
+          172,
+          2483
+        ],
+        [
+          173,
+          2487
+        ],
+        [
+          152,
+          2488
+        ],
+        [
+          147,
+          2489
+        ],
+        [
+          177,
+          2501
+        ],
+        [
+          174,
+          2502
+        ],
+        [
+          175,
+          2503
+        ],
+        [
+          -176,
+          2499
+        ]
+      ]
+    }
+  ],
+  "terms": 18,
+  "variables": 177
+}

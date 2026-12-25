@@ -1,0 +1,25 @@
+'PaperI.RawSearchDecisionCompiler.checkSearch_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RawSearchDecisionCompiler.checkSearch_decides' does not depend on any axioms
+'PaperI.RawSearchDecisionCompiler.iter_to_fair' does not depend on any axioms
+'PaperI.RawSearchDecisionCompiler.extractFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RawSearchDecisionCompiler.sourceDecisionBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RawSearchDecisionCompiler.total_decision_of_routine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.RawSearchDecisionCompiler.native_search_to_poly_decision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.native_polySAT_equiv_clockSAT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.nativeFixedSolver_polySAT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.standard_original_search_to_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bridge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bare_union_bridge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bare_stage_bridge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_independent_if_no_native_polySAT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_bare_union_lower_independent_if_no_native_polySAT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_bare_stage_lower_independent_if_no_native_polySAT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.standard_theta_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

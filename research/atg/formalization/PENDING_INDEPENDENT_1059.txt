@@ -1,0 +1,1 @@
+All final active owner-PASS sources independently replayed; no pending independent-active modules. Unchecked assembly and other candidates retain their .lean.draft extensions.

@@ -1,0 +1,11 @@
+'ATG.PaperII.FirstOrderHull.filter_neBot' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FirstOrderHull.ultra_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.repval_raw' does not depend on any axioms
+'ATG.PaperII.FirstOrderHull.repval_nat' does not depend on any axioms
+'ATG.PaperII.FirstOrderHull.repval_saturate' does not depend on any axioms
+'ATG.PaperII.FirstOrderHull.seq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.carrier_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.funMap_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.hull_models_UT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.rep_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FirstOrderHull.relation_ofRep' depends on axioms: [propext, Classical.choice, Quot.sound]

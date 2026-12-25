@@ -1,0 +1,119 @@
+import PaperIIICantorBooleanOracleBase
+
+namespace ATG.GuardedResourcePrograms
+open ATG.TwoSorted ATG.TwoSorted.FullFormula ATG.GuardedDualPrograms ATGPaperIIIActualMixedCut
+open scoped Computability
+noncomputable section
+set_option maxHeartbeats 500000
+set_option linter.unusedSimpArgs false
+
+def boolPrefixBit (S:Set Nat) (z n:Nat) : Nat :=
+  1-bit (n∈S)*(1-pointDecisionBit (indexBox n) z)
+def boolFoldPrefix (S:Set Nat) (z N:Nat) : Nat :=
+  N.rec 1 (fun n b=>b*boolPrefixBit S z n)
+
+theorem boolRel_selection (S:Set Nat) : Rel {setOracle S} (fun n=>bit (n∈S)) := by
+  apply rel_oracle
+  change setOracle S∈({setOracle S}:OracleFamily)
+  simp
+
+theorem boolPrefix_rel (S:Set Nat) :
+    Rel {setOracle S} (fun x=>boolPrefixBit S x.unpair.1 x.unpair.2) := by
+  let O : OracleFamily := {setOracle S}
+  have hconst : Rel O (fun _ : Nat=>1) := rel_prim O (Primrec.const 1)
+  have hsnd : Primrec (fun x:Nat=>x.unpair.2) := Primrec.snd.comp Primrec.unpair
+  have hfst : Primrec (fun x:Nat=>x.unpair.1) := Primrec.fst.comp Primrec.unpair
+  have hsel : Rel O (fun x:Nat=>bit (x.unpair.2∈S)) :=
+    rel_comp (boolRel_selection S) (rel_prim O hsnd)
+  have hpoint : Primrec (fun x:Nat=>pointDecisionBit (indexBox x.unpair.2) x.unpair.1) :=
+    pointDecisionBit_prim.comp (indexBox_prim.comp hsnd) hfst
+  have hp : Rel O (fun x:Nat=>pointDecisionBit (indexBox x.unpair.2) x.unpair.1) :=
+    rel_prim O hpoint
+  have hsub : Rel O (fun x:Nat=>1-pointDecisionBit (indexBox x.unpair.2) x.unpair.1) :=
+    rel_binary hconst hp Primrec.nat_sub
+  have hmul : Rel O (fun x:Nat=>bit (x.unpair.2∈S)*(1-pointDecisionBit (indexBox x.unpair.2) x.unpair.1)) :=
+    rel_binary hsel hsub Primrec.nat_mul
+  exact rel_binary hconst hmul Primrec.nat_sub
+
+theorem boolFoldPrefix_rel (S:Set Nat) :
+    Rel {setOracle S} (fun x=>boolFoldPrefix S x.unpair.1 x.unpair.2) := by
+  have h₁:=rel_comp (boolPrefix_rel S)
+    (rel_prim ({setOracle S}:OracleFamily) (Primrec₂.natPair.comp (Primrec.fst.comp Primrec.unpair)
+      (Primrec.fst.comp (Primrec.unpair.comp (Primrec.snd.comp Primrec.unpair)))))
+  have h₂:=rel_prim ({setOracle S}:OracleFamily)
+    (Primrec.snd.comp (Primrec.unpair.comp (Primrec.snd.comp Primrec.unpair)))
+  have h:=rel_prec (rel_prim ({setOracle S}:OracleFamily) (Primrec.const 1))
+    (rel_binary h₂ h₁ Primrec.nat_mul)
+  convert h using 1
+  funext x
+  simp only [boolFoldPrefix,Function.comp_def,Nat.unpair_pair]
+
+theorem boolPrefix_exact (p q:Nat) [Fact p.Prime] [Fact q.Prime] (hpq:p≠q)
+    (S:Set Nat) (z n:Nat) :
+    boolPrefixBit S z n =
+      bit (n∈S → mixedPointTheory p q (rationalPoint (indexBox n)) ((decodeBoolean z).formula p q)) := by
+  rw [boolPrefixBit,pointDecisionBit_exact p q hpq _ (indexBox_valid n)]
+  classical
+  by_cases hs:n∈S <;> by_cases ht:mixedPointTheory p q (rationalPoint (indexBox n)) ((decodeBoolean z).formula p q) <;>
+    simp [bit,hs,ht]
+
+theorem boolFoldPrefix_exact (p q:Nat) [Fact p.Prime] [Fact q.Prime] (hpq:p≠q)
+    (S:Set Nat) (z N:Nat) :
+    boolFoldPrefix S z N =
+      bit (∀ n<N,n∈S → mixedPointTheory p q (rationalPoint (indexBox n)) ((decodeBoolean z).formula p q)) := by
+  induction N with
+  | zero=>simp [boolFoldPrefix,bit]
+  | succ N ih=>
+    change boolFoldPrefix S z N * boolPrefixBit S z N = _
+    rw [ih,boolPrefix_exact p q hpq,bit_mul]
+    congr 1
+    exact propext ⟨fun h n hn=>by
+      by_cases hlt:n<N
+      · exact h.1 n hlt
+      · have : n=N:=by omega
+        subst n
+        exact h.2,
+      fun h=>⟨fun n hn=>h n (by omega),h N (by omega)⟩⟩
+
+theorem nativeBoolean_exact_bit (p q:Nat) [Fact p.Prime] [Fact q.Prime] (hpq:p≠q)
+    (S:Set Nat) (z:Nat) :
+    pointDecisionBit limitBox z * (pointDecisionBit otherBox z * boolFoldPrefix S z (booleanDenBound z)) =
+      bit (z∈nativeBooleanTheorems p q S) := by
+  rw [pointDecisionBit_exact p q hpq _ limitBox_valid,
+    pointDecisionBit_exact p q hpq _ otherBox_valid,boolFoldPrefix_exact p q hpq,bit_mul,bit_mul]
+  rw [limitBox_point,otherBox_point,booleanDenBound_exact]
+  simp only [indexBox_point]
+  congr 1
+  exact propext (cantorBoolean_query_exact p q hpq S (decodeBoolean z)).symm
+
+/-- Actual single-oracle Turing upper. No halting query, choice of proof,
+or semantic proof search is used: the finite grid evaluator and the
+explicit denominator-bound prefix are both primitive recursive. -/
+theorem nativeBoolean_turing_upper (p q:Nat) [Fact p.Prime] [Fact q.Prime] (hpq:p≠q)
+    (S:Set Nat) : nativeBooleanOracle p q S ≤ᵀ setOracle S := by
+  let O : OracleFamily := {setOracle S}
+  have hPair : Rel O (fun z:Nat=>Nat.pair z (booleanDenBound z)) :=
+    rel_pair (rel_prim O Primrec.id) (rel_prim O booleanDenBound_prim)
+  have hFold : Rel O (fun z:Nat=>boolFoldPrefix S z (booleanDenBound z)) := by
+    have h:=rel_comp (boolFoldPrefix_rel S) hPair
+    simpa [Function.comp_def,Nat.unpair_pair] using h
+  have hLo : Rel O (pointDecisionBit limitBox) :=
+    rel_prim O (pointDecisionBit_prim.comp (Primrec.const limitBox) Primrec.id)
+  have hHi : Rel O (pointDecisionBit otherBox) :=
+    rel_prim O (pointDecisionBit_prim.comp (Primrec.const otherBox) Primrec.id)
+  have hFull' : Rel O (fun z:Nat=>pointDecisionBit limitBox z *
+      (pointDecisionBit otherBox z * boolFoldPrefix S z (booleanDenBound z))) :=
+    rel_binary hLo (rel_binary hHi hFold Primrec.nat_mul) Primrec.nat_mul
+  have he:(fun z=>pointDecisionBit limitBox z * (pointDecisionBit otherBox z * boolFoldPrefix S z (booleanDenBound z))) =
+    (fun z=>bit (z∈nativeBooleanTheorems p q S)) := funext (nativeBoolean_exact_bit p q hpq S)
+  exact he ▸ hFull'
+
+#print axioms boolRel_selection
+#print axioms boolPrefix_rel
+#print axioms boolFoldPrefix_rel
+#print axioms boolPrefix_exact
+#print axioms boolFoldPrefix_exact
+#print axioms nativeBoolean_exact_bit
+#print axioms nativeBoolean_turing_upper
+end
+end ATG.GuardedResourcePrograms

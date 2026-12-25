@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMWireFields.flatten_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMWireFields.wirePart_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMWireFields.wireRecord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

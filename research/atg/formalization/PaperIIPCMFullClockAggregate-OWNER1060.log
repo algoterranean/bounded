@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMFullClockAggregate.lastIdx_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockAggregate.indexedSwap_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockAggregate.clockCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockAggregate.clockCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

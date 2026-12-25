@@ -1,0 +1,10 @@
+# Cycle 1065 — literal physical negative-stage input materialization
+
+Five new source modules pass pinned Lean 4.26.0, all printed theorems only standard axioms; exact hashes sent to audit355. These are genuine transition-table and physical execution proofs, not abstract source programming requests.
+
+- PCMRawFrameExternal and PCMRawFrameExternalFull: from actual external input origin and shifted virtual data output cursor, scan the actual F once for unary length and once to copy its real bits. Append true^(|F|+1), false, actual F, true (frame of mark F). External input returns to origin in exactly 4|F|+8 steps. Work tape1 certificate and all other data remain unchanged.
+- PCMRawFrameCertHeader: actual scan of work tape1 until its first zero trit, with physical parallel tape0 origin marker. Append true^(|a|+1), false. Rewind both certificate and parallel scratch head to origin without changing the certificate. Exact 2|a|+3 steps.
+- PCMRawFrameCertCopy: actual scan of original work tape1 certificate, append its bits and mark while clearing every copied certificate cell. Exactly |a|+1 steps. Both synchronized scratch/certificate heads remain at real end; complete certificate tape shown blank. Other tape data preserved.
+- PCMRawFrameLiteral: actual fixed literal prefix/suffix emitter (for specialized lane ordinal and unary source length fields, plus framing terminators). Native shifted dataTape equals the existing SourceVirtualInput.inputTape exactly within capacity.
+
+Remaining actual adapter steps: initialize output origin marker and scratch marker from positive-rejection canonical layout, link literal prefix plus external frame plus real certificate header/copy and literal suffix; rewind scratch and output head pairs and clear scratch marker; then run fixed normalized dynamic checker and implement canonical failure cleanup with modified stage branch preserving certificate. Existing checker/payload work is separately conducted by root/bridge. Full adapter and common-controller representation are NOT claimed. No arbitrary Classical.choose fixed-lane program assumption was added.

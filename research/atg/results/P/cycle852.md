@@ -1,0 +1,43 @@
+# P852 — Standalone full prime-chain paper draft
+
+**Deliverable:** [PRIME_DENSE_TRACE_HIERARCHIES_852.tex](../../manuscripts/PRIME_DENSE_TRACE_HIERARCHIES_852.tex), with matching [rendered PDF](../../manuscripts/PRIME_DENSE_TRACE_HIERARCHIES_852.pdf). This is a separate expanded revision of P833, preserving its exact raw CNF, actual native search/decision semantics, ordinary capped comparison certificate, model appointments, and E316 matching proof. P833 and the separate Oliveira clique project are untouched. No submission or publication undertaken.
+
+## Core new paper section
+
+The new Section 8 presents G845 and G847 as theorems in one old two-sorted language, not as separate summaries. It defines the ten-command interpreter and the bounded bit-scale guard, and proves the same-scale old-language fixed-machine compilation lemma (Z297) with polynomial host padding, explicit local transition unrolling, dual rails, integer command count, actual source tape checkpoints and projected original trace. No padding of the target SAT challenge or its clock. It defines the genuine fixed MOD_m block scan, shows its full scale grant mutually derives the Cook–Nguyen prefix-array axiom by bounded comprehension on supplied rows, and establishes the pure and characteristic-p witness term classes.
+
+The quantitative distinct-prime lower bound takes a host of size x and s=exp(c(log x)^b) independent bits; a grant at scale b supplies the entire q-residue vector. The hypothesized witness class at smaller scale a gives approximate degree (exp(O((log x)^a))+O(log x))^O(1)=o(sqrt(s)). The manuscript now supplies the direct finite-extension-field Smolensky dimension proof rather than relying on a general scalar MOD bound: primitive qth root λ, y_i=1+(λ−1)x_i, weighted sum of residue approximators approximating the full product, low-degree H in the affine inverse variables vanishing on joint error points, and complementary monomial supports yielding incompatible degrees. Verified against the primary [Smolensky 1987 paper](https://people.cs.umass.edu/~immerman/cs601/Smolensky.pdf), Lemmas 3–5 and Theorem 2. This argument uses all q indicators; it is valid for each separately fixed distinct p,q. Fixed e prime-power prefix arrays are provided by the prior exact digit identity in Section 4. No multi-prime hull claimed.
+
+The principal theorem defines A_{p,a}, M_p, J_{p,b} and full C_{p,t} with C_{p,0}=V0, C_{p,1/2}=M_p, C_{p,1}=TV0. It proves strict rational density and exact incomparability of distinct-prime positive lower stages or proper upper stages, exact cross-placement A_{p,a}⊆J_{q,b} iff a≤b for p≠q, and precise comparisons with the unmodular T_b. It distinguishes countably many explicit full natural prime chains from continuum many arbitrary dense subchains and avoids maximality/classification or claims about every canonical intermediate theory. Proper lower/upper half unions are treated by finite support.
+
+The resulting corollary states unconditional independent clock-free UDec and unconditional unprovable positive polynomial TotalDec_cert on every proper stage of each prime chain and its proper union. The unmodular E316 matching model also supplies all bare positive fixed-standard-degree lower nonproofs and the independent Θ→L_j^+ bridge; these descend through the same-scale inclusion to lower modular stages only, excluding their full modular anchor. Two-sided independence of L_j^+ requires corresponding standard truth, in particular follows assuming P≠NP. No claim of arbitrary expression transfer, conventional negative nonproof, unrestricted modular matching hardness, endpoint PV1/TV0 conventional independence, or solution of the separate Oliveira clique question.
+
+## Prior context, validation and limitations
+
+The expanded draft retains P833's primary literature comparison (Pollett/Pollett–Pruim, Pich, Cook–Nguyen, Oliveira, Schlesinger, Beame–Impagliazzo–Pitassi, Chen et al., Datta). Added Cook–Nguyen's [2005 construction of minimal two-sorted theories for small classes](https://arxiv.org/abs/cs/0505013), explicitly separating the engineered density/interleaving result here from the established canonical theory construction. Targeted literature search did not establish exact prior priority of these particular trace-indexed branches; accordingly the paper disclaims priority or general interpolation novelty. Smolensky's primary theorem and extension-field argument support the exact new circuit separation; prior P833 review applies to the original model and matching sections.
+
+The manuscript is a detailed mathematical proof draft for private human review. It is not a Lean-checked full proof; its novelty and last-mile journal standards remain to be established. The old P833 publication limitations stand. The actual rendered PDF and final LaTeX log checks are recorded below.
+
+## Final G853 integration
+
+New Section 9 consolidates the separately audited G853 theorem into the same manuscript: rational two-coordinate exact inclusion, open real-cut full spectra for every fixed prime-power grant, finite-proof exclusion of rational boundary axioms, an order-reflecting continuum antichain K_p(1−t,t) for t∈(0,1/3), all in the proper pure interpreter regime preserving the three scoped results, and the exact effectivity characterization. The proof uses two distinct containing theories T_c and J_{p,d}; it avoids a purported combined multi-prime circuit lower bound. The arbitrary prime-power necessity is proved using fixed repetitions and shifted residue tests (and a constant linear fraction on the endpoint scale), not by assuming MOD_p and all its powers are interchangeable as internal axioms. Both strict rational cuts are c.e. iff the theory is r.e. axiomatizable; along the antichain this is iff t is computable. Added exact external r_max=min(x,2^{floor(b(x)^a)}−1) resource expression, explicit native elapsed checkpoint and distinction from coding-dependent description length. Zero-length natural modular prefix case is explicitly dealt with by directly comprehending zero residue.
+
+## Render verification (final G853-inclusive version)
+
+25 US-letter pages; 380,780 bytes. Three successive final pdflatex passes completed successfully using writable temporary formats. Last log has no undefined references/citations, unresolved rerun markers, overfull or underfull warnings. pdftotext extraction successful; all sections, theorems and bibliography present. TeX/PDF SHA256:
+
+- TeX: 0374a11c9ddfeead6b414d2fc3c38ebebaecbb22dcb873530a7c39227e809722
+- PDF: 7383b530203b8dd65ca4d30466b460c14ccaf62f925c005ea83d17299f348f03
+
+Both deliverables remain separate from P833. The paper is ready for independent human mathematical assessment; verification concerns typesetting and the stated proof checks, not independent Lean kernel verification or confirmed literature novelty.
+
+## Final Pareto and G855 expansion (supersedes previous 25-page render)
+
+Added exact Pareto interpretation at the end of Section 9: an order-embedded coordinate domain, actual deductive join via componentwise maxima, only a relative meet via componentwise minima, and a chosen budget constraint s+t≤1 whose boundary is Pareto maximal but is not globally maximal or a conservation law. Added Section 10, presenting the separately audited G855 two-distinct-prime fixed-baseline theorem and proof, exact individual modular spectra, exact fixed-baseline coordinatewise order, a continuum antichain inheriting the earlier scoped results through proper T_c, effective-cut criterion, and exact fixed-baseline joins/relative meets. The general-spectrum bottleneck is the strict upper cut d<min(s,t), bounded below by d<b, with equality at b=min(s,t); no mixed-prime synergy characterization at smaller baseline and no arbitrary-dimensional exact embedding. The proof uses separate full-characteristic containing theories, not a mixed modulus circuit lower bound.
+
+Added the related primary references specified by the independent review: Kołodziejczyk–Thapen 2009, DOI 10.1002/malq.200810007, on PH/LTH collapse provability in V0; Müller 2012 on polylogarithmic cuts of V0 models and VNC; Jeřábek's open-induction paper §3 on nonuniqueness of canonical complexity-class associated theories. These precedents are explicitly distinguished from exact same-domain trace-resource scales. No external priority claim. Figure optional; not embedded.
+
+Final 28-page PDF, 393,552 bytes, three clean final pdflatex passes (17–19); final log without warnings or overfull/underfull lines; pdftotext extracted. Final hashes superseding prior values:
+
+- TeX: 36e8cbce107e950a3139158e4563770be6ca44214c641ebeb1768ed0196ae129
+- PDF: 1ced9e6271587f11832d7ea44df73c8fadeec84ffecae776204ebbfed1532a09

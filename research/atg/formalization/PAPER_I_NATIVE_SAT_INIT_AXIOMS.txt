@@ -1,0 +1,6 @@
+'PaperI.NativeSATInit.tape_set_extend' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATInit.data_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.start_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATInit.init_all' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+# Cycle 1061 — completed native local original-wire validation
+
+Seven modules, 74 Lean-checked declarations, all owner pinned Lean 4.26.0 exit 0 and ordinary axioms only. Actual source hashes and complete axiom prints in the companion audit.
+
+- PaperIIPCMRecordWireShapeBase (13): real native rowShapeCheck BRep, fixed row field layout matching original packed wire record, all typed hot/tape checks and search/decision output checks.
+- PaperIIPCMRecordWireShape (15): exact physical ordered field projections and all supplied actual unary width fields, with no hidden integer interpreter.
+- PaperIIPCMRecordWireContent (10): exact content iff for actual native row checker under original wireCodec.good geometry, including flattened trits iff original decodeList decodeTrit succeeds.
+- PaperIIPCMRecordWireEnvelopeExact (14): exact measured native converter on virtually extracted canonical wire records; wireStepCheck_exact proves original Native.step iff on actual successfully decoded before/after supplied rows, using genuine code rank, input/work sensors, measured selected rule, and live/frozen dispatch. wireStepCheck_terminal proves equality when the original state is terminal, independently of code table contents.
+- PaperIIPCMRecordWireDecode (6): rowShape_decodeSome exact native row validator iff original decodeWire success, conditional ONLY on actual original wireCodec.good fixed-width geometry; this is provided by successful original unpackTrace. This closes both local row operations needed by the root's native global chronology.
+- PaperIIPCMCheckedRowsExact (8): exact semantic wrapper for original old checkedRows successful return/presence in terms of valid parse, marked input, original unpack, checkRank, actual decoded rows and RowsSem; checkedRows_actual pins returned decoded list to makeChain actual run. Explicit exact rejection of bad code/mark/trace.
+- PaperIIPCMTerminalExact (8): exact semantic wrapper for original old terminal successful return/presence, with literal unary/supplied clock rectangle, strict prefix live and final terminal conditions on checkedRows, and exact returned lastConfig. No unconditional complexity or independence claim.
+
+These are actual native machine equivalences (where BRep/WRep specified) and pure semantic wrappers on the original checker. Root independently has native global chronology and checkedRows gate; no duplicate global implementation attempted. Remaining full Paper II obligations belong to other outer compiler stages and actual final terminal/evaluation integration, not these completed local transitions and row geometry.

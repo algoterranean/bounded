@@ -1,0 +1,102 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarProjection.lean:69:39: warning: This simp argument is unused:
+  ht''
+
+Hint: Omit it from the simp argument list.
+  simp only [ht', ̲if_true, ̲ha', ̲hb', ̲hc',h̵t̵'̵'̵,̵ ̲not_false_eq_true, ̲true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarProjection.lean:69:44: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵t̵'̵,̵i̵f̵_̵t̵r̵u̵e̵,̵h̵a̵'̵,̵h̵b̵'̵,̵h̵c̵'̵,̵h̵t̵'̵'̵,̵n̵o̵t̵_̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵t̵r̵u̵e̵_̵a̵n̵d̵]̵[̲h̲t̲'̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲h̲a̲'̲,̲ ̲h̲b̲'̲,̲ ̲h̲c̲'̲,̲ ̲h̲t̲'̲'̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarProjection.PackedLocal.final_iff' does not depend on any axioms
+'ATG.GrammarProjection.rowRule_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarProjection.rows_index_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarProjection.decoded_index_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRuleProjection.lean:46:63: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [terminalProjection, ̲V0.lt, ̲V0.iffB, ̲Eval, ̲indexTerm, ̲if_f̵a̵l̵s̵e̵,̵i̵f̵_̵true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRuleProjection.lean:49:15: warning: This simp argument is unused:
+  Eval
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵s̵t̵d̵M̵o̵d̵e̵l̵,̵p̵u̵s̵h̵,̵n̵u̵m̵E̵n̵v̵,̵s̵t̵r̵E̵n̵v̵,̵i̵f̵_̵p̵o̵s̵,̵N̵a̵t̵.̵o̵n̵e̵_̵n̵e̵_̵z̵e̵r̵o̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵t̵a̵r̵t̵T̵,̵e̵n̵d̵T̵,̵o̵f̵f̵s̵e̵t̵T̵,̵s̵t̵r̵i̵d̵e̵T̵,̵t̵w̵o̵,̵t̵h̵r̵e̵e̵]̵[̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲s̲t̲d̲M̲o̲d̲e̲l̲,̲ ̲p̲u̲s̲h̲,̲ ̲n̲u̲m̲E̲n̲v̲,̲ ̲s̲t̲r̲E̲n̲v̲,̲ ̲i̲f̲_̲p̲o̲s̲,̲ ̲N̲a̲t̲.̲o̲n̲e̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲s̲t̲a̲r̲t̲T̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲n̲d̲T̲,̲ ̲o̲f̲f̲s̲e̲t̲T̲,̲ ̲s̲t̲r̲i̲d̲e̲T̲,̲ ̲t̲w̲o̲,̲ ̲t̲h̲r̲e̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRuleProjection.lean:85:13: warning: This simp argument is unused:
+  Eval
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵s̵t̵d̵M̵o̵d̵e̵l̵,̵p̵u̵s̵h̵,̵n̵u̵m̵E̵n̵v̵,̵s̵t̵r̵E̵n̵v̵,̵i̵f̵_̵p̵o̵s̵,̵N̵a̵t̵.̵o̵n̵e̵_̵n̵e̵_̵z̵e̵r̵o̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵r̵t̵T̵,̵o̵f̵f̵s̵e̵t̵T̵,̵s̵t̵r̵i̵d̵e̵T̵,̵t̵w̵o̵,̵t̵h̵r̵e̵e̵]̵[̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲s̲t̲d̲M̲o̲d̲e̲l̲,̲ ̲p̲u̲s̲h̲,̲ ̲n̲u̲m̲E̲n̲v̲,̲ ̲s̲t̲r̲E̲n̲v̲,̲ ̲i̲f̲_̲p̲o̲s̲,̲ ̲N̲a̲t̲.̲o̲n̲e̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲s̲t̲a̲r̲t̲T̲,̲
+  ̲ ̲ ̲ ̲ ̲o̲f̲f̲s̲e̲t̲T̲,̲ ̲s̲t̲r̲i̲d̲e̲T̲,̲ ̲t̲w̲o̲,̲ ̲t̲h̲r̲e̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarRuleProjection.terminalTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRuleProjection.binaryTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRuleProjection.ruleTables_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRuleProjection.terminalProjection_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRuleProjection.binaryProjection_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRuleProjection.projectionMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarRuleProjection.projection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBundle.lean:57:46: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵s̵E̵n̵v̵,̵f̵u̵l̵l̵S̵,̵g̵r̵a̵m̵S̵,̵h̵i̵,̵h̵0̵,̵h̵1̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲s̲E̲n̲v̲,̲ ̲f̲u̲l̲l̲S̲,̲ ̲g̲r̲a̲m̲S̲,̲ ̲h̲i̲,̲ ̲h̲0̲,̲ ̲h̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBundle.lean:75:73: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵s̵E̵n̵v̵,̵A̵T̵G̵.̵G̵r̵a̵m̵m̵a̵r̵R̵u̵l̵e̵P̵r̵o̵j̵e̵c̵t̵i̵o̵n̵.̵s̵t̵r̵E̵n̵v̵,̵p̵r̵o̵j̵S̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲s̲E̲n̲v̲,̲ ̲A̲T̲G̲.̲G̲r̲a̲m̲m̲a̲r̲R̲u̲l̲e̲P̲r̲o̲j̲e̲c̲t̲i̲o̲n̲.̲s̲t̲r̲E̲n̲v̲,̲ ̲p̲r̲o̲j̲S̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBundle.lean:95:70: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵s̵E̵n̵v̵,̵A̵T̵G̵.̵G̵r̵a̵m̵m̵a̵r̵A̵r̵b̵i̵t̵r̵a̵r̵y̵C̵Y̵K̵.̵s̵t̵r̵E̵n̵v̵,̵c̵y̵k̵S̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲s̲E̲n̲v̲,̲ ̲A̲T̲G̲.̲G̲r̲a̲m̲m̲a̲r̲A̲r̲b̲i̲t̲r̲a̲r̲y̲C̲Y̲K̲.̲s̲t̲r̲E̲n̲v̲,̲ ̲c̲y̲k̲S̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarBundle.grammar_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundle.cyk_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundle.marker_standard' does not depend on any axioms
+'ATG.GrammarBundle.root_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarBundle.target_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarBundle.grammar_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundle.grammar_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarBundleCut.lean:150:107: warning: This simp argument is unused:
+  GG
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵S̵,̵s̵r̵,̵I̵n̵i̵t̵i̵a̵l̵E̵m̵b̵e̵d̵d̵i̵n̵g̵.̵s̵I̵m̵a̵g̵e̵,̵c̵a̵n̵o̵n̵i̵c̵a̵l̵I̵n̵c̵l̵u̵s̵i̵o̵n̵,̵S̵r̵e̵p̵,̵d̵C̵u̵t̵,̵l̵i̵t̵e̵r̵a̵l̵G̵r̵a̵m̵m̵a̵r̵,̵w̵C̵e̵r̵t̵C̵u̵t̵,̵t̵C̵u̵t̵,̵b̵C̵u̵t̵,̵G̵G̵,̵C̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵5̵,̵h̵g̵]̵[̲c̲u̲t̲S̲,̲ ̲s̲r̲,̲ ̲I̲n̲i̲t̲i̲a̲l̲E̲m̲b̲e̲d̲d̲i̲n̲g̲.̲s̲I̲m̲a̲g̲e̲,̲ ̲c̲a̲n̲o̲n̲i̲c̲a̲l̲I̲n̲c̲l̲u̲s̲i̲o̲n̲,̲ ̲S̲r̲e̲p̲,̲ ̲d̲C̲u̲t̲,̲ ̲l̲i̲t̲e̲r̲a̲l̲G̲r̲a̲m̲m̲a̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲w̲C̲e̲r̲t̲C̲u̲t̲,̲ ̲t̲C̲u̲t̲,̲ ̲b̲C̲u̲t̲,̲ ̲C̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarBundleCut.cut_bundle_total_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.standard_bundle_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.depth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.bundle_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.poly_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.q_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.w_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.rn_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.z_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.poly_length_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.dd_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.ww_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.tt_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.bb_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarBundleCut.cut_bundle_total' depends on axioms: [propext, Classical.choice, Quot.sound]

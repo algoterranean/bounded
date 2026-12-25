@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMOrdinalFull.countRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalFull.markedDrain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalFull.emitRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalFull.wordAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

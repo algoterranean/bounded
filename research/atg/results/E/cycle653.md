@@ -1,0 +1,91 @@
+# E653 — Classical functional interpretation, adaptive native dialogue and IΣ₁ for the existing Ackermann statement
+
+Restored after cloud reset from E653's original analysis and reviewed conclusions. This cycle extends the *same* PI220 Ackermann-indexed guarded search statement to IΣ₁ by the restricted classical functional interpretation and a bounded-replay PR teacher. The extension was independently reviewed in Loop52. It uses no Π₂ conservation for a Π₃ sentence. For PA the adaptive dialogue terminates and full System-T state instrumentation gives a provably total numerical bound, not necessarily dominated by the existing Ackermann schedule. Ordinary full and fixed quadratic formulations remain open at these stronger endpoints.
+
+## 1. Exact source for unrestricted and restricted classical interpretations
+
+Primary proof-theory exposition: Jeremy Avigad and Solomon Feferman, [*Gödel's Functional Interpretation*](https://math.stanford.edu/~feferman/papers/dialectica.pdf), Corollary 3.2.6 and §5.1 Theorems 5.1.1, 5.1.3.
+
+For a classical proof of the actual sentence ∀x∃y∀z A(x,y,z), with quantifier-free numerical PR matrix A, the negative-translation plus Dialectica argument of Corollary 3.2.6 gives a term J of Gödel's System T with
+
+    A(x,J(x,g),g(J(x,g)))
+
+for every numerical tuple x and total type-one counterexample function g:N→N. The trailing universal may be treated by appending an unused existential variable to the prefix in the corollary; its value disappears from A. The matrix can be the single fixed PR characteristic check of Good, supplied-time trace, success and the actual capped degree comparator. Work in the conservative PR function language or use the chosen characteristic definition of that exact check. This is about the unbounded prefix, not a proof of ∀x∃y with a uniform ordinary y independent of g.
+
+For IΣ₁, §5.1 Theorem 5.1.3 explicitly gives ND interpretation of the authors' classical PA_c# (induction restricted to existential formulas) in predicative restricted functional calculus T_hat. The following argument explicitly embeds IΣ₁ because Σ₁ formulas become equivalent to existential formulas there. Arithmetic Δ₀ bounded matrices are represented by their PR characteristic terms. Each fixed PR symbol is a conservative named function in IΣ₁, represented by a fixed ground recursor term. Thus the same NCI derivation as Corollary 3.2.6 gives J in T_hat for the actual IΣ₁ proof of the Π₃ formula. This uses Theorem 5.1.3, *not* Theorem 5.1.4's Π₂ conservation as an inference about Π₃.
+
+The restricted recursors R_hat are explicitly defined in §5.1 printed p.26, with the identity reducing each R_hat_σ to number-valued R_hat_0 with additional parameters. Unlike unrestricted T no iterate has a higher-type accumulating value. Higher-type conditional functionals are available. Theorem 5.1.1 identifies closed type-one T_hat terms with PR numerical functions. Full T has the usual PA-provable-totality characterization; §4.1 gives arithmetic interpretation of each finite type fragment, §4.4 connects its type-one functions to recursion below ε₀.
+
+## 2. Restricted extracted term admits an oracle-PR implementation
+
+We need more than the fact that substituting one fixed PR oracle gives a PR result. Specifically restricted J(x,g) can be evaluated by a fixed numerical oracle-PR expression, with recursion only on a supplied number and g an ordinary numerical oracle instruction.
+
+Expand typed combinators to λ terms and use §5.1's identity for every predicative recursor to reduce its accumulating-value type to ground R₀. Named fixed numerical PR predicates/functions are either ground primitives with fixed PR algorithms or expanded to ground recursion. Work in simply typed λ calculus with recursion constants opaque for β-normalization and take ordinary finite βη-long normal form. This normalization is on one fixed finite term, not data-dependent normalization of arbitrary T computations supplied an oracle.
+
+At ground type in a context of numerical variables x and a single type-one g, a saturated normal head is a numerical variable/constant, g applied to a ground argument, one of the ground primitives on ground arguments, a ground conditional, or R₀ with a ground base, step of type 0→0→0 and ground iteration count. The step is λj,v.t with t ground in the context enlarged by two numerical variables. Partial applications of R₀ may exist as functions in the initial term but in long normal form their occurrence serving a ground computation is saturated; when supplied as a functional argument they are η-expanded, then evaluated in those saturated occurrences. Expand higher-type conditional applications pointwise:
+
+    Cond_{σ→τ}(b,u,v)(w)=Cond_τ(b,u(w),v(w)).
+
+For a higher conditional supplied as R₀'s step, expand the step to λj,v.(...) and push both applications through it; final conditional is ground. More generally η-long saturation does the same whenever the result is used as a function. This transformation is finite on the fixed long term since the result type's arrow depth decreases at each push. The only opaque constants admitting functional arguments after recursor expansion and conditional saturation are R₀ step slots. Combinators have already been eliminated and no other free functional variables exist. Thus inducting through the ground long term gives the stated grammar, with only the recursion step λ binder extending the ground-variable context. Choose a fixed deterministic order for evaluating ground conditionals, e.g. selected branch alone.
+
+Consequently J is a fixed first-order expression using ground composition, numerical primitive recursion and oracle application. A recursion call evaluates its argument data and base then loops over the supplied n carrying the numerical accumulated value. A history-dependent oracle reply policy can now be state-threaded because numeric recursion can carry a pair (current value, state) coded as an ordinary natural. This is special to the restricted extraction: no higher-type closures or arbitrary β-reduction remain in the chosen implementation.
+
+## 3. Actual adaptive self-program and bounded teacher replay
+
+Let the hypothetical theorem be PI220's exact Ackermann Θ with x=(e,D), m=|D|, y a genuine marked positive candidate and z=(U,Z) its elapsed-length representative and actual trace. Matrix: literal Good plus guarded absence of successful early execution. Use the fixed ordinary oracle evaluator of J.
+
+Construct a native source p as in Cycle626/E645: with literal self-source s, parameter D and genuine raw input F, compute exact marked self-code e=mark(C(s,s,D)), using the previous actual polynomial-size native compiler. Fix s=code(p) externally and E_D=C(s,s,D), with exact |D|=m. Run the evaluator of J(e,D,g) with the following actual callback at each numerical query y:
+
+- If Good(y) and its raw F_y equals the current raw F, append its supplied genuinely verifying assignment and accept immediately, before trying to compute this query's own reply.
+- If non-Good, answer a fixed dummy tuple.
+- Otherwise simulate exact compiled E_D on F_y until successful acceptance, collect chronological trace through its *first accepting halt* and actual elapsed τ, and return canonical H=(U,Z), |U|=τ.
+
+After evaluator returns y*, treat y* as one additional query using the same callback (discard callback result and reject if not matched). This matters: the extracted answer either was queried or must still be queried to refute its final matrix. No proof term is assumed to predict every request in advance. No clock comparator is used in callback; produce actual trace regardless whether elapsed lies within the designated clock.
+
+### 3.1 Well-founded dialogue despite arbitrary adaptive count
+
+Conceptual canonical dialogue runs evaluator with no external raw match (or fixed malformed raw input), producing queries/replies sequentially. Suppose the next query y is reached after a finite completed prefix. If Good, E_D on F_y follows exactly the same evaluator computation and prior replies until matching earlier positive raw word or reaching current query. Induct over earlier completed queries: if it encounters a match it accepts then, otherwise earlier callback invokes a simulation already known to terminate. At current match it accepts before its own simulation. Thus next actual reply exists; genuine verifying output in duplicate raw-word case since earlier assignment verifies that identical raw F. Non-Good gets dummy. Identical numerical y always has same reply: deterministic E_D on that raw input and canonical elapsed/trace serialization through first accepting halt independent of query position or larger simulation bound. Different y with identical raw formula may have distinct supplied checking assignments; no inconsistency, and repeated identical y has identical checker inputs.
+
+No infinite interaction or divergence between queries in a pure System-T evaluator: extend consistent union of completed query/reply pairs arbitrarily to total numerical g (if sequence finite, extend finite prefix). On that g the fixed evaluator follows same deterministic path, including any infinite queries or divergence, contradicting ordinary total evaluation on total g. This proves standard termination for every x even for full PA but does not alone give a PR or provably total resource bound.
+
+### 3.2 Compute teacher callback by bounded simulation from PR-coded state
+
+Choose regular kernel interpreter for finite oracle expression §2. Configuration consists of finite numerical data, expression labels, value/argument stack and recursion counters, encoded by standard PR sequence operations. Count tick at every entry/return/action in syntax-directed evaluator, including each numerical recurrence iteration and oracle request. Canonical state S is count t and list of earlier query/reply pairs (including actual elapsed τ for each positive reply). No arbitrary total oracle is coded.
+
+Given e,D,t, prior list L and next y, a PR bound K for regular kernel replay exists explicitly. Kernel transition on coded configuration (delivering next recorded oracle output) is fixed PR: control selects finite expression labels, uses PR numeric operations and stack updates. Ordinary chosen transition implementation has PR cost in configuration numerical code/next reply by E645. Each counted abstract action implements at most fixed number of such updates, and bit costs of numeric primitives are charged by their fixed PR bounds. Iterate at most c(t+1) abstract transitions, fixed c, from initial fixed expression/input using finite recorded replies and default if exhausted, accumulating a monotone PR bound on their bit costs by primitive recursion. This is bounded replay PR on all coded t,L even malformed ones. It bounds regular kernel evaluation on genuine prefixes. Alternatively let ticks count those actual abstract transitions; syntax interpreter entry/return overhead differs by fixed factor. No unbounded normalization or arbitrary term evaluation is assumed.
+
+Now actual E_D on F_y when Good follows prefix of this replay up to first matching query. For each earlier nonmatching positive query z in L, its callback simulates E_D on raw F_z through already recorded τ_z and constructs actual trace/length reply. Fixed ordinary universal simulator and trace serialization cost polynomial in τ_z,|e|,|z|; raw comparisons cost polynomial in supplied query bits and current |F_y|. Earlier non-Good uses dummy. Setup/code compilation and final append are fixed polynomial-overhead operations in actual data. Native interpreter adds fixed polynomial overhead. Thus monotone PR bound
+
+    B(e,D,t,L,y)
+
+is obtained by adding K, bounded sum over previous records of explicit simulator/reply, raw comparison and checker costs, and final interpreter/output polynomial. Include terminal-row convention. Prior τ_z supplied in L, not unbounded search. Raw comparisons include current F_y even if much longer than previous formulas. Earlier matching raw word only shortens the actual native run. This is a PR function of finite state/input data, not a PR bound for E_D on all arbitrary inputs.
+
+Define external teacher Q(e,D,S,y) by simulating exact E_D on F_y for **at most B(e,D,t,L,y) updates** when Good. On success use its actual elapsed and canonical trace, otherwise fixed dummy. Non-Good gets dummy. Append record (y,H), elapsed to state. Total PR on *all* coded states, using bounded Turing simulation, output collection, trace encoding and finite records. On genuine canonical path §3.1 and B show Q always returns same actual reply as program's unbounded-until-accept callback. Crucially native program uses latter algorithm, **not Q**: B does not need to account recursively for calculating B in the running native program. The teacher is independent external means to compute genuine canonical replies.
+
+## 4. PR state-threaded evaluator: extension to IΣ₁
+
+Evaluate fixed oracle-PR expression §2 using PR stateful callback Q. Each subexpression returns pair(numerical value,new state). Constants/variables and ordinary ground operations evaluate number and advance appropriate ticks; composition runs operands sequentially passing state; conditional uses fixed kernel order; oracle evaluates argument and applies Q at counted request. Primitive recursion on input n evaluates base then iterates its step over the coded pair (current accumulated number,state) for n steps, using fixed data and loop index. This is ordinary primitive recursion on n at type zero. Every step evaluator PR by structural induction because Q, tick/record operations PR. Thus final canonical state (including appended final-output query y*) is PR function of fixed source/proof and numerical x=(e,D). No variable functional evaluator or minimization over arbitrary number of queries is used.
+
+Set D to canonical length-m word (e.g. numerical 2^m−1 for m≥1, 0 if zero) and e to actual compiled marked code of D; both PR in m. Output state PR in m, hence
+
+    R(m)=1+max{recorded elapsed τ on Good query, or 0}
+
+is fixed unary PR in numerical m. Query count can grow with m/data; no constant-round KPT assertion. Bound holds because PR teacher genuinely computes actual trace replies in fixed state-threaded expression, not merely because dialogue terminates.
+
+E645 exact Ackermann domination gives A(m,m)>R(m) for all sufficiently large ordinary m. Choose one after hypothetical IΣ₁ proof and extracted expression fixed. Every Good query has truthful early-success reply with actual elapsed τ<(n+2)^{A(m,m)}; actual comparator accepts and genuine trace/success check hold. Non-Good query makes matrix false regardless of dummy. In particular final-output y* matrix false at recorded reply. Extend finite consistent transcript to total g; original pure extracted J(e,D,g) gives this y* because it follows same query/reply path. Thus
+
+    ¬A((e,D),J((e,D),g),g(J((e,D),g)))
+
+on genuine standard tuple contradicts §1's functional correctness.
+
+**Conclusion:** same PI220 Ackermann-indexed guarded search sentence unconditionally unprovable in IΣ₁, conditional independence there under ordinary P≠NP. Stronger nonuniversal first-order theory, unchanged clock syntax. Rests on restricted NCI and bounded-replay PR state evaluator, not PRA nonproof transfer via Π₂ conservation. Not ordinary degree, fixed L₂, arbitrary equivalent statements, or decision variants absent their own dialogue/reply proof.
+
+## 5. Full PA: higher-type state translation, no existing clock domination
+
+Full T term still has §3.1 standard termination and §3.2 bounded teacher. In ordinary call-by-value kernel, higher-type values are closures (finite syntax labels, finite coded environments), recursive applications are stack records. One beta action is closure environment extension/dispatch, not unbounded normalization. Chosen evaluator counts entry, return, application and primitive-recursion loop actions; any individual stack/code/PR primitive update PR on finite data regardless of closure type. Bounded replay on supplied count/transcript PR as before. No PR bound on all T normalization lengths asserted.
+
+State instrumenting translation uses full T finite products (or conservative encoding), state N, value types V(0)=N, V(σ→τ)=V(σ)→N→(V(τ)×N). Computation returning σ is N→(V(σ)×N). Return/bind explicit typed λ state-passing with tick increment each selected abstract action. Application evaluates function/argument in selected order then calls transformed closure. Recursor with result σ evaluates base, step function and count, then uses ordinary System-T recursion at finite product type V(σ)×N threading current value/state pair; each iteration/application increments corresponding tick. Oracle is PR teacher Q after numerical argument evaluation. Translation structural on fixed typed term; higher values remain typed functions in translated calculus, not encoded numbers; only ordinary bounded replay uses numerical closure codes. Induction on syntax and supplied recurrence iteration proves value/state correspondence with ordinary evaluator. Append final-result query. No uniform all-terms normalization proof.
+
+Resulting fixed closed numerical function of m denotes final state and maximum τ. Arithmetic interpretation of each fixed finite type fragment of T, or ordinary numerical T-definable/PA-provably-recursive characterization (§4.1/4.4 Avigad–Feferman), gives a PA-provably total numerical bound. It need not be PR, and existing A(m,m) is itself PA-provably total, so PA class has functions eventually exceeding it. Earlier elementary/tower clocks offer weaker guarantees. Knowing just total recursive dialogue also cannot ensure domination by any chosen existing schedule.
+
+Precise conditional recipe: a fixed-polynomial clock family with FP early comparator and degree schedule dominating all fixed numerical T state bounds would allow analogous external contradiction for PA, but would need an actual comparator/schedule or much better proof-specific bound at a current ordinary clock. Neither established here. No PA nonproof, arbitrary ∀∃∀ conservation, illicit self-reference termination, or internal universal T normalization theorem asserted.

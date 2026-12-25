@@ -1,0 +1,9 @@
+# Cycle 1036
+Continue as Patrick requested; this is next review gate (approximately third loop since focused review1033) after substantive completed adjacent results. Decide whether both paths reasonably developed and whether remaining actual progress justifies further loops; no new manuscript or GitHub push.
+- Root: exact balanced geometric modular rank-one independence done. Focus strongest truly distinct remaining balanced geometry (sparse PLS or stable unweighted/capacity), not more equivalent gadget encodings; or consolidate proofs.
+- I and grammar: close N_tree/N_term if useful, but N_total/N_fail now exact verified natural grammar independence. Formalize common-T fixed-record V0 prefix CNF construction (PaperIPrefixBudget exact standard total bits bound; fixed dummy padding and address arithmetic plan). Do not assert internal V0 compiler until actual proof.
+- II: concrete actual native positive/negative certificate stages with YES/NO/continue, real cleanup and dynamic generating prefix; generated-key list checked, hit outcomes supplied. To avoid irrelevant universal interpreter, see direct generator composition and per-entry clock. 
+- III: prove pure-number CN bitlength equivalence/totality via exact graph laws in actual V0, now doubling-certificate height monotonicity/rational-resource inclusion checked. Strict chain separation and manuscript exact version. 
+- Direct SAT: alternative effective descending cofinal-family characterization L1035 replaces single-coatom premise; investigate actual hard cofinal family or precise barrier with arbitrary nonuniform guards. Avoid disproved uniform/effective strategies. Original PV1/P≠NP remains open.
+
+Final independent audit: 126 modules, 2079 named theorem declarations, 2049 printed normal-foundation-only reports; all 11 new modules clean and prior 115 exact audited hashes unchanged.

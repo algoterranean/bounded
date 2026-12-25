@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTraceDims.lean:24:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTraceDims.lean:46:16: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵r̵i̵p̵,̵h̵,̵u̵n̵m̵a̵r̵k̵_̵e̵x̵a̵c̵t̵ ̵h̵,̵u̵n̵m̵a̵r̵k̵_̵m̵a̵r̵k̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲s̲t̲r̲i̲p̲,̲ ̲u̲n̲m̲a̲r̲k̲_̲e̲x̲a̲c̲t̲ ̲h̲,̲ ̲u̲n̲m̲a̲r̲k̲_̲m̲a̲r̲k̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTraceDims.exact_dims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.traceShape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.physical_row_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.packed_shape' depends on axioms: [propext, Classical.choice, Quot.sound]

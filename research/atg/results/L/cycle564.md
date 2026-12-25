@@ -1,0 +1,53 @@
+# L564 — authenticated constructor-tower guard compression and exact common zero branch
+
+Cycle564. Dependencies G503 genuine binary-constructor finite ground instances, L556 actual zero-case guard collapse, L540/L548 finite activation and complete supports, PI203/E485. We give an explicit genuine arithmetic family in which exponentially many actual negative-guard instances reduce to at most one binary zero choice per base root, by retaining the actual half/bit/zero/numerical equations. This is not an assumption that general finite PV stages have these towers or small choice support.
+
+## 1. Genuine recorded data and forced zero-guard equivalences
+
+Write s_e(x)=2x+e for the actual ordinary binary constructors, h(x)=floor(x/2), b(x) the low bit, len(x) the bit length and a(x)=len(x)+1, as in G503/L556. In the chosen actual PV presentation, charge genuine defining instances or proven finite consequences using these actual operations. For base named terms u_i (not assumed standard, positive, distinct or already evaluated), let t_(i,epsilon)=u_i, t_(i,we)=s_e(t_(i,w)) for binary words w of ordinary finite length ≤D. We use the following *recorded actual* ground data, with occurring terms, equality/congruence and proof provenance:
+
+    h(s_e(t))=t,     b(s_e(t))=e,
+    h(0)=0,          b(0)=0,         0≠1,
+    s_0(0)=0,        s_1(0)=1,
+    len(0)=0,        len(1)=1,       a(0)=1.
+
+All such equations at actually occurring applications and genuine computation at zero are retained or authentically established. For each considered edge from t to s_e(t) also retain its actual asserted nonzero length guard
+
+    t≠0 -> len(s_e(t))=a(t).
+
+The theorem concerns the footprint containing these actual named subterms and identities. Further actual defining instances, root assertions, no-witness formulas and all required structural constraints remain; we never assume the genuine ground enumeration contains only these data. Pure arithmetic function names without these actual equations do not suffice.
+
+For any named t let A(t)=E_(t,0). Then the actual equality Horn skeleton plus recorded facts proves:
+
+* A(s_0(t)) iff A(t). Forward: apply h by actual congruence to s_0(t)=0 and the two genuine half equations, yielding t=0. Reverse: congruence on s_0 with s_0(0)=0.
+* ¬A(s_1(t)). The equality s_1(t)=0 forces b(s_1(t))=b(0) by actual low-bit congruence. The genuine equations imply 1=0, contradicting 0≠1.
+
+Every claim is a literal Horn implication or negative-head Horn consequence: assume antecedent equality, run actual equality/transitivity/operation congruence with the recorded genuine equations, derive consequent or contradiction. Each condition uses particular actual calls of h,b,s_e at the named terms and at zero. For a node t_(i,w), compose along its predecessor edges. An all-zero word w has A(t_(i,w)) iff A(u_i); a word containing at least one 1 has ¬A(t_(i,w)) by the second fact at a 1 edge and subsequent first facts (or a later 1 edge). This does not use actual positivity of the base root nor justify assigning its value. The proof cost is polynomial in the actual written tree: forward and reverse Horn implications per edge, with ordinary finite composition DAG (no exponential formula copying). Multiple syntactic aliases can share the same base guard only if their zero-guard equivalences genuinely proved; no accidental standard coincidence assumption.
+
+## 2. Exact classification and reduction of all actual length guards in the tower
+
+Write B_e(t)=E_(len(s_e(t)),a(t)). Ordinary asserted nonzero guard is exactly the literal positive disjunction A(t)∨B_e(t). Its zero-case behavior is also forced in this genuine finite fragment. If A(t), recorded congruence on s_1,len,a and genuine zero facts gives B_1(t). If A(t), corresponding s_0 and len facts give len(s_0(t))=0, a(t)=1, so B_0(t) contradicts 0≠1; thus A(t)→¬B_0(t) in the actual Horn base. This needs the named calls and genuine facts for each edge, not a universal free injectivity property.
+
+Three disjoint cases now exhaust all retained guarded edges.
+
+1. e=1: A(t)→B_1(t) and asserted A(t)∨B_1(t) give B_1(t) unconditionally. Replace guard by the genuine proof-derived Horn unit B_1(t), which conversely implies the original guard. This is L556's real zero-case reduction at every eligible named edge.
+2. e=0, parent word w contains 1: genuine ¬A(t) by §1 and asserted A(t)∨B_0(t) give the unit B_0(t), again implying original guard.
+3. e=0, parent word w is all zeros (including empty): A(t) iff A_i:=A(u_i). All these guards for fixed i factor exactly into
+
+       A_i OR (AND_(j in J_i) B_j),
+
+   where J_i indexes the retained 0-edge instances with all-zero parent path for root i. Moreover the retained genuine zero computations show A_i→¬B_j for every j. Therefore these B_j are not merely optional alternative equations: in every actual full model of the fragment they have truth **exactly opposite** to A_i. Indeed A_i false forces each B_j by the original guard; A_i true excludes each by actual zero-case proof. In particular B_j↔B_k for all j,k∈J_i is a genuine consequence, obtainable by the two cases on A_i and elementary Boolean implication proofs. These equivalences share semantic truth across later genuine formulas that reuse those equality atoms; do not discard those other formulas or confuse an optional activation flag with its underlying atom.
+
+For J_i nonempty a single binary selector for base i may replace the entire group: active required root choice zero demands actual literal A_i, while active nonzero demands actual literal ¬A_i and every B_j. Optionally demand ¬B_j in zero row (already follows by retained actual Horn proof). Every satisfying original atom diagram extends to exactly one of the two row values, and every satisfying reduced one enforces every original guard (by A_i↔A(t) and required equations). Thus replacement is exact projection of original actual equality/atom models, and the row value here is uniquely determined by actual zero equality, not a noncanonical sufficient row of an arbitrary formula. For J_i empty there is no need for any new choice. One may implement rows as direct signed atom obligations for these flat clauses, or standard truth gates with the genuine bridges; optional L540 truth flags do not get reverse implications for free. All other actual formula constraints remain in original or separately certified activation form.
+
+If desired add the literal Horn consequences A_i∧B_j→false and B_j→B_k, already genuine consequences of the full group. These can eliminate later Boolean branching on repeated equality truth and shorten support propagation. If a later genuine formula imposes one of A_i,B_j or its negation, the whole group choice is determined (within any satisfying model); record forced branch proof with actual roots. In particular other actual formulas may immediately defeat both choices or correlate many base groups. No independent per-root satisfiability is claimed.
+
+## 3. Concrete scale, proof transport, and limitations
+
+In a complete binary constructor tree through depth D≥1 for one base, there are 2^(D+1)−2 edge guards. All 1-edge guards are units after the verified zero-case transformation. Every 0-edge from a parent containing 1 is a unit after verified genuine nonzero deduction. Exactly D 0-edges along the all-zero branch remain apparently non-Horn, but their equality guards are all genuinely equivalent to the same A_i and are handled by one signed binary row choice above. Thus for r base trees, up to r(2^(D+1)−2) genuine original negative-guard formula instances are reduced to at most r binary choices, independent of D. The raw number of actual term, structural and Horn constraints may still be huge; this bounds **only choice variables for this family**. If just a subfamily of edges supplied, the same reduction works when needed predecessor/zero equations actually present; otherwise no deduction through missing edges is justified. A syntactic term DAG with shared subterms or authenticated equal-base roots may reduce row count further, but different unproved roots need not have independent guards.
+
+For actual proof transport, the new units and each equivalence A(t)↔A_i have their explicit recorded equality or Boolean derivations from the original genuine clauses. The new base row indicator can be defined by actual A_i (zero row if true, nonzero otherwise); its literal signed obligations follow from the original guarded roots and these derived consequences. Every original literal guarded root follows from the reduced units and appropriate base row requirements by the recorded equivalence. Fresh proof-only gates for removed group selectors can be set by the underlying genuine guard/actual child truth; no hidden semantic assumption is required. Thus literal EF refutations transport in either direction with overhead polynomial in charged actual formulas and supplied genuine derivations. The final retained structural clauses are identical. Any authenticated facts derived using actual bad roots retain their actual support provenance. The same projected stage SAT/UNSAT is decided if one supplies a passing L548 complete support check on the reduced package. Not every old support spectrum need be maintained: removed optional branch indicators deliberately change the external row representation, though actual term-model projection identical.
+
+The genuine family demonstrates a nontrivial structural origin of low choice count, rather than hypothesizing small caps because a source graph looks sparse. Even so the actual complete finite PV ground stage may impose arbitrary other operations or disjunctive defining guards on these same values. All those constraints must stay; no bound on their choices, supports, local-lemma parameters or consistency is supplied here. In particular this is not a standard evaluation of the bad generator, no all-stage SAT, and no proof of the original PV₁ nonproof.
+
+[Finite control](../../experiments/guard564.py) verifies 8890 ordinary constructor edges through depth seven for 35 actual numerical roots (including zero), and exhaustively compares original and reduced projections of the *derived guard/equality-bit fragment* through depth two, 8224 valuations (not an actual arbitrary PV computation of the bad root). In the latter control zero-guard equivalences and zero-case consequences are checked as the already derived actual structural implications, not as independently guessed arithmetic facts. Each original/reduced fragment has exactly two projected guard patterns. Through depth seven 254 edge guards use one binary base row. 

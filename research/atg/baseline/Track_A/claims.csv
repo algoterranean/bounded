@@ -1,0 +1,20 @@
+id,version,owner,reviewer,status,dependencies,hypothesis,conclusion,pages
+M0,1,X,L,finite_check_only,,v1 conventions,exact transition and validation semantics,3 19
+L1,1,L,X,proof_supplied_for_audit,M0,universal language,true universal proof iff FP selector,4
+L2,1,L,Z,conditional,L1,P unequal NP and NoRef2,two directions of independence for L2 in U and indicated PV1,4
+G1-tree,1,G,E,proof_supplied_for_audit,,fixed links and independent unique sources,tree asymptotic cost,7
+G2,1,G,X,proof_supplied_for_audit,,literal independent labels,projection inversion and cut collision,8
+E1,1,E,X,open,M0,stated space bound,communication simulation for forced output,9
+E2,1,E,R,restricted_argument,G1-tree,ordered packets and charged preprocessing,constructive decoder time upper bound,10
+R0,1,R,L,internal_draft,M0,explicit family and charged ports,uniform recovery bound,11
+R1,1,R,E,conditional,R0,ordinary CNF,polarity and correction bounds,12
+A1,1,A,R,conditional,R0 R1,universal FP refuter,short batch or long reply,13
+A2,1,A,X,open,A1 E2,each purported universal FP refuter,force cheap recovery on actual outputs in every branch,12 13
+D1,1,D,L,open,M0,unbounded standard k,construct window lists R_k,5
+D2,1,D,X,open,M0,each fixed refuter,force external seed extraction for every yes input,5
+NR,1,L,X,open,A2 / D1 / D2,P unequal NP,NoRef2,2 4 5
+L3,1,L,Z,internal_draft,L1,perfect internal solver,bounded induction in countermodel,14
+L4,1,L,X,conditional,D1,NP unequal coNP and unbounded window lists,independence over true bounded theory,14
+L5,1,L,Z,open,L2,appropriate internal implication and truth,transfer to natural larger sentence,15
+Z1,1,Z,L,proof_supplied_for_audit,,consistency of chosen effective theory,engineered Rosser language only,16
+Z2,1,Z,L,open,,new target-specific bridge required,ordinary SAT over PA or ZFC,16

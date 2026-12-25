@@ -1,0 +1,2 @@
+'PaperI.StandardSATBound.std_raw_assignment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardSATBound.std_raw_sat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

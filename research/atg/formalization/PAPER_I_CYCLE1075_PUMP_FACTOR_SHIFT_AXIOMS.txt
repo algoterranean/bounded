@@ -1,0 +1,46 @@
+'ATG.PaperIPumpingFactor1075.factor_from_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingFactor1075.factor_from_strict_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingFactor1075.rep_length_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingFactor1075.rep_length_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingFactor1075.rep_length_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingFactor1075.rep_length_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIPumpingContextShift1075.lean:109:0: warning: automatically included section variable(s) unused in theorem `ATG.PaperIPumpingContextShift1075.context_inner_bit`:
+  A
+--
+'ATG.PaperIPumpingContextShift1075.copy_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.copy_left_addr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.copy_right_addr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.copy_left_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.copy_right_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.copy_interval_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.middle_addr_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.suffix_addr_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.context_left_copy_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.context_right_copy_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingContextShift1075.context_inner_bit' does not depend on any axioms
+'ATG.PaperIPumpingContextShift1075.context_outside_left_bit' does not depend on any axioms
+'ATG.PaperIPumpingContextShift1075.context_outside_right_bit' does not depend on any axioms
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIPumpingRebase1075.lean:53:0: warning: automatically included section variable(s) unused in theorem `ATG.PaperIPumpingRebase1075.rebase_suc`:
+  HV
+--
+'ATG.PaperIPumpingRebase1075.rebase_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_suc' does not depend on any axioms
+'ATG.PaperIPumpingRebase1075.rebase_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_end' does not depend on any axioms
+'ATG.PaperIPumpingRebase1075.rebase_offset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.repeat_bit_of_mapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingRebase1075.rebase_block_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIPumpingShiftOrder1075.lean:26:0: warning: automatically included section variable(s) unused in theorem `ATG.PaperIPumpingShiftOrder1075.flank_shift_mono`:
+  HV
+--
+'ATG.PaperIPumpingShiftOrder1075.shifted_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingShiftOrder1075.flank_shift_mono' does not depend on any axioms
+'ATG.PaperIPumpingShiftOrder1075.context_split_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingShiftOrder1075.context_split_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingShiftOrder1075.parent_span_contains_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

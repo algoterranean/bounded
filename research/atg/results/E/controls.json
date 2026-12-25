@@ -1,0 +1,85 @@
+{
+  "copy_code_bits": 2165,
+  "retention_code_bits": 3247,
+  "traces": [
+    {
+      "r": 39,
+      "copy": 121,
+      "coordinate_charge": 1521,
+      "retain": 81
+    },
+    {
+      "r": 78,
+      "copy": 238,
+      "coordinate_charge": 6084,
+      "retain": 159
+    },
+    {
+      "r": 156,
+      "copy": 472,
+      "coordinate_charge": 24336,
+      "retain": 315
+    },
+    {
+      "r": 312,
+      "copy": 940,
+      "coordinate_charge": 97344,
+      "retain": 627
+    },
+    {
+      "r": 624,
+      "copy": 1876,
+      "coordinate_charge": 389376,
+      "retain": 1251
+    }
+  ],
+  "split": [
+    {
+      "h": 1,
+      "lengths": [
+        96,
+        150,
+        96
+      ],
+      "pairs": 16,
+      "assignments_per_pair": 32
+    },
+    {
+      "h": 2,
+      "lengths": [
+        492,
+        675,
+        492
+      ],
+      "pairs": 256,
+      "assignments_per_pair": 256
+    }
+  ],
+  "packets": [
+    {
+      "F": "000010100101010100100101001000010100101010100100101001",
+      "n": 54,
+      "v": 2,
+      "packets": [
+        "100111",
+        "100111"
+      ],
+      "crossing_bits": 6,
+      "answer": "01"
+    },
+    {
+      "F": "000010100101001000011100101010100100101001000010100100100101010100100100100101001000011100100100101010100100100100101001",
+      "n": 120,
+      "v": 4,
+      "packets": [
+        "100011",
+        "100001",
+        "11100111",
+        "11100101"
+      ],
+      "crossing_bits": 20,
+      "answer": "1101"
+    }
+  ],
+  "bad_schedules_or_inconsistency": 4
+}

@@ -1,0 +1,6 @@
+'ATG.PaperII.StandardNativeDecision.first_from_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StandardNativeDecision.records_first_at_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StandardNativeDecision.verdict_from_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StandardNativeDecision.std_sem_iff_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StandardNativeDecision.standard_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StandardNativeDecision.two_actual_models' depends on axioms: [propext, Classical.choice, Quot.sound]

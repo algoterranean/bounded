@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMListScan.native_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListScan.scan_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListScan.scan_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

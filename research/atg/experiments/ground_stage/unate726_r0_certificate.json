@@ -1,0 +1,10 @@
+{
+  "schema": "unate726-native-v1",
+  "r": 0,
+  "states": 87,
+  "raw_length": 59596,
+  "sha256": "41848e05fa50d5076d7c7730ea10c0dc39d7ff7a7dd01d9886917ad5fd6163fd",
+  "cases": 882,
+  "genuine_accepts": 243,
+  "baseline_pad_cases": 10
+}

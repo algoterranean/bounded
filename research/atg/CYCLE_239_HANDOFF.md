@@ -1,0 +1,13 @@
+# ATG · Cycle 239 handoff (cloud continuation)
+
+Begin from the Cycle 230 strategic decision and exact transferred workspace. The last closed edition was 28, through Cycle 225; reports 226–230 were preserved, and resumed loop 1 completed roles L231, G232, R233, Z234, D235, E236, A237, X238. The manifest of 794 inherited files was verified byte-for-byte. Lean 4.26.0 ran all inherited controls. Only link counts differed from the earlier transcript because new reports were already present. The original desktop working copy is untouched.
+
+## Central objectives and next directions
+
+The immediate objective is P ≠ NP ⇒ PV₁ ⊬ L₂. The stronger objective is P ≠ NP ⇒ NoRef₂. Neither is proved. Keep all native v1 conventions, including 36 rows per live state, hidden origins, arbitrary legal outputs and inclusive Q(n)=(n+2)². Don't reopen PB ⇒ Many unless the downstream contradiction and verified-first transfer are supplied.
+
+1. **50% logic:** [L231](results/L/cycle231.md) gives coded incompatible products or cofinal distinct solutions without verified shortening. Seek a way from P ≠ NP to a relevant countermodel or a certified cap on jointly realizable solutions, without assuming uniqueness. [Z234](results/Z/cycle234.md) and [X238](results/X/cycle238.md) isolate the actual public proof-search alternative. Target accessibility of records and their genuine H responses; polynomially dense nonuniform existence alone is not a uniform algorithm. Avoid assuming NP not in P/poly or EF non-polynomial boundedness from P ≠ NP.
+2. **35% uniform selection:** [R233](results/R/cycle233.md), [D235](results/D/cycle235.md) and [A237](results/A/cycle237.md) handle richer paid continuation controllers. Seek a constructive smaller controller or a reduction exploiting actual H replies to recover an arbitrary hard SAT seed. Excluding restricted competitors is not a uniform refutation. Track actual separately verified assignments, not only incumbent outputs.
+3. **15% geometry/clock/audit:** Study whether rank-constrained response templates give a real affine equation extractor or explicit non-affine barrier; use paid native decoding. Enforce returning-controller scope syntactically or exhibit explicit nonlocal escape. Audit central arguments independently; E236/A237 still need dedicated referee review. Preserve all history and classify proposed results honestly.
+
+Run a further batch of cycles (239–246 or appropriate), synthesize the next loop prompt from the actual new outcomes, then continue while research resources and progress permit. Preserve the inherited manifest as a baseline and regenerate a new manifest and continuation package with checked Python/Lean controls. Update the user after each completed loop.

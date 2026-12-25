@@ -1,0 +1,32 @@
+Pinned Lean 4.26.0, official Mathlib at the same commit as C1085.
+C1086 final review: every 2,067 source in SIXTIETH_PASS_AUDIT.txt
+matches its exact SHA256; total named declaration count 15,397.
+Verified all 6,404 members of the C1085 manifest. This cycle made no
+new active Lean declarations or edits. Selected 20 flagship declarations
+were loaded in one independent axiom sidecar and checked successfully.
+Older RankOneModCertificate and RankOneModIndependence exact sources
+were independently recompiled because their cached objects were not present.
+No sorryAx or nonstandard declared mathematical axiom in these reports.
+
+'ATG.PaperIVSeries1084.binary_stationary_independence_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.binary_stationary_independence_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.literal_reference_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.literal_reference_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVBalanced1085.internal_original_loc_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVBalanced1085.comparator_fill_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.FiveSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FiveBoundedRecord.FiveSentence_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneModCertificate.opposite_prime_rank_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RankOneModCertificate.opposite_prime_rankonly_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVLocal1081.symbolic_V0_proved' does not depend on any axioms
+'ATG.PaperIVLocal1081.symbolic_TV0_proved' does not depend on any axioms
+'ATG.PaperIVLocal1081.symbolic_not_flat_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVLocal1081.symbolic_not_flat_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPrimeConstruct1081.exact_searched_field_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVLocal1078.all_matched_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVLocal1078.matched_in_quadratic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVLocal1078.finite_family_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVLocal1078.finite_family_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVCharTwoField1081.parity_true_field_query' depends on axioms: [propext, Classical.choice, Quot.sound]

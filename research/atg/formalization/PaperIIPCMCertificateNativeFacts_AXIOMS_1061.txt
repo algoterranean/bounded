@@ -1,0 +1,29 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMCertificateNativeFacts.lean:59:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMCertificateNativeFacts.lean:60:48: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵hh̵, ̲Bind.bind, ̲Option.bind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMCertificateNativeFacts.lean:60:50: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [h,h̵h̵,̵ ̲Bind.bind, ̲Option.bind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMCertificateNative.fromRoutine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.raw_field_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.inputOK_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.checkedRoutine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.unpack_of_rows' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.finalAccept_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.outputWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.firstAcceptBool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

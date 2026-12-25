@@ -1,0 +1,18 @@
+{
+  "alternate_layouts": 141,
+  "tiles": 26577843,
+  "overrides": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    14,
+    20
+  ],
+  "moving_rows": [
+    7,
+    13
+  ]
+}

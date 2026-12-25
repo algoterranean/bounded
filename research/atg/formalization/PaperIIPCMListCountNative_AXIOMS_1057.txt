@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMListCountNative.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListCountNative.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListCountNative.emit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListCountNative.emit_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

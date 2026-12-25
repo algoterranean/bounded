@@ -1,0 +1,36 @@
+# G1080 — Complete ordinary finite parsimonious LOC-to-sparse rank-only reduction
+
+## Main theorem: target no longer has a semantic composition premise
+
+Given two genuine finite typed Boolean circuits N and C on n input bits (respectively k and l gates), designate n candidate-output and w nonnegative binary cost-output wires. The circuit language has constants, copy, NOT, XOR, AND and strictly earlier gate operands. Outputs are legitimate input or gate wires; constant outputs can be explicit constant gates. Define s to be a local optimum iff unsigned C(s) ≤ unsigned C(N(s)). The actual topological concatenation compiler constructs a circuit consisting of N, C on the original input, and a second C whose input wires are the actual N outputs. Old gate indices are preserved, new ones shifted, and input substitution is performed by the compiler. Lean proves exact old gate, new gate and output semantics of the actual typed executable array for all chart values and inputs. Candidate cost is therefore not postulated correct: its literal evaluator is proved equal to C(N(s)).
+
+The existing C1079 normalization-tail allocator appends the actual comparison and mux rows. Its input word now comes from this compiled three-program source. The global extension is an explicit valuation using the strict-higher-bit suffix comparison state for each comparator's nine output wires, the shared selector for mux wires, and each gate's actual evaluator. For every s satisfying the local-optimum inequality the complete allocated row list is satisfied, the chart equals one, and the original inputs equal s. This is the exact C1079 row list and allocation, not a different semantic verifier.
+
+The C1079 chart-exclusion argument ensures every nonzero global point lies in the chart; the new global uniqueness proof compares two nonzero points with the same input, propagating equality through the base circuit, comparison chain and mux blocks. Therefore the finite source has exactly one nonzero normalized point for each local optimum. The C1078 deduplicated sparsifier and diagonal rank-one factor recovery are applied to the actual indexed source, with no additional fanout/interface assumption.
+
+**Exact finite result, Lean theorem loc_rank_unique_iff:** For every two-circuit LOC instance L and state s,
+  s is a local optimum iff there exists a UNIQUE normalized coordinate-only symmetric nonzero rank-one matrix satisfying the emitted linear row constraints and projecting to s.
+The verifier has no supplied rank factor. All row sparsity constraints hold simultaneously: at most three monomials in each quadratic row, at most three distinct variables per row, and at most three equations containing each coordinate. The actual finite rank-only point totality theorem loc_rank_totality follows from finite potential minimization on the original state space. This argument is not efficient search for a local optimum and does not prove PLS ⊆ FP.
+
+The composed base uses precisely k+2l gates. From the previously verified allocation counts, the source has d=1+n+(k+2l)+2+9w+4n named coordinates and m=n+(k+2l)+2+9w+5n rows. Deduplicated output has exactly d+D coordinates and m+D rows for the distinct source variable-row incidence count D≤3m. Thus emitted coordinate and row counts are polynomial in the two explicitly sized source circuits and bit widths. A dense literal coefficient representation is polynomial in these explicit dimensions (three slots times output rows times output coordinate dimension squared plus one marker). The dense matrix witness is polynomial as well.
+
+## Literal old-language bridge: new completed and residual portions
+
+The actual copied polynomial row list is now packed via executable consecutive coordinate indexing. Every variable index round-trips through the nodup exhaustive coordinate list, and each row is converted to exactly three padded optional slots, preserving its complete F2 value; point correspondence is proved, not assumed. The root chart coordinate is literally the first coordinate of the final packed source. For every local optimum the resulting actual packed vector has its coordinate zero set to one (loc_packed_chart).
+
+Using the C1079 exact dense coefficient-word serializer, the literal old-language well-formed slot formula is now verified on these marked ordinary finite words, and the literal vector formula is verified from the normalized source solution. By the genuine standard canonical-string model's bounded absoluteness, marker canonicality and C1079's bare-V0 model vector/rank equivalence, loc_literal_totality proves the actual old-language rankOnly formula HOLDS in the standard canonical model on the coefficient word of every typed two-circuit LOC instance. This is an exact standard interpretation of a named FullFormula, not merely a semantic claim about matrix existence.
+
+**Boundary:** The finite parsimony and all three sparsity constraints are checked for the actual emitted two-circuit source. The new standard canonical-model theorem uses rankOnly (the normalized literal rank witness with three-slot input legality), not sparseRankOnly; the separate C1079 semantic equivalence for sparseRankOnly in every bare V0 model is already checked, while internal verification of the row-incidence promise on literally compiled LOC instances remains. In particular the complete automatic compiler is verified in ordinary Lean finite semantics, not yet as an old-language PV1/TV0 bounded function or as an internal T2^1 derivation. No model transfer from an existing LOC nonproof is asserted here. These are the next nontrivial steps. A PLS-complete ordinary search reduction or conditional PLS⊄FP consequence uses the prior PLS theorem and an explicit polynomial-time implementation accounting for all dimensions; it is not a new unconditional independence or P≠NP result.
+
+## Frozen evidence
+
+Pinned Lean 4.26.0 / Mathlib 4.26.0, 7 new modules, 50 named theorems:
+- PaperIVBalancedCompose1080 (5): literal typed array composition, old/new evaluator semantics.
+- PaperIVBalancedExtension1080 (9): exact suffix comparator, allocated comparator/mux satisfying rows, global extension.
+- PaperIVBalancedLOC1080 (9): automatic N/C/N-cost compilation, exact cost semantics, indexed extension, rank-optimal iff, ordinary totality, sparsity.
+- PaperIVBalancedUnique1080 (6): global wire uniqueness, indexed source uniqueness and exactly one coordinate-only rank point per optimum.
+- PaperIVBalancedPacked1080 (7): executable coordinate index inverse and literal slot packing preserving every row value and point.
+- PaperIVBalancedChartWord1080 (6): first chart coordinate, dimension positivity and normalized packed lift.
+- PaperIVBalancedLiteral1080 (8): actual standard coefficient legality, vector formula, canonical marked serialization and standard literal rankOnly theorem.
+
+Dependency inventory: PAPER_IV_BALANCED_AXIOMS_1080.txt. Hashes: PAPER_IV_BALANCED_1080_SHA256SUMS.txt. No assertion of external novelty or publication readiness without independent review. Prior PLS context: Johnson/Papadimitriou/Yannakakis, JCSS 1988 (https://doi.org/10.1016/0022-0000(88)90046-3); Buss/Krajicek, PLMS 1994 (https://doi.org/10.1112/plms/s3-69.1.1).

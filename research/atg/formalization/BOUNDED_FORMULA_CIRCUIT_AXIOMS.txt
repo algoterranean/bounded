@@ -1,0 +1,24 @@
+'ATG.BoundedFormulaCircuit.depth_mono' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.depth_le' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.both_holds' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.either_holds' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.iff_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.tv_correct' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.bits_ext' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.compile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.both_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.either_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.compile_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.fan_mono' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.both_fan' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.either_fan' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.tv_bound' depends on axioms: [propext]
+'ATG.BoundedFormulaCircuit.compile_fan' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.firstGate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.firstGate_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BoundedFormulaCircuit.selectGate_depth' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.mux_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedFormulaCircuit.mux_depth' does not depend on any axioms
+'ATG.BoundedFormulaCircuit.mux_fan' does not depend on any axioms

@@ -1,0 +1,5 @@
+'ATG.PaperII.SourceLCC.spec_list_exact' depends on axioms: [propext]
+'ATG.PaperII.SourceLCC.source_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceLCC.visited_prefix' depends on axioms: [propext]
+'ATG.PaperII.SourceLCC.source_code_independent' depends on axioms: [propext]
+'ATG.PaperII.SourceLCC.actual_source_lcc' depends on axioms: [propext, Classical.choice, Quot.sound]

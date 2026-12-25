@@ -1,0 +1,4 @@
+# Cycle1057 flagship theorem ledger
+I: exact standard OriginalLower iff actual NativeFixedFailure; actual native fixed solver implies positive polynomial terminal decision. The actual original internal bridge is now unconditionally independent throughout proper pure hierarchy/union and enriched separately fixed subpower theory. Lower itself conditional on standard ¬NativeClockSAT; conventional P≠NP correspondence remains paper-level. Paper-only secondary claims expressly distinguished in manuscript crosswalk.
+II: actual 14/16 kernel status, native row emission and permit indexing/record machinery continue; no native full closure unless exact Remaining1055Rows removed.
+III: exact native Boolean degree and full theorem degree both verified; exact internal same-scale prime power/product biconditional and actual continuum K strict endpoint theorem now checked. Actual core paper close, see full theorem crosswalk for secondary gaps.

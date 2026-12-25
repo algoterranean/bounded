@@ -1,0 +1,4 @@
+# Cycle1063 flagship ledger
+I actual named MFV forward/reverse same-hull equivalence; literal actual MFV conventional terminal nonproof in specified weak separately-prime chain. Two-sided standard native solver still separate unless final verified. Conventional SAT physical source semantic forward-order/poison fallback exact; initial simulator already complete. 
+II actual indexed fixed-ordinal PCM LCC/provenance and genuine negative family actual verifier verdict/ready/polynomial time (fixed standard lane). Native capped clock now derived from same formed bounded recursion (clock separate representation premise removed). Native dynamic step field emit and WRep, final exact proof per audit; cyclic native bounded recursion physically advances. Main still actual fair controller and variable-code bounded simulation, original external PCM and negated NativeClockedSAT. 
+III core prior exact; no new geometry variants.

@@ -1,0 +1,51 @@
+import PaperIPumpingHeapRows1074
+import PaperIPumpingHeapTable1074
+
+/-! Assemble the actual parser matrix from the exact complete represented
+heap table, its field totality, the actual row theorem and literal root
+fields. No abstract tree is substituted for the supplied parse record. -/
+namespace ATG.PaperIPumpingHeapCoords1074
+open ATG.TwoSorted ATG.TwoSorted.FullFormula
+open ATG.PaperIPumpingModelParse1073 ATG.PaperIPumpingHeapSelector1074 ATG.PaperIPumpingTables1073
+open ATGPaperIIIV0Arith ATGPaperIIIV0MoreArith ATGPaperIIICNBarePow ATGPaperIIICNExponent
+open ATGPaperIIIPureBitLength ATGPaperIIICNBare ATG.GuardedResourcePrograms
+set_option maxHeartbeats 1000000
+
+theorem heap_check (M:Model)(HV:Satisfies M V0.Axiom)(ss:SEnv M)
+    (j J n N:M.Num)(P W T B:M.Str)
+    (hn:Rel M cnExp ss j n)(hj:strict M j J)(hN:suc M N=dbl M n)
+    (hW:∀ i,strict M i n→¬M.bit i W)
+    (HT:∀ a t,M.bit (pairM M a t) T↔termRule M a t)
+    (HB:∀ a b c,M.bit (idxM M a b c) B↔binRule M J a b c)
+    (shape:Shape M (suc M J) n N P)
+    (get:∀ r,strict M r N→∀ C:Coord M ss j n (suc M r),∀ k:Nat,∀ v,
+      FieldValue M ss j n r (nv M k) v C→M.le v (capM M (suc M J) n N)∧pbit M P r k v):
+    Check M (suc M J) n N P W T B :=by
+  let A:=basic_facts M HV ss
+  have hpos:=cn_positive A HV ss j n hn
+  have h0:strict M M.zero N:=by
+    apply row_of_suc_bound A HV ss _ _ _ _ hN
+    have h:=odd_lt_dbl A HV ss _ _ hpos
+    simpa [dbl,A.B3] using h
+  let C:Coord M ss j n (suc M M.zero):=
+    ⟨M.zero,j,M.one,n,M.zero,cn_zero M ss,hn,zero_add A HV ss j,
+      one_mul A HV ss n,by rw [A.B3,suc,zero_add A HV ss],one_positive A HV ss⟩
+  have hroot0:FieldValue M ss j n M.zero (nv M 0) M.zero C:=
+    Or.inl ⟨rfl,Or.inl ⟨rfl,rfl⟩⟩
+  have hroot1:FieldValue M ss j n M.zero (nv M 1) M.zero C:=by
+    refine Or.inr (Or.inl ⟨nv_one A HV ss,?_⟩)
+    change M.zero=M.mul M.zero n
+    exact (zero_mul A HV ss n).symm
+  have hroot2:FieldValue M ss j n M.zero (nv M 2) n C:=by
+    refine Or.inr (Or.inr (Or.inl ⟨rfl,?_⟩))
+    change n=M.mul (suc M M.zero) n
+    rw [suc,zero_add A HV ss,one_mul A HV ss]
+  have hroot3:FieldValue M ss j n M.zero (nv M 3) M.zero C:=
+    Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,Or.inl ⟨rfl,rfl⟩⟩)))
+  refine ⟨hpos,?_,shape,⟨(get _ h0 C _ _ hroot0).2,(get _ h0 C _ _ hroot1).2,
+    (get _ h0 C _ _ hroot2).2,(get _ h0 C _ _ hroot3).2⟩,?_⟩
+  · rwa [two_mul A HV ss]
+  · exact heap_row A HV ss j J n N P W T B hn hj hN hW HT HB get
+
+#print axioms heap_check
+end ATG.PaperIPumpingHeapCoords1074

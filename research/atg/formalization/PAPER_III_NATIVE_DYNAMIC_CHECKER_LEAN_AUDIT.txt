@@ -1,0 +1,33 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+=== PaperIIINativePackedLocal ===
+'ATGPaperIIINativePackedLocal.shape_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePackedLocal.selected_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePackedLocal.fieldTruth_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativePackedLocal.TV0_native_packed_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeCheckerRule ===
+'ATGPaperIIINativeCheckerRule.rule_matches_checker' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeCheckerLive ===
+'ATGPaperIIINativeCheckerLive.numValue_nv' does not depend on any axioms
+'ATGPaperIIINativeCheckerLive.live_sem_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeCheckerAccept ===
+'ATGPaperIIINativeCheckerAccept.plan_live_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeCheckerAccept.frozen_all_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== PaperIIINativeDynamicChecker ===
+'ATGPaperIIINativeDynamicChecker.live_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeDynamicChecker.init_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeDynamicChecker.live_bind_formula' does not depend on any axioms
+'ATGPaperIIINativeDynamicChecker.step_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeDynamicChecker.row_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeDynamicChecker.shape_bind_formula' does not depend on any axioms
+'ATGPaperIIINativeDynamicChecker.step_bind_formula' does not depend on any axioms
+'ATGPaperIIINativeDynamicChecker.TV0_native_dynamic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+9ca4b4bda557d084531a8ac483cc1255c16de6728c7df7e1b32a03157546d8c2  research/atg/formalization/PaperIIINativePackedLocal.lean
+b7380030bcfa8e80bb05c0dd00fc87068c621bb721209e3dc58b44db8d15d4ba  research/atg/formalization/PaperIIINativeCheckerRule.lean
+cceb2653692e1d6bd1fceb8168b7d90e44abd84744a5ff9389e22908bc2f4c25  research/atg/formalization/PaperIIINativeCheckerLive.lean
+6381f9435cfb8476baabe4a26de588b6bf57aa46edaa43c26e46b65120d495a7  research/atg/formalization/PaperIIINativeCheckerAccept.lean
+b4d964ed8d8698c184c7cd96e210a014ad91bc13d058a6c30702bacb9c845db8  research/atg/formalization/PaperIIINativeDynamicChecker.lean

@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMOutputDrain.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOutputDrain.emitAll' depends on axioms: [propext, Classical.choice, Quot.sound]

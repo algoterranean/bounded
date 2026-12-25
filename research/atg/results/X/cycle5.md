@@ -1,0 +1,51 @@
+# X5 · Separating gaps with persistent records
+
+Revision 2, X, review requested from PI. **Changed oracle machine and verifier only.** This extends X-O to the coordinator's tuple and lookup conventions. It supplies the gap construction needed between protected intervals. It makes no large-menu claim on the gaps.
+
+## Gap lemma
+
+Use namespace 00 x w with |x|=|w|=4m, one special positive test F_x of length O(m²) and a native deadline bounded by T_m=Cm⁴, increasing in m. A valid assignment encodes a definite w. For instance, pin the first variable false and use it or its negation for constant tuple bits, followed by the remaining 4m variable bits. Only the selected tuple is tested. The answer for a specified positive w is therefore uniformly reconstructible. Other formulas may use arbitrary explicit signed oracle tuples. Use disjoint addresses in namespace 01 for each code e and each bit of the pair (x,w), length L_m=(m+2)^10. Reserve 10 for the sparse language and 11 for other work. Native descriptions number at most 2^m. Writing any oracle query takes at least its length. All polynomial versus exponential inequalities below hold for sufficiently large s.
+
+Suppose a finite partial oracle has been fixed through code length s−1, with all old requirements preserved by every extension. Require that for all m≥s no reserved m-bit lookup address has yet been assigned and at most 2^(2m) addresses 00 x w of that size have been assigned. This includes nonuniform past pins, regardless of their values. Sparse lengths beyond the finite domain are fresh.
+
+For every nondeterministic oracle machine D clocked at N^k+k with k≥2 there are arbitrarily large N and a finite extension through M=N^k+k such that
+
+* all valid programs of lengths s through M have permanent witnessed failures recorded by the same lookup convention,
+* D fails on 1^N as a recognizer of the complement of S_A={1^r : ∃z∈{0,1}^r, 10z∈A}, for every total continuation A,
+* the gap input conditions recur at M+1, with at most 2^(M+1)T_M newly frozen native probes outside the completed lengths and all such probes of length ≤T_M.
+
+The negation would be an eligible starting oracle and clocked D beyond whose threshold every extension violates one of these promises. No complexity separation is assumed. The constructor need not be efficient.
+
+### Simultaneous worlds
+
+Take N beyond the maximum inherited address length, beyond s, with 2^(N−1)>M. Start one zero world and 2^N singleton worlds which differ only on 10z at length N. All unassigned bits temporarily answer zero. On each length m=s,…,M select a common x avoiding every inherited touch of that size, possible since 2^(2m)<2^(4m). Within this gap, earlier programs may have probed this test, but only zeros are possible in this fresh tuple block. Their earlier transcripts remain relevant.
+
+Simulate every valid length-m table on F_x in every surviving world. For each world separately exclude all w such that 00 x w was queried in any native simulation in that world through m, plus the candidate w of each current table output even if it did not query this label. A malformed answer cannot help. The excluded set in one world has size at most
+
+    B_m = 2^(m+1)(T_m+1).
+
+Choose w uniformly outside the zero-world exclusion set for the averaging argument. The expected fraction of remaining singleton worlds it spoils is at most
+
+    B_m/(2^(4m)−B_m) ≤ 2^(−m)
+
+eventually. Fix one choice attaining the bound and discard the spoiled worlds. Pin 00 x w positive and the same (x,w) lookup bits in each remaining world, including the zero world. Their values agree throughout the worlds except for the original sparse difference. The record addresses are unprobed because T_j≤T_m<L_m for j≤m, and are fresh by the inlet condition. All previous computations persist by determinism. Keep every other observed answer and each rejected final candidate fixed. Earlier failed candidates from distinct lengths cannot conflict because their tuple lengths differ. The discarded fractions sum to less than 1/2. Thus over half the singleton worlds survive. Crucially one does **not** union all probes across worlds.
+
+### Nondeterministic diagonalization
+
+Simulate the whole clocked computation tree of D on 1^N in the zero world after the common records have been installed. If no branch accepts, commit that world. The sparse language is false at 1^N and its complement is true. Otherwise select one accepting branch. It probes at most M addresses. Commit a surviving singleton whose changed address this branch never probed. It still accepts although the complement is false.
+
+Freeze all addresses through length M, thereby preserving the rejected tree or the chosen accepting branch. Since k≥2 this includes every length-(N+2) sparse address and fixes the diagonal language bit as well. See the [cycle 6 correction](cycle6.md). Above M permanently keep the committed world's actual probes, candidate exclusions, selected positives and lookup records, along with the prior commitments. The default zero values of **unprobed** future addresses above M remain negotiable. No future reserved lookup was touched because T_M<L_(M+1). A future tuple address has length >M, hence has no inherited touch by the choice of N and no short freeze. At most 2^(M+1)T_M such addresses were touched by gap simulations. This is less than 2^(2m) for every m>M. Do not freeze the entire oracle through T_M. It could obstruct fresh future tests.
+
+Enumerating all clocked nondeterministic machines at successive gaps excludes the complement of S_A from NP^A. Since guessing z puts S_A in NP^A, this proves NP^A≠coNP^A and hence P^A≠NP^A in every resulting total oracle. This is the accepting-branch argument of [Baker, Gill and Solovay, Theorem 4, p. 437](https://cse.ucdenver.edu/~cscialtman/complexity/Relativizations%20of%20the%20P%3DNP%20Question%20%28Original%29.pdf#page=7). The simultaneous common records require the separate averaging proof above. The external refuter needs 8m padded bit queries and polynomial local work, including formula and pair formatting. One test per gap length suffices, so large τ must be forced on other lengths.
+
+## Protected-stage compatibility review
+
+I reviewed the proposed interleaving with a protected interval [s,U] starting at the next free length after a gap. The following conditions are enough for the gap lemma. They also identify points where weakening the scheduling rules could invalidate the protected proof.
+
+1. The gap's sparse freeze is through s−1. Previous **native** probes go only to H=Cs⁴. Old padded records may be much longer, but are disjoint from the solver namespace. Choose b=floor(H^(5/4)) and stage-specific self-delimiting solver addresses of length at least b and at least 2n for an n-bit formula. Ensure no inherited solver assignment uses this stage's namespace. One may choose the preceding diagonal N beyond all older addresses. The short trie for n≤H must be chosen against the final oracle, or after freezing short values once the protected stage ends. Fixing all short oracle values before processing s could exhaust its fresh tests. The native simulations cover all descriptions, including whichever trie is later selected.
+2. For each code choose an x avoiding previous tuple touches at the same m, simulate with provisional zeros, preserve observations, exclude its returned label, plant an unqueried w, and install the record. Earlier lengths and current codes impose at most 2^m poly(m) raw touches plus the gap's bound. This is below 2^(4m). Only touches actually made, not the entire interval through the deadline, may impose future restrictions.
+3. After each code resolve every touched current-stage formula with H<n≤U before the next code. A formula is touched when any of its stream cells is frozen. Process longer formulas first. If any extension satisfies it, fix one witness's actual oracle answers. Otherwise unsatisfiability is permanent. Mark any tag containing a previously pinned bit as spoiled, and fill all untouched tags for that formula. Explicit gate lengths summing to at most n ensure that all newly forced child formulas have total length ≤n/2. A geometric sum bounds the total raw assignments induced within the batch by O(T_m), excluding bulk writes to the disjoint solver records. Only these raw assignments can touch an unresolved child. Bulk writes for one formula must never alias a different formula. Child sizes decrease strictly. Because no unresolved formula carried an earlier touched tag, each formula loses only polynomially many tags in U. All newly consulted raw bits have length ≤T_m, so no reserved current or future record is accidentally fixed. This relies on the bound on the sum of **explicit** gate arities.
+4. After completing all codes through U, seed each remaining unresolved formula separately and drain its own batch before the next seed. A single undifferentiated batch of exponentially many formulas has no polynomial spoil bound. Every added raw pin now has length ≤U. Future tests and lookup addresses remain untouched by this sweep. A full final freeze through U is harmless. For m>U only the earlier 2^U poly(U) raw touches and inherited gap probes can occupy the tuple namespace. No future lookup is among them. Thus the next gap can start at U+1.
+5. At q*=2^(4H) the short trie and hardwired b-bit tag chains fit with spare states. For n>H, b√n/n² ≤ H^(−1/4), and n^(3/2)/n² ≤ H^(−1/2). The per-query input rereads, tag and cursor costs fit the displayed deadline provided the charged address-writing operation is linear in b+n. The number of tags dominates every fixed power of U=(m*)^j where j is fixed before choosing the stage, since log U=O(jH) and b/H grows without bound. A union bound then leaves one common tag for any fixed polynomial-size menu. If j grows between stages choose the preceding gap large enough for each next finite j.
+
+**Decision.** The proposed compatibility argument survives with these scheduling conditions. This is an analytical audit of the planned combination. There is no executable implementation of the infinite oracle assumed here. The gap proof uses no properties of ordinary SAT beyond the stipulated changed test format. Its conclusion cannot be transferred to v1.

@@ -1,0 +1,13 @@
+'ATG.PaperII.LiteralVPVSourceHull.typed_saturate' does not depend on any axioms
+'ATG.PaperII.LiteralVPVSourceHull.qrep_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.chooseRep_eq' depends on axioms: [Classical.choice]
+'ATG.PaperII.LiteralVPVSourceHull.qapply_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.formed_term_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.one_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.formed_matrix_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.term_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.term_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.large_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.matrix_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.literal_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralVPVSourceHull.literal_proof_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

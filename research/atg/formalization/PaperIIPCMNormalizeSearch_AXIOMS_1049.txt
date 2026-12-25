@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMNormalizeSearch.normalize_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNormalizeSearch.normalize_routine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNormalizeSearch.normalize_WRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNormalizeSearch.wrapperMarker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNormalizeSearch.finalSuppress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMNormalizeSearch.suppressTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]

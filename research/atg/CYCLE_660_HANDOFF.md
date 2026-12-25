@@ -1,0 +1,3 @@
+# Cycle660 direction (restored)
+Loop53 prioritizes ordinary proof-sensitive independence after [Cycle658](ORDINARY_TRANSFER_658.md).
+L660 internal ordinary accepting search and decision formulations, conventional totality/schema distinctions; E661 actual familiar runtime assumption and ordinary bounded hierarchy, proof-specific oracle cost; R662 proof-selected fixed L₂ transfer barrier; G663 literal proof-DAG transport and actual native extension gate restriction; D664 proof-specific search uniformization; Z665 precise primary literature comparison. Root666 synthesize and X667 review. No new exotic clock, no arbitrary equivalence, no fixed L₂ or novelty claim without proof. 

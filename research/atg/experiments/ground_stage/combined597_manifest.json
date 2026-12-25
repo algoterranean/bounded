@@ -1,0 +1,1509 @@
+{
+  "schema": "pv-ground-stage-v1",
+  "records": [
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "add"
+          },
+          {
+            "const": "c"
+          }
+        ]
+      },
+      "id": "J06.basic.add0.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.add0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "add"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "J06.basic.addS.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.addS",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "mul"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "J06.basic.mul0.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.mul0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "mul"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "const": "c"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "id": "J06.basic.mulS.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.mulS",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "const": "c"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "J06.basic.le0.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.le0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "iff": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "const": "c"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "and": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "c"
+                  }
+                ],
+                "rel": "le"
+              },
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "const": "0"
+                    },
+                    {
+                      "const": "c"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "id": "J06.basic.leS.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.leS",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "const": "c"
+          }
+        ]
+      },
+      "id": "J06.basic.msp0.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.msp0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "J06.basic.mspS.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.mspS",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "len"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "J06.basic.len0.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.len0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {}
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "eq": [
+                {
+                  "const": "c"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ],
+                "fun": "len"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "J06.basic.len_nonzero.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.len_nonzero",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "smash"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "J06.basic.smash01.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.smash01",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {}
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "eq": [
+                {
+                  "const": "c"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          },
+          {
+            "and": [
+              {
+                "eq": [
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "smash"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "smash"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "const": "c"
+                      }
+                    ],
+                    "fun": "smash"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "smash"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "smash"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "id": "J06.basic.smash_rec.ground-c",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.smash_rec",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "c"
+          },
+          "y": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "const": "0"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "J06.basic.le0.ground-0",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.le0",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "iff": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "and": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "rel": "le"
+              },
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "const": "0"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "id": "J06.basic.leS.ground-0",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=2",
+        "schema_id": "J06.basic.leS",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.1, p. 2; these are the open matrices of the displayed universally closed basic axioms of T^0_2, included in his PV_1 by Definition 2.2, p. 3.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "id": "D600-legal-append",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "rel": "Valid",
+            "args": [
+              {
+                "const": "c"
+              }
+            ]
+          },
+          {
+            "not": {
+              "and": [
+                {
+                  "eq": [
+                    {
+                      "fun": "FirstAppendHi598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "eq": [
+                    {
+                      "fun": "FirstAppendLo598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding step 2; Z32a native table syntax; R598 FirstAppend bit definitions",
+        "status": "conditional",
+        "detail": "Valid table checks all six two-bit fields; legal append codes are 00,01,10 only.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-high-fails",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendHi598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "T598",
+                  "args": [
+                    {
+                      "const": "c"
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "T598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding steps 1\u20133; Z32a Run invariant and Succ; R598 selected unit sign",
+        "status": "conditional",
+        "detail": "Initial state/left-sentinel/blank/blank selects first row. Legal hi1 denotes append1 even if halt. T598 negative unit demands exact sole output0. Append-only preserves initial 1; no verified success.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-low-fails",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendHi598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendLo598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "T598",
+                  "args": [
+                    {
+                      "const": "c"
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "T598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding steps 1\u20133; Z32a Run invariant and Succ; R598 selected unit sign",
+        "status": "conditional",
+        "detail": "Legal 01 denotes append0, T598 positive unit demands exact sole output1. Initial 0 cannot be corrected by subsequent append.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-opposition-W",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "or": [
+                  {
+                    "eq": [
+                      {
+                        "fun": "FirstAppendHi598",
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ]
+                      },
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "eq": [
+                      {
+                        "fun": "FirstAppendLo598",
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ]
+                      },
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "rel": "Wrun",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "T598",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "D600 paper lemma; Z32a W_run=Good and not Succ; R598 T598/Bit598 definitions",
+        "status": "conditional",
+        "detail": "Both selected unit marked pairs are genuinely Good; hi and lo bits Boolean. Any nonzero legal initial emission is opposite to unique verifying bit. Includes terminal first row; preserves exact 289-clock.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-good",
+      "kind": "pv_instance",
+      "formula": {
+        "rel": "Good",
+        "args": [
+          {
+            "fun": "S",
+            "args": [
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a marked coding: y=2 empty positive pair",
+        "status": "conditional",
+        "detail": "2=mark(raw 0), pair delimiter only; empty conjunction has exact empty witness.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-full-trace",
+      "kind": "pv_instance",
+      "formula": {
+        "rel": "Trace",
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "fun": "S",
+            "args": [
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fun": "Run",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a P_T(e,y,Run(e,y)) by S1_2(PV) bounded induction and Buss conservation",
+        "status": "conditional",
+        "detail": "Full Trace arity3; actual empty formula yields inclusive T=4. Ground substitution (c,2).",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-W-def",
+      "kind": "pv_instance",
+      "formula": {
+        "iff": [
+          {
+            "rel": "Wrun",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "and": [
+              {
+                "rel": "Good",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "not": {
+                  "rel": "Succ",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "Run",
+                      "args": [
+                        {
+                          "const": "c"
+                        },
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a definition W_run=G and not D(e,y,Run(e,y))",
+        "status": "conditional",
+        "detail": "Actual fixed marked W definition, ground substitution.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-invalid",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "rel": "Valid",
+              "args": [
+                {
+                  "const": "c"
+                }
+              ]
+            }
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding step3 and Z32a invalid-code rejecting initial configuration",
+        "status": "conditional",
+        "detail": "Invalid table starts rejecting, freezes through all four old updates.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-type",
+      "kind": "type_exclusion",
+      "formula": {
+        "not": {
+          "rel": "Wrun",
+          "args": [
+            {
+              "const": "c"
+            },
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "PI203 direct-term type, fixed ordinary unary term t_empty(c)=2",
+        "status": "conditional",
+        "detail": "A separate actual negative witness obligation; not an asserted universal PV axiom.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "R598.type.valid",
+      "kind": "type_valid",
+      "formula": {
+        "rel": "Valid",
+        "args": [
+          {
+            "const": "c"
+          }
+        ]
+      },
+      "provenance": {
+        "source": "PI203 direct term type Valid(c)",
+        "citation": "results/R/cycle598.md; results/Z/cycle32.md \u00a7Z32a; results/L/cycle22.md encoding; baseline/Track_A/checks.py v1 raw controls",
+        "status": "conditional",
+        "schema_id": "R598.type.valid",
+        "substitution": {
+          "z": {
+            "const": "c"
+          }
+        },
+        "schema_sha256": "943c991ed8f9e7e90f084c7239295786e38dec4d49fa7fec8c736a477b945bed",
+        "missing": "independently authenticated actual Cobham symbol definition/proof compilation for native predicates and the corresponding ground instance; type records conditional on that signature"
+      }
+    },
+    {
+      "id": "R598.type.exclude",
+      "kind": "type_exclusion",
+      "formula": {
+        "not": {
+          "rel": "Wrun",
+          "args": [
+            {
+              "const": "c"
+            },
+            {
+              "fun": "T598",
+              "args": [
+                {
+                  "const": "c"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "source": "PI203 direct term type on exact unary candidate T598",
+        "citation": "results/R/cycle598.md; results/Z/cycle32.md \u00a7Z32a; results/L/cycle22.md encoding; baseline/Track_A/checks.py v1 raw controls",
+        "status": "conditional",
+        "schema_id": "R598.type.exclude",
+        "substitution": {
+          "z": {
+            "const": "c"
+          },
+          "t": {
+            "fun": "T598",
+            "args": [
+              {
+                "const": "c"
+              }
+            ]
+          }
+        },
+        "schema_sha256": "a51097b95cf75d5115d9709d766d901f8d619497fab557e8f82890ea572231bb",
+        "missing": "independently authenticated actual Cobham symbol definition/proof compilation for native predicates and the corresponding ground instance; type records conditional on that signature"
+      }
+    }
+  ]
+}

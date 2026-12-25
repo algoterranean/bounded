@@ -1,0 +1,13 @@
+# Cycle 1068 actual SearchWrapper whole source serializer (owner verified)
+Pinned Lean 4.26.0, both source modules owner exit0 and standard axiom prints. Prior audited C1067 live-row module unchanged; exact SHA manifest here includes only two new verified files.
+- ControllerSearchWrapTail1067.lean: finalizes prior draft. Genuine tail_action on all states >= old q is a fixed template shifted by old q-1; projection exact; each serializer uses actual unary destination and width conversion. For all 540 tail rows and either tape orientation, finite actual WRep concatenation equals their complete native serialized bit stream.
+- ControllerSearchWrapFull1068.lean: actual live row retrieval at old decision row j*27, verified all scan address arithmetic. Existing live-row serializer converts genuine old decision action tuple to search row with zero output and enlarged destination width. Actual WRep builds all live rows, selects genuine fixed tail from singleton orientation bit, appends exact header and mark. Theorem serialize_exact P M on input = ConePack.encode [markedCode .decision (PCMDecisionTwin.code P),[M]], gives markedCode .search (PCMSearchTwin.code (PCMSearchWrapper.spec P M)). No added source execution, code oracle, or per-index program choice.
+- Root integrating the full PreExact serializer using this result with independent actual timed simulator and two-work clock wrappers. No new mathematical independence claim until final assembly audited.
+
+## Additional native IO-US alternative theorem
+Four new verified modules with standard axioms only:
+- PCMIOUSMask1068: native represented mask (decision predicate AND actual marker validity), strips only a valid marker, uses a genuinely marked rejected formula otherwise. Exact verifier truth equivalence on ALL assignments, avoiding false claim that arbitrary H words are marked.
+- PCMIOUSZero1068: actual legal one-state native search machine, one transition emits marker [true], complete first-terminal certificate. Unique native firstAccept gives codeBound some 0 for every unary input, so actual PC constant zero.
+- PCMIOUSActual1068: direct IOUS V FP H implies PCM V FP PS H PC. Positive infinite branch via native represented mask, negative branch actual P-tail and PC-zero. No abstract compilation or masking premises.
+- PCMIOUSIndependence1068: actual conventional repository PneqNP + native IOUS imply both literal VPV nonproof polarities of literalTotal nativeNames. Same checker-formulated sentence and standard equivalence; not all formulations or claimed unconditional P≠NP.
+Final owner inventory six checked modules; manifest verified.

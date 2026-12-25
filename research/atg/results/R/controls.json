@@ -1,0 +1,72 @@
+{
+  "control": {
+    "formulas": 2951,
+    "satisfiable": 2852,
+    "word_tests": 22532,
+    "min_flips": {
+      "0": 9170,
+      "1": 10606,
+      "2": 2556,
+      "3": 200
+    },
+    "better_than_supplied": 2141,
+    "first_example": {
+      "F": "000010100101001000010100101011100100101001",
+      "predictor": "11",
+      "rank": 1,
+      "supplied": "10",
+      "all_answers": [
+        "10",
+        "11"
+      ],
+      "min_path": 0
+    },
+    "older_beats_latest": 352
+  },
+  "obstruction": {
+    "blocks": {
+      "0": {
+        "clauses": [
+          [
+            1,
+            -2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            -2
+          ]
+        ],
+        "length": 81
+      },
+      "1": {
+        "clauses": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "length": 81
+      }
+    },
+    "arithmetic_only": {
+      "h": 280,
+      "c": 2,
+      "B": 200,
+      "n": 56451528000,
+      "u": 1099511627776,
+      "min_pair_distance": 560
+    }
+  }
+}

@@ -1,0 +1,100 @@
+# G431 · Rank-three native checkpoint incidence from real copy exchanges
+
+Cycle 431, G. Dependencies [G423](cycle423.md), [G415](cycle415.md), [R414](../R/cycle414.md), [D416](../D/cycle416.md), [R406](../R/cycle406.md), [L305](../L/cycle305.md). Original fixed verified D, original marked v1, all 36 rows, real hidden work origins, unread append-only output, arbitrary genuine satisfying assignment, inclusive Q(n)=(n+2)^2. Unlike the terminal-only rank-two incidence of G423, this produces three independently recoverable actual native fields at the **same elapsed live update** through a retained work-head excursion, under explicit guards on one genuinely supplied source history.
+
+## 1. Source history, temporally separated transport blocks and retained visit
+
+Take a supplied genuine positive raw word F, assignment a, and full actual halting history Z of the fixed original e. It may be an actual D reply or a verified original-e pullback with genuine full trace; the original table and actual reply must be retained, not silently replaced. Fix the actual canonical target width n' in advance. Choose a fixed ordinary d≥4 of disjoint nonempty complete-clause blocks A_l with terminal source/destination outside them and a retained occurrence of the actual maximum name m. As in G423 let g_l be raw block length, T_l the actual number of native rows scanning its cells and E_l the actual appends in those rows.
+
+For this theorem use the concrete sufficient R414 matched-cut guard of one forward crossing record at each cut, both equal in the complete actual read-relevant post-row profile (state, work trits, both real work coordinates). A one-record list forces a single visit to the block: after crossing its left boundary into the block and its right boundary out, no return is possible, since a return would cross at least one cut again. All blocks have such a forward visit in their physical order. Their internal visits may contain arbitrary stationary rows or reversals not crossing a cut. In this c=1 case R414 simply repeats the genuinely supplied chronological local visit exactly r_l times, matching its end to the next copy's start via the checked profile; deleting a copy means the same checked direct seam. In particular no time reordering of the retained exterior visits is needed. The R414 supplied macro plan is used for each edit, with actual relocated wall scans and true native output slices.
+
+Choose a retained **uninterrupted exterior interval** of the old chronological run, at elapsed rows b,...,b+L, with all its scanned-row sources and boundary landing locations in one retained physical region between the selected blocks, not entering any edited block. Each selected block is wholly to the left or wholly to the right of this region; check that every left block's single actual visit has ended by b and every right block's visit begins after b+L. These tests concern the old supplied actual time and physical coordinates. (They are automatic on a single monotone sweep with a retained middle segment, but no such global sweep assumption is needed.) The actual retained interval may contain backwards/stay movement within that region.
+
+Define three ordinary signed-linear coefficient vectors over the d copy variables:
+
+    H_l = g_l for a left block, else 0;
+    P_l = T_l for a left block, else 0;
+    A_l^emit = E_l for a left block, else 0.
+
+Here H measures physical shift of the retained region, P the preceding actual row-time shift, and A^emit the preceding actual append-count shift. They are measured from genuine chronological records, not inferred merely from raw bit lengths. If copies are r_l, the retained interval in the actual R414 reconstructed run starts at time
+
+    b(r)=b+P·(r−1)
+
+and has the **same actual local configurations/actions** as before, with input head translated by H·(r−1), output-prefix count offset by A^emit·(r−1), but unchanged genuine work heads and tape contents. This follows directly from the single ordered visit property and unchanged exterior segment ordering: all preceding modified visits have finished before the retained segment starts, and none of the later visits has begun. The unread output is rebuilt from actual previous visit slices; its count changes affinely even though the full bit string may differ. Every physical work value in the retained local visit is the old value, by matched seam records and exact replay. This is an actual explicit-time transformation from Z, not assumed existence of some replacement run.
+
+## 2. Three-dimensional equal-width lattice guard at a common elapsed time
+
+Supply integer base copy vector r0 and exchange columns v1,v2,v3 with
+
+    n+g·(r0−1)=n',
+    g·v1=g·v2=g·v3=0.
+
+For prebudgeted grid 0≤i_j≤I_j put r(i)=r0+Σ_j i_j v_j. Check all eight corners for nonnegative copy coordinates. Every resulting word has the same genuine width n', and remains genuinely positive using a (repetition/deletion of complete satisfied clauses, retained actual max name). Every word gets its actual R414 explicitly reconstructed finite halting run, then truncate or freeze to the true Q(n') as required.
+
+Choose one common elapsed time h≤Q(n'). Require at all eight corners
+
+    0≤u(i):=h−b−P·(r(i)−1)≤L.
+
+Thus the actual row h of every translated trace is located in the retained old interval, at old local offset u(i); in particular no sample is already past its genuine terminal before this checkpoint. The time-location condition is an affine inequality, so checking corners suffices. Let j(u) denote the *actual* work-1 head coordinate in old supplied record Z at b+u. Check that j is injective on every old offset in the enclosing integer range [min u(i),max u(i)] (it suffices that the head moves strictly one way throughout this attained window). This is a concrete sampled work-head ramp check, not an assumption that an arbitrary control state distinguishes times. The true physical work origin is unchanged; the head coordinate is the record of its actual physical movement.
+
+At common elapsed row h of the translated actual history, consider the three genuine exclusive fields
+
+    input coordinate = x_old(u(i)) + H·(r(i)−1),
+    emitted length = ell_old(u(i)) + A^emit·(r(i)−1),
+    work-1 coordinate = j(u(i)).
+
+Require the checked integer 3×3 determinant
+
+    Delta = det [ H·v1       H·v2       H·v3
+                  P·v1       P·v2       P·v3
+                  A^emit·v1  A^emit·v2  A^emit·v3 ] ≠ 0.
+
+**Rank-three checkpoint theorem.** Under these guards the above actual three-field tuple is injective on the grid. If two tuples coincide, equality of actual work coordinates and the checked injectivity of j give equal local offsets u. Since the common elapsed h is fixed, this gives equal P-shifts. Now the old local x_old(u) and ell_old(u) agree, so equality of the other two observed fields gives equal H- and A^emit-shifts. The checked determinant forces all three parameter differences zero by the adjugate identity over the integers. Every tuple is measured from a real reconstructed native row at the same elapsed index, not from terminal-time metadata or a tuple patched across different phases.
+
+The actual raw words are themselves distinct, because if two were the same fixed-width raw input on original e, their supplied checked genuine deterministic traces would agree at h by local induction. This contradicts tuple injectivity. No distinct block byte patterns or special raw tag delimiters are required. The determinant condition simply could not pass together with genuine transport if distinct allocations gave identical words.
+
+A key difference from trying to increase G423's *terminal* rank is the work-head field. At a retained terminal segment after full matched copies, the terminal work profile is fixed and cannot carry new independent offsets. Here it is the time offset into a real retained head excursion, at a fixed absolute elapsed row, that supplies the third independently varying actual field. No work origin is hidden in a formal label, nor do matched cut profiles somehow change actual terminal work coordinates. Conversely within this exact single-retained-window scheme all actual state/work profile fields are functions of the one local offset u, and only physical input shift and preceding append-count shift add independent scalar parameters. Thus a fourth independent exclusive configuration factor cannot simply be invented by observing the second work head: it too is a function of u. To exceed this degree one needs genuinely different native transport (or a joint multi-window history certificate, which is a different representation claim).
+
+## 3. Real canonical misses and exact Segre-incidence obstruction
+
+If the original source has rejecting terminal verdict, all translated words are genuine misses: their actual eventual rejection or earlier Q-timeout is failure regardless of their emitted string. The chosen common h≤Q and retained-window check guarantees their three-field row still exists through the actual inclusive clock even when the eventual terminal is later. If the old verdict accepts, compute the genuine eventual length ell(r)=ell+E·(r−1) by the same full replay as G423. Any allocation with length unequal to the retained m is a miss whether it halts by Q or times out. If at least one of E·v_j is nonzero, at most the product of the other two side sizes can have length exactly m along that direction; discard those unless their actual Q-reconstructed output separately fails. If all those slopes vanish and length matches m, no automatic shape-failure guarantee follows; retain only verified actual misses. All these tests refer to actual reconstructed traces, not positivity of an abstract chart.
+
+Let B be the number of retained genuine positive misses. If B≥k for the prebudgeted original demand, use any k verified canonical-width words and their reconstructed genuine full traces for the original Z267/L305 canonical gate, with the usual exact unreachable-state padding remap. That remap does not change the physical coordinates, append count or elapsed row used here. One guarded actual reply can thus directly provide the canonical family without another call to D. Neither a Batch selector assumption nor an alternative chosen width is used. If these guards fail on an actual reply, no such transport conclusion follows.
+
+At the common row h, the tensor product of one-hot label indicators of the three actual fields (input coordinate, emitted length, work-1 coordinate) is the unit vector for their ordered triple. The genuine sample matrix of these incidence vectors therefore has rank B over F₂ by injectivity. By G415 each wholly legal affine configuration chart projects to at most two labels in each one-hot factor, hence at most 2³=8 actual tuples. Every common legal affine cover of these verified actual history rows requires
+
+    r_charts ≥ ceil(B/8).
+
+This is a genuine rank-three Segre-incidence obstruction at one common time in one fixed original machine on same-width actual positive failures, valid even with chart overlaps and legal spurious points. On a P×P×P equal-side grid with rejecting verdict (or accepting with a nonzero eventual-length slope, so at most P² points are discarded) it yields Ω(P³) charts; no abstract independence of fields was assumed. Individual factor counts may also give stronger bounds; the incidence formula is an unconditional finite lower bound from the checked translated records. The bound applies to a shared layer-h affine envelope or any purported common whole-history affine cover projecting to legal row-h configurations.
+
+For an actual sample whose observed triple set is a full Cartesian product of s_1,s_2,s_3 distinct physical-label sets, one can strengthen the crude B/8 volume bound without any assumption on legal chart intersections. For each fixed first label, its entire second/third Cartesian slice must be covered. A chart that meets a first-label slice has at most two second and two third labels. In each fixed second-label line at least ceil(s_3/2) charts must occur, and each such chart is counted on at most two second labels. Hence a first-label slice requires at least ceil(s_2 ceil(s_3/2)/2) charts. Each chart meets at most two first-label slices, so the common cover requires at least
+
+    ceil( s_1 ceil(s_2 ceil(s_3/2)/2) / 2 ).
+
+The same bound holds under each permutation of the three factors; take their maximum and the G415 marginal/rank bounds. This counts incidences of actual sample slices, not disjointness of chart points; overlapping charts may only increase the count. In particular a true 5×5×5 Cartesian triple sample forces at least 20 charts (volume alone gives 16, each factor alone gives 3). This is a lower bound, not an assertion of a realizable optimal common chart cover for the complete physical configurations.
+
+**Proof-specific scope.** If a prospective verified selector/proof claims to summarize this actual transported canonical family using b<ceil(B/8) wholly legal common affine charts at row h (whether by an explicit certificate or a transport-closed affine representation), the actual translated tuples refute that claimed compression. The determinant and ramp supply concrete history richness from that one actual input, not merely from an arbitrary external sample. Nothing forces a general PV₁ proof or actual fixed D to use such a common affine representation. It may use a different certificate per word, a nonlinear/inequality chart, or no chart at all. No theorem is proved that actual arbitrary replies have these transportable blocks or that the canonical width admits the checked lattice. Thus this is a new measurable sufficient guard and restricted-representation obstruction, not the endpoint nonproof.
+
+## 4. Explicit search and native proof charge
+
+The original source trace is supplied. For fixed d one may enumerate actual complete-clause block ranges, verify the equal single-crossing lists and retained interval/time ordering, and read all g,T,E fields from actual visit and output-index differences. Check the retained work-coordinate ramp by its supplied actual rows. Find a checked base allocation/exchange columns meeting the prechosen n', with size and grid product bounded by the actual prebudget. For d=4 with three left blocks and one right reservoir, a simple candidate v_j increases left block j by g_4/gcd(g_j,g_4) and decreases right block 4 by g_j/gcd(...); one can use an explicitly checked common divisor or even 1, so no unproved general gcd totality is necessary. The determinant is a constant 3×3 signed polynomial expression, not a call to arbitrary Gaussian elimination. Corner bounds and selected grid cardinality are explicit finite arithmetic.
+
+R414's repeated local visit decoding for c=1 supplies actual full explicit-time trace rectangles by bounded interval/index formulas; iterating a fixed d times and truncating/freezing their actual terminal rows to Q(n') yields canonical true native traces. All rows including the final inclusive update can be checked. A weak-base application takes the actual checked local certificates and copied rectangles; no arbitrary trace totality, arbitrary crossing witness generation, or external "input-head shift" instruction is assumed. The Segre lower bound is a finite geometric consequence of those verified records. Standard external polynomial verification is possible when the grid, block data, full replay and chosen chart budgets are precharged. This does not produce an a priori guarantee of a successful guard on every actual D response.
+
+## 5. Deterministic serialized native example
+
+[experiments/incidence431.py](../../experiments/incidence431.py) constructs a genuine native one-sweep table with three pre-blocks A,B,C: a positive-first name-one tautology (24 raw bits), a negative-first name-one tautology (24), and a positive-first name-two tautology (30). The actual machine emits one bit on a positive first sign and adds one stationary delay on a negative first sign, otherwise scans normally. Thus on these blocks the true (g,T,E) triples are (24,24,1), (24,25,0), (30,30,1), not merely symbolic clocks. A fourth 24-bit name-one tautology is after a retained long unit clause of name 200. In that retained clause, the machine's actual work-1 head starts a rightward ramp after recognizing the third unary stroke and advances on successive raw-bit updates; it remains stationary during the selected short-named blocks. The machine genuinely reaches the right wall and rejects. Each selected block has one actual forward crossing at each cut with identical read-relevant record; the real long-name marker and maximum are retained.
+
+Equal-width directions (1,0,0,−1), (0,1,0,−1), (0,0,4,−5) have the three independent coefficient rows (24,24,120), (24,25,120), (1,0,4), with determinant −24. A common elapsed checkpoint is chosen so that every translated trace lies within the actual retained monotone work-head ramp (corner checks from true offsets). The test iterates the existing R414 explicit replay translator on all four blocks, compares reconstructed rows with an independent actual serialized-machine replay, checks genuine positivity and common width and terminal rejection, and measures the native three-factor tuple incidence. This validates that the rank-three guard is genuinely realizable, not an invented assumption on an actual D reply.
+
+Finite control output: 27 genuine same-width positive misses, common elapsed native tuple-incidence rank 27, chart lower bound 4, determinant −24, and all 28,485 reconstructed-vs-actual native chronology rows matched. The tested input/history is a controlled serialized native example, not a claimed actual D response.
+
+### Stronger genuinely Cartesian control and exact multiplicity charge
+
+[experiments/cartesian431.py](../../experiments/cartesian431.py) modifies only the actual serialized native behavior: B now takes 24 extra stationary rows through a genuine fixed delay chain; A and B append nothing, and C appends on each second unary stroke (two bits over its two literals). The measured pre-block (g,T,E) triples become (24,24,0), (24,48,0), (30,30,2). Start with the same four physical blocks separated by the retained long work-head ramp. Use equal-width exchange columns
+
+    v_X=(-2,1,0,1),   v_time=(1,0,0,-1),   v_out=(-5,0,4,0).
+
+The actual (H,P,A^emit) columns are respectively (−24,0,0), (24,24,0), (0,0,8), and their determinant is nonzero. In the tested retained ramp the genuine input head and genuine work-1 head both advance one cell on each actual row and the output count remains constant. At a common elapsed h, v_X changes only the actual input coordinate, v_time changes only the actual work-head coordinate (its physical shift H and local offset reduction P cancel on the input head), and v_out changes only the actual output count. Thus the five choices in each direction really form a Cartesian product of five possible observed values in each factor, not a grid whose one marginal might already encode every allocation. A prechosen base allocation ensures every copy count remains positive and the actual common checkpoint remains inside the retained physical ramp.
+
+The second test generated 125 actual same-width positive rejecting words using sequential R414 pump transport and compared all 194,625 reconstructed rows against independent serialized-machine replay. The genuine observed factor counts were [5,5,5] and the joint native tuple incidence rank exactly 125. The G415 volume bound is 16 legal affine charts, versus 3 from any single factor; the strengthened slice-incidence argument above proves at least 20 common legal affine charts. This is a genuine cubic-rank sample with only linear-sized observed marginals. The first control's individual observed label counts were [3,9,27], so its combined G415 marginal/volume bound is actually 14. These controls explicitly show when joint tensor geometry adds information and when a marginal already dominates it. Neither is a record of the user's original D output.

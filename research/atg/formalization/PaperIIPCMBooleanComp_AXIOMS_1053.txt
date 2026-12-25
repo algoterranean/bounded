@@ -1,0 +1,1 @@
+'ATG.PaperII.PCMBooleanComp.boolComp' depends on axioms: [propext, Classical.choice, Quot.sound]

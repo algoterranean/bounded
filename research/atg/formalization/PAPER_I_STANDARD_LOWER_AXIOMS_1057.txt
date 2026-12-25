@@ -1,0 +1,44 @@
+'PaperI.HardNative.metadataBound_std' depends on axioms: [propext]
+'PaperI.HardNative.lowerBoundValue_std' depends on axioms: [propext]
+'PaperI.HardNative.width_le_header' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.lower_metadata_bounded' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pairEncode_canonical' depends on axioms: [propext]
+'PaperI.HardNative.standardPacked_canonical' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.invalidNativeTrace_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.lowerPhysical_std' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.lowerNums_std' does not depend on any axioms
+'PaperI.HardNative.standard_matrix_canonical' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.standard_witness_bounds' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.fixedSuccess_iff_no_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.nativeSolver_iff_not_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.standard_legal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.standard_invalid_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_standard_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_false_has_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIHardStandardReadback.lean:62:16: warning: unused variable `hlT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PaperI.HardNative.supplied_general_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.outputRecord_general_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.legalLowerRecord_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_implies_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_standard_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_false_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.nativeFixedRows_checked' depends on axioms: [propext]
+'PaperI.HardNative.nativeFixedVerdict_correct' depends on axioms: [propext]
+'PaperI.HardNative.nativeFixedSolver_decides' depends on axioms: [propext]
+'PaperI.HardNative.original_lower_independent_native_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_independent_all_subtheories' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_lower_independent_bare_union_native_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_lower_independent_bare_stage_native_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.standard_bridge_exact_compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bridge_independent_of_native_compiler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.fixed_solver_implies_search_check' depends on axioms: [propext, Classical.choice, Quot.sound]

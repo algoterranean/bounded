@@ -1,0 +1,23 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIINativeOnly.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.mod_checkpoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.nativeOnly_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.scale_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_col_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_col_stride' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_not_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.fixedOne_general' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINativeOnly.cp_state_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.cp_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.native_layout_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.native_layout_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.nativeOnly_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.nativeOnlySpec_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.guardedNative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.guardedNative_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeOnly.guardedNative_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+native_only_exit=0
+'ATGPaperIIINativeOnlyStandard.nativeOnly_standard_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+native_only_standard_exit=0

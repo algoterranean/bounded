@@ -1,0 +1,625 @@
+{
+  "schema": "pv-ground-stage-v1",
+  "records": [
+    {
+      "id": "D600-legal-append",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "rel": "Valid",
+            "args": [
+              {
+                "const": "c"
+              }
+            ]
+          },
+          {
+            "not": {
+              "and": [
+                {
+                  "eq": [
+                    {
+                      "fun": "FirstAppendHi598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "eq": [
+                    {
+                      "fun": "FirstAppendLo598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding step 2; Z32a native table syntax; R598 FirstAppend bit definitions",
+        "status": "conditional",
+        "detail": "Valid table checks all six two-bit fields; legal append codes are 00,01,10 only.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-high-fails",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendHi598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "T598",
+                  "args": [
+                    {
+                      "const": "c"
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "T598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding steps 1\u20133; Z32a Run invariant and Succ; R598 selected unit sign",
+        "status": "conditional",
+        "detail": "Initial state/left-sentinel/blank/blank selects first row. Legal hi1 denotes append1 even if halt. T598 negative unit demands exact sole output0. Append-only preserves initial 1; no verified success.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-low-fails",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendHi598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "fun": "FirstAppendLo598",
+                    "args": [
+                      {
+                        "const": "c"
+                      }
+                    ]
+                  },
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "T598",
+                  "args": [
+                    {
+                      "const": "c"
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "T598",
+                      "args": [
+                        {
+                          "const": "c"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding steps 1\u20133; Z32a Run invariant and Succ; R598 selected unit sign",
+        "status": "conditional",
+        "detail": "Legal 01 denotes append0, T598 positive unit demands exact sole output1. Initial 0 cannot be corrected by subsequent append.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-append-opposition-W",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "rel": "Valid",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              },
+              {
+                "or": [
+                  {
+                    "eq": [
+                      {
+                        "fun": "FirstAppendHi598",
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ]
+                      },
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "eq": [
+                      {
+                        "fun": "FirstAppendLo598",
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ]
+                      },
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "rel": "Wrun",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "T598",
+                "args": [
+                  {
+                    "const": "c"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "D600 paper lemma; Z32a W_run=Good and not Succ; R598 T598/Bit598 definitions",
+        "status": "conditional",
+        "detail": "Both selected unit marked pairs are genuinely Good; hi and lo bits Boolean. Any nonzero legal initial emission is opposite to unique verifying bit. Includes terminal first row; preserves exact 289-clock.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-good",
+      "kind": "pv_instance",
+      "formula": {
+        "rel": "Good",
+        "args": [
+          {
+            "fun": "S",
+            "args": [
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a marked coding: y=2 empty positive pair",
+        "status": "conditional",
+        "detail": "2=mark(raw 0), pair delimiter only; empty conjunction has exact empty witness.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-full-trace",
+      "kind": "pv_instance",
+      "formula": {
+        "rel": "Trace",
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "fun": "S",
+            "args": [
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fun": "Run",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a P_T(e,y,Run(e,y)) by S1_2(PV) bounded induction and Buss conservation",
+        "status": "conditional",
+        "detail": "Full Trace arity3; actual empty formula yields inclusive T=4. Ground substitution (c,2).",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-W-def",
+      "kind": "pv_instance",
+      "formula": {
+        "iff": [
+          {
+            "rel": "Wrun",
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "fun": "S",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "and": [
+              {
+                "rel": "Good",
+                "args": [
+                  {
+                    "fun": "S",
+                    "args": [
+                      {
+                        "fun": "S",
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "not": {
+                  "rel": "Succ",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "fun": "Run",
+                      "args": [
+                        {
+                          "const": "c"
+                        },
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "Z32a definition W_run=G and not D(e,y,Run(e,y))",
+        "status": "conditional",
+        "detail": "Actual fixed marked W definition, ground substitution.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-invalid",
+      "kind": "pv_instance",
+      "formula": {
+        "implies": [
+          {
+            "not": {
+              "rel": "Valid",
+              "args": [
+                {
+                  "const": "c"
+                }
+              ]
+            }
+          },
+          {
+            "not": {
+              "rel": "Succ",
+              "args": [
+                {
+                  "const": "c"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "Run",
+                  "args": [
+                    {
+                      "const": "c"
+                    },
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "L22 encoding step3 and Z32a invalid-code rejecting initial configuration",
+        "status": "conditional",
+        "detail": "Invalid table starts rejecting, freezes through all four old updates.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    },
+    {
+      "id": "D600-empty-type",
+      "kind": "type_exclusion",
+      "formula": {
+        "not": {
+          "rel": "Wrun",
+          "args": [
+            {
+              "const": "c"
+            },
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "source": "results/D/cycle600.md; results/Z/cycle32.md; results/L/cycle22.md",
+        "citation": "PI203 direct-term type, fixed ordinary unary term t_empty(c)=2",
+        "status": "conditional",
+        "detail": "A separate actual negative witness obligation; not an asserted universal PV axiom.",
+        "authentication": "paper-derived fixed-native theorem; actual Cobham function IDs/derivation not yet machine authenticated"
+      }
+    }
+  ]
+}

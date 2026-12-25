@@ -1,0 +1,68 @@
+
+===== PaperIIIProfileFiber =====
+'ATG.PaperIIICatalan.profile_bounds' does not depend on any axioms
+'ATG.PaperIIICatalan.profile_unique' does not depend on any axioms
+'ATG.PaperIIICatalan.profile_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.profile_realized' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.profile_index_set' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.profile_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+===== PaperIIIProfileSeparated =====
+'ATG.PaperIIICatalan.low_high_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.highSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.ExtraSets.ext'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.extra_profileEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.extra_choiceEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.profile_separated_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+===== PaperIIIProfileMasks =====
+'ATG.PaperIIICatalan.good_cons_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.good_snoc_both' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.extreme_first_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.extreme_last_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.profile_extreme_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+===== PaperIIIProfileDP =====
+'ATG.PaperIIICatalan.slots_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.mask_slots_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.balGood_zero' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.balGood_nil' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.lc_cons' depends on axioms: [propext]
+'ATG.PaperIIICatalan.rc_cons' depends on axioms: [propext]
+'ATG.PaperIIICatalan.balGood_cons' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIICatalan.paths_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.fiberDP_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.profile_DP_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+===== PaperIIIProfileActualCounts =====
+'ATG.PaperIIICatalan.profile_extreme_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.choices_at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.nextBal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.dp_reachable_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.dp_table_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIICatalan.dp_table_addition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.profile_left_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.profile_right_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_first_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_second_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_separated_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_extreme_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_DP_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_nonempty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.actualGridProfile_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

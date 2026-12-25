@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLoadCode.lean:94:34: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLoadCode.lean:104:31: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyLoadCode.lean:113:32: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.PCMVerifyLoadCode.rawStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadCode.tape_set_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadCode.clear_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadCode.clear_all' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadCode.marker_set' depends on axioms: [propext, Quot.sound]

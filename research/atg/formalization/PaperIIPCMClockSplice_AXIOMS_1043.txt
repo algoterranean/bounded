@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMClockSplice.source_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.source_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.timer_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.timer_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.source_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.wrapper_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.source_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClockSplice.clock_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]

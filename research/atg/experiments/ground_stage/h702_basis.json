@@ -1,0 +1,1938 @@
+{
+  "H702.add_assoc": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "add"
+            },
+            {
+              "var": "z"
+            }
+          ],
+          "fun": "add"
+        },
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "add"
+            }
+          ],
+          "fun": "add"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.add_comm": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "fun": "add"
+        },
+        {
+          "args": [
+            {
+              "var": "y"
+            },
+            {
+              "var": "x"
+            }
+          ],
+          "fun": "add"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.add_le": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "rel": "le"
+        },
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "add"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "add"
+            }
+          ],
+          "rel": "le"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.add_lt": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "x"
+                    },
+                    {
+                      "var": "z"
+                    }
+                  ],
+                  "fun": "add"
+                },
+                {
+                  "args": [
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "var": "z"
+                    }
+                  ],
+                  "fun": "add"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "not": {
+                "eq": [
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      },
+                      {
+                        "var": "z"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "y"
+                      },
+                      {
+                        "var": "z"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.add_zero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "add"
+        },
+        {
+          "var": "x"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.cap_x": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "rel": "le"
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "Cap606"
+            },
+            {
+              "var": "x"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.cap_y": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "x"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "var": "x"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "Cap606"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.discrete": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "iff": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "var": "y"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                }
+              ],
+              "fun": "S"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "rel": "le"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.distrib": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "add"
+            }
+          ],
+          "fun": "mul"
+        },
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "mul"
+            },
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "mul"
+            }
+          ],
+          "fun": "add"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.eq_no": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "not": {
+            "eq": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              }
+            ]
+          }
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "Eq606"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.eq_yes": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "Eq606"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.half_even": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "S"
+                },
+                {
+                  "var": "u"
+                }
+              ],
+              "fun": "mul"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ],
+          "fun": "msp"
+        },
+        {
+          "var": "u"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "u"
+    ]
+  },
+  "H702.half_odd": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "S"
+                    },
+                    {
+                      "var": "u"
+                    }
+                  ],
+                  "fun": "mul"
+                }
+              ],
+              "fun": "S"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ],
+          "fun": "msp"
+        },
+        {
+          "var": "u"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "u"
+    ]
+  },
+  "H702.if0": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "const": "0"
+            },
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "fun": "If606"
+        },
+        {
+          "var": "y"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.if1": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            },
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "fun": "If606"
+        },
+        {
+          "var": "x"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.le_antisym": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "x"
+                }
+              ],
+              "rel": "le"
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.le_no": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "not": {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "y"
+              }
+            ],
+            "rel": "le"
+          }
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "LE606"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.le_reflex": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "args": [
+        {
+          "var": "x"
+        },
+        {
+          "var": "x"
+        }
+      ],
+      "rel": "le"
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.le_total": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "or": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "rel": "le"
+        },
+        {
+          "args": [
+            {
+              "var": "y"
+            },
+            {
+              "var": "x"
+            }
+          ],
+          "rel": "le"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.le_trans": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "rel": "le"
+            }
+          ]
+        },
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "z"
+            }
+          ],
+          "rel": "le"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.le_yes": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "rel": "le"
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "LE606"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.len_even": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "not": {
+            "eq": [
+              {
+                "var": "u"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          }
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "S"
+                    },
+                    {
+                      "var": "u"
+                    }
+                  ],
+                  "fun": "mul"
+                }
+              ],
+              "fun": "len"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "u"
+                    }
+                  ],
+                  "fun": "len"
+                }
+              ],
+              "fun": "S"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "u"
+    ]
+  },
+  "H702.len_odd": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "S"
+                    },
+                    {
+                      "var": "u"
+                    }
+                  ],
+                  "fun": "mul"
+                }
+              ],
+              "fun": "S"
+            }
+          ],
+          "fun": "len"
+        },
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "u"
+                }
+              ],
+              "fun": "len"
+            }
+          ],
+          "fun": "S"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "u"
+    ]
+  },
+  "H702.len_zero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "len"
+        },
+        {
+          "const": "0"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": []
+  },
+  "H702.len_zero_only": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                }
+              ],
+              "fun": "len"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.mul_assoc": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "mul"
+            },
+            {
+              "var": "z"
+            }
+          ],
+          "fun": "mul"
+        },
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                },
+                {
+                  "var": "z"
+                }
+              ],
+              "fun": "mul"
+            }
+          ],
+          "fun": "mul"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "H702.mul_comm": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ],
+          "fun": "mul"
+        },
+        {
+          "args": [
+            {
+              "var": "y"
+            },
+            {
+              "var": "x"
+            }
+          ],
+          "fun": "mul"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.mul_one": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ],
+          "fun": "mul"
+        },
+        {
+          "var": "x"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.mul_zero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "mul"
+        },
+        {
+          "const": "0"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.nonnegative": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "args": [
+        {
+          "const": "0"
+        },
+        {
+          "var": "x"
+        }
+      ],
+      "rel": "le"
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.not0": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "Not606"
+        },
+        {
+          "args": [
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "S"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": []
+  },
+  "H702.not_nonzero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "not": {
+            "eq": [
+              {
+                "var": "x"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          }
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                }
+              ],
+              "fun": "Not606"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.parity": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "or": [
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "S"
+                },
+                {
+                  "args": [
+                    {
+                      "var": "x"
+                    },
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "msp"
+                }
+              ],
+              "fun": "mul"
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "S"
+                    },
+                    {
+                      "args": [
+                        {
+                          "var": "x"
+                        },
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "msp"
+                    }
+                  ],
+                  "fun": "mul"
+                }
+              ],
+              "fun": "S"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Def2.1 and Appendix A.4; L612 \u00a71; E605; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.pred0": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "Pred606"
+        },
+        {
+          "const": "0"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": []
+  },
+  "H702.pred_nonzero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "not": {
+            "eq": [
+              {
+                "var": "x"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          }
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "x"
+                    }
+                  ],
+                  "fun": "Pred606"
+                }
+              ],
+              "fun": "S"
+            },
+            {
+              "var": "x"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: L612 actual formed helper proof; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.singleton_above": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "and": [
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ],
+                  "fun": "S"
+                }
+              ],
+              "fun": "smash"
+            }
+          ],
+          "rel": "le"
+        },
+        {
+          "not": {
+            "eq": [
+              {
+                "var": "x"
+              },
+              {
+                "args": [
+                  {
+                    "var": "x"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "smash"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Lemmas 3.1(i),(iii),(viii), 3.3(v),(vi); L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.singleton_even_below": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "args": [
+                {
+                  "var": "j"
+                },
+                {
+                  "args": [
+                    {
+                      "var": "x"
+                    }
+                  ],
+                  "fun": "len"
+                }
+              ],
+              "rel": "le"
+            },
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "j"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "x"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "x"
+                    },
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "smash"
+                },
+                {
+                  "var": "j"
+                }
+              ],
+              "fun": "msp"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "const": "0"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "S"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "var": "x"
+                        },
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "smash"
+                    },
+                    {
+                      "args": [
+                        {
+                          "var": "j"
+                        }
+                      ],
+                      "fun": "S"
+                    }
+                  ],
+                  "fun": "msp"
+                }
+              ],
+              "fun": "mul"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Lemmas 3.1(i),(iii),(viii), 3.3(v),(vi); L692 \u00a71",
+    "vars": [
+      "x",
+      "j"
+    ]
+  },
+  "H702.singleton_top": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                },
+                {
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ],
+                  "fun": "S"
+                }
+              ],
+              "fun": "smash"
+            },
+            {
+              "args": [
+                {
+                  "var": "x"
+                }
+              ],
+              "fun": "len"
+            }
+          ],
+          "fun": "msp"
+        },
+        {
+          "args": [
+            {
+              "const": "0"
+            }
+          ],
+          "fun": "S"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Lemmas 3.1(i),(iii),(viii), 3.3(v),(vi); L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.succ_add1": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "eq": [
+        {
+          "args": [
+            {
+              "var": "x"
+            }
+          ],
+          "fun": "S"
+        },
+        {
+          "args": [
+            {
+              "var": "x"
+            },
+            {
+              "args": [
+                {
+                  "const": "0"
+                }
+              ],
+              "fun": "S"
+            }
+          ],
+          "fun": "add"
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  },
+  "H702.succ_inj": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "implies": [
+        {
+          "eq": [
+            {
+              "args": [
+                {
+                  "var": "x"
+                }
+              ],
+              "fun": "S"
+            },
+            {
+              "args": [
+                {
+                  "var": "y"
+                }
+              ],
+              "fun": "S"
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "var": "x"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x",
+      "y"
+    ]
+  },
+  "H702.succ_nonzero": {
+    "citation": "results/L/cycle692.md; results/L/cycle612.md; https://users.math.cas.cz/~jerabek/papers/t02.pdf",
+    "formula": {
+      "not": {
+        "eq": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "var": "x"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      }
+    },
+    "kind": "pv_instance",
+    "proof_status": "paper theorem; independent review of this serialization pending",
+    "source": "L692 finite H paper theorem: Je\u0159\u00e1bek 2006 Appendix Lemmas A.3\u2013A.4 pp.14\u201315, \u00a73; L692 \u00a71",
+    "vars": [
+      "x"
+    ]
+  }
+}

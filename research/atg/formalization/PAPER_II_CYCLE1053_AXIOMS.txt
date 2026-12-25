@@ -1,0 +1,77 @@
+'ATG.PaperII.PCMTablesFrame.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesFrame.emitBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesFrame.emitZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesFrame.emitPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesFrame.emitAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesRewind.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesRewind.backPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesRewind.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesRewind.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesClear.separated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesClear.packed_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesClear.at_sector' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesClear.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesClear.reset_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesClear.back_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesClear.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesUnaryGrow.lean:43:58: warning: This simp argument is unused:
+  PCMRight.set_same
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵i̵o̵n̵,̵s̵h̵o̵w̵ ̵n̵<̵5̵[̲a̲c̲t̲i̲o̲n̲,̲ ̲s̲h̲o̲w̲ ̲n̲ ̲<̲ ̲5̲ by o̵m̵e̵g̵a̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵P̵C̵M̵R̵i̵g̵h̵t̵.̵s̵e̵t̵_̵s̵a̵m̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesUnaryGrow.lean:67:24: warning: This simp argument is unused:
+  PCMRight.set_same
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵i̵o̵n̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵P̵C̵M̵R̵i̵g̵h̵t̵.̵s̵e̵t̵_̵s̵a̵m̵e̵]̵[̲a̲c̲t̲i̲o̲n̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲]̲ at h0 h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTablesUnaryGrow.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.unary_positive' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.unary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.pass_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.seek' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.grow_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.unary_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.grow_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesUnaryGrow.grow_preserve' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesFrameFull.frameCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesCyclicLink.lean:114:44: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [spec, ̲action, ̲ha, ̲moveInput, ̲moveHead,h̵h̵,̵ ̲appendAction]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTablesCyclicLink.branch_again' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.tail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.full_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.phase_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.fork_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCyclicLink.jump_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.output_succ' depends on axioms: [propext]
+'ATG.PaperII.PCMTablesCycleCount.nonend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.end_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.fork_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.fork_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesCycleCount.cycleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesIterationReady.clear_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesIterationReady.grow_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesBackMany.lean:23:14: warning: This simp argument is unused:
+  shifted
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵h̵i̵f̵t̵e̵d̵,̵h̵w̵]̵[̲h̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTablesBackMany.back_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesBackMany.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesBackMany.backPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesBackMany.backAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesGrowFull.ready_pack' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesGrowFull.growSegment' depends on axioms: [propext, Classical.choice, Quot.sound]

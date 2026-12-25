@@ -1,0 +1,3 @@
+'PaperI.NativeSATUniform.carry_success_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATUniform.carry_failure_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATUniform.init_all_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

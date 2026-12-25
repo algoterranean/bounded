@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyLiteral.rewindFinish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLiteral.afterName_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLiteral.literalFit' depends on axioms: [propext, Classical.choice, Quot.sound]

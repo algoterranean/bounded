@@ -1,0 +1,3 @@
+'ATG.PaperII.LiteralFormulaCoord.push_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralFormulaCoord.atom_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralFormulaCoord.coord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

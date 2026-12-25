@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMIndexFull.lookup_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexFull.lookup_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexFull.boolAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

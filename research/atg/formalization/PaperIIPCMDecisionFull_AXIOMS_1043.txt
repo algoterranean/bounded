@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMDecisionFull.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMDecisionFull.step_live' depends on axioms: [propext, Classical.choice, Quot.sound]

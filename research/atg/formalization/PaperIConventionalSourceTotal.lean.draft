@@ -1,0 +1,117 @@
+import PaperIConventionalSourceBadRun
+import PaperIConventionalSourceBridge
+
+namespace PaperI.ConventionalSourceMachine
+open PNP.Strings PNP.Problems PNP.Intuitionistic.SATArithmetic PNP.Complexity
+open ATG.PaperII PaperI.Native ATG.PaperII.PCMSearchTwin
+open PaperI.ConventionalSourceGuard PaperI.ConventionalDecode
+open ATG.PaperII.PCMCutoff (iter iter_shift iter_add)
+open PCMKernelClosure PCMNormalizeSearch
+open PaperI.RawSearchDecisionCompiler
+open ATG.TwoSorted ATG.TwoSorted.FullFormula ATG.StandardV0 ATG.CanonicalStrings
+open PaperI.HardNative PaperI.AdviceTheory PaperI.OrdinaryVerifier ATG.GuardedSubpowerDiagonal
+open PaperI.OrdinaryInterpreterTransfer PaperI.StandardClocked
+set_option maxHeartbeats 1200000
+
+theorem source_budget (n:Nat) : 12*n+3≤(n+2)^4 := by
+  have h:(n+2)^4=(n+2)*((n+2)^3):=by ring
+  have hp:8≤(n+2)^3:=(show 8≤2^3 by decide).trans (Nat.pow_le_pow_left (by omega) 3)
+  have hp':16≤(n+2)^4:=(show 16≤2^4 by decide).trans (Nat.pow_le_pow_left (by omega) 4)
+  have hm: (n+2)^2≥4*(n+1):=by nlinarith
+  have hh:=Nat.mul_le_mul hm hm
+  rw [←Nat.pow_add,show (2+2:Nat)=4 by decide] at hh
+  nlinarith
+
+def sourceStream (F:Word) : Word :=
+  (baseRun sourceSpec F ((F.length+2)^4) ((F.length+2)^4)).output
+
+theorem source_actual_run (F:Word) (T:Nat) (hT:F.length≤T) :
+    ∃ t,t≤12*F.length+3 ∧
+      (iter (step .search (some (code sourceSpec)) F)
+        (initial .search (some (code sourceSpec)) T) t).state=q ∧
+      ((∀ g,Decoded 0 [] [] F g →
+        (iter (step .search (some (code sourceSpec)) F)
+        (initial .search (some (code sourceSpec)) T) t).output=orderedCore g) ∧
+       (decode F=none→
+        (iter (step .search (some (code sourceSpec)) F)
+        (initial .search (some (code sourceSpec)) T) t).output.length%3=1)) := by
+  cases hd:decode F with
+  | none=>
+    have hbad:¬∃ g,Decoded 0 [] [] F g:=by
+      rintro ⟨g,hg⟩
+      have h:= (decode_exact _ _).mpr hg
+      rw [hd] at h;contradiction
+    obtain ⟨t,ht,hr⟩:=bad_run F [] T 0 [] [] [] (by simp) (by simpa using hT) (by decide) hbad
+    refine ⟨t+1,by omega,?_⟩
+    rw [show t+1=1+t by omega,iter_add,iter]
+    change let z:=iter (step .search (some (code sourceSpec)) F)
+      (step .search (some (code sourceSpec)) F (initial .search (some (code sourceSpec)) T)) t
+      z.state=q ∧ ((∀ g,Decoded 0 [] [] F g→z.output=orderedCore g) ∧ (decode F=none→z.output.length%3=1))
+    rw [native_start]
+    simp only [List.nil_append,tagState,List.isEmpty_nil,Bool.not_true,if_false,List.length_nil,Nat.zero_add,badFinal] at hr
+    exact ⟨hr.1,fun g hg=>(hbad ⟨g,hg⟩).elim,fun _=>hr.2⟩
+  | some g=>
+    have hg:Decoded 0 [] [] F g:=(decode_exact _ _).mp hd
+    obtain ⟨t,z,ht,hr⟩:=valid_run hg [] T (by simp) (by simpa using hT)
+    refine ⟨t+1,by omega,?_⟩
+    rw [show t+1=1+t by omega,iter_add,iter]
+    change let z:=iter (step .search (some (code sourceSpec)) F)
+      (step .search (some (code sourceSpec)) F (initial .search (some (code sourceSpec)) T)) t
+      z.state=q ∧ ((∀ g,Decoded 0 [] [] F g→z.output=orderedCore g) ∧ (decode F=none→z.output.length%3=1))
+    rw [native_start]
+    simp only [List.nil_append,tagState,List.isEmpty_nil,Bool.not_true,if_false,List.length_nil,Nat.zero_add,
+      forwardPrefix,orderedCore,orderedFormula,convertFormula,List.reverse_nil,List.map_nil,List.flatten_nil,List.append_nil,if_true] at hr
+    rw [hr]
+    refine ⟨rfl,?_,?_⟩
+    · intro f hf
+      have he:some g=some f:=hd.symm.trans ((decode_exact _ _).mpr hf)
+      simpa only [Option.some.injEq] at he
+      subst f;rfl
+    · intro h;rw [hd] at h;contradiction
+
+theorem source_stream_properties (F:Word) :
+    (baseRun sourceSpec F ((F.length+2)^4) ((F.length+2)^4)).state=q ∧
+    (∀ g,Decoded 0 [] [] F g→sourceStream F=orderedCore g) ∧
+    (decode F=none→(sourceStream F).length%3=1) := by
+  let T:=(F.length+2)^4
+  have hb:=source_budget F.length
+  obtain ⟨t,ht,hs,hg,hbad⟩:=source_actual_run F T (by dsimp [T];omega)
+  have hT:t≤T:=by dsimp [T];omega
+  have he:baseRun sourceSpec F T t=
+      iter (step .search (some (code sourceSpec)) F) (initial .search (some (code sourceSpec)) T) t:=by
+    rw [PCMTotalSerial.base_eq,PCMTotalSerial.iter_eq]
+  have hstate:(baseRun sourceSpec F T t).state=q:=by rwa [he]
+  have hfr:=PCMTotalSerial.base_frozen sourceSpec F T t (T-t) (by rw [hstate];rfl)
+  rw [show t+(T-t)=T by omega,he] at hfr
+  change (baseRun sourceSpec F T T).state=q ∧ _ ∧ _
+  unfold sourceStream
+  change _ ∧ (∀ g,Decoded 0 [] [] F g→(baseRun sourceSpec F T T).output=orderedCore g) ∧ _
+  rw [hfr]
+  exact ⟨hs,hg,hbad⟩
+
+theorem source_stream_total : TotalRaw sourceStream := by
+  refine ⟨sourceSpec,4,by decide,?_⟩
+  intro F T hT
+  let B:=(F.length+2)^4
+  have hb:B≤T:=hT
+  refine ⟨B,le_rfl,?_⟩
+  have hprop:=source_stream_properties F
+  have hp:=FairProducer.pad_iterate .search (code sourceSpec) F B (T-B) B
+    (Loader.serialize_exact _ _ (code_legal sourceSpec)) le_rfl
+  rw [show B+(T-B)=T by omega,←PCMTotalSerial.base_eq,←PCMTotalSerial.base_eq] at hp
+  rw [hp]
+  exact ⟨hprop.1,rfl⟩
+
+theorem conventional_original_lower (hcomplete:NPcomplete MachineComplexity.language) (hne:PneqNP)
+    (d:Nat) (hd:2≤d) (n:NEnv stdCanonical) (s:SEnv stdCanonical) :
+    ¬Provable (theory 1 subpowerGuards) (OriginalLower d) ∧
+    ¬Provable (theory 1 subpowerGuards) (.not (OriginalLower d)) :=
+  native_stream_original_lower sourceStream source_stream_total
+    (fun w=>(source_stream_properties w).2.1) (fun w=>(source_stream_properties w).2.2) hcomplete hne d hd n s
+
+#print axioms source_budget
+#print axioms source_actual_run
+#print axioms source_stream_properties
+#print axioms source_stream_total
+#print axioms conventional_original_lower
+end PaperI.ConventionalSourceMachine

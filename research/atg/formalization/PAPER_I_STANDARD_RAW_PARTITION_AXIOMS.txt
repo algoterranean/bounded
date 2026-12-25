@@ -1,0 +1,3 @@
+'PaperI.StandardRawPartition.clause_starts_at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardRawPartition.partition_from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardRawPartition.raw_global_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

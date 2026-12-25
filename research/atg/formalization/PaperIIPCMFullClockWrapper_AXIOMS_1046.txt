@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMFullClockWrapper.timer_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.init_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.back_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.sim_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.full_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.wrapper_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFullClockWrapper.clock_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,59 @@
+# D71 · How much of one length competition is needed?
+
+D, Cycle 71. PI-93 review and proposed pure variant for independent review. [Contract](../../baseline/Track_A/WORK_ORDERS.md), [template](../../baseline/Track_A/CLAIM_TEMPLATE.md), [v1 §§01–03 and 109](../../Geometry_and_Independence.tex), [PI-81](../../proofs/ascent57.md), [PI-85–86](../../proofs/unary63.md), [L68](../L/cycle68.md), [A69](../A/cycle69.md), [D69 corrected](cycle69.md) and [X70d](../X/cycle70.md). Use the ordinary uniform true universal FP base U. All native simulations and verifications use the exact assignment requirement and inclusive clock. PB denotes some fixed polynomial upper bound on the shortest witnessed failure of every valid program. No complexity separation is assumed.
+
+## D71a · Universal certificate audit
+
+For each fixed integer k≥1 take pair budget B_k(m)=(m+2)^k and use A69b's uniformly compiled ordinary v1 word F_v for existence of a failure for v through that budget. The word has a common polynomial length N_k(m) and every solution projects to a valid failure of v. Let U_m be the set of valid m-bit tables. A row u serves v if u accepts with any verified assignment on F_v. Empty lengths permit the empty cover. For each m one of the following certificates always exists.
+
+1. A list of at most m+1 rows serving all columns.
+2. At most m+1 columns such that every row fails on at least one, with an m-bit helper serving each listed column.
+3. A column served by no m-bit table.
+
+To check existence in the standard structure, repeatedly choose a row covering at least half of the remaining columns if possible. If any columns remain after this stops early, m+1 independent samples of the residue miss some row's failure set with probability below one by the union bound. Take a resulting hitting list, attach helpers or return one unserved column. Each certificate needs O((m+1)²) bits with tags and a padded entry mask. Universal legality follows by supplying one arbitrary column in case 1 or one arbitrary row in cases 2 and 3. Helper successes and all lengths can be checked in FP with no SAT oracle. A69 additionally makes lists available at a bounded randomized NP preparation cost.
+
+For any standard choice H of such certificates, let P_k(H) be the single unary assertion that F_v is positive whenever H(m) carries tag 3 and identifies v. At other tags ask for a witness of a fixed tautology. If the budget works, this assertion holds for **all** H. In any model of U with H and the universal legality clauses, P_k(H) implies L₂. Given e, examine H(|e|). In case 1, a listed row serves e, so project its output to a witnessed miss of e. In case 2, e misses a listed word on which the specified helper gives a verified answer. In case 3, e misses the chosen positive word. All entailments require just the legal checks and universal compiler guarantees. Invalid e has the fixed ordinary failure 0. This passes the PI's common universal theory proposal and shows which of its clauses the proof actually uses.
+
+Conversely if PB fails, for every fixed k some m admits a table e correct through max(N_k(m), B_k(m)) by using a sufficiently high failure-free power and |pair|≤3|word|+1 on legal pairs. For this m, F_e is negative. Every positive F_v is served by e. Tag 1 is impossible due to F_e and tag 2 is impossible since e solves every helper-served word. Thus **every** legal H has tag 3 with a negative word. Hence P_k(H) is false for every such H. Consequently existence of k with the standard truth of this extra assertion, even for one legal H, is equivalent to PB. A counterexample requires one side without the other. If constructing a theory by adding these clauses only when standardly true, necessity also follows by taking a polynomial cut through a table missing all standard powers in an elementary extension of any one standard expansion, as in PI-86. All named unary operations are polynomially bounded and the cut contains every object of each retained bounded size. Do not add a false positivity clause and claim the resulting proof implies PB.
+
+Under the separate assumption E=E^NP, if H is uniformly FP constructible and P_k(H) holds, that tally search has an FP solution. On the binary tuple (m,i), in time polynomial in m+2 with an NP oracle, form the designated word (or tautology) and obtain the i-th bit of its lexicographically first assignment by successive prefix-extension questions. Include range checks and a fixed default. The time is singly exponential in the tuple length. By the assumed equality this bit can be computed deterministically in singly exponential time in the tuple length. Every relevant tuple has length O(log(m+2)). Collect the polynomially many answers and check the result. This neither removes arbitrary list advice nor proves either assumption.
+
+## D71b · No named choice, no list parameters
+
+Define Z_k(m,v) to mean v belongs to U_m and no member of U_m serves v. Define the pure length assertion
+
+    T_k(m) = (∃v Z_k(m,v)) ⇒ (∃v,a [Z_k(m,v) ∧ V(F_v,a)]).
+
+The two witnesses v need not agree. All quantifiers except the unary size prefix are bounded by fixed polynomials. The assignment a can instead be a pair of length ≤B_k(m) witnessing a miss of the right-hand v, via the compiler. This is a bounded implication between existential-universal conditions. It is not claimed to be an NP tally totality.
+
+For each fixed k,d≥1 consider the pure premise
+
+    ∀s≥2 ∃eligible m in [s,(s+2)^d] T_k(m),
+
+where eligible means that m is the serialized size of some q≥1. Then
+
+* PB holds iff the displayed premise is true in the standard structure for **some** k,d.
+* U plus any one such premise proves L₂. In fact just cofinally many eligible m satisfying T_k(m) suffice internally.
+* U augmented by only the standardly true displayed premises proves L₂ iff PB holds.
+
+Negation requires, respectively, a disagreement of the equivalence, a perfect-table model satisfying the indicated premise, or differing proof and window outcomes.
+
+**Sufficiency inside the model.** Suppose e is perfect. Choose an eligible m above |e| satisfying T_k(m). A uniform FP operation pads e to m by retaining all running destinations, remapping halt destinations, enlarging the serialized fields and adding unreachable states with default rows. The serialized size function is strictly increasing. The operation finds q by scanning up to m on unary input. Its verified success equality on each word has a true universal guarantee in U. The padded e' is internally perfect. F_(e') has no internal solution because any solution would project to a failure by a universal compiler check. Thus Z_k(m,e') holds, since any serving row would emit such a solution. But every internally witnessed positive F_v is served by e'. This contradicts T_k(m). This proof needs no symbol for the least unserved column, no prefix of guesses and no assumption on the uniformity of an externally chosen answer.
+
+**Standard criterion.** PB gives a k making each F_v positive, so T_k(m) holds at every length. The eligible lengths are polynomially dense by taking q=s for example and increasing d to handle small s. Conversely under failure of PB, for every fixed k,d there are arbitrarily large s and a single s-bit program e solving every positive word through
+
+    max_{s≤m≤(s+2)^d} max(N_k(m), B_k(m)).
+
+The expression is polynomially bounded in s. Take a corresponding pair-length power large enough. If a standard perfect program exists, arbitrary padding suffices. Otherwise any finite exceptional list of codes has finite failure lengths and can be absorbed by increasing the exponent, so the s can be chosen arbitrarily large. For each eligible m in the interval pad e as above. Each padded table witnesses a negative column, and serves every positive column. Thus T_k(m) fails at **every** eligible length in this interval. The argument also shows that tests on any fixed polynomially dense subsequence of eligible lengths suffice. Mere standard cofinality may not imply density and is deliberately left out of the equivalence.
+
+The third consequence follows from the first two and the polynomial-cut argument for U. In particular, the PI's alternative internal choice selecting any unserved column whenever one exists and requiring positivity on that choice suffices by the same proof. If one uses the least column graph, its existence in the relevant countermodels follows by bounded minimization using PI-89. The pure implication above is weaker syntactically and avoids minimization entirely. No strict logical separation between the schemes is asserted.
+
+**A cost tradeoff.** One can omit the positivity clause from the original *common true universal choice theory* by enlarging the charged row width. Keep m-bit columns but allow every valid row of length at most L=p(m) for a fixed polynomial p dominating m and the cost of hardwiring any answer to F_v. A stream of |a|+1 running states emits a at once on every input and accepts, with a final halt and no movement. Its code costs O((|a|+1)log(|a|+2)) and its deadline is met on F_v. Thus whenever the budget works no unserved column exists. The true universal common theory excludes tag 3, which suffices with cases 1 and 2. A standard greedy certificate now takes O((L+1)²) bits. If PB fails the polynomial cut still witnesses necessity for each such common theory and also their union with fixed polynomial operations. This is a larger external information allowance and gives no way to compute the extra rows uniformly.
+
+## D71c · Independent audit of the short-list preparation
+
+I pass A69a–c and reproduced the control `intersections 65536`. For A69a, at the distinguished prefix dimension each member of a nonempty set has isolation probability at least 1/(8|U|). At different indices Toeplitz-generated seeds are pairwise independent. For a subset of fraction ≥1/L a group of 128L² trials therefore has mean hit count ≥16L and variance at most that mean. The missed density bound 1/(16L) follows. The walk mixes even at nonconsecutive specified positions by the norm of the compressed projection. With 3T/4 missed groups the union over choices of positions costs at most 2^T(1/(8L))^(3T/4). The positive powers in the gap estimate are legitimate because the nonconstant eigenvalues of a binary additive walk are real and bounded in absolute value. The exponent exceeds the union cost wt over tuples. The empirical count threshold follows from |S|≤TK(b+1) and D=4K(b+1), including repeated entries.
+
+If every next minimum is strictly below half the preceding one through t, then D a_t≤|S|. Otherwise the surviving sample after the chosen minimum j has every individual column winning on at least half its entries. Index rounding in the final draw leaves win probability ≥1/4. The emptiness checks and postselection verification remove all sampling errors before returning. The t=1 variant discards the short cover cap but keeps the stated smaller query widths and coin bound. For A69b the second retrieval batch uses shared randomness only *after* the column list is fixed. For A69c the higher horizon is necessary. A single cover at that horizon contains a row serving all positive words at the lower horizon and exposing every lower failure on the same list. No assumption that the originally designated strong code itself appears is needed. Apply the correction in [X70d](../X/cycle70.md) and [D69a](cycle69.md) when choosing the robust intervals.
+
+**Reproduction and next test.** Run `python3 -B verify.py --lean` from atg for the integrated controls. For the finite intersection check run the Python snippet in A69. None of the controls proves these transfer statements. The main open test is to establish or refute T_k on a dense schedule without postulating its truth. Neither P≠NP ⇒ NoRef₂ nor a strict proof separation follows here.

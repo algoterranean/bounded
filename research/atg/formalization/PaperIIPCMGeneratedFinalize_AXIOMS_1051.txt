@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMGeneratedFinalize.finishWrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMGeneratedFinalize.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMGeneratedFinalize.generate' depends on axioms: [propext, Classical.choice, Quot.sound]

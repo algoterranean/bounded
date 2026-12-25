@@ -1,0 +1,879 @@
+# Research log · updated 23 December 2026
+
+[Cycle832](INTERNAL_BRIDGE_COUNTERMODEL_832.md), [X829](results/X/cycle829.md): L828/L823 one proper weak-hierarchy hull models actual Θ true and all separate fixed L_k false, via ambient bounded numeric boundary appointments with hard path omission. Exact internal implication unconditionally independent proper stages, positive TotalDec_cert unprovable; not negative conventional nonproof. Z824 genuine bare endpoint fixed-k internal bridge, E825 scalar dyadic batch equivalent to full trace, P826 vector gate adaptation of Datta orbit proof, P827 internal bridge manuscript. L830 natural parity V0(2)+subpower positive nonproof, check X831 status. [Cycle833 handoff](CYCLE_833_HANDOFF.md). User asked Oliveira relevance and regards separate weak-hierarchy nonproof paper promising.
+
+
+[Cycle822](FIXED_DEGREE_GROWTH_FRONTIER_822.md), [X821](results/X/cycle821.md): Z820 exact any-fixed-k counterexample-size criterion, least failed threshold profile, superpolynomial growth of minimal uniform size-bound exponents c_k implies genuine conventional FH model across finite hierarchy; proof forces polynomial growth even at higher levels. Z815 stronger uniform witnessed-refuter quantitative consequence in universal FP endpoint. L816 sparse hull exact finite protocols and actual PMM preamble revealing forbidden path. E817 actual two-way near-quadratic restricted storage bound and genuine exact-Q family solver. P818 quotient rectangle-density MOD restriction and dense persistence, no general AC0[p]; P819 updated conditional addendum. No Growth from P!=NP. [Cycle823 handoff](CYCLE_823_HANDOFF.md).
+
+
+[Cycle814](NATIVE_QUADRATIC_AND_BATCH_FRONTIER_814.md): [X809](results/X/cycle809.md) Z803 failure QBPoly robustly-often native n^{2+o(1)} circuits/shared subpoly advice; E804 actual step-exact auxiliary static compiler and no-reread prefix lower bound; L805 explicit P_E internally negative ambient positive, no ambient-correct solver descent; E808 actual TotalDec special prefix verdict batch iff full Q trace, global collection equivalent TV0+TotalDec, missing in original E316 hull; P806 revised compiled PMM PDF, P807 revised joint conditional manuscript. [L810](results/L/cycle810.md)/[X811](results/X/cycle811.md) continuum real-cut dense chain, c.e. iff left-c.e., no exhaustive theory classification; [L812](results/L/cycle812.md)/[X813](results/X/cycle813.md) strict effective near-linear-subpower ladder all same original rational grant profile. [Cycle815 handoff](CYCLE_815_HANDOFF.md). No unrestricted conventional P!=NP-only theorem.
+
+
+[Cycle802](JOINT_INDEPENDENCE_PROFILE_802.md), [X801](results/X/cycle801.md): user combined #1 E316/#4 PI218/#7. L798 JFH exact joint ordinary total with separately fixed-degree positive lower bounds; L799 strict augmented common subpower stage above proper union and below TV0+U; Z800 QBPoly exact initial-cut criterion (failure yields common model all three lower statements false, with P!=NP standard all true; QBPoly plus #7 yields quadratic true, ordinary negatives false). No ordinary premise from P!=NP. [Cycle797](CONVENTIONAL_ORACLE_FRONTIER_797.md), [X796](results/X/cycle796.md): complementary relative oracles separating size and witnessed selection, relative actual universal independence only; L791 negative schemes partial totalization, E792 genuine signed materialization, P793 primary publication audit, P794 conditional manuscript. [Cycle803 handoff](CYCLE_803_HANDOFF.md).
+
+
+[Cycle789](CONSTRUCTIVE_REFUTER_789.md), [X788](results/X/cycle788.md): Z786 uniform genuine FP witnessed counterexample generation necessary for hypothetical conventional lower-bound proof; additional sufficient no-generator/local finite-range premises, not implied by P≠NP. L785 old-domain elementary totalization and new-key trap, exact restricted mixed protocol. E783 actual early YES history stabilization; D784 compact exact trimmed history length; E787 actual indexed witness complexity escape. [Retrospective](manuscripts/ATG_Research_Retrospective.pdf) and [Cycle790 handoff](CYCLE_790_HANDOFF.md).
+
+
+## Initialization
+
+Work was performed on branch atg, starting at 7b5b3b99. The source was Geometry_and_Independence_Agent_Kit.zip with SHA-256 b6232c881b231349316cf76a23eea9270eb9b3f4b9baa6f0d9dabd66f4528e7f. All nine files were preserved byte-for-byte, including the manifest. All eight hashes matched. The 21-page paper was read in the full LaTeX source and checked against the supplied PDF for the model specification. The original Python controls reproduced expected.json by parsed comparison with assertions enabled.
+
+## Cycle 1 · Replication and model checks
+
+Three concurrent subagent slots were available in addition to the coordinator. G, E and R began first. L, X, D, A and Z took released slots in priority order. Each had access to the original paper, contract, work orders, ledger and suite. X implemented an independent simulator before examining checks.py. The binary transition semantics, halting emission, clamps and inclusive deadlines agreed. X recorded a text-input caveat outside the specification.
+
+G reconstructed tree cost and subset inversion and found the small labeled collision. E made the private-input cost bound explicit. R separated the scanner and two simulation layers. The coordinator examined gaps in the universal-witnessing route and developed the destination-bit certificate construction. L and Z audited the logic and strong-theory formulations.
+
+## Cycle 2 · Attack the unrestricted inference
+
+The first certificate proof used independent subcubes. D supplied the extension to mixed parities using field products and a maximization over constraint supports. The joint argument replaced the weaker contiguous-run estimate. The coordinator supplied the constant-number chunk lookup on two native tapes. D's unrelated-reply trace and reply-length obstruction exposed two different failures of the seed route. R and A constructed increasingly difficult history tests. E identified the unrestricted linear first-bit implementation on the split inputs.
+
+## Cycle 3 · Cross-review
+
+X checked the parity argument and found both a matching upper bound and the missing length qualification. The unrestricted subcube probe claim was withdrawn. Two small challenges suffice under the cap, one longer challenge without it. The coordinator combined G's action spaces with a constant-kernel argument and polynomial identities, removing equal total size in the nonsingleton rigidity theorem. X and G checked this strengthening. L's one-call observation was reconstructed by X, Z and the coordinator.
+
+## Cycle 4 · Integration
+
+The coordinator extended the gap representation to simultaneous storage by a compressed trie. E checked selected-field access and required specifying both stream endpoints. X and R reviewed the iterative variant and conditional combination with R0. Their corrections cover temporary buffering on two tapes, a length guard on nonmembers and the difference between a small constant fraction and uniform little-oh. The larger installed menu remains inaccessible to the decoder. X's preliminary end-of-cycle questions about parity are superseded by cycle3.md and cycle4.md.
+
+## Verification and packaging
+
+- Baseline controls include 1,920 weighted-tree tests, 2,951 formulas, 9,272 pure checks and 74,176 repair paths. The R exact-length experiment uses a different sample space.
+- [X's independent checks](results/X/observations.json) include 458,745 verifier pairs and all 36 scan triples. [The Fourier control](results/X/fourier.json) tests 768 signs and six mixed-constraint examples.
+- [PI controls](experiments/pi.json) include 65,535 gap round trips, 5,330 trie lookups and 2,048 four-site systems. With cuts alone there are 1,886 classes. Adding N gives the 1,952 classes in G's enumeration.
+- [Lean source](proofs/Checks.lean) verifies four finite implications only. The printed axiom lists are [saved here](experiments/lean.txt). No sorry or assumed main result is used.
+- [Verification transcript](experiments/verification.txt) records Python reruns and Lean checks. The 13-page revision was built with two pdflatex passes and rendered to check page fit. Delivery excludes scratch renders and compiler intermediates.
+
+The literature review records manuscript and theorem checks, along with gaps. The outcome is a set of reviewed mathematical arguments, conditional results, explicit obstructions and finite controls. The central implication remains open.
+## Edition 3 · branch atg · cycles 5 through 11
+
+The earlier edition was checked against its manifest before editing. Its original ZIP remains separate, with SHA-256 7a16baff20647bb63adb4fbc753221417a567f74e651eea7834ccabfbbb82b1a. The research kit and its archive under baseline are unchanged. The coordinator and at most three concurrent role agents occupied four slots. All eight roles ran. Later waves reassigned reviews across specialties.
+
+| Cycle | Work performed | Outcome and next decision |
+|---|---|---|
+| 5 | Reread the handoff, ledger, dependencies, revised paper and supporting papers. G, E, R, L, X, D, A and Z examined distinct routes. | G7 channel bounds, E5 trace charges, R5 inaccessible rows, D5 dictionary obstruction and L3c,d search criteria. PI opened the joint oracle test. |
+| 6 | X and A reviewed the oracle induction. Z checked L and L checked D and Z. | Permanently froze unqueried candidates and the whole sparse slice. E5 now uses expected fair-bit cost. Z5 accepts objectives depending on earlier tie choices. |
+| 7 | A packed tag prefixes. PI combined all scales at first touch. X audited both size endpoints. R checked PI-9. E checked G7. | Exponential fractional menus in O on whole power intervals. Exact information law at every success target. E7a kills a general one-spare extrapolation. |
+| 8 | D tested the full oracle game and all-reply interactions. L generalized the open-search elimination. G split the projected matrix factors. | Equality subgame and recursive adverse choice D8. L8 exact model test. G8 bounds cancellation and nonnegative rate. |
+| 9 | PI moved from whole-input information to port-free prefix time. X checked the weighted schedule. G gave a three-block score. E developed the tile construction and audited PI-11. | PI-10 independent of the R0 ports, without an additive time claim. G9 conditional on a matrix exponent for strict loss. PI-11 sharp limiting overlap. |
+| 10 | A reconstructed G9 without importing a numerical exponent. Z audited L8. PI implemented rational checks, packing tests and Lean lemmas. | The score at exponent two is insensitive to equal-cut differences. Expanded induction requires a suitable choice. Six small greedy approximation failures retained. |
+| 11 | PI varied tile boundaries by row, supplied a binary cost table and integer certificates through 143. E checked a different set of multiplicities. | PI-12 closes the exact nonnegative threshold for all positive integer sides. The paper, graph, ledger and handoff now cover these cycles. |
+
+### Reproduction and scope
+
+[Verification output](experiments/verification.txt) covers the baseline, earlier experiments and the new Python reports. [The new controls](experiments/batch.json) check all 20 up-sets on three bits, 11,520 joint incidences, 39,366 capped-mass inequalities and 32 bin layouts. Of these, 26 pack and six miss outside the asymptotic reserve guarantee. [The finite proof](experiments/tiles.json) uses a distinct construction. It covers 141 consecutive remaining sizes with a separate binary table. The range above 143 uses E9a. Reproduce from this directory with `python3 -B verify.py --lean` and `sh build.sh`.
+
+[Charge.lean](proofs/Charge.lean) proves only the queue charge and integer supporting line. The [axioms](experiments/charge.txt) and original four checks are logged. No Lean proof of the full generators, oracle construction, rate theorem, arithmetic consequence or NoRef₂ is claimed. The current paper has 22 pages with explicit model changes and proof pointers. The next research start is [RESEARCH_STATUS.md](RESEARCH_STATUS.md).
+**Clean replay of the second packing.** [The alternate checker](experiments/tiles_review.py) uses the E11 multiplicities and replays one tile at a time. An early batched version allocated one tile to every equally empty bin before reconsidering their new capacities. It left ten holes at n=13. This differs from best fit, which reconsiders the new smallest fitting capacity immediately. The final bit-mask implementation follows that rule and succeeds for all 141 sizes. Both independent multiplicity sets are checked on each full run. The verifier also checks ledger acyclicity and relative Markdown links.
+
+## Cycle 12 · Replication, exposure and a negative test
+
+Resumed on atg from edition 3. Verified all 124 manifest entries before editing and compared the Python plus Lean run byte-for-byte with the stored transcript. The inherited v3 archive SHA-256 was 6ec4c7ab268bc16b5c733c44cdff491ef3cae833e1eea1d250fdfd331bee0d3e. Read the handoff, proof obligations, revised manuscript, graph, ledger and relevant reviews. All eight roles worked in waves under the four-active-agent limit including the PI.
+
+* [G](results/G/cycle12.md) obtained the normalized conversion threshold. [E](results/E/cycle12.md) modeled exactly when a symbolic trace first needs an incoming symbol. [R](results/R/cycle12.md) replaced the trial controller with one that sees F and can pay for its own table.
+* [L](results/L/cycle12.md) and [Z](results/Z/cycle12.md) developed visible choices and the progress induction instance. [X](results/X/cycle12.md) audited the mirror. [D](results/D/cycle12.md) strengthened the short-reply obstruction and [A](results/A/cycle12.md) obtained disjoint time bounds on modified wrappers.
+* [PI-13](proofs/blind.md) disproved the proposed cumulative strengthening on blind wrappers. Both X and D checked the absence of formula feedback. The project moved to changed controllers and length bounds.
+
+## Cycle 13 · Locality and interpolation
+
+[PI-14](proofs/locality.md) stabilizes only the needed answer coordinates by minimizing long runs and using a high-distance transpose. [X13](results/X/cycle13.md) and [R13](results/R/cycle13.md) checked the guards, delimiter, linked storage and adaptive path variant. [PI-15](proofs/interpolation.md) improves the single-use upper bound by a discrete moment inequality. [E13](results/E/cycle13.md) reviewed G12 and PI-15 and constructed a channel beating 1/2.
+
+## Cycle 14 · Combine independent approaches
+
+[PI-16](proofs/criticality.md) used criticality to remove the intermediate interval. [X14](results/X/cycle14.md) supplied the complementary hidden permutation endpoints for short challenges. [L14](results/L/cycle14.md) audited D12 and Z12 and found the relative comparison thresholds. [G14](results/G/cycle14.md) checked the discrete bound and mixed weighted templates before completing the channel.
+
+## Cycle 15 · Same-family argument and review
+
+[PI-17 and PI-18](proofs/selector.md) combine restrictions, the permutation test and a delayed self-readable controller. [A15](results/A/cycle15.md) and [R15](results/R/cycle15.md) reconstructed the endpoint argument, amplification, low-level serialization and time transfer. [E15](results/E/cycle15.md) checked G14 and [Z15](results/Z/cycle15.md) checked L14. The PMM input was checked against the full-permutation extension, not just the preceding displayed theorem.
+
+## Cycle 16 · Many slow bits
+
+[D16](results/D/cycle16.md) checked the sequential simulation, strengthened one hard bit to a sum and recovered two tail counts by using timeouts as implicit indices. Cases with long output and small prefix are admissible. Counting a circuit's repeated output wires is essential.
+
+## Cycle 17 · Advice and explicit generation
+
+PI-19 fixes size-only advice in the spare data before sampling codes. [A17](results/A/cycle17.md) and [R17](results/R/cycle17.md) checked the quantifiers and explicit sorting costs. R17 also removes the squared correction penalty given a computable cap. [D17](results/D/cycle17.md) handles unrestricted tape length by storing a retrieval table for any small predetermined set of addresses. The union bound across runs is weaker than a pointwise conclusion.
+
+## Cycle 18 · Final adversarial review and finite checks
+
+[A18](results/A/cycle18.md) reviewed the communicated D17 fixed-set argument with a power saving and the R17-L enumeration bound. The PI audited D17's full block-indexing version, output surrogate and common-stream hypothesis. Earlier report labels such as “proposed” reflect the stage of submission. See the ledger for the current classifications. The analytical compiler has no whole-machine Lean certificate.
+
+* [blind.py](experiments/blind.py) checks tags, exact v1 parsing, uniqueness and menu order for 12 parameter choices, without simulating an asymptotic universal interpreter.
+* [locality.py](experiments/locality.py) checks 1,357,767 guarded completions, every one of 4,096 erasure masks for a small concatenated generator (first rank loss at six), and 2,592 relabelings on three points. [Hybrid.lean](proofs/Hybrid.lean) proves the adjacent-change and two-response list steps, assuming the disjoint-edit alternative. It does not prove PMM hardness or a circuit lower bound.
+* [retrieval.py](experiments/retrieval.py) checks 6,986 sets. The first samples were handled in one level. A union of two complementary five-dimensional subspaces forces a genuine collision in the first eight-row linear hash and tests the second level.
+* [R's device controls](results/R/cycle12.py) exercise 98,124 transitions and 120,960 mirror slots. [E's trace controls](results/E/cycle12.py) include 59,049 ternary words and 128 traces.
+* [geometry4.py](experiments/geometry4.py) executes the three template and inventory snippets, tests 16,807 inventory instances and 78,125 integer interpolation cases, and checks the exact rational lower example.
+
+The full test transcript is [verification.txt](experiments/verification.txt). The interim build through Cycle 18 included 111 ledger records and a 31-page paper. The edition 3 and first archives remain separate. The delivery manifest excludes temporary TeX output. Reproduce the release in a clean directory using the instructions in [RESEARCH_STATUS.md](RESEARCH_STATUS.md).
+
+## Cycle 19 · The switch between two candidates
+
+The first handoff test yielded a further proof, so the PI reopened review with A, D and R. PI-20 pins both original and edited short outputs, then selects a globally shortest eligible length among remaining candidates on the feasible set. [A19](results/A/cycle19.md) identified that the original path budget near H was too small. Increasing the number of evaluations while keeping the number of decoded bits small pays for the short pins. [D19](results/D/cycle19.md) checked eligibility without W₂, and [R19](results/R/cycle19.md) verified buffered native trials. PI-21 uses A's shared trie in place of many short trials.
+
+## Cycle 20 · Polynomial lists
+
+PI-22 reads a whole child address at a permutation endpoint. Sensitivity can be bounded by conditioning on fair base words and union over nonzero XOR masks. [A20](results/A/cycle20.md), [D20](results/D/cycle20.md) and [R20](results/R/cycle20.md) reviewed exponents, native destinations and the restriction order. Individual banks lose a K⁴ factor in the horizon.
+
+## Cycle 21 · An affine set of successful completions
+
+In [PI-23](proofs/lists.md) an entire dyadic scale uses one matrix. Retain the earlier payloads as affine constraints and use full rank after ordinary pins on the current scale. Earlier scales only need consistency. This improves K⁴ to K² and gives a quantitative count of the final set. The proofs in [A21](results/A/cycle21.md), [D21](results/D/cycle21.md) and [R21](results/R/cycle21.md) cover rank, probability and implementation. The variants use different safe choices of constants. The coordinator proof fixes a common choice.
+
+[lists.py](experiments/lists.py) checks 71,200 trie answers, 24,576 hybrid edits and 40,320 successive affine installations on a binary simplex generator. The final edition 4 supersedes the interim Cycle 18 build. It includes 117 ledger records, a 33-page paper and a Cycle 22 handoff. No unrestricted separation or independence result is claimed.
+
+## Edition 5 · Initialization
+
+Resumed on atg from edition 4. Verified the 178-member v4 package and 177 manifest entries, compared the inherited Python and Lean transcript and inspected the v4 manuscript and review records. Kept the source archive, original extracted kit and prior releases. The active-agent limit was three researchers plus the PI. G, E, R, L, X, D, A and Z ran in waves with follow-up assignments.
+
+## Cycle 22 · Independent attacks
+
+R and X investigated signed-compatible supports. PI and X derived the independent-row obstruction. E and A rebuilt the sequential simulation. D examined the separation premise over actual windows. G tested attainment at 65/92. L and Z investigated whether explicit trace existence changes the logical problem. These branches use distinct models and assumptions.
+
+## Cycle 23 · Audit and synthesis
+
+E reviewed the finite fidelity obstruction and the persistent-start accounting. L and Z reviewed D's model with fresh constants. PI spaced product transitions so that even a slowly divergent demand can reconstruct short successes. Z combined this with D's countermodel and L checked the one-missing-step invariant. A shallow function naming a full trace would invalidate this construction.
+
+## Cycle 24 · Drop the positive trace
+
+L reduced the capped negative test to finite adaptive attempts with successful transcripts. PI, X and R extended the range using sparse assignment fields and averaging over remaining endpoint lists. X and R checked separate timed verification schedules. A cumulative timing argument with unbalanced literal returns would leave trace construction unjustified.
+
+## Cycle 25 · Go beyond linear length
+
+X and PI used fresh restrictions on a stage's raw bits, identified relevant coordinates by pairs of paths and routed around spoiled groups with cyclic shifts. R supplied the native two-tape trace implementation. Use the corrected large width for short records too. PI-27 reaches every fixed exponent below two. Directly exposing an arbitrary linear preimage to later steps would require a shallow parity computation that the argument does not supply.
+
+## Cycle 26 · Cofinal models and shrinking losses
+
+PI and X recomputed previous programs using one validity bit across polynomially related sizes. L checked the hull, quantified coefficient and stronger truth premise. R, PI and X used public shift lists, random support probes and expected support to allow any superpolylogarithmic subpower gap. The common-multiple certificate gives pure examples. X26d's uniform nonproof requires a nonstandard exponent. This leaves the fixed-exponent problem open.
+
+## Cycle 27 · Integration and controls
+
+Added three Lean lemmas and two Python control suites. The checks include 384 full width-three pivot histories, 2,181 assignment cases, 504 nonempty toy machine runs, 3,456 decision trees and 65,536 shifted routing cases. Fixed a relative reference in R24 detected by the link audit. Updated the 155-entry ledger and the 42-page fifth edition. The archive verification procedure checks all member digests, reruns the tests and rebuilds the PDF in a new directory. No claim of full mechanization or resolution of NoRef₂.
+
+## Handoff before Cycle 28
+
+The accepted direction keeps P ≠ NP ⇒ NoRef₂ primary while G, E, L and Z investigate VTC⁰ in parallel with the ongoing R, D and A work. X reviews both routes. The PI compares them after Cycle 30. [TC28-PMM](CYCLE_28_HANDOFF.md) is the 156th ledger entry and remains an unresolved proof obligation. This is a scheduling and documentation change. Cycle 28 has not been run. The fifth-edition paper and all prior proofs remain unchanged.
+
+Use the [restart prompt](RESEARCH_STATUS.md) and [role assignments](CYCLE_28_HANDOFF.md) to begin.
+
+## Cycle 28 · Baseline and reconstruction
+
+Started on branch atg at 1f3cc0c7 with the separately prepared handoff in place. The v5_cycle28_handoff archive has SHA-256 44864b2948b46bd6ce10c4945b1ca9fc66ea8f01b68322aa94c6a7856f1aff8f. Its 204 manifest entries verified, and the baseline verification including Lean reproduced the saved transcript exactly. Kept the live handoff and the original nine kit members. The PI and three concurrent worker slots ran the eight roles in waves, starting G, E, R. L and X reconstructed the transfer and machine. D tested actual hard seeds, A audited fixed polylog losses, Z developed the counting dialogue. Reports retain their authors' initial status. The ledger gives the integrated dispositions.
+
+## Cycle 29 · Exchange and attack
+
+G and A identified failure selectors for proposed extensions of shifted parity. E audited them and tested input-dependent matrices. R provided a semantic rank result with expensive external search. D and X examined the nonuniform proof obstruction and competing descriptions. The PI tested the premise of freely available traces via one interpreter and an FP-generated substructure. L and X checked the uniform and nonuniform distinction. Z generalized the counting implication to mixed prefixes. E and X reconstructed the first-touch argument and nonuniform cover. The original TC28-PMM obligation is resolved by E28a. No lower bound is implicit.
+
+## Cycle 30 · Reassessment
+
+The PI replaced enumeration by charged lists for PI-31. E and X independently audited the new proof and Z's two reductions to standard theories. [E30](results/E/cycle30.md) and [X30](results/X/cycle30.md) also checked the positive conservation argument including unbounded number parameters. Keep NoRef₂ primary, target actual witness coverage and the bare uniform dialogue. Maintain VTC⁰ selectively. The original arithmetic extension would need a threshold separation or a new obstruction, while the current product families have explicit easy negative challenges.
+
+## Cycle 31 · Strengthening and release
+
+The PI restricted the universal trace grant to a positive power prefix on one always-successful program. E checked the accepting modification and Z checked the internal padding condition, including zero commands. No such padding is justified for a selected challenge. Added local Lean proofs, serialized-machine and coding tests, earlier agent controls, 35 ledger rows, and §§42–49 of the paper. The [Cycle 32 handoff](CYCLE_32_HANDOFF.md) replaces the historical Cycle 28 instructions above. Verify any distribution against its own manifest before editing. The clean verification transcript is [included](experiments/verification.txt).
+
+## Cycle 32 handoff · prior to research
+
+The user selected a progressive investigation of stronger theories toward PV₁. This changes the allocation recorded at Cycle 30. The [revised guide](CYCLE_32_HANDOFF.md) starts with uncapped L⁻ in V⁰ and the parity comparison V⁰(2). The approximate effort split is 50% for the hierarchy, 30% for geometry and ATG, and 20% for direct work on P ≠ NP ⇒ NoRef₂. The previous edition's 227 hashes and verification transcript matched. H32-PAR is a new open question, bringing the ledger to 192 rows. The original edition 6 archive, paper and completed proof records remain unchanged. Cycle 32 has not been run.
+
+## Cycle 32 · 21 December 2026 · parity and the initial interval
+
+Verified the Cycle 32 handoff against the 227-entry manifest and reproduced the archived verification transcript including Lean. Its archive SHA-256 was `e64ea1879e7d74477ce406ead81e0a960fc7bd3827dd5127c7dc6329b83f7d72`. Worked on branch `atg` with the existing Cycle 28–31 work retained. Ran G, E and R first, then L, X, D, A and Z as slots freed. The PI worked independently on the mixed cutoff. [E](results/E/cycle32.md) proved H32-PAR in both directions and gave a restricted heap computation. [L](results/L/cycle32.md), [X](results/X/cycle32.md) and [Z](results/Z/cycle32.md) checked the conventions. [G](results/G/cycle32.md) and [R](results/R/cycle32.md) developed separate affine tests. [A](results/A/cycle32.md) detected the dense allocation error, now corrected. [D](results/D/cycle32.md) reviewed X29a and proposed a gap argument.
+
+## Cycle 33 · what a positive prefix adds
+
+The [PI-34–35 proof](proofs/boundary.md) combines the short success installation with an independently relabeled permutation product. The order of fixing products and coins is essential. Truncation and repair turn the fixed surplus into the original L⁻ question. [L33](results/L/cycle33.md) reconstructed this repair and checked [Z32a](results/Z/cycle32.md) at the exact PV₁ translation. Developed the graded checkpoint argument using the two fixed machines. No arbitrary-selector coverage assumption was accepted.
+
+## Cycle 34 · parity nonproof and diagnostic
+
+[L34](results/L/cycle34.md) and [X34](results/X/cycle34.md) checked the finite-field calculations and the forced-floor reduction. [Z34](results/Z/cycle34.md) and a separate L construction compiled input-independent circuit schedules. [PI-36](proofs/graded-traces.md) yields two dense strict families. [PI-37–38](proofs/long-failures.md) produce conditional parity independence with a stronger quantifier and identify full trace existence even without any failure demand. At review the main obstacle was now the number of additional steps after the copied short execution. The team continued to Cycle 35 to test whether this obstacle has an exact logical cost.
+
+## Cycle 35 · short paths and pointwise comparison
+
+[Z35](results/Z/cycle35.md) and [L35](results/L/cycle35.md) supplied bounded arithmetic and graph checks. [X35](results/X/cycle35.md) supplied the converse construction and reviewed the missing global step. [PI-39–41](proofs/paths.md) give the pointwise equivalence at cutoff zero and the finite-field separation from parity or counting. The comparison at a near-square cutoff needs a different technique because the trie cannot enumerate that interval. The [Cycle 36 handoff](CYCLE_36_HANDOFF.md) identifies this as H36-PATH and keeps the success-only problem primary.
+
+Edition 7 adds §§50–58, four PI proof records, 15 individual reports, six local Lean files in total and seven new executable controls. The ledger retains the first 192 entries, appends 37 research and verification entries and opens H36-PATH as row 230. [The transcript](experiments/verification.txt) records the checks. [Boundary.lean](proofs/Boundary.lean) certifies only local implications. The finite timer and path tests do not execute the asymptotic R26b installation. The original kit and previously distributed archives are unchanged.
+
+## Cycle 36 · 21 December 2026 · launch and H36-PATH
+
+On branch `atg` verified all 255 hashes, reproduced the complete Python and Lean transcript, and compared 256 archive members with the working tree. Edition 7 SHA-256 was `026be7bd842f6e7d592345e77915a52e8aba2f92b67e5a13b7df42dc69545bca`. Kept the existing local releases. Ran G, E and R, then L, X, D, A and Z as worker slots became available. The PI first considered distributions over short solvers and then replaced the hardness assumption by the two-choice construction in [PI-42](proofs/hidden-choice.md). [E36](results/E/cycle36.md) audited early size cases. [L36](results/L/cycle36.md) checked the cutoff and suggested common banks. [X36](results/X/cycle36.md) checked continuation and the modular extension.
+
+## Cycle 37 · remove the global hardness hypothesis
+
+[PI-43](proofs/comparison.md) produced Q without logarithmic paths. Reversing the construction required keeping a cofinal family of short solvers while adjoining arbitrarily long negative witnesses to **all** terms. PI-44 uses independent arrays compatible with the earlier installation, with separate bounds for all code words and for shallow trace tests. [Z36](results/Z/cycle36.md) used a residual distribution to extend the search argument to stronger nonuniform classes. G, A and R exchanged [collision](results/G/cycle36.md), [distributed prediction](results/R/cycle36.md) and [constructive](results/A/cycle36.md) arguments. [D36](results/D/cycle36.md) changed the coding construction to improve the exponent at fixed larger width.
+
+## Cycle 38 · share the recurrence
+
+[PI-45–46](proofs/common-failures.md) use sparse checks and one running parity to replace the superpolylogarithmic overhead by a constant factor. [X38](results/X/cycle38.md) reviewed sensitivity and the Z36 argument and constructed the small-coefficient per-pair solution. [R38](results/R/cycle38.md) checked A36 and handled adaptive paths and unknown labels on smaller schedules. The strict difference between agreement on hidden predictions and unconditional coverage survives.
+
+## Cycle 39 · remove the positive prefix and check endpoints
+
+[PI-47](proofs/negative-caps.md) proves two-sided independence for the indicated eventual negative caps. [L39](results/L/cycle39.md) supplied the explicit-list model and polynomial-cut criterion. [G39](results/G/cycle39.md) audited the two model polarities. [E39](results/E/cycle39.md) made the per-pair construction internal to V⁰. [X39](results/X/cycle39.md) checked the clocks and strict width inequality. [A39](results/A/cycle39.md) verified the interval ordering. [D39](results/D/cycle39.md) reviewed D32a and D36a, with two further proposals pending. The allocation remains hierarchy first. The next test [H40-SQUARE](CYCLE_40_HANDOFF.md) concerns a single table confronted with all short challenges.
+
+Edition 8 preserves the first 230 entries and adds 39, including the new open question. The paper adds §§59–68. The [transcript](experiments/verification.txt) includes six new finite controls and four additional local Lean lemmas. The tests do not mechanize the compactness arguments, construct the asymptotic installed table, or verify the main implications in a proof assistant.
+
+## Cycle 40 · Baseline and three waves
+
+Checked atg, 283 edition 8 manifest entries, 284 ZIP members and the exact Lean-inclusive transcript before editing. The v8 archive digest was 367228080d37c7a521a1872031269d915478a875197e7f764f73fcb2e51eaa52. Retained earlier working changes. Three simultaneous workers alongside PI ran G/E/R, L/X/D and A/Z with overlap. PI separated the search and decision formulations and proposed masked circuits. X simplified header edits by restricting data and header together. E obtained simultaneous J-list bounds. R, A and D developed constructive and gap results. G identified a proposed spectral obstruction.
+
+## Cycle 41 · Review and failed totality attempts
+
+L introduced the two-branch proof, checked by Z and X. X obtained totality at one nonstandard length. PI, X and L tried rollback and successive oracle restrictions. The [counterexamples](COUNTEREXAMPLES.md) retain the unresolved dependence between scales. R reviewed A and D, improving the distance threshold and learning across changes of equations.
+
+## Cycle 42 · Compressing trials
+
+PI proposed dyadic expansion of anchor records followed by direct verification. E and X obtained independent linear-size implementations and exchanged the duplicate-removal rule. PI integrated syntax and the decision projection. X audited Z's exact criteria. The earlier equality construction remains useful for comparison and the one-length theorem.
+
+## Cycle 43 · Guess bounds and synthesis
+
+G checked R41 and strengthened the PI guessed-input model to explicit lists. PI verified the full execution diagnostic with a direct cut proof, consolidated PI-48–52, and added finite controls and four Lean lemmas. The [next guide](CYCLE_44_HANDOFF.md) keeps both the totality and native tests active. No step claims standard SAT hardness or the unrestricted selector implication.
+
+## 22 December 2026 · Edition 10
+
+Before editing on atg, matched the edition 9 archive (SHA-256 72e5b5292e17877ce7b0957d023ff493c1778a4698f24693b6bae41924b39d55) with the workspace. All 302 distinct members matched, all 301 manifest entries passed and the verification transcript with Lean reproduced byte for byte. Existing uncommitted earlier cycles were retained. All eight roles ran in waves with three worker slots alongside the PI.
+
+* **44.** Reviewed the single-length construction and the smaller-oracle objection. [PI-53](proofs/robust44.md) freezes replies while testing edits and [PI-54](proofs/total44.md) rolls back tentative rejection. X, L and Z checked the two steps. G, R, D and A examined prediction, actual labels and hard inputs. E attacked width. H44-TOTAL resolved.
+* **45.** [PI-55](proofs/near45.md) uses stretched scale gaps to reduce cofinal overhead. [X45](results/X/cycle45.md) checked criticality with the external sizes and the independent power-gap alternative for every large length.
+* **46.** L, E and D examined diagram transfer, compressed keys, occurrence and mixed moment orders. [PI-56–58](proofs/intervals46.md) give the two-sided extension and interval argument.
+* **47.** [X47](results/X/cycle47.md) corrected the cost of global anchor IDs. [Z47](results/Z/cycle47.md) checked bounded preservation in a union and [A47](results/A/cycle47.md) obtained the public parity-check criterion.
+* **48.** [E48](results/E/cycle48.md) and [X48](results/X/cycle48.md) independently accounted for the native resources. The one-table schedule survived. The disjoint-interval proposal leaves gaps.
+* **49.** [L49](results/L/cycle49.md) checked the endpoint polarity. [E49](results/E/cycle49.md) removed the width condition for occurrence-limited inputs. [X49](results/X/cycle49.md) reviewed the combined native construction and [L49-R](results/L/cycle49-review.md) the circuit variant. See [PI-59–61](proofs/native48.md). The 362-row checkpoint was superseded before release.
+* **50.** The PI proposed using a represented list of queries for nested computation prefixes. [E50](results/E/cycle50.md) supplied a bounded-occurrence compiler. [L50](results/L/cycle50.md) and [X50](results/X/cycle50.md) independently reviewed the bare language, equivalence to comprehension and capacity conditions. L checked the short parameter construction for PI-64. See [PI-62–64](proofs/aggregation50.md). The stronger execution grant is now a separate consistency question.
+
+Edition 10 retains the first 307 ledger rows. The 94-page paper adds §§78–93. [Tests](experiments/verification.txt) include selected local Lean proofs, 32,768 finite rollback cases and diagnostics for masks, cursor arithmetic, duplicate removal and prefix compilation. The [current handoff](CYCLE_51_HANDOFF.md) resumes at Cycle 51.
+
+## Edition 11 · 22 December 2026 · Cycles 51–56
+
+Before changing files, confirmed branch atg with inherited uncommitted work. Edition 10 ZIP SHA-256 was 42b5e247b5274fcc78008d857413ebf053ddd9ef412f3fcf2b7d74355b86b5d9. Matched its 338 members to disk, checked 337 manifest entries and reproduced the Python and Lean transcript. Retained the archive. All eight roles participated in waves with the PI and up to three workers.
+
+* **51.** [G](results/G/cycle51.md), [E](results/E/cycle51.md), [R](results/R/cycle51.md), [L](results/L/cycle51.md), [X](results/X/cycle51.md), [D](results/D/cycle51.md), [A](results/A/cycle51.md) and [Z](results/Z/cycle51.md) investigated parity, adjacent intervals, mixed labels and the general execution grant. PI-65–68 use L's expansion, X's simultaneous size analysis and Z's comparison of stronger theories. D checked R's sampled-square argument.
+* **52.** [G](results/G/cycle52.md) replaced the preprint-dependent route with rank transfer. [X](results/X/cycle52.md) and [L](results/L/cycle52.md) connected compact keys to missing decision vectors. The PI worked out the modal product bound and topological replay.
+* **53.** [E](results/E/cycle53.md), [X](results/X/cycle53.md) and [Z](results/Z/cycle53.md) reconstructed the estimates, physical costs and prime-power interpretation independently. Recorded [PI-69–72](proofs/parity53.md).
+* **54.** [E](results/E/cycle54.md) gave the native two-tape realization. [X](results/X/cycle54.md) and [L](results/L/cycle54.md) reviewed the single-endpoint argument and the execution criteria. The PI checked the first edit of each protected discrepancy.
+* **55.** [A](results/A/cycle55.md), [X](results/X/cycle55.md), [G](results/G/cycle55.md) and [Z](results/Z/cycle55.md) tested sharp assignment-set keys, graph coding, partial answers, oracle dimensions and the SAT collection grant. X also checked D51a. Recorded [PI-73–76](proofs/compact55.md). The G55b tuple construction led to one additional cycle.
+* **56.** The PI tested the fixed-fraction converse by correcting disjoint errors and by induction on ordered prefix ranks. [G](results/G/cycle56.md) eliminated counting altogether for freely chosen addresses. [L](results/L/cycle56.md) proved the exact arbitrary-predicate barrier. X independently checked the tuple costs, guards, free concatenation and sorted versions. Recorded [PI-77](proofs/correction56.md).
+
+The 106-page paper adds §§94–105. The ledger preserves 371 previous entries and adds 57. [Controls](experiments/verification.txt) include parity margin and token arithmetic in Lean, rank and offset tests, 32,000 patch checks and 46,080 finite correction cases. Resume with [Cycle 57](CYCLE_57_HANDOFF.md).
+
+## Edition 12 · 22 December 2026 · Cycles 57–61
+
+Confirmed branch atg and inherited local modifications before changes. Checked edition 11 SHA-256 18386ceaef67f2cf618291b571d78e76fe90c738a9bc47b0b06449d27d326ac4, CRC and exact contents of all 369 members, 368 checksums and the Python and Lean transcript. Read the Cycle 51 and 57 guides and the current records. Used eight research roles with three workers alongside the PI, rotating roles as slots opened.
+
+* **57.** [G](results/G/cycle57.md) and the PI used weighted clipped frequency scores for simultaneous equations. [X](results/X/cycle57.md) replaced the raw trit sums by XORs of majorities. [E](results/E/cycle57.md) reached restricted longer intervals. [A](results/A/cycle57.md) audited E and developed the near-coset estimate. [R](results/R/cycle57.md) obtained the cube obstruction on real labels. [L](results/L/cycle57.md) connected approximate predictions with Eval. [D](results/D/cycle57.md) found the change of length through external coverage. [Z](results/Z/cycle57.md) checked and extended the PI's bounded elementarity and native advice arguments.
+* **58.** [L](results/L/cycle58.md) reconstructed the common-size dichotomy and flag agreement. [G](results/G/cycle58.md) checked X57 and developed the systematic code. The PI used a cap on the entire earlier slot and simultaneous removal of many binary pivots to charge all past wire changes only once.
+* **59.** [X](results/X/cycle59.md) checked L and Z and gave a randomized NP-oracle common advice algorithm. [E](results/E/cycle59.md) transferred an endpoint construction to a whole interval by padding. [L](results/L/cycle59.md) audited joint counts and found the short-reply extension. See [PI-78–81](proofs/ascent57.md).
+* **60.** [D](results/D/cycle60.md) audited the combined trit and majority estimate, extended the argument to unequal lengths and checked auxiliary operation costs. The likelihood mean term must be retained at the smaller sizes.
+* **61.** The PI enlarged the challenge list relative to the execution allowance and combined it with the common interval. [X](results/X/cycle61.md) checked the construction and proved the fixed-fraction obstruction for extractable keys. [L](results/L/cycle61.md) verified the elementary bounded parts and the shorter-list variant. [A](results/A/cycle61.md) reviewed the unequal-size argument and larger interfaces. See [PI-82–84](proofs/collection61.md).
+
+The paper adds §§106–117, reaching 118 pages. The ledger appends 46 entries after the original 428. The [test suite](experiments/verification.txt) now includes finite four-by-four covers, mixed cubes, grid selections, pivot changes, sampling and clipped-score checks. [Lean](proofs/Ascent.lean) checks halving and local descent. No proof assistant certificate of the full argument or novelty claim is implied. The [next handoff](CYCLE_62_HANDOFF.md) keeps the uniform and nonuniform objectives separate.
+
+## 22 December 2026 · Edition 13 · Cycles 62–66
+
+Before editing, confirmed branch atg and existing local changes. Edition 12 SHA-256 was 22748dbd90b8825f003eda1613c841f0c41c90a41e8c0935eb4bfc987c97a275. Matched all 391 archive members, 390 manifest entries and exact Lean-enabled transcript. Read the handoff and research record. Used three worker slots plus the PI, with all eight roles across waves.
+
+* Cycle 62. G replaced the joint slot estimate by systematic plus check columns. E implemented the sparse transpose on two tapes. R proposed the kernel filtration with explicit offset trials. The PI pursued eliminating good-length flags.
+* Cycle 63. L checked the unary list theory and obtained the prefix version. X checked G and E and found the fixed-topology tree obstruction. D checked R and diagonalized against deterministic oracle generation.
+* Cycle 64. A and PI derived the asymmetric sampling bound and alternating oracle walk. X reconstructed the transcript argument for untagged lists. Z connected internal existence to Jeřábek's theorem and the perfect-table countermodel to the bounded hierarchy. The PI combined native and circuit criteria in one unary choice theory.
+* Cycle 65. The direct PV compiler and bisection argument was independently reconstructed by L. X and PI corrected the tiny-input time problem and obtained linear advice bounds via sparse lengths and shared suffixes. The probability-one estimates must precede intersection with the horizon event.
+* Cycle 66. D checked the sparse example and found the opposite selector polarity plus a query-address cost bound. The PI checked the two logical routes and their compiler premises, integrated the ledger and paper, and added finite and Lean checks. Retained all prior reports and proofs. No unrelativized separation or new independence for the original sentence follows.
+
+[Continuation](CYCLE_67_HANDOFF.md) · [Integrated results](INTEGRATED_REPORT.md) · [Verification transcript](experiments/verification.txt).
+
+## Edition 14 · 22 December 2026
+
+**Baseline.** On branch atg, starting commit 74f76010, verified edition 13 before changes. SHA-256 of the earlier archive was 4b367d3747ba291891c44b838a9a4f83ce87ee0e3c843589407ea4f8ce72bc7e. All 408 manifest checks passed and the 409 archive members matched the workspace. The Lean-enabled run reproduced the transcript. The first 514 ledger records and all previous reports, handoffs, proof files and original material are retained.
+
+**67.** G, E and R attacked the geometry questions concurrently. [G67](results/G/cycle67.md) grouped pivot replacements to amortize transcript degree. [E67](results/E/cycle67.md) treated sparse order and dynamic probe evaluation. [R67](results/R/cycle67.md) charged an offset payload and pruned scales below the trie. PI investigated which length information a perfect internal solver needs.
+
+**68.** [L68](results/L/cycle68.md) identified the common missed word criterion and re-audited PI-89. [X68](results/X/cycle68.md) tested both tally claims and dynamic layouts. PI combined the order argument with the increasing-tuple question and developed the alternative batch-count argument.
+
+**69.** [A69](results/A/cycle69.md), [D69](results/D/cycle69.md) and [Z69](results/Z/cycle69.md) tested short competitions, hard stretches and local comprehension. D also checked R. PI developed the two-hint comparison and the joint grant model, then integrated the single-list improvement.
+
+**70.** [X70](results/X/cycle70.md) checked the main arguments and corrected the far-end estimate. X established the extraction lower bound and one-length checkpoint iteration. PI separated the legality, uniformity and truth costs in the unary test.
+
+**71.** [D71](results/D/cycle71.md) reviewed the competition bounds and removed named choice from the dense test. [L71](results/L/cycle71.md) attacked the first-disagreement argument and transfer to a ground hull. PI integrated [PI-90](proofs/intervals69.md), [PI-91](proofs/local69.md), [PI-92–93](proofs/selection70.md), ten groups of [small controls](experiments/local69.py) and four [Lean lemmas](proofs/Local.lean). The branch remains open at H72-UNIFORM and H72-DEVICE. See [the handoff](CYCLE_72_HANDOFF.md) for the next tests. Use the packaged transcript and manifest for reproducibility.
+
+**Cycle 72 handoff revision.** Direct PV₁ unprovability now takes priority, followed by testing PI-89 for each fixed exponent. H72-UNIFORM and H72-DEVICE continue in parallel. The revised guides and updated verification metadata are packaged separately. All Cycle 71 results and the original edition 14 archive are preserved. This is a change of direction before Cycle 72 begins.
+
+## Edition 15 · 22 December 2026
+
+Before editing on branch atg at 1e3b25b0, checked the revised edition 14 handoff archive with digest a2e36dd857440465fefaf0add6069d57bc856701c497febe849265e891c95ff1. All 426 members matched the tree, all 425 manifest entries passed, and the fresh Lean-enabled verification transcript matched. The first 555 ledger rows and earlier proofs, reports and handoffs remain historical records.
+
+* **72.** [L](results/L/cycle72.md) separated a derivation of correctness from ordinary successful computation. [Z](results/Z/cycle72.md) and [X](results/X/cycle72.md) checked the fixed-k extension, decision semantics and syntactic traps. PI recorded [PI-94](proofs/fixed72.md).
+* **73.** [A](results/A/cycle73.md) analyzed true deterministic unary premises and the cost per clock reply. [D](results/D/cycle73.md) attacked the short dialogue. [R](results/R/cycle73.md) improved the cost of encoding a supplied answer. PI distinguished [full-clock comparison](proofs/clocks73.md) from [round cost](proofs/dialogue73.md).
+* **74.** [G](results/G/cycle74.md) grouped prior response tests for the internal device. [E](results/E/cycle74.md) examined joint evaluations and the exact native conversion. [X](results/X/cycle74.md) challenged the [PI prefix model](proofs/prefix74.md), then extended the floor analysis.
+* **75.** [L](results/L/cycle75.md) audited the deterministic tally proof and developed the shared-pair extension. PI completed [PI-99](proofs/catalogue75.md). [Z](results/Z/cycle75.md) extended the prefix analysis to stronger theories under additional assumptions. [X](results/X/cycle75.md) checked G and E, making the current decision cost explicit and deriving the batch tradeoff.
+* **76.** [A](results/A/cycle76.md) audited [PI-100](proofs/floors76.md), the common-pair test and dialogue. [D](results/D/cycle76.md) audited the prefix model and residual coding, then investigated unknown runtimes. [G](results/G/cycle76.md) checked the batch proof and proposed a sparse-edit refinement.
+* **77.** PI used bounded evaluation on boxes, then timeout queries to prove [PI-101–102](proofs/stretches77.md). [Z](results/Z/cycle77.md) obtained a common schedule depth. [X](results/X/cycle77.md) checked all valuations and the transfer, including independent computation of runtime bounds. G76b and Z77b await review. Recorded 16 groups of [finite controls](experiments/clocks72.py) and six elementary [Lean checks](proofs/Clocks.lean). See the [Cycle 78 handoff](CYCLE_78_HANDOFF.md).
+
+No complexity separation premise entered the fixed-k comparison or the prefix nonproof. P ≠ NP supplies standard truth for the two-sided independence conclusion for the prefix formulation. Direct PV₁ nonproof for L₂, the universal refuter problem and the simultaneous device endpoint remain open.
+
+**Cycle 78 handoff revision · 22 December 2026.** Fixed quadratic PV₁ nonproof is first, the PI-99 proof-complexity audit second and the PI-95 full-clock question third. The [revised guide](CYCLE_78_HANDOFF.md) requires comparison with the earlier project and external literature before novelty claims. PI-97 reproduces the successful-trace mechanism of `doc/plan/tensor_pv1/05_STRATEGIES.md` and Paper 5 in the ATG presentation. Its proof status stands. This correction concerns prior work and scope. No Cycle 78 research has run, and the original edition 15 archive, paper, proof records and 620 ledger rows are preserved.
+
+## Edition 16 · Cycles 78–84 · 22 December 2026
+
+**Baseline.** Resumed on atg at 1e3b25b0 with uncommitted edition 15 work present. Before edits verified the revised edition 15 handoff, SHA-256 99ff27c18be14079368360e9f037d95ee7a77ced80ee0e53b899d9ae64638889. All 453 members matched, the 452 manifest entries checked and the fresh Lean-enabled verification transcript matched. Preserved both older ZIPs. PI-97 remains a reproduction.
+
+| Cycle | Work and reassignment |
+|---|---|
+| 78 | PI and L, X, Z audited the fixed proof target, earlier project arguments, PI-99 and full clocks. L found the correction terms. Z isolated the exact powers a full solver would force. |
+| 79 | D, R and A pursued the semantic versus proved seed distinction, actual recovery and seeded proof checks. PI-103 combined repair with dense unary tests. |
+| 80 | G and E tested compression, the circuit endpoint and the cost of R's decoder. PI-104–105 replaced the attempt to handle just one more proposal with a compactness argument for all standard indices. |
+| 81 | X and Z returned to attack the certificate, repair and advice proofs. PI-106 charged universal replay to the actual printed output, saving a power of k. |
+| 82 | R and G returned for independent checks of the encoder, exact-length advice and full vectors. PI-107 tested hardness versus randomness at logarithmic lengths. |
+| 83 | D and L checked the generator, interval padding, advice collisions and the common compressor list. D combined coherent tables and simultaneous failures. |
+| 84 | PI-108 combined the seeded proof conditions. A independently checked the internal and randomized rows and D83b. A84 adds a randomized witness-construction branch. G82b awaits separate review. |
+
+The eight roles contributed fifteen [reports](results/) across the waves. Six PI proof records and 59 ledger entries were added. The [finite controls](experiments/repair78.py) include the role examples. [Repair.lean](proofs/Repair.lean) checks the discard budget and one arithmetic inequality. The principal arguments remain mathematical proofs reviewed within the team. No L₂ nonproof or NoRef₂ consequence of P ≠ NP is claimed. See the [integrated report](INTEGRATED_REPORT.md) and [Cycle 85 guide](CYCLE_85_HANDOFF.md).
+
+**Cycle 85 handoff revision · 22 December 2026.** Restored arithmetic tensor geometry alongside direct PV₁ independence. The first joint test compares shared and duplicated lemmas in PI-108 certificates under the transformations available to actual proof systems and machines. [The revised handoff](CYCLE_85_HANDOFF.md) assigns all eight roles, keeps fixed L₂ active independently and places full clocks and the circuit endpoint in reserve. No Cycle 85 research has run. The paper, proof records, ledger and original edition 16 archive remain unchanged.
+
+## Edition 17 · Cycles 85–91 · 22 December 2026
+
+Verified the revised edition 16 archive on branch atg at 1e3b25b0, SHA-256 49e0ba1b946d54b841c53a58420ce9830cc9cbc67c4f40e3f5f460e89fbc67ad. Before editing, all 477 members matched, all 476 manifest entries passed and the Lean-enabled transcript reproduced exactly. Prior edition 15 and 16 work was present and uncommitted.
+
+| Cycle | Work and reassignment |
+|---|---|
+| 85 | G studied G4 with errors, A transformed a shared proof, L bounded PI-108 cofinality for the same checker. PI tested whether proof annotations can force execution. |
+| 86 | X audited A, E audited G and built the scanner, R examined complete answer tensors. PI-109 and PI-110 moved the analysis to the successful seed set and its tensor powers. |
+| 87 | D tested recovery of a rival assignment. Z audited L and applied the earlier §416 argument to bare proof generation. PI-111 found a nonlinear advantage. PI-112 constructed the exterior-probe algorithm. |
+| 88 | G generalized the nonlinear construction. E audited the SCC and probe argument and improved the rank exponent. PI-113 constructed reversible guard distortions. |
+| 89 | L reconstructed Z's printer argument. X audited the recoding and rival results and classified two-live-line trees. PI-114 applied the geometric search criterion to actual misses. |
+| 90 | R replaced separate trial verification with shared prefix tests. D audited G88 and E88. A checked X89 and the fixed proof conversion. PI-115 transferred the search bound to locally computed assignment coordinates. |
+| 91 | E audited the nested sampler, R checked the first-use ordering and extended it to shared circuits. PI integrated the results, tests and [next handoff](CYCLE_92_HANDOFF.md). |
+
+Eight roles produced 17 reports. Seven PI records and 60 ledger rows were added. The [finite controls](experiments/geometry85.py) include the role experiments and exact finite checks. [Geometry.lean](proofs/Geometry.lean) checks local set and budget implications. The full theorems are mathematical arguments with internal review. No proof of the main implication, fixed independence or unrestricted hardness transfer was obtained.
+
+## Cycles 92–98 · edition 18
+
+Branch atg, 22 December 2026. Before editing, the edition 17 ZIP matched all 504 files, SHA-256 79c27562837dad96c4a28037d74ee22be4494d695ef68428cc5de2d445721b77. All 503 manifest entries and the Lean-enabled transcript passed. The earlier uncommitted editions were present. Earlier literature and repository comparisons were retained, including PI-97's reproduction status.
+
+| Cycle | Work and review |
+|---|---|
+| 92 | G computed recoding costs. A eliminated extensions under a forest condition. L audited Z87b and investigated EF completion. PI adapted wide walks to nested prefix keys. |
+| 93 | E audited the walk and generalized shared evaluation. X tested G and PI-116 and strengthened the sampling threshold. R introduced maximal masks for projected answers. |
+| 94 | D built the exact table patch. Z audited L and A and weakened the completion tests. PI-117 separated two costs and proved direct products for signed support. |
+| 95 | E audited R and batched the projected tests. PI-118 removed the need to know the exceptional formulas. |
+| 96 | X audited D94 and PI-117, Z checked E93 and X93, L tested Z94 and the patch against algebraic masks. |
+| 97 | D and A reviewed PI-118, A audited L96, G audited E95 and improved inclusion signatures. PI-119 combined growing certificates with unknown errors. |
+| 98 | X audited PI-119 and G97b. PI integrated the results and prepared the [next handoff](CYCLE_99_HANDOFF.md). |
+
+Eight roles, 16 reports, four PI proof records and 64 new ledger rows. The [controls](experiments/walk92.py) include the role calculations. [Windows.lean](proofs/Windows.lean) checks four local implications. Neither the machine compiler nor the central logic is fully mechanized. The proof and FP nonexistence targets remain unresolved.
+
+## Edition 19 · 22 December 2026
+
+Before edits, on branch atg at 58117e4a, edition 18 archive SHA-256 `2221c1d27214603aa1dbe6d190ce2e1d4cabdfba3e6c513e923d235684d1e628` matched all 527 files, 526 manifest checks and the full Lean-enabled transcript. The previous package is retained.
+
+| Cycle | Research action and disposition |
+|---|---|
+| 99 | G, A and L developed equivalent words, terminal tags and sparse ranks independently. PI and A converged on suffix simulation. |
+| 100 | E searched local recompilations, X checked the two inherited PI arguments, R constructed a normalizing table. |
+| 101 | D isolated the shifted-clock antecedent. Z checked the verified writer and public proof records. PI-120 built same-length affine perturbations. |
+| 102 | G found the erased-maximum error in R100, now corrected, and designed a packed representation. X combined tags across model parameters and reviewed D101. |
+| 103 | R audited splices, separating one-bit and output-field tests. PI-121 propagated changes through shared computations. |
+| 104 | PI-122 compressed timestamps. E reviewed both proofs and added Horn completion and input caching. L separated the complementary proof branch. |
+| 105 | A resolved the dominant-clause case for affine tests. PI-123 combined solver intervals with public EF costs. |
+| 106 | G checked the sharp construction at each admissible length. X checked PI-123 and L104 and separated gaps and coverage on chosen scales. |
+| 107 | Z compared the same canonical family, D tested the scalar bound and E104, A checked sweeps and added partial masks. PI reviewed the constructions and integrated the release. |
+
+Eight roles in waves, 19 reports, four PI records, 68 ledger additions. [Python controls](experiments/batches99.py) and [local Lean checks](proofs/Batches.lean) are included in the full transcript. Neither verification mechanism proves the main conjectures. Next start with the [Cycle 108 handoff](CYCLE_108_HANDOFF.md).
+
+## Edition 20 · 22 December 2026 · Cycles 108–118
+
+Before edits, verified edition 19 archive SHA-256 `1c593d10eaa1b0864c0129604ad58f30beb51757b2ddb6481d76336a07bcf325`, all 553 member files and 552 manifest entries. The full Python and Lean transcript matched. Retained prior work on branch atg including uncommitted edition 19.
+
+| Cycle | Work and decision |
+|---|---|
+| 108 | G pursued prefix changes, A concurrent exchanges, L total collection. |
+| 109 | E checked the overlap and paired coding, R deleted redundant chunks, X challenged model and prefix claims. PI-124 overlapped transport with simulation. |
+| 110 | D introduced the XOR test, Z optimized error counts and A checked cell motion. PI-125 removed the per-block flag. |
+| 111 | G handled dirty tapes, D gave a deterministic test and X counted crossing records. PI-126 charged signed runs of either work head. |
+| 112 | E constructed the saturation example. PI-127 and L independently merged mismatch returns. R extended the repair to dictionaries. |
+| 113 | X bounded faithful returns and Z derived a single-cap theorem. PI-128 compared all budgets at two horizons. |
+| 114 | L aligned first scans, Z recovered prefix alternatives on e, X counted partial tables. PI-129 tested high traffic on a common minimizer. |
+| 115 | L and X tested probe loss, Z compiled ordered patterns. PI-130 used adaptive weights. |
+| 116 | PI-131 kept one active tag per ordinary word. X audited the bound and produced a prime collision family. |
+| 117 | PI-132 bypassed the minimizer on the original program. L and Z audited and extended it to raw subsequences and both ends. |
+| 118 | PI-133 tested differing intervals on arbitrary reversals. X reviewed the construction and added raw and derivative moments. |
+
+Eight roles in waves, 27 reports, ten PI proof records, 87 ledger additions. [Finite controls](experiments/traffic108.py) and [local Lean checks](proofs/Traffic.lean) supplement the mathematical reviews. The exact-clock problem and both independence implications remain open. Continue with the [Cycle 119 handoff](CYCLE_119_HANDOFF.md).
+
+## Edition 21 · 22 December 2026
+
+Edition 20 verified before edits. All 593 archive members matched, all 592 manifest entries passed and the full verification transcript including Lean was identical. The prior archive SHA-256 was `ac2524702058b063ec8c0ef9b9d6821609f79f9fec1a701656954c666a27baff`.
+
+| Cycle | Work and decision |
+|---|---|
+| 119 | G tested short tags. E replaced uncertain probes by ordinary motion. X exhibited the late identical case on a fragment. |
+| 120 | A certified tape release. D exploited a spare trit. PI-134 and R isolated the cost of finishing a validated answer. |
+| 121 | L reviewed validation and forced bits. Z studied fiber covers. X made the second tape productive. PI-135 removed the spare trit. |
+| 122 | D and E checked the marker and obtained return summaries. G bounded observer size. PI-136 packed a moving head. |
+| 123 | R passed from passive to active cuts. X defeated global maps and raw slots. PI-137 used short reverse effects. |
+| 124 | A added writable congruence. G counted many selectors. X saturated the short test. A and X audited PI-137. |
+| 125 | G reviewed PI-138 and sharpened the aggregate bound. X reviewed writable blocks. A checked L and Z and extended the cover argument. |
+| 126 | PI-139 handled dense prefixes by predecessor labels. X checked the schedule and falsified a cheaper version. |
+| 127 | PI-140 counted legal scans. X checked the transfer and enlarged both error budgets. A borrowed the first tape. G tested ternary span and its limit. |
+
+All eight roles in waves. 24 role reports, seven PI proofs and 76 ledger additions. [Finite controls](experiments/recovery119.py) and [Lean arithmetic](proofs/Recovery.lean) check selected steps only. Continue at [Cycle 128](CYCLE_128_HANDOFF.md).
+
+## Edition 22 · 22 December 2026
+
+Before editing, checked branch atg, all 627 archive members against disk, the 626-entry manifest and the full Python and Lean transcript of edition 21. Archive SHA-256 was `dd023e3a11291840a2189b8c9c8519b492539d9c27f3eb6b6400942638bfedad`. Preexisting changes and earlier packages retained.
+
+| Cycle | Investigation and redirection |
+|---|---|
+| 128 | G localized the cost of escaping compression and exhibited reuse. E tested sentinel anchors. X checked the previous grammar and built an oracle barrier. |
+| 129 | D studied first visits. A and PI independently studied asymmetric restoration. R charged paid candidate tests. |
+| 130 | PI-141 grouped auxiliary records. L removed the oracle abbreviation. Z audited R and obtained a hitting-list consequence. |
+| 131 | X reviewed A129 and PI-141 and proposed bounded final drift. |
+| 132 | G learned an exceptional basis. E measured input travel. PI-142 relocated both tapes after arbitrary preparation. |
+| 133 | X reviewed PI-142 and D129 and defeated automatic trigger selection. D checked L and examined legal signs. |
+| 134 | A replaced the global basis by a local one. R checked D and treated ordinary aliases. PI-143 paid for live restoration. |
+| 135 | X checked the layout and motion surcharges. PI-144 retained earlier code versions. |
+| 136 | G checked PI-144, strengthened the matrix rank test and gave an isolated-slot obstruction. |
+| 137 | PI-145 checked candidate packets during original return passages. R reviewed timing and showed that a partial return can suffice. |
+
+All eight roles in waves, 18 reports, five PI proofs and 62 ledger additions. [Python](experiments/restore128.py) and [Lean](proofs/Restore.lean) cover selected components. Continue at [Cycle 138](CYCLE_138_HANDOFF.md).
+
+## Edition 23 · 22 December 2026
+
+Before editing, confirmed branch atg, SHA-256 `55d9ce16a940743f2fd5be5b3f4b6aa6609579d772008216e7bae4a398dac344` for v22, all 653 archive members against disk, 652 manifest entries and identical Python and Lean verification output. Retained existing changes.
+
+| Cycle | Result and review |
+|---|---|
+| 138 | E searched for scratch, G charged variable slot widths, X audited PI-143 and tracked work origins. |
+| 139 | PI-146 funded retirement. A and R addressed refills and certifiable failure. |
+| 140 | D audited ordered signs and implemented sparse same-length changes. |
+| 141 | L tested actual verified selectors. Z checked R139 and compressed false-literal sets. |
+| 142 | X reviewed PI-146 and E138, then extended origin tracking. |
+| 143 | D reviewed L and Z. E checked A139 and deferred spill storage. |
+| 144 | PI-147 removed global relocation from local trials and priced early exits. |
+| 145 | X checked PI-147 and proposed two-sided trials. R checked D140 and multiplied the available choices. |
+| 146 | G checked D143 and E143, developed ordered tests and exhibited separate obstructions. |
+| 147 | PI-148 introduced adaptive boundaries. A and X audited recovery. Explicit probe coverage added for a block copy beyond the initial certificate. |
+| 148 | PI-149 jointly selected answers and automata. Z checked the guard and weakened the self-loop condition. |
+
+All eight roles in waves. Four PI proofs, 17 reports and 60 ledger additions. [Finite controls](experiments/funded138.py) and [local Lean lemmas](proofs/Funded.lean). Restart at [Cycle 149](CYCLE_149_HANDOFF.md).
+
+## Edition 24 · 22 December 2026
+
+Confirmed branch atg and existing changes. Prior v23 ZIP SHA-256 `b7ee5df411ee1adf189fec15d593a8098922660785d645071a6583f9a50e25c7`. Verified 677 archive entries against disk, 676 checksums and byte-identical Python and Lean transcript before editing.
+
+| Cycle | Work and review |
+|---|---|
+| 149 | E tested periodic scan reproduction. X checked the three budgets and built a simultaneous replay obstruction. |
+| 150 | R chose the first impossible bit or delay and derived a rank bound. |
+| 151 | G exchanged physical roles with one migration. PI-150 completed a row of policies. |
+| 152 | A corrected the shorter-input estimate and streamed the role exchange. |
+| 153 | D derived bounded overlap. Midpoint review shifted from 45/20/25/10 for acceleration, geometry, repair and logic toward 25/20/45/10. The two replay examples yielded to role exchanges, while actual off-list losses gave a new repair target. |
+| 154 | L audited PI-150 and attacked arbitrary continuations. X checked G and A and allowed moving groups. |
+| 155 | Z sampled against the current policy and transferred guarded generation. |
+| 156 | PI-151 used saved steps for a concurrent verifier with paid release. |
+| 157 | L checked both transfers and allowed approximate predictions. |
+| 158 | E learned the alignment. R reviewed PI-151 and allowed borrowing provably available silent rows. |
+| 159 | A reviewed both compilers and charged only evictions. X audited L and constructed a policy-aware evasion. |
+| 160 | PI-152 isolated the resistant list. X allowed delayed recommendations. G gave a sufficient rank criterion. |
+| 161 | PI-153 combined paid validation and passive recommendations. D extracted actual private words sharing a prefix. |
+| 162 | E checked the counting and extended average rank. X reviewed the joint proof and extracted disjoint successful partners. |
+
+All eight roles ran in waves. Four PI proofs, 19 reports, 55 ledger additions. [Tests](experiments/intercept149.py) and [Lean](proofs/Interception.lean) check components only. Continue with [Cycle 163](CYCLE_163_HANDOFF.md).
+
+## Cycles 163–176 · Edition 25
+
+On branch atg, edition 24 matched its archive, 702 hashes and full Python and Lean transcript before any edits. Preserved the uncommitted work from earlier editions. Three subagent slots ran all eight roles in waves. Initial split emphasized repair, followed by acceleration, geometry and logic.
+
+| Cycle | Result and decision |
+|---|---|
+| 163 | R derived the arrival bound, minimal timing cut and renewable scout. |
+| 164 | D independently checked the frontier and forced travel at actual rich cuts. |
+| 165 | G counted affine masks. Replaced an insufficient one-label crossing by a two-label construction. |
+| 166 | E priced release on actual retreats. |
+| 167 | A developed the periodic redirection, timer and certified stops. Midpoint review favored timing. Early arrival might fund both width service and repeated tests. The logarithmic gap, dense support and absence of forced savings still mattered. Shifted the main effort to actual probe costs and delivery. |
+| 168 | X checked timing and affine claims, sharpened the minimal radius to 19. PI-154 measured the width during output. |
+| 169 | L checked A and narrowed the current prime by approximate foreign names. |
+| 170 | Z replaced logarithmic probe dictionaries. PI-155 put three service choices on one trigger. |
+| 171 | R removed every quotient return through b. PI-156 transported the geometric obstruction to arbitrary magnitudes. |
+| 172 | X audited PI-154–156 and counted runs of large names. |
+| 173 | G showed simultaneous losses with identical successful answers. |
+| 174 | E audited Z and used ordered first visits. |
+| 175 | PI-157 retained each key until payment. X separated logical left counts as well as positions. |
+| 176 | PI-158 paid for individual trips from the enlarged lookahead. X checked it and corrected the original one-direction exclusion after PI review. |
+
+Five PI proofs, 14 reports, 52 ledger additions. [Python](experiments/frontier163.py) and [Lean](proofs/Frontier.lean) test components. Continue at [Cycle 177](CYCLE_177_HANDOFF.md).
+
+## Cycles 177–191 · Edition 26
+
+Branch atg at 58117e4a. Before editing, matched 725 archived members, checked 724 manifest entries, SHA-256 abcc2f7732ada0cc8ecc596f794002cb1b48d8a8c65ce3fcff570d2e71dba8cd and reproduced the edition 25 Python and Lean transcript. Kept all existing uncommitted work. Three research slots beside the PI covered all eight roles in waves.
+
+| Cycle | Research decision |
+|---|---|
+| 177 | E changed the relative test after a payment and forced spatial separation on a single trial. |
+| 178 | R certified time on every passing input by dropping dynamic launch tests. |
+| 179 | G combined active losses and passive resistance with permanent keys. |
+| 180 | D and PI replaced a wide-tail search by a common row and an actual Horn solve. |
+| 181 | A measured a common key’s travel and independently audited E. |
+| 182 | X verified the gate and the PI common-period extension. At midpoint the first unpaid lost success took priority over refining travel. |
+| 183 | L proved the sparse affine public menu using powering. |
+| 184 | Z verified a sparse joint certificate search and allowed different small deletion sets. |
+| 185 | R removed the PI layered-order premise using dyadic bins. |
+| 186 | X checked PI-161 binary address reads and extended nonlinear recoding tests. |
+| 187 | PI and G proved the exact affine-to-coordinate theorem and projected sampling lemma. PI-160 combined the instruments. |
+| 188 | E audited the two-tape schedule and replaced rounded head costs by exact products. |
+| 189 | D reviewed PI-159 and PI-160 and amplified by entire affine images. |
+| 190 | A checked the multiple-image proof and the PI-162 priority dispatch, with a joint rank consequence. |
+| 191 | L and PI found the formula-blind menu obstruction, including a fixed near-deadline solver and a matching cubic order. |
+
+Four PI records, fifteen role reports and 44 ledger entries. [Python](experiments/gates177.py) reproduces the role controls and truth-table, projection and reserve checks. [Lean](proofs/Gates.lean) checks scalar consequences. Resume at [Cycle 192](CYCLE_192_HANDOFF.md).
+
+## Edition 27 · 22 December 2026 · Cycles 192–206
+
+Edition 26 passed 746 hashes, exact archive comparison of 747 members and transcript reproduction with Lean before edits. Three concurrent research slots plus the PI operated in waves. The [Cycle 196 assessment](STRATEGIC_ASSESSMENT.md) redirected the second half to direct logic, actual guarded continuations and joint tests.
+
+| Cycle | Outcome |
+|---|---|
+| 192 | E realized the first 2D debt on a final-update success. |
+| 193 | R reconstructed early preprints and isolated late output losses. |
+| 194 | G reduced individual ranks to intersections with prior spans. |
+| 195 | D optimized public suffix length and established a logarithmic floor. |
+| 196 | PI and X encoded arbitrary SAT behind a passive release decision, including bounded multiplicity. Strategic reassessment recorded. |
+| 197 | L counted presentation capacity at fixed marked width. |
+| 198 | A audited E and R and supplied a protected transfer on unread suffixes. |
+| 199 | Z normalized a verified selector. The bounded synthesis proposal duplicated Z110b and PI-128. |
+| 200 | X reviewed the tag and translation proofs and certified the leading coefficient. |
+| 201 | PI and X developed zero-cost refusal with wall rewind and ordinal reentry. |
+| 202 | A replaced rollback by common edits and exhibited depth erasure. |
+| 203 | G removed compatible common equations and identified cheap mask columns. |
+| 204 | PI and X sharpened the normal count and checked G and A. |
+| 205 | PI and R combined SAT autarkies with streamed output correction. |
+| 206 | PI combined correction and endpoint edits. X reviewed the accounting and confined masks to the prefix. |
+
+Four PI proofs, fifteen reports, 42 additional ledger entries. [Python](experiments/rewind192.py) checks components. [Lean](proofs/Rewind.lean) checks nine scalar lemmas. Resume at [Cycle 207](CYCLE_207_HANDOFF.md).
+
+## Handoff revision · 23 December 2026
+
+Adopted the [strategic review](STRATEGIC_REVIEW.md) for [Cycle 207](CYCLE_207_HANDOFF.md). The first task compares existential, uniform and verified batches. Uniform NoRef₂ and direct PV₁ nonproof each receive 35%, joint repair and geometry 20%, and the parity collection endpoint 10%. No research cycle or claim added. The review's advice observation awaits independent audit. The original edition 27 archive is retained separately.
+
+## Cycles 207–225 · 23 December 2026
+
+Started from the revised edition 27 handoff on atg, with existing changes preserved. Verified the supplied archive (SHA-256 `9557ba0ddfd18938ceb7d09c41eaae17e65c5ccb2f7ce414555ca03eac59e090`), 770 checksums and the Python/Lean transcript before editing. Checked the contract, cited parent precedents, earlier results and paper. All eight roles worked in waves under the available three concurrent researcher slots alongside the PI. Investigations overlapped, and reports include later audits.
+
+| Cycle | Work and disposition |
+|---|---|
+| 207 | [D](results/D/cycle207.md) programmed legal replies after source probes. The conclusion NP = coNP would require an additional contradiction. |
+| 208 | [L](results/L/cycle208.md) resolved the U+Dec transfer and fixed bundle criterion. |
+| 209 | [X](results/X/cycle209.md) independently reconstructed the advice equivalence with one extra long witness. |
+| 210 | [Z](results/Z/cycle210.md) tested a specified printer against identical standard outputs. |
+| 211 | [A](results/A/cycle211.md) audited advice, bounded its oracle preparation and studied an inaccessible-error sequence. [Written decision](DECISION_211.md) after three grants. Shifted to 45% logic, 35% actual uniform, 10% repair and 10% parity. |
+| 212 | [G](results/G/cycle212.md) confirmed the PI's prior-work check at exponent three quarters. Redirected to the square-root case. |
+| 213 | [E](results/E/cycle213.md) replaced comparison-wide success by extraction from actual losses on partial lists. |
+| 214 | [R](results/R/cycle214.md) audited the extraction and removed some mask requirements by substitution. |
+| 215 | [PI-167](proofs/observations215.md) handled nonlinear decoder-independent probes. |
+| 216 | [X](results/X/cycle216.md) checked timing and used later virtual emissions for further deletions. Continued to test live proof gaps. |
+| 217 | [L](results/L/cycle217.md) broke the dependent-test extension and proved the simultaneous guarded example. |
+| 218 | [G](results/G/cycle218.md) built correction slots with every wire accounted for. Direct degree amplification failed. |
+| 219 | [Z](results/Z/cycle219.md) reviewed L208 and L217 and derived bounded EF exclusions under the branch hypothesis. |
+| 220 | [PI-168](proofs/descent220.md) extracted local defects or real batches from ranked systems. |
+| 221 | [D](results/D/cycle221.md) checked the extraction and forced one common policy failure point. Corrected the reference to Theorem 1.2. |
+| 222 | [X](results/X/cycle222.md) verified separate parity estimates and identified the incompatible hypotheses. |
+| 223 | [PI-169](proofs/portfolio223.md) replaced the polynomial proposer by a sound local search. D221c checked the cost. |
+| 224 | [PI-170](proofs/activity224.md) reduced first selection to successful transition tests. [A](results/A/cycle224.md) checked the reduction and increased the number of successes at a cost in local demand. |
+| 225 | [X](results/X/cycle225.md) checked both variants and obtained lists at demand one. PI reviewed the extension in the [integrated report](INTEGRATED_REPORT.md). Updated [strategy](STRATEGIC_ASSESSMENT.md) and [handoff](CYCLE_226_HANDOFF.md). |
+
+Edition 28 adds §§307–319, 46 ledger records including tests and open tasks, [finite controls](experiments/selection207.py) and [six abstract Lean lemmas](proofs/Selection.lean). The machine and model arguments are paper proofs. Rebuild and verification instructions are in the guide. Both independence goals and unrestricted PB ⇒ Many remain open.
+
+## Cloud continuation · Cycles 231–238
+
+Verified 794 inherited manifest files and Lean 4.26.0 controls. Prior transcript link count changed from 7495 because newer reports were already in the transferred working tree. Eight distinct roles completed one resumed loop. L231, Z234, G232, R233 and D235 passed X238 paper audit; E236/A237 require dedicated independent review. Reassess and begin the next batch from [Cycle 239](CYCLE_239_HANDOFF.md). The desktop checkout is untouched.
+
+## Cloud continuation · Cycles 239–247
+
+Second loop concluded L239, Z240, D241, G242, E243, R244, A245, X246 and PI-171/X247. The principal new geometry-access bridge is [PI-171](proofs/productive_tensor247.md), with explicit factor acquisition still open. [Cycle 248](CYCLE_248_HANDOFF.md) directs the next loop. No conclusion of either independence implication.
+
+## Cloud continuation · Cycles 248–256
+
+Eight roles and PI-172 completed the third loop. Independent X255/X256 paper reviews and new finite controls documented. [Cycle 257](CYCLE_257_HANDOFF.md) directs the next targets. Original verified branch remains untouched; no conditional result is overstated as independence.
+
+## Cloud continuation · Cycles 257–265
+
+All eight research roles, PI-173 and independent review X264 addressed the new target. Main gains are preliminary public access, exact same-clock sign-box core/backbone, native late stroke pumping and affine rank conditional-expectation extraction. [Cycle 266](CYCLE_266_HANDOFF.md) records next tasks. User asked to continue while offline; each loop summarized privately; Mac checkout unchanged.
+
+## Cloud continuation · Cycles 266–276
+
+All eight roles completed loop 5. PI-174, PI-175, PI-176 add combined structural and normalized-source tests. [Cycle 277](CYCLE_277_HANDOFF.md) records next direction. No central implication resolved.
+
+## Cloud continuation · Cycles 277–286
+
+Completed loop6 with independent X285/X286 paper review; Z278 did not finalize, overlap handled in R282/PI-178. PI-177 and PI-178 provide new checked conditional resource/transfer results. [Cycle 287 handoff](CYCLE_287_HANDOFF.md) directs new tasks. No central independence claim.
+
+## Cloud continuation · Cycles 287–295
+
+Eight roles plus PI-179 completed. Seven arguments independently reviewed by X295; A294 supplemental PI review. D290 explicit cheap archive barrier determines pivot. [Cycle 296 handoff](CYCLE_296_HANDOFF.md). Both independence targets remain open.
+
+## Cloud continuation · Cycles 296–304
+
+Eight roles and PI-180. Actual D reply incompatibility, compact tensor/affine cover barriers, verified decoy targeting failures, and fixed interpreter prefix scale advances. X304 external audit. [Cycle 305 handoff](CYCLE_305_HANDOFF.md). No main independence implication.
+
+## Cloud continuation · Cycles 305–313
+
+Nine-role wave with PI-181, auxiliary PI-audited guarded lower-bound theorem X305, and independent X313 review. Genuine length-guarded conditional independence in intermediate trace theories; bare envelope conditional and primary targets open. [Cycle 314 handoff](CYCLE_314_HANDOFF.md).
+
+## Cloud continuation · Cycles 314–322
+
+E316 major bare-L⁺ nonproof throughout proper V⁰+Bα hierarchy: new simultaneous BIP switching proof, independently twice audited. Under P≠NP, bare two-sorted positive lower bound independent even with all proper trace stages. Other roles sharpen standard truth equivalence, full-clock conditional envelope and semantic monitors. Main PV₁ and endpoint targets open. [Cycle 323 handoff](CYCLE_323_HANDOFF.md).
+
+## Cloud continuation · Cycles 323–331
+
+Private standalone manuscript plus primary-source comparison and independent skeptical review. L325 quantitative exception-cut verified-witness lower bound, E326/PI-183 limited modular and threshold gate results and restricted vocabulary theories, R327/G328 compact CSP/trellis monitor proofs. X330 scoped audits. Main PV₁/TV⁰/NoRef₂ targets open. [Cycle 332 handoff](CYCLE_332_HANDOFF.md).
+
+## Cloud continuation · Cycles 332–339
+
+Restricted expanded comprehension/oracle theory independence and prefix-array separation, structured arithmetic-tail graph circuit obstructions, exact residual NFA and sparse short-success envelope, Lean terminal query adversary. X339 scoped audit. Main full-theory targets open. [Cycle 340 handoff](CYCLE_340_HANDOFF.md).
+
+## Cloud continuation · Cycles 340–347
+
+PI-185 strict intermediate old-language PMM array extension above proper V⁰+Bα union with bare L⁺ nonproof; L340 array oracle lower bound, E341 sketch decoding, R342/G343/D344 actual structural monitors/envelope. Z345 Lean finite survivor invariant, X347 audit. Main full-theory targets open. [Cycle 348 handoff](CYCLE_348_HANDOFF.md).
+
+## Cloud continuation · Cycles 348–355
+
+L348 and E349 further dense strict old-language families with unconditional bare L⁺ nonproof, PI-186 partial-witness orbit hardness, actual selector residual automata/portfolio and exact native repairs, Lean stage progress. X355 audits. Stabilized R334 Python deterministic seeded testing across hash seeds; mathematical assertions unchanged. Main full stronger theories/endpoint open. [Cycle 356 handoff](CYCLE_356_HANDOFF.md).
+
+## Cloud continuation · Cycles 356–363
+
+L356 ordered strict ladder, strict proper upper TV⁰ cut and gap family; E357 two dense additional near-power guarded-parity tiers, all subtheories and unions retain L⁺ nonproof; PI-187 orbitwise quantitative hardness and auxiliary information constraint. R358 finite-family and affine-rank D acquisition, G359 genuine gadget-enforced chart tensor span, D360 original first-return crossing guard, Z361 Lean decoded-incidence count. X363 audit. Main PV₁/NoRef₂ and full TV⁰ nonproof open. [Cycle 364 handoff](CYCLE_364_HANDOFF.md).
+
+## Cloud continuation · Cycles 364–371
+
+E365 general stable profile theorem extending entire previous parity union by countably many strict tiers; L364 corresponding entire count hierarchy beyond new parity union; PI-188 exact 2D/3D rational partial orders and incomparable branches with bare L⁺ nonproof and strict TV⁰ upper cut. R366 exact native distinct-name compression, G367 actual nonlinear chart tensor span, D368 contextual crossing certificate, Z369 Lean completion count. X371 independent review. Working addendum written and delivered. Main full stronger-theory questions remain open. [Cycle 372 handoff](CYCLE_372_HANDOFF.md).
+
+## Cloud continuation · Cycles 372–379
+
+L372 critical theory diamond and checked full-array/helper transcript bounds, E373 moment-sensitive switching/wide raw gates, PI-189 balanced actual native descriptor and full-array block elimination. R374 sparse exception kernel, G375 dynamic nonlinear graph chart, D376 arbitrary reversal capped profile trigger/fallback, Z377 Lean binomial ratio. X379 review. Proper TV⁰ cuts preserved; crossing L⁺, full TV⁰/PV₁/NoRef₂ open. [Cycle 380 handoff](CYCLE_380_HANDOFF.md).
+
+## Cloud continuation · Cycles 380–387
+
+L380/E381 affine matching-array readout conservation/defects, wider raw gates and sharper palettes, PI-190 exact sparse/sketched full-array replacement on certified actual inputs. R382 failed bounded-search complete tree NFA, G383 runtime growing nonlinear source chart, D384 delayed native compatible portfolio, Z385 Lean activity moment endgame. X387 scoped review. Full stronger-theory/PV₁/NoRef₂ open; shift toward exact actual D witness problem. [Cycle 388 handoff](CYCLE_388_HANDOFF.md).
+
+## Cloud continuation · Cycles 388–395
+
+Patrick requested natural formulation robustness. PI-191 full standard P≠NP-equivalent all-exponent positive supplied trace and V⁰ implication to L⁺, family of positive dominating/cofinal clocks via truncation. L388 D feedback, E389 conditional cryptographic/minimax refuter barrier, R390 SAT/EF support extraction, G391 unordered chart, D392 arbitrary-reversal splice, PI-192 exact regular source width selection and modular alternate padding, Z393 Lean exact partial path placements, X395 independent review. Full TV⁰/PV₁/NoRef₂ and conventional negative/decision equivalence open. [Cycle 396 handoff](CYCLE_396_HANDOFF.md).
+
+## Cloud continuation · Cycles 396–403
+
+User robustness request: L396 removes unary all-exponent growth artifact, guarded/capped positive standard-equiv P≠NP. D400 explicit five-work-tape supplied decision-error transfer; G399 exact3 native search positive/mixed syntax; PI-193 shorter supplied prefix + negative full-exponent formulation independently omitted. E397 conditional negative/positive non-equivalence in named hull, R398 local actual D trace transfer, Z401 Lean cap/freeze, X403 audit. Four-page Formulation_Robustness working note delivered. Full TV⁰/PV₁/NoRef₂ remain open, generic negative trace unresolved. [Cycle 404 handoff](CYCLE_404_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 404–411
+
+L404 precise target TV⁰/PV₁ negative formulation transfers conditional on original endpoint nonproof; G407/D408 ordinary flat binary-state five-tape decision trace coding. PI-194 removes linear supplied-prefix cost via conventional eventual length floor, independent nonproof for O(log log log n) prefix and all-exponent negative suffix. E405 bounded safety envelopes, R406 selected actual-D transport, Z409 formal finite schedule/trace projection, X411 audit. Full original endpoint and pure weak negative nonproof still open. [Cycle 412 handoff](CYCLE_412_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 412–419
+
+PI-195 concrete conditional uniform verified refuter from exponentially circuit-secure linear-output OWF alone (canonical inverse-index E hardness then classical HSG), also ordinary OWF+H_exp, PromiseBPP search and near-optimal security variants. Stronger semantic NoRef₂ focus must be dissociated from bare PV₁ nonproof. L412/E413 actual accepting-history unit/resolution and generic local certificate repair countermodel. R414 variable-copy trace replay, D416 two independent taut-strip exact-width allocations with output exclusion, G415 affine/Segre actual history incidence and local reset decoder, Z417 Lean width-two recovery and rival exclusion, X419 audit. [Cycle 420 handoff](CYCLE_420_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 420–427
+
+L420/E421 menu-specific PV₁ correctness/verified EF and explicit inversion-circuit hardness comparison, algebraic inverse interpolation. PI-196 proof-extracted APX₁ predictor-refuter finite-field affine/character-weight sample, exact-size and proof guards. R422/D424 new actual fixed-D virtual canonical query and short-success compression; G423 rank-two actual history Segre richness, Z425 Lean affine unit/chart theorem, X427 audit. Original bare PV₁ endpoint still open, stronger semantic NoRef₂ PI195 conditional obstacle preserved. [Cycle 428 handoff](CYCLE_428_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 428–435
+
+L428 arbitrary candidate proof undecidability under standard equality/external EF promises, E429 engineered crypto menu coverage→Con(PA), PI-197 deliberately engineered ordinary CNF subclass eventual P≠NP equivalent in consistent standard model, PA/PV₁ nonproof by consistency gate (not original). R430 actual hybrid canonical projection + compressed lower band, learned affine short-witness rank escape; D432 linear output annotation and source-marker gate; G431 genuine same-time rank-three Cartesian native incidence 125 and ≥20 shared affine charts, Z433 Lean exact lattice, X435 audit. Original full fixed endpoint still open. [Cycle 436 handoff](CYCLE_436_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 436–443
+
+L436/E437 explicit single original native proof-dependent EF printer targets (arbitrary verified selector, no trap or prescribed menu); actual EF LB open. R438 true canonical verifying output rank and bounded-crossing accepted length-correct output affine hull; G439 triangular verifier jets and genuine joint native rank108, D440 automatic checked marker source, PI-198 low-weight affine pool/degree derivative escape, Z441 Lean recursive slice lower bound, X443 review. Original PV₁ fixed L₂ nonproof still open. [Cycle 444 handoff](CYCLE_444_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 444–451
+
+L444 balanced one-family polylog inference/extension necessary original-proof target, E445 explicit proof upper barriers, PI-199 exact original arbitrary candidate certified EF simulation characterization and conditional external optimality barrier. R446 actual spatial frontier exact verified-output NFA with wide complement; D448 actual nonemitting marker weighted suffix jump without crossing/M guards; G447 graded actual high-order derivative rank and joint history tensor, Z449 Lean Boolean derivative; X451 audit. Original fixed L₂ bare PV₁ independence remains open. [Cycle 452 handoff](CYCLE_452_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 452–459
+
+L452 near-linear symbol and fixed printer time target; E453 correction external optimality on SMALL true core yields all L444/L452 lifted bounds (not bare certification). PI-200 exact actual Frege skeleton DAG and core/step FPT abstraction, true FP selector gives small semantic core (no proof-specific syntactic-core LB). R454 actual exception subspace complete hull acquisition, G455 authentic reachable output moment basis and relative degree cap, D456 marker-free exact appended canonical suffix transport on capped profiles, Z457 Lean derivative-rank. X459 independent review. Original bare PV₁ proof problem still open. [Cycle 460 handoff](CYCLE_460_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 460–467
+
+L460 equivalent common nonstandard bad type and one-generator PV term hull; E461 exact fixed-exponent clock proof-existence/printer/evaluator equivalence to original endpoint. R462 hybrid exact crossing/retreat and conflict pin bounds; G463 genuine time-indexed affine tape atlas (offline); D464 exact native physical profile recognition and delta patch charges with trichotomy; Z465 Lean moment closure; PI-201 moment-rank exception branching. X467 scoped audit. [Cycle 468 handoff](CYCLE_468_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 468–475
+
+L468 exact finite ground CNF bad-type dual, E469 one cofinal unbounded unary budget certificate statement standard-equivalent to L₂ with internal proof collapse to fixed polynomial coverage, R470 genuine guarded prefix completion upper source without global work cap, G471 causal lattice chart and checked observable quotient, D472 exact multi-trial event macros, Z473 Lean pinned conflict search, PI-202 joint moment/conflict refinement. X475 review. Original bare PQ endpoint remains open. [Cycle 476 handoff](CYCLE_476_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 476–483
+
+L476 explicit ground congruence and separator partial-algebra certificate, E477 binary DNR exact coherent path oracle criterion conditional on all-stage SAT, PI203 padded clocks and direct terms give truth-free exact bare nonproof dual. R478 checked prefix-residual conservative graph with real conflict cells, G479 finite source transducer acquisition via actual counterexamples, D480 active weighted event learner, Z481 Lean synthetic prefix completion. X483 review. Original bare endpoint remains open. [Cycle 484 handoff](CYCLE_484_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 484–491
+
+L484 exact symmetric orbit tensor contraction, actual fixed-domain/naive clique obstruction; E485 feasible ground EF proof extraction; G487 symbolic partition algebra, weak gluing; PI204 actual EF refutation from checked impossible bag-type recursion; R486 genuine lower moment basis and exact span sandwich; D488 growing-budget lazy suffix fitting and genuine traffic; Z489 Lean strong gluing. X491 review. Original bare endpoint remains open. [Cycle 492 handoff](CYCLE_492_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 492–499
+
+L492 exact sparse sort-key congruence, E493 polynomial EF refutation equivalence, PI205 canonical exact quotient spectrum; R494 genuine selected-verifier relative-degree decision, G495 exact conditional weak interface rank, D496 actual event cut-splice/rectangle obstruction, Z497 Lean sorted adjacency equivalence. X499 review. Original bare endpoint remains open. [Cycle 500 handoff](CYCLE_500_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 500–507
+
+L500 explicit bitonic hypercube minor width barrier; E501 ordered-type EF zero proof; PI206 exact gap polynomial count with overlap join; G503 actual definitional interface compression; R502 true cut product degree and moment rank; D504 disjoint partial transcript rectangle obstruction; Z505 Lean binomial identities. X507 review. Original bare endpoint remains open. [Cycle 508 handoff](CYCLE_508_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 508–515
+
+L508 guarded streaming dictionary, PI207 deterministic exact integer multiset fingerprint, E509 reciprocal literal polynomial EF transports, G511 signed count split rank, R510 true partial product erasure rank and degree, D512 actual normalized common width/cut model acquisition, Z513 Lean multiset multiplicity. X515 review. Original bare endpoint remains open. [Cycle 516 handoff](CYCLE_516_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 516–523
+
+L516 explicit multi-evaluation biclique width bound; E517 finite-difference EF transport; PI208 exact intermediate multi-point height/width tradeoff; G519 prime valuation kernel and CRT isolation; R518 true variable-offset tensor; D520 forced fresh-unit tag success/miss acquisition; Z521 Lean root/multiset. X523 audit. Original bare endpoint remains open. [Cycle 524 handoff](CYCLE_524_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 524–531
+
+L524 actual Horn congruence deletion certificates; E525 completes intermediate multi-point EF proof transport; PI209 genuine full forced suffix moment rank; R526 affine rigidity of actual old witness prefix and degree obstruction; G527 crossed tensor rank under real observed tags; D528 repeated coded cube and k designated native trials; Z529 Lean weight/erasure; X531 audit. Original bare endpoint still open. [Cycle 532 handoff](CYCLE_532_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 532–539
+
+L532 exact Horn/backdoor positive seed, E533 guarded Horn/2CNF proof-preserving residual; PI210 real forced monomial feature graph degree amplification, R534 joint prefix degree rigidity and true verifier fiber test, G535 optimal sparse degree-two library, D536 actual suffix-checked native wrapper, Z537 Lean squarefree composition and AND. X539 review. Original bare endpoint remains open. [Cycle 540 handoff](CYCLE_540_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 540–547
+
+L540 actual polarity and activation Horn semantics, E541 branch-supported adaptive selector/proof DAG, R542 minimum genuine predicate escape and logarithmic support, G543 extended sparse pair-library actual raw-width optimum, D544 genuine source ordinal event atlas, PI211 actual joint coefficient spectrum and mixed leading supports, Z545 Lean leading rows/erasures. X547 review. Original bare endpoint remains open. [Cycle 548 handoff](CYCLE_548_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 548–555
+
+L548 certified bounded Horn support interactions, E549 literal backward proof trace and exact cached dependency frontier, R550 actual selected clause dependency minimization, G551 higher-degree packing omission, D552 symbolic affine row macros, Z553 Lean pattern interpolation, PI212 exact weighted genuine quotient escape spectrum and common dual histories. X555 review. Original bare endpoint remains open. [Cycle 556 handoff](CYCLE_556_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 556–563
+
+L556 actual guarded row dominance/constructor guard simplification, PI213 lopsided local compatibility certificate with complete supports, G559 exact disjoint mask rank/count, E557 sound-only negative choice extraction, R558 exact shared clause dependency spectrum, D560 convergent symbolic old affine fiber macros, Z561 Lean choice/union, X563 review. Original bare endpoint remains open. [Cycle 564 handoff](CYCLE_564_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 564–571
+
+L564 genuine constructor guard tower compression; PI214 exact conflict-component/separator existence, G567 exact compressed shared-row count and positive association, E565 sound negative separator selector; R566 actual descriptor observability and clause rank support, D568 true punctured-flat affine-piece obstruction; Z569 Lean component merge. X571 audit. Original bare endpoint open. [Cycle 572 handoff](CYCLE_572_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 564–571
+
+L564 genuine constructor guard tower compression; PI214 exact conflict-component/separator existence, G567 exact compressed shared-row count and positive association, E565 sound negative separator selector; R566 actual descriptor observability and clause rank support, D568 true punctured-flat affine-piece obstruction; Z569 Lean component merge. X571 audit. Original bare endpoint open. [Cycle 572 handoff](CYCLE_572_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 572–579
+
+L572 actual fixed-length partial half/bit capacity, PI215 exact nonzero relative-word fragment solution, E573 actual constructor proof diagnostics, Z577 Lean cancellation; R574 genuine many-bad profile degree/cover constraints, G575 quadratic graph triple-cover rank geometry, D576 reusable genuine affine entry path-domain certificates. X579 review. Original bare endpoint remains open. [Cycle 580 handoff](CYCLE_580_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 580–587
+
+L580 exact dyadic-residue ordinary addition/order fragment; PI216 fixed-length exact truncated Hall and incomplete graph coloring boundary, E581 authenticated finite Hall contradiction/equality proofs, Z585 Lean laminar prefix exact capacity. R582 independent quadratic graph actual source, G583 sparse triple injectivity, D584 legal gap completion. X587 review. Original bare endpoint remains open. [Cycle 588 handoff](CYCLE_588_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 588–595
+
+Strategic reset requested by Patrick. L588 E589 R590 D592 Z593 identify exact endpoint and barriers; G591 exact equivalent complete-stage cofinal fixed-order rank target. Root 594 strategic memo, X595 independent review; pre-redirect PI217 archived only as auxiliary. Original endpoint remains open. [Cycle 596 handoff](CYCLE_596_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 596–603
+
+Actual reviewed arithmetic and conditional W-linked ground pipeline: L596 E597 R598 D600 Z601, G599 fixed-order rank certificates, root602 model decode, X603 independent review (missing Boolean range exposed). Original endpoint still open. [Cycle 604 handoff](CYCLE_604_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 604–611
+
+Actual finite helper formation and reviewed RUP theorem for Bit range/decomp and formed header append ranges; separate authentic helper manifests, old conditional bit range restoration and exact particular-dual obstruction; full native Wshort formation and conditional internal agreement proof. X611 audit. Original endpoint not established. [Cycle 612 handoff](CYCLE_612_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 612–619
+
+Actual formed native internal correspondence at reviewed mathematical level (L612 E613 R614 D616 Z617), exact numeric original-equivalent selected ground stage verified SAT, G615 local-cylinder proof transport and raw equality barrier. X619 audit. No machine-checked complete proof/all-stage nonproof. [Cycle 620 handoff](CYCLE_620_HANDOFF.md).
+
+
+## Cloud continuation · Cycles 620–627
+
+Direct breakthrough: D624/PI-218 unconditional nonproof of specified natural full saturated guarded search P≠NP formulation in PV₁ flat and TV⁰/VPV; conditional independence under P≠NP. Z625 and independent red teams X627 passed. L620 E621 R622 G623 other exact barriers/normalization. Fixed original quadratic remains open. [Cycle 628 handoff](CYCLE_628_HANDOFF.md).
+
+
+## Cycles 628–635
+PI218 robust natural saturated, early-clock, certified-verdict variants; L628 quantitative strategy theorem, E629 internal transfers, R630 actual comparator, D632 separate full decision theorem, G631 padding barrier, Z633/X635 review. Fixed L₂ and ordinary F-only decision open.
+
+## Cycles 636–643
+PI219 direct succinct degree tower early-clock theorem unconditional nonproof throughout finite S₂^i/T₂^i and unions and exact two-sorted V^i/TV^i interpretations; conditional independence if P≠NP. Actual fixed PH witness simulation, elementary cost, no tower expansion. Certified decision and marked F-only succinct variant reviewed with explicit representation guard. X643 PASS. Original ordinary/fixed L₂, PA/ZFC not claimed.
+
+## Cycles 644–651
+[PI220](PRA_ACKERMANN_650.md) exact Ackermann-indexed full early-clock SAT-search lower-bound sentence uses d_m=A(m,m), capped in FP at actual elapsed tally; fixed standard m gives ordinary polynomial and degrees cofinal. [L644](results/L/cycle644.md) equivalent universal first-order PRA via actual PR transition finders for open induction; [E645](results/E/cycle645.md) and [G647](results/G/cycle647.md) fixed term and finite native stage PR runtime, exact Ackermann domination; [R646](results/R/cycle646.md) 23 actual formed comparator schemas, 21,450 packed cell and 6,500 comparator controls. [D648](results/D/cycle648.md) certified and genuine marked F-only decision variants via actual Herbrand query DAG and PR exhaustive SAT. [Z649](results/Z/cycle649.md) primary source and independent audit. [X651](results/X/cycle651.md) PASS. Unconditional nonproof in classical PRA and sound universal PR theories, standard iff P≠NP gives conditional independence. Not old ordinary/tower syntax, original fixed L₂, IΣ₁, PA/ZFC or arbitrary standard-equivalent formulations. Next: [Cycle 652 handoff](CYCLE_652_HANDOFF.md).
+
+
+## Recovered cycles652–659
+[Cycle658](ORDINARY_TRANSFER_658.md), [X659](results/X/cycle659.md): exact Ackermann clock cofinality caveat (L652) and separately restricted NCI IΣ₁ (E653), original fixed quadratic rank-three proof-closure characterization (G655), arbitrary-miss projection barrier (R654), F-only ordinary conditional SAT time envelope (D656). Z657 prior exotic clock reindexing; no ordinary transfer, no novelty. Restored after cloud reset from complete agent content and audited summary, not original bytes.
+
+## Recovered cycles660–667
+[Cycle666](ORDINARY_HIERARCHY_666.md), [X667](results/X/cycle667.md): [E661](results/E/cycle661.md) exact ordinary capped/early full search throughout bounded hierarchy under P≠NP plus deterministic SAT time H_C(n)=2^{2^{(loglog(n+16))^C}}, including quasipolynomial. Finite higher PH oracle simulation and native replies fit same class, ordinary exponent unaltered. [L660](results/L/cycle660.md) exact verified acceptance equivalence and paper-level decision acceptance wrapper, conventional totality/schema caveat. [R662](results/R/cycle662.md) conditional L₂→ordinary nonproof via truthful universal correctness extension; [G663](results/G/cycle663.md) literal proof-DAG order bounds and actual raw native validity degree; [D664](results/D/cycle664.md) compressed proof-specific search uniformization for ordinary F-only in PV/TV incl Σ₂EXP⊆EXP sufficient special case; [Z665](results/Z/cycle665.md) prior literature scope. [Z661](results/Z/cycle661_review.md) independently reviewed. P≠NP alone ordinary higher, original fixed L₂ and arbitrary formulations open. Recovered Cycle52–53 records not byte-identical, previous Lean/Python verified through Cycle651 only pending fresh checks.
+
+
+## Cycles668–675
+[Cycle674](DEFINE_ONLY_RANK_674.md), [X675](results/X/cycle675.md). [R670](results/R/cycle670.md) unconditional actual defining-only valid source with no Wshort-witness, finite trie compactness plus stable far-freeze parser modification; actual open PIND false, **not bare PV**. Source checker 119 symbols 155 schemas, 5 term descendants, [Z670](results/Z/cycle670_review.md) independent PASS. [G671](results/G/cycle671.md) exact proof-relative extension clause certificates lift normalized rank dual with charged degree and truncated-moment obstruction. [E669](results/E/cycle669.md) ordinary binary-clock actual search/fallback race and joint large raw/trace feedback necessity; not general contradiction. [L668](results/L/cycle668.md) proof-shape witness-oblivious portfolio gives named total solver proof and exact brute force trace totality nonproof. [D672](results/D/cycle672.md) robustly-often compressed actual decision search conditional nonproof and P≠NP independence; no strict weakening or automatic higher transfer. [Z673](results/Z/cycle673.md) paper-level ordinary PI218 audit. Original fixed quadratic and P≠NP-alone ordinary higher open. [Cycle676 handoff](CYCLE_676_HANDOFF.md).
+
+
+## Cycles676–683
+[Cycle682](INDUCTION_REPAIR_682.md), [X683](results/X/cycle683.md). [L676](results/L/cycle676.md) authentic TAIL and active numeric PIND exclude late-tail changes and blanket zero. [Z681](results/Z/cycle681.md) active grammar OK mask preserves actual TAIL/numeric invariants but explicit grammar-completeness PIND fails. [R678](results/R/cycle678.md) different literal Stream model preserves real parser, length/clock/resource/terminal persistence; explicit accept-state PIND fails. Source checker actual 2 descendants and 20 controls PASS. [G679](results/G/cycle679.md) finite equality-chain order budget independent length; authentic missing PIND root cannot be derived from literal defining-only stages at **any** order (R670 evaluation), not arbitrary full bad-type inconsistency. [E677](results/E/cycle677.md) compact trace factorization proof-local sufficient for ordinary higher-level refutation; direct generic compression time hierarchy and full-preprocess projection NEXP=EXP barrier, no normalization. [D680](results/D/cycle680.md) sparse finite-scale good length hitting suffices for ordinary marked F-only conditional nonproof and P≠NP independence PV/TV, no strict actual-world hierarchy. No bare PV model, no original fixed L2 or P≠NP-only ordinary higher theorem. [Cycle684 handoff](CYCLE_684_HANDOFF.md).
+
+
+## Cycles684–691
+[Cycle690](INDUCTION_FINDER_690.md), [X691](results/X/cycle691.md): [G687](results/G/cycle687.md)/[Z689](results/Z/cycle689.md) authentic binary transition finder for each open PIND, universal root T_A and converse over literal definitions and remaining axioms. Actual parser and stream finder formation 129 symbols/171 schemas; root paper theorem explicit, not generated proof; order5 local TAIL inference with authentic provenance. Z689 no finite PIND set implies entire scheme over definitions and base truths, not arbitrary finite target-type consistency. [R686](results/R/cycle686.md) 12 actual recs, K mirrors per rec selected genuine PIND force ≥K+1 changed interpretations; matching repair, K=3 actual 36 formed mirrors/288 schemas/36 PIND matrices. [L684](results/L/cycle684.md) cross-capacity and same-raw synchronization rules out localized parser/stream repairs. [E685](results/E/cycle685.md) typed live compact/bulk Herbrand proof class, no general normalization; [D688](results/D/cycle688.md) tally easy-witness conditional ordinary F-only nonproof and precise sparse hard-witness contrapositive, NEXP⊆P/poly sufficient by IKW; P≠NP adds independence. No bare PV fixed L₂ or arbitrary finite bad-type model. [Cycle692 handoff](CYCLE_692_HANDOFF.md).
+
+
+## Cycles692–699
+[Cycle698](UNIVERSAL_ROOT_BASIS_698.md), [X699](results/X/cycle699.md). [L692](results/L/cycle692.md) and independently [Z697](results/Z/cycle697.md) actual bare PV₁ deductively equivalent to genuine literal definitions, 12 universal base matrices, fixed H authentic helper roots, explicit all-open T_A transition roots, recovers sharply bounded IND via actual FP characteristic/witness scan and open successor binary search from recovered PIND. Not all theorem proof search, no conservation claimed. H paper authentication and original Wshort equivalence separate. [R694](results/R/cycle694.md) actual selected conditional root stages, 135 symbols180 schemas, parser 42776 and stream228597 clauses, Pstar unary actual repeated unit term, 65 verifier controls, 13 named-root RUP steps force actual parser literal1020, **not whole SAT/UNSAT**. [G695](results/G/cycle695.md) proof-independent Boolean gate enrichment and fixed K coherent positive supports or nonnegative marginals cofinally iff all stages SAT; no F2 equivalence, construction under P≠NP open. [E693](results/E/cycle693.md) actual compact ordinary induction prefix/index and higher-source SAT-bit obstruction; [D696](results/D/cycle696.md) larger fixed NEXP circuit-size envelope premise and ordinary F-only conditional independence; no unconditional class result. [Z697](results/Z/cycle697.md) actual sharply bounded sample formation 129/171. Original quadratic endpoint unsolved. [Cycle700 handoff](CYCLE_700_HANDOFF.md).
+
+
+## Cycles700–707
+[Cycle706](COHERENT_SUPPORT_706.md), [X707](results/X/cycle707.md). [G703](results/G/cycle703.md) actual conditional parser694 SAT 1061 variables/42776 clauses, full checked valuation, binary clause gate normalization 85401 gates/86462 vars/298979 clauses, exact local RUP cone 13 clauses/variables 24 models all target1020; uniform rational 378 scopes≤3, 1027 marginal checks; monotone support prune 5 rounds460 events forces target; diagnostic negative 3 rounds569 empties. Not cofinal/fully authenticated. [R702](results/R/cycle702.md) actual fair universal U source enumerator H41, structural formations, T_A, all ground substitutions and Wshort exclusions; 3 rounds153/275/78, 5 rounds168/308/81 exact source/record prefixes; incremental 30 record/81 term/3360 var/256355 clause prefix independently checked stable IDs. New paper auth conditional, no SAT of this prefix yet. [L700](results/L/cycle700.md) actual finite term model equivalence and fixed table suffix menu completion sufficient for finite SAT, arbitrary portfolio cover open. [Z705](results/Z/cycle705.md) exact support pebble width correspondence, exponential prefix gates order4 completeness. [E701](results/E/cycle701.md) authenticated local higher bisection roots in typed compact proof class, no normalization. [D704](results/D/cycle704.md) fixed finite-height iterated-log nonuniform easy-witness envelope conditional ordinary F-only result. [Cycle708 handoff](CYCLE_708_HANDOFF.md). No original fixed quadratic nonproof, conventional arbitrary-form theorem or unconditional class LB.
+
+
+## Cycles708–715
+[Cycle714](FAIR_PREFIX_SUPPORT_714.md), [X715](results/X/cycle715.md). [R710](results/R/cycle710.md) and [G711](results/G/cycle711.md) actual checked conditional SAT at 30/32/81 records, 3360/256355, 3360/256357, 8220/1001220 variables/clauses; stable streaming prefix and independent 744865 metadata delta, quotient 127 terms/73 classes. Actual missing FinderB=y units corrected in 32, old bound moments replaced by genuine new model, local stream finder 27 clauses/17 variables49→25 solutions, order5 explicit marginals. [L708](results/L/cycle708.md) true native 41-state DFA handles 8 actual fair5 term exclusions, checked 3 padding variants, selected finite semantic construction conditional paper provenance. [Z713](results/Z/cycle713.md) genuinely formed unary width term X_|e|, 140/243/65 controls, makes L700 hardwired menu bound impossible cofinally while unit target easy; state-efficient generation needed. [E709](results/E/cycle709.md) proof-local necessary live bounded quantifier width Ω(d) and earlier long genuine trace; [D712](results/D/cycle712.md) forward causal FP reply-cover would defeat actual ordinary F-only proof, duplicate handling essential, no normalization. Only finite conditional SAT, not cofinal or bare fixed L2. [Cycle716 handoff](CYCLE_716_HANDOFF.md).
+
+
+## Cycles716–723
+[Cycle722](ALGORITHMIC_UNIT_722.md), [X723](results/X/cycle723.md). [L716](results/L/cycle716.md)/[R718](results/R/cycle718.md)/[Z721](results/Z/cycle721.md) actual genuine fixed-control arbitrary satisfiable unary-unit solvers, 59 and 52 states, exact τ=n+Σj+M+3≤(n+2)² (empty2/3; fixed-prefix empty4); actual 3290 controls and independent57+7+4. Z713 source width38293, n114891, τ191480 genuine own-table control, no per-name states. Overcomes hardwired menu for unit family, not arbitrary CNFs. [G719](results/G/cycle719.md) actual conditional85 stable 8220 vars/1001224 clauses SAT, four missing same-universe genuine defs 1045/2830/8026/8165, 663 unit facts scope≤4, 37 old moments forced change,49 new model differences. Fresh singleton not nested old one; cofinal normalization lemma adds any eventual source instance without changing all-stage criterion. [E717](results/E/cycle717.md) exact least-representative observational word projection, compact support sufficient for proof-local native time; no unrestricted normalization. [D720](results/D/cycle720.md) actual paper cleanup compiler and precharged genuine caps extend forward-cover through known terminal/tail coordinate queries, no arbitrary τ/interior. Original fixed L2 and cofinal/P≠NP-only unrestricted ordinary open. [Cycle724 handoff](CYCLE_724_HANDOFF.md).
+
+
+## Cycles724–731
+[Cycle730](MIXED_SUPPORT_730.md), [X731](results/X/cycle731.md). [G727](results/G/cycle727.md) full actual81/85 hybrid chart: freeze8171 bits, 49 differences collapse8 switch blocks, 72 genuine old full models (all 1,001,220 clauses×72 directly checked), four added genuine units yield unique new survivor; uniform mass1/72 condition, nonnested singleton repaired, no cofinal proof. [L724](results/L/cycle724.md)/[R726](results/R/cycle726.md) actual unate-high/fixed mixed-prefix native one-pass algorithms, r0/1/2 real serialized 87/432/4598 states, 2676 controls and exact original quadratic timing. [Z729](results/Z/cycle729.md) stronger arbitrary-position fixed mixed count, actual r0/1/2 two-pass codes 145/688/9768 states, real exact time. Genuine t_mix tautological family defeats any fixed raw mixed-count class cofinally, no native impossibility. [E725](results/E/cycle725.md) adaptive opaque word observations preserve actual least selector, formed PathBit exponential static support separation, restricted proof-class theorem. [D728](results/D/cycle728.md) genuine own predecision-prefix replay / finite phase markers extend causal cover, no future/current unresolved label dependence. Original fixed L₂ and unrestricted ordinary higher independence open. [Cycle732 handoff](CYCLE_732_HANDOFF.md): shift from easy standard formula classes to proof-sensitive nonstandard supports and standard FP refuter distinction.
+
+
+## Cycles732–739
+[Cycle738](TRUE_REFUTER_SYMBOLIC_738.md), [X739](results/X/cycle739.md). [L732](results/L/cycle732.md)/[Z737](results/Z/cycle737.md) exact NoRef₂ iff canonical standard completion every finite portfolio/cofinal stage, while bare nonproof iff abstract SAT every genuine U stage and no certified refuter. Elementary-extension term hull equivalence for true universal FP, actual standard length-cut property under standard L₂; guard-failure semantics explicit. [R734](results/R/cycle734.md) genuine formed mixed tautology term, explicit positive-equality quotient extensions stable87/88 (all old bits, actual 1099561/1151050 clauses), direct symbolic quotient89 no DIMACS; both positive terms assigned symbolic zero before full source; no arbitrary root extension. [G735](results/G/cycle735.md) real omitted successor-inj root kills prior72 chart; free atom54 yields144→2→1 and actual 86 SAT, combines with R734 actual87 to virtual88 1099565 clauses; c=|c|,c>2 symbolic but impossible full arithmetic. [E733](results/E/cycle733.md) read-once and actual supported clause-frontier least-witness DP, no general normalization. [D736](results/D/cycle736.md) actual first supported-access escape for hypothetical F-only proof. Cloud reset after tests, prior actual 86/87/88/union CNFs regenerated exact SHA, quotient/literals/checkers rerun; reports regenerated not byte-identical, all core results preserved. [Cycle740 handoff](CYCLE_740_HANDOFF.md). Original fixed L2 and full nonstandard coherent support open.
+
+## Loop64 / Cycles748–754 · Proof-sensitive model interfaces
+
+See [Cycle754](PROOF_SENSITIVE_INTERFACE_754.md) and [X753](results/X/cycle753.md). Overnight restored Cycle739 and recovered previous X747 review. New audited paper results and compact source/signed-quotient controls; no cofinal result.
+
+## Loop65 / Cycles755–761 · Conventional P versus NP internal transfer
+
+User directed primary conventional total correctness. [Cycle761](CONVENTIONAL_TOTAL_TRANSFER_761.md) and [X760](results/X/cycle760.md). Primary overlapping prior art independently checked; user informed. New exact stopping/paired acceptance/LenTot and proof-specific/horizon results, conditional higher total theorem. Original unrestricted ordinary total negative nonproof open. Prior cumulative Python rerun session55939 disconnected, last logged control Cycle570; no full cumulative new PASS. New targeted E758 arithmetic controls independently PASS.
+
+## Loop66 / Cycles762–768 · Conventional certificate and structural frontier
+
+[Cycle768](CONVENTIONAL_CERTIFICATE_FRONTIER_768.md) and [X767](results/X/cycle767.md). Exact unbounded/relative certificates, e.c. model criterion, WTS repeated-key issue, proof-specific treewidth and actual native separator controls, local conditional horizon theorem. Unrestricted P≠NP-only result remains open. Independent targeted checks reproduced; previous full Lean/Python cumulative constraints unchanged.
+
+## Loop67 / Cycles769–775 · Repeated-key stabilization and normalized total models
+
+See [Cycle775](WTS_STABILIZATION_FRONTIER_775.md) and [X774](results/X/cycle774.md). Semantic and compact projection closure, genuine safe-key scheduling/speculative branching, exact missing-clock model reduction and true-ambient search equivalent. Prior broad acceptance attribution remains; no unrestricted conventional nonproof. Targeted finite controls independently reproduced; no fresh cumulative Lean or Python claim.
+
+## Loop68 / Cycles776–782 · Genuine active trace and structural speculative closure
+
+See [Cycle782](ACTUAL_TRACE_CLOSURE_782.md), [X781](results/X/cycle781.md). Growing real exposure; exact permanent speculative closure/finite-state observer; genuine composed synthesis width and bounded-key support; exact localized model-preservation criterion; sparse-error padding conditional actual totality. Unrestricted conventional nonproof remains open. Independent finite controls reproduced; previous full cumulative Python/Lean limitations unchanged.

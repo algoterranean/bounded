@@ -1,0 +1,53 @@
+7d31cbd15180b67bd0ab64586d361879d7e7a7bc694deb5573083d3275a63169  PaperIISourceRecursionHandoff.lean
+3c967f6f1ffbe48adc78f366b59fc56935fd4f179584ad5274b6b1397af9a1db  PaperIISourceRecursionCyclicSpec.lean
+b93444aac051c080359d38ee0143ae51c2bf9460447d1cb63523130b5c278fa7  PaperIISourceRecursionCyclicRows.lean
+b7633ce6a9109244e6b8adf55427a4fc160784fc8e9f45baab7b584caad933e0  PaperIISourceRecursionCyclicRun.lean
+49f85f229f126bd65b8948cbf26b171accc4aae0119615b0bc9c51da40305b69  PaperIISourceRecursionCyclicTail.lean
+2ab2a827479470c601307cb58c4ab8c0110a37fd0e3e5ec87f426d9da4a6ffee  PaperIISourceRecursionUniformFinish.lean
+research/atg/formalization/PaperIISourceRecursionHandoff.lean:103:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/formalization/PaperIISourceRecursionHandoff.lean:103:4: warning: 'all_goals simp [List.getD_eq_getElem?_getD]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.SourceRecursionPhysical.packed_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionPhysical.start_heads' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionPhysical.inputTape_nil' depends on axioms: [propext]
+'ATG.PaperII.SourceRecursionPhysical.handoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionCyclic.fork0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.fork1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.tail0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.tail1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.width_offset' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.width_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.action_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.phase_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionCyclic.fork_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.jump_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.exit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.body_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.reset_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.counter_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionCyclic.ready_good' does not depend on any axioms
+'ATG.PaperII.SourceRecursionCyclic.ready_ext' does not depend on any axioms
+'ATG.PaperII.SourceRecursionCyclic.decision_end_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.one_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.iterate_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.header_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.header_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionCyclic.iterate_to_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.loop_of_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionCyclic.loop_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionUniformFinish.uniform_of_typed_machine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.SourceRecursionUniformFinish.native_recursion_of_typed_compiler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

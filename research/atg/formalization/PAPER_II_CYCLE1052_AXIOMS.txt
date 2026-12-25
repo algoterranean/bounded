@@ -1,0 +1,45 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesEncoding.lean:33:14: warning: This simp argument is unused:
+  frame_map
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵r̵a̵m̵e̵,̵f̵r̵a̵m̵e̵_̵m̵a̵p̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲f̲r̲a̲m̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTablesEncoding.encode_frames' depends on axioms: [propext]
+'ATG.PaperII.PCMTablesEncoding.frame_map' depends on axioms: [propext]
+'ATG.PaperII.PCMTablesEncoding.header_payload' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesEncoding.tabulate_frames' depends on axioms: [propext]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesBudget.lean:51:2: warning: 'change (tabulate f x).length ≤ b ^ 4 * b ^ r.degree' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.PCMTablesBudget.point_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesBudget.table_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesBudget.table_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesClockBound.lean:9:32: warning: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.PCMTablesClockBound.perEntry' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesClockBound.fixed_entry_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTablesClockBound.fixed_batch_bound' depends on axioms: [propext, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesTail.lean:40:105: warning: This simp argument is unused:
+  Nat.add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵c̵f̵g̵,̵r̵o̵w̵I̵n̵d̵e̵x̵,̵s̵e̵a̵r̵c̵h̵_̵s̵c̵a̵n̵s̵,̵s̵c̵a̵n̵C̵o̵d̵e̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵f̵o̵l̵d̵l̵_̵n̵i̵l̵,̵N̵a̵t̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵N̵a̵t̵.̵z̵e̵r̵o̵_̵a̵d̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵z̵e̵r̵o̵]̵[̲c̲f̲g̲,̲ ̲r̲o̲w̲I̲n̲d̲e̲x̲,̲ ̲s̲e̲a̲r̲c̲h̲_̲s̲c̲a̲n̲s̲,̲ ̲s̲c̲a̲n̲C̲o̲d̲e̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲f̲o̲l̲d̲l̲_̲n̲i̲l̲,̲ ̲N̲a̲t̲.̲z̲e̲r̲o̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲z̲e̲r̲o̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMTablesTail.lean:55:71: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [row, ̲ha, ̲applyRow, ̲cfg, ̲tapes, ̲List.range_succ, ̲moveInput, ̲moveHead,h̵h̵,̵ ̲appendAction]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMTablesTail.row_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesTail.code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesTail.actual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesTail.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesTail.rep_tail' does not depend on any axioms
+'ATG.PaperII.PCMTablesTail.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTablesTail.exact_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

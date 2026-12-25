@@ -1,0 +1,6 @@
+'PaperI.NativeSATCode.native_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.native_parses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.start_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATCode.action_unclamped' depends on axioms: [propext]
+'PaperI.NativeSATCode.tick_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

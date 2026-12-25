@@ -1,0 +1,76 @@
+# A64 · The number of adaptive NP batches for common advice
+
+Cycle 64, A. Proposed proofs for PI and X review. [Contract](../../baseline/Track_A/WORK_ORDERS.md), [template](../../baseline/Track_A/CLAIM_TEMPLATE.md), [paper §§01, 109](../../Geometry_and_Independence.tex), [PI-81](../../proofs/ascent57.md), [X59b](../X/cycle59.md), [D63](../D/cycle63.md). No separation premise. A64b applies to original v1. A64a,c are oracle obstructions. The payoff is 1 on verified success, with every verifying assignment allowed.
+
+A row cover is a list of legal rows with some 1 on every legal column. A hitting list consists of legal columns with some 0 on every legal row. One side suffices. Both lists may be returned with no indication which is correct. A batch is a polynomial number of parallel NP queries. The outer algorithm may use randomness, polynomial time and polynomially many direct queries to the base oracle between batches. The nondeterministic verifier also has ordinary direct access to this oracle.
+
+## A64a · Randomized batch barrier for matrices
+
+There is a binary oracle A for which the matrices A(n,u,v), with u,v both n-bit strings, always have an all-ones row or an all-zeros column, and **no** randomized polynomial-time machine using o(n/log n) adaptive NP^A batches on unary n returns a row cover or hitting list with probability ≥2/3 for all sufficiently large n. A refutation would give an eventual such machine for every oracle with that promise. This also rules out zero error with polynomial expected time and o(n/log n) expected batches, by clocking both budgets with constant-factor slack and allowing failure. The lower bound concerns the worst case over unary inputs for each machine.
+
+**Reduction to a bit.** The two promises are exclusive. In the first case a hitting list cannot exist. In the second a row cover cannot exist. Test any proposed row list for legality and ask one extra NP query for an uncovered column. Report the first case precisely when it is a cover. Success for either list guarantees success on the bit.
+
+**A counting lemma.** Fix the coins and an ordered sequence of T oracle settings. Pad to r batches of q queries. Suppose at each step between adjacent settings
+
+* all direct outer queries made on the earlier setting would still have the same answers, and
+* every YES query made on that run is still YES as an individual query.
+
+Then the output is constant on at most (q+1)^r consecutive runs. Before the first batch direct computation agrees at each step. The first batch thus stays the same, and its set of YES indices can increase strictly at most q times. On each constant interval repeat for the next batch, since all intermediate direct requests agree whenever the preceding transcript does. After the last batch the same argument applies to the final bit. This uses only the actual earlier computation at each step. It avoids a union over hypothetical query trees.
+
+**Alternation.** Fix all other oracle data. Start at a fresh n with a zero matrix. At odd steps overwrite a uniformly random unused row with ones. At even steps overwrite a uniformly random unused column with zeros. Use T=2^floor(n/3) steps. Each setting after an overwrite has the required promise and the correct bit alternates. At each current run protect all direct queries and one accepting path of each YES query, choosing paths from the current setting alone. At most p(n) cells for a fixed polynomial p suffice. The probability of touching one at the next step, conditional on the whole past, is at most p(n)/(2^n−T). Thus with probability 1−o(1) the counting lemma applies to this coin tape. This estimate is uniform in the tape.
+
+For q polynomial and r=o(n/log n) including the extra batch, (q+1)^r=2^o(n). At a uniformly chosen step, the fraction correct is at most 1/2+(q+1)^r/(2T) on good walks. Averaging also over the coins gives success at most 1/2+o(1). Some fixed setting makes the machine fail the 2/3 requirement. No common protected set over all random tapes is assumed.
+
+**One oracle.** Enumerate clocked machine and query-verifier pairs with each pair repeated infinitely. Use a polynomial batch-width bound q and truncate the total batch count including the final test at floor(n/(10 ceil(log₂(q+2)))). This still gives exponentially fewer runs than T. Every proposed smaller-order algorithm eventually fits the cap. At an arbitrarily large fresh n complete all other matrices provisionally by zeros. Keep the chosen target matrix and freeze all oracle bits up to the total polynomial query-length bound, completing any touched matrix. Repeat at larger disjoint lengths. Fill untouched matrices by zeros. The limit preserves each diagonal failure. For expected bounds use a polynomial clock with a sufficiently large constant and the same batch cap. Markov's inequality makes the probability of exceeding either budget less than 1/3 eventually for an alleged zero-error algorithm. The bound also excludes simultaneous eventual success at the same bounded-error threshold after a constant number of parallel repetitions with verification.
+
+## A64b · Matching upper order with unequal widths
+
+For every uniformly polynomial-time testable family of legal rows U, columns V and payoffs, of widths b and w, there is a zero-error randomized polynomial-expected-time generator with O(1+min(b,w)/log(b+w+2)) expected adaptive NP batches. Everything relativizes with a common base oracle. Failure of this claim would require a testable family for which no such generator exists. In particular, **from unary table length m alone, for the fixed polynomial padding of PI-81 one can generate its common advice using O(1+m/log(m+2)) expected batches**, irrespective of the fixed horizon exponent. The exponent of the overall time bound still depends on that padding.
+
+Assume b≤w by transposing and complementing when needed. Put L=b+w+2 and R=1+floor(b/log₂ L), equivalently the least positive R with L^R>2^b. Start with all legal rows. A current row must have 1 on all columns appended so far. All tests are polynomial on explicit lists. In each of at most R rounds do the following.
+
+1. In one batch test whether the current row set is empty. In parallel perform H=ceil(64L(w+R+2)) independent row samplers of [X59b](../X/cycle59.md). Each uses every affine bucket dimension 1 through b+1, keeping every isolated member. If empty, the appended columns are a hitting list. Otherwise retain the union S of these samples.
+2. In a second batch test whether some legal column has only zeros on S. If none, output S as a row cover. In parallel perform 64(R+2) independent X59b samplers for precisely this set of uncovered columns. When nonempty, append any one obtained and continue. If nonempty but no sample was obtained, restart.
+
+After the last append perform the emptiness test again, returning the hitting list on emptiness and restarting otherwise. There are at most 2R+1 batches per attempt. Every returned list is certified exactly.
+
+Indeed for any nonempty testable set of size s, at dimension ceil(log₂(2s)) each fixed member is isolated in the zero bucket with probability at least 1/(8s) by the pairwise independence calculation in X59b. At this common dimension the individual isolation events are disjoint. Thus if at least fraction 1/L of current rows cover a given column, each sampler includes a covering row with probability ≥1/(8L). The chance that **any** such column is uncovered in S is at most 2^w exp(−H/(8L)). No independence between columns is needed. The second sampling failure costs at most exp(−8(R+2)). These estimates hold conditionally on every past. Their sum over R rounds is less than 1/2. On all remaining paths each appended column shrinks the surviving row count by a factor strictly greater than L or eliminates it. The initial size is ≤2^b, so R appends suffice. Independent restarts cost fewer than two attempts in expectation. Parallel independent attempts give any inverse-polynomial failure bound with the same batch order and an explicit failure flag.
+
+**Cost.** The row cover contains at most H(b+1) rows. The hitting list contains at most R columns. The affine samplers use polynomial randomness and polynomially many NP tests for existence, a pair of distinct members, and individual bit recovery at each dimension. Widths include all witness bits. In the original application b=m, w=O(N) with padding through N≥m. A legal column includes the whole v1 witness. Its test simulates the given table to the original inclusive clock (N+2)² and checks its emitted assignment, never comparing it for equality with the stored assignment. All sampling, repeated simulations, layout and storage are polynomial in m+N. If a horizon holds, the cover side solves the larger formula asserting existence of a bounded failure. The hitting side gives an actual miss, possibly beyond that window. This improves the preparation bound and preserves the need for the oracle.
+
+## A64c · The same batch obstruction in D63b's changed model
+
+Use exactly the modified reserved words, modified instruction, disjoint positive and answer tags and deadlines in [D63b](../D/cycle63.md). There is one oracle A with P^A ≠ NP^A such that for every fixed B≥1 integer and N=3m^B, no randomized polynomial-time algorithm using o(m/log m) NP^A batches eventually succeeds with probability ≥2/3 on all unary valid m in that common-list task. Negation would give some such B and machine for each separating oracle. This does not apply to the unchanged machine.
+
+**Seed capacity.** At m=m(q), let h=floor(q/4), d=floor((log₂ q)/2), and s=hd=Θ(m). A q-state program can write any hardwired s-bit seed to the first work tape with the agreed doubled-bit encoding. Keep a marker at cell zero on tape two, then i unary ones and blanks. Starting on the first cell after the marker, scan with h+1 count states to the first blank. At i<h write a one and dispatch via the destination of that transition to a shared suffix state indexed by the next d-bit seed block. These states emit doubled bits to tape one by two writes per bit, passing to the shorter suffix. Their count is O(2^d). Rewind tape two to the marker and resume after it. At i=h finish the header, copy F and use the D63b answer protocol with unary suffix queries, placing tape two at a reusable cell. The protocol can use the second symbol for the answer since the counter is finished. The remaining constant-control states fit eventually and unused states are padded. The time O(q²+N) is o(N²) since N≥3m. This accounts for the unary counter scans and all seed emission. The header and encoded F precede the unary suffix and delimit the answer addresses uniquely.
+
+**Walk.** Start from zero on the fresh target addresses at a large such m. At an odd step choose a uniformly random unused s-bit seed. Set the answer addresses of this seed for all currently positive N-bit words to one legal output per word, using the flag and bit protocol. This changes no positivity data. The associated program succeeds on every positive word, precluding any hitting list. At an even step choose a uniformly random unused reserved word F of length N starting with 111. At this point no positive bit is set for F. Simulate every valid m-bit program on F up to the deadline. Together they query at most 2^m(N+2)² addresses and emit at most 2^m candidate words. Choose an N-bit assignment whose positive address was not queried and which no program emitted as an accepting output. This exists since N≥3m for large m. Set just that positive bit. Every simulation is preserved, and no row cover can solve this new positive F.
+
+Use T=2^floor(s/3) steps. At any adjacent step a protected path of A64a can be disturbed only by selecting an answer seed or reserved word among polynomially many touched by that path. The chance per step is at most p(m)/(min(2^s,2^(N−3))−T). The path count argument now applies verbatim including the final row-cover test, which guesses a witnessed uncovered N-word in NP^A. Use a batch cap floor(s/(10 ceil(log₂(q'+2)))) where q' bounds batch width. This gives the required diagonal failure. Freeze all relevant addresses including positivity, table queries to the deadline on every N-word and all potential NP and direct requests up to the polynomial clock bound. New stages use larger disjoint addresses. Interleave the disjoint unary-language diagonalization in D63b to force P^A ≠ NP^A. One may also interleave A64a and D63a on separate tags. Before any other forcing stage, freeze each still-fresh A64a matrix up to the entire stage query-length bound to zero, so that no unrelated path forcing spoils the A64a promise. The changed-model result concerns preparation for these lists, independent of whether any particular bounded failure exists.
+
+## Review, controls and open tests
+
+D63a,b pass independently. For deterministic adaptive queries, forcing one accepting path when possible leaves all subsequent choices consistent. Negative answers at the moment of forcing are permanent under restrictions. Only polynomially many touched cells matter before choosing the fresh row and column in D63a. Their intersection is unused. In D63b the new assignment avoids all queries and outputs of the listed programs. The seeded slice installed afterwards avoids their queries and those of all protected paths. This order is important. Arbitrary noncanonical outputs and repeated listed words cause no difficulty. The changed instruction is essential to this review.
+
+For context, [Fortnow, Impagliazzo, Kabanets and Umans, Theorem 5.6](https://lance.fortnow.com/papers/files/succinct.pdf#page=13) give a randomized NP-oracle algorithm for approximate play in succinct zero-sum games. [Aaronson, §1.2](https://www.scottaaronson.com/papers/subtle.pdf#page=3) discusses the parallelization problem for learning with NP queries. The proofs here use elementary isolation and the displayed walk. No priority claim is made.
+
+One remaining nonrelativizing question is whether unmodified ordinary v1 gives a faster common-list procedure. A64a,c do not rule that out. On the separate length problem, the X57b equations allow an earlier individual bank as a primitive input. An arbitrary earlier SAT decision on many decoded bits can depend jointly on all their banks. The clipped cost in that proof then grows with the number of reads. Conditioning all such bits in advance can cost as many choices as the claimed gain. This is a limit of that substitution and leaves the exact square open here.
+
+Run the inherited suite from atg with python3 -B verify.py --lean. The following Python 3.10+ finite sanity check for the run lemma gave “batch runs 9”. It checks sequences where at the first differing batch bits can only be gained. Lexicographic enumeration is a topological ordering. It does not test the oracle separation.
+
+```python
+from itertools import product
+def good(a,b):
+    for x,y in zip(a,b):
+        if x!=y:
+            return x&y==x
+    return True
+for q in (1,2,3):
+    for r in (1,2,3):
+        seq=list(product(range(2**q),repeat=r))
+        longest={}
+        for b in seq:
+            longest[b]=1+max((v for a,v in longest.items() if good(a,b)),default=0)
+        assert max(longest.values())==(q+1)**r
+print("batch runs",9)
+```

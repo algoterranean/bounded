@@ -1,0 +1,127 @@
+import PaperIIPCMDynamicEventSource
+import PaperIIPCMPermitAssembly
+
+/-! Propagate the actual input ordinal through all native bounded
+permit loops, using the same semantics as the verified fixed-r gates.
+This is one ordinary native Boolean compiler for variable r. -/
+namespace ATG.PaperII.PCMDynamicPermitFull
+open PaperI.Native PCMKernelClosure PCMRecordFields PCMRecordLocal PCMRecordTapeStep PCMRecordHeadStep
+open PCMRecordLengthOrder PCMPermitTableAlgebra PCMPermitNormalForm PCMPermitEventAlgebra PCMPermitStages
+open PCMPermitAssembly PCMDynamicOrdinalAlgebra PCMDynamicEventSource PCMClockIndexed
+set_option maxHeartbeats 1000000
+
+theorem count_uniform':UWord countW:=
+  count_uniform discoverW (fun _=>nth 1) (fun _=>id) discover_uniform
+    (word_const _ (nth_rep 1)) (word_const _ PCMIdentity.identity_rep)
+
+theorem answerFlag_uniform:UBool answerFlag:=
+  bool_comp (fun _=>eqConst [true]) _ (bool_const _ (eqConst_rep [true]))
+    (word_comp (fun _=>nth 0) answerW (word_const _ (nth_rep 0)) answer_uniform)
+
+theorem rawBound_uniform:UWord rawBound:=
+  word_comp (fun _=>nth 1) answerW (word_const _ (nth_rep 1)) answer_uniform
+
+theorem fields_uniform (fs:Nat→List (Word→Word)) (n:Nat)
+    (h:∀ r,(fs r).length=n)
+    (hs:∀ j:Fin n,UWord (fun r=> (fs r).getD j.val id)):
+    UWord (fun r=>fields (fs r)) :=by
+  -- A native fixed-arity list of dynamic fields. Its only varying data
+  -- are the actual local ordinal and original input bytes.
+  have hL:∀ r,fs r=List.ofFn (fun j:Fin n=>(fs r).getD j.val id):=by
+    intro r
+    apply List.ext_getElem
+    · simp [h r]
+    · intro j hj hj'
+      simp [List.getD_eq_getElem?_getD,List.getElem?_eq_getElem hj]
+  have hr:WRep (fun w=>ConePack.encode (List.ofFn (fun j:Fin n=>liftW (fun r=>(fs r).getD j.val id) w))):=
+    SourceUniformMatrix.ofFn_rep _ hs
+  have he:(fun w=>ConePack.encode (List.ofFn (fun j:Fin n=>liftW (fun r=>(fs r).getD j.val id) w)))=
+    liftW (fun r=>fields (fs r)):=by
+    funext w
+    unfold liftW fields
+    rw [hL (left w).length]
+    simp [List.map_ofFn]
+  rwa [he] at hr
+
+theorem hitCtx_uniform:UWord hitCtx:=by
+  apply fields_uniform (fun r=>[countW r,rawBound r]) 2 (by simp)
+  intro j
+  fin_cases j
+  · exact count_uniform'
+  · exact rawBound_uniform
+
+theorem invalidRow_uniform:UBool invalidRow:=
+  conjunction answerFlag _ answerFlag_uniform
+    (any_uniform (fun _=>hitLocal) countW hitCtx (bool_const _ hitLocal_rep) count_uniform' hitCtx_uniform)
+
+theorem unresolvedRow_uniform:UBool unresolvedRow:=
+  conjunction _ _
+    (complement _ (bool_comp (fun _=>eqConst []) countW (bool_const _ (eqConst_rep [])) count_uniform'))
+    (complement _ answerFlag_uniform)
+
+theorem invalidLocal_uniform:UBool invalidLocal:=
+  bool_comp invalidRow (fun _=>rowRepack) invalidRow_uniform (word_const _ rowRepack_rep)
+
+theorem invalidAt_uniform:UBool invalidAtW:=
+  any_uniform invalidLocal (fun _=>id) (fun _=>id) invalidLocal_uniform
+    (word_const _ PCMIdentity.identity_rep) (word_const _ PCMIdentity.identity_rep)
+
+theorem flagLocal_uniform:UBool flagLocal:=
+  bool_comp invalidAtW (fun _=>left) invalidAt_uniform (word_const _ PCMLeft.left_rep)
+
+theorem flag_uniform:UBool flagW:=
+  any_uniform flagLocal (fun _=>id) (fun _=>id) flagLocal_uniform
+    (word_const _ PCMIdentity.identity_rep) (word_const _ PCMIdentity.identity_rep)
+
+theorem unresolvedLocal_uniform:UBool unresolvedLocal:=
+  disjunction _ _
+    (bool_const _ (lenLE_rep right left PCMRight.right_rep PCMLeft.left_rep))
+    (bool_comp unresolvedRow (fun _=>rowRepack) unresolvedRow_uniform (word_const _ rowRepack_rep))
+
+theorem progress_uniform:UWord progressW:=
+  word_comp (fun _=>progressWord) _ (word_const _ progressWord_rep)
+    (mask_uniform unresolvedLocal (fun _=>id) (fun _=>id) unresolvedLocal_uniform
+      (word_const _ PCMIdentity.identity_rep) (word_const _ PCMIdentity.identity_rep))
+
+theorem pastProgress_uniform:UWord pastProgress:=
+  word_comp progressW (fun _=>left) progress_uniform (word_const _ PCMLeft.left_rep)
+
+theorem nowProgress_uniform:UWord nowProgress:=
+  word_comp progressW (fun _=>parentLeft) progress_uniform (word_const _ parentLeft_rep)
+
+theorem priorRepack_uniform:UWord priorRepack :=by
+  apply fields_uniform (fun r=>[fun w=>asBit (memberAt w),pastProgress r,nowProgress r]) 3 (by simp)
+  intro j
+  fin_cases j
+  · exact word_const _ (PCMBoolWordFull.boolWord _ memberAt_rep)
+  · exact pastProgress_uniform
+  · exact nowProgress_uniform
+
+theorem priorLocal_uniform:UBool priorLocal:=
+  disjunction _ _ (bool_const _ (lenLE_rep parentLeft left parentLeft_rep PCMLeft.left_rep))
+    (bool_comp (fun _=>PCMPermitLocalGate.priorGate) priorRepack
+      (bool_const _ PCMPermitLocalGate.priorGate_rep) priorRepack_uniform)
+
+theorem priorAll_uniform:UBool priorAll:=
+  all_uniform priorLocal (fun _=>left) (fun _=>id) priorLocal_uniform
+    (word_const _ PCMLeft.left_rep) (word_const _ PCMIdentity.identity_rep)
+
+theorem enum_uniform:UBool enumGate:=
+  lenLE_uniform _ _ ordinal (word_const _ PCMLeft.left_rep)
+
+theorem flagGate_uniform:UBool flagGate:=
+  bool_comp flagW (fun _=>left) flag_uniform (word_const _ PCMLeft.left_rep)
+
+theorem literal_uniform:UBool literalPermit:=
+  conjunction _ _
+    (conjunction _ _
+      (conjunction _ _ enum_uniform (complement _ flagGate_uniform))
+      (bool_const _ PCMIndexFull.boolAt_rep))
+    priorAll_uniform
+
+theorem permit_uniform:UBool permitKernel:=by
+  have he:literalPermit=permitKernel:=by funext r w;exact literalPermit_exact r w
+  rwa [←he]
+
+#print axioms permit_uniform
+end ATG.PaperII.PCMDynamicPermitFull

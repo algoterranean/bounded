@@ -1,0 +1,39 @@
+
+===== GuardedCantorFiberSufficiency =====
+'ATG.GuardedResourcePrograms.cantorFiber_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.CEAbsent_kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.CEBoxAvoid_kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.CEAbsent_implies_cantorFiber_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_enumerable_iff_CEAbsent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_axiomatizable_iff_CEAbsent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+
+===== GuardedCantorFiberSpectra =====
+'ATG.GuardedResourcePrograms.cantorFiber_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_first_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_second_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedResourcePrograms.cantorFiber_nonEffective' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+===== PaperIIIInterpreterFullPathOrder =====
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_base_anchor_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_anchor_top_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_order_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

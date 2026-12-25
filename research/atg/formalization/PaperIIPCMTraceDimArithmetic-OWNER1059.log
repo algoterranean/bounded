@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMTraceDims.unaryOf_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.addWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.addWord_len' depends on axioms: [propext]
+'ATG.PaperII.PCMTraceDims.mulWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.mulWord_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMTraceDims.ordinal_upper' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTraceDims.ordinal_lower' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMTraceDims.ordinal_width' depends on axioms: [propext, Classical.choice, Quot.sound]

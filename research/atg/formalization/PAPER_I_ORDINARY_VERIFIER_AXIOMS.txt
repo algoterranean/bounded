@@ -1,0 +1,15 @@
+'PaperI.OrdinaryVerifier.ordinary_eval_nonempty' depends on axioms: [propext]
+'PaperI.OrdinaryVerifier.ordinary_sat_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.marker_addr_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.mRaw_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinaryRawSatFull_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.OrdinaryVerifier.OrdinaryUDecFormula_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.OrdinaryTDecFormula_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_TDec_UDec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_refute_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_actual_full_subpower_countermodel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.OrdinaryVerifier.ordinary_actual_full_subpower_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

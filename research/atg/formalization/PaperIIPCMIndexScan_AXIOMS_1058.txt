@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMIndexScan.scan_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexScan.prefix_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexScan.prefix_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMParamFinishCore.routine_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMParamFinishCore.canonical_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

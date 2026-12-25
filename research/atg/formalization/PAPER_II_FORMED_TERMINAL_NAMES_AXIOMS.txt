@@ -1,0 +1,9 @@
+'ATG.PaperII.FormedTerminalNames.packed_same_parse' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.stringVal_at' does not depend on any axioms
+'ATG.PaperII.FormedTerminalNames.supplied_clock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.first_record_supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.clocked_supplied_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.terminal_binding_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.terminal_binding_str' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.terminal_search_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedTerminalNames.formed_terminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

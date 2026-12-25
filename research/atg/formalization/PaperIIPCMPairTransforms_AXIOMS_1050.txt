@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMPairTransforms.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPairTransforms.header_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPairTransforms.field_total' depends on axioms: [propext, Classical.choice, Quot.sound]

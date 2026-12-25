@@ -1,0 +1,93 @@
+
+==== PaperIIIActualKClosedLattice ====
+'ATGPaperIIIActualMixedCut.closedSeed_models_iff_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.closedSeed_provable_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosed_deductive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KAtom_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosed_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosed_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosed_join_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosedGrid_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.actual_K_grid_Catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.actual_K_grid_normal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactOrder ====
+'ATGPaperIIIActualMixedCut.KProbeRegion_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KPointClosed_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KPointClosed_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_separating_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_upward_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactPresentation ====
+'ATGPaperIIIActualMixedCut.KConjRegion_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KUsedConj_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClosed_split_ax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KFinite_probe_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KFinite_point_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KProbeChoices_mapped' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIActualMixedCut.KProbeChoice_hits' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_common_clause_presentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactFiber ====
+'ATGPaperIIIActualMixedCut.Kcantor_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_nonEffective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClose_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_H_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_B_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactBoxes ====
+'ATGPaperIIIActualMixedCut.KBoxProbes_formula' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxProbes_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KPoint_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KAxisRep_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KAxisRep_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KAxisRep_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxFormula_holds' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCommonBox_entails_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompactBox_models_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_common_box_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactEffectivity ====
+'ATGPaperIIIActualMixedCut.KClosedB_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxFormula_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxSearch_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxSearch_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxAxiomEmit_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxAxiomEmit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KBoxBaseEmit_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCommonBoxSeed_godelEnumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCommon_enum_recovers_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_enumerable_iff_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_self_axiomatizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_axiomatizable_iff_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_enumerable_iff_CEAbsent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.Kcantor_axiomatizable_iff_CEAbsent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+
+==== PaperIIIActualKCompactJoins ====
+'ATGPaperIIIActualMixedCut.KPointJoin_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KPoint_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KProbe_join_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompactCommon_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompactCommon_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompactCommon_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClauseRegion_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KClauseRegion_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_upper_clause_disj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KCompact_upper_arbitrary_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

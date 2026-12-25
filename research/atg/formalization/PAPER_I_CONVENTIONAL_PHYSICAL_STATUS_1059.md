@@ -1,0 +1,26 @@
+# Cycle 1059: physical six-track conventional single-tape simulation passes
+
+Cycle 1058 established exact frozen PNP SAT words to native raw SAT words, and separated two remaining physical machine construction obligations. This cycle begins the native five-work-tape to actual PNP.TM (four-symbol, one-tape zipper) polynomial simulation, not a new abstract computation model.
+
+## Verified physical passes
+
+The concrete representation uses twelve tape symbols per column. Six independent tracks correspond exactly to read-only input (slot 0) and the five original native work tapes (slots 1–5). Each track has a binary head flag followed by one four-valued payload symbol. Payload zero/one/blank/mark are real PNP symbols; neither payload blank nor payload mark is treated as the right grid boundary. A fixed finite controller stores the track phase and scanned values. The physical tapes before/after a pass may have arbitrary exterior frames, not fresh inputs.
+
+* PaperIConventionalTrackRead.lean (10): concrete finite state reader with memory of six four-valued payloads, track index and read phase. Exactly 2 physical steps per slot, 12 per column, 12 times the number of columns for any supplied grid. Physical boundary marker enters a finite state retaining the accumulated summary. All tape contents, including both exterior frames, are preserved.
+* PaperIConventionalNativeRead.lean (9): instantiate this representation for actual native configurations with the original Inv invariant, original inputSymbol including both sentinels, original independent work heads, and original work trit arrays. The physical read summary equals the literal native scanned tuple, and rowFromMemory equals original actualRule. actual_native_read_scan proves the exact actual single-tape scan in 12*(H+1)+1 physical transitions for a grid of H+1 columns, whenever H bounds input and work heads. No fabricated row or substituted transition.
+* PaperIConventionalForward.lean (6): concrete physical forward write/right-shift pass. Finite plan has per-track right-enable, payload-write-enable and replacement symbol. Its six-bit carry stores each old flag from the preceding column, so a newly created flag does not cascade. It performs payload replacement only when the OLD flag is set and write is enabled. Exactly 2 physical transitions per slot and 12 per column, with precise output column/grid equations preserving both exterior frames.
+* PaperIConventionalBackward.lean (4): concrete reverse-direction flag pass for left-enable mode vector. Payload first, flag second in reverse direction; previous carry takes the originally flagged position in the next column. Payloads are preserved. Exactly 2 steps per slot and 12 per column, with precise grid output. Left origin must be normalized before this pass (or recovered via a separate boundary step).
+
+No theorem claims polynomial simulation from fresh input yet. In particular, the checked physical write and head-shift passes take finite mode data as parameters. The following obligations remain in a complete simulator:
+1. Actual finite-mode dispatch after the read summary; retain source native state, select the literal row, capture origin flags, normalize input right sentinel and left-clamped directions, connect physical passes without accidentally reusing updated head flags.
+2. Show the resulting full grid encodes the actual applyRow work arrays and new head markers at every coordinate, including origin and input-right clamp.
+3. Construct an actual PNP.TM initializer, sufficient polynomial grid capacity or verified grid extension, iterate each row with exact terminal state preservation, and prove an overall source length/time bound.
+4. Separately physically implement clean source SAT word transformation. The Cycle1058 actual semantic translation and size bound do not prove that machine runtime.
+
+The original unconditional Paper I implication independence remains unaffected. This is a physical compiler component milestone, not a conventional P≠NP bridge completion. The same Cycle1058 frozen exact PNP dependency closure suffices.
+
+## Freeze and verification
+
+Four modules, 29 theorem declarations compiled clean under the pinned Lean 4.26.0/Mathlib environment with original frozen PNP dependency closure. The selected 27 #print axioms lines in PAPER_I_CONVENTIONAL_PHYSICAL_AXIOMS_1059.txt show only standard Lean axioms. The two further helper lemmas readSlot_coord and chain also compiled clean in the same source; full independent axiom enumeration was stalled at an empty log by concurrent resource contention. This does not upgrade the following incomplete drafts.
+
+Three further candidate modules PaperIConventionalTrackCoordinates.lean.draft, PaperIConventionalNativePlan.lean.draft, and PaperIConventionalNativeFlag.lean.draft are intentionally excluded from the verified source manifest/count. Their planned coordinate proof concerns composing the two physical sweeps, choosing finite origin/sentinel-normalized direction masks and identifying every resulting physical flag with actual native post-row head. In the coordinate module first eight lemmas already checked in an earlier failed compile, but the final dependent reverse-index composition did not; later compile attempts stalled and were stopped. No draft is asserted verified.

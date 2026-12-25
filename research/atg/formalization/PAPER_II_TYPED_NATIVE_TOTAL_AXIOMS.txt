@@ -1,0 +1,2 @@
+'ATG.PaperII.TypedNativeTotal.typed_sat_general' depends on axioms: [propext]
+'ATG.PaperII.TypedNativeTotal.typed_source_total' depends on axioms: [propext, Classical.choice, Quot.sound]

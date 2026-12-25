@@ -1,0 +1,76 @@
+'PaperI.HardNative.codeGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.bodyGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.edgeInput_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.row_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.rowGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.rowGate_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.rowGate_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.codeGate_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.codeGate_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.fixedBits_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.wireGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.transWire_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathWire_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathGate_depth' does not depend on any axioms
+'PaperI.HardNative.pathGate_fan' does not depend on any axioms
+'PaperI.HardNative.joinedGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.joinedGate_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.joinedGate_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.rowGate_edge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.codeGate_edge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathWire_edge_independent' does not depend on any axioms
+'PaperI.HardNative.joinedGate_edge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.joined_canon' depends on axioms: [propext]
+'PaperI.HardNative.marked_canon' depends on axioms: [propext]
+'PaperI.HardNative.pathCNF_canon' depends on axioms: [propext]
+'PaperI.HardNative.sliceProg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.codeProg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.cnfProg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.named_hard_objects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.flatMap_length_le' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_count' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathCNF_clause_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.literal_size' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.clause_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathCNF_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.code_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.joined_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.rowGate_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.codeGate_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathGate_safe' does not depend on any axioms
+'PaperI.HardNative.joinedGate_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.packedGate_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.packedInputGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardProgramGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardProgramGate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.inlineBare_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.inlineBare_depth' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.inlineBare_fan' does not depend on any axioms
+'PaperI.HardNative.inlineBare_small' does not depend on any axioms
+'PaperI.HardNative.inlineBare_noMod' does not depend on any axioms
+'PaperI.HardNative.packedGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.packedGate_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.packedGate_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.packedGate_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.eitherGate_depth' does not depend on any axioms
+'PaperI.HardNative.equalGate_depth' depends on axioms: [propext]
+'PaperI.HardNative.pathChecker_depth' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.eitherGate_fan' does not depend on any axioms
+'PaperI.HardNative.equalGate_fan' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.pathChecker_fan' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.endpointPortfolio_bounds' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.eitherGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.equalGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathChecker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathChecker_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.pathChecker_accepts_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.endpointPortfolio_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardProgramGate_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.eitherGate_safe' does not depend on any axioms
+'PaperI.HardNative.bothGate_safe' does not depend on any axioms
+'PaperI.HardNative.equalGate_safe' does not depend on any axioms
+'PaperI.HardNative.pathChecker_safe' does not depend on any axioms
+'PaperI.HardNative.portfolio_safe' does not depend on any axioms
+'PaperI.HardNative.advicePortfolio_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.advicePortfolio_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

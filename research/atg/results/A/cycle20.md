@@ -1,0 +1,37 @@
+# A20 · Polynomially many simultaneous proposals
+
+**PI-22 audit.** A. Model v1. The proposed exponents work. A single hidden chain can also deliver an entire child pointer. This simplifies the short clock. I use [A19](cycle19.md) for the trie, minimum and guard arguments, [A15](cycle15.md) for the permutation-multiplication promise and amplification, and [PI-16](../../proofs/criticality.md) for the star test. No assumption on P versus NP.
+
+Fix constant depth and a polynomial size bound. For fixed 0<δ≤1 and 0<η≤min(1/100,δ/8), take K=⌊q^η⌋, H=⌈q^(6η)⌉, N=⌊m^(2−δ)⌋. For every sufficiently large q, every list of K candidate prefixes of length 3N+1 satisfying the circuit bounds misses jointly on some valid code in the prescribed family. A falsifier would give infinitely many such sizes where the list covers all these codes. The external choice among the K prefixes can be arbitrary. For δ>1 use the smaller family for δ=1 and append arbitrary bits, keeping the original prefix guarantee at its shorter horizon. The conclusion is worst case.
+
+### One chain per pointer
+
+Take w=⌊log₂ q⌋, h=⌊w/4⌋, W the largest power of two ≤q^(1−30η), and k=log* W. The A19 trie stores at most 2(1+KH) child pointers and KH² terminal assignment bits. Each pointer uses r=⌈log₂(K+1)⌉ bits with a null value. Each logical slot has a separate k-layer chain of independent uniform W-permutations, beginning at 1. At its endpoint it reads an independent uniform r-bit block, or a single bit for an assignment slot. Blocks at all positions and slots are independent. The desired replacements are computed from the ORIGINAL joint short prefix by the local clause tests and parallel minimum-index multiplexers of A19. In particular the child follows a prefix, and the answer at depth j is supplied by an *exact-length* matching candidate with a verifying word. The layout is fixed before any candidate is chosen.
+
+For a child the terminal transition jumps directly to the state for the next node selected by the block, advancing the input once. Reject unused values. With one-hot matrix inputs, every permutation destination bit is a row OR. Each terminal destination bit is an OR over at most 2^r<2(K+1) block patterns. This is constant depth polynomial size. No serial output of the pointer is needed. For a terminal assignment slot, emit its selected bit, then proceed to the next slot or accept. Keep physical copies for n and M, sharing every logical bit across copies. The current input symbol selects the child before a chain starts. Neither the chain nor its endpoint needs any growing private return stack.
+
+There are O((K+1)(H+1)²)=q^(13η+o(1)) slots and at most (H+1)² contexts per slot. The state count including the length dispatcher is O(H³+(K+1)(H+1)⁴ W(k+1))=o(q). The time on h<n≤H is O(n(k+1))=o(n²) including the initial scan. The trie through h takes priority. A short verifying presentation will be answered correctly once all the desired blocks have been installed. Only equality with a supplied word and its ordinary verification enter the construction.
+
+### Block sensitivity and the editing event
+
+For the current slot condition on all other slots and the long data. For each position list it if changing its block by **any** nonzero XOR mask changes the original joint prefix f or the recomputation g just before this slot's edit. The earlier endpoints are constants, and the earlier edits use the original f. These functions are AC⁰ on the current permutation matrices and payload. All list tests can be evaluated in parallel in polynomial size in W. A change at this edit implies the actual endpoint is listed. If the corresponding mask leaves f unchanged then all earlier replacements are unchanged, so g detects the change.
+
+Fix the matrices for the expectation calculation. For a fixed nonzero mask d, write each block as Bᵢ XOR (xᵢ·d), with independent uniform base blocks and independent fair bits xᵢ. The resulting blocks are independent uniform. Conditional on the bases, each raw bit is a constant or a literal and flipping xᵢ applies exactly d. Criticality at decision depth one as in A15 bounds the expected number of positions changing each Boolean output by polylog(W). Averaging over bases then summing over O(KH) output positions and ≤2^r masks gives expected list size ≤q^(8η+o(1)). It is important that the bases are auxiliary to this estimate. They are not revealed to the list test.
+
+The A15 random relabeling turns an endpoint hit of probability p into YES probability p on every promised input, with NO probability ≤q^(8η+o(1))/(W−1). For clarity suppose p≥W^(−1/4). OR ⌈√W⌉ independent tests. The YES error is ≤exp(−W^(1/4)), and NO acceptance is ≤q^(−1/2+23η+o(1))<1/2. AND W² independent copies then OR W² such groups. Both errors are exp(−Ω(W²)), permitting one fixing of all coins over (W!)^k inputs. The [PMM extension, §1.4 after Theorem 1.6 (II)−](https://eccc.weizmann.ac.il/report/2024/107/download/#page=6) rules this out by unfolding the resulting polynomial-size circuit. All exponents and depth bounds are uniform over the slots. Hence the probability of any changing edit is ≤q^(13η+o(1))W^(−1/4)=o(1), since 82η<1. All physical copies and mirrors are recomputed upon each logical edit.
+
+The originally suggested chunks of width ⌈log₂ w⌉ also work. Use separate chains per chunk, with at most O(K) extra contexts for the partially collected index. This adds a q^(η+o(1)) factor in states and only a polylogarithmic factor in slots. A direct jump updates the partial child index. The resulting time O(n(k+1)(1+r/log₂ w)) is o(n²). The full-pointer version avoids any issue about the leading constant in a serial implementation.
+
+### Long estimates
+
+Use T=w^b with b≥2, star probability p₀=w^−A for sufficiently large fixed A, and U=⌈T/p₀⌉. The composed depths are fixed even after conditioning on all short permutations and computing replacement data in parallel. Size bounds are polynomial in m and W. As in A19 apply criticality to all original short and edited full prefixes. The union over K(3N+1) bits is still polynomial. A good restriction, good code weights, and a completion preserving f therefore coexist. Freeze both short prefixes, and process candidates in globally nondecreasing order of achievable verified length. This costs O(KT(H+√n)) path pins through any stage at length n. Separate banks remain independent under the coordinate fixes imposed on earlier banks.
+
+With S(n)=Θ(KU(H+√n)), the per-bank star margin dominates these pins by choosing the leading constant large. At the upper endpoint
+
+    K S(N) ≤ q^(8η+o(1)) + q^(1+2η−δ/2+o(1)) = o(q).
+
+In particular each bank can use a power-of-two tree of order q/K leaves with a sufficiently small constant. The K copies of the width-⌊w/3⌋ suffix dictionary and polynomial-in-w controllers take o(q) additional states. The number of evaluation points is below 2^(2w+4). The codeword union bound uses exp(O(√n)) words per bank, while p₀S=Ω(KT(H+√n)). With bounded decoding, tentative verification and cleanup as in A19, all K trials cost, relative to n²,
+
+    O(K log(n+2)/n + K² U poly(w) (H+√n)√n/n²) ≤ q^(−η+o(1)).
+
+A saturated N+1 counter runs only above H. The unchanged R12a replay can therefore remain on n>N, giving the PI-18 pointwise cost at the single final code for any fixed fresh implementation of a correct selector using one of these prefixes. This does not prove a high-probability joint lower bound.

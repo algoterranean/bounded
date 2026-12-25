@@ -1,0 +1,3 @@
+'PaperI.AdviceSquareGrowth.square_hull_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceSquareGrowth.square_time_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.AdviceSquareGrowth.square_adequate' depends on axioms: [propext, Classical.choice, Quot.sound]

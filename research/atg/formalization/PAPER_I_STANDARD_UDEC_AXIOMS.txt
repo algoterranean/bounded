@@ -1,0 +1,4 @@
+'PaperI.StandardUDec.std_legal_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardUDec.std_code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardUDec.std_terminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardUDec.std_UDec_native' depends on axioms: [propext, Classical.choice, Quot.sound]

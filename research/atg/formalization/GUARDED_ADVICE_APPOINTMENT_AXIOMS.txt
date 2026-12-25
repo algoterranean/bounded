@@ -1,0 +1,39 @@
+=== advice (final successful compile)
+'ATG.GuardedAdviceEncoding.pack_canon' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.header_bit' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.header_end' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.data_bit' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.advice_bit' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.rProg_run' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.timeProg_run' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEncoding.dataProg_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceEncoding.adviceProg_run' depends on axioms: [propext, Quot.sound]
+=== advicePrograms (final successful compile)
+'ATG.GuardedAdvicePrograms.lower_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdvicePrograms.finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdvicePrograms.lower_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== adviceFamily (final successful compile)
+'ATG.GuardedAdviceFamily.plug_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceFamily.plug_depth' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceFamily.plug_fan' does not depend on any axioms
+'ATG.GuardedAdviceFamily.plug_small' does not depend on any axioms
+'ATG.GuardedAdviceFamily.safe_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceFamily.readInput_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceFamily.readInput_bounds' does not depend on any axioms
+'ATG.GuardedAdviceFamily.adviceFamily_actual_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== adviceEnum (final successful compile)
+'ATG.GuardedAdviceEnumerate.choiceAt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceEnumerate.choiceAt_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceEnumerate.choiceCount_growth' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceEnumerate.checkedG_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceEnumerate.checkedAdviceFamily_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== adviceAvoid (final successful compile)
+'ATG.GuardedAdviceAvoidance.packSize_linear' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedAdviceAvoidance.pack_host_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceAvoidance.actual_uniform_advice_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== adviceAppointment (final successful compile)
+'ATG.GuardedAdviceAppointment.eval_appointed_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceAppointment.codeAt_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedAdviceAppointment.genuine_advice_appointment_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "answers": {
+    "round_trips": 65535,
+    "largest_code": 32
+  },
+  "geometry": {
+    "systems": 2048,
+    "cut_classes": 1886,
+    "ordered_collisions": 324
+  },
+  "dispatch": {
+    "lookups": 5330,
+    "widths": 5
+  }
+}

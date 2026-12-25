@@ -1,0 +1,66 @@
+Cycle1060 pinned owner replay
+12445551e334fbd491edb18b2f548d0cfa42eea6653b13a3d0f40486047b2713  PaperIIPCMRecordEnvelopeBaseExact.lean
+'ATG.PaperII.PCMRecordEnvelopeExact.env_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_rank_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+d5fdea64cd8bc02b0cec4e691330331bfe31e8d3570a00b3123ca745f87c42a1  PaperIIPCMRecordEnvelopeExact.lean
+'ATG.PaperII.PCMRecordEnvelopeExact.env_field_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_localRecord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelopeExact.env_live_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+a4716b1a7df28710cde5cf9df39604c6b77e3f5ebbcd752ee3eb850da3d10bab  PaperIIPCMRecordFrozen.lean
+'ATG.PaperII.PCMRecordFrozen.hot_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFrozen.measurement_eq_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFrozen.frozen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFrozen.stepEnvelope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFrozen.stepEnvelope_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+205a0ee449abf1ab6d8dcc6b596690faf17f5566bfc2643790afaeaef509c930  PaperIIPCMRecordTritStream.lean
+'ATG.PaperII.PCMRecordTritStream.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.data_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.next_bound' does not depend on any axioms
+'ATG.PaperII.PCMRecordTritStream.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.badFlags_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.tritsOK_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.flat_good' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordTritStream.tritsOK_exact' depends on axioms: [propext, Quot.sound]
+exit=0
+dfd890ccc9e6165e640fd9997332867ac35e6f942fd51f6e6f2298d16e964a8a  PaperIIPCMRecordOutputShape.lean
+'ATG.PaperII.PCMRecordOutputShape.outLengthField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outBitsField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outIndex_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outPayload_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outTail_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.zeroWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.zeroWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outputShape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.output_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.output_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.output_payload_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.output_tail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordOutputShape.outputShape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+cf6f4dcc578a0960f7ca10ebdc0c2ddf327ce2762bc04ae86f95af2dbd9b873a  PaperIIPCMRecordWireEnvelope.lean
+'ATG.PaperII.PCMRecordWireEnvelope.atWire_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.measureFunction_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.measureWire_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.outPairRecord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.outInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.payload_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.wireEnvelope_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireEnvelope.wireStepCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+010670ae281f10cc6a32dc73a68203f42c5196997c646a25d0da0c38b183e52c  PaperIIPCMRecordWireInverse.lean
+'ATG.PaperII.PCMRecordWireInverse.decodeList_inverse' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.decodeList_values' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.decodeTrit_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.head_list_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.trit_list_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.cells_list_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordWireInverse.decodeWire_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

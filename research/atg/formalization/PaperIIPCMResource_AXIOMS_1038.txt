@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMResource.wordCode_upper' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMResource.wordCode_lower' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMResource.wordAt_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMResource.eventAt_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMResource.logAt_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMResource.decoded_component_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMResource.numeric_output_length' depends on axioms: [propext, Classical.choice, Quot.sound]

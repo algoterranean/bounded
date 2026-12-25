@@ -1,0 +1,11 @@
+(false, false)
+(true, true)
+(false, false)
+(false, false)
+false
+true
+false
+[false, true]
+[true, true]
+'ATG.PaperII.PCMFiniteComposition.wrapper_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteComposition.conjunction_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

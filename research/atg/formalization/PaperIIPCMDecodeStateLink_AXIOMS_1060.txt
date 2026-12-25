@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMDecodeStateLink.decodeWire_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMDecodeStateLink.decodeList_get' depends on axioms: [propext, Quot.sound]

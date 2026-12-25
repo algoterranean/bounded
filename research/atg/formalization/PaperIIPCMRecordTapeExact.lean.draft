@@ -1,0 +1,121 @@
+import PaperIIPCMRecordTapeStep
+set_option maxHeartbeats 2000000
+namespace ATG.PaperII.PCMRecordTapeExact
+open PaperI.Native PCMKernelClosure PCMRecordFields PCMRecordLocal PCMRecordHot
+open PCMRecordCodeRow PCMRecordSlices PCMRecordHeadStep PCMRecordTapeStep ConePack
+
+/-- Exact complete literal local field check, with no trusted decoded
+head, action, or tape width. -/
+theorem tapeStepCheck_exact (head old new write:Word) :
+    tapeStepCheck (encode [head,old,new,write])=true ↔
+      ∃ h a,decodeHot head.length head=some h ∧ decodeTrit write=some a ∧
+        old.length=2*head.length ∧ new.length=2*head.length ∧
+        new=old.take (2*h)++write++old.drop (2*h+2) := by
+  constructor
+  · intro H
+    unfold tapeStepCheck at H
+    simp only [Bool.and_eq_true] at H
+    rcases H with ⟨⟨⟨⟨⟨⟨⟨har,hhot⟩,ht⟩,hlo⟩,hln⟩,hpre⟩,hpost⟩,hsel⟩
+    obtain ⟨hf,hof,hnf,hwf⟩:=tapeFields head old new write
+    rw [hf,hotShape_exact] at hhot
+    rw [hwf,tritShape_exact] at ht
+    obtain ⟨h,hh⟩:=Option.isSome_iff_exists.mp hhot
+    obtain ⟨a,ha⟩:=Option.isSome_iff_exists.mp ht
+    have hWidth:(tapeWidth (encode [head,old,new,write])).length=2*head.length:=by
+      simp [tapeWidth,hf];omega
+    have ho:old.length=2*head.length:=by
+      have he:=(lengthW_exact _ _ _).mp hlo
+      rw [hWidth,hof] at he
+      exact he.symm
+    have hn:new.length=2*head.length:=by
+      have he:=(lengthW_exact _ _ _).mp hln
+      rw [hWidth,hnf] at he
+      exact he.symm
+    have H':tapeStepCheck (encode [head,old,new,write])=true:=by
+      unfold tapeStepCheck
+      simp only [Bool.and_eq_true]
+      exact ⟨⟨⟨⟨⟨⟨⟨har,(hotShape_exact _).mpr (by rw [hf,hh];rfl)⟩,
+        by rw [hwf,tritShape_exact,ha];rfl⟩,hlo⟩,hln⟩,hpre⟩,hpost⟩,hsel⟩
+    exact ⟨h,a,hh,ha,ho,hn,(tapeStepCheck_exact_valid head old new write hh ha ho hn).mp H'⟩
+  · rintro ⟨h,a,hh,ha,ho,hn,H⟩
+    exact (tapeStepCheck_exact_valid head old new write hh ha ho hn).mpr H
+
+def flatTrit (xs:List Nat):Word:=xs.flatMap (beBits 2)
+
+theorem flatTrit_length (xs:List Nat) : (flatTrit xs).length=2*xs.length := by
+  induction xs with
+  | nil=>rfl
+  | cons x xs ih=>simp [flatTrit] at ih ⊢;omega
+
+theorem flatTrit_set (xs:List Nat) (h a:Nat) (hh:h<xs.length) :
+    flatTrit (xs.set h a)=(flatTrit xs).take (2*h)++beBits 2 a++(flatTrit xs).drop (2*h+2) := by
+  induction xs generalizing h with
+  | nil=>simp at hh
+  | cons x xs ih=>
+    cases h with
+    | zero=>
+      simp [flatTrit,List.drop_append_of_le_length (by simp : 2≤(beBits 2 x).length)]
+    | succ h=>
+      have h':h<xs.length:=by simpa using hh
+      have htake:(beBits 2 x++flatTrit xs).take (2*(h+1))=beBits 2 x++(flatTrit xs).take (2*h):=by
+        rw [List.take_append]
+        simp [show 2≤2*(h+1) by omega,show 2*(h+1)-2=2*h by omega]
+      have hdrop:(beBits 2 x++flatTrit xs).drop (2*(h+1)+2)=(flatTrit xs).drop (2*h+2):=by
+        rw [List.drop_append]
+        simp [show 2≤2*(h+1)+2 by omega,show 2*(h+1)+2-2=2*h+2 by omega]
+      change beBits 2 x++flatTrit (xs.set h a)=_
+      rw [ih h h']
+      change beBits 2 x++((flatTrit xs).take (2*h)++beBits 2 a++(flatTrit xs).drop (2*h+2))=
+        (beBits 2 x++flatTrit xs).take (2*(h+1))++beBits 2 a++(beBits 2 x++flatTrit xs).drop (2*(h+1)+2)
+      rw [htake,hdrop]
+      simp [List.append_assoc]
+
+theorem flatTrit_injective {xs ys:List Nat} (hx:∀ a∈xs,a<3) (hy:∀ a∈ys,a<3)
+    (h:flatTrit xs=flatTrit ys) : xs=ys := by
+  induction xs generalizing ys with
+  | nil=>
+    have he:=congrArg List.length h
+    rw [flatTrit_length,flatTrit_length] at he
+    exact (List.length_eq_zero_iff.mp (by simp at he;omega)).symm
+  | cons x xs ih=>
+    cases ys with
+    | nil=>
+      have he:=congrArg List.length h
+      rw [flatTrit_length,flatTrit_length] at he
+      simp at he
+    | cons y ys=>
+      change beBits 2 x++flatTrit xs=beBits 2 y++flatTrit ys at h
+      have h1:=congrArg (List.take 2) h
+      have h2:=congrArg (List.drop 2) h
+      simp [List.take_append,List.drop_append] at h1 h2
+      have he:=congrArg beValue h1
+      rw [beBits_value 2 x (by have :=hx x (by simp);omega),
+        beBits_value 2 y (by have :=hy y (by simp);omega)] at he
+      rw [he,ih (fun a ha=>hx a (by simp [ha])) (fun a ha=>hy a (by simp [ha])) h2]
+
+theorem tapeStep_actual_cells (xs ys:List Nat) (h a:Nat)
+    (hx:∀ c∈xs,c<3) (hy:∀ c∈ys,c<3) (hlen:xs.length=ys.length)
+    (hh:h<xs.length) (ha:a<3) :
+    tapeStepCheck (encode [oneHot xs.length h,flatTrit xs,flatTrit ys,beBits 2 a])=true ↔ ys=xs.set h a := by
+  have hd:decodeHot (oneHot xs.length h).length (oneHot xs.length h)=some h := by
+    rw [oneHot_length]
+    exact decodeHot_exact.mpr ⟨hh,rfl⟩
+  have hw:decodeTrit (beBits 2 a)=some a:=decodeTrit_encode _ ha
+  rw [tapeStepCheck_exact_valid _ _ _ _ hd hw (by simp [flatTrit_length,oneHot_length])
+    (by simp [flatTrit_length,oneHot_length,hlen]),←flatTrit_set xs h a hh]
+  constructor
+  · intro he
+    apply flatTrit_injective hy _ he
+    intro c hc
+    have hmem: c=a ∨ c∈xs := by
+      rcases List.mem_iff_getElem.mp hc with ⟨i,hi,he⟩
+      by_cases h':i=h
+      · subst i
+        have hget:=List.getElem_set_self (a:=a) (l:=xs) (i:=h) hh
+        exact Or.inl (he.symm.trans hget)
+      · have hget:=List.getElem_set_ne h' (l:=xs) (a:=a) (h:=hi)
+        exact Or.inr (List.mem_iff_getElem.mpr ⟨i,by simpa using hi,hget.symm.trans he⟩)
+    exact hmem.elim (fun e=>e.symm ▸ ha) (fun he=>hx c he)
+  · intro he;rw [he]
+
+end ATG.PaperII.PCMRecordTapeExact

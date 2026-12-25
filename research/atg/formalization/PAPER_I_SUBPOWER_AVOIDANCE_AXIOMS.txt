@@ -1,0 +1,13 @@
+'PaperI.SubpowerAvoidance.subpower_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.eventual_subpower_mod_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.eventual_subpower_gate_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.eventual_subpower_gate_impossible_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.SubpowerAvoidance.subpower_pack_fit' depends on axioms: [propext, Quot.sound]
+'PaperI.SubpowerAvoidance.subpowerTarget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.subpowerTarget_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.impossible_subpower_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.SubpowerAvoidance.actual_uniform_subpower_advice_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

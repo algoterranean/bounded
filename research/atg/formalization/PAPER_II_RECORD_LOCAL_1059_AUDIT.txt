@@ -1,0 +1,55 @@
+Cycle1059 owner Lean 4.26.0 replay.
+ba009d3e4188e7339e3a50073cadfbc6dcb8436caac12480044b74d99a281eb3  PaperIIPCMRecordSelection.lean
+'ATG.PaperII.PCMRecordSelection.rankAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.rankAt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.stateUnary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.repeatAppend_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.repeatAppend_length' depends on axioms: [propext]
+'ATG.PaperII.PCMRecordSelection.startOrdinal_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.ordinal_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.ruleLookup_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.ordinal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.scanCode_shift' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordSelection.ruleLookup_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+e367e0daa7b9dab57f47c5d886dd2d70c0ff265aac1dcfcc460382fd196a25d4  PaperIIPCMRecordSensors.lean
+'ATG.PaperII.PCMRecordSensors.gateUnary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSensors.gateUnary_exact' depends on axioms: [propext]
+'ATG.PaperII.PCMRecordSensors.inputUnary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSensors.inputUnary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSensors.workUnary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordSensors.workUnary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+6bed5741bb99b6d084e9fa2026a0f7580a055119c0beb8659d482ffcd4ee2666  PaperIIPCMRecordMeasuredRule.lean
+'ATG.PaperII.PCMRecordMeasuredRule.measurement_nth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measurement_head' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measurement_cells' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.sensedInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.sensedWork_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measuredAddress_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measuredRule_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measured_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.scanned_bound' depends on axioms: [propext]
+'ATG.PaperII.PCMRecordMeasuredRule.measured_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measured_addr_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.scannedWork_good' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMRecordMeasuredRule.measured_actualRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+a4ed1649996ae1619a7c8e1957d7ce41c945e6c577fb71501807c16c875d070b  PaperIIPCMRecordEnvelopeBase.lean
+'ATG.PaperII.PCMRecordEnvelope.beforeField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.afterField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.oldStateIndex_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.oldPlus_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.liveState_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.capIndex_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.capFromRank_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.rankAtNew_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.selectedRuleEnv_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+0ba6306ab285b7e5aa2ee90b933d3052ee73c70af29126d010838356699107a6  PaperIIPCMRecordEnvelope.lean
+'ATG.PaperII.PCMRecordEnvelope.localField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.localRecordFromEnv_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.frozenCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.liveCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordEnvelope.stepEnvelopeCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

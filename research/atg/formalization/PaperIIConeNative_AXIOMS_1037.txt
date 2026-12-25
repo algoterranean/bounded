@@ -1,0 +1,5 @@
+'ATG.PaperII.ConeNative.normalize_reject' depends on axioms: [propext]
+'ATG.PaperII.ConeNative.extract_correct' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.embed_correct' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.empty_reject' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ConeNative.raw_disj_sat' depends on axioms: [propext, Quot.sound]

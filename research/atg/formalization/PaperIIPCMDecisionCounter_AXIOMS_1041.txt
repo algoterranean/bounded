@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMDecisionCounter.code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMDecisionCounter.step_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMDecisionCounter.routine_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

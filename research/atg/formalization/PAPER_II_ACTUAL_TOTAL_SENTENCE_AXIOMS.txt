@@ -1,0 +1,5 @@
+'ATG.PaperII.ActualTotalSentence.atom_realize' does not depend on any axioms
+'ATG.PaperII.ActualTotalSentence.sentence_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualTotalSentence.total_hull_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualTotalSentence.source_hull_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualTotalSentence.universal_not_entails_neg' depends on axioms: [propext, Classical.choice, Quot.sound]

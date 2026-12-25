@@ -1,0 +1,15 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMFullClockFront.lean:113:48: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.and_eq_true, ̲Bool.not_eq_true',b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵ ̲PCMCertFront1057.shape_exact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMFullClockFront.metadata_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.front_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.indexed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.supplied_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.metadata_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.indexed_input_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.endpoint_input_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFullClockFront.exactClock_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]

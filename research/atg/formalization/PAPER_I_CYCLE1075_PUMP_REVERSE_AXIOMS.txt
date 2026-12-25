@@ -1,0 +1,10 @@
+'ATG.PaperIPumpingGrammarJoin1075.valid_join_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIPumpingGrammarJoin1075.physical_width_extract' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIPumpingGrammarJoin1075.uniform_grammar_from_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIPumpingActualReverse1075.projection_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingActualReverse1075.uniform_grammar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingActualReverse1075.uniform_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingActualReverse1075.Once_implies_EXP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingActualReverse1075.Full_implies_EXP' depends on axioms: [propext, Classical.choice, Quot.sound]

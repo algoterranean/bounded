@@ -1,0 +1,12 @@
+'PaperI.NativeSATTape.tape_origin' does not depend on any axioms
+'PaperI.NativeSATTape.tape_bit' depends on axioms: [propext]
+'PaperI.NativeSATTape.tape_end' depends on axioms: [propext]
+'PaperI.NativeSATTape.tape_positive' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.tape_good' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.input_nonzero' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.input_at_end' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATTape.step_rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.rewind_to_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.rewind_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.input_reset_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATTape.input_reset' depends on axioms: [propext, Classical.choice, Quot.sound]

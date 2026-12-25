@@ -1,0 +1,8 @@
+'ATG.PaperII.LiteralNativeSentence.valid_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.positive_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.marked_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.terminal_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.verify_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.sat_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.coord_total_of_typed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LiteralNativeSentence.literal_native_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]

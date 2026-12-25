@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMFiniteModel.descending_subset' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFiniteModel.nested_neBot' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMFiniteModel.nested_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteModel.asLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteModel.pcm_lcc_actual_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]

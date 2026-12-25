@@ -1,0 +1,6 @@
+'PaperI.OrdinaryUDecStandard.ordinarySat_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryUDecStandard.actual_ordinary_parser_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryUDecStandard.standard_ordinary_UDec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.OrdinaryUDecStandard.ordinary_UDec_independent_full_subpower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

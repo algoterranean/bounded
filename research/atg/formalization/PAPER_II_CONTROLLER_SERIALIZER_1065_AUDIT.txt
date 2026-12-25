@@ -1,0 +1,77 @@
+2c6c8c55b34461037c46e728a203f6e3227ce4b9900719c6c5f9c1ad3384faaf  PaperIIControllerRelocateRow.lean
+92a50d0430b695f50964e0e1442267be98729172b29a7601c0ca66d92059cb90  PaperIIControllerRelocateBlock.lean
+ca9da57a4ceb2bd8ae142306e0c3e5d7b71e600862765daae55a862bffcefc97  PaperIIControllerBranchNative.lean
+15869ad80e9d817aac13e409c259ae22addae907b1018595bde9100de5a2b0c1  PaperIIControllerStageNative.lean
+5379038b68ba88aa49affde2a05b93283af062ee88f56e848918fa5b4b408be0  PaperIIControllerFoldNative.lean
+588fc08ec80e0734caf74bb2da77faf22306f6b98d1ce31111d83af73e5abb68  PaperIIControllerFoldCap.lean
+'ATG.PaperII.ControllerRelocateRow.dest_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.target_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.targetBits_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.relocateRow_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.dest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.target_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.width_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.actions_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateRow.relocateRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerRelocateBlock.qWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateBlock.inputBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateBlock.emitRow_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateBlock.block_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateBlock.localInput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerRelocateBlock.block_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+research/atg/formalization/PaperIIControllerBranchNative.lean:100:16: warning: unused variable `D`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.ControllerBranchNative.serialize_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.total_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.cInput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.dInput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.cMap' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.dMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerBranchNative.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+research/atg/formalization/PaperIIControllerStageNative.lean:72:72: warning: 'change 4 ≤ (missTail D).q + 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.ControllerStageNative.link_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.link_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.clean_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.clean_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.cleanup_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.cleanup_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.gBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.rFail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.rLink_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.pFail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.pLink_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.stage_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.stage_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.emit_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerStageNative.emit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.ControllerFoldNative.init_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.body_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.compiled_legal_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.init_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.body_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.recurrence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.fold_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+research/atg/formalization/PaperIIControllerFoldCap.lean:52:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/formalization/PaperIIControllerFoldCap.lean:70:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/formalization/PaperIIControllerFoldCap.lean:52:42: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.ControllerFoldNative.stateBudget_drop' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.stageWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.budget_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.marked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.suffix_state_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ControllerFoldNative.full_fold_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

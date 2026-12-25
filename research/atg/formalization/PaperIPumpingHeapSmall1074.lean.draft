@@ -1,0 +1,51 @@
+import PaperIPumpingHeapTable1074
+
+namespace ATG.PaperIPumpingHeapSelector1074
+open ATG.TwoSorted ATG.TwoSorted.FullFormula
+open ATG.PaperIPumpingHeapCoords1074
+open ATGPaperIIIV0Arith ATGPaperIIIV0MoreArith ATGPaperIIICNBarePow
+set_option maxHeartbeats 800000
+
+variable {M:Model}(F:BasicFacts M)(HV:Satisfies M V0.Axiom)(ss:SEnv M)
+include F HV ss
+
+theorem cap_parts (q n N:M.Num):
+    M.le q (cap M q n N)∧M.le n (cap M q n N)∧M.le N (cap M q n N) :=by
+  have hq:=F.B8 q n
+  have hn:M.le n (M.add q n):=by rw [add_comm F HV ss];exact F.B8 _ _
+  have hN:M.le N (M.add (M.add q n) N):=by rw [add_comm F HV ss];exact F.B8 _ _
+  have ht:=F.B8 (M.add q n) N
+  have hlast:=F.B8 (M.add (M.add q n) N) M.one
+  exact ⟨le_trans F HV ss _ _ _ hq (le_trans F HV ss _ _ _ ht hlast),
+    le_trans F HV ss _ _ _ hn (le_trans F HV ss _ _ _ ht hlast),le_trans F HV ss _ _ _ hN hlast⟩
+
+theorem coord_small (J n N q u:M.Num)(C:Coord M ss J n u)(hJ:M.le J q)(hu:M.le u N):
+    CoordSmall M ss J n N q u C :=by
+  obtain ⟨hq,hn,hN⟩:=cap_parts F HV ss q n N
+  have hdc:M.le C.d J:=Eq.mp (congrArg (fun z=>M.le C.d z) C.exponent) (F.B8 _ _)
+  have hhc:M.le C.h J:=coord_height_le F HV ss _ _ _ C
+  have huC:M.le u (cap M q n N):=le_trans F HV ss _ _ _ hu hN
+  have hJC:M.le J (cap M q n N):=le_trans F HV ss _ _ _ hJ hq
+  have haC:M.le C.a (cap M q n N):=le_trans F HV ss _ _ _ (coord_base_le J n u C) huC
+  exact ⟨le_trans F HV ss _ _ _ hdc hJC,le_trans F HV ss _ _ _ hhc hJC,haC,
+    le_trans F HV ss _ _ _ (coord_span_le F HV ss _ _ _ C) hn,
+    le_trans F HV ss _ _ _ C.offset.1 haC⟩
+
+theorem field_value_congr (J n row k v:M.Num)(C D:Coord M ss J n (suc M row)):
+    FieldValue M ss J n row k v C ↔ FieldValue M ss J n row k v D :=by
+  obtain ⟨ha,ho,hd,hh,hb⟩:=coord_unique F HV ss _ _ _ C D
+  simp only [FieldValue,ho,hh,hb]
+
+theorem fieldSem_exact (J n N q row k v:M.Num)(C:Coord M ss J n (suc M row))
+    (hJ:M.le J q)(hrow:strict M row N):
+    FieldSem M ss J n N q row k v ↔ FieldValue M ss J n row k v C :=by
+  constructor
+  · rintro ⟨D,_,hd⟩
+    exact (field_value_congr F HV ss _ _ _ _ _ D C).mp hd
+  · intro h
+    exact ⟨C,coord_small F HV ss _ _ _ _ _ C hJ (suc_le_of_strict F _ _ hrow),h⟩
+
+#print axioms cap_parts
+#print axioms coord_small
+#print axioms fieldSem_exact
+end ATG.PaperIPumpingHeapSelector1074

@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PowerGrammarHorizon.lean:21:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PowerGrammarHorizon.binaryTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.binaryTable_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.poly_pair_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.binary_table_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.P2num_free' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2Raw_standard' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2Raw_cut_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.odd_divisor_of_power' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.odd_divisor_characterization' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.P2num_standard' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.self_le_two_pow' depends on axioms: [propext, Quot.sound]
+'ATG.PowerGrammarHorizon.polynomial_below_grammar_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PowerGrammarHorizon.cut_length_below_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]

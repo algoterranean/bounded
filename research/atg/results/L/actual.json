@@ -1,0 +1,43 @@
+{
+  "native": {
+    "unit": "000010100101001",
+    "negative": "000011100101001",
+    "valid_one_state_bits": 506,
+    "deadline_on_empty": 4
+  },
+  "geometry": {
+    "cut_profile": [
+      0,
+      3,
+      3,
+      4,
+      3,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      0
+    ],
+    "totals": [
+      6,
+      4
+    ],
+    "swapped_equal_total": 10,
+    "projection_on_first_four": [
+      6,
+      4
+    ],
+    "weighted_tree_tests": 1920
+  },
+  "repair": {
+    "formulas": 2951,
+    "pure": 9272,
+    "repairs": 74176
+  }
+}

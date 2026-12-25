@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Independent reproducible compile of the second-pass sources, using a temporary
+# import directory. Does not alter the historical project's lakefile or toolchain.
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+root=$(cd -- "$here/../../.." && pwd)
+base=${1:-$root/.local/mathlib/mathlib4}
+export PATH="$root/.local/toolchains/lean-4.26.0-linux/bin:$PATH"
+actual=$(lean --version)
+echo "$actual"
+[[ "$actual" == *"version 4.26.0"* ]] || { echo "Expected Lean 4.26.0" >&2; exit 1; }
+test "$(git -C "$base" rev-parse HEAD)" = 2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+build=$(mktemp -d)
+trap 'rm -rf "$build"' EXIT
+export LEAN_PATH="$build${LEAN_PATH:+:$LEAN_PATH}"
+compile_core() {
+  printf '\n>>> %s\n' "$1"
+  lean --root="$here" -o "$build/${1%.lean}.olean" "$here/$1"
+}
+compile_mathlib() {
+  printf '\n>>> %s (Mathlib)\n' "$1"
+  (cd "$base" && lake env lean --root="$here" -o "$build/${1%.lean}.olean" "$here/$1")
+}
+for f in TwoSortedSemantics.lean PaperI.lean PaperII.lean PaperIII.lean PaperIIITrace.lean AnchorCollision.lean UniqueCoverIdeal.lean NamedHullAbsoluteness.lean; do
+  compile_core "$f"
+done
+for f in MathlibModelTheorySmoke.lean NonstandardArithmetic.lean NonstandardStrings.lean PaperIIICRT.lean BilinearPath.lean; do
+  compile_mathlib "$f"
+done
+echo 'PASS: all second-pass source modules compiled. Inspect axiom audit and status for actual theorem scope.'

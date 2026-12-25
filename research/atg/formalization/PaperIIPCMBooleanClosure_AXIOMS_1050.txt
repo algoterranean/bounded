@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMBooleanClosure.negateRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBooleanClosure.negateSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBooleanClosure.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBooleanClosure.disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBooleanClosure.appendWord' depends on axioms: [propext, Classical.choice, Quot.sound]

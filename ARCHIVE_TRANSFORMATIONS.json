@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "474416751f43a6859b69bd7c5ab4a8ebb2ccfc1c6985779ff8a1f53ebbfc8e44",
+  "original_manifest_entries": 6498,
+  "changes": [
+    {
+      "path": "experiments/ground_stage/append610_stage/stage.json",
+      "action": "gzip lossless representation",
+      "stored_path": "experiments/ground_stage/append610_stage/stage.json.gz",
+      "size": 218224572,
+      "sha256": "b4abecb87247457b517f9f257d96061ca571a1c57f7bf16ac0b501c3f6211a58"
+    },
+    {
+      "path": "formalization/Mathlib_Hall_Finite_1071.ltar",
+      "action": "omitted compiled Mathlib cache, reproducible from pinned source",
+      "size": 30032,
+      "sha256": "4919fce1f519b47d165286fe08a0675fc4139fb5e73145a87f6796f6910ab7d6"
+    }
+  ]
+}

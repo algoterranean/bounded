@@ -1,0 +1,31 @@
+# Paper II Cycle 1072: exact published PV1 source comparison
+
+Primary source: Emil Jeřábek, *The strength of sharply bounded induction*, MLQ 52(6), 613–624 (2006), DOI [10.1002/malq.200610019](https://doi.org/10.1002/malq.200610019), author manuscript [PDF](https://users.math.cas.cz/~jerabek/papers/t02.pdf), pp. 2–3, Definitions 2.1–2.2, Theorem 4.8. The actual PDF pages were checked, including notation partially garbled by text extraction. In particular binary length is **ceiling** log2(x+1), and the first guarded smash equation multiplies by 2 after halving x, not after taking its bit length.
+
+## Exact matched source
+
+- Def. 2.1's basic language has zero, successor, addition, multiplication, order, smash, binary length, and MSP. The checked `BinaryPVBaseAxioms.basic12` contains all twelve displayed matrices. The order of these matrices is irrelevant; < is the abbreviation ≤ and ≠, the smash and MSP recurrences use the displayed halving convention.
+- Def. 2.1 ordinary induction is over base-L sharply bounded formulas using inclusive bounds ≤|t|, with t free of the bound variable. `PaperIIBinaryPrintedAxioms1072.LTerm` and `LSharp` explicitly encode this base vocabulary and the inclusive bound convention. `lSharp_sharp` embeds every such formula into the actual C1071 Sharp family. The latter allows all formed terms, hence may be stronger; reverse equivalence is unnecessary and not asserted.
+- Def. 2.2's finite formation permits composition naming any term and guarded notation recursion from earlier symbols g, h0, h1, b. `BinaryPVFormation.Code` and `Term` match these constructors with leading argument order; `BinaryPVDefiningAxioms.notationAxioms` has the unconditional bound, guarded zero, guarded nonzero even, guarded odd equations. The source does not impose a unique behavior on overflowing externally proposed values; zero completion is a model choice, not an extra axiom.
+- Open polynomial induction is included. The displayed conjunction antecedent and the checked curried antecedent are logically equivalent: `printedOrdinary_iff` and `printedPIND_iff` verify this in every structure, without any arithmetic hypotheses.
+- All schemes are universal closed when used as a finite set of assumptions; the checked natural deduction has ordinary classical first-order rules including substitution, equality, quantification, double-negation elimination, and weakening. No FOL completeness theorem is assumed.
+
+## New checked theorem interfaces
+
+1. `PaperIIBinaryPrintedAxioms1072.printed_to_sharp`: in the explicitly normalized source axiom calculus (first-argument convention, curried induction antecedents), every `PrintedProvable p` proof gives a `SharpProvable p` proof. The proof actually closes the open axiom derivations by universal introduction, collects finitely many needed SharpExtra axioms and eliminates finite original assumptions using implication introduction and elimination. This is syntactic one-way inclusion, not inference from standard truth.
+2. `PaperIIBinaryPrintedOrder1072.printed_guards`: in any model of the checked formed axioms, real composed symbols implement the displayed argument orders (x...,y) and (x...,y,z), satisfying every one of the four printed guarded notation equations. The construction uses literal function composition axioms, not just pointwise equality on standard integers. Proves actual model interpretation of printed-order recursion, not uniqueness of recursion symbols in arbitrary models.
+3. `PaperIIBinaryPrintedFinal1072.printed_sat_independent_from_PneqNP_PCM` and `_IOUS`: both polarities of the exact ordinary terminal SAT sentence BinaryTDec are underivable in `PrintedProvable`, using the actual C1071 binary model/standard alignment and proof-level inclusion. The premise remains P!=NP+PCM (or P!=NP+IOUS); no bare P!=NP claim.
+
+## Limits and interpretation
+
+The source calculus is a normalized explicit presentation of the selected primary-source PV1, not a theorem that every alternative definition or formalized proof assistant library bearing the name PV1 is provably equivalent to this calculus. Jeřábek explicitly discusses variation of definitions in the literature. Arbitrary additional axioms, different completed recursion conventions as theory axioms, and all standard-equivalent P=NP statements require their own internal transfer. Theorem 4.8 is relevant prior art (definitional conservativity over MSP-bearing T^0_2), cited, not reproved here. Nor is there a mechanized bidirectional translation of all arbitrary source proofs written in other proof systems. The finite deduction inclusion proved here uses our exact ordinary FOL natural deduction presentation. In particular, a full inverse translation to a separately indexed printed-order grammar for arbitrary target formulas would require care about independently guarded recursion symbols; their equality cannot be inferred in arbitrary models merely from standard equality or the four guarded equations.
+
+4. `PaperIIBinaryPrintedLanguage1072`: independently indexed finite unrenumbered `PCode`, `PTerm`, `PForm` grammars and structural translations. The translated printed composition and notation schema are exact (`compose_exact`, `notation_exact)); `term_exact` and `form_exact` preserve all first-order term and formula semantics, including unbounded quantifiers, in the induced interpretation of any arbitrary checked structure. This is the forward source language interpretation. It does not assert that the particular C1071 sentence is syntactically an image of the independently indexed PForm grammar; that would require an inverse-language target adapter. The independence result above is instead for the direct normalized source calculus and its explicit literal sentence.
+
+## Owner check inventory
+
+Pinned Lean 4.26.0, four new modules, all 26 printed theorem axiom sets standard only. Independent replay queued.
+1be47af9878c951bfad5e84d1f38666d247c9d677926ed1a3c4ca9fd7b3f85a5  PaperIIBinaryPrintedAxioms1072.lean
+687002b871045d6d2a704104b20c3cc5438826d413e08b759c413cefeed20bcc  PaperIIBinaryPrintedOrder1072.lean
+b802606f0f0cf01d1fae64a4494dfdf6d196aae27d290532470b766be041520d  PaperIIBinaryPrintedFinal1072.lean
+c881b1c0e9110c3de63abd83f1c6b39e5d4df40418f244ce69bed4b7c332f10b  PaperIIBinaryPrintedLanguage1072.lean

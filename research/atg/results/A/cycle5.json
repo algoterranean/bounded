@@ -1,0 +1,233 @@
+{
+  "counts": {
+    "batches": 768,
+    "cases": 256,
+    "conflicting_parents": 192,
+    "lost_pin_0": 640,
+    "lost_pin_1": 128
+  },
+  "examples": {
+    "conflict": {
+      "batches": [
+        {
+          "mass": 40023,
+          "native_bits": 151735,
+          "seed": null,
+          "spoiled_charge_floor": 80172,
+          "steps": [
+            [
+              "top",
+              true,
+              37917,
+              4208,
+              2106
+            ],
+            [
+              "left",
+              true,
+              39156,
+              4339,
+              867
+            ],
+            [
+              "right",
+              false,
+              40008,
+              4339,
+              15
+            ],
+            [
+              "leaf",
+              true,
+              40023,
+              4339,
+              0
+            ]
+          ],
+          "tuple_bits": 4339
+        },
+        {
+          "mass": 0,
+          "native_bits": 640784,
+          "seed": null,
+          "spoiled_charge_floor": 0,
+          "steps": [],
+          "tuple_bits": 0
+        },
+        {
+          "mass": 1056,
+          "native_bits": 0,
+          "seed": "seed",
+          "spoiled_charge_floor": 107,
+          "steps": [
+            [
+              "seed",
+              true,
+              1008,
+              107,
+              48
+            ],
+            [
+              "spare",
+              true,
+              1056,
+              109,
+              0
+            ]
+          ],
+          "tuple_bits": 109
+        }
+      ],
+      "overwrite_would_break": {
+        "0": 3,
+        "1": 1
+      },
+      "resolved": {
+        "leaf": true,
+        "left": true,
+        "right": false,
+        "seed": true,
+        "spare": true,
+        "top": true
+      },
+      "sizes": {
+        "leaf": 15,
+        "left": 1239,
+        "right": 852,
+        "seed": 1008,
+        "spare": 48,
+        "top": 37917
+      },
+      "spoiled": {
+        "leaf": [
+          0,
+          1,
+          2
+        ],
+        "left": [
+          0
+        ],
+        "right": [
+          1
+        ],
+        "spare": [
+          0
+        ],
+        "top": [
+          0
+        ]
+      }
+    },
+    "duplicate_and_blocked": {
+      "batches": [
+        {
+          "mass": 40023,
+          "native_bits": 155943,
+          "seed": null,
+          "spoiled_charge_floor": 80172,
+          "steps": [
+            [
+              "top",
+              false,
+              37917,
+              0,
+              2106
+            ],
+            [
+              "left",
+              true,
+              39156,
+              131,
+              867
+            ],
+            [
+              "right",
+              true,
+              40008,
+              219,
+              15
+            ],
+            [
+              "leaf",
+              true,
+              40023,
+              219,
+              0
+            ]
+          ],
+          "tuple_bits": 219
+        },
+        {
+          "mass": 0,
+          "native_bits": 640784,
+          "seed": null,
+          "spoiled_charge_floor": 0,
+          "steps": [],
+          "tuple_bits": 0
+        },
+        {
+          "mass": 1056,
+          "native_bits": 0,
+          "seed": "seed",
+          "spoiled_charge_floor": 107,
+          "steps": [
+            [
+              "seed",
+              true,
+              1008,
+              107,
+              48
+            ],
+            [
+              "spare",
+              true,
+              1056,
+              109,
+              0
+            ]
+          ],
+          "tuple_bits": 109
+        }
+      ],
+      "overwrite_would_break": {
+        "0": 3,
+        "1": 1
+      },
+      "resolved": {
+        "leaf": true,
+        "left": true,
+        "right": true,
+        "seed": true,
+        "spare": true,
+        "top": false
+      },
+      "sizes": {
+        "leaf": 15,
+        "left": 1239,
+        "right": 852,
+        "seed": 1008,
+        "spare": 48,
+        "top": 37917
+      },
+      "spoiled": {
+        "leaf": [
+          0,
+          1,
+          2
+        ],
+        "left": [
+          0
+        ],
+        "right": [
+          1
+        ],
+        "spare": [
+          0
+        ],
+        "top": [
+          3
+        ]
+      }
+    }
+  }
+}

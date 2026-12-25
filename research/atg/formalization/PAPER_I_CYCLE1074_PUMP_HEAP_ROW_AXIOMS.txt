@@ -1,0 +1,5 @@
+'ATG.PaperIPumpingHeapCoords1074.field_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingHeapCoords1074.field_parent' does not depend on any axioms
+'ATG.PaperIPumpingHeapCoords1074.label_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingHeapCoords1074.leaf_height_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIPumpingHeapCoords1074.heap_row' depends on axioms: [propext, Classical.choice, Quot.sound]

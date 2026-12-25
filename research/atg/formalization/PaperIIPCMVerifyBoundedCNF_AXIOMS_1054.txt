@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyBoundedCNF.lean:89:89: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyBoundedCNF.lean:89:89: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.PCMVerifyBoundedCNF.literalsFitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyBoundedCNF.clauseFitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyBoundedCNF.fittedCNF' depends on axioms: [propext, Classical.choice, Quot.sound]

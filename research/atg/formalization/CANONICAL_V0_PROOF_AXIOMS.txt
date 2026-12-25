@@ -1,0 +1,4 @@
+'ATG.CanonicalStrings.exact_basic_schema' does not depend on any axioms
+'ATG.CanonicalStrings.canonicalCut_satisfies_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonicalCut_V0_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalStrings.canonicalCut_V0_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]

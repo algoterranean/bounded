@@ -1,0 +1,74 @@
+1b50d5b3ace48eb79b536f15cdeee11f7808e10ff5c43218e146b79457630f44  PaperIIDynamicChronology.lean
+88e4cb3f01a917f49ebfb448112f27e6618004f9a6e4d00a983a75ae685d5712  PaperIIDynamicTraceAssemblyExact.lean
+cbdf9cea5cbe47a9da7d3e08d262a1a81b5b95dc0759f6d34c19b9da724e23f1  PaperIIDynamicTraceHull.lean
+research/atg/formalization/PaperIIDynamicChronology.lean:58:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/formalization/PaperIIDynamicChronology.lean:63:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/formalization/PaperIIDynamicChronology.lean:63:18: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/formalization/PaperIIDynamicChronology.lean:68:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.DynamicStepEmit.cfgAt_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.cfgAt_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.rowAt_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.rowAt_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.rowAt_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.marked_length_ge_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.paramLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.rowAt_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicStepEmit.rowAt_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+BUILD PaperIIDynamicTraceAssemblyExact
+'ATG.PaperII.DynamicTraceAssembly.rowQuery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.emittedRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.records_at' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.rowStream_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.trace_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.full_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PaperIIDynamicTraceHull
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIDynamicTraceHull.lean:24:10: error: Tactic `rfl` failed: The left-hand side
+  PCMRecordSelection.repeatAppend (U n) 0
+is not definitionally equal to the right-hand side
+  U (0 * n)
+
+case zero
+n : ℕ
+⊢ PCMRecordSelection.repeatAppend (U n) 0 = U (0 * n)
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIDynamicTraceHull.lean:28:38: warning: Possibly looping simp theorem: `List.replicate_add`
+
+Note: Possibly caused by: `List.replicate_append_replicate`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIDynamicTraceHull.lean:28:4: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'ATG.PaperII.DynamicTraceAssembly.budgetWord_rep' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.budgetWord_represented' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.indexedFullData_from_rowAt' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.indexedSimulatedRecords_from_rowAt' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+exit=1
+BUILD PaperIIDynamicTraceHull
+'ATG.PaperII.DynamicTraceAssembly.repeat_unary' depends on axioms: [propext]
+'ATG.PaperII.DynamicTraceAssembly.budgetWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.repeat_unary' depends on axioms: [propext]
+'ATG.PaperII.DynamicTraceAssembly.budgetWord_represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.indexedFullData_from_rowAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicTraceAssembly.indexedSimulatedRecords_from_rowAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

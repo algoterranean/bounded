@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyPreparedFit.flag_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyPreparedFit.verdict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyPreparedFit.prepared_fitted' depends on axioms: [propext, Classical.choice, Quot.sound]

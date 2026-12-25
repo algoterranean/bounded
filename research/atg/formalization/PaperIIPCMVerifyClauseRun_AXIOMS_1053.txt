@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyClauseRun.lean:45:89: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMVerifyClauseRun.lean:45:89: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.PCMVerifyClauseRun.clauseFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyClauseRun.endVerdict' depends on axioms: [propext, Classical.choice, Quot.sound]

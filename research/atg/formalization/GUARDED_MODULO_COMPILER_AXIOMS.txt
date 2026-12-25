@@ -1,0 +1,18 @@
+'ATG.GuardedModuloCompiler.acqSpec_sem' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedModuloCompiler.acq_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.acquisition_unique' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedModuloCompiler.cpNat_eval' does not depend on any axioms
+'ATG.GuardedModuloCompiler.cpPow_eval' does not depend on any axioms
+'ATG.GuardedModuloCompiler.cpW_eval' depends on axioms: [propext]
+'ATG.GuardedModuloCompiler.cpEval_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.arg_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.mTable_acq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.mRaw_acq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.standardTable_canon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.standardRaw_canon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.modelArgs_std' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedModuloCompiler.emitArgs_std' depends on axioms: [propext, Quot.sound]
+'ATG.GuardedModuloCompiler.standardTable_acq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.standardRaw_acq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.actualTable_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GuardedModuloCompiler.actualRaw_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

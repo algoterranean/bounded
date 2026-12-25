@@ -1,0 +1,26 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMEventFrontExact.lean:49:135: warning: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵f̵,̵h̵g̵,̵h̵h̵]̵[̲h̲g̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMEventFrontExact.lean:49:138: warning: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵f̵,̵h̵g̵,̵h̵h̵]̵[̲h̲f̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMEventFrontExact.lean:49:141: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵f̵,̵h̵g̵,̵h̵h̵]̵[̲h̲f̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMEventFrontExact.conflictSyntax_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEventFrontExact.eventSyntax_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

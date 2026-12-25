@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMListCountRun.compare_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListCountRun.accept_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMListCountRun.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/ProjectiveModRankOne.lean:110:8: warning: This simp argument is unused:
+  coordinate_dimension
+
+Hint: Omit it from the simp argument list.
+  simp [c̵o̵o̵r̵d̵i̵n̵a̵t̵e̵_̵d̵i̵m̵e̵n̵s̵i̵o̵n̵,̵pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.ProjectiveModPrefix.rank_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.rank_chart_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.rankToPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.pointToRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.rank_point_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.rank_prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.rank_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.coordinate_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProjectiveModPrefix.matrix_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]

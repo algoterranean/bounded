@@ -1,0 +1,12 @@
+'ATG.PaperII.DynamicLCC.candidate_none' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.lookup_cons' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.lookup_first' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.stage_time_split' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.first_append_hit' does not depend on any axioms
+'ATG.PaperII.DynamicLCC.prefix_time' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.prefix_ready' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.prefix_lookup' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.actual_candidate_link' depends on axioms: [propext]
+'ATG.PaperII.DynamicLCC.actual_prefix_link' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.DynamicLCC.native_fixed_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.DynamicLCC.variable_native_lcc' depends on axioms: [propext, Classical.choice, Quot.sound]

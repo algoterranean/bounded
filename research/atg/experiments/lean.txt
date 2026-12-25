@@ -1,0 +1,4 @@
+'TrackA.select_of_cover' depends on axioms: [propext, Quot.sound]
+'TrackA.miss_all' depends on axioms: [propext, Quot.sound]
+'TrackA.two_menu' depends on axioms: [propext]
+'TrackA.triple_step' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,59 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIII.incl_refl' does not depend on any axioms
+'ATGPaperIII.incl_trans' does not depend on any axioms
+'ATGPaperIII.pred_ext' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.seed_mono' does not depend on any axioms
+'ATGPaperIII.thy_mono' does not depend on any axioms
+'ATGPaperIII.spectrum_extensive' does not depend on any axioms
+'ATGPaperIII.spectrum_mono' does not depend on any axioms
+'ATGPaperIII.thy_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.spectrum_idempotent' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.theory_order_iff_seed_in_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.theory_order_iff_spectrum' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.cut_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_atomCompact' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.dominance_iff_upward' does not depend on any axioms
+'ATGPaperIII.common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.common_union' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.upward_union' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.upward_max' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_conjCompact' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.choose_bad_atoms' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.compact_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.common_clause_theorem' does not depend on any axioms
+'ATGPaperIII.semantic_finite_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_failure' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.semantic_arbitrary_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.finite_in_directed' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.directed_closure' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.Intervals.join_left' depends on axioms: [propext]
+'ATGPaperIII.Intervals.join_right' depends on axioms: [propext]
+'ATGPaperIII.Intervals.join_least' depends on axioms: [propext]
+'ATGPaperIII.Intervals.crossed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.endpoint_join' depends on axioms: [propext]
+'ATGPaperIII.Intervals.profile_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.count_one' does not depend on any axioms
+'ATGPaperIII.Intervals.count_two' does not depend on any axioms
+'ATGPaperIII.Intervals.count_three' does not depend on any axioms
+'ATGPaperIII.Intervals.count_four' does not depend on any axioms
+'ATGPaperIII.Intervals.count_five' does not depend on any axioms
+'ATGPaperIII.left_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.right_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.spectrum_fixed_meet' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.selected_order' does not depend on any axioms
+'ATGPaperIII.selected_common_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.selected_common_membership' does not depend on any axioms
+'ATGPaperIII.finite_tail_query' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_query_continuity' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.listSet_append' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.listSet_pairMax' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_normal_form' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.normalize_nonempty' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.Intervals.sorted_endpoints_iff_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIII.Intervals.endpoints_injective' depends on axioms: [propext]
+'ATGPaperIII.iterate_add' depends on axioms: [propext]
+'ATGPaperIII.equal_state_delete' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.finite_dfa_splice_contradiction' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.supplied_run_unique' depends on axioms: [propext, Quot.sound]
+'ATGPaperIII.intersectRecognizer' depends on axioms: [propext]

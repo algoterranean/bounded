@@ -1,0 +1,250 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\TV}{\mathsf{TV}^0}
+\newcommand{\VPV}{\mathsf{VPV}}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\CapP}{\operatorname{CapPow}}
+\newcommand{\Trace}{\operatorname{Trace}}
+\newcommand{\Succ}{\operatorname{Succ}}
+\title{A Direct Conditional Independence Result for a Full Capped SAT-Search Lower-Bound Sentence}
+\author{ATG research project\quad\textnormal{(working research note)}}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the specified marked native SAT-search model, consider the wholly
+guarded saturated all-exponent lower-bound sentence. It is true in the
+standard model if and only if $\mathsf P\ne\mathsf{NP}$. A finite-round
+Herbrand--KPT diagonal at the
+level of extracted polynomial-time terms rules out a proof in $\TV$ and
+in the exact flat translation in bare $\PV$; the proof uses a
+polynomial-size parametric self-code constructor and counterreplies at
+short accepting clock caps. Hence, assuming $\mathsf P\ne\mathsf{NP}$,
+the specified sentences are independent of those sound theories.
+The result is specific to this full, guarded, saturated formulation; the
+original fixed quadratic lower-bound nonproof remains open.
+\end{abstract}
+
+\section{Exact sentence and statement}
+A native source $E$ is a finite transition table for a deterministic
+SAT-search machine with two ternary work tapes, a read-only raw input
+with sentinels, and an unread append-only output. The table uses the
+project's fixed native v1 encoding, including all scan rows and true
+initial work origins. A marked pair $Y$ supplies a raw formula $F$ and
+a checking assignment $a$. Let $n(Y)$ be the raw formula length, with
+the documented default on malformed inputs. $\Good(Y)$ checks genuine
+SAT satisfaction in that format. The machine sees $F$, not $a$.
+
+For supplied unary numbers $d,M,t$ with $d,M\geq 1$, the predicate
+$\CapP(n+2,d,M,t,W)$ checks the genuine supplied sequence of $d+1$ values,
+beginning at 1, replacing each value $v$ by $\min(M,(n+2)v)$, ending at
+$t$. It follows in the standard model that $t=\min(M,(n+2)^d)$. The
+original $\Trace_t(E,Y,Z)$ is a full chronological trace through the
+inclusive time $t$, including the static table-width certificate and
+the actual terminal append and frozen halts. The original
+$\Succ_t(E,Y,Z)$ checks acceptance with a genuinely verifying emitted
+assignment, not equality to $a$. Invalid tables have the prescribed
+frozen rejecting run.
+
+The precise wholly guarded saturated sentence is
+\begin{equation}\label{eq:s}
+\Psi:=\forall E\ \forall d\geq1\ \exists Y
+\left[\Good(Y)\wedge
+\forall M\geq1\ \forall t,W,Z\ 
+\left(
+\begin{array}{l}
+\CapP(n(Y)+2,d,M,t,W)\wedge\\
+\Trace_t(E,Y,Z)
+\end{array}
+\ \longrightarrow\ \neg\Succ_t(E,Y,Z)
+\right)\right].
+\end{equation}
+The guards are actual finite tests of supplied data; there is no demand
+that a weak theory produce an unbounded ordinary power certificate.
+
+\begin{theorem}\label{thm:main}
+$\VPV\nvdash\Psi$, and consequently $\TV\nvdash\Psi$.
+In the exact one-sorted flat length translation $\Psi^b$,
+$\PV\nvdash\Psi^b$. Neither nonprovability result assumes
+$\mathsf P\ne\mathsf{NP}$.
+\end{theorem}
+\begin{corollary}
+If $\mathsf P\ne\mathsf{NP}$, then $\Psi$ is independent of $\TV$ and
+$\Psi^b$ is independent of $\PV$, and likewise in their respective
+sound subtheories in the specified languages.
+\end{corollary}
+
+\section{Finite interactive witnesses}
+In the two-sorted case, $\VPV$ is a universal theory in its polynomial-time
+function language. Each bounded-number formula of that language has
+a provably equivalent open formula. See Cook--Nguyen, Definition 8.2
+and Lemma 8.3; $\VPV$ is a conservative extension of $\TV$
+(Theorem 8.26) \cite{cooknguyen}. The direct argument works in that
+universal theory, so no unbounded-alternation conservation from
+$\mathsf V^1$ to $\PV$ is being assumed.
+
+In the flat $\PV$ case, use the exact marked word coding and represent
+an unbounded number by the length of an unrestricted word. All the
+supplied tests above are polynomial-time in the supplied lengths.
+In the flat terms, the full representative word, not just its length,
+is an actual argument; fix and use canonical representatives consistently.
+The two-sorted number arguments are measured in unary complexity.
+
+Bundle $H=(M,t,W,Z)$ and put
+\[
+ A(E,d,Y,H)=\Good(Y)\wedge
+  (M<1\vee\neg\CapP\vee\neg\Trace_t\vee\neg\Succ_t),
+\]
+with the displayed tests evaluated on their indicated arguments.
+A proof of (\ref{eq:s}) in a universal theory yields by the finite-round
+KPT witnessing theorem (see \cite[Theorem 3.2]{oliveira}) fixed
+polynomial-time terms
+\[
+ Y_i=h_i(E,d,H_1,\ldots,H_{i-1}),\qquad 1\leq i\leq k,
+\]
+for a fixed ordinary $k$, such that the disjunction
+$\bigvee_{i=1}^k A(E,d,Y_i,H_i)$ holds universally in the standard model
+when $d\geq1$. The sorted formulation follows by the ordinary finite
+Herbrand dependency flattening. Only standard correctness of this
+disjunction is used.
+
+\section{A resource-bounded construction of self-code}
+We explicitly construct a family of native tables, rather than
+invoking an efficient recursion theorem without a size bound. Fix a
+deterministic polynomial-overhead native universal interpreter and
+a polynomial-time source constructor $C(p,s,D)$ which writes literal
+program $p$ and parameter strings $s,D$ into the initial work-tape
+representation and then runs the fixed interpreter on raw $F$.
+Literal initialization takes polynomially many native states and table
+bits; all 36 scan rows per state and the destination widths are charged.
+The fixed interpreter uses the stipulated two work tapes, read-only
+input and unread output, with ordinary polynomial simulation overhead.
+
+Choose the exact unary parameter word $D=1^d$, using its raw length
+$d$ rather than any additional coding marker. Define a fixed program
+$p$ which receives $s,D,F$, computes the exact marked native source
+$e=\operatorname{mark}(C(s,s,D))$, and runs the procedure below. Let
+$s$ be the fixed source code for $p$, and take
+\[
+ E_d=C(s,s,D).
+\]
+Then $E_d$ knows its own exact source by running the explicit
+polynomial-time constructor on the supplied literals. No infinitely
+expanded source text, arbitrary fixed-point efficiency, or unverified
+internal compiler-correctness assumption is needed. The construction
+and its runtime analysis take place in ordinary standard mathematics.
+
+\section{The stage loop and polynomial counterreplies}
+On raw input $F$, the machine runs $i=1,\ldots,k$:
+\begin{enumerate}
+\item Compute $Y_i=h_i(e,D,H_1,\ldots,H_{i-1})$. In the two-sorted
+version supply the number $d$; in the flat version supply the actual
+word $D$ and full exact representative words in every earlier $H_j$.
+\item If $\Good(Y_i)$ and the raw formula $F_i$ in $Y_i$ equals $F$,
+append the supplied checking assignment $a_i$ (computed internally
+from $Y_i$) and accept.
+\item If $\Good(Y_i)$ is false, use a fixed dummy countertuple,
+for example with $M=1$. Otherwise simulate the exact native $E_d$
+on input $F_i$ until it accepts. Let $\tau_i\geq1$ be its actual
+native accepting time, and set $M_i=\tau_i$.
+Supply the genuine capped recurrence certificate at
+$t_i=\min(M_i,(n_i+2)^d)$ and the genuine chronological trace at
+$t_i$, truncating the observed accepting execution if necessary.
+Use this deterministic tuple as $H_i$ and continue.
+\end{enumerate}
+If all comparisons miss, reject. The actual machine has a live
+initialization, so accepting time is positive. The case of an
+alternative compiler allowing initial acceptance can equally use
+one additional frozen row.
+
+\paragraph{Termination is not circular.}
+Define canonical candidates and teacher replies inductively in $i$.
+For a Good candidate at step $i$, the simulated execution on $F_i$
+either matches an earlier identical Good raw formula (and then
+returns a verifying assignment, perhaps a different one), or
+recomputes the exact deterministic earlier replies and accepts at
+step $i$ \emph{before} computing reply $i$. All earlier simulations
+terminate by the induction hypothesis. The replies are independent of
+the current external input except that a match halts the machine
+instead of continuing. It follows that the canonical simulation
+terminates for every $d\geq1$. For small $d$, the capped trace might
+stop before acceptance. It is still a well-defined genuine chain
+and trace, and induction does not require it to be a successful
+counterreply yet.
+
+\paragraph{Polynomial bounds.}
+Induct on the fixed finite stage index $i$. The native table has
+length polynomial in $d$. Each $h_i$ is fixed FP, so the next
+candidate length and computation time are polynomial in $d$ and
+the earlier polynomial-size replies. Its simulated accepting run
+only uses earlier terminating computations, a comparison of
+polynomial-size candidate words, and an actual verifying output
+of polynomial length. The fixed interpreter overhead is polynomial.
+Thus $\tau_i$ is bounded by a polynomial in $d$, whose exponent may
+depend on $i$ and the hypothetical proof. The actual trace through
+$\tau_i$, static width data, and the cap chain with $d+1$ rows each
+bounded by $M_i+1$ also have polynomial size and are computable in
+polynomial time. This remains true when $d$ is small and the
+cap does not reach the accepting time. The finite $k$ therefore
+permits one polynomial $p_*$ bounding all the actual accepting
+times $\tau_i$ as functions of $d$. No ordinary full $(n+2)^d$-length
+trace or power certificate is produced by this procedure.
+
+\section{Diagonal contradiction and independence}
+Choose a standard $d$ large enough that $2^d>p_*(d)$. For every
+canonical Good candidate, its actual accepting computation has
+$\tau_i<2^d\leq(n_i+2)^d$. Hence the selected cap $M_i=\tau_i$
+saturates, $t_i=\tau_i$, and the supplied cap certificate, trace
+and success predicate all hold. $A(E_d,d,Y_i,H_i)$ is false.
+For a non-Good candidate $A$ is false regardless of its dummy
+reply. Every disjunct of the extracted KPT disjunction is therefore
+false at the same genuine standard tuple. Contradiction. This
+proves Theorem~\ref{thm:main}. The proof in fact uses only standard
+soundness, a universal theory, and polynomial-time term evaluation
+in the indicated language, so has the same scope for the corresponding
+true-universal FP-language extension.
+
+For the corollary, if $\mathsf P\ne\mathsf{NP}$, every standard
+fixed $E,d$ must fail on a positive input by the ordinary full
+polynomial clock; otherwise native execution followed by checking
+its emitted assignment decides the NP-complete raw SAT language
+in polynomial time. A genuine accepting halt earlier would persist
+through the full clock, so the same positive input fails every
+shorter certified cap. Thus $\Psi$ is true. Conversely, if
+$\mathsf P=\mathsf{NP}$, a polynomial native SAT-search algorithm
+exists, and some fixed degree bounds it on every positive raw
+input. Each Good pair then admits an actual accepting cap, so
+$\Psi$ is false. This proves standard equivalence to the full
+class separation. Under $\mathsf P\ne\mathsf{NP}$, soundness
+excludes a proof of its negation in the indicated theories.
+
+\paragraph{Scope.}
+The fixed quadratic lower-bound sentence $L_2$ remains open. Its
+exponent is fixed, so the large-degree diagonal does not defeat
+arbitrary extracted witnesses there. The wholly guarded ordinary
+power certificate is not covered: its full explicit chain can be
+too large, driving the next witness beyond the polynomial-in-$d$
+induction. The exact saturated search counterparts provably implying
+(\ref{eq:s}) in $\TV$ inherit its nonproof. Standard equivalence
+alone does not establish such implication in arbitrary theories or
+encodings. No decision-error formulation or stronger nonuniversal
+theory is asserted. No claim of novelty relative to the literature
+is made by this working note.
+
+\begin{thebibliography}{9}
+\bibitem{cooknguyen}
+S. Cook and P. Nguyen, \emph{Logical Foundations of Proof Complexity},
+draft, Def.~8.2, Lem.~8.3, Thm.~8.26.
+\url{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}
+\bibitem{oliveira}
+I. C. Oliveira, \emph{Meta-Mathematics of Computational Complexity Theory},
+arXiv:2504.04416, Theorem 3.2 (KPT).
+\url{https://arxiv.org/abs/2504.04416}
+\end{thebibliography}
+\end{document}

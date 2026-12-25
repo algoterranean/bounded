@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMSearchBuffer.buffer_append' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMSearchBuffer.step_buffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchBuffer.exact_buffer' depends on axioms: [propext, Classical.choice, Quot.sound]

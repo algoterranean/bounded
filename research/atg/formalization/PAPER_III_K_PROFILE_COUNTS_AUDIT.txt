@@ -1,0 +1,9 @@
+'ATGPaperIIIActualMixedCut.KGrid_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIActualMixedCut.KGridProfile_DP' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

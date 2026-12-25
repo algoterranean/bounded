@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMCodecTotal.bits_total' depends on axioms: [propext]
+'ATG.PaperII.PCMCodecTotal.pair_total' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCodecTotal.list_total' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCodecTotal.packed_total' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCodecTotal.unpack_shape_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMCodecTotal.list_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCodecTotal.list_slice' depends on axioms: [propext, Classical.choice, Quot.sound]

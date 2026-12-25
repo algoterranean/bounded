@@ -1,0 +1,56 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIIInterpreterSchedule.cmdAnd_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.andCodes_spec' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.andCodes_live' depends on axioms: [propext]
+'ATGPaperIIIInterpreterSchedule.mode_at_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_acc_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.begin_slot_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_mode_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_acc_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_begin_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.segmentAnd_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_mode_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_read_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.scanned_source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_read_logic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_read_logic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_LocalReadLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_put_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.segmentAcc_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.command_acc_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_acc_at_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_put_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.sourceHead_of_cmd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.destHead_of_cmd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_other_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.slot_load_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_load_from_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_load_other_from_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_put_from_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_put_other_from_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_LocalValueLaws_of_heads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_LocalReadLaws_of_heads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_mcvp_of_heads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.actual_mcvp_from_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.B1_implies_MCVP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.B1_models_implies_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.TV0_models_interpreterStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.B1_models_iff_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSchedule.B_same_scale_mcvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterShortHost.short_host_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterShortHost.symbol_short_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterShortHost.move_short_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterShortHost.input_one_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+4dfd55403f037c94437c693aee815cb299fb89954bb2e47ad403e9c36239fabf  PaperIIIInterpreterActualMode.lean
+30944ee87f21b92b3a19087c53a8d45c1b911a1aa1c9a6ae18301f9180a270d6  PaperIIIInterpreterActualRead.lean
+6cccbca35bfb7be402b4123536fb6f1ef852b0317eee2cc397edb0abfb81871c  PaperIIIInterpreterActualPut.lean
+02e4b17fa06cab5caf2eb40487153bd533b74153e9aee71e7d0b09017bb0cbd6  PaperIIIInterpreterValueCompletion.lean
+9fbf4dda50d2225e565d3a3869c88166c11d28c61cb824adfb557b7b19466ac6  PaperIIIInterpreterEndpoint.lean
+7cc2b855098891ebae8f59d1140f2ef9b0f069ec3209fd682fbdb02ff6c22d61  PaperIIIInterpreterScaleMCVP.lean
+c1107475d573cd289ccbadf74eb80689a370369ed7bf172d3ed2be14f97ec5c9  PaperIIIInterpreterShortHost.lean
+535d44551f0f59c24fc2b559c444ddbfec5a6a7b9d9366d500b25ee05c09c602  verify_paperIII_interpreter_endpoint.sh

@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMOrdinalCarry.carryRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalCarry.rewindRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalCarry.counterStep' depends on axioms: [propext, Classical.choice, Quot.sound]

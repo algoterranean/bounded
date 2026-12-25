@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMFiveSector.reader_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiveSector.allReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiveSector.fiveReads' depends on axioms: [propext, Classical.choice, Quot.sound]

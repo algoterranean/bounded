@@ -1,0 +1,570 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\V}{\mathsf V^0}
+\newcommand{\TV}{\mathsf{TV}^0}
+\newcommand{\VP}{\mathsf V^0(2)}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\AC}{\mathsf{AC}^0}
+\newcommand{\SAT}{\operatorname{SAT}}
+\newcommand{\Tr}{\operatorname{Trace}}
+\newcommand{\DTr}{\operatorname{DTrace}}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\Succ}{\operatorname{Succ}}
+\newcommand{\Cert}{\operatorname{ClockCert}}
+\newcommand{\TD}{\operatorname{TotalDec}_{\rm cert}}
+\newcommand{\Pcls}{\mathsf P}
+\newcommand{\NP}{\mathsf{NP}}
+\title{Trace-Resource Orders and Nontrivial Meets in Weak Bounded Arithmetic}
+\author{Patrick Sullivan\thanks{Private research draft; attribution subject to author review.}}
+\date{December 24, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct explicit intermediate theories between the two-sorted bounded arithmetics $\mathsf V^0$ and $\mathsf{TV}^0$ by granting genuine prefixes of fixed native computations at bounded bit-length scales. A single interpreter compiles all separately fixed-machine grants at its scale. Each prime gives a strict dense chain through its natural modular-prefix anchor. Combining one modular and one general trace resource yields an exact coordinatewise order and continuum antichain, with precise effectivity and resource-profile theorems. A simultaneous omission argument using verified group-translation amplification determines all finite propositional patterns among the selected resource atoms, and shows that actual deductive intersections at crossed coordinates strictly exceed their resource minima despite identical individual grant spectra. A fixed-baseline pair of distinct modular resources gives a second exact order, strict crossed intersections, and a strict bottleneck on possible general-trace synergy. We prove an internal same-scale prime-power and composite-modulus compiler. For $n$ strictly crossed Pareto points the actual generated deductive lattice has exactly $C_{n+1}-1$ elements, where $C_{n+1}$ is the Catalan number, with exact effectivity probes for its irredundant coordinates. The results describe these concrete computational resources, not all intermediate theories or complexity-class separations. We summarize a separate application to represented SAT totality without claiming independence of the ordinary negative $\mathsf P\ne\mathsf{NP}$ sentence.
+\end{abstract}
+\section{Introduction and prior work}
+The natural bounded-arithmetic theories associated with small complexity classes need not exhaust the interval between $\V$ and $\TV$. We study fixed old-language theorem inclusion: all additional axioms assert actual supplied prefix histories, and the ordering is witnessed by genuine computations rather than by syntactic description lengths. The technical core is a bounded interpreter compiler with polynomial host padding and finite-field circuit separations at two scales. Cook--Nguyen's canonical bit-recursion-to-monotone-circuit construction and their finite-alternative witnessing proof (Sections 8.2.3 and 5.6.1 of \cite{cn}) are direct precedents for dual-rail circuit unrolling and finite term selection. We use these standard ideas at precisely guarded native-prefix scales. Nguyen--Cook~\cite[Section 1.1]{nc06} also describe earlier threshold circuit size hierarchies; our order is on actual theories defined by native trace grants, not a threshold circuit size hierarchy. The order theorem, the exact resource spectra, the joint realization theorem and the strictness of actual intersections are the central claims. Density or existence of continuum antichains alone is not our novelty claim.
+
+Nguyen and Cook~\cite{nc06,cn} supply the canonical two-sorted theories and natural modular and circuit-value axioms. Cook and Thapen~\cite{replacement} separate weak theories using restricted replacement, with an unconditional nonproof in $\V$ and other conditional separations, illustrating why a complexity-class label does not determine all deductive properties. Kołodziejczyk and Thapen~\cite{kt} use auxiliary-input prefix-parity hardness for nonproof of parameter-free PH/LTH collapse in $\V$. Müller~\cite{muller} proves results on stronger theories in polylogarithmic cuts of models of $\V$, in particular $\mathsf VNC^1$; unlike that work, the present construction varies supplied trace axioms in a fixed language rather than restricting the model to a number cut. Jeřábek~\cite{jerabek} discusses the nonuniqueness of theory connections to a complexity class. Buss, Kołodziejczyk and Zdanowski~\cite{modcount} study modular counting, relativized Toda collapse and depth reduction of stronger arithmetic-derived propositional proofs. None of our circuit arguments is a lower bound on modular Frege proof length.
+
+There is also extensive literature on arithmetic-theory lattices and relative interpretability, e.g. Henk--Visser~\cite{henkvisser} and Lindström~\cite{lindstrom}. The order of mutual-interpretability degrees is different from fixed-language theorem inclusion; our incomparability assertions do not assert noninterpretability. Artemov--Beklemishev~\cite{artbek} describe extensions as filters in Lindenbaum/graded provability algebras; general logical lattice facts or cardinality are not a novelty claim here. We use these ordinary facts and prove concrete native-resource separations. The exact scopes of the proposed construction and prior overlaps matter, and no literature priority claim is made.
+\section{Native traces and the bounded interpreter}
+We work in the old two-sorted language of Cook--Nguyen arithmetic, with unary-measured numbers and finite strings (sets of bit positions). A pure bounded-number formula, written $\Sigma^B_0$, has bounded number quantifiers and no string quantifiers. For every binary word append a single terminal marker 1; the physical raw content excludes this marker. The empty set is an invalid marked word; the raw empty word has its own valid marker. All constructions below use genuine marked words, not fake computation summaries.
+
+\paragraph{Raw SAT.}
+The six three-bit tokens $000,001,010,011,100,101$ respectively open a clause, close a clause, denote a positive sign, negative sign, unary name stroke, and literal terminator. A literal consists of its sign, at least one stroke, then a terminator. A formula is a concatenation of zero or more clauses, each a concatenation of zero or more literals within its delimiters. The empty conjunction is true; the empty clause is false. A satisfying assignment has exactly the greatest literal index many bits (zero if no index occurs), and makes every clause true. Duplicates and tautologies are allowed. Invalid raw formula words never verify.
+
+Let $V(F,a)$ be the bounded-number verifier on these actual words, $\SAT(F):=\exists a\,V(F,a)$. The token adjacency, index differences, greatest index and existence of an agreeing literal in each clause are bounded-number tests. A paired word $Y=1^{|F|}0Fa$ is good if it parses and $V(F,a)$, denoted $\Good(Y)$. On malformed pairs use a fixed default for the extracted length. Unary variable names make reductions from ordinary CNF polynomial by first densely renaming the variables.
+
+\paragraph{Native search machine.}
+A search table has header $1^q0$, $q\geq1$; live states $0,\ldots,q-1$, initial 0, accepting state $q$, rejecting state $q+1$. Two right-infinite work tapes initially blank, with heads at cell zero and alphabet blank, 0, 1. A read-only input has left sentinel, 0, 1, right sentinel and starts at the left sentinel. Prohibited boundary moves stall. The output is append-only and unreadable. Each live state has all $4\cdot3^2=36$ scanned-symbol rows. In lexicographic scan order a row contains a big-endian $b=\lceil\log_2(q+2)\rceil$-bit destination and six two-bit fields (two writes, three head moves, one output action); each field uses $00,01,10$ for its three designated actions, and $11$ is invalid. Wrong destinations, missing rows, invalid actions or trailing bits invalidate the table. The raw length is $q+1+36q(b+12)$. Entering a terminal state and appending a bit may occur on the same update. Invalid machines start frozen rejecting. Terminal configurations freeze all fields, including output.
+
+\paragraph{Supplied trace checker.}
+A full trace through time $t$ includes a static rank certificate: a $b$-column matrix of binary integers $0,\ldots,q+1$, starting with zero, increasing by one without overflow, last row with top bit one. This forces the actual destination width; use dummy rank header 1 when the raw code has no usable positive header. The static check validates every scan row by bounded offset and rank comparisons. In a row for time $i\leq t$, store one-hot state, input and work head positions, each work trit through cell $t$, and output length and output bits through $t$. Bounds use the true work origins and unit moves; unvisited cells are blank. Include every chronological row, initial configuration, local row transition with the indicated scanned symbols, unchanged cells, clipped moves, actual terminal append and frozen halts. Fields use a fixed injective polynomial pairing, e.g. $(u+v)^2+u$ with a fixed number of tags/indices, and a fixed polynomial length ceiling in the supplied code, raw input and time. Padding/markers and unused fields are fixed. Denote the pure bounded check by $\Tr_t(E,F,Z)$. Reading a field or truncating at an existing earlier row is bounded comprehension. No checker constructs missing rows.
+
+The initial rank certificate is obtainable at its given unary header in $\V$. Indeed use the bounded bit-length/place-value graph: powers up to the first crossing of $q+1$ are bounded by $2(q+1)$; a bounded crossing argument and the doubling/predecessor laws yield the bit-length graph (see Cook--Nguyen~\cite[Section 3.3.3 and Chapter VIII]{cn}). Each binary digit is given by bounded division by the corresponding witnessed power and parity of the quotient. The increment rule follows from bounded remainders/carry. This uses no unbounded exponentiation. Thus the trace through 0 is available, including on invalid-table defaults.
+
+If a supplied history checks, its semantic fields are unique at each common time. Bounded induction on the two supplied histories proves common-prefix agreement: the initial rows agree, the genuine table selects the same action from equal rows, and freeze preserves it. This fact applies in every ambient elementary extension and is a bounded assertion on the supplied histories, not a totality theorem.
+
+\label{sec:syntax}
+For a marked bit string use its $x$ data bits, padding absent bits by zero, to choose the corresponding actual 24-bit tautological clauses $(x_1\vee\neg x_1)$ for 0 and $(\neg x_1\vee x_1)$ for 1. The actual block words are \texttt{000010100101011100101001} and \texttt{000011100101010100101001}; the sixth bit in each clause is respectively 0 or 1. The checking assignment is the one-bit word 1. The first native step leaves the input's actual left sentinel; the request through $1+24r$ includes exactly the first $r$ blocks.
+\subsection{The scale guard and interpreter}\label{sec:chain}
+Let $P(i,v)$ denote the old-language bounded number graph of $v=2^i$, not a total exponentiation symbol. Cook--Nguyen~\cite[Corollary 5.8, Theorem 5.9, Exercises 3.53 and 3.55]{cn} derive bounded-number induction in $\V$, whose number part extends $I\Delta_0$, and the requisite exponent graph laws there. Define the bounded bit-length graph
+\[
+ \operatorname{BL}(z,h)\equiv(z=0\wedge h=0)\vee
+ (z>0\wedge 1\leq h\leq2z\wedge\exists v\leq2z\,(P(h,v)\wedge z<v)).
+\]
+For $z>0$ the greatest power of two $u\leq z$ exists by bounded arithmetic, and $u\leq z<2u$. Its witnessed exponent and the one-step doubling law give $P(h,2u)$, so the graph is total. Distinct powers in $(z,2z]$ are impossible by their factor-two spacing and exponent uniqueness, so it is functional. Denote this graph by $b(z)$, with $b(0)=0$; occurrences abbreviate bounded quantification over its unique output, never unrestricted exponentiation. For rational $\alpha=p/d$ in $(0,1]$ define the bounded-number guard
+\[
+ G_\alpha(r,x): r\leq x\ \wedge\ b(r)^d\leq b(x)^p,\qquad x\geq1 .
+\]
+Use the 24-bit tautological blocks to encode an ordinary interpreter $B$ with commands Load$(b)$ (write bit on source, move right), BackS (move source left), Begin$(b)$ (select AND with accumulator one or OR with accumulator zero), Read$(b)$ (if selected combine scanned source bit, then move right), Put (write accumulator to destination, move right), BackD (move destination left), and Swap (exchange two physical tape roles in finite control). There are ten four-bit opcodes, in numeric order 0 through 9:
+0/1 Load$(0/1)$, 2 BackS, 3/4 Begin$(0/1)$, 5/6 Read$(0/1)$, 7 Put, 8 BackD, 9 Swap.
+Four tautology blocks encode an opcode in big-endian order. Initially physical tape A is source and B is destination, both heads at position zero. Finite control stores phase among 96 raw positions, the four buffered opcode bits, the source/destination flag, folding mode and accumulator bit. It collects bits at one-based positions 6,30,54,78; on the 96th bit it performs the indicated work action, then starts the next instruction. Every raw-bit update moves the input head one cell right, and every unmentioned tape cell or head stays unchanged (the row copies scanned symbols when no write is required). On an unused path a blank source read means zero, unused opcodes have legal no-op actions and incomplete commands have no work action. On the right sentinel in any phase it emits one bit 1 and accepts, with stationary heads. The initial left-sentinel action moves input right without work action. This specifies a fixed finite native table by expansion over all control states and all 36 scanned-symbol cases; no row does more than one unit move per head. Finite-code legality and the verification of a single 96-step instruction follow by finite unrolling in $\V$. This is a fixed ordinary search table with true initial work origins, not a circuit evaluator built into a row.
+
+Let $B_\alpha$ assert that this interpreter has a supplied prefix through $1+24r$ on its good block-family input whenever $G_\alpha(r,x)$. Put $T_0=\V$, $T_\alpha=\V+B_\alpha$ for $0<\alpha\leq1$. For every fixed $\alpha<1$ the guard gives $r\leq\exp(O((\log x)^\alpha))$, so $B_\alpha$ is a subpower grant: each dynamic bit depends on at most that many early raw bits.
+For any dense monotone layered circuit use an actual B command stream. Layer it with common width $g$ and depth $a$, polynomial in its input size $s$. Load the $g$ initial bits and reposition source with $g$ BackS commands. For each gate of a layer issue one Begin, $g$ Read commands selecting its predecessors, $g$ BackS commands, and Put. Then $g$ BackD and Swap. Write $D=2g+2$ for commands per gate and $L=gD+g+1=2g^2+3g+1$ for commands per layer. The stream has $N=2g+aL$ commands, hence polynomial in $s$. The actual layer-$z$ checkpoint is $1+96(2g+zL)$; at that checkpoint both work heads are zero and the role flag identifies the source row. Within a gate, after $u$ reads the source head is at $u$ and the accumulator represents the AND or OR of selected earlier inputs. The $g$ BackS steps restore source position zero, and Put writes precisely one next-row bit. All destination cells are overwritten before BackD and Swap; empty inputs use the identity value from Begin. The checkpoint properties are bounded inductions on the supplied trace rows, including zero-width and zero-depth cases. Its data opcodes depend only on the corresponding individual input bits and complements, with other opcodes fixed.
+At $\alpha=1$ the trace grant permits $r=x$. Use $x=4N$ blocks for $N>0$ and one harmless block if $N=0$; then the final required checkpoint is always represented. The same interpreter evaluates arbitrary dense layered monotone Boolean circuits by the explicit command schedule. In a supplied interpreter trace, each layer's source tape at the schedule checkpoint is the actual circuit row: after each gate's reads its accumulator is the stipulated monotone fold, and resetting the heads and swapping produces the next row. These assertions are bounded inductions on actual supplied rows; extraction by comprehension gives monotone circuit value, hence $\TV$ by Cook--Nguyen~\cite[Chapter VIII]{cn}. Conversely $\TV$ supplies bounded-bit-recursive full interpreter histories and static certificates at the given polynomial time. For the recursion first use a chronological rectangular array: choose a fixed polynomial row bound $W$, let the recursion index be $iW+j$, and let each coordinate of row $i>0$ query only row $i-1$, initial input and the fixed table data. Every query to the recursion array then precedes the current index; the rank and initial rows are bounded comprehensions. Repack this chronological output into the indicated polynomial pairing layout afterwards. Thus there is no accidental forward dependency from the final field numbering. Therefore $T_1=\TV$.
+
+\subsection{Same-scale compilation in the old language}
+Use the guard $G_a$ and the fixed interpreter of Section~\ref{sec:chain}. For a separately fixed legal native machine $E$, let $E_a$ assert existence of its actual prefix through $1+24r$ on the same good block family whenever $G_a(r,x)$. The interpreter's trace is auxiliary; it is not used as a surrogate target history.
+\begin{lemma}[Polynomial host padding and fixed-machine compilation]\label{lem:samescale}
+For every fixed rational $0<a\leq1$, $\V+B_a$ proves every separate $E_a$. In particular a single interpreter grant subsumes all fixed modulo-scan grants at that scale.
+\end{lemma}
+\begin{proof}
+Write $a=i/j$ in positive integers. Fix an integer $D\geq1$. If $1\leq r\leq x$, $G_a(r,x)$ and $r'\leq(2r+2)^D$, then for a sufficiently large fixed integer $K$,
+\[
+ G_a(r',(2x+2)^K).
+\]
+Indeed write $h=b(r)$, $k=b(x)$ and let $P(h,v)$, $P(k,w)$ be the bracketing witnesses with $v\leq2r$ and $w\leq2x$. Since $2r+2\leq4r<4v$, the fixed product law supplies the power $(4v)^D\leq(8r)^D$ at exponent $D(h+2)$, strictly above $r'$. Thus $b(r')\leq D(h+2)\leq3Dh$. Similarly the fixed-product witness $w^K\leq(2x)^K<(2x+2)^K$ has exponent $Kk$, hence $b((2x+2)^K)\geq Kb(x)$. Comparisons of witnessed exponents follow by bounded descending halving and uniqueness of the exponent graph. Choose $K\geq D$ and $K^i\geq(3D)^j$, and raise to the fixed powers. These bit-length estimates can be proved with bounded numerical power witnesses: the powers immediately bracketing a positive integer $z$ are at most $2z$; products of the fixed number of witnessed bracketing powers are bounded by the corresponding fixed polynomial host. Thus the proof needs no unbounded exponentiation. Zero and the finitely many fixed initial cases are handled by the explicit initial-row construction.
+
+Let $t=1+24r$. A legal actual history of fixed $E$ through $t$ has both work heads, input head displacement and output length bounded by $t$. Its configurations have polynomially many active fields in $t$: one-hot state, head positions, work-symbol arrays through $t$, and output length and bits. Initialize read-only input symbols and sentinel positions using the supplied raw word and its true length, including positions up to $t+1$ and harmless defaults beyond the true wall. For each next coordinate, use the bounded formula testing which previous state, actual head locations and scanned symbols select the unique legal source row; apply its actual writes, moves, appends, and halting rule, or freeze the previous halted configuration. This is a fixed-depth circuit of polynomial size in $t$: replace each bounded quantifier by AND/OR over its polynomial range with the actual guard, use literal data connections, and supply arithmetic comparisons as bounded wiring predicates. To see the gate budget independently of the larger raw input length, initialize only the active positions through $t+1$ with their actual symbols and true wall flags as input rails. The one-step decoder ranges over the fixed state set, the $O(t)$ active positions of each head, and the finite scanned alphabets. For each tuple of these data the source row is a fixed constant; its transition selects the new state, its clipped moves, the two overwritten cells and possibly the appended bit. Every unaffected coordinate is copied. This yields fixed-depth Boolean combinations of the previous state, flags and addressed cell symbols with polynomially many gates in $t$; no quantifier inside this active circuit ranges up to the host $x$. Bounded comprehension may separately inspect the larger raw input when initializing the flags and later repacking the target history. Carry unchanged static input bits at each step. These circuits are unrolled for $t$ steps, and aligned into a layered circuit of polynomial width and depth in $t$. All layer, gate, and edge indices are bounded tuples; no later configuration values are needed for constructing its wiring.
+
+Use dual rails and De Morgan dual gates for negated accesses, so the resulting layered circuit is monotone after initialization. As in Section~\ref{sec:chain}, a dense $g$-wide, $h$-layer circuit has an explicit stream of $2g+h(2g^2+3g+1)$ interpreter commands. Each command occupies four input blocks. The command count in blocks is therefore at most $(2r+2)^D$ for a fixed $D$ depending on $E$ and the bounded construction. The polynomial host padding above permits the grant $B_a$ on the compiled command stream in a padded legal block word. Apply bounded induction on the supplied interpreter rows: dual rails remain complementary, each accumulator equals the successive fold of its indicated source rails, and the state at each layer boundary is exactly the indicated next-configuration fields. Extract the actual target rows by bounded comprehension, restoring the full input-head coordinate range and zero/blank padding and copying static rank data. Because the supplied rows certify the original local transitions, including last emission, wall and frozen-halt conventions, the result is the genuine target trace through the original $t$, not a trace on a modified clock or target instance. This is an induction on coordinates of supplied arrays, not on the assertion of existence of successive strings. For $r=0$ the one-step trace is directly supplied by bounded comprehension. This proves every separate $E_a$ in the old-language theory.
+\end{proof}
+
+\section{Named hulls and characteristic separation}\label{sec:boundary}
+For an input budget $u$ (numbers measured in unary, strings by length), let $\mathcal C$ be the polynomial-size, constant-depth, polynomial-output nonuniform circuit functions with unbounded AND/OR/NOT and arbitrary additional gates of fan-in $u^{o(1)}$. Here arbitrary gates are charged for their incident wires but not for truth-table descriptions.  Families use padded, length-tagged arguments and outputs; finite compositions and polynomial replication preserve each class since polynomial changes of budget preserve subpower fan-in. For every fixed pure bounded-number formula, evaluate bounded quantifiers by polynomially large AND/OR gates at fixed depth and use bounded arithmetic/parallel least-witness selection. This gives members of this class for its truth, bounded least satisfying number (with a default), and parallel bit comprehension. For an expanded-language pure bounded-number formula, fixed composition and polynomial replication likewise allow the finitely many named functions in its syntax.
+
+Select a countable sublanguage of such functions containing the operations needed for all the fixed-machine prefix grants below, the pure bounded checks, and the specific constructors in this proof. Close it under these compositions and bounded comprehensions, least-number witnesses, and relevant fixed standard numerical constants. Concretely, build the language in countably many stages: begin with the old language, the needed trace and array names, and scalar size/encoding constructors. At each step name the selected least-witness and comprehension functions for every bounded-number formula in the preceding countable language, with defaults, and the requisite compositions. A finite expression belongs to some stage. The total selected language is countable even though the set of all nonuniform functions need not be; no effective enumeration of selected circuit families is assumed. Include any extra relations introduced below as relations, not as inputs to comprehension or least-witness operations. Interpret everything in the true standard two-sorted structure. In an elementary extension of this named structure take the term-generated substructure on any set of parameters. The hull is absolute for pure bounded-number formulas in the function language: a bounded existential counterexample in the ambient structure can be selected by its named least-witness operation and belongs to the hull, so induction on formula syntax gives both directions. Every required comprehension string is a named bit function, and bounded-number induction follows by least-counterexample selection below a supplied index. Universal old bounded-number truths descend. Thus the reduct satisfies $\V$.
+
+\paragraph{Prime-power prefix arrays.}
+For a fixed prime $p$ and Boolean vector of weight $w$, the $j$th base-$p$ digit is $E_{p^j}\bmod p$ on the Boolean cube, where $E_{p^j}$ is the elementary symmetric polynomial of that degree. This follows by comparing coefficients in $(1+z)^w=\prod_j(1+z^{p^j})^{w_j}$ over $\mathbb F_p$. For each separately fixed $e$, the full modulo-$p^e$ prefix array is computed by evaluating these $e$ digits in parallel at each prefix; each polynomial is a sum of polynomially many fixed-degree AND monomials and a MOD$_p$ gate. Compare the digits with constants to produce the residue encoding. These functions can be named simultaneously for all fixed $e$ in the modular circuit class.
+ 
+\paragraph{Polynomial approximation.}
+Over $\mathbb F_p$ approximate OR on Boolean arguments by $1-\prod_{i=1}^L(1-a_i^{p-1})$ where the $a_i$ are independent uniformly random linear forms. Each nonzero input has error $p^{-L}$ and the all-zero input has no error. AND is dual; NOT is affine; MOD$_p$ indicators are exactly degree $p-1$ by the same field identity. Arbitrary $k$-input Boolean gates are exactly interpolated at degree at most $k$. Taking $L=O(\log x)$ for polynomially many gates gives arbitrarily small fixed error by union bound at the true predecessor values, and composition at fixed depth multiplies the degrees. Averaging the randomness gives deterministic approximants at the same degree and joint error bound for a fixed finite output vector.
+\section{Full prime-indexed chains}\label{sec:primechains}
+\subsection{Natural scans and modulus-specific lower stages}
+For each fixed integer $m\geq2$ let $P_m$ be a native finite-state scan with phase modulo 24 and $m$ residue flags, initially zero. It moves off the left sentinel, advances input once per raw bit and updates its residue modulo $m$ only at the sixth raw bit of a block. At the true right sentinel it legally halts; it has no work-tape or output action and is completed by legal rows outside the used phases. In a block input of length $x$, fill absent data bits with zero. The scan reads the sixth bit of each of the first $r$ blocks, adding it to a finite-control residue modulo $m$; its actual state at elapsed $1+24j$ records the residue of the first $j$ bits for every $j\leq r$. It uses all 36 source rows per live state, leaves the work tapes unchanged and halts legally at the true right sentinel. Let $H_{m,a}$ be the assertion of a genuine trace through $1+24r$ for all positive hosts and all inputs satisfying $G_a(r,x)$. This is an actual native trace axiom, not a MOD gate in the arithmetic language.
+
+At $a=1$, $H_{m,1}$ is equivalent over $\V$ to the natural Cook--Nguyen complete MOD$_m$ prefix-array axiom (their Definition 9.41 and the preceding unnumbered formula $\delta_{\mathrm{MOD}_m}$ in the author draft~\cite{cn}). In one direction set $r=x$ and read every residue from the supplied history at the fixed block checkpoints by bounded comprehension. In the other, a supplied residue array and the raw data specify every trace coordinate: the head position and phase are elementary functions of elapsed time; the residue before and after the data bit is the corresponding adjacent prefix residue; the two work tapes and output fields are unchanged. The true left and right walls, the rank certificate and the state flags are filled by bounded comprehension. The local transition check follows from the provided prefix-array equations. Truncate to any requested $r$ by comprehension. For the arbitrary old-language input set $U$, if the raw data convention requires a terminal marker, first comprehend the word whose bits below $x$ are $U(i)$ and whose marker is at $x$; the marker is not a data bit. Conversely strip the raw marker before invoking the natural array axiom. The zero-length case of the full prefix array is the directly comprehended zero residue (and any stipulated empty coordinate padding). No new recursion is required for either direction.
+
+For a fixed prime $p$ set
+\[
+ \begin{split}
+ A_{p,0}&=\V,\\
+ A_{p,a}&=\V+\{H_{p^e,a}:e\geq1\text{ standard}\}
+       \qquad (0<a\leq1),\\
+ M_p&=A_{p,1}=\V+\{\mathrm{MOD}_{p^e}:e\geq1\text{ standard}\},\\
+ J_{p,0}&=M_p,\\
+ J_{p,b}&=M_p+B_b\qquad(0<b\leq1).
+ \end{split}
+\]
+All sums of axioms and inclusions here are in the same old two-sorted language, interpreted as deductive closures. A finite term or a finite proof uses only finitely many separate fixed exponents $e$.
+
+\subsection{An internal prime-power and composite-modulus compiler}
+The external finite-field digit circuit in Section~\ref{sec:boundary} does not by itself show that a represented prime scan supplies a larger prime-power scan internally. The next theorem gives that implication using an actual auxiliary trace at the same guarded scale.
+
+\begin{theorem}[Same-scale modular composition]\label{thm:powercrt}
+Fix a rational $0<a\leq1$, a standard prime $p$ and a separately fixed standard integer $e\geq1$. In the old language,
+\[
+ \V\vdash H_{p,a}\leftrightarrow H_{p^e,a}.
+\]
+More generally for any separately fixed standard modulus $m=\prod_{i=1}^u p_i^{e_i}\geq2$ with distinct prime factors,
+\[
+ \V\vdash H_{m,a}\leftrightarrow\bigwedge_{i=1}^u H_{p_i,a}.
+\]
+The exponents, number of factors and all moduli here are fixed externally; no uniform assertion for variable moduli is made.
+\end{theorem}
+\begin{proof}
+The easy direction projects a supplied residue array modulo a divisor and reconstructs the actual fixed smaller scanner by bounded comprehension. Local residue updates project correctly because the moduli are fixed and divisibility holds. We prove the opposite direction for a prime power, then use the fixed Chinese remainder table.
+
+Write $K=p^e$. Consider arbitrary original data $X$ on host $x$ and the guarded request $r\leq x$. If $r=0$, the one-step initial history is directly comprehended. For $r\geq1$, construct an auxiliary sequence of data bits using only bounded comprehension. For each fixed $k=1,\ldots,K-1$, enumerate all $r^k$ ordered $k$-tuples of positions in lexicographic order with the first coordinate outermost, with mixed-radix index
+\[
+ i_1r^{k-1}+i_2r^{k-2}+\cdots+i_k .
+\]
+The output bit is $X(i_1)\cdots X(i_k)$ if $i_1>i_2>\cdots>i_k$, and zero otherwise. Each $k$-subset is represented once in decreasing order, with zeros at all invalid tuples. The number $k$ is fixed: taking the product of the indicated data bits, comparing coordinates, decoding fixed-radix tuples, and defining their offsets are bounded operations. No variable exponent or combinatorial counting function is required.
+
+Concatenate these levels in increasing $k$. Let $L_k=\sum_{1\leq j<k}r^j$ and $L=\sum_{k=1}^{K-1}r^k$. Since $K$ is fixed, $L\leq(2r+2)^D$ for a fixed positive $D$. Lemma~\ref{lem:samescale}'s host-padding argument makes the request for $L$ blocks legal under $H_{p,a}$ at the padded host $x'=(2x+2)^C$ for a sufficiently large fixed $C$. The auxiliary input is the actual tautology-block word for the displayed bits with further harmless padding. Use the assumed $H_{p,a}$ to obtain its genuine history through $1+24L$. Extract the actual residue $R(j)$ at each block checkpoint, $0\leq j\leq L$. The local native updates give $R(j+1)=(R(j)+\text{data}(j))\bmod p$, with all residue arithmetic a finite table on numerals below $p$.
+
+Define the relative residues in that one supplied history by
+\[
+ A_0(z)=1,\qquad
+ A_k(z)=\bigl(R(L_k+zr^{k-1})-R(L_k)\bigr)\bmod p
+ \quad(1\leq k<K,\ 0\leq z\leq r).
+\]
+These are fixed finite residue operations on supplied states, defined by bounded comprehension. The initial $zr^{k-1}$ bits of level $k$ have first coordinate below $z$. Its next block with first coordinate $z$ has length $r^{k-1}$. For $k\geq2$, the first $zr^{k-2}$ bits of this block are exactly $X(z)$ times the initial lower-level sequence of that length: the other coordinates have first entry below $z$ and are in the same decreasing order. All remaining bits are zero, since the second coordinate is at least $z$. For $k=1$ the new block is the single bit $X(z)$.
+
+In one actual residue array, two equal subwords have the same relative residue changes: compare the changes from their respective starts by bounded induction on the common length, using the local residue update. An all-zero subword has zero relative change by the same induction. Applying this to the literal subword identity above gives
+\[
+ A_k(z+1)=A_k(z)+X(z)A_{k-1}(z)\pmod p\qquad(1\leq k<K).
+\]
+No invariance under an unspecified permutation of counted bits, and no exact count of the original input, has been assumed.
+
+Set
+\[
+ m(z)=\sum_{j=0}^{e-1}p^j A_{p^j}(z).
+\]
+This is a fixed finite expression with $0\leq m(z)<K$. Prove by bounded induction on $z$ using the supplied residue array that $A_k(z)=\binom{m(z)}k\bmod p$ for every $k<K$. At $z=0$, $A_0=1$ and $A_k=0$ for positive $k$, so $m(0)=0$. For the step let $b=X(z)$ and $n=(m(z)+b)\bmod K$. The fixed finite identity
+\[
+ \binom nk\equiv \binom{m(z)}k+b\binom{m(z)}{k-1}\pmod p
+ \quad(0\leq k<K)
+\]
+is Pascal's relation, with the $k=0$ predecessor coefficient interpreted as zero. At the only wrap case $m(z)=K-1,b=1$, use $(1+T)^K=1+T^K$ over $\mathbb F_p$, so all positive coefficients below $K$ vanish. Likewise $\binom{n}{p^j}\bmod p$ is the $j$th base-$p$ digit of $n$, by the fixed digit identity. All of these identities at $0\leq m(z),n<K$ are a finite lookup table of numeral facts, provable in $\V$ for this fixed $p,e$; no internal general binomial function is needed. The actual residue recurrence yields the next coefficients, and their extracted digits therefore give $m(z+1)=n$. This proves the invariant and the actual update
+\[
+ m(0)=0,\qquad m(z+1)=(m(z)+X(z))\bmod p^e.
+\]
+Boundedly comprehend the genuine $P_{p^e}$ prefix on the original input through $1+24r$: use the actual input position and phase, the adjacent $m(z),m(z+1)$ residues before/after the data bit, unchanged work fields, zero output, and the fixed rank certificate. Its local transitions follow from the displayed recurrence. The host padding was auxiliary and did not alter the target's raw word, walls or elapsed checkpoint. All induction was over numerical coordinates of a supplied string, not induction asserting successive string existence. This proves the desired prime-power implication.
+
+For composite $m$, apply the prime-power equivalence to the supplied fixed prime scans at the same original request. Their residue arrays give the residue modulo $m$ at every checkpoint by a fixed finite Chinese remainder lookup table. The tuples have the local simultaneous increment or stay recurrence, so their unique common residue has that same recurrence modulo $m$ (a finite numeral identity). Bounded comprehension again builds the actual target native scan. The converse uses the earlier projection. This proves both claims.
+\end{proof}
+
+In particular the natural full array theory $M_p$ is exactly $\mathsf V^0(p)$ in the old language, and $A_{p,a}=\V+H_{p,a}$ for every fixed positive rational index. This is a guarded internal reduction, not a new class-level equivalence of prime-power modular circuits. Compare Nguyen--Cook~\cite[Section 3.6.1, Definition 3.28, Theorem 3.29, Corollary 3.30]{nc06}, who define and characterize the natural modular-prefix theories and use divisibility projections; Cook--Nguyen~\cite[Section 9.4]{cn} also discuss ordinary modular circuit combinations. The additional statement here is the actual same-scale witness derivation with the guarded host and chronological trace preserved.
+
+\subsection{Quantitative witness classes}
+For a fixed $a\in[0,1)$, use the term-hull construction of Section~\ref{sec:boundary} with additional arbitrary gates of fan-in
+\[
+ K_a(u)=\exp(O((\log(u+2))^a)),
+\]
+with bounded fan-in for $a=0$. Denote this pure class by $\mathcal C(a)$ and its variant with unbounded MOD$_p$ gates by $\mathcal C_p(a)$. The depth and polynomial size exponents and the constant in $O(\cdot)$ are fixed per named function. These classes are closed under finite composition, polynomial replication, and every fixed bounded-number operation, also with finitely many named functions as arguments. Polynomial changes of budget preserve the displayed scale. The countable expansions supply all required bounded witnesses and comprehension. As in Section~\ref{sec:boundary} the modular class supplies all fixed $p^e$ prefix arrays through the exact digit identity, and the pure and modular classes both supply $B_a$ (if $a>0$) and every fixed-machine grant at that scale, by realizing each dynamic output coordinate as a gate on at most the guarded number of early input bits. All such true local witness equations descend in the hull. The pure class models $T_a$ and every lower stage at scale $a$; the modular class models $J_{p,a}$.
+
+If a theory modeled by every such hull proves that a supplied raw input has a bounded-checkable witness, finitely many witness terms cover all standard inputs on which the guarded statement applies. Otherwise the true elementary diagram together with a new input satisfying the guard and the omission of every proposed trace term would be finitely satisfiable; its term hull would refute the theorem. Consequently check all finitely many polynomial-output terms in parallel and select the first valid term; this yields a circuit in the same class. The same argument applies when finitely many additional numeric parameters are projected by enumerating all polynomially many possibilities. This is a semantic extraction fact for these particular hulls and bounded checks, not a witnessing theorem for arbitrary alternating sentences.
+
+\begin{lemma}[Padded distinct-characteristic obstruction]\label{lem:padsep}
+Fix distinct primes $p,q$ and $0\leq a<b\leq1$. A witness class $\mathcal C_p(a)$ cannot supply the grant $H_{q,b}$ on every standard input. For every proper $a<1$, it also cannot supply the complete MOD$_q$ prefix-array axiom. The pure class $\mathcal C(a)$ cannot supply $H_{q,b}$, for any prime $q$.
+\end{lemma}
+\begin{proof}
+Choose a host $x$, set the first $s$ data bits free and the rest to zero, with
+\[
+ s=\lfloor\exp(c(\log x)^b)\rfloor
+\]
+for fixed sufficiently small $c>0$ when $b<1$, and $s=x$ when $b=1$. The request $r=s$ satisfies the guard for all sufficiently large $x$. A genuine supplied trace projects its terminal residue by a bounded test on the actual control state at elapsed $1+24s$. A witness obtained by the term selection above therefore computes the vector of all $q$ residue indicators on $s$ freely chosen input bits. The host construction is ordinary constant depth, and its cost is polynomial in $x$.
+
+Over $\mathbb F_p$, MOD$_p$ has exact degree at most $p-1$, ordinary AND/OR have the probabilistic approximants of Section~\ref{sec:boundary} with degree $O(\log x)$ and pointwise error inverse polynomial in $x$, and extra gates have exact interpolation of degree at most $K_a(x)$. Gate union bound at the true predecessor values and composition yield, simultaneously for the fixed $q$ residue coordinates, a deterministic family of polynomials with total vector error at most any sufficiently small fixed constant and degree
+\[
+ (\exp(O((\log x)^a))+O(\log x))^{O(1)}=o(\sqrt{s}).
+\]
+Smolensky's distinct-characteristic polynomial approximation bound for the family of MOD$_q$ residue indicators~\cite[Lemmas 3--5]{smolensky} excludes this when $p\ne q$. Here is the relevant dimension argument. In a finite extension of $\mathbb F_p$ choose a primitive $q$th root $\lambda$ (possible since $q\ne p$). Let $y_i=1+(\lambda-1)x_i$. Each $y_i^{-1}$ is also affine in the Boolean variable $x_i$. If $R_j$ are the approximating residue indicators, $R=\sum_{j<q}\lambda^jR_j$ equals $\prod_i y_i$ at every point where all indicators are correct. Write $D$ for its degree. Choose a nonzero $H$ in the span of the square-free monomials in $y_i^{-1}$ of degrees at most $h=\lfloor s/2\rfloor-D-1$, vanishing on the exceptional points: the span has dimension $\sum_{i\leq h}\binom{s}{i}=(1/2-o(1))2^s$, exceeding the fixed error fraction (choose at most $1/8$). On the Boolean cube $HR=H\prod_i y_i$. The left side has degree at most $h+D$ in the square-free $y_i$ basis, using the quadratic relation $y_i^2=(1+\lambda)y_i-\lambda$. The right side has only monomials of degree at least $s-h$, because each inverse monomial is multiplied by the full product and its support is complemented. This nonzero right side cannot equal the left side by uniqueness of the square-free $y_i$ expansion. We use the simultaneous residue formulation, not an unsupported scalar bound for arbitrary moduli. The complete prefix axiom would provide the same residues at full free input length $s=x$, which is the case $b=1$. For the pure class choose any prime $p\ne q$ and apply the same argument, as the extra MOD$_p$ gates only enlarge its capabilities. This proves all claims.
+\end{proof}
+
+The pure interpreter stages are also strict: for $a<b$, $T_b$ proves $H_{2,b}$ by Lemma~\ref{lem:samescale}, while the pure hull for $T_a$ omits it by Lemma~\ref{lem:padsep}. Guard monotonicity proves inclusion $T_a\subseteq T_b$ internally by raising to common fixed denominator powers and elementary multiplication, so $T_a\subsetneq T_b$. The endpoint was identified above and finite support keeps the proper union strictly below it.
+\begin{theorem}[Strict full prime chains]\label{thm:primechain}
+For every prime $p$, the following rationally indexed family is a strict dense chain with endpoints $\V$ and $\TV$:
+\[
+ C_{p,t}=\begin{cases}
+ A_{p,2t}&0\leq t\leq\tfrac12,\\
+ J_{p,2t-1}&\tfrac12\leq t\leq1.
+ \end{cases}
+\]
+In particular $C_{p,1/2}=M_p$. There are countably infinitely many such explicitly specified distinct chains; each rational chain itself is countable.
+\end{theorem}
+\begin{proof}
+Guard monotonicity gives inclusion within both halves. For $0\leq a<b\leq1$, the smaller pure-class hull supplies all $H_{p^e,a}$ but cannot uniformly supply $H_{p,b}$ by Lemma~\ref{lem:padsep}. Thus $A_{p,a}\subsetneq A_{p,b}$. For $0\leq a<b\leq1$, the modular-class hull $\mathcal C_p(a)$ supplies the smaller $J$ stage but, for some $q\ne p$, cannot supply $H_{q,b}$. The larger $J_{p,b}$ does prove that grant by Lemma~\ref{lem:samescale}; hence $J_{p,a}\subsetneq J_{p,b}$. At the top $B_1$ proves monotone circuit value, and all complete modular prefix axioms are fixed polynomial-time computations whose arrays are supplied in $\TV$; hence $J_{p,1}=\TV$. The halves meet exactly at their common anchor, and strict monotonicity of both halves gives strictness and density across it. Distinct primes have incomparable anchors by Lemma~\ref{lem:padsep} with $a=0,b=1$, so the chains are distinct. Each proper rational half-union remains proper below the upper endpoint of that half, since a proof using its union of axioms uses finitely many rational indices and is contained in one smaller stage.
+\end{proof}
+
+\subsection{Exact cross-placement}
+\begin{theorem}[Relations among the constructed paths]\label{thm:cross}
+For distinct primes $p,q$, positive lower indices $0<a,c\leq1$, and proper upper indices $0\leq b,d<1$:
+\begin{enumerate}
+\item $A_{p,a}$ and $A_{q,c}$ are incomparable, as are $J_{p,b}$ and $J_{q,d}$.
+\item $A_{p,a}\subseteq J_{q,b}$ holds exactly when $a\leq b$; it is then strict. No reverse inclusion holds.
+\end{enumerate}
+For the pure interpreter chain $T_b$ with $0<b<1$ we have
+\[
+ A_{p,a}\subseteq T_b\iff a\leq b,\qquad
+ T_b\subseteq J_{p,d}\iff b\leq d.
+\]
+Whenever these inclusions hold they are strict, and there is no reverse inclusion in either relation. The endpoint cases $T_0=\V$ and $T_1=\TV$ give the common extremal inclusions.
+\end{theorem}
+\begin{proof}
+Since $A_{p,a}\subseteq M_p$, even the larger characteristic-$p$ anchor cannot prove $H_{q,c}$ by Lemma~\ref{lem:padsep} with $a=0$ and positive requested scale $c$. Swap the characteristics for the converse. The proper $J_{p,b}$ contains the full $p$ prefix axiom but omits the full $q$ prefix axiom by the same lemma at requested scale one. This proves the second incomparability. Across lower to upper, Lemma~\ref{lem:samescale} and guard monotonicity give inclusion if $a\leq b$; if $a>b$ the $q$-modular class at scale $b$ omits $H_{p,a}$. The reverse inclusion fails because $M_p$ does not prove the full $q$ prefix axiom. If $b=0$, the same comparison excludes every positive lower scale of the other prime.
+
+For $A_{p,a}$ versus $T_b$, the same interpreter compilation gives inclusion at $a\leq b$, and the pure hull at scale $b$ excludes $H_{p,a}$ when $a>b$. No positive pure interpreter stage can be contained even in $M_p$: it entails an opposite-characteristic positive-scale grant absent at the anchor. Finally $T_b\subseteq J_{p,d}$ when $b\leq d$ by guard monotonicity, and fails when $b>d$ by the opposite-prime obstruction for the $p$-modular hull at scale $d$. The pure hull at proper scale $b$ omits the full $p$ prefix axiom so the converse inclusion never holds. This proves the precise relations.
+\end{proof}
+
+These relations imply that the full chains are not antichains of chains in the sense of all cross-stage incomparability: some lower stages lie properly inside upper stages of another prime. No proper $T_b$ contains even the natural $\mathsf V^0(2)$ parity theory. It follows that a natural intermediate canonical theory containing parity cannot be contained in $T_b$; whether it contains $T_b$ may remain unresolved (we do not infer separations from TC$^0$, NC$^1$, L, or NL). Nor do we claim maximality of any chain, a join theorem over different characteristics, or an order classification of all theories. As a purely set-theoretic observation, even one fixed rational chain has continuum many dense subchains: retain the endpoints and all dyadic rational stages and adjoin any subset of the infinitely many other rational stages. This is different from the countably infinite explicit prime-characteristic family and is no new effective axiomatization result.
+
+\section{Two trace resources, exact spectra, and a continuum antichain}\label{sec:antichain}
+
+The explicit prime chains are countable. Their two types of resource grants also produce a genuinely uncountable collection of \emph{incomparable deductively closed theories}, even at one fixed prime. This distinction is not a statement that uncountably many finite presentations exist.
+
+Fix a prime $p$ and rational $0<b\leq a<1$. Define
+\[
+ K_{p,a,b}=\operatorname{Th}\bigl(\V+
+       \{H_{p^e,a}:e\geq1\text{ standard}\}+B_b\bigr).
+\]
+By Theorem~\ref{thm:powercrt}, a rational closed-index $K_{p,a,b}$ has just the two additional axioms $H_{p,a}$ and $B_b$ over $\V$. The constraint $b\leq a$ avoids the collapsed case: when $a\leq b$, the separate modular grants already follow from $B_b$ by Lemma~\ref{lem:samescale}. On the diagonal $K_{p,a,a}=T_a$.
+
+\begin{theorem}[Two-coordinate inclusion]\label{thm:twocoord}
+For rational pairs in the displayed range,
+\[
+ K_{p,a,b}\subseteq K_{p,c,d}\quad\Longleftrightarrow\quad a\leq c\text{ and }b\leq d.
+\]
+An inclusion is strict if either inequality is strict.
+\end{theorem}
+\begin{proof}
+Sufficiency follows from the internal monotone guards and prefix availability. For necessity there are two separate supertheories available:
+\[
+ K_{p,c,d}\subseteq T_c,\qquad K_{p,c,d}\subseteq J_{p,d}.
+\]
+The first follows by same-scale compilation and $d\leq c$; the second by the full natural prime-power array axioms at the anchor and the genuine bounded reconstruction/truncation of each smaller scan. If $a>c$, the pure-class hull at scale $c$ omits $H_{p,a}$ by Lemma~\ref{lem:padsep}. Hence the first inclusion rules out the proposed containment. If $b>d$, the characteristic-$p$ hull for $J_{p,d}$ omits $B_b$: that grant would entail $H_{q,b}$ for a prime $q\ne p$, contrary to Lemma~\ref{lem:padsep}. The second inclusion then rules out containment. We use one countermodel per missing coordinate; there is no need for a single hull with two arbitrary full modular characteristics.
+\end{proof}
+
+\begin{definition}[Open real cuts]
+For real $0<t\leq s<1$ put
+\[
+ \begin{split}
+ K_p(s,t)=\operatorname{Th}\bigl(\V
+ &+\{H_{p^e,a}: e\geq1\text{ standard},\ a\in\mathbb Q,\ 0<a<s\}\\
+ &+\{B_b:b\in\mathbb Q,\ 0<b<t\}\bigr).
+ \end{split}
+\]
+The two cuts are strictly open even if the endpoints happen to be rational. The theory is defined by its old-language axioms and deductive closure, with no real parameter or real-number constant in that language.
+\end{definition}
+
+\begin{theorem}[Exact real-cut spectra and continuum antichain]\label{thm:antichain}
+For each fixed prime $p$, the following hold.
+\begin{enumerate}
+\item For positive rational indices at most one, the exact theorem spectra are
+\[
+ K_p(s,t)\vdash H_{p^e,a}\iff a<s\quad(e\geq1\text{ separately fixed}),\qquad
+ K_p(s,t)\vdash B_b\iff b<t.
+\]
+\item $K_p(s,t)\subseteq K_p(s',t')$ if and only if $s\leq s'$ and $t\leq t'$.
+\item The family $\{K_p(1-t,t):0<t<1/3\}$ has cardinality continuum; its theories are pairwise incomparable, and each is strictly between $\V$ and $\TV$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+For the spectra, sufficiency is immediate from the axioms. If a positive rational index $a\geq s$ had a proof of $H_{p^e,a}$, it would use only finitely many rational grants of both sorts. All their indices are strictly below $a$ since $t\leq s$, including when $a=s$ is rational. Choose a positive rational $c<a$ above those finitely many indices. Their axioms are provable in $T_c$ by same-scale compilation. But that theory's pure hull at scale $c$ omits the larger $H_{p^e,a}$: on a suitable host repeat each free input bit $p^{e-1}$ times so its full scan's zero-modulo-$p^e$ indicator equals the original zero-modulo-$p$ indicator. For the full residue-vector reduction, append $0,1,\ldots,p-1$ fixed ones before repetition, then take the $p$ residue tests in parallel. These fixed repetitions and offsets fit the same larger guard by choosing the constant $c_0$ of the free-bit budget $\exp(c_0(\log x)^a)$ sufficiently small (at $a=1$ choose a linear fraction of $x$). The proof of Lemma~\ref{lem:padsep} then excludes the extracted vector. This contradicts the proposed proof. If $b\geq t$ were provable as a $B_b$ grant, choose a positive rational $d<b$ above the finitely many general interpreter indices of the proof. The full modular anchor in $J_{p,d}$ supplies every modular grant used in it, while $J_{p,d}$ omits $B_b$ by the distinct-prime obstruction. This gives the second spectrum, including its open rational boundary.
+
+Coordinatewise sufficiency is direct containment of axiom sets. If $s>s'$, choose rational $a$ strictly between them and apply the first spectrum to $H_{p,a}$. If $t>t'$, choose rational $b$ strictly between them and apply the second spectrum. Thus the exact inclusion criterion follows. On the proposed antichain the two coordinates vary in opposite directions, so distinct real parameters give incomparable theories. Each is strictly above $\V$ since it includes a positive interpreter grant, and strictly below $\TV$ since for any rational $c$ with $s<c<1$ it lies in the proper $T_c$.
+\end{proof}
+
+\subsection{Effectivity and the distinction between uncountable and finite descriptions}
+Recall that a real is left-computably enumerable (left-c.e.) if its strict rational lower cut is computably enumerable.
+\begin{proposition}[Effectivity]\label{prop:effectivity}
+For a fixed prime $p$ and proper real pair $0<t\leq s<1$, the theory $K_p(s,t)$ is recursively enumerable axiomatizable exactly when both $s$ and $t$ are left-c.e. Along the antichain $K_p(1-t,t)$ this is equivalent to computability of $t$.
+\end{proposition}
+\begin{proof}
+If the two lower cuts are computably enumerable, enumerate the corresponding native grants (all fixed positive exponents $e$ in the modular coordinate) and the fixed base. Conversely, a recursively enumerable axiom system for the same theory gives an effective enumeration of its finite proofs and therefore its theorem set. The syntactically indexed grants are computably generated from rational indices; dovetail theorem enumeration with these formulas, using the exact spectra in Theorem~\ref{thm:antichain}, to enumerate each strict rational lower cut. On $s=1-t$ the two left-c.e. conditions supply increasing lower approximations to both $t$ and $1-t$, hence decreasing upper approximations to $t$. Dovetailing until their enclosing interval is shorter than a requested rational tolerance computes $t$. Conversely computable $t$ gives both strict cuts by standard approximation. This proves the equivalence.
+\end{proof}
+Only countably many members of the antichain are effectively axiomatizable, and such axiomatizability need not be finite. Since any theory in the fixed countable language is a subset of its countable set of sentences, continuum is the absolute cardinal upper bound for distinct deductively closed theories in that language. The antichain attains that bound without giving a classification of all theories or of maximal antichains.
+
+\subsection{The actual bit budget versus axiom text length}
+For a positive standard host $x$ write $h=b(x)=\lfloor\log_2x\rfloor+1$. The exact largest prefix index under the guard at rational scale $a$ is
+\[
+ r_{\max}(a,x)=\min\{x,2^{\lfloor h^a\rfloor}-1\}.
+\]
+This is an external standard equality; internally the guard is the fixed bounded-power comparison. It follows because $b(r)^d\leq h^i$ for $a=i/d$ holds precisely when $b(r)\leq\lfloor h^a\rfloor$, and a number of at most that bit length is at most the displayed power minus one. The actual native requested scan endpoint is $1+24r$, not the bit count of its whole history. For fixed $0<a<b<1$ the caps are eventually inactive and
+\[
+ \log_2\frac{r_{\max}(b,x)+1}{r_{\max}(a,x)+1}
+ =\lfloor h^b\rfloor-\lfloor h^a\rfloor.
+\]
+Both budgets are subpower in $x$, but the increase is deductively real by the strictness theorems. In the two-coordinate family the exact spectra say which modular and arbitrary fixed-program grants are available separately. A scalar description length does not encode both coordinates or characterize theorem inclusion by the usual numerical ordering.
+
+A finite binary presentation of length at most $L$, relative to the fixed base and a fixed finite coding, has at most $2^{L+1}-1$ possible text representations including the empty one. Therefore among $N$ distinct finitely presented stages some shortest descriptions need at least $\lfloor\log_2N\rfloor-O(1)$ bits. This is a coding-dependent pigeonhole bound, not a law relating length of any axiom sentence to computational strength. Equivalent axiom texts may be inflated by redundant conjuncts, and abbreviations may shorten them. The real-cut families generally do not even have effective axiom systems. The scale guard gives a quantitative \emph{computation-prefix} resource, not an invariant formula-description length.
+ 
+\subsection{Pareto order, joins, and the chosen resource constraint}
+The domain $\{(s,t):0<t\leq s<1\}$ is closed under coordinatewise minimum and maximum. Theorem~\ref{thm:antichain} is an order embedding of this domain into the deductive-theory order. There is also an exact algebraic statement: the actual deductive join of two embedded theories is
+\[
+ \operatorname{Th}(K_p(s,t)\cup K_p(s',t'))=
+ K_p(\max(s,s'),\max(t,t')).
+\]
+Indeed, the union of the two open rational cuts in each coordinate is exactly the larger cut, and taking deductive closure commutes with this union. Within the embedded family the greatest lower bound is $K_p(\min(s,s'),\min(t,t'))$ by the order theorem. This is a \emph{relative} meet; we do not identify it with the intersection of the full consequence sets, which could contain common consequences not derivable from the two minimized resource cuts.
+
+Define dominance by increasing both resource coordinates weakly and at least one strictly. Under the chosen constraint $s+t\leq1$, with $t\leq s$ and both positive, every point on $s+t=1$ is maximal, and no two different points there dominate one another. Conversely a point strictly below the constraint can be improved by a small increase in $s$ while remaining in the domain. Thus the boundary is literally a Pareto frontier for this specified objective order and constraint. In the unconstrained domain every point admits strict improvement, so this is not global maximality of any of these theories. The constraint is an illustrative, externally imposed tradeoff, not a physical conservation law or a theorem requiring one resource to diminish as the other grows.
+
+\section{Simultaneous resource omission and propositional completeness}\label{sec:joint}
+The separate countermodels proving strict coordinate inequalities do not automatically prove that two larger grants fail in a single model. We next construct that model.
+
+Fix rational $0<d\leq c<1$ and prime $p$. In the polynomial unary budget $x$ use a named class with ordinary unbounded AND/OR/NOT, MOD$_p$ residue gates of fan-in $\exp(O((\log(x+2))^c))$, and arbitrary gates of fan-in $\exp(O((\log(x+2))^d))$. Its gates and wires have polynomial total size, its depth is fixed for each named function, and polynomial changes in budget and finite composition preserve these scales. It contains the fixed $B_d$ prefix functions by their per-coordinate dependence on early input bits. It contains each actual $H_{p^e,c}$ prefix function: evaluate the elementary symmetric expressions for digits at each relevant prefix of at most $\exp(O((\log x)^c))$ bits, with fixed $e$ and polynomially many monomials in that prefix length; the MOD$_p$ gate fan-in remains within the $c$ scale. Supply actual residue state, phase, head and static fields by bounded comprehension. Its named hulls consequently satisfy $K_{p,c,d}$. Over $\mathbb F_p$ their approximate degree is $\exp(O((\log x)^d))+\log^{O(1)}x$ (equivalently the fixed-depth product bound), whereas over any distinct prime field $\mathbb F_q$ it is bounded by $\exp(O((\log x)^c))+\log^{O(1)}x$: in the first field the characteristic-$p$ gates have exact constant degree, in the other they are arbitrary gates of $c$-scale fan-in. Both estimates follow by the gate union bound proved earlier; constants depend on the term, not on fixed input advice.
+
+\begin{lemma}[Verified partial-success amplification]\label{lem:partial}
+Take independent symbols from the finite group $\mathbb Z/\ell\mathbb Z$ for a fixed prime $\ell$. On a host $x$ encode $N$ symbols by $\ell-1$ native data bits apiece, with a symbol $v$ represented by $v$ ones followed by zeros. Suppose finitely many proposed full-target scan terms (with other polynomial-budget parameters fixed) produce a valid trace on a fixed positive fraction $\delta$ of uniform group inputs. Then their class, closed under fixed-depth composition and polynomial replication, computes the exact residue vector for every group input at polynomial host budget.
+\end{lemma}
+\begin{proof}
+For a group shift $z$, translate each symbol by $z_i$ modulo $\ell$ using a fixed finite truth table and encode it by the native block construction. Test each proposed trace by the actual bounded verifier, flag success and select a first valid residue if there is one. Every selected residue is genuine. For any fixed input, uniform $z$ makes the shifted input uniform. The probability that none of $R$ independent shifts succeeds is at most $(1-\delta)^R$. Taking $R>(N\log\ell+1)/\delta$ and union bounding over all $\ell^N$ inputs provides a fixed list of shifts covering every input. Hardwire this list. Evaluate and check every shifted candidate in parallel and choose a passing one, subtracting the known mask's residue modulo $\ell$. This is exact for every group input; all masks, replication, selection and decoding have polynomial host cost and constant additional depth, preserving the named gate restrictions. We may encode the recovered residue as a fixed $\ell$-bit one-hot vector. The construction is a verified-erasure version of classical random self-reduction: compare Blum--Luby--Rubinfeld~\cite{blr}, Feigenbaum--Fortnow~\cite{ff}, and the group rerandomizations of Miles--Viola~\cite{mv}. We do not claim the shift covering argument itself is new. Unlike an untrusted approximate output, a checked successful whole trace supplies a correct value even when its success fraction is arbitrarily small but fixed positive. Restrict the symbols to 0 and 1 for the Boolean MOD$_\ell$ family.
+\end{proof}
+
+\begin{theorem}[Joint omissions]\label{thm:joint}
+For rational $a>c$, $b>d$, with $a,b\leq1$, there is a model of $K_{p,c,d}$ falsifying both $H_{p,a}$ and $B_b$. The modular target can be replaced by any separately fixed $H_{p^e,a}$.
+\end{theorem}
+\begin{proof}
+Take $q\ne p$. Two generators at the common host have independent group inputs in $\mathbb Z/p\mathbb Z$ and $\mathbb Z/q\mathbb Z$, respectively, with exposed symbol counts $N_a=\exp(\Theta((\log x)^a))$ and $N_b=\exp(\Theta((\log x)^b))$ (linear fractions if the index is 1). Choose small fixed coefficients to fit the actual guard after the constant symbol-block expansion. Target the corresponding $H_{p,a}$ and $H_{q,b}$ histories. For any finite list of terms on the two generators and size metadata, freeze the other generator as polynomial-size advice. If a fixed positive fraction of the first target's inputs were successful at arbitrarily large hosts, Lemma~\ref{lem:partial} would give exact residue computation. Approximating in $\mathbb F_q$ has degree $o(\sqrt{N_a})$ since $a>c$, contradiction to the distinct-characteristic bound. The analogous argument over $\mathbb F_p$ excludes the second target's positive success fraction since $b>d$. The uniformity here is an external nonuniform circuit statement with a precise order of quantifiers. Fix the finite term lists and a positive constant $\delta$. Their circuit depth, size exponent, fan-in constants, polynomial output bounds and bounded checking costs are then fixed, using one budget-$x$ padded family. Hardwiring arbitrary values of the other generator changes only constants at inputs; even if those values and the covering shifts vary with the host, they do not change these upper bounds. In the covering argument $R=O(N/\delta)$ adds only a fixed polynomial replication exponent and a fixed number of gate layers. The resulting field-degree upper bound and vector-error bound are thus independent of the hardwired generator value. The dimension inequality for the residue-vector approximation excludes any circuit with these resource bounds at each sufficiently large individual host, not merely a single uniform circuit sequence. Consequently there is an $x_0$ depending on the term list and $\delta$, but not on the other generator, such that for every $x\geq x_0$ and every fixed other-generator value the success fraction is below $\delta$. For fixed $p^e$ use repeated group data $p^{e-1}$ times and decode the residue modulo $p$ from the genuine modulo-$p^e$ control state. Repetition and decoding have constant overhead.
+
+For sufficiently large hosts each conditional success fraction is below $1/3$, with the other generator fixed arbitrarily. Average over the product of the two independent input distributions and union bound: fewer than $2/3$ of joint inputs succeed at either target. Hence there is a pair making every listed proposed witness fail. No independence of success events is assumed. Add constants for both generators and metadata to the true named elementary theory, all checked target guards and the failure of every candidate term at both targets, with the host exceeding each standard numeral. Every finite subset is satisfiable by the argument. Compactness and the named term hull yield a genuine model of $K_{p,c,d}$ with neither target represented. Since $B_b$ implies $H_{q,b}$ by the native compiler, the general grant is false as well. 
+\end{proof}
+
+\begin{theorem}[Exact finite propositional realization]\label{thm:finite}
+Fix a proper real-cut $K_p(s,t)$ and a finite list of single-modulus atoms $H_a=H_{p,a}$ and general atoms $B_b$ at rational positive indices at most 1. Its possible truth patterns in models are exactly the patterns respecting the strict-cut forced truths and the implications
+\[
+ H_a\Rightarrow H_{a'}\ (a'\leq a),\quad
+ B_b\Rightarrow B_{b'}\ (b'\leq b),\quad
+ B_b\Rightarrow H_a\ (a\leq b)
+\]
+among the listed atoms.
+\end{theorem}
+\begin{proof}
+Necessity is guard monotonicity and same-scale compilation. For sufficiency take any finite subset of base axioms along with the proposed finite truth literals. If both kinds have false atoms, let $a,b$ be their respective smallest false indices. Choose rational $d<b$ at least the greatest desired true general index and above finitely used general indices, also below $a$; choose $c<a$ at least $d$, at least the desired true modular indices and above all used modular indices. The stipulated implications and proper open cuts ensure these choices, including if the false index is exactly the rational cut boundary. Positive small choices suffice if a type has no true atoms. Theorem~\ref{thm:joint} gives a model with the two smallest false atoms false, hence by monotonicity all specified higher ones false, and all desired true grants and used base axioms available. If only modular atoms are false use a pure-scale $T_c$ model omitting the smallest false modular atom, with $c<a$ covering both true and used indices. If only general atoms are false use $J_{p,d}$ for $d<b$, which supplies even full modular arrays. If no atoms are false use the standard model. The endpoint true $B_1$ is possible only with no false listed atoms, and true $H_1$ with false general atoms is covered by $J_{p,d}$. Compactness now gives a model of the full base with the required pattern.
+\end{proof}
+In particular there are no extra finite Boolean dependencies among these selected atoms beyond the displayed rules. This assertion is not full old-language conservativity and does not assert the same for arbitrary multiple characteristics and general resources. By Theorem~\ref{thm:powercrt}, arbitrary separately fixed prime-power atoms at the same index can be substituted for the single-modulus atoms, with equivalent atoms assigned identical truth values. For each fixed $e$, Theorem~\ref{thm:joint} also gives the exact disjunctive spectrum
+\[
+ K_p(s,t)\vdash H_{p^e,a}\vee B_b\quad\Longleftrightarrow\quad a<s\text{ or }b<t.
+\]
+For the converse choose smaller rational $c<a,d<b$ covering the finitely used base indices, then apply joint omission; the argument works at equality boundaries as well.
+
+\section{Actual deductive meets and resource profiles}\label{sec:meet}
+Let $s_1>s_2$ and $t_1<t_2$ be crossed admissible coordinates, and set $M=K_p(s_2,t_1)$. The relative meet is the coordinatewise minimum, but the actual meet is strictly larger:
+\[
+ M\subsetneq K_p(s_1,t_1)\cap K_p(s_2,t_2).
+\]
+Indeed choose rational $s_2<a<s_1$ and $t_1<b<t_2$. The old-language sentence $H_{p,a}\vee B_b$ is proved on either side, but not in $M$ by joint omission. More exactly let $A$ be the additional modular axioms of the first point over $M$, and $C$ the additional general axioms of the other. Then the intersection equals
+\[
+ \operatorname{Th}(M+\{\alpha\vee\gamma:\alpha\in A,\ \gamma\in C\}).
+\]
+To prove this identity, any common theorem follows from finite conjunctions of extra axioms on each side by the deduction theorem. The conjunction of all pairwise disjunctions of these two finite lists entails the disjunction of their conjunctions, hence the theorem. If a list is empty the theorem is already in $M$. The opposite inclusion is immediate. This elementary logical identity is not itself new; the computational joint omission establishes its strictness in the concrete resource family. For comparable points the actual intersection is the smaller theory.
+
+\paragraph{Concrete Pareto example.}
+For $p=2$ choose the two boundary points $K_2(3/4,1/4)$ and $K_2(7/10,3/10)$, whose coordinates sum to one. They are incomparable. Put
+\[
+ \alpha=H_{2,18/25},\qquad \beta=B_{27/100}.
+\]
+The first point proves $\alpha$ but not $\beta$ (since $0.72<0.75$ but $0.27>0.25$); the second proves $\beta$ but not $\alpha$ (since $0.27<0.30$ but $0.72>0.70$). Both prove $\alpha\vee\beta$, neither disjunct individually being a common theorem. At the relative meet $K_2(7/10,1/4)$, neither disjunct is individually provable and their disjunction is not provable, by joint omission. Their actual deductive join is $K_2(3/4,3/10)$, outside the chosen unit-sum constraint. Thus the shared disjunction is a real old-language deductive gain beyond the coordinatewise minimum, not an increase in either individual grant spectrum. Despite the strictness, the actual meet has exactly the individual resource spectra of $M$, because each single grant is a theorem of an intersection exactly when it is a theorem of both constituents.
+
+\paragraph{Profiles and a right adjoint.}
+For any deductively closed old-language $U$ in the interval $[\V,\TV]$, define $s_p(U)$ as the supremum of 0 and rational positive indices at most 1 for which $U$ proves every separately fixed $H_{p^e,a}$, and $t(U)$ analogously for $B_b$. Same-scale compilation implies $t(U)\leq s_p(U)$; monotonicity gives lower cuts. Then
+\[
+ K_p(s,t)\subseteq U\quad\Longleftrightarrow\quad s\leq s_p(U),\ t\leq t(U).
+\]
+Necessity follows from the open-cut axioms; sufficiency holds because every rational strictly below either supremum is below an available index. This forgets whether the rational boundary itself is available. On the subposet with proper positive profiles, the profile map is right adjoint to the order embedding: $K_p(s_p(U),t(U))$ is the largest embedded member below $U$. At zero or 1 the comparison remains valid but the displayed positive-proper domain need not contain a largest such member. Nonempty intersections have componentwise infimum profiles (at a boundary, availability is determined by all constituents), even when the theory of the intersection is strictly stronger than the embedded member. This is a resource retraction, not classification of full theories.
+
+\paragraph{Finite axioms and a generic benchmark.}
+No proper positive open-cut $K_p(s,t)$ is finitely axiomatizable relative to $\V$, even at computable endpoints. If finitely many arbitrary sentences axiomatized it, derive each from finitely many original grants. Choose rational $c<s$ above all their indices (using $t\leq s$). Then $T_c$ proves the entire finite alternative axiomatization, but omits $H_{p,a}$ for any rational $c<a<s$, contradiction. The same proof applies to the mixed-prime family below by using $J_{q,c}$ to contain all finitely used $q$-axis grants and all selected $p$/general grants. The lower-cut sets are many-one reducible to the theorem set by exact spectra, and theorem enumeration is c.e. relative to both cuts; this does not establish equality of their Turing degrees.
+
+Cardinality alone should not be the headline. Already one strict interpreter chain yields a powerset lattice embedding: choose pairwise disjoint, ordered rational intervals $[a_i,b_i]\subset(0,c)$ for fixed proper $c$, and put $\sigma_i=(B_{a_i}\to B_{b_i})$. A model of $\V+B_{a_i}+\neg B_{b_i}$ falsifies just $\sigma_i$ among the $\sigma$'s, using monotonicity and disjointness. Thus $S\mapsto\operatorname{Th}(\V+\{\sigma_i:i\in S\})$ reflects inclusion. Joins follow unions; nonempty-family absolute meets follow intersections, since at most one $\sigma_i$ can fail in a model of $\V$, and a model of common indexed sentences then satisfies at least one constituent's entire axiom set. This elementary benchmark is contained in $T_c$ but its axioms are conditional sentences, not native totality resources. The significance of the preceding results lies in the individually meaningful native resource spectra, quantitative separations and failure of actual meet preservation.
+
+\section{Two different modular resources and possible synergy}\label{sec:mixed}
+We can replace the general-computation coordinate by another modular coordinate while holding the baseline general grant fixed. This gives a different exact two-dimensional embedding and a bound on possible interaction between distinct modular resources.
+
+Fix distinct primes $p,q$ and a real baseline $0\leq b\leq\min(s,t)$ with $0<s,t<1$. Define
+\[
+ \begin{split}
+ D_{p,q}(s,t;b)=\operatorname{Th}\bigl(\V
+ &+\{H_{p^e,a}:e\geq1\text{ standard},\ a\in\mathbb Q,\ 0<a<s\}\\
+ &+\{H_{q^e,a}:e\geq1\text{ standard},\ a\in\mathbb Q,\ 0<a<t\}\\
+ &+\{B_d:d\in\mathbb Q,\ 0<d<b\}\bigr).
+ \end{split}
+\]
+At $b=0$ the last set is empty. These are the same natural native trace grants as before, not additional abstract modular operations. Again, the parameters are external indices for old-language axiom sets.
+
+\begin{theorem}[Exact mixed-prime order at fixed baseline]\label{thm:mixed}
+For every admissible triple and every positive rational $a\leq1$ and separately fixed $e\geq1$,
+\[
+ D_{p,q}(s,t;b)\vdash H_{p^e,a}\iff a<s,\qquad
+ D_{p,q}(s,t;b)\vdash H_{q^e,a}\iff a<t.
+\]
+Consequently at a fixed baseline $b$,
+\[
+ D_{p,q}(s,t;b)\subseteq D_{p,q}(s',t';b)
+ \iff s\leq s'\text{ and }t\leq t'.
+\]
+For example, at $b=1/10$, the theories indexed by $(s,1-s)$ for $1/3<s<2/3$ form a continuum antichain of standard-sound proper intermediate theories.
+\end{theorem}
+\begin{proof}
+Sufficiency for the spectra is by the stated axioms. Suppose instead $a\geq s$ and there were a finite proof of $H_{p^e,a}$. Choose a rational $c<a$ above the finitely many $p$-axis and general-interpreter indices used by the proof (all are smaller than $s\leq a$). The theory $J_{q,c}=M_q+B_c$ contains all these axioms by same-scale compilation, and all $q$-axis axioms by full modular prefix reconstruction. But its characteristic-$q$ hull at scale $c$ omits $H_{p^e,a}$ by the same quantitative distinct-prime separation: use fixed repeated bits and shifted residue tests to recover the $p$-residue vector from the $p^e$ scan as in Theorem~\ref{thm:antichain}. Contradiction. The reverse-characteristic argument is identical with $p$ and $q$ exchanged. Thus no single mixed-prime circuit lower bound is needed. Exact order follows from these spectra and monotonicity of the axiom cuts.
+
+For the proposed antichain, the two coordinates move oppositely. Each theory is contained in $T_c$ for any rational $\max(s,t)<c<1$ by same-scale compilation, hence is strictly below $\TV$. It is strictly above $\V$ because it includes a positive modular grant.
+\end{proof}
+
+\paragraph{Exact composite-modular spectrum.}
+For fixed positive integers $u,v$, Theorem~\ref{thm:powercrt} and the two coordinate spectra imply
+\[
+ D_{p,q}(s,t;b)\vdash H_{p^u q^v,a}\quad\Longleftrightarrow\quad a<\min(s,t).
+\]
+Thus if $t\leq s$ the mixed theory may equivalently be presented by $p$-axis grants below $s$, composite $pq$ grants below $t$, and the same baseline general cut. At $s=t$ the two modular axes reduce to one composite-modulus axis. This is an actual guarded modular combination, not an increase in the general interpreter scale.
+
+\begin{proposition}[General trace bottleneck]\label{prop:bottleneck}
+For admissible triples the general interpreter spectrum satisfies
+\[
+ \{d\in\mathbb Q:0<d<b\}\ \subseteq \{d\in\mathbb Q:0<d\leq1,\ D_{p,q}(s,t;b)\vdash B_d\}
+ \ \subseteq\ \{d\in\mathbb Q:0<d<\min(s,t)\}.
+\]
+In particular if $b=\min(s,t)$, the displayed lower and upper bounds coincide. For $b<\min(s,t)$ the exact middle spectrum remains unresolved.
+\end{proposition}
+\begin{proof}
+The lower containment is direct. For the upper, two containing theories are
+\[
+ \operatorname{Th}(M_q+\{B_c:0<c<s,\ c\in\mathbb Q\}),\quad
+ \operatorname{Th}(M_p+\{B_c:0<c<t,\ c\in\mathbb Q\}).
+\]
+Each contains the opposite modular coordinate through same-scale compilation and its own through full modular arrays; both contain the baseline grants because $b\leq\min(s,t)$. If $B_d$ were proved with $d\geq s$, a finite proof in the first supertheory uses only finitely many interpreter indices strictly below $d$. Choose rational $c<d$ above them. Then $J_{q,c}$ would prove $B_d$, contradicting its strict upper hierarchy, proved by the distinctive-characteristic trace omission. Similarly the second supertheory excludes $d\geq t$. This also excludes equality at a rational boundary by finite support. The argument is a bound, not an asserted absence or existence of a mixed-prime gain.
+\end{proof}
+
+Consequently for varying baseline indices inclusion is necessarily coordinatewise monotone in $s,t$, and is sufficient when all three coordinates are monotone. We make no converse claim for the baseline: its grants might be derivable by combinations of the two other resource streams. At fixed computable $b$, exact modular spectra and theorem enumeration imply recursive axiomatizability if and only if both $s,t$ are left-c.e. (the converse enumerates the two cuts and the computable baseline). On $s+t=1$, this is equivalent to computability of $s$. Also at fixed baseline the actual pairwise deductive join is coordinatewise maximum, by union of axiom cuts, whereas the relative meet is coordinatewise minimum. The same externally chosen constraint yields a Pareto frontier in the fixed-baseline domain.
+
+The open interaction question is whether an additional $B_d$ can be proved at some $b\leq d<\min(s,t)$ by combining the two modular grants. A direct witness-class approach using both unbounded MOD$_p$ and MOD$_q$ would permit mixed-modulus circuits and is not settled by the single-characteristic approximation bound. The upper bottleneck avoids this by moving each other-prime scheme into a full characteristic in a separate containing theory. It exploits the fact that there are two primes here; it does not prove an arbitrary-dimensional order embedding or an unrestricted ACC$^0$ lower bound.
+
+\subsection{Joint mixed-prime omission and strict actual meets}
+For distinct primes $p,q$ use a named class with ordinary gates, MOD$_p$ gates of fan-in $\exp(O((\log x)^c))$, MOD$_q$ gates of fan-in $\exp(O((\log x)^d))$, and arbitrary gates of fan-in $\exp(O((\log x)^e))$. Here $0<e\leq\min(c,d)$ and both $c,d<1$.
+
+It supplies the modular prefix arrays at their respective scales by the digit identities and the general interpreter at $e$. Approximating over $\mathbb F_q$ gives degree of the $c$-scale, since $q$-gates are exact and $p$-gates interpolate, whereas over $\mathbb F_p$ it gives the $d$-scale. Apply the group amplification of Theorem~\ref{thm:joint} and its conditional union bound to independent target generators at larger scales $a>c$ and $b'>d$. We obtain one model omitting both $H_{p,a}$ and $H_{q,b'}$, also with separately fixed prime-power substitutes.
+
+For any finite proof from $D_{p,q}(s,t;b)$ choose $c<a$, $d<b'$ above the finitely used respective modular indices, and $e\leq\min(c,d)$ above all finitely used general indices. This is possible if $a\geq s,b'\geq t$ because the baseline is at most both modular cuts; choose positive small $e$ if no general grant is used. Then joint omission proves
+\[
+ D_{p,q}(s,t;b)\vdash H_{p,a}\vee H_{q,b'}
+ \quad\Longleftrightarrow\quad a<s\text{ or }b'<t .
+\]
+For crossed fixed-baseline points choose $a,b'$ strictly between the corresponding coordinate values. The indicated disjunction is in their actual intersection but not the coordinate minimum. The exact disjunctive presentation by added modular axioms of the two sides is proved by the same finite conjunction argument of Section~\ref{sec:meet}. Individual modular spectra of the intersection equal the minima; its exact general spectrum is not asserted. This is a second failure of actual meet preservation; the proof uses no unbounded mixed-modulus gate lower bound.
+
+For clarity the same omission proof gives finite realization among selected $p$-axis and $q$-axis atoms at a fixed baseline: the possible patterns are exactly the forced cut truths and the two within-axis monotonicity rules. To verify sufficiency for finitely many desired literals and finitely many base axioms, choose rational scales $c,d$ covering the used axioms and desired true atoms and lying strictly below the smallest requested false index on each corresponding axis. Choose an auxiliary general scale $e\leq\min(c,d)$ above the finitely used baseline indices; they are below both cuts. If both axes have false atoms, the preceding simultaneous-omission construction applies. If only the $p$-axis has false atoms, use $J_{q,c}$, which supplies even a true full $q$-array, and the opposite case is symmetric. If neither has false atoms use the standard model. Compactness gives a model of the full base. Fixed prime powers on either axis are equivalent to the single-prime atoms at the same index, and fixed composite $p^u q^v$ atoms can be replaced by conjunctions using Theorem~\ref{thm:powercrt}. This is a finite modular propositional description, not a theory of arbitrary $B$-atoms in a mixed-prime base.
+
+\section{Exact finite logical lattices and their indexing}\label{sec:finitelattice}
+
+The preceding resource families fail to preserve actual meets, but their finite closure under actual joins and meets can be determined exactly. This is stronger than merely counting parameter points.
+
+Let $T_u$ denote a theory at a proper parameter point $u$ in one fixed $K_p$ family, or in one fixed-baseline $D_{p,q}$ family. In either case the point order is coordinatewise and the actual join of two points is the point at their coordinatewise maximum. Fix a nonempty finite set of such points and let $P$ be its closure under all nonempty finite coordinatewise maxima. Write $\uparrow A=\{v\in P:\exists u\in A\ (u\leq v)\}$ for a nonempty antichain $A\subseteq P$ (larger redundant points may always be deleted). Put $F(A)=\bigcap_{u\in A}T_u$, the actual meet.
+
+\begin{theorem}[Finite actual lattice]\label{thm:lattice}
+For nonempty antichains $A,C\subseteq P$,
+\[
+ F(A)\subseteq F(C)\iff \uparrow C\subseteq\uparrow A
+ \iff (\forall v\in C)(\exists u\in A)\ u\leq v.
+\]
+Consequently the actual finite meet/join closure of the given generating points is anti-isomorphic to the lattice of nonempty upper sets of $P$. The same classification holds for the finite-operation closure of an entire proper parameter domain if the upper sets are restricted to nonempty finitely generated ones.
+\end{theorem}
+\begin{proof}
+The right-hand criterion implies inclusion by taking intersections. For necessity, suppose some $v\in C$ has no point of $A$ below it. Each $u\in A$ exceeds $v$ on at least one resource coordinate. Select a genuine native grant atom $\psi_u$ on such an axis with rational index strictly between the two coordinate values. The exact spectra imply that each $T_u$ proves its $\psi_u$. Thus every $T_u$ proves $\bigvee_{u\in A}\psi_u$, and $F(A)$ proves that finite disjunction.
+
+But $T_v$ has a model falsifying all the chosen atoms. In the $K$ case this is Theorem~\ref{thm:finite}: the chosen single-modulus and general atoms are above their compulsory cuts and can simultaneously be false. In the mixed $D$ case, take the smallest of the selected indices on each of the two modular axes. If both types occur use the simultaneous omission of Section~\ref{sec:mixed} (the exact two-axis disjunction spectrum) to falsify both smallest atoms, hence all the others by monotonicity; if only one type occurs the ordinary individual nonproof suffices. Thus $T_v$ does not prove the disjunction. Since $F(C)\subseteq T_v$, the asserted inclusion fails. This is where separate nonproofs of individual atoms alone would not suffice.
+
+Finally the classical deductive-theory lattice is distributive under intersection and deductive closure of union. For example if a sentence is derivable both from $A_0\cup C_0$ and from $A_0'\cup C_0$, form conjunctions $\alpha\in A_0$, $\alpha'\in A_0'$ and $\gamma\in C_0$ of finitely used theorems. Then it follows from both $\alpha\wedge\gamma$ and $\alpha'\wedge\gamma$, hence from $(\alpha\vee\alpha')\wedge\gamma$, with $\alpha\vee\alpha'\in A_0\cap A_0'$. This proves the relevant distributive law; the other follows. Every nonempty finite lattice term here therefore normalizes to an actual meet of nonempty joins of generators, and each join is a point in $P$. Conversely every such antichain meet occurs. The criterion already proved gives no identifications beyond equality of upper sets. Meet on theories maps to union of upper sets; join maps to intersection, equivalently generated by pairwise coordinate maxima. These sets are nonempty since two points have an available maximum. The same finite-normal-form proof works for finitely generated upper sets in the entire proper domain. No nullary meet or ambient theory top/bottom is adjoined, nor are arbitrary infinite intersections classified.
+\end{proof}
+
+\begin{corollary}[Catalan cardinality]\label{cor:catalan}
+Take $n\geq1$ strictly crossed proper points in either family, ordered by increasing first coordinate $s_1<\cdots<s_n$ and decreasing second coordinate $t_1>\cdots>t_n$. The number of distinct actual deductive theories generated from them using finite nonempty joins and meets is exactly
+\[
+ C_{n+1}-1=\frac{1}{n+2}\binom{2n+2}{n+1}-1.
+\]
+\end{corollary}
+\begin{proof}
+The nonempty joins are precisely $J_{[l,r]}=T_{(s_r,t_l)}$ for integer intervals $1\leq l\leq r\leq n$. Such points are distinct, and their coordinate order is exactly interval inclusion. An antichain of $k$ intervals has strictly increasing left endpoints $l_i$ and strictly increasing right endpoints $r_i$, with $l_i\leq r_i$. Conversely any two such lists give an antichain. Among arbitrary two $k$-subsets $L,R$ of $[n]$, the sorted inequality is equivalent to each initial segment having at least as many $L$ as $R$ entries. For a bad pair exchange membership in $L$ and $R$ up to the first prefix where $R$ exceeds $L$ by one. This is reversible by the first prefix where $L$ exceeds $R$ by one, and gives pairs of sizes $k+1,k-1$. Hence the number of $k$-element antichains is
+\[
+ \binom nk^2-\binom n{k-1}\binom n{k+1}.
+\]
+Summing by Vandermonde gives $\binom{2n}n-\binom{2n}{n-2}=C_{n+1}$, with out-of-range binomials zero. Exclude the empty antichain and apply Theorem~\ref{thm:lattice}.
+\end{proof}
+The initial counts are $1,4,13,41,131$ for $n=1,2,3,4,5$. For $n=2$ these are the two points, their actual join and their strictly non-coordinate actual meet. These are distinct deductively closed theories proved distinct by simultaneous omission, not just distinct syntactic expressions. The interval antichain count itself is classical; the resource-model realization gives its significance here.
+
+\paragraph{Selection bits versus computation budget.}
+Given the $n$ crossed generators in advance, an injective fixed-length binary index of which generated theory is selected needs at least $\lceil\log_2(C_{n+1}-1)\rceil=2n-\tfrac32\log_2 n+O(1)$ bits in the worst case, by Stirling's formula. A direct code uses two $n$-bit masks for an antichain's left and right endpoint sets; the increasing lists determine the matched intervals. This is a combinatorial indexing budget relative to the given generators, not a bound on the full axiom text length, its absolute descriptive complexity or computational power. The actual native prefix budget remains the separate guard law of the preceding sections.
+
+\paragraph{Profiles of the finite logical closure.}
+For the $K$ family, each $F(A)$ has individual modular and general resource cuts at the coordinate minima of $A$, since a grant belongs to an intersection if and only if it belongs to every constituent. Actual joins in this closure also preserve coordinate maxima, since distributivity gives pairwise joins and $\min_{u,v}\max(u_i,v_i)=\max(\min_u u_i,\min_v v_i)$ in each coordinate. Thus the profile map is a lattice homomorphism on this closure, but is not injective: common disjunctions distinguish theories with identical profiles. For fixed-baseline $D$ the same conclusion applies to its two modular profiles, not to its unresolved general spectrum. A finite Boolean query in the selected $K$ atoms holds in $F(A)$ exactly when it holds in every constituent, where Theorem~\ref{thm:finite} determines that query; this is not decidability of arbitrary old-language theorems or effective comparison of arbitrary real cuts.
+
+\subsection{Effectivity of irredundant actual meets}
+\begin{theorem}[Effectivity probes]\label{thm:meeteffective}
+Let $F(A)$ be an actual meet of a nonempty irredundant finite antichain of proper open-cut points, with strictly increasing $s_i$ and decreasing $t_i$, in either the $K$ family or the $D$ family with fixed computable baseline. Then $F(A)$ is recursively enumerable axiomatizable if and only if every one of the finitely many cut coordinates $s_i,t_i$ is left-c.e. None of these actual meets is finitely axiomatizable over $\V$.
+\end{theorem}
+\begin{proof}
+For the $K$ family choose rational probes $b_j\in(t_j,t_{j-1})$ for $j>1$ and $b_1=1$. By the exact disjunctive spectrum preceding Section~\ref{sec:meet},
+\[
+ H_{p,a}\vee B_{b_j}\in F(A)\iff a<s_j.
+\]
+Indeed every constituent $i<j$ proves the second disjunct; among $i\geq j$, the disjunction belongs exactly when the first index is below that constituent's first coordinate, whose minimum is $s_j$. Symmetrically choose $a_j\in(s_j,s_{j+1})$ for $j<n$ and $a_n=1$, obtaining
+\[
+ B_b\vee H_{p,a_j}\in F(A)\iff b<t_j.
+\]
+For the mixed-prime case replace the $B$ probes by the corresponding $H_q$ probes and apply the exact mixed disjunction spectrum. These rational probes exist and can be fixed in advance for the given theory; no uniform algorithm to recover them from arbitrary unknown real endpoints is claimed.
+
+If the meet has a c.e. axiomatization, enumerate its theorems and the syntactically computable probes to enumerate every strict lower cut, not merely the coordinate minima. Conversely left-c.e. coordinates and the computable baseline give c.e. axiomatizations of every constituent; their finite intersection of c.e. theorem sets is c.e., and can itself serve as an axiomatization.
+
+If finitely many sentences axiomatized the meet over $\V$, derive them in a constituent with minimum $s_i=s_{\min}$ from finitely many of its own grants. Choose rational $c<s_{\min}$ above all used modular and general indices in the $K$ case. Then $T_c$ proves the finite hypothetical axioms, but omits $H_{p,a}$ for rational $c<a<s_{\min}$, a theorem of every original constituent. In the $D$ case choose $c$ above the finitely used $p$-axis and baseline indices and use $J_{q,c}$, which also supplies all the used $q$-axis grants. The same contradiction holds. This argument concerns arbitrary finite old-language presentations, not only the displayed resource axioms.
+\end{proof}
+
+The additional disjunctive common consequences therefore have an exact measurable effectivity property: even the larger irredundant coordinates, lost by taking the two ordinary resource minima, can be recovered in the deductive lattice. The ordinary logical distributive identities are classical; the strict resource spectra and simultaneous omitted traces make the exact embedding, finite counts and effectivity probes substantive here. General mixed-prime interpreter synergy beyond the baseline remains open.
+
+\section{Scoped companion consequences for SAT}\label{sec:companion}
+The exact resource-order results above are independent of complexity-class separations. We briefly record the application in the companion proof draft \cite{companion}, rather than reproduce its matching switching and actual terminal-decision model arguments. In that draft $L_j^+$ is the positive fixed-standard-degree supplied failure-history sentence for actual SAT-search code, $\Theta$ the negation of an actual polynomial-time represented terminal-correct decision assertion $\TD$, and $\operatorname{UDec}$ its clock-free counterpart, requiring actual first terminal decision histories and internal correctness on every valid CNF. Standardly $\operatorname{UDec}$ is true by exhaustive finite search, while $\TD$ is equivalent to $\Pcls=\NP$. Every proper $K$ or mixed-prime $D$ member above is contained in a proper pure interpreter stage, and inherits the companion's unconditional nonproof of $L_j^+$ and $\TD$, unconditional independence of $\Theta\to L_j^+$ and of $\operatorname{UDec}$, and independence of $L_j^+$ conditional on its corresponding standard truth (e.g. under $\Pcls\ne\NP$). No conventional negative nonproof is inferred.
+
+There is a stronger simultaneous version of Theorem~\ref{thm:finite} for strictly proper selected atom indices: even after requiring $\neg\operatorname{UDec}$ and every separate $\neg L_j^+$, each admissible finite pattern remains realizable (including separately fixed $p^e$ atoms by Theorem~\ref{thm:powercrt}). The argument uses the companion's layered-permutation hard path problem and the following verified orbit amplification. For width $W$ and $k$ layers, independent uniform relabelings $\sigma_i\in S_W$ with $\sigma_0=1$ send the input tuple $P_i$ to $\sigma_iP_i\sigma_{i-1}^{-1}$, uniformly over all tuples for each fixed original tuple. A valid supplied path projects the actual endpoint, and its relabeling can be inverted by fixed wiring. If a fixed candidate list succeeds on fraction $\delta>0$, a union bound over $(W!)^k$ tuples gives a covering list of $O(kW\log W/\delta)$ relabelings. Evaluate, check, select and invert to compute the original endpoint exactly, all within fixed-depth polynomial size and arbitrary subpower gate fan-in. The companion matching lower bound excludes this.
+
+Use that path target and the two residue targets of Theorem~\ref{thm:joint} at polynomially related hosts; all restricted modular gates belong to the arbitrary-subpower class of the companion switching result. For finitely many terms, also enumerate all finitely many bounded numeric appointment parameters in parallel (fixed arity, polynomial ranges). This enlarges the term-checker list only polynomially in the common host size: the enumeration is performed before any shift/relabeling amplification, the candidate checks use the genuine input/metadata, and all bounds are uniform as in Theorem~\ref{thm:joint}. Freeze other inputs, amplify each target's hypothetical success, then average over independent generators and union bound with each conditional success fraction below $1/4$. Thus enforce all three omissions for every allowed tuple of appointments simultaneously. The companion's genuine ambient first-terminal YES boundary appointments for prefix-existence CNFs at the hard matching code can now be chosen sequentially without disturbing omissions; compactness supplies the named hull. Absence of an actual path gives the matching short-trie/long-branch counterexample for all separate $L_j^+$, and an appointed initial, final or adjacent boundary contradicts each candidate total SAT-decision code by the companion's actual one-step trace extension argument. Dropping unwanted residue targets handles patterns with fewer false atoms. For strictly proper true atoms, choose the rational hull scales below 1 as in Theorem~\ref{thm:finite}, then apply compactness. This uses the stated companion theorems, not an independent proof of the matching switching or boundary lemma here. It does not handle true full-modular or general endpoint atoms in such simultaneous hard models. It yields no model of the opposite conventional statement and no new result at $\PV$ or $\TV$.
+\begin{thebibliography}{99}\small
+\bibitem{kt} L. A. Ko\l{}odziejczyk and N. Thapen. The polynomial and linear time hierarchies in $\mathsf V^0$. \emph{Mathematical Logic Quarterly}, 2009. \href{https://doi.org/10.1002/malq.200810007}{DOI}.
+\bibitem{muller} S. Müller. Polylogarithmic cuts in models of $\mathsf V^0$. \emph{LMCS} 9(1:16), 2013. \href{https://arxiv.org/abs/1303.6075}{Preprint}.
+\bibitem{jerabek} E. Je\v{r}\'{a}bek. Open induction in a bounded arithmetic for TC$^0$. \href{https://users.math.cas.cz/~jerabek/papers/vtc0iopen.pdf}{Author PDF}.
+\bibitem{nc06} P. Nguyen and S. Cook. Theories for TC$^0$ and other small complexity classes. \emph{Logical Methods in Computer Science} 2(1:3), 2006, 1--40. \href{https://lmcs.episciences.org/2257/pdf}{Full text}.
+\bibitem{cn} S. Cook and P. Nguyen. \emph{Logical Foundations of Proof Complexity}. Cambridge University Press, 2010. \href{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}{Author draft}.
+\bibitem{smolensky} R. Smolensky. Algebraic methods in the theory of lower bounds for Boolean circuit complexity. STOC (1987), 77--82. \href{https://people.cs.umass.edu/~immerman/cs601/Smolensky.pdf}{Proceedings paper}.
+\bibitem{bl} A. Bhowmick and S. Lovett. Nonclassical polynomials as a barrier to polynomial lower bounds. In \emph{30th Conference on Computational Complexity (CCC 2015)}, LIPIcs 33, 72--87. \href{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2015.72}{Conference paper}.
+\bibitem{replacement} S. Cook and N. Thapen. The strength of replacement in weak arithmetic. \href{https://arxiv.org/abs/cs/0409015}{arXiv:cs/0409015}, 2004.
+\bibitem{modcount} S. R. Buss, L. A. Ko\l{}odziejczyk and K. Zdanowski. Collapsing modular counting in bounded arithmetic and constant depth propositional proofs. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/TodaAndParityFrege/modcounting-ams.pdf}{Author PDF}.
+\bibitem{henkvisser} P. Henk and A. Visser. Interpretability suprema in Peano Arithmetic. \emph{Archive for Mathematical Logic}, 2017. \href{https://d-nb.info/1135062870/34}{Full text}.
+\bibitem{lindstrom} P. Lindström. On certain lattices of degrees of interpretability. \emph{Notre Dame J. Formal Logic}, 25 (1984), 127--140. \href{https://doi.org/10.1305/ndjfl/1093870573}{DOI}.
+\bibitem{artbek} S. Artemov and L. D. Beklemishev. Provability Logic, \href{https://sartemov.ws.gc.cuny.edu/files/2012/10/Artemov-Beklemishev.-Provability-logic.pdf}{Author PDF}, Section 10.7.
+\bibitem{blr} M. Blum, M. Luby and R. Rubinfeld. Self-testing/correcting with applications to numerical problems. \emph{J. Comput. Syst. Sci.} 47 (1993), 549--595. \href{https://people.csail.mit.edu/joanne/selftestcorrect.pdf}{Author PDF}.
+\bibitem{ff} J. Feigenbaum and L. Fortnow. Random-self-reducibility of complete sets. \emph{SIAM J. Comput.}, 1993. \href{https://doi.org/10.1137/0222061}{DOI}.
+\bibitem{mv} E. Miles and E. Viola. Shielding circuits with groups. STOC 2013. \href{https://eccc.weizmann.ac.il/report/2013/003/}{ECCC TR13-003}.
+\bibitem{companion} P. Sullivan. Omitted traces and total SAT decision in weak bounded arithmetic; also Prime-indexed dense trace hierarchies in bounded arithmetic and omitted SAT computations. Private companion proof drafts, December 2026. This is a conditional cross-reference to the detailed proof in those drafts, not an independently published result.
+\end{thebibliography}
+\end{document}

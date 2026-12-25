@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "id": "E605.formed.bit.hi.range",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "889ca68b868983b0aa1833e00055f386cdea392474466d12ad6c6e05cebe3f8a",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.formed.bit.hi.decomp",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "658e9008f2dcb2d4db49147559c1f17d430cfe214ba6ea87131b287ebf9f1ce2",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.formed.append.hi.range",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "a3bd45f8dbf36a27380f91c2de3dc64abf88ef2fe630f00cc392216439cb7846",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.formed.bit.lo.range",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "fa3ed10df428addd32f4f2b28bc429e272450e1f1614ff4992434007530c9af2",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.formed.bit.lo.decomp",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "3e9c1b7a44631e070414671fb71c508d6bcce71a297a162db2dd58a2503a2378",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    },
+    {
+      "id": "E605.formed.append.lo.range",
+      "note": "Exact proved Bit range/decomposition or formed FirstAppend604 Boolean range. No header or native W correctness claimed.",
+      "record_sha256": "2642389e6e8039a78a6efe029e6e22eada782f04b83f3fb86ce91c6ace27e2f3",
+      "reviewer": "Z609 independent formation/source/RUP audit",
+      "status": "reviewed"
+    }
+  ],
+  "schema": "pv-ground-review-v1"
+}

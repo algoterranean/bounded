@@ -1,0 +1,48 @@
+'PaperI.PrefixVerifier.rawLiteral_span_codeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.clause_delimitersI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.window_length_uniqueI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.raw_window_canonicalI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.unitLocal_name_exactI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.physical_to_global_verifierI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.eval_appP' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.eval_allP' does not depend on any axioms
+'PaperI.PrefixVerifier.eval_impP' does not depend on any axioms
+'PaperI.PrefixVerifier.eval_iffP' does not depend on any axioms
+'PaperI.PrefixVerifier.rawToken_formula_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.rawTokenP_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.rawWindowP_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.rawLiteral_formula_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.rawLiteralP_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixVerifier.rawWindow_boundsI' does not depend on any axioms
+'PaperI.PrefixVerifier.rawWindow_uniqueI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.rawLiteral_boundsI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.partFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.partP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.clauseFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.clauseP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.clauseWindow_boundsI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.grammarFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.grammarP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.widthFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.widthP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.maxWitnessFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.maxWitnessP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.everyClauseSatFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.everyClauseSatP_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.mval_lenI' does not depend on any axioms
+'PaperI.PrefixVerifier.globalVerifierNFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.actualRawVerifierFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.globalVerifierN_uniqueI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.mterm_replace_traceI' depends on axioms: [propext]
+'PaperI.PrefixVerifier.expandM_replace_traceI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.rawInputs0' does not depend on any axioms
+'PaperI.PrefixVerifier.rawInputs1' does not depend on any axioms
+'PaperI.PrefixVerifier.token_count_from_lengthI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.fixed_native_raw_bridgeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.prefix_raw_compilerI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.native_prefix_raw_compilerI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.native_trace_omission_rawI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixVerifier.termScopedB_exact' depends on axioms: [propext]
+'PaperI.PrefixVerifier.formulaScopedB_exact' depends on axioms: [propext]
+'PaperI.PrefixVerifier.actualRawVerifier_scoped' depends on axioms: [propext]
+'PaperI.PrefixVerifier.actualRawVerifier_noSE' does not depend on any axioms

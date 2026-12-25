@@ -1,0 +1,9 @@
+# C1070 crosswalk late independently verified supplement
+
+This supersedes the earlier provisional C1070 crosswalk's caution about named binary N_term and Paper II's expanded/old-language gap at the exact proved interfaces.
+
+**Paper I named N_term:** BinaryPVNamedSentence.lean, SHA e8cd0a02027fb6b2b1c03c57053c2e0d66f1e5754904e827922c8c6875c4fa5f, literal named original parser/CYK/POW2 in intrinsic binary PV source calculus, actual standard truth/cut countermodel, two-sided independence in explicit extended source calculus including term-bounded ordinary induction. Complete owner and independent check. Includes exact formed CN→binary code compilation, not abstract names. Existing relational variants also independently checked. Any unformalized alternative textbook syntax remains separate.
+
+**Paper II ordinary conventional SAT in old TV0:** PaperIIOrdinaryTV0Independence1070.lean SHA 63b7cf8df322cec3a88f422f9112b13e778301a36ccde1264c0e4ff8ff58db1. Exact conditional theorem for actual Cook--Nguyen V0+MCVP old language and explicit OrdinaryTDecFormula (not expanded checker names), under actual conventional PneqNP plus original PCM or IO-US. Standard model truth iff conventional PeqNP; actual PCM source model satisfies the literal old V0 and MCVP axioms, same genuine old terminal formula. This is not bare PneqNP-only independence, and independent binary PV1 SAT source interpretation remains to be proven. Internal provable equivalence transfers two-sided independence (PaperIIOrdinaryFormulationTransfer1070), not equivalence solely in standard arithmetic. Other thm:lcc/oracle/anchor/cone/finite descent map retains scope; theorem-specific remaining proof gaps must be addressed before calling all manuscripts fully verified.
+
+**Paper III clause (1) graph certificate:** same as primary 1070 crosswalk, actual directed and symmetric path-or-cut independence verified in the specified weak hierarchy. Clauses 2–4 distinct Hall/König/flow not implied.

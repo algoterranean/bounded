@@ -1,0 +1,8 @@
+'ATG.BoundedSelectorEval.tn_correct' depends on axioms: [propext]
+'ATG.BoundedSelectorEval.test_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_fits' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_correct' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.comp_length' depends on axioms: [propext]
+'ATG.BoundedSelectorEval.comp_bit' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.find_range_min' depends on axioms: [propext, Quot.sound]
+'ATG.BoundedSelectorEval.select_min_or_default' depends on axioms: [propext, Quot.sound]

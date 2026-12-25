@@ -1,0 +1,1 @@
+'ATG.PaperII.SourceBoundedLCC.bounded_source_lcc' depends on axioms: [propext, Classical.choice, Quot.sound]

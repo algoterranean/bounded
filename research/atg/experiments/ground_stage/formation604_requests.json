@@ -1,0 +1,809 @@
+[
+  {
+    "id": "L604.bit.compose",
+    "schema_id": "J06.formation.Bit598.def",
+    "substitution": {
+      "i": {
+        "const": "0"
+      },
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.bound-z",
+    "schema_id": "J06.formation.LSBRec604.bound",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.bound-z-def",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.base",
+    "schema_id": "J06.formation.LSBRec604.base",
+    "substitution": {
+      "x": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.base-g",
+    "schema_id": "J06.formation.G604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.base-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.even",
+    "schema_id": "J06.formation.LSBRec604.even",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.even-h",
+    "schema_id": "J06.formation.H0604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      },
+      "z": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "LSBRec604"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.even-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "mul"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.odd",
+    "schema_id": "J06.formation.LSBRec604.odd",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.odd-h",
+    "schema_id": "J06.formation.H1604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      },
+      "z": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "LSBRec604"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.odd-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "mul"
+          }
+        ],
+        "fun": "S"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.bound-u",
+    "schema_id": "J06.formation.LSBRec604.bound",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit.bound-u-def",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.compose",
+    "schema_id": "J06.formation.Bit598.def",
+    "substitution": {
+      "i": {
+        "args": [
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "S"
+      },
+      "x": {
+        "const": "c"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.bound-z",
+    "schema_id": "J06.formation.LSBRec604.bound",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.bound-z-def",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.base",
+    "schema_id": "J06.formation.LSBRec604.base",
+    "substitution": {
+      "x": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.base-g",
+    "schema_id": "J06.formation.G604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.base-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "const": "0"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.even",
+    "schema_id": "J06.formation.LSBRec604.even",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.even-h",
+    "schema_id": "J06.formation.H0604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      },
+      "z": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "LSBRec604"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.even-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "mul"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.odd",
+    "schema_id": "J06.formation.LSBRec604.odd",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.odd-h",
+    "schema_id": "J06.formation.H1604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      },
+      "z": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "LSBRec604"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.odd-b",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "mul"
+          }
+        ],
+        "fun": "S"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.bound-u",
+    "schema_id": "J06.formation.LSBRec604.bound",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  },
+  {
+    "id": "L604.bit1.bound-u-def",
+    "schema_id": "J06.formation.B604.def",
+    "substitution": {
+      "x": {
+        "const": "0"
+      },
+      "y": {
+        "args": [
+          {
+            "const": "c"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "S"
+          }
+        ],
+        "fun": "msp"
+      }
+    }
+  }
+]

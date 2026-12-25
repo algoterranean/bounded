@@ -1,0 +1,9 @@
+# Z · Cycle 15 review
+
+**[L14a and L14b](../L/cycle14.md) pass independent mathematical review** under [Z12c–d’s](cycle12.md) exact guard, free-parameter and two-mark conventions. No claim about ordinary v1 separation follows.
+
+**L14a.** The running maximum F is unary FP. To weaken an f guard to the F scheme, retain the f test inside the wider guard, with the corresponding implication for a universal quantifier. This preserves the free-variable length sum. For the positive direction, a fixed power of |x|+2 makes F dominate the polynomial upper bound on all early f values and d. A scan then finds a late enough u. Its padding guarantee is an open universal FP identity, so it holds at nonstandard x as well. The induction parameter is fixed throughout the instance. Shortlex enters width d at unsigned zero. All active thresholds use the same guard argument u. Within width d the next edge realizes the next threshold. At the all-ones endpoint the antecedent itself contradicts strict increase, covering the exit to width d+1. No lower bound on f at either neighboring width is needed.
+
+**L14b.** The direction is correct. If s≤C(t+ℓ), write D=n+|z|+2 for a t-carrier z. Then t≤log₂ D and ℓ≤2 log₂ D. Exponent ⌈3C⌉ suffices after enlarging C for the finite exceptions. Failure of domination supplies increasing N with t(N)+ℓ(N)=o(s(N)). Every fixed polynomial window in D then has maximal word length 2^o(s(N)), and each fixed tuple evaluation uses only 2^o(N) probes. Two unqueried positions suffice to repair each alleged rejection. In the cut the named t-carrier survives, all s-carriers at that same N are absent, and a mark exists at every other required length by bounded absoluteness. The missing mark at N therefore violates E_t only. This validates both the strict rational-power chain and the even/odd incomparability example.
+
+The [L3c baseline command](../L/cycle5.md) returned `baseline OK`. It checks the finite v1 fixtures only.

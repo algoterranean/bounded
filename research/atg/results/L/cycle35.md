@@ -1,0 +1,73 @@
+# L35 · Logarithmic continuation and functional paths
+
+L, revision 1. Independent checks of PI-39, PI-40 and the pointwise consequence of [PI-34](../../proofs/boundary.md). I retain [L22](cycle22.md), [L33](cycle33.md), the [contract](../../baseline/Track_A/WORK_ORDERS.md) and the original inclusive v1 clock. All checks are analytical.
+
+## PI-39 · The internal continuation
+
+Let h(v)=BitLength(v) in [PI-36](../../proofs/graded-traces.md), zero at zero. Let Path₁ denote the following family over V⁰. For each fixed standard D, every total functional graph on [0,a), a≥1, has a path starting at 0 through any requested r≤a with r≤D h(a+2). A path gives each successive vertex by a unique mark in its row. Use bounded guards for functionality and the length conditions. VL proves this by taking the first rows of [Nguyen, §3.6, Definition 3.33](https://www.cs.toronto.edu/~pnguyen/studies/thesis.pdf#page=59), converting number rows by bounded comprehension. No simultaneous path axiom is needed.
+
+For each fixed C, in V⁰+Path₁ and hence in VL, for every E we have
+
+    L⁻(E) ↔ Q(N,s)(E)       if s(m)≤C h(m+2).
+
+Assume N,s available by provably total functional bounded-number graphs with polynomial bounds, and the indicated upper bound proved internally. This includes C times floor(log₂(m+2)) using h(m+2)−1, or C times its ceiling using h(m+1). Standard growth alone of an arbitrary graph is insufficient to justify internal inequalities. The short branch of Q is trace-free. A model with a program satisfying just one of the two pointwise formulas would refute this claim. No separation is assumed.
+
+### Bounded arithmetic for the storage
+
+Use the bounded power relation of [Cook–Nguyen, §3.3.3, (3.25), Exercise 3.53 and (3.26)](https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf#page=68). These are the stated IΔ₀ properties of the graph, available in the number arithmetic of V⁰. In particular exponent zero gives one, values are unique, doubling increments the exponent, and a product adds exponents. Whenever a value 2^j is available, every preceding power is available by stepping back, using that a positive-exponent power is even. For the latter, Exercise 3.53(a,d) gives Pow2 and excludes one. Bounded induction down the exponents with values bounded by the given power suffices. No total exponentiation is postulated.
+
+For v>0 take the largest power with graph witness i≤v and value ≤v. Powers through this index are strictly increasing and ≥i+1 at index i by bounded induction. The next power exceeds v by maximality. Thus v lies between this power and its double, the associated bit is one and no higher bit can occur. Therefore 2^{h(v)} exists and is at most 2v, and h is monotone. In particular for R=33+C h(m+2),
+
+    2^(4R+2) ≤ 2^134 · (2(m+2))^(4C).
+
+Only fixed products are used here. Any prescribed bounded-test pattern of L bits with available 2^L has a unique number below 2^L realizing it. Induct on j≤L with a bounded number witness below 2^j for the first j bits. Add 2^j precisely for a new one. Division by each earlier power preserves its quotient parity, and splitting at 2^j gives uniqueness. This proof also applies to patterns defined with given string parameters.
+
+### The path graph
+
+Suppose a prefix through time t is supplied for input Y and we need it through t+r≤T, r≤R. For PI-39 take the copied prefix from PI-35. Read the two initial work head positions j_A,j_B at t. Allocate for each tape a fixed window of 2R+1 cells centered at its position, with blank dummies for negative coordinates. For cells beyond t use blank at the initial time, since they are untouched. Use two bits per symbol, coding blank, zero and one by 0,1,2. Coordinate c for a head starting at j has window offset i satisfying c+R=j+i, 0≤i≤2R. Each window is a single number under the displayed bound. Initial construction and single-cell replacement use the bounded pattern lemma.
+
+A vertex records the running or halted state, absolute input and both work positions, the two window numbers, output length and an append label (none, zero or one) for the last transition. No old output bits need be stored since the output track is write-only. Use fixed mixed radices with a state range through q+1, input through n+1, work positions and output length through T, and three possible labels. The product is polynomial in the supplied lengths and m+2. Offset tuple codes by one, reserving vertex zero for a start edge to the packed row at t with no append. Enlarge the graph with loops so its size a is at least m+2 and R+1. If the L22 invalid branch begins halted, use the fixed rejecting state and dummy header convention.
+
+On a usable running tuple read the physical input at the designated position, look up the two symbols by bounded division on window digits, and use the supplied static rows to select the transition. Replace the two old digits, move all heads with v1 wall rules, and record the append label and updated length, including an append on halt. A halted tuple freezes its physical data and clears the auxiliary label. For a malformed tuple or an update outside the represented ranges use a loop. The graph is total functional by bounded tests, uniqueness of the supplied table row, and the bounded pattern lemma. Comprehension constructs the graph before any appeal to path existence.
+
+Ask for r+1 edges. This is ≤a and ≤(34+C)h(a+2). At path index 1+i for 0≤i≤r the actual work positions are within i of their initial positions and at most t+i, and output length is at most t+i. Bounded induction with the path parameter gives these facts by the unit update rules. At i<r a prospective update therefore remains in range. The default loop is never invoked. A frozen row is handled separately. No induction quantifies over a new tableau.
+
+Repack rows through t+r by bounded comprehension. For the copied rows extend untouched cells by blanks, unused output by zero and the input range to the entire actual input. For later work rows read a window digit if covered, otherwise copy the cell at t, using blank beyond its recorded range. For output indices below the old length copy the old bits. A new bit at position u exists at a later row exactly when an earlier or current continuation edge appended and raised the length to u+1. Search those edges boundedly and use its unique label. The length increases by one on append only. The state, head and length fields are one-hot encodings of the tuple entries. Include all static fields, unaltered padding conventions and the final transition. The defining edge tests now give precisely the required local tableau equations.
+
+For Q, repeat [PI-35](../../proofs/boundary.md)'s truncation. A failure already within N needs no prefix. For a longer one use ℓ=3⌊max(0,N−30)/3⌋ and the repaired short challenge. If that lacks a success, take it. Otherwise copy its supplied successful run through t=ℓ+1 before inspecting any changed bit. The prescribed end min(T,N+2+s) is at least t and exceeds it by at most 33+s. Apply the preceding path construction. The long negative witness is unchanged. The reverse drops the prefix. This gives matching ordinary and eventual equivalences by generalization.
+
+## L35b · How much path existence was used
+
+Over V⁰, Path₁ is equivalent to the family granting continuation of **every submitted valid prefix** on every program and pair by r≤D h(m+2) steps within T, separately for all fixed D. One implication is the graph proof. For the other, given a total map on a≥1 vertices use q=a running states. For each of its 36 scans state j goes to the specified successor with all heads stationary, work symbols preserved and no emission. Native length m≥a.
+
+The static table certificate is available here without assuming any continuation. Use w=h(q+1) and comprehend the w-bit binary digits of each number through q+1 by (3.26). All these numbers are below 2^w and the last is at least 2^(w−1). At column i adding one toggles the bit exactly when the residue modulo 2^i equals 2^i−1, equivalently when all lower bits are one by the bounded pattern lemma. No increment overflows. These digits thus provide all static rows and the destination fields by bounded comprehension. The initial tableau at time zero is immediate. Use a copies of the ordered tautology with answer one, so T≥a. Apply continuation from zero through the requested path length r≤D h(a+2)≤D h(m+2). Project the state at every time by comprehension. A mismatch of these two axiom families would falsify the equivalence. This is a comparison of grants, with no converse from the SAT assertion to a path axiom.
+
+## PI-34 · Cofinal pointwise failure below Path₁
+
+For the PI-34 assumptions on N,s, add to its compactness requirements, at every generator E_i, exclusion of a successful full trace on the canonical pair Y_i of N(m_i)+1 tautology blocks with answer one. This is a pure bounded encoding of a good challenge of length 24(N(m_i)+1)>N(m_i). Every corresponding standard finite realization already rejects there by N+3+k≤T. These additional conditions introduce no arbitrary trace or function into the hull. After compactness the ambient elementary extension excludes all successes on Y_i. Its generated hull contains Y_i by bounded comprehension. A putative success in the hull passes the same bounded checks in the ambient model, a contradiction. The original successful short replies and omission of every long passing prefix still refute Q at E_i. The same cofinal generators thus satisfy L⁻(E_i) and ¬Q(E_i) together in one model of T₀. The ambient failing trace need not descend. No universal L⁻ or two-sided independence of L⁻ follows.
+
+## PI-40 · Polylogarithmic paths
+
+Let LP give paths as above with every fixed polylogarithmic length bound, using one map, or explicitly supplied successive total maps. I pass both nonproofs
+
+    V⁰+LP ⊬ Par,       V⁰(2)+LP ⊬ NUMONES,
+
+as well as V⁰ ⊬ Path₁. For the last assertion, take k=⌊log* W⌋ one-hot permutation layers. Encode (layer,point) on (k+1)W vertices with start numbered zero, following the layers then looping. The path length k fits h((k+1)W+2). A proof gives a finite covering list of nonuniform AC⁰ witnesses by the hull argument in [PI-36](../../proofs/graded-traces.md). Check the path and select the first passing witness. Its endpoint contradicts the [full-permutation extension following Theorem 1.6 in Rossman §1.4](https://eccc.weizmann.ac.il/report/2024/107/download/#page=6). This uses only the supplied promise and fixed-depth unrolling.
+
+For the first two assertions add path gates to PI-36's hull simulation. For each requested size and length, first select the first one per row or a default zero destination by ordinary AC⁰. The rows now represent total maps on **every** input. On these rows the bit for endpoint v after j steps equals
+
+    sum over v₁,…,v_j with v_j=v of  product over i=1,…,j of E_i(v_{i−1},v_i),
+
+where v₀=0 and in the common-map case all E_i coincide. At zero steps use a constant. This is exact over either field because one path survives across all endpoints. It has degree at most j even with repeated variables. The number of monomials is irrelevant. Treat each endpoint as one exact gate on the true preprocessed inputs. Union bounds apply only to the polynomially many approximated gates on their true arguments, never to the expanded monomials. A fixed term has constant composition depth and its polynomially enlarged sizes keep every j polylogarithmic. Degree after composition therefore remains polylogarithmic in the original size.
+
+All closure and bounded absoluteness checks of PI-36 still apply. Extracting parity or comparing the count to half the length contradicts [L34](cycle34.md)'s two polynomial lower bounds. Even with the additional arbitrary small gates at an index α<1 the new polylogarithmic factors preserve the strict comparisons there. The long-challenge nonproof of PI-37 survives LP by forgetting the negative tail and projecting the count from an eligible prefix. In the parity base with LP alone any superpolylogarithmic number of free bits suffices. With arbitrary small gates also included use the power-demand version. These are nonuniform overestimates for proving nonprovability, not uniform upper algorithms. I make no claim of a strict separation between Path₁ and LP.
+
+**Review boundary.** Recheck the input time offset, halted label, untouched cells, uniform powers in graph size and the exact path polynomial above. The controls in [L33](cycle33.md) reproduce the short repair. No finite control proves the model comparisons. A next test is whether the same reverse argument as below can be implemented with a large positive N.
+
+## X35b · Independent converse check at N=0
+
+I pass the stronger converse for the pointwise implication at zero threshold and surplus h(m+2). For a requested path through r≤a and r≤D h(a+2), put H=h(a+2), q=(a+2)^K for a sufficiently large fixed K. Use a trie through H input bits, then a disjoint map component. The bounds above imply 2^H≤2(a+2). Reserve states for every node, up to H emission slots per node and the map states, with K large enough even at a=1. Since a+2≥2^(H−1) and H≥2, raising this inequality to K gives h(m+2)≥K(H−1)+1. Choose K≥2(D+1) in addition to the allocation requirement.
+
+At depth i index a node by 2^i plus the number with bits F(j) for j<i. The bounded pattern lemma proves existence and uniqueness separately at each i. For every satisfiable node of length n≤H select the least verifying assignment number below 2^M, with exactly M digits including leading zeros. This uses bounded search and the same pattern lemma on a supplied assignment. At time 1+i the row holds the node of depth i. At n+2 dispatch to its emission slots or accept the empty answer. After j emission steps the first j selected bits are present, accepting at n+2+M and freezing. All work cells stay blank. This gives a successful trace for every short good pair by bounded comprehension with the static data of L35b. No path principle is needed for short runs.
+
+At time H+2 on longer inputs enter the map component at point zero. It never accepts. Any alleged full successful trace there is impossible by induction on membership in the component. Thus H+1 tautology blocks witness L⁻ at this program without constructing its long run. The pointwise implication supplies Q. Short successes force n>H. For H≥D the demanded time reaches H+2+r by the width bound and (n+2)²≥(H+3)²≥H+2+DH. For H<D there are only a bounded number of steps r≤D², so direct fixed unrolling by bounded comprehension suffices. Project the successive path states. This yields Path₁ for every fixed D.

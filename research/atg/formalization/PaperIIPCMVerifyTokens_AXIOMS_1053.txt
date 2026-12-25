@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyTokens.rawStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyTokens.readToken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyTokens.oneStroke' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMPayload.produce_fullLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.decisionProduce_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.searchProduce_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.members_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.memberBatch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.failures_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPayload.makeCert_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

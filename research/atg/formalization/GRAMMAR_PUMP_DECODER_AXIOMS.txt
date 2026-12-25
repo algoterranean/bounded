@@ -1,0 +1,70 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarPumping.lean:28:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GrammarPumping.power_language_nonempty_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.size_pos' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.word_length' depends on axioms: [propext]
+'ATG.GrammarPumping.Tree.toDerive' does not depend on any axioms
+'ATG.GrammarPumping.fromDerive' does not depend on any axioms
+'ATG.GrammarPumping.Tree.path_bound' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.path_valid' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.replace_on_path' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.Tree.repeat_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.Tree.long_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarPumping.no_power_between_double' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarPumping.power_language_not_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarLowerStandard.lean:75:22: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  simp only [he,̵O̵p̵t̵i̵o̵n̵.̵b̵i̵n̵d̵_̵s̵o̵m̵e̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarLowerStandard.lean:89:25: warning: This simp argument is unused:
+  pure
+
+Hint: Omit it from the simp argument list.
+  simp only [p̵u̵r̵e̵,̵Option.some.injEq, ̲Prod.mk.injEq] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarLowerStandard.decodeRule_valid' does not depend on any axioms
+'ATG.GrammarLowerStandard.decodeRows_valid' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarLowerStandard.decodeGrammar_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.append_marker' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarLowerStandard.marked_word_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.decoded_CYK_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarLowerStandard.decoded_CYK_no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarField.lean:20:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarField.lean:29:6: warning: `List.take_succ` has been deprecated: Use `List.take_add_one` instead
+'ATG.GrammarField.value_snoc' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.prefix_zero' does not depend on any axioms
+'ATG.GrammarField.prefix_step' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.prefix_monotone' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.fieldMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.FieldLocal.correct' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarField.addr_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldTable_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarField.fieldMatrix_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthMatrix_standard' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarWidth.WidthLocal.correct' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarWidth.widthTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthTable_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthTable_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarWidth.widthMatrix_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecordCheck.lean:50:83: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [List.drop_drop, ̲List.head?_eq_getElem?, ̲List.getElem?_drop, ̲Nat.add_zero,̵N̵a̵t̵.̵z̵e̵r̵o̵_̵a̵d̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarRecordCheck.lean:54:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GrammarRecordCheck.fieldCertificate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecordCheck.decodeRule_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarRecordCheck.decodeRule_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

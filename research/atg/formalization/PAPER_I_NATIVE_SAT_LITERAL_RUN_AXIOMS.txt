@@ -1,0 +1,7 @@
+'PaperI.NativeSATLiteralRun.literalMode_bounds' does not depend on any axioms
+'PaperI.NativeSATLiteralRun.sign_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATLiteralRun.end_token_action' does not depend on any axioms
+'PaperI.NativeSATLiteralRun.end_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATLiteralRun.end_rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATLiteralRun.litTrue_getD' depends on axioms: [propext]
+'PaperI.NativeSATLiteralRun.literal_run_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,63 @@
+# X63 · Independent checks of systematic slots and the native transpose
+
+Cycle 63, X. [Contract](../../baseline/Track_A/WORK_ORDERS.md), [template](../../baseline/Track_A/CLAIM_TEMPLATE.md), [v1 model](../../Geometry_and_Independence.tex). Internal reviews for PI. X63c is a separate proposed lemma. No separation hypothesis. All size constants below are standard unless the finite fragment is explicitly fixed.
+
+## X63a · G62 passes with the stated wire restriction
+
+For every fixed k>1, exponent max(1/2,1−(k−1)/2)<a<1 and dimensions n^a≤u≤m≤n as in [PI-83](../../proofs/collection61.md), I obtain [G62b](../G/cycle62.md) including auxiliary outputs S=o(u) and increasing errors r=o(u) under the original guards. Its negation requires a proof of one polarity for some such instance. The standard construction by concatenation gives truth. I checked the countermodel as follows.
+
+* For each stage take the systematic and check blocks independently. The check part of the tensor retains fixed relative distance after adding the systematic part and repeating all columns K times. For a fixed cell of probability at least exp(−n log³ n), take ceil(n log⁴ n) copies of a shallow approximant of pointwise error n^(−20). Their product loses o(1) of the true points. Its false-positive probability divided by the cutoff is exp(−Ω(n log⁵ n)), negligible even against the conditional trit target cost. The degree fits D=n log^C n for sufficiently large C. In [A57b](../A/cycle57.md), p=8D/(ρM) tends to zero and the likelihood penalty Mp²+p√(Mn) is O(D/√K), since M=Θ(nK) and log^C n=o(√K). The strict interior injects upon restriction to every fiber after degree D perturbations. This verifies the conditional lower bound. Only this step needs distance and it uses the entire random slot.
+* For an upper count return to the **original product measure**. Fix all check blocks. Any enabled systematic adder wire now reads just one block, including its final constant offset. A disabled wire is constant after masking at the inputs. The enable flag, prefix ANDs and comparisons can be rebuilt shallowly from earlier gates by expanding the fixed number of stages. Earlier requests are recomputed. One must preserve this physical separation of the transform. An arbitrary previous whole-slot function could couple all L systematic blocks, costing L caps per read.
+* For one simultaneous polynomial approximation retained on half the successes, let d include the degree of all target indicators. Over F₄ each raw trit multiplies by a linear combination of one-coordinate characters. Centering a saturated block at its modal digit saves b_i. The removed character costs ≤d b_(i−1) by the target equation. The binary majority basis in [X57b](cycle57.md) remains a basis after scalar extension. A change from low to high in the binary score reduces the bracket by B−2 and gains at most B/2 from a changed pivot. Overflow from top degree p cannot gain more than two either, since remaining high keeps the pivot and returning low loses B. Replacing an occurring pivot by its equation saves B/2. Nonpivot products are taken before other changes. The polynomial alternative costs ≤d b_J. These inequalities allow strict descending induction even though some scores are negative.
+* For K=ceil(n^γ), 2(1−a)<γ<min(k−1,1), fixed J and b_i polylogarithmic, the unsaturated fraction ≤1/3+O((1+b_i)/√K) follows by conditioning each digit pair on its total. The no-pivot exception per binary bank is superpolynomially small. The resulting dimension fraction is bounded by 3^(−ΣL_i) 2^(−m) exp(O_J(n polylog(n)/√K)), uniformly in the fixed checks. The factors of three cancel the matching density expenditure even on repeated and inactive slots, which must still install exact trits.
+* During edits only the fresh slot varies. Hardwire earlier auxiliary replies on fixed normalized inputs and recheck all inputs. The tiny-cell cost exp(O_J(n log n)−n log³ n) vanishes. At prediction time guess the auxiliary outputs and the nonshallow witness fields, charging O_J(S+√n log n). The patch factor O(m 2^(m−u)) leaves exponent −u+o(u) in bits, or −(1−H₂(1/4))u+o(u) using the tuple family of [PI-77](../../proofs/correction56.md). The first edit installing a discrepancy must protect that very bit and the guards. The [PI-71](../../proofs/parity53.md) hull argument now applies. Gate cost O_h(nK+n^(1+1/h)) per stage gives strict slack with 1/h<k−1.
+
+At k=2 the same proof permits u/√n above every fixed log power, using K=ceil(n/log n), h≥2. Indeed M=Θ(n²/log n) gives exactly the same likelihood and near-tie calculations, including p=o(1). This extends the asymptotic estimates directly without treating a varying γ as a fixed exponent. The proof still fails at u=Θ(√n).
+
+## X63b · E62 passes under the interval hypotheses
+
+Take all dimensions of [E62a](../E/cycle62.md), including a²/s above all fixed powers of log a. I find the claimed model with one table for all raw words in the interval, its full traces, the individual Eval grant and missing a²-row lists consistent by the following reconstruction. A proof of the corresponding collection implication above any fixed floor would contradict this conclusion. Its negation is false standardly by finite concatenation.
+
+The graph in [PI-75](../../proofs/compact55.md) supplies a fixed schedule before any trits are chosen. The adjoint from z satisfies t_i=W_iᵀz+A_(i+1)ᵀt_(i+1), since propagating the inner product backwards must add every sample of the retained layer. Copy z by identity edges at each step. A scan writes the e edge contributions in source order, hence the permutation to destination order is fixed. In each radix pass the source advances over e cells twice and rewinds twice. The destination rewinds e once. Empty groups write zero and duplicates get their multiplicities. The tape used for destination is safe to overwrite. Three running sum states and fixed flag variants suffice per ordinal. Initial accumulator destinations are functions of one raw digit, so bit serialization never introduces a deep dependence on that digit. Partial sums may be blank symbols because boundaries use the predetermined schedule. Both heads return to zero before the next decoder. Total cost O_J(LK+L log² L) steps and states includes all empty groups, repeated rewinds and the comparison of presence as well as data at both sentinels. Charging 36 rows of width ceil(log₂(q+2))+12 per state plus q+1 header bits still gives o(a²). Thus even r=a fits the inclusive clock.
+
+With previous banks fixed, [E54a](../E/cycle54.md) gives every earlier visited work history. On failed speculative replay one must truncate before a fresh bank, using a guard and defaults. At each fixed r, comparison uses prefix conjunctions and the matching output is fixed before its emission. Enumeration over lengths is polynomial. Installing actual words directly handles r not divisible by three as rejecting inputs. Freeze normalized extra requests as in [X61a](cycle61.md), charging O_J(s log a) input bits. The full physical histories can change, so replay preserves guarded requests and individual disagreement bits from their introduction. The cell count times the density inflation is exp(O_J(L+s log a)), absorbed by L^(−L). For prediction fix all banks under the initial measure. Guessing O_J(s) bits of extra gate vectors and polynomially many disagreement choices costs exp(o(a²)), even including density inflation. [PI-70](../../proofs/parity53.md) gives an exponential margin. Repadding one list to each r preserves truth by assignment extension and restriction, so one omission suffices.
+
+At N=a² the proposed raw framing already exceeds budget. The exclusion via [X61b](cycle61.md) additionally needs an available extraction layout of size at most a **fixed standard** multiple of m=a² and the matching property. Arbitrary nonstandard constants cannot be hidden in that bound. These objections establish no general impossibility for dense devices.
+
+## X63c · Another obstruction to sparse implementations
+
+Here is an alternative test that uses no key extraction. Work over the true universal nonuniform AC⁰ expansion or its parity counterpart at a nonstandard a. Let m=a² and Eval hold through ηm gates on at most ηm inputs for fixed standard η>0. Fix an advised family of ordered binary **formula trees** of O(m) nodes, including fixed leaf addresses in the a-bit input. Allow arbitrary gate labels from the fixed finite Boolean basis and arbitrary constant leaves. For any represented baseline word, all a single-coordinate changes have a represented joint vector of formula answers. The opposite would require a missing such vector for an allowed tree, label string and word. The argument also permits any fixed advised family of O(m) flip sets with each coordinate in at most a standard constant number of sets.
+
+First evaluate the tree once by the bounded slicing of X61b. For a given change set mark each changed input occurrence. Discard empty subtrees. Keep the marked leaves and the forks where both children have marked descendants, suppressing unary paths all the way to the root. With t marked occurrences there are t−1 forks when t>0. Each unary path carries a difference from its baseline value. Across one gate the difference survives exactly if toggling its affected child with the sibling held at baseline changes the output. This sensitivity bit depends only on the gate and its baseline child values. Thus a whole path multiplies the difference by the AND of its sensitivity bits. All these ANDs are shallow from the baseline, with incidence supplied by the fixed topology. A fork computes its difference by applying its gate to the two baseline children XOR their incoming differences and comparing with its baseline output. Each retained node and path now takes constant binary gates. Empty marked sets return the unchanged value. The sum of all marked occurrences over probes is O(m), since the leaf charges have bounded multiplicity. One more circuit of O(m) gates computes every answer. Its layout and all input constants are shallow from the advice, labels and baseline. Use X61b again.
+
+The identity comparing each returned bit with any actual evaluation on that probe is a true universal check guarded by the two complete evaluation vectors and the single probe vector. These have bounded-number local checks. Hence it holds in the model. No uniform balancing, ancestor computation or inference of topology from an arbitrary table is required.
+
+At large admissible a write a/3=11b+8c with 0≤c<11 and b=Θ(a). Use b copies of the eleven-token tautology on name one, each with a complementary pair and a third positive literal, then c eight-token tautologies. Flipping the sign token of that third literal changes exactly one bit, leaves the tautological pair intact and gives a distinct witnessed word. A correct device accepts all these probes. In a finite-fragment construction where the fixed layout is supplied across lengths, approximants accepting only o(a) words cannot work. Include the two batch evaluations, select the first rejected probe shallowly if any and require its individual evaluation and correctness with its explicit witness. This contradicts sparsity on each large standard sample. This tests a proposed finite construction. It says nothing about arbitrary DAGs whose intermediate results fan out to many parents, or layouts whose wiring or input incidence depends on hidden parameters without a shallow schedule.
+
+**Finite control.** Run this Python 3 snippet. Expected 98304 cases. It checks fork and unary propagation on a repeated-input formula for all binary truth tables. It is separate from the analytical bounds.
+
+```python
+from itertools import product
+cases=0
+for lab in product(range(16),repeat=3):
+    def G(i,x,y): return (lab[i]>>(2*x+y))&1
+    def eval5(x,y,z):
+        p=G(0,x,y)
+        q=G(1,z,x)
+        return p,q,G(2,p,q)
+    for x,y,z in product(range(2),repeat=3):
+        p,q,v=eval5(x,y,z)
+        for i in range(3):
+            d=eval5(x^(i==0),y^(i==1),z^(i==2))[2]^v
+            if i==0:
+                c=G(2,G(0,x^1,y),G(1,z,x^1))^v
+            elif i==1:
+                c=(G(0,x,y^1)^p)&(G(2,p^1,q)^v)
+            else:
+                c=(G(1,z^1,x)^q)&(G(2,p,q^1)^v)
+            assert c==d
+            cases+=1
+print(cases)
+```
+
+The next test is to bound the number of fork computations **after sharing** across probes of a general ordered DAG. Linear total input incidence alone does not give the tree identity. Neither a polynomial horizon obstruction nor a PV₁ transfer follows from these checks.

@@ -1,0 +1,18 @@
+{
+  "formation_basis_sha256": "b1e98d3f87b73d3c87bd2be517caa8a672348755b99dd640b5600558bab37905",
+  "formation_library_sha256": "b2d90d7c65adfddd215749470fe9ee7d222fff1f51e2a47419510cc805097b89",
+  "proof_files_sha256": {
+    "results/D/cycle616.md": "089f75ffa039a3d59bc73058ab2acc2e4b5401a32e1fe9e5cd81dcd7c7b7cd10",
+    "results/E/cycle613.md": "9b11b90f8781068dd6a1166b6c8bfb79eaf77c8a278f7ef5bb8b7e5d919f0c7e",
+    "results/L/cycle612.md": "3f83c3857c4812f5228d5b35c40da0829b61f54ca309d676dc0cd7086aa7a78a",
+    "results/R/cycle614.md": "4add940b6b373bcfad210b00d0919789241009448ff6bdd8accce50708765c72",
+    "results/Z/cycle617.md": "b3d2f7cf3afe10917dec258092548b5217d4d97f9661b0df5baf22968b8bb67f"
+  },
+  "reviewer": "Z617 independent mathematical review",
+  "schema": "Wshort606-original-equivalence-paper-review-v1",
+  "status": "reviewed mathematical proof; not machine-checked PV derivation",
+  "theorems": [
+    "∀e,p (Wshort606(e,p)=1 ↔ W_run(e,p))",
+    "∀e (ValidShort606(e)=1 ↔ Valid(e))"
+  ]
+}

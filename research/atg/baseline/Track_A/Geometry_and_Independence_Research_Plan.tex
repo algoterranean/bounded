@@ -1,0 +1,340 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=.94in,right=.94in,top=.94in,bottom=.94in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,fancyhdr,enumitem,xcolor}
+\definecolor{ink}{HTML}{153456}\definecolor{teal}{HTML}{006960}\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,pdftitle={Geometric arithmetic and the independence of complexity lower bounds},pdfauthor={Track A research program}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize\sffamily\color{ink}GEOMETRIC ARITHMETIC \quad / \quad INDEPENDENCE}
+\fancyhead[R]{\footnotesize\sffamily\color{teal} RESEARCH PLAN \quad 1.0}
+\fancyfoot[L]{\footnotesize\sffamily Track A \quad / \quad 21 December 2026}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlist{leftmargin=1.45em,topsep=3pt,itemsep=3pt,parsep=1pt}
+\newcommand{\pge}[3]{\clearpage\pdfbookmark[1]{#1. #3}{sec#1}{\sffamily\bfseries\small\color{teal} #1\quad /\quad #2}\par\vspace{2pt}{\LARGE\bfseries\color{ink}#3\par}\vspace{3pt}}
+\newcommand{\hd}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\run}[1]{\textbf{\color{ink}#1}}
+\newcommand{\focus}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}#1}}\endgroup\par}
+\newcommand{\PP}{\mathsf P}\newcommand{\NP}{\mathsf{NP}}\newcommand{\FP}{\mathsf{FP}}\newcommand{\coNP}{\mathsf{coNP}}
+\newcommand{\PV}{\mathsf{PV}_1}\newcommand{\U}{\mathcal U}\newcommand{\B}{\mathcal B}
+\newcommand{\No}{\mathsf{NoRef}_2}\newcommand{\SAT}{\mathsf{SAT}}\newcommand{\bits}[1]{\lvert #1\rvert}
+\newcommand{\src}[3]{\par\noindent\hangindent=2.4em\makebox[2.4em][l]{\textbf{[#1]}}\href{#2}{#3}}
+\newcommand{\trow}[2]{\run{#1} & #2\\[4pt]}
+\raggedbottom\emergencystretch=2em
+\begin{document}
+\thispagestyle{plain}\pdfbookmark[0]{Research mandate}{start}
+{\sffamily\bfseries\color{teal} TRACK A \quad / \quad RESEARCH PROGRAM \quad / \quad 21 DECEMBER 2026}
+\vspace{13pt}\par
+{\huge\bfseries\color{ink}Geometric arithmetic and the\\[4pt] independence of complexity lower bounds\par}
+\vspace{5pt}
+{\large From distributed integer representations to witnessed SAT failures\par}
+\vspace{8pt}\hrule\vspace{4pt}
+\hd{Abstract}
+Two systems can represent the same number of alternatives while requiring very different patterns of agreement. We propose to measure the cost of making a choice available at specified locations, then test which measurements survive caching, recomputation, variable schedules and changes of representation. The first mathematical deliverables are an operational theorem on trees and counterexamples to naive transfers from geometry to machine time. The central open problem is to turn a hypothetical polynomial-time generator of witnessed failures into a cheap recovery algorithm on at least one of its own challenges.
+\focus{\textbf{Primary conjecture.} Assuming $\PP\ne\NP$, every deterministic polynomial-time refuter fails on some explicit program with a quadratic SAT-search deadline. The refuter may read the entire code and select any satisfiable formula. The program sees the formula alone.}
+The conjecture would imply two-sided independence of a specified lower-bound sentence over true universal polynomial-time arithmetic and a conventional universal presentation of $\PV$. Transfer to other statements requires an implication proved in the target theory. We include a separate stronger-theory agenda and a deliberately constructed ZFC calibration example. No natural separation is claimed independent of ZFC.
+\hd{How to start without prior project files}
+\begin{tabular}{@{}p{.19\linewidth}p{.75\linewidth}@{}}
+\trow{Pages 2--5}{Read the mission, exact machine, proof contract and alternative recovery route before assigning tasks.}
+\trow{Pages 6--12}{Run geometry, machine and witness experiments. Each route has a theorem target and a failure test.}
+\trow{Pages 13--16}{Audit barriers, stronger theories, other separation targets and the scope of the ZFC example.}
+\trow{Pages 17--19}{Use the phase gates, agent assignments and evidence requirements to run the project.}
+\trow{Pages 20--21}{Check linked sources and the claim ledger. The companion package supplies editable work orders and executable checks.}
+\end{tabular}
+\vfill
+{\small\color{teal}Status: research proposal. All new deductions below are review candidates. No previous conversation or private manuscript is a prerequisite.}
+\pge{01}{DECISION BRIEF}{What would count as progress?}
+\hd{The objective}
+Fix a candidate program $e$. A refuter must give a formula $F$ and a valid assignment $a$ for which $e$ fails to return \emph{any} satisfying assignment in time. Our aim is to defeat each proposed universal refuter on one program. A different program can be used against each refuter. Other failures of that program may be numerous and short.
+\[
+ \No:\quad \forall R\in\FP\ \exists e\text{ valid}\quad \neg W_2(e,R(e)).
+\]
+The main goal is $(\PP\ne\NP)\Rightarrow\No$. A useful stronger goal is an unconditional proof of $\No$. Separation supplies truth of the lower bound and can also supply hard seeds for the reduction on page 5. Never use it as an assertion of average-case hardness, circuit hardness, or hardness of a generator's chosen formulas.
+\hd{Priorities in order}
+\begin{enumerate}
+\item \run{P0. Lock the logic and attack the geometry in parallel.} Formalize the short witnessing argument. Prove the tree benchmark and try to break every proposed native cost bound with cheap machines. This prevents an attractive invariant from driving a false conclusion.
+\item \run{P0. Build a decoder.} Give a uniform compiler from a concrete, checkable class of low-cost representations to a fixed witness decoder. Find an ordinary-CNF reason why a hypothetical refuter must sometimes enter the class. This second step is the central gap.
+\item \run{P1. Exploit histories.} Challenge successive programs that remember previous replies. Search for a fast formula-dependent rule combining earlier witnesses. Keep the long-output branch open in every proof.
+\item \run{P1. Use a hard external seed.} Attempt a reduction forcing the refuter to reveal a solution of an arbitrary input, or exhibit a systematic escape. This route can succeed even if native execution geometry is too weak.
+\item \run{P2. Extend the logic.} Test bounded induction, fixed circuit bounds and proof systems. Allocate only a small exploratory effort to strong theories until there is a concrete proof-to-computation theorem.
+\end{enumerate}
+\focus{\textbf{Decision rule.} A geometric characterization earns priority only if it gives a new algorithm, a lower bound in an explicitly named model, a counterexample that closes a route, or an implication to the quantified target. A definition alone is insufficient.}
+\pge{02}{COMMON SPECIFICATION}{The exact experiment}
+All lengths are bits. All logarithms are base two. The following version 1 conventions fix previously free implementation details. A change requires a simulation proof or a new theorem label. The choice of tokens is a project convention.
+\hd{A precise CNF and pair encoding}
+Use three-bit tokens: $000$ opens a clause, $001$ closes it, $010$ and $011$ are the positive and negative signs, $100$ is a unary stroke, and $101$ terminates an index. Reserve the remaining tokens. A literal is a sign, $i\ge1$ strokes and a terminator. A formula is a concatenation of clauses containing zero or more literals. The empty word is true. An empty clause is false. Duplicates and tautologies are allowed. Malformed strings fail verification. Let $V(F,a)$ require exactly one bit per index through the maximum named index, zero bits if none, and ordinary clause satisfaction. Pair by $1^{|F|}0Fa$. Refuters return strings. Reject invalid pairs. Standard SAT reduces by densely renaming indices [1].
+\hd{Native program}
+The code begins $1^q0$ with $q\ge1$. States are $0,\ldots,q-1$ starting at zero, and $q,q+1$ are accept and reject. There are two work tapes, blank initially, with alphabet blank, 0, 1. The read-only input alphabet is left sentinel, 0, 1, right sentinel. Heads start on the left sentinel and the first work cells. Work tapes extend right. Illegal boundary moves stay put. Output is append-only and cannot be inspected.
+For each state and each of the $4\cdot3^2=36$ scan triples in the stated lexicographic order, store a big-endian $\lceil\log(q+2)\rceil$-bit destination and six two-bit fields. These give two writes, three moves and one output action. Use codes 00, 01, 10 in listed order for each alphabet, left/stay/right and none/0/1. Reject 11, bad destinations and trailing bits. An action can emit a bit and halt in one step. Unreachable rows are permitted. Thus
+\[
+ m=q+1+36q\big(\lceil\log(q+2)\rceil+12\big).
+\]
+\hd{Success and failure}
+Let $n=|F|$. The native cost is one step per transition, deadline $(n+2)^2$ inclusive. No code-reading, validation or external simulation time is added. $S_2(e,F)$ means verified acceptance. Invalid programs reject. Define $W_2(e,\langle F,a\rangle)=V(F,a)\land\neg S_2(e,F)$. The external checker may scan the code at every step and is polynomial in the combined input. For invalid programs the pair $(\epsilon,\epsilon)$ is a fixed witnessed failure. This extends results on valid codes to all strings.
+\hd{Conditioning and access}
+Always record which party has $e$, $F$, $a$, $h$ and any previous history. An external refuter sees $e$ and generates the pair. The challenged program never receives $a$ or an advice string. The auxiliary decoder on page 11 is a mathematical device simulated by a special program. Its guessed message and local access are explicitly financed there.
+\focus{\textbf{Golden input.} The unit clause $(x_1)$ encodes as \texttt{000010100101001}. It has length 15 and deadline 289. The string \texttt{1} is a witness. A one-state table has 506 bits.}
+\pge{03}{LOGICAL CORE}{Why a missed refutation matters}
+Work in the first-order language of polynomial-time functions with binary strings, pairing, constants, and predicates represented by characteristic functions. Let $\U$ be all universal sentences true in the standard structure with quantifier-free matrix. It is a semantic theory, not an effective proof system. Use a sound universal presentation of $\PV$ whose translated axioms belong to $\U$. For other presentations require a translation proof [2,3].
+\[
+ L_2=\forall e\exists y\ W_2(e,y),\qquad
+ C_2(c)=\forall y\ \neg W_2(c,y).
+\]
+\hd{Target-specific lemma. A short proof for independent audit}
+\[
+ \U\vdash L_2\quad\Longleftrightarrow\quad
+ \exists R\in\FP\ \forall e\ W_2(e,R(e)).
+\]
+If a standard refuter exists, its universal correctness statement belongs to $\U$. Conversely add a constant $c$ and all sentences $\neg W_2(c,t(c))$ for terms $t$. If consistent, take the substructure generated by $c$ and the constants. Universal axioms persist. Quantifier-free truth is absolute, and every element is a term value. This contradicts $L_2$. Compactness therefore yields finitely many terms whose answers cover every standard input. Evaluate them, check each candidate, and take the first valid one. Finite term composition and checking are polynomial time. This argument uses no effective enumeration of $\U$.
+\hd{Truth and independence}
+If $L_2$ is false in the standard model, some fixed program succeeds on every satisfiable formula. Simulating and checking its output decides SAT in polynomial time, contradicting $\PP\ne\NP$. Thus under separation, $\U$ and its sound subtheories cannot prove $\neg L_2$. With $\No$ they cannot prove $L_2$ either. The reverse implication from an external refuter to a $\PV$ proof is unavailable without a formal correctness proof in that theory.
+\hd{Countermodel construction}
+If $\No$ holds, each finite list of terms misses a common valid code, since a successful list collapses to one selector. By compactness with the elementary diagram of the standard structure, obtain an extension with $c$ escaping every standard term. Its generated hull models $\U+C_2(c)$. Under separation the code length is nonstandard, since each standard table has a standard failure. The ambient extension may contain a failure absent from the hull.
+\hd{Proof-specific fallback}
+To exclude a $\PV$ proof it can suffice to defeat a selector equipped with a $\PV$ proof of its own correctness, using universal witnessing in that presentation. Audit that extraction before exploiting proof syntax. This weaker strategy does not exclude arbitrary FP selectors or prove independence over $\U$.
+\focus{\textbf{Acceptance test.} Supply the two model inclusions, the finite-list selection algorithm, and separate arguments for each direction of independence. Countermodels alone establish only one side.}
+\pge{04}{SECOND ROUTE}{Where to use the separation assumption}
+\hd{Bounded-window recovery}
+Fix a standard integer $k>0$. On input $X$, a polynomial-time generator outputs a nonempty polynomial-size list of valid programs $e_i$. A polynomial-time decoder $D_k$ satisfies
+\[
+ V(X,a)\text{ for some }a\quad\Longrightarrow\quad
+ \exists i\ \forall y\quad \Big[
+ \bigl(|y|\le (|e_i|+2)^k\ \land W_2(e_i,y)\bigr)
+ \Rightarrow V(X,D_k(X,i,y))\Big].
+\]
+The inner implication is scoped under the universal quantifier. Denote this open hypothesis by $R_k$. One index must work for every failure in its window. The good index need not be found. An empty window is allowed. Different standard exponents may have different algorithms.
+\hd{Conditional reduction}
+Assume $\PP\ne\NP$ and $R_k$ for an unbounded set of $k$. Any fixed FP refuter has pair length at most $(|e|+2)^k$ for some available $k$, including all constants and small lengths. Run it on each generated program, decode and verify. A yes-instance yields an assignment and a no-instance cannot pass. This contradicts separation and proves $\No$. The bound is in generated code bits. Replacing it by $|X|^k$ can silently destroy the argument.
+\hd{A weaker goal tailored to a refuter}
+For each fixed $R$, design a polynomial-time interaction on $X$ making valid program queries, possibly chosen using prior replies. If all replies are correct, require the final list of candidate assignments to contain a witness whenever $X$ is satisfiable. Logarithmically many advice bits per candidate can be enumerated. This suffices by the same verification argument. The interaction needs to exploit only the actual $R$-answers. Conversely, treating it as a hypothesis without a construction can simply hide the original problem.
+\hd{First experiments for the seed team}
+Encode $X$ as a restriction of selected formulas with fresh variable blocks. List exactly which failures project to a witness for $X$. On each program try unrelated valid challenges, contradictory first-bit pairs, malformed replies, and large padded variants. A reduction that handles only the planted family has a gap. For any polynomial list of efficiently generated variants whose satisfying assignments project to $X$, a successful selector restricted to those variants already decides SAT. This identifies why forcing the selector into the family is the difficult part.
+\focus{\textbf{Stop rule.} If the proof needs the refuter to be honest about an intended target formula, hand the counterexample to the native team. The actual refuter has no such promise.}
+\pge{05}{GEOMETRIC ARITHMETIC}{Keep cardinality and placement separate}
+\hd{Definitions and provenance}
+Use a finite set of sites $V$ in the plane. A positive integer $n$ can index an equality tensor $\Delta_n(S)=\sum_{a=1}^{n}\bigotimes_{v\in S}e_a^{(v)}$ on nonempty $S\subseteq V$. A separate use of integers is as coefficients. Reducing the scalar 12 modulo 2 gives zero, whereas the two-site $\Delta_{12}$ remains an identity of rank 12. Never infer divisibility of entries from label count.
+For each independent label $j$ specify an alphabet of $n_j$ choices, a demand set $S_j$, and when needed a unique source $o_j\in S_j$. Let $\mathcal R$ be the list. Its tensor groups factors at each site. For binary logs and the half-perimeter convention [4--7],
+\[
+ N(\mathcal R)=\prod_j n_j,\qquad
+ G(\mathcal R)=\sum_j w(S_j)\log n_j,\qquad
+ w(S)=\tfrac12\operatorname{perim}(\operatorname{conv}S).
+\]
+A segment contributes its length and a singleton contributes zero. These formulas apply to products of independent shared labels. Arbitrary correlated observations need a proof of decomposition. The more general arithmetic comparison theorems impose additional conditions.
+\hd{Operations to formalize}
+At common sites a disjoint choice gives $\Delta_a\oplus\Delta_b\cong\Delta_{a+b}$, while pairing labels gives $\Delta_a\otimes\Delta_b\cong\Delta_{ab}$. For positive width the normalized exponential $2^{G/w}$ recovers the count for a single shared label. Under the full direct-sum law it is additive at a fixed placement. Different placements require an explicit embedding of both summands, including who learns the branch. An unannounced branch bit cannot be supplied free. Treat zero separately. Negative scalars are outside this counting interpretation.
+\hd{Calibration examples}
+On a unit square, one 12-valued label at all corners has value $2\log 12$. Independent labels of sizes three and four on opposite edges have value $\log12$. More strictly, assign two independent three-valued labels either to opposite edges or to the two diagonals. Both layouts have nine global choices and three local choices per site, yet their values are $2\log3$ and $2\sqrt2\log3$. Crossing diagonals do not create a new site.
+\focus{\textbf{Deliverable G1.} Define equality of cardinality, equality of values, reversible local relabeling and cost-bounded conversion separately. Produce witnesses separating them. Include the map and its inverse for every asserted exact equivalence.}
+\pge{06}{GEOMETRY TEAM}{An exact operational benchmark}
+\hd{Proposition to reproduce}
+Let a weighted tree have positive edge lengths $\ell_e$. A source initially knows each independent label, and all sites in its demand set must obtain it. Take $b$ independent copies. Use deterministic zero-error protocols with fixed public transmission slots and a binary payload per slot. Timing, silence, destination and direction carry no uncharged information. Local work is free. Write $D_e$ for labels whose demands meet both sides of the edge, including their source. The infimum asymptotic weighted bit cost per copy is
+\[
+ G_{\rm tree}=\sum_e\ell_e\sum_{j\in D_e}\log n_j.
+\]
+\run{Lower bound.} Fix all noncrossing inputs. Collapse each side to a party. For one fixed edge, the transcript determines all crossing labels jointly. Indeed the inputs producing a fixed transcript form a rectangle by induction on slots. If two assignments differ on a left-originating label, combine both left inputs with the same right input. The right recipient would produce identical answers. The reverse direction is identical. Hence at least $\prod_{j\in D_e} n_j^b$ transcripts are necessary. Sum the resulting bit bounds over edges. The schedule is fixed, so the same edge budgets apply in all cases.
+\run{Upper bound.} Encode the $b$ copies of label $j$ in $\lceil b\log n_j\rceil$ bits and forward once along each edge in the minimal subtree connecting its demand set, directed away from the source. Deliver labels serially. The rounding loss per copy is at most $b^{-1}\sum_e\ell_e|D_e|$. This also proves the one-copy formula for power-of-two alphabets.
+\hd{Why a line matters}
+On a line each connecting subtree has length equal to its span. Exchanging the finite sums gives exactly $G$ on page 6. For the unit equilateral triangle with links only on its three sides and a single original source, forwarding one bit to both other corners needs two one-bit link deliveries. The half-perimeter value is $1.5$. This is a model distinction. The tree benchmark does not identify arbitrary planar ATG with physical wiring cost [8,9].
+\hd{Extensions and disproof tests}
+Derive an expected-cost version for adaptive prefix-decodable transcripts under the independent uniform source law. Charge every observable event. Then allow side information and prove a conditional entropy inequality at a single cut. Do not sum worst cases realized on different inputs. On cyclic networks treat coding and routing separately. Compare against the best coded protocol before asserting optimality.
+\pge{07}{GEOMETRY TEAM}{Which invariants actually distinguish demands?}
+\hd{Two profiles and their limitations}
+For a finite list of independent labels let $a_S=\sum_{j:S_j=S}\log n_j$. For $U\subseteq V$ define the cut load and the joint observation size
+\[
+ C(U)=\sum_{S:\, S\cap U\ne\varnothing,\ S\setminus U\ne\varnothing}a_S,
+ \qquad H(U)=\sum_{S:\, S\cap U\ne\varnothing} a_S.
+\]
+The second quantity is the log number of different tuples visible to $U$ when each site literally sees its demanded labels. It equals Shannon entropy for uniform independent labels. In that model there is a direct reconstruction formula. Put $B(T)=H(V)-H(V\setminus T)$. Then
+\[
+ B(T)=\sum_{S\subseteq T}a_S,\qquad
+ a_S=\sum_{T\subseteq S}(-1)^{|S|-|T|}B(T).
+\]
+The last identity follows by expanding and canceling all terms except the one for $S$. The full observation profile recovers the product alphabet at each common support. It does not specify the source, latent algorithm, alphabet factorization or time of access.
+\hd{Adversarial pair for the test suite}
+On four sites compare one independent binary label on each of the six pairs with one on each of the four triples. A singleton cut has load three in both systems. A two-versus-two cut has load four in both. Thus every cut agrees while total label bits are six and four. To equalize totals without singleton padding, use two disjoint four-site groups, assigning pairs to one and triples to the other, then swap. With labeled sites both systems have ten bits, three bits per site and identical cut loads, yet the joint observations of the first four sites differ. Even all cuts together can omit information needed to interpret an experiment.
+\hd{Concrete research route}
+\begin{enumerate}
+\item Work with integer bit weights for exact enumeration. Generate all small supports, group by $(N,C)$, then separate by $H$ and test local conversions. On the square compare geometric values by exact coefficients of $1$ and $\sqrt2$.
+\item Add explicit sources and service times. Identify the smallest examples where the best online order changes cost without changing the static profile.
+\item Test non-product relations by listing joint assignments, counting projections and applying inversion. A negative coefficient refutes this literal independent-label model. Nonnegative coefficients alone do not certify a local isomorphism.
+\end{enumerate}
+\focus{\textbf{G2 exit criterion.} Deliver either a class with a constructive normal form or a minimal verified collision that invalidates a proposed compiler. Computing every subset is exponential and is an offline diagnostic only.}
+\pge{08}{EXECUTION TEAM}{What a native transition can invalidate}
+\hd{Two directions that must remain separate}
+A lower-bound argument translates every computation of time $T$ into a legal geometry of value at most $f(T)$. A decoder argument compiles one accessible geometric representation into code with an upper time bound. The first does not supply the second. The decoder direction is nearer the main goal.
+\hd{Counterexamples required before using a new measure}
+\begin{enumerate}
+\item \run{Independent work heads.} Hold one work head at cell 0 and the other at cell $D$. A single transition can copy a scanned symbol to the distant tape. Repeating with the heads moving together transfers $r$ bits in $O(D+r)$ steps including setup, even though a numerical-coordinate charge can be $rD$. Different tapes have no common physical ruler. Test $D=r$.
+\item \run{Retention.} Save one symbol in the finite control across a long input scan. Charging the full span for every later use double counts the same state. A stationary work cell can persist while another head moves. Include the $\log q$ control bits in every proposed separator.
+\item \run{Redundant observations.} Many outputs may be functions of a single short seed. At fixed sites of bounded width, a deterministic trace tensor indexed by $m$ input bits is a local image of a shared $2^m$-valued index. Its value is at most width times $m$ even if the trace is long. Time must enter through independently justified geometry or another resource.
+\item \run{Nonuniform placement.} Giving the best layout, a SAT witness, or a selector-dependent lookup as free data can smuggle the answer into the proof. Ask who builds the layout and what the running program knows. Repeating a transition-table row is free once installed. Reading the serialized code from inside the native program is unavailable.
+\end{enumerate}
+\hd{A first native lower-bound experiment}
+Split the read-only input into two private regions separated by a public gap $g$. A change of private side costs at least $g$ moves. If the entire transferable live configuration has a public encoding of at most $b$ bits per change, simulate the machine by two parties. Count state, positions, all relevant work symbols, clock, output status and termination. Compare the resulting transcript bound with a communication lower bound for a forced output bit, allowing all satisfying answers. With $p$ changes the simple bound is $O((p+1)b)$ bits and $T\ge pg$. A promise restricting work space must remain in the conclusion.
+\focus{\textbf{E1 exit criterion.} Give a simulation with a price for every observable event, or exhibit an explicit native trace paying less than the proposed charge.}
+\pge{09}{EXECUTION TEAM}{A compiler target with a real time budget}
+\hd{Start with a restricted but executable class}
+Use a line of sites in read order. A fixed generator on $(F,h,z)$ produces a stream of local actions, message lengths and next-use instructions. At site $i$ a decoder reads an incoming packet, consumes the site's input, computes local values and writes an outgoing packet in the exact order needed next. It may also append tentative answer bits. No backward messages or random-access table are available. Each live label occupies a self-delimiting field of declared length. A zero-information constant can still require local work.
+\hd{Seed lemma for a streaming realization}
+Let $b_i$ be the bit length of the packet crossing gap $i$, including delimiters. Count generation, local arithmetic, transpositions, copying not already charged, and any search for a matching field in $C$. On a fixed multitape machine, two alternating buffers suffice. Read the old packet, write the new packet, rewind and clear at a cost $O(1+b_{i-1}+b_i)$ per site. With $v$ sites the total time is
+\[
+ O\left(n+v+C+\sum_i b_i\right).
+\]
+In the special case of unit gaps, fixed-width power-of-two fields, and each independent label forwarded once per spanned gap, the payload sum equals $G$ for those sources on the line. Add metadata explicitly. Do not assume that an arbitrary low-width decomposition supplies the packet order. If two work tapes are required, a standard simulation introduces a logarithmic factor [10]. When invoking the decoder theorem on page 11, use its decoder accounting and avoid charging the same simulation twice.
+\hd{The proposed synthesis experiment}
+Construct a uniform procedure on formulas that detects repeated clause fragments and supplies a small boundary state. Start with clauses in order of last variable occurrence. Record all active variable identities, polarity constraints, transition tables and predecessor data for witness reconstruction. If a dynamic program carries $2^b$ assignments to $b$ live variables, count $2^b$ entries. A bound on frontier width alone does not produce a linear-size packet.
+\hd{Pass and failure tests}
+For each class report the complete tuple $(s,v,C,\sum b_i,t)$ and the bit length $n$ of the actual formula. Test duplicate clauses, unfavorable variable order, long unary names, disconnected satisfiable components and two equally valid outputs. Show how the decoder rejects a bad schedule safely. Any witness-dependent schedule must be regenerated or covered by $s$.
+\focus{\textbf{E2 deliverable.} A sufficient decoder bound for one infinite class plus an explicit family defeating the same method outside the class. The essential next step is forcing a proposed refuter onto the good class.}
+\pge{10}{RECOVERY TEAM}{A conditional interface for witness recovery}
+\hd{Project lemma to audit before use}
+There is a proposed family $e_{h,A}$ with $q=p2^{4h}$ for constant $p\ge2$. Here $A$ stores previous valid formula--assignment pairs of total length including delimiters at most $2^{\lfloor h/2\rfloor}$. For every fixed deterministic multitape decoder $D$, eventually in $h$, uniformly in $A$, if $W_2(e_{h,A},F,a)$ holds and $D(F,h,z)$ produces \emph{any} satisfying assignment in $t$ steps, then
+\[
+  2^s(n+t)>\frac{n^2}{(\log(n+2))^{12}},\qquad s=|z|.
+\]
+The decoder has charged access to actual row bits by fresh $4h$-bit local addresses and fixed fields. It can also request a prior pair by formula length and reverse rank within that length, paying $O(h)$ address bits plus streaming cost. One request at a time. These are internal finite-control interfaces of the constructed family. They are unavailable to arbitrary programs. The copies cycled through $p$ blocks are redundant, with no secrecy promise.
+\hd{Reconstruction checklist}
+\begin{enumerate}
+\item Initially use a prefix tree through $\lfloor h/4\rfloor$ and a literal archive trie. Their product including output chains has fewer than $2^h$ states eventually. Short witness labels can be chosen by enumeration. Emit at the endmarker in at most $2n+3$ steps. Rewind on a miss. This simpler cutoff suffices here.
+\item Index scanner transitions by a finite bit array. Implement array and archive lookups by prefix tries and a stream cursor. Two $h$-bit archive fields and one $h$-bit cursor leave room below $4h$ for tags and fixed control. Include raw lookup for stream symbols. Compile the universal core before translating any individual decoder. A queried core row depends on fixed control, elementary label arithmetic and constantly many raw array bits. Verify the $O(h\log^2(h+2))$ cost per explicitly addressed row. Avoid recursive self-lookup.
+\item Put $L=\lceil\log(n+2)\rceil$. Try all description-plus-message strings of length $j\le\lfloor\log(n/L^9)\rfloor$, allowing $\lfloor n^2/(2^jL^8)\rfloor$ translated steps each. Budget $O(L^2)$ interpreter overhead per step, including resetting trials. Unary assignment verification is linear by walking to each index and back. The multitape sum is $O(n^2/L^5)$, then $O(n^2/L^4)$ after two-tape simulation [10,11]. Prove serialization of stream events and preserve unused port state during buffer shifts.
+\end{enumerate}
+The translated fixed decoder must cost $O_D((n+t)L^3)$ on the relevant runs. If the inequality failed, the trial at $j=s+O_D(1)$ would have a spare factor of order $L$. This is an asymptotic argument with an exact deadline. Validate all hidden constants independently.
+\pge{11}{RECOVERY TEAM}{From a cheap prediction to a contradiction}
+\hd{The quantitative target}
+Assume the audited lemma on page 11. Fix a proposed universal $R$. It suffices to find a fixed decoder, some $\epsilon>0$, and unboundedly many $h$ with a legal archive such that on the actual reply to $e_{h,A}$ there is a message with $2^s(n+t)\le n^{2-\epsilon}$. An invalid reply already wins. The decoder may depend on $R$, but its description length must stay fixed as $h$ grows. Finite good scales below its unknown threshold do not suffice.
+\hd{Ordinary-CNF leverage}
+A variable occurring with only one sign can be satisfied freely. A tape of polarity flags built by walking to index $i$ and back for each occurrence costs $O(n)$. With one guessed bit per mixed-polarity variable the remaining assignment follows. Therefore any failed challenge eventually has at least $\log n-O(\log\log n)$ mixed variables.
+For width $k\ge2$ let a predictor return a word at Hamming distance $r$ from some solution. At the first false clause, a variable can be flipped toward that solution. Repeat. A base-$k$ path uses $\lceil r\log k\rceil+O(\log(r+2))$ bits including the length. The scans and digit conversion cost $O((r+1)n)$ since $r\le n$. Thus for a predictor of time $t_0$ and message length $s$, a successful refuter must force
+\[
+ 2^s k^r(r+2)^{O(1)}(t_0+(r+1)n)> n^2/(\log(n+2))^{12}
+\]
+with suitably chosen constants. With no message and near-linear prediction this gives $r\ge\log_k n-O(\log\log n)$. For unrestricted widths use the actual sum of choice lengths $\sum_i\lceil\log w_i\rceil$, plus parsing and scan costs. A unit choice is free of bits, not of time.
+\hd{Two experiments in order}
+\run{R1.} Select up to $n^\alpha$ candidate historical packets using a cheap feature of $F$. If a $\log(n^\alpha)$-bit index suffices, a decoder may try the right candidate by message. With near-linear processing, $r\le\beta\log_k n$ and $\alpha+\beta<1$ give the required saving. Include feature and retrieval costs.
+\run{R2.} Replace individual flips by a local repair routine on disjoint residual components. Encode only ambiguous branches. Measure the maximum cumulative successful path length, with one common completion, and show the total time bound. A branch chosen using a hidden satisfying assignment is charged to the message.
+\focus{\textbf{Open obligation.} Prove the favorable inequalities for some actual outputs of every purported $R$, or identify a family of replies that evades the predictor. Existence of easy formulas is insufficient.}
+\pge{12}{GENERATION TEAM}{Short batches, long replies and barriers}
+\hd{Adaptive batch experiment}
+With $e_{h,A}$ initially empty of history, call a hypothetical FP refuter. Put $u=2^{\lfloor h/7\rfloor}$. Stop on a formula of length at least $u$. Otherwise append its witnessed pair to $A$ and repeat through $u^2$ calls. A previously stored formula cannot recur, since the scanner then succeeds. Reserve a fixed-factor margin for serialization. The charge $O(u^3)$ fits in $2^{\lfloor h/2\rfloor}$ eventually. Each call including table construction costs $2^{O(h)}$. Two possible outcomes follow.
+\begin{itemize}[label=$\bullet$]
+\item \run{Long.} A pair has $n\ge u$. Whole-experiment time is polynomial in this $n$, with an unspecified degree. This does not meet a subquadratic target. Search for an inexpensive restart point in the generation transcript. Charge all old work cells, head positions, partial outputs and any private advice needed to restart.
+\item \run{Short.} Some length $n<u$ occurs at least $u$ times. Time is polynomial in the aggregate output. If a later width-$k$ formula is $d$ positions after a prior witness at that length, the prediction using its reverse rank has $s\le\log d+1$. Truncate or zero-fill the old answer. Page 12 gives $\log d+r\log k\ge\log n-O_k(\log\log n)$ for distance to the later solution set.
+\end{itemize}
+\hd{Stress tests}
+Many separated binary words can be generated cheaply. Even a linear amount of new work per reply, summed over polynomially many calls, is polynomial. A claim against all FP refuters must address every fixed exponent, control both branches, and bound costs in the original $m$. Adding steps across new programs cannot be charged to a single native clock.
+\hd{Known project barrier to recheck}
+Let $\tau(m,N)$ be the minimum number of fixed satisfiable formulas through $N$ collectively failing all valid $m$-bit programs. $G_1$ asks that for each fixed $k,b$ there be arbitrarily large admissible $m$ with $\tau(m,m^k)>m^b$. A project oracle construction claims $G_1^A$ and $\PP^A\ne\NP^A$ together with a deterministic FP refuter using the same oracle. It uses long padded lookup records unseen by the challenged run. Mark this as a red-team input, not a published fact. Show where a proposed proof fails when a verifier can test an arbitrary explicit oracle tuple. In particular the false-clause repair step need not survive. Classical relativization also motivates this test [12].
+\hd{Adversarial variant for the first audit}
+For code length $m$, give an oracle formula a single positive test with a $4m$-bit unknown label. Its unary description costs $O(m^2)$, so the native deadline is $O(m^4)$. Store the selected test and witness behind addresses of length $C(m+1)^6$. On an untouched test answer fresh probes by zero, freeze the returned candidate to zero even if unqueried, then plant an unqueried witness. This illustrates the timing gap. A full oracle proof additionally has to keep every early query consistent, separate the classes, and supply high menu complexity simultaneously. Use the variant as an attack on universal lemmas even before certifying that stronger construction.
+\pge{13}{LOGIC TEAM}{Stronger weak theories and proof directions}
+\hd{Route L1. Bounded induction from a perfect solver}
+A promising project argument is specific to the witnessed search sentence. Work in a model of $\U+C_2(c)$. For any fixed bounded formula in the PV language try to build a quantifier-free predicate with parameter $c$. Boolean connectives are immediate. After compiling the matrix of a bounded existential, apply a fixed polynomial-time Cook--Levin map with $c$ among the data. The forward certificate map and inverse extraction map have true universal correctness clauses in $\U$. A satisfying assignment implies $S_2(c,F)$ by perfection. Verified success supplies an assignment in the model, so also implies the bounded existential. Negation handles universal quantifiers. This is external induction on each standard formula.
+Full successor induction for the resulting PV predicates follows by a polynomial-time endpoint search. Given a true left endpoint and false right endpoint, bisect repeatedly, retaining opposite endpoint values until adjacent. The endpoint guarantee is true universal in $\U$. Thus a countermodel for $\U$ should satisfy all bounded-induction instances under the agreed binary arithmetic translation. Verify arithmetic axioms and the translation, including bounds and induction parameters, before advertising transfer to $T_2$, $S^1_2$ or intermediate theories. Starting from $\PV$ alone additionally requires internal correctness proofs [2,3].
+\hd{Route L2. A different threshold for true bounded arithmetic}
+Let $\B$ consist of all true universal closures of bounded formulas with explicit polynomial string-length bounds, nested as needed. A polynomial bound on some failure per code makes $L_2$ provable in $\B$. Conversely, if no polynomial bound works, compactness in an elementary extension gives $c$ avoiding all failures up to $(|c|+2)^k$ for each standard $k$. The cut of strings of those lengths is PV-closed. Bounded quantifiers are absolute by structural induction because all strings below each internal length bound are retained. Hence it models $\B+C_2(c)$. Absence of FP refuters alone gives no such horizon.
+\hd{Route L3. Stronger conditional package}
+Assume $\NP\ne\coNP$ and page 5 recovery lists for unbounded $k$. If every code has a failure in one common polynomial bound, choose $k$ dominating it. Certify an unsatisfiable $X$ by one verified in-window failure per listed code, each decoding to an invalid witness for $X$. Every no-instance has such a certificate and the good index excludes yes-instances. This gives $\NP=\coNP$, a contradiction. Apply L2 and standard truth. Track this separately from the $\PP\ne\NP$-only route.
+\focus{\textbf{Direction check.} An FP selector implies a common polynomial length bound. A common polynomial length bound by itself gives an exhaustive search, potentially exponential. Absence of a short fixed menu, absence of an FP selector, and absence of a polynomial bound on individual failures are three different targets.}
+\pge{14}{TRANSFER TEAM}{Which larger separations could follow?}
+\hd{A precise bridge to full polynomial time}
+For arithmetic formalization, consider the sentence $\Phi$ saying that for each program $e$ and positive numerical exponent $d$ there is a witnessed satisfiable formula on which no accepting, verified trace of $e$ within $(n+2)^d$ exists. Express the deadline check from the supplied trace length, e.g. by powering capped at the step count. Include a canonical bound on trace size for $d=2$ or prove decoding and truncation for arbitrary trace padding. An exponent given as data is not a fixed polynomial-time simulation. In the standard model $\Phi$ expresses $\PP\ne\NP$ using SAT self-reduction and the union over degrees.
+\run{Internal task.} For each theory $T$ prove $T\vdash\Phi\to L_2$. Instantiate $d=2$, and use a polynomial-time trace generator witnessing every successful run. For a per-language decision formulation formalize the conversion from a search program to a decider by checking its output. Audit the dependence of its code and time exponent on a nonstandard parameter. Do not infer the implication from standard equivalence alone.
+\run{Payoff.} If $T\nvdash L_2$, the displayed implication gives $T\nvdash\Phi$. Under standard truth and soundness also $T\nvdash\neg\Phi$. For any sentence $\Psi$ that provably implies $L_2$, only the first direction follows automatically. To claim independence of $\Psi$ one also needs truth or a model of $T+\Psi$.
+\hd{Other objectives, ranked by transfer cost}
+\begin{enumerate}
+\item \run{Fixed degree $d\ge2$.} In the same model $S_2\to S_d$. Thus $L_d\to L_2$ for standard $d$. This is the lowest-cost transfer and a useful sanity check.
+\item \run{$\NP\ne\coNP$.} Test a formal sentence ruling out all NP algorithms for UNSAT. A perfect SAT searcher can decide SAT, then complement it. Verify the verifier encoding and proof inside $T$. Standard truth requires more than $\PP\ne\NP$.
+\item \run{$\NP\not\subseteq\PP/\mathrm{poly}$.} A perfect solver suggests circuits at every length by unrolling. Bound sizes including $|c|$, distinguish a global coefficient from a fixed size cutoff, and define circuit encodings on small lengths. Superpolynomial and fixed-size claims have different quantifiers. A model with simulated circuits must actually contain their descriptions.
+\item \run{Proof complexity.} A SAT decider would give a polynomially bounded proof system for tautologies. Test existential proof systems separately from a specific system such as Extended Frege. An implication to a lower bound against a particular proof system cannot be presumed [13].
+\end{enumerate}
+\hd{Literature replication before any novelty claim}
+Compare the sentence, class, quantifier order, proof theory and proof direction to [17--22]. A theorem that one theory is consistent with a circuit lower bound excludes a proof of its negation. It does not exclude a proof of the lower bound. When a result is intuitionistic, explain any proposed classical transfer. Record the first failed hypothesis rather than substituting the nearest theorem.
+\pge{15}{STRONG THEORY TEAM}{ZFC and PA require a different bridge}
+\hd{A hard boundary}
+An FP refuter follows from a proof in the universal theory by its special syntax. PA and ZFC admit much stronger reasoning. They can prove total search principles whose shortest witnesses have superpolynomial length, for instance requiring a string of length $2^{|x|}$. There is no general FP extraction step here. In particular $\U$ contains true universal sentences beyond any fixed effective sound theory. It is not a rung in a simple inclusion chain ending in ZFC.
+\hd{A calibration exercise with a complete conditional argument}
+Let $T$ be PA or ZFC with its usual effective axioms, assumed consistent. Choose a Rosser sentence $\rho_T$ expressed as nonhalting of an explicit search machine $M$ looking for a counterexample to a primitive-recursive universal predicate. The formalization must prove the equivalence in $T$. By Rosser's theorem neither direction is provable [14]. Choose an explicit language $H\in\mathsf{EXP}\setminus\PP$ via a time hierarchy construction whose proof is formalizable in $T$ [15]. Define
+\[
+ H_M=\{x\in H : M\text{ does not halt in its first } |x|\text{ steps}\}.
+\]
+In $T$, if $M$ never halts, $H_M=H$. If it halts, $H_M$ is finite and therefore in $\PP$. Hence $T$ proves $(H_M\notin\PP)\leftrightarrow\rho_T$, giving independence for this engineered language. Only a bounded simulation is needed at run time. The bounded cutoff must be the same in both formal proofs. Ask the agent to supply the index, arithmetization and formal proofs of finite-language membership and the hierarchy instance.
+\hd{A matched SAT control}
+Take $T'=T+(\PP\ne\NP)$ and assume it consistent. Use the Rosser machine for $T'$. Gate $V(F,a)$ on nonhalting through $|F|$ steps. In $T'$ the gated $L_2$ is equivalent to the Rosser sentence. In the halting branch use one finite prefix tree with stored answers for all finitely many satisfiable formulas, under the native clock. In the other branch apply separation. Thus the gated sentence is independent even over $T'$, hence over $T$. Its verifier presentation encodes the independence. This says nothing about independence of the ungated sentence over $T$.
+\focus{\textbf{Natural-target gate.} Continue toward ordinary SAT in PA or ZFC only with a new model construction or a restriction on proofs of that exact sentence. A computational oracle, a changed verifier, or independence in a weaker theory is insufficient [16].}
+\pge{16}{PROGRAM MANAGEMENT}{Phases and decision gates}
+The sequence below is dependency-driven. Each cycle is a proposed unit of review, not a prediction of discovery time. No later claim inherits a lemma solely because its assigned cycle has ended.
+\hd{Phase 0. Freeze the experiment (cycle 1)}
+Logic and verification owners implement the page 3 specification independently. Agree on invalid codes, pair encoding, clocks and outputs, then compare trace logs for boundary cases. The geometry owner records the difference between site, source, label and projection. Gate: two matching implementations on golden cases, or an explicit change log and a new model identifier.
+\hd{Phase 1. Establish benchmarks (cycles 2--3)}
+Run G and E in parallel. Reproduce pages 7--9. L checks the universal lemma independently. R rebuilds the search schedule. D starts an adversarial seed suite. Gate: a proof of one exact operational equality, a failed transfer with a trace, and a written accounting of the interpreter. If the simulation is incomplete, all downstream decoder claims are conditional.
+\hd{Phase 2. Build and attack algorithms (cycles 4--6)}
+E and R implement one packet compiler and one predictor on ordinary CNF. A measures both branches of the batch construction. D tries projection reductions. X searches for oracle or explicit-code counterexamples. Gate: a uniform decoder with a strict exponent saving on a declared infinite family, or a minimal family defeating the proposed argument. An empirical trend alone does not advance a theorem.
+\hd{Phase 3. Force an actual win (cycles 7--9)}
+Choose a route only after the phase 2 evidence. For recovery, force a favorable representation on an actual refuter output. For generation, prove a cost contradiction at the correct input scale on every branch. For the seed strategy, prove verified extraction on all yes-inputs when the interaction is accurate. Gate: eliminate every unproved arrow in at least one complete reduction, or publish the strongest delimited obstruction and keep the main goal open.
+\hd{Phase 4. Transfer and publish (cycle 10 onward)}
+L and a fresh reviewer replay the proof with no shared informal lemmas. Validate the stronger-theory translations independently. Z delivers the calibration example regardless of the main result. Separate mathematical review, executable testing and proof-assistant status. Submit only claims supported by the weakest required assumptions.
+\focus{\textbf{Allocation suggestion.} Start with four owners covering G, E, L and R. Add a seed specialist, a generation specialist and a skeptical reviewer as capacity permits. Reserve strong-theory work for a separate owner or a later cycle.}
+\pge{17}{TASK CONTRACTS}{Work orders and dependencies}
+One agent may hold multiple roles, but should never serve as the sole reviewer of its own theorem. Each row names a concrete artifact. Use the companion work orders if available, or create the same files from these instructions.\par
+\small
+\begin{tabular}{@{}p{.17\linewidth}p{.77\linewidth}@{}}
+\toprule
+\trow{L / P0}{\textbf{Logic.} Start now, pages 3--5. Write \texttt{logic.md} with the sentence, truth proof, two witnessing directions, hull construction and exact use of soundness. After review test pages 14--15. Hand the required quantifiers to D and R.}
+\trow{G / P0}{\textbf{Geometry.} Start now, pages 6--8. Write \texttt{geometry.md} and \texttt{collisions.json}. Prove the tree theorem, inversion and counterexamples. Deliver a precise cost interface to E. Use exact integer weights before floating-point plots.}
+\trow{E / P0}{\textbf{Execution.} Start counterexamples now. After G, implement \texttt{packets.py} and \texttt{simulation.md}. Count buffering, cursor movement and control. Produce one uniform decoder and one failing layout. Give the exponent ledger to R.}
+\trow{R / P0}{\textbf{Recovery.} Audit page 11 first. Write \texttt{recovery.md} and a testable decoder design. After E, show the strict inequality with all bits charged. Request an actual-response stress test from X.}
+\trow{D / P1}{\textbf{Hard seeds.} Start from page 5 independently of G. Write \texttt{seed.md}. Try restrictions and selectors with unrelated outputs. Supply the forced-projection proof or one escaping pair with a replayable failure trace.}
+\trow{A / P1}{\textbf{Archive and generation.} After R's interface is fixed, implement \texttt{batches.py} and \texttt{generation.md}. Log total time, per-pair time, program lengths and lag. Include the long branch, even if all tests stay short.}
+\trow{X / P0}{\textbf{Adversarial review.} From day one, own \texttt{objections.md}. Independently implement golden cases, construct cheap adversaries, check arithmetic and investigate the oracle test. Record the narrowest objection. Do not assume a conjecture false because a route fails.}
+\trow{Z / P2}{\textbf{Strong theory.} After L, write \texttt{scope.md}. Give the exact gated sentence, one arithmetization and a proof-direction table for PA, ZFC and the target weak systems. Detect any change of theorem under recoding.}
+\bottomrule
+\end{tabular}
+\normalsize
+\hd{Integration protocol}
+The coordinator owns \texttt{claims.csv}. Each claim lists a version, dependencies, exact hypothesis, conclusion, reviewer and status. Merge statements only when their machine, quantifiers, history access and exponent budgets agree. A failed dependency marks every downstream result conditional until repaired.
+\pge{18}{QUALITY ASSURANCE}{Reproducibility and the first review}
+\hd{Run the finite checks}
+The companion \texttt{checks.py} uses Python 3.10+ and the standard library. It exercises support reconstruction, cut collisions, weighted trees, the native encoder and verifier, and small repair paths. Run \texttt{python checks.py}. It checks finite identities and a reference implementation, not asymptotic proofs. A team without the package should reconstruct these controls.
+\begin{enumerate}
+\item On four labeled vertices enumerate the two systems on page 8. Compare every cut, all projections and the inverse coefficients. Verify a support of three sites over a three-edge star. The cost is the sum of the lengths of the edges actually spanned.
+\item A one-state table with every transition accepting and appending 1 succeeds on $(x_1)$ in one step and fails on $(\neg x_1)$. Reversing the output reverses the tests. Accepting an empty output succeeds on the empty conjunction. Reject invalid codes, reserved fields and malformed pairs.
+\item With an empty input the deadline is four. Run chains that halt at steps four and five. An accepting state alone cannot repair a wrong witness length. The pair $1^{|F|}0Fa$ must retain all leading zeros.
+\item On three variables build all distinct nonempty clauses without repeated variables or tautologies. Choose sets of one to three clauses. For each satisfying target and start word replay a repair path independently. Validate that some choice reaches a solution within the initial Hamming distance.
+\end{enumerate}
+\hd{Mandatory proof record}
+State the formal theorem and its negation. Identify which parameters are fixed before a table, history or input is chosen. Give a cost row for description bits, arbitrary advice, construction, movement, local processing, search and verification. Report best known counterexample and why it does or does not apply. Archive input seeds, commands, expected output and tool versions. Proof-assistant work should begin with the finite identities and term-selection argument. No imported theorem without matching hypotheses.
+\hd{First review questions}
+Can the selector choose a different failure? Can the machine choose a different witness? Can it preload, reorder or recompute? Can a single guessed bit encode the entire missing choice? Does the bound concern an actual run, an aggregate, a fixed layout or all implementations? Is the logical implication available inside the stated theory? For any unresolved answer record an open dependency.
+\focus{\textbf{Release policy.} Distinguish a finite check, a proved restricted theorem, a conditional transfer and an open goal. A full independence claim needs both nonprovability directions for one fixed sentence and theory.}
+\pge{19}{SOURCES I}{Foundations and verification map}
+\small
+Titles and source descriptions link to papers or stable records. The ATG sources are preprints. The only geometric laws needed for the initial work are the shared-index normalization and additivity on products. The proofs of the tree and projection identities are given on pages 7--8.
+\src{1}{https://doi.org/10.1145/800157.805047}{S. A. Cook, The Complexity of Theorem-Proving Procedures (1971).} SAT completeness background. Check the individual encoding translation separately.
+\src{2}{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/marktoberdorf95/paper.pdf}{S. R. Buss, Bounded Arithmetic and Propositional Proof Complexity.} Universal presentations, witnessing and proof systems. For the specific sentence here page 4 uses a direct compactness proof.
+\src{3}{https://www.karlin.mff.cuni.cz/~pich/pcpba.pdf}{J. Pich, Logical Strength of Complexity Theory and a Formalization of the PCP Theorem in Bounded Arithmetic.} Theorem 3.1 on Cook--Levin in $\PV$. Check parameter handling and unary renaming in our instantiation.
+\src{4}{https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026}{OpenAI, Arithmetic tensor geometry (11 December 2026).} Shared indices, normalized geometric value and a two-error approximation model.
+\src{5}{https://github.com/openai/math/tree/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026}{OpenAI, Simultaneous adelic comparison and arithmetic tensor geometry (14 December 2026).} Placed functionals and arithmetic comparison. Verify definitions before using stronger inequalities.
+\src{6}{https://hexagonmath.org/pdf/2612.04265v1}{T. Eto, The Integers We Thought We Knew (2026 preprint).} Section 3 distinguishes the shared-label law from the full spectral sum law.
+\src{7}{https://doi.org/10.4230/LIPIcs.CCC.2026.36}{J. Alman and B. Li, Asymptotic Rank Speedup Theorems, Revisited (CCC 2026).} Section 4 recalls Strassen's calculus and normalization on diagonal tensors.
+\src{8}{https://caltechconf.library.caltech.edu/180/1/CDThompson.pdf}{C. D. Thompson, Area-Time Complexity for VLSI (1979).} Geometric bisection lower bounds in a specified hardware model.
+\src{9}{https://arxiv.org/abs/1401.1059}{P. Grover, Information-Friction and its Implications on Minimum Energy Required for Communication.} A comparison model for charging bit-distance.
+\src{10}{https://doi.org/10.1145/321356.321362}{F. C. Hennie and R. E. Stearns, Two-Tape Simulation of Multitape Turing Machines (1966).} The logarithmic simulation factor. Audit the finite port interface separately.
+\src{11}{https://www.mathnet.ru/eng/ppi914}{L. A. Levin, Universal Sequential Search Problems (1973).} Universal search background. See also \href{https://www.scholarpedia.org/article/Universal_search}{Scholarpedia, Universal search} for description-length weighting.
+\src{12}{https://doi.org/10.1137/0204037}{T. Baker, J. Gill and R. Solovay, Relativizations of the P =? NP Question (1975).} General oracle methodology, not the specific oracle claim on page 13.
+\normalsize
+\pge{20}{SOURCES II}{Independence literature and claim status}
+\small
+\src{13}{https://www.cs.toronto.edu/~sacook/homepage/cook_reckhow.pdf}{S. A. Cook and R. A. Reckhow, The Relative Efficiency of Propositional Proof Systems (1979).} Distinguish existence of polynomially bounded proof systems from bounds for one fixed system.
+\src{14}{https://plato.stanford.edu/entries/goedel-incompleteness/}{Stanford Encyclopedia of Philosophy, G\"odel's Incompleteness Theorems.} Background for the Rosser improvement and the consistency assumptions on page 16.
+\src{15}{https://theory.cs.princeton.edu/complexity/book.pdf}{S. Arora and B. Barak, Computational Complexity: A Modern Approach, draft, Chapter 3.} Time hierarchy background for the engineered language example.
+\src{16}{https://www.scottaaronson.com/papers/indep.pdf}{S. Aaronson, Is P Versus NP Formally Independent?} Background and limitations of oracle and formal independence analogies.
+\src{17}{https://doi.org/10.46298/theoretics.24.3}{L. Chen, C. Jin, R. Santhanam and R. Williams, Constructive Separations and Their Consequences (2024).} Start here for the broader refuter literature. Their algorithm and length parameters must be compared to page 3.
+\src{18}{https://arxiv.org/abs/2404.11841}{L. Chen, J. Li and I. C. Oliveira, On the Unprovability of Circuit Size Bounds in Intuitionistic $S^1_2$.} Fixed polynomial lower bounds for co-nondeterministic circuits in an intuitionistic theory. Do not move this conclusion to classical $\PV$.
+\src{19}{https://arxiv.org/abs/2305.15235}{J. Li and I. C. Oliveira, Unprovability of Strong Complexity Lower Bounds in Bounded Arithmetic.} Strong average-case lower bounds and higher levels. The formula class and rate matter.
+\src{20}{https://arxiv.org/abs/1905.12935}{J. Byd\v zovsk\'y, J. Kraj\'i\v cek and I. C. Oliveira, Consistency of Circuit Lower Bounds with Bounded Theories.} Fixed exponents and the difference between consistency and independence.
+\src{21}{https://arxiv.org/abs/2303.01016}{A. Atserias, S. Buss and M. M\"uller, On the Consistency of Circuit Lower Bounds for Non-Deterministic Time.} Compare their $V^0_2$ and NEXP result with the next entry.
+\src{22}{https://arxiv.org/abs/2604.25251}{A. Atserias and M. M\"uller, From G\"odel Incompleteness to the Consistency of Circuit Lower Bounds (2026 preprint).} Consistency of $S^1_2$ with $\mathsf{EXP}\not\subseteq\PP/\mathrm{poly}$. A consistency result alone does not supply the opposite model.
+\hd{Status of the program's own claims}
+\run{Derivations to audit:} the universal proof contract, the tree theorem, profile inversion, window reductions and the gated control. \run{Prior internal drafts:} the local-access recovery construction, adaptive batches, induction upgrade and common-oracle barrier. Treat these as provisional even where a proof outline is supplied. \run{Open:} forcing an inexpensive recovery on actual replies, the unbounded list hypotheses, $\No$ under separation, and natural strong-theory independence. No bibliography item is asserted to establish these open steps.
+\end{document}

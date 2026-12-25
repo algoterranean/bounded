@@ -1,0 +1,29 @@
+920a90ddc928c45a2915d594d5c866c51ec5bdf66851f48a94c804bc6dd40ed1  PaperIISourceRecursionShift.lean
+e519137dd027f6466749983232646deefab72f507b3365e91c2f26bca6bbc131  PaperIISourceRecursionReset.lean
+de5e7aebe53119f13c25e8eb2758dedc28894682e034ed427eca4bdbdf4e6b4a  PaperIISourceRecursionVirtualRun.lean
+research/atg/formalization/PaperIISourceRecursionShift.lean:96:54: warning: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.SourceRecursionShift.lift_cfg' does not depend on any axioms
+'ATG.PaperII.SourceRecursionShift.start_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionShift.shifted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionReset.separated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.packed_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.at_sector' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.reset_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.back_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionReset.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+'ATG.PaperII.SourceRecursionVirtualRun.virtual_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionVirtualRun.shape_heads' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionVirtualRun.shape_input' does not depend on any axioms
+'ATG.PaperII.SourceRecursionVirtualRun.start_shape' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceRecursionVirtualRun.lift_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionVirtualRun.virtual_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceRecursionVirtualRun.virtual_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+fad6078e10795d53b31854030def0b51be36ef2016ba156b69d51530022f2e05  PaperIISourceRecursionPhysicalStep.lean
+'ATG.PaperII.SourceRecursionPhysical.packed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

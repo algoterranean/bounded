@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMFiniteClock.source_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.scanRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.finishScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.rewindRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.ticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.wrapperRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFiniteClock.clock_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]

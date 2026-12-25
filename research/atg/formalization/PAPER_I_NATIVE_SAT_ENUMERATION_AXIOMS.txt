@@ -1,0 +1,5 @@
+'PaperI.NativeSATEnumeration.bitsValue_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATEnumeration.bitsValue_zeros' depends on axioms: [propext]
+'PaperI.NativeSATEnumeration.bitsValue_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATEnumeration.next_none_max' depends on axioms: [propext, Quot.sound]
+'PaperI.NativeSATEnumeration.next_some_value' depends on axioms: [propext, Quot.sound]

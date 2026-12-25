@@ -1,0 +1,119 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIIInterpreterSyntacticChain.proofIncl_iff_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.models_separate_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.proofIncl_equiv_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B1_provable_iff_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_provable_iff_fixed_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_proof_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_strict_syntax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_syntax_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_syntax_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_stage_proof_iff_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterSyntacticChain.B_grant_provable_iff_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_model_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_proof_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.upper_model_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.upper_proof_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.anchor_contains_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_one_anchor_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_one_anchor_proofs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.anchor_mod_theory_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_power_provable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularStages.lower_contains_B_of_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterModularStages.B_one_upper_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.base_into_lower' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.base_into_upper' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.base_into_B' does not depend on any axioms
+'ATGPaperIIIInterpreterModularOmission.anchor_into_upper' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.B_into_upper' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.lower_contains_guard' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.grant_inclusion_iff' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.anchor_inclusion_iff' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.upperAug_to_modUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.upper_omit_opposite_guard_proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.upper_omit_opposite_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.anchor_omit_opposite_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterModularOmission.upper_omit_opposite_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.anchor_omit_opposite_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.distinct_lower_incomparable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.distinct_upper_incomparable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.lower_cross_upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.cross_upper_never_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.lower_pure_B_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.pure_B_never_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.pure_B_upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.upper_never_pure_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.upper_strict_syntax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCrossPlacement.lower_strict_syntax_proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.strict_compose' does not depend on any axioms
+'ATGPaperIIIInterpreterFullPrimeChain.strict_precompose' does not depend on any axioms
+'ATGPaperIIIInterpreterFullPrimeChain.lower_strict_syntax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.lower_strict_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.lower_strict_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.anchor_strict_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.upper_strict_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.lower_upper_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.lower_dense_mediant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterFullPrimeChain.upper_dense_mediant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.anchor_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.B_anchor_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.lower_other_anchor_incomparable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.directed_proof_union' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.cofinal_cross' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.cofinal_mono' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.proper_union_finite' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.pure_proper_union_omit_TV0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.lower_proper_union_omit_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterProperUnions.upper_proper_union_omit_TV0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePath_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePathConseq_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIIInterpreterPrimePathCardinality.primePathConseq_countably_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0
+4ccaa95d67d86b7b3789867a87249118b58c9fe88fe20386be971ee3e4706d89  PaperIIIInterpreterSyntacticChain.lean
+fd36aaee7b7d3c37581f859617b134a672de15e37a23838ad48d6fe7e7862e37  PaperIIIInterpreterModularStages.lean
+3c843005623fe111df68c1802afdc7e6a4f9194f5e5563612be0961eef4bedbd  PaperIIIInterpreterModularOmission.lean
+95e92a16943c6d0866b09bd11590c0c157e7719955703009ed2665b240c0c05b  PaperIIIInterpreterCrossPlacement.lean
+c9d4f0d71f7adba3d4c5be412433922122351766850e4d3be80b23474b18ba31  PaperIIIInterpreterFullPrimeChain.lean
+ba11cd126a5817864510a46e854938a3fcab760323dbe461637ec0b4a26105f5  PaperIIIInterpreterProperUnions.lean
+8d49387c10e1a9051b04c7b8f9e60aeb85864e487a680b95aec3cbde8c30db5b  PaperIIIInterpreterPrimePathCardinality.lean
+8dc34b44fe096a066df49d1ab5dd28442c431edd5429d2a93d2dca80fe27ff8c  verify_paperIII_interpreter_syntactic_chain.sh

@@ -1,0 +1,117 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerBasic.lean:39:55: warning: This simp argument is unused:
+  Nat.add_sub_cancel
+
+Hint: Omit it from the simp argument list.
+  simp only [̵c̵o̵n̵s̵t̵S̵p̵e̵c̵,̵h̵h̵,̵i̵f̵_̵t̵r̵u̵e̵,̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵,̵z̵e̵r̵o̵T̵a̵p̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵N̵a̵t̵.̵z̵e̵r̵o̵_̵a̵d̵d̵,̵N̵a̵t̵.̵m̵i̵n̵_̵z̵e̵r̵o̵,̵P̵C̵M̵R̵i̵g̵h̵t̵.̵s̵e̵t̵_̵s̵a̵m̵e̵]̵[̲c̲o̲n̲s̲t̲S̲p̲e̲c̲,̲ ̲h̲h̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲ ̲z̲e̲r̲o̲T̲a̲p̲e̲,̲ ̲N̲a̲t̲.̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲m̲i̲n̲_̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲P̲C̲M̲R̲i̲g̲h̲t̲.̲s̲e̲t̲_̲s̲a̲m̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerBasic.lean:40:19: warning: This simp argument is unused:
+  Nat.min_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [constSpec, ̲hh, ̲if_true, ̲moveInput, ̲moveHead, ̲Nat.add_sub_cancel, ̲zeroTape,
+        Nat.zero_add,N̵a̵t̵.̵m̵i̵n̵_̵z̵e̵r̵o̵,̵ ̲PCMRight.set_same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerBasic.lean:42:47: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [digit, ̲appendAction,̵h̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ProducerBasic.const_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.const_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.le_pow' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProducerBasic.const_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.const_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.unary_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.unary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.unary_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.unary_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerBasic.unary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.pair_marked_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.finite_list_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.mword_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.Fword_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.baseword_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.unaryMarked_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.query_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.memberFunction_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.memberList_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.acceptance_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.failureFunction_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.failureList_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.produce_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerAssembly.produce' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerPower.lean:116:17: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [cfg2,h̵ ̲m,̵m̵oveInput, ̲moveHead, ̲appendAction, ̲A, ̲B]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerPower.lean:119:17: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [cfg2,h̵ ̲m,̵m̵oveInput, ̲moveHead, ̲appendAction, ̲A, ̲B]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ProducerPower.drainPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerPower.drainRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerPower.clock_emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerPower.power_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerPower.power_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerClockFields.lean:77:10: warning: This simp argument is unused:
+  mark
+
+Hint: Omit it from the simp argument list.
+  simp [m̵a̵r̵k̵,̵unmark, ̲h, ̲List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerClockFields.lean:98:37: warning: This simp argument is unused:
+  hlt
+
+Hint: Omit it from the simp argument list.
+  simp [List.getElem_append_left, ̲hlt̵,h̵l̵,̵ ̲show j̵j̲ ̲≠ ̲v by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIProducerClockFields.lean:101:14: warning: This simp argument is unused:
+  List.getElem_append_left
+
+Hint: Omit it from the simp argument list.
+  simp [List.getElem_append_l̵e̵f̵t̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵_̵a̵p̵p̵e̵n̵d̵_̵right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ProducerClockFields.append_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.zeros_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.zeros_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.zerosOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.unary_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.unarySub_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.oneHot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.oneHot_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.clockRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerClockFields.clockRectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.parsed_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.cert_from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.memberList_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.acceptance_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.failureFunction_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.failureList_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.produce_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceReduction.producer_from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.list_flat' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.flat_bits' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.flatMap_eq' depends on axioms: [propext]
+'ATG.PaperII.ProducerTraceLayout.flat_cells' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.flat_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.flat_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.actual_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.trace_from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProducerTraceLayout.producer_from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRemaining1055Rows.Remaining.to1055' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRemaining1055Rows.concrete_pcm_lcc_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

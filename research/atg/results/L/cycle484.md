@@ -1,0 +1,70 @@
+# L484 — permutation-invariant tensor contraction of the actual finite PV diagrams
+
+Cycle 484. Dependencies L468, L476, PI203 padded/direct-term finite exact bad types, E477 conditional coherent-path obstruction. The original full unrelativized PV language, actual native W and padded-clock clauses remain unchanged. This gives an exact finite counting/contraction normalization and a concrete structural limit of the naive congruence factor graph. It does not establish a width bound or satisfiability for all actual stages.
+
+## 1. Actual finite factors and finite-domain count
+
+Fix one actual finite ground stage of L468/PI203. Let S be its finite set of genuine ground terms (including subterms), n=|S|≥1, and A its set of distinct non-equality ground predicate atoms (including the harmless enumerated ones if present). All ground PV axiom instances and genuine padded-clock/direct-term bad clauses are retained in their complete quantifier-free Boolean form. There is no altered primitive computation or omitted disjunctive clause.
+
+For an ordinary positive integer K, replace each term's *value class* by a color X_t∈[K]. These are abstract domain labels, **not actual standard numerical values of t**, so the distinguished arithmetic zero and one, for example, are variables' term colors subject to their original arithmetic equations/disequations. Give each predicate atom a Boolean variable P_alpha. Build the following 0/1 factors:
+* for each actual imposed quantifier-free ground formula, its truth under atom substitution t=u ↦ [X_t=X_u] and predicate atom ↦ P_alpha;
+* for each pair of actual terms f(t_1,...,t_r), f(u_1,...,u_r) with the same function symbol, the implication
+      (AND_i [X_(t_i)=X_(u_i)]) -> [X_(f(t))=X_(f(u))];
+* for each pair of non-equality relation atoms of the same symbol, the implication that identical argument colors force equal predicate bits.
+
+These are exactly L468's congruence constraints, with reflexive/symmetric/transitive equality guaranteed automatically by colors. All pair factors are included even when their syntax originates in distant local arithmetic derivations. The finite tensor contraction is
+
+   Z(K) = sum over X∈[K]^S, P∈{0,1}^A of product of ALL factors.
+
+No standard truth of L₂ or semantic FP hypothesis enters. The factor generator has polynomial size in the explicitly charged total stage syntax (the actual factor scopes and formulas, not a densely listed K^arity tensor). For a propositional formula factor its value is computed directly from the assignment to its scope, or split into ordinary definitional gates with the unique auxiliary gate valuation. The latter gates may be retained as extra Boolean variables; unique extensions leave counts unchanged.
+
+A summand equals one iff its abstract assignments determine exactly a consistent finite partial algebra satisfying the genuine ground stage. Indeed equality is color equality, every pair of occurring applications on equal input classes has equal result, and relational collisions excluded. Quotient the used colors to obtain the partial algebra as in L476. Conversely any such named-domain partial algebra with r used classes can be injected into [K] if r≤K. Arbitrarily complete undefined tuples if desired; completion choices are NOT counted by Z. Thus
+
+   Z(n)>0  iff  the actual L468/PI203 finite-stage CNF is SAT.
+
+A zero count is an actual stage obstruction and by PI203 implies original bare provability (metatheoretic extraction); positivity for every stage would imply bare nonproof. No step proves either uniform conclusion.
+
+## 2. Exact counting normalization by unlabeled partitions
+
+Let a_r be the number of pairs consisting of a partition of the n ground term names into exactly r classes and a Boolean truth assignment to the listed non-equality predicate atoms, such that all actual formula and congruence constraints hold. The partition specifies every equality; relation assignments with identical argument classes agree. Thus a_r counts named-ground diagrams, not isomorphism types after arbitrary permutations of term names, not proof witnesses, and not completions of unrecorded operations.
+
+A satisfying pair with r classes has exactly (K)_r=K(K−1)...(K−r+1) distinct injective color labelings (zero for K<r). All factor values are invariant under any common permutation of [K]. Hence
+
+   Z(K) = sum_(r=1)^n a_r (K)_r,        a_r≥0 integers.
+
+This is an exact integer polynomial in K of degree at most n, in the falling-factorial basis. In particular a_r can be recovered successively from Z(1),...,Z(n) by subtracting lower terms and dividing by r!. The least r with a_r>0 is the exact minimum number of distinct ground value classes required by that finite stage. It is not the minimum size of any full PV model, which need not be finite. Uniform finite feasibility can therefore be posed as the nonzero coefficient invariant at every actual stage. This is a tensor counting normalization independent of an arbitrary class labeling, with explicit nonnegative coefficients (no cancellations hiding satisfiability). It is not a new proof that a coefficient is positive.
+
+## 3. Exact symmetric separator DP without strong-gluing closure
+
+Make the **primal factor graph** on ground term color variables and predicate/definitional Boolean variables, with every complete factor scope a clique. Take any supplied tree decomposition of width w of this actual finite graph, and assign each factor to a bag containing its entire scope. Such bags exist because every clique of a tree-decomposed graph lies in a bag; alternatively require factor containment explicitly as part of the certificate. A standard finite nice decomposition into introduce/forget/join nodes with an empty root can be given as checked finite data, with factor multiplications at assigned bags. Bag occurrences of each variable must be connected. No decomposition or width is presumed for every actual stage.
+
+For any bag B, define an orbit state to consist of the exact partition π of its ground-term variables according to color equality and a bit assignment β to the Boolean variables in B. If π has more than K blocks, state impossible. All concrete color assignments to a bag with the same π are carried into one another by a permutation of [K]. All factors are invariant under that permutation, so the number of satisfying assignments to processed variables outside the bag **conditioned on any one concrete assignment realizing (π,β)** depends only on this orbit state. Store this conditional count N_B(π,β), not the sum over labelings of the bag itself.
+
+The exact transitions are:
+
+* leaf with empty bag: 1;
+* factor evaluation at its assigned bag: multiply by its actual 0/1 value. It depends only on equality partition and predicate bits since every original factor is permutation invariant;
+* introduce a variable: for each concrete bag orbit simply take the child count of its restricted orbit, with no multiplicity (the newly introduced value is conditioned/fixed);
+* forget a Boolean variable: sum the two child orbit values;
+* forget a term-color variable t: for parent partition π with b blocks, sum the child values for the b ways t equals an existing block, plus (K−b) times the value for t forming a new singleton (omit when K=b). For each concrete parent labeling these are precisely the K choices of color. Permuting unused colors while fixing active ones proves that every new-color choice has the same child value;
+* join identical bags: multiply the two child counts. Their private variable sets are disjoint by the connected-occurrence property, and every actual factor assigned once. Once concrete bag values fixed, choices in the two subtrees are independent, even if forgotten colors coincidentally agree across branches. No factor connecting those private variables has been omitted; such a factor would need a common bag and would prevent them being private on opposite sides.
+
+Induction establishes exact conditioned counts, hence the empty root yields Z(K). This is stronger than L476's strong-disjoint partial-algebra gluing in the presence of a valid factor decomposition: private classes may coincide through use of the same color in different subtrees, and may later be forced to coincide by explicit factors while still on a separator. No extra separator-closed exported partial function map is assumed, because ALL genuine function/relational congruence constraints are themselves factors with complete scopes. It would be unsound to apply these recurrences to a decomposition of only the syntax of each axiom while dropping the cross-application congruence factors. Mere syntax locality is not a width certificate.
+
+Each bag has ≤w+1 variables, so the number of orbit states is at most Bell(w+1)·2^(w+1)≤exp(O((w+1)log(w+2))). Each transition can be evaluated with polynomial overhead in w and actual factor syntax. Counts have bitlength at most O(n log(K+1)+|A|+number of definitional Boolean variables); all arithmetic is explicitly charged. For a supplied decomposition of size S_graph, fixed K=n or any represented K, this is exp(O(w log(w+2)))·poly(S_graph, staged syntax, n log(K+1)) time, not K^(w+1). In particular w log(w+2)=O(log S_0) at charged S_0 gives a polynomial exact finite feasibility/counting method. Repeating for K=1,...,n gives the above exact coefficient vector within a further polynomial factor. For feasibility alone one may use the Boolean OR/AND semiring but preserve the presence or absence of a new color (K>b). These are finite metatheoretic computations; no bounded-arithmetic totality of arbitrary tensor contraction or tree decomposition acquisition asserted.
+
+## 4. Actual-stage obstructions to naive fixed-color and fixed-width invariants
+
+There are two concrete limitations, not conjectural resource assumptions.
+
+**No uniform fixed finite domain.** If every actual stage were satisfiable using at most one fixed K abstract colors, the nested finite diagrams would yield an infinite coherent assignment of colors from that same finite palette and predicate bits, by the same finite-branching argument as L468. Its ground quotient would be a model of full PV₁ with at most K elements. But PV₁ proves every pair of distinct fixed ordinary numerals unequal (their literal finite arithmetic computations), so every PV₁ model has at least K+1 elements for every ordinary K. Contradiction. Thus if the actual all-stage feasibility target holds, the minimum r with a_r>0 is unbounded along the nested stages. Equivalently for each fixed K there is a finite stage that has Z(K)=0, regardless of whether other larger-color stages are satisfiable. This does not show a stage fails at K=n, and does not contradict the abstract finite-domain exact criterion. It rules out proving consistency by a uniform **fixed** tiny domain, even if local term values are not standard. The argument also applies to the truth-free padded/direct-term variants because it uses only eventual full PV instances, not generator length.
+
+**Unbounded naive all-pairs primal width.** In these actual staged diagrams, the enumeration eventually includes arbitrarily many syntactically distinct applications of a single fixed ordinary PV function symbol of positive arity (for example, successor applied to distinct numeral terms). Take any N such application terms. The full pairwise congruence factors compare every pair, with both application-result variables among the factor scope. Hence these N result variables form a clique in the unsimplified primal factor graph once all these terms and congruences enter. Its treewidth is at least N−1. Thus no uniform fixed width bound holds for this *literal unsimplified* factor graph across all stages, regardless of satisfiability; a useful asymptotic structural certificate needs a genuine factor reduction, alternate functional-table representation, growing charged width, or safe contraction of forced equalities. The example does not show large width after sound simplification (e.g. concrete standard numeral applications may be decidable), and no lower bound on optimized proof complexity follows. It is a concrete warning against inferring ground diagram treewidth from the unrelated narrow native-source replay geometry.
+
+For any supplied finite preprocessing, forcing a term equality proved by the actual imposed formulas is sound for feasibility and quotient counting if merged variables are identified, not independently counted. Removing a pairwise congruence factor is sound only if it follows from remaining actual constraints; a missed pair can force a concrete negative equality as in L476. Thus useful algebraic compression must preserve the original unrelativized operation consistency, not merely the genuine W evaluation circuit on ordinary inputs.
+
+## 5. Exact conditional target, scope, and finite control
+
+For a future actual stagewise construction, one can target positivity of a_r via the symmetric separator tensor recurrence, or give an actual factor-preserving reduction and certify the computed final nonzero root. One needs no computable coherent path across stages: E477's impossibility result for such paths is separate. A stagewise exact method with provably positive counts at every standard stage would establish the PI203 bad-type consistency and bare nonproof, demarcating the remaining real mathematical problem. Exact counting at individual stages, even a uniform algorithm with an arbitrarily growing width budget, is not by itself a proof of positivity at all stages. No actual all-stage SAT certificate, optimized width bound, or arbitrary proof-specific computation normalization is established.
+
+The finite control [orbit484.py](../../experiments/orbit484.py) compares the symmetric bag recursion to exhaustive labeled-color enumeration and unlabeled partition coefficients on finite ground-shaped formula/function/relation constraints, including a join example with forgotten colors shared across branches. It checks abstract finite algebra/tensor identities, not genuine all-stage PV consistency.

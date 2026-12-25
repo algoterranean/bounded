@@ -1,0 +1,19 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperINativeSATClauseRun.lean:117:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperINativeSATClauseRun.lean:130:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperINativeSATClauseRun.lean:117:16: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperINativeSATClauseRun.lean:130:16: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PaperI.NativeSATClauseRun.literals_run_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.open_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.close_read_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.close_read_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.clause_run_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.eof_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.NativeSATClauseRun.trial_scan_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

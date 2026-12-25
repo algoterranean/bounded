@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyPreparedReduction.validMark_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyPreparedReduction.prepared_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyPreparedReduction.verify_of_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]

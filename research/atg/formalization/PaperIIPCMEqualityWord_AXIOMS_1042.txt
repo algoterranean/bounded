@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMEqualityWord.terminal_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEqualityWord.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMEqualityWord.eq_word_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

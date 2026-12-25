@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMPairFull.pair_raw' depends on axioms: [propext]
+'ATG.PaperII.PCMPairFull.pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+# PI-39 to PI-41 · A logarithmic execution gap measures path existence
+
+PI, Cycle 35. [PI-34–35](boundary.md) define Q(N,s). Write L⁻_E and Q_E(N,s) with the program free. In this note h(u) is the bit length of a nonnegative number, zero for zero. Use the bounded power graph, its elementary laws and internal construction in [Z35](../results/Z/cycle35.md) and [L35](../results/L/cycle35.md). These need no axiom of total exponentiation.
+
+## PI-39 · Continuing a short success
+
+Path₁ is the scheme requiring the orbit from 0 of every total map on a≥1 vertices through every r≤a with r≤D h(a+2), one axiom for each fixed positive integer D. The path includes time zero. Code it by one-hot vertices and require exactly one in range at every step. Restriction from the full SinglePATH axiom of [VL](https://www.cs.toronto.edu/~pnguyen/studies/thesis.pdf#page=59) follows by comprehension.
+
+For every provably total polynomially bounded N,s with s(m)≤A+C h(m+2) provable for standard constants A,C, the theory V⁰+Path₁ proves
+
+    ∀E [ L⁻_E ↔ Q_E(N,s) ].
+
+In particular this holds in VL. Apply the short-word repair of PI-35. In the only nontrivial case the short success supplies static data and an initial segment of ℓ+1 steps on the long input. There remain d≤33+s steps. Use configurations containing a time, state, head positions, output length, and only the changes to the two work windows of radius d around the current heads at the checkpoint. The interval at a wall is truncated. Store each cell by a base-four digit for untouched or one of three written symbols. Untouched reads use the checkpoint or initial blank outside the visited range. Store newly appended bits in another number, or recover them at the unique length increments along the path.
+
+Each window uses at most 2d+1 digits. All place values through 4^(2d+1) have a polynomial bound in m+2 by the fixed logarithmic hypothesis. Bounded division and remainder extract and replace one digit. The full vertex set therefore has polynomial size in the supplied parameters. Comprehend a graph with an artificial vertex 0 leading to the packed checkpoint, actual one-step edges from valid vertices and self-loops on unused labels. Pad it to at least m+d+3 vertices. The d+1 transitions fit a fixed logarithmic bound in its size. Path₁ supplies the vertices. Bounded induction proves legality and adjacent consistency, then comprehension repacks the entire trace, including unchanged regions, frozen configurations and the original long input range. The full internal proof and arithmetic bounds are in Z35 and L35.
+
+The same construction continues any *supplied valid prefix* by a logarithmic number of steps within T. Conversely such a universal continuation scheme gives Path₁. Use one state per vertex, no head movements or changes and one transition to the successor on every scan. The time-zero tableau follows from the bounded power graph and binary digits of the header range. Give the input enough tautology blocks for the clock. Read off the states from the continuation. This argument alone would leave open how necessary Path₁ is when only failure witnesses may be used.
+
+## PI-41 · Exact converse from a pointwise SAT comparison
+
+Define A to be the single assertion
+
+    ∀E [ L⁻_E → Q_E(0,h(m+2)) ].
+
+Over V⁰, A is equivalent to the Path₁ scheme. Thus V⁰ + Q(0,h(m+2)) has exactly the strength of V⁰ + Path₁ + L⁻. This does not identify the implication between the two *universally closed* lower bounds with A. In particular one cannot assume L⁻ for every program from its truth for a constructed instance.
+
+**Converse.** This construction was proposed by [X35](../results/X/cycle35.md) and separately checked by L and Z. Fix a total map on a≥1 vertices and D as above. Put u=h(a+2), H=u+D+2 and q=(a+2)^{8(D+3)}. Use a trie answering every good formula of length through H. On longer inputs the machine enters the map module at vertex 0 at time H+2. It stays in that module forever, following the specified successor on every row without accepting. Use the actual absolute state offsets. Complete unused scan rows by legal rejections.
+
+The short trie and its correctness are available in V⁰. In particular 2^(H+1)≤2^(D+4)(a+2). Through depth i≤H use one plus a leading power convention, namely node identifier 2^i plus the value of the i path bits in fixed order. The digits of any supplied short word fit a number by bounded induction adjoining each next digit using its place value. This also converts any supplied satisfying assignment to a number below 2^M for its greatest index M≤n. Select the least verifying number for each good word of length n≤H by bounded search. Reserve H emission states per node and emit exactly M digits, accepting on the last, or accept directly for a satisfying empty answer. The capacity 1+(1+H)2^(H+1)+a fits q. Static width rows and the table are given by bounded arithmetic with digit tests as in L35b. The unique prefix identifier at time 1+i, the sentinel dispatch at n+2, digit positions through n+2+M and frozen tail specify a short success trace by comprehension for every good short pair. No unbounded computation tree is asserted to exist.
+
+Take H+1 copies of the ordered tautology with assignment 1. By induction on any *supplied* alleged success trace, its state at H+2 belongs to the module and remains nonaccepting thereafter. This proves L⁻_E internally without ever constructing an orbit. Apply A. The guaranteed short successes exclude n≤H, so the chosen Q witness must supply the positive prefix. At n>H both T and 2+h(m+2) are at least H+2+D u. Indeed h(m+2)≥8(D+3)(u−1)+1 and u≥2. Read the module states through the requested r steps. The width and transition rows agree with the constructed table by bounded increment uniqueness. This gives Path₁.
+
+## PI-40 · Paths can still leave counting unavailable
+
+Let LP denote the corresponding extension to r≤h(a+2)^D for every fixed D. Constants or extra graph padding can absorb constant factors. V⁰ does not prove Path₁. Otherwise term extraction by the pure AC⁰ hull of L22 would yield shallow orbit functions. Layer k=⌊log* W⌋ supplied permutations as a single total map on (k+1)W vertices, with absorbing last layer. Start at first point in the first layer. The path endpoint gives the permutation product entry ruled out by [Rossman §1.4](https://eccc.weizmann.ac.il/report/2024/107/download/#page=6).
+
+Nevertheless V⁰+LP cannot prove prefix parity and V⁰(2)+LP cannot prove NUMONES. Consequently V⁰+Path₁ and V⁰+LP are proper intermediate theories between V⁰ and VL. We assert neither strictness between these two nor the reverse separation from V⁰(2).
+
+**Proof.** Add path-output gates to the nonuniform classes of [PI-36](graded-traces.md). They supply all required short paths, with ordinary AC⁰ normalization of invalid inputs by selecting a first successor or defaulting to zero. On a total map, the bit for being at y after j steps is exactly the sum over walks of length j from zero to y of the products of their edge bits. Exactly one walk survives over all endpoints. This polynomial has degree ≤j over either field, even if an edge repeats. Its number of monomials is irrelevant. Use it as one exact gate polynomial on the true normalized input. Only the polynomially many actual circuit gates enter the error union bound. The polylogarithmic degree factor at fixed depth preserves the PI-36 contradiction for parity or majority. The same proof permits every proper intermediate trace stage on its own side of PI-36, retaining strictness with LP added to both compared theories. PI-37's power-envelope nonproof survives LP as well. See [L35](../results/L/cycle35.md) and [X35](../results/X/cycle35.md).
+
+## Local and global limitations
+
+At every PI-34 generator the marked pair of N+1 tautology blocks and answer 1 is present. The long run rejects in every standard realization. Require the same exclusion of successful traces in the ambient elementary extension and pass to the hull by bounded-number absoluteness. Equivalently any supplied success could be clipped, contradicting that construction's omission of **every** qualifying long prefix. Hence cofinally many programs satisfy L⁻_E but fail Q_E(N,s) there. The bare negation of Q_E alone would not give this information. For logarithmic divergent s, PI-39 therefore detects a missing path principle. The exact converse PI-41 uses N=0. Necessity for the near-square N of PI-34 remains open.
+
+There is also a conditional global comparison. Assume the robust simulation conclusion of [D28b](../results/D/cycle28.md) is false, for example that for some rational ε in (0,1) no uniform polynomial-time SAT machine with at most ⌊s^ε⌋ guesses, sound on all no instances, works on a robust set of lengths. This is an additional hardness assumption. Then T₀ proves L⁻ by contraposition of D28b, so the PI-34 model also satisfies the **universal** L⁻. Thus even V⁰+L⁻ cannot prove those Q(N,s) under that extra assumption. P ≠ NP alone is not known here to rule out the robust simulations.

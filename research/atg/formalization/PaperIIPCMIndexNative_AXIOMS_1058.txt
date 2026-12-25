@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMIndexNative.prefix_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexNative.head_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexNative.data_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexNative.data_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIndexNative.data_finish' depends on axioms: [propext, Classical.choice, Quot.sound]

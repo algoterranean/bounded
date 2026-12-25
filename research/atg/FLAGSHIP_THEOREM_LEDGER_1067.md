@@ -1,0 +1,9 @@
+# Cycle1067 flagship theorem ledger
+* Paper II actual negative R family, physical clean failure, horizon stable report, per-lane time bound and uniform variable descriptor fully constructed. Actual normalized C,x table, positive stage, literal query loader, negative adapter and candidate generation all verified owner-pass. Final only-PreExact theorem awaiting exact replay: one actual ordinary unsuppressed timed search-wrapper serializer, plus external original PCM and negated native clocked SAT.
+* Paper I conventional PneqNP-alone exact original L_d+ conditional independence in covered bare proper stages/union, previous C1066 complete, no new variant.
+* Paper I actual binary numeric cut, literal PV formation/axioms and open PIND model owner PASS; full one-sorted proof calculus and exact POW2 grammar transfer separate. No full binary PV1 independence claim until those close.
+* Paper I literal RUN↔one-hot functional SinglePATH arbitrary V0 model theorem, NFin↔PHP prior; remaining printed full W/RUN reversal scope to audit.
+* Exact owner PASS PCMOnlyPreSpec1067.literal_from_preSpec. Frozen standard axioms only. No arbitrary negative witness-program choice, represented common-controller premise, source/trace simulator premise, candidate generation or polynomial cap premise remains.
+* Independent PCMOnlyPreSpec1067 PASS, using original checked PCM hypothesis, negated actual native SAT lower premise, and actual unsuppressed PreExact native compiler. 
+* Actual literal WFin iff RUN∧PHP (arbitrary V0 models); both other WL variants iff RUN in V0+PHP, actual product proof and supplied full NUMONES from RUN. Direct internal NUMONES⇒PHP and exact conventional sequence encoding remain.
+FINAL independent 48 new modules/525 declarations, cumul 1481/11995. No active unresolved. Exact binary semantic model/pullback and DFA literal W reversal scoped; no unproved PV1 syntactic claim.

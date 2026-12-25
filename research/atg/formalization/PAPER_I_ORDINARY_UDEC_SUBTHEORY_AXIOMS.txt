@@ -1,0 +1,6 @@
+'PaperI.OrdinaryUDecSubtheory.ordinary_UDec_independent_subtheory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.OrdinaryUDecSubtheory.ordinary_UDec_independent_axiom_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

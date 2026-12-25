@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMFirstBitNormalized.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstBitNormalized.boolComp_of_wordComp' depends on axioms: [propext, Classical.choice, Quot.sound]

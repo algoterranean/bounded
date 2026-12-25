@@ -1,0 +1,8 @@
+'PaperI.StandardTokenRecovery.literalTokens_length' depends on axioms: [propext]
+'PaperI.StandardTokenRecovery.tokenMatch_append' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardTokenRecovery.tokenMatch_single' depends on axioms: [propext]
+'PaperI.StandardTokenRecovery.literal_token_match' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardTokenRecovery.literal_partition_tokens' depends on axioms: [propext, Quot.sound]
+'PaperI.StandardTokenRecovery.lit_unique_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardTokenRecovery.literal_partition_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.StandardTokenRecovery.clause_tokens_and_members' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PaperII.PCMChecker.permit_local_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMChecker.checker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

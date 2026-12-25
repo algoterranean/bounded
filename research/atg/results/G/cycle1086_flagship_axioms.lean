@@ -1,0 +1,31 @@
+import PaperIVSeries1084BinaryIndependence
+import PaperIVBalancedOriginalLOC1085
+import FiveRecordConsequences
+import RankOneModIndependence
+import PaperIVLocalDescriptor1081
+import PaperIVLocalBinary1080
+import PaperIVPrimeQuery1081
+import PaperIVCharTwoCount1081
+import PaperIVLocal1078Extension
+import PaperIVLocal1078ThreeInput
+
+#print axioms ATG.PaperIVSeries1084.binary_stationary_independence_TV0
+#print axioms ATG.PaperIVSeries1084.binary_stationary_independence_V0
+#print axioms ATG.PaperIVSeries1084.literal_reference_sound
+#print axioms ATG.PaperIVSeries1084.literal_reference_complete
+#print axioms ATG.PaperIVBalanced1085.internal_original_loc_sparse
+#print axioms ATG.PaperIVBalanced1085.comparator_fill_complete
+#print axioms ATG.FiveBoundedRecord.FiveSentence_TV0_independent
+#print axioms ATG.FiveBoundedRecord.FiveSentence_V0_independent
+#print axioms ATG.RankOneModCertificate.opposite_prime_rank_independence
+#print axioms ATG.RankOneModCertificate.opposite_prime_rankonly_independence
+#print axioms ATG.PaperIVLocal1081.symbolic_V0_proved
+#print axioms ATG.PaperIVLocal1081.symbolic_TV0_proved
+#print axioms ATG.PaperIVLocal1081.symbolic_not_flat_V0
+#print axioms ATG.PaperIVLocal1081.symbolic_not_flat_TV0
+#print axioms ATG.PaperIVPrimeConstruct1081.exact_searched_field_count
+#print axioms ATG.PaperIVLocal1078.all_matched_rows
+#print axioms ATG.PaperIVLocal1078.matched_in_quadratic_quotient
+#print axioms ATG.PaperIVLocal1078.finite_family_degree
+#print axioms ATG.PaperIVLocal1078.finite_family_witness
+#print axioms ATG.PaperIVCharTwoField1081.parity_true_field_query

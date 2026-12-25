@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMSourceSimulator.read_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSourceSimulator.write_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSourceSimulator.back_pass1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSourceSimulator.back_pass2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSourceSimulator.source_row_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSourceSimulator.simulated_step' depends on axioms: [propext, Classical.choice, Quot.sound]

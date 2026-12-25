@@ -1,0 +1,150 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.8in,headheight=16pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,array,booktabs,tabularx}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\usepackage{xcolor}
+\definecolor{navy}{HTML}{17344F}
+\definecolor{teal}{HTML}{14777C}
+\definecolor{muted}{HTML}{526577}
+\definecolor{light}{HTML}{EEF5F6}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=navy,pdftitle={ATG Research Retrospective: Cycles 230–788},pdfauthor={ATG Research Program}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted} ATG RESEARCH PROGRAM \enspace / \enspace RESEARCH RETROSPECTIVE}
+\fancyhead[R]{\sffamily\footnotesize\color{muted} 24 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted} Internal research assessment}
+\fancyfoot[R]{\sffamily\footnotesize\color{muted} \thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\result}[2]{\vspace{6pt}{\Large\sffamily\color{navy}\bfseries #1\enspace #2}\par\vspace{2pt}}
+\newcommand{\grade}[2]{{\sffamily\small\color{teal}\bfseries SIGNIFICANCE: #1\quad |\quad PUBLICATION: #2}\par}
+\newcommand{\labelled}[2]{\textbf{#1.} #2\par}
+\newcommand{\phead}[1]{{\huge\sffamily\bfseries\color{navy}#1}\par\vspace{4pt}}
+\begin{document}
+\thispagestyle{fancy}
+\vspace*{.35in}
+{\sffamily\bfseries\color{teal} STRATEGIC RESEARCH REVIEW \hfill CYCLES 230–788}\par
+\vspace{.13in}
+{\fontsize{33}{38}\selectfont\sffamily\bfseries\color{navy} Bounded Arithmetic,\\[3pt] SAT Independence, and\\[3pt] Algebraic Tensor Geometry}\par
+\vspace{.15in}
+{\Large\color{muted} Major advances, publication readiness, and research priorities}\par
+\vspace{.26in}
+Prepared for Patrick Sullivan \hfill 24 December 2026\par
+\vspace{.17in}
+\colorbox{light}{\begin{minipage}{.96\linewidth}
+\textbf{Bottom line.} Two credible publication candidates stand out: a strengthened switching-lemma independence hierarchy, and conditional conventional SAT-decision independence across the finite bounded-arithmetic hierarchy. The newest constructive obstruction and exact model characterization provide our clearest next routes toward conventional independence under the sole hypothesis $P\ne NP$.
+\end{minipage}}
+\vspace{.15in}
+
+\section*{Executive assessment}
+The original objective is to establish independence of meaningful computational complexity statements from natural bounded-arithmetic theories, using algebraic tensor geometry as a genuine source of proof techniques. The research has produced substantive advances in circuit restrictions, proof theory, conditional model constructions, and actual native execution analysis.
+
+\textbf{Crucial boundary.} We have not established that the conventional statement $P\ne NP$ is independent of $PV_1$ merely assuming $P\ne NP$. Nor have we proved $P\ne NP$ itself. A fixed quadratic SAT-search lower bound is weaker than the all-polynomial-exponents assertion. Standard-truth equivalence of two encodings does not automatically give equivalence provable in a weak theory.
+
+\textbf{Evidence standard.} This review groups the major theorem and methodology clusters since the Cycle 230 handoff through the Cycle 788 audit. Internal mathematical audits and finite native controls are not peer review, and the available Lean verification covers selected lemmas rather than every paper-level argument. Publication judgments are research assessments; priority and correctness require external specialist review.
+
+\vfill
+{\small\color{muted} Scope: ATG branch research records, integrated claim ledger, independently reviewed loop reports, and literature comparisons. Cycle and claim identifiers are provenance references, not journal citations.}
+\newpage
+\phead{I. The hierarchy results}
+\result{1.}{Simultaneous connectivity switching lemma}
+\grade{VERY HIGH}{STRONG ORIGINAL CANDIDATE}
+\labelled{Advance}{E316 (Cycles 314–322) strengthens the structured layered perfect-matching connectivity restriction of Beame, Impagliazzo and Pitassi. A simultaneous-family bound controls polynomial-size, constant-depth circuits augmented with arbitrary Boolean gates of subpolynomial fan-in. The hard computation is embedded into a genuine native SAT-search failure-trace request.}
+\labelled{Scope}{Unconditional nonprovability of the bare positive failure-trace sentence $L^+$ in each proper rational stage $V^0+B^\alpha$ ($0\le\alpha<1$) and their union. If the underlying quadratic search lower bound is true, in particular if $P\ne NP$, soundness rules out proofs of its negation as well. The theorem does not reach unrestricted parity/threshold circuits, $TV^0$, or $PV_1$.}
+\labelled{Assessment and next step}{The strongest potentially original standalone contribution. Establish the exact distinction from BIP's original switching argument, known locality-augmented circuit restrictions, and Pich's positive trace technique. Then investigate extensions to genuine unbounded parity and threshold gates. Two internal reviews support the stated result, not external priority.}
+
+\result{2.}{Dense and incomparable theory hierarchies}
+\grade{HIGH}{COMPANION TO RESULT 1}
+\labelled{Advance}{PI185, PI188 and intervening L/E results (Cycles 340–371) extend the rational-stage construction, including dense chains, slowly growing depth regimes, and specified incomparable two-parameter branches. The designated bare trace lower bound remains unprovable in the covered proper stages and their unions.}
+\labelled{Scope and significance}{This is a controlled family of intermediate theories, not a classification of every theory between $V^0$ and $TV^0$. Exact strictness and inclusion statements depend on the particular grid and its axioms. It exposes how proof strength can vary while a target statement remains unresolved.}
+\labelled{Recommendation}{Combine the strongest chain and incomparability results with E316. Stop adding artificial tiers unless they yield a natural complexity-theoretic characterization or a new separation technique.}
+
+\result{3.}{All polynomial exponents, rather than quadratic only}
+\grade{HIGH}{ESSENTIAL SUPPORTING THEOREM}
+\labelled{Advance}{PI191–194 (Cycles 394–410) considers an ordinary all-exponents positive trace formulation whose truth in the standard model is equivalent to $P\ne NP$. Internal implications transfer the existing weak-theory nonproof to the covered formulations.}
+\labelled{Limit and recommendation}{The first-order and two-sorted formalizations need not be equivalent inside a weak theory. Package this result with the hierarchy paper and use it to motivate the conventional decision bridge, rather than presenting the quadratic result as equivalent to $P\ne NP$.}
+\newpage
+\phead{II. Extent and novelty}
+\result{4.}{Uniform verified SAT acceptance in $PV_1/TV^0$}
+\grade{VERY HIGH MATHEMATICALLY}{PRIOR ART LIMITS NOVELTY}
+\labelled{Advance}{PI218 (Cycle 626; later refinements through L660) gives a direct finite-witnessing argument for unconditional nonproof of the exact native verified-acceptance lower statement. The standard-model truth of that statement is equivalent to $P\ne NP$.}
+\labelled{Prior art}{Samuel Schlesinger's publicly formalized Sazonov SAT development, dated 12 December 2026, already establishes a closely related broad uniform SAT acceptance result using an ultrapower method. Our finite proof differs, but the general theme is not a new headline result. The exact native acceptance statement is also not identical to ordinary total SAT decision since it does not require represented terminal behavior on negative inputs.}
+\labelled{Recommendation}{Credit the prior work and retain our alternate proof as a bridge or supporting result. Do not market the broad acceptance statement as a new theorem without a precise nontrivial distinction.}
+
+\result{5.}{Tower and Ackermann clock formulations}
+\grade{MODERATE}{APPENDIX / DEPRIORITIZE}
+\labelled{Advance}{PI219–220 (Cycles 642–650) extends conditional independence to precise succinct tower-clock variants over the finite bounded-arithmetic hierarchy and certain stronger Ackermann-indexed formulations reaching PRA and $I\Sigma_1$.}
+\labelled{Limitation}{These formulations can depend on the theory's inability to establish cofinality or totality of the clock representation. They are therefore materially more vulnerable to the objection that independence rests on the chosen wording rather than an intrinsic computational statement.}
+\labelled{Recommendation}{Keep the exact results in the archive. They are not the current flagship and should not consume further cycles absent an internal equivalence to a conventional formulation.}
+
+\result{6.}{Algebraic and tensor-geometric nonprovability criteria}
+\grade{HIGH METHODOLOGICALLY}{PROMISING, NOT YET A FLAGSHIP}
+\labelled{Advance}{PI203, G591, L692/Z697, L700/R702, G749/R750 and related results authenticate finite ground stages for the genuine universal source, express compatible supports through tensor and algebraic certificate conditions, and develop signed gluing and Hall-type transport. They establish precise distinctions between abstract satisfiability/cofinal compatibility and standard efficient refuters.}
+\labelled{Limitation}{A finite SAT instance, a low-rank support, or satisfaction of the first many ground stages is not an all-stage consistency theorem. The equivalence to absence of a provably correct selector does not imply absence of every standard polynomial-time selector (the stronger $\mathrm{NoRef}_2$ problem).}
+\labelled{Recommendation}{Retain the geometric infrastructure. A proof-complexity methods paper needs a distinct new invariant, meaningful benchmark or theorem; mere repackaging of Herbrand/CNF methods is insufficient. Aim the tools at the conventional proof barrier.}
+\newpage
+\phead{III. Conventional total decision}
+\result{7.}{Conditional ordinary independence across bounded arithmetic}
+\grade{VERY HIGH}{STRONG CONDITIONAL PAPER CANDIDATE}
+\labelled{Advance}{D656, Z757, Z764, Z779 and Z786 obtain actual ordinary polynomial-time total SAT decision/search model constructions under explicit additional hypotheses about deterministic SAT runtimes or local length, advice and error behavior. The constructions account for both positive and negative inputs, not simply verified affirmative acceptance. Several variants work throughout the finite bounded-arithmetic hierarchy and its union.}
+\labelled{Scope}{These are conventional-formulation conditional results, not $P\ne NP$-only theorems. Even if the additional hypotheses are compatible with $P\ne NP$, that compatibility is not supplied by $P\ne NP$ alone. Distinguish each precise hypothesis in any manuscript. Earlier exponential-clock arguments should not be used as substitutes.}
+\labelled{Publication and next step}{Promising as a standalone paper, pending a comparison with known model-theoretic and proof-complexity results and an evaluation of the assumptions' mathematical naturalness. The highest payoff is genuine hypothesis weakening, especially removal of all additional conditions beyond $P\ne NP$.}
+
+\result{8.}{Exact formulation and missing-clock model characterization}
+\grade{HIGH}{CORE MATERIAL FOR THE CONVENTIONAL PAPER}
+\labelled{Advance}{L755/E758/L759 identify internal equivalences between total decision and paired positive/negative acceptance, and between positive acceptance plus the appropriate represented stopping condition. L771/L778 normalize a total-model construction to a code with a missing enlarged clock and actual negative certificates. The latter isolates a localized SAT-negative extension-preservation and recursive saturation target. L785 extends partial totalization to every old-domain input in an elementary extension, while demonstrating why totality on new inputs does not follow automatically.}
+\labelled{Why it matters}{The research now has an exact obstruction, rather than a vague question about word choice. A model can accept every represented positive input while failing to have represented terminal traces on negative inputs. The stronger proof should address the missing negative certificate or establish the correct internal equivalence, not merely argue that two sentences agree on the standard natural numbers.}
+\labelled{Recommendation}{High-priority route. Seek either a construction of the precisely characterized genuine model or an impossibility theorem with a useful alternative. Negative results about general extension/saturation classes must not be mistaken for negative results about our particular SAT class.}
+\vfill
+\colorbox{light}{\begin{minipage}{.96\linewidth}
+\textbf{Formulation robustness test.} For each proposed statement, distinguish (i) external standard-model equivalence to $P\ne NP$, (ii) equivalence provable in the target theory, and (iii) transfer of nonprovability by a one-way internal implication. Only the second or an appropriately directed third justifies a claim across formulations.
+\end{minipage}}
+\newpage
+\phead{IV. The active frontier}
+\result{9.}{Geometric analysis of genuine witnessing protocols}
+\grade{HIGH STRATEGICALLY}{SUPPORTING MATHEMATICS}
+\labelled{Advance}{E765–787 develop the witness-checked stopping (WTS) interface, finite repeated-key stabilization, permanent verified-witness ledgers, primal/incidence separator tensor methods, and low-complexity witness synthesis. E783 allows actual early materialization of selected stable affirmative histories; D784 removes exact trimmed-history-length uncertainty for a specified layout using an actual marker computation. E787 adds an indexed witness-circuit-size obstruction alongside structural width and actual resource limits.}
+\labelled{Scope}{The arguments constrain specified proof term classes using genuine native replies. They do not cover unrestricted adaptive dependence on unseen active execution history. The new circuit-size/width conditions are restricted necessary escape conditions; they are not unconditional SAT lower bounds.}
+\labelled{Recommendation}{Retain the lines that attack the actual adaptive feedback, including geometry of the composed evaluator and verifier. Do not spend cycles on isolated local experiments without a stated closure theorem or falsifiable structural hypothesis.}
+
+\result{10.}{Uniform constructive consequence of a lower-bound proof}
+\grade{POTENTIALLY VERY HIGH}{PROMISING NEW THEOREM; NOVELTY OPEN}
+\labelled{Advance}{Z786: if $PV_1$ (or the corresponding genuine universal $VPV$ transport) proves the conventional negative total-decision sentence or the negative WTS sentence, then for every fixed standard $k$ there exist a single polynomial-time map $G_k$ and a threshold $N_k$. For every ordinary test-program description $b$ and auxiliary string $x$ with $|b|+|x|\ge N_k$, $G_k(b,x)=(F,a)$ supplies a genuine marked satisfiable formula $F$ with verifying assignment $a$ on which the test program $b(F,x)$, clocked for $(|b|+|F|+|x|+2)^k$ steps, fails to return any verifying assignment.}
+\labelled{Significance}{A proof of the conventional lower bound would therefore yield a constructive standard complexity consequence: efficiently generating witnessed counterexamples uniformly against arbitrary fixed-clock programs. Standard $P\ne NP$ supplies the existence of failures, not this particular efficient uniform generator. A suitable no-generator hypothesis suffices for nonproof. It has not been established from $P\ne NP$ alone.}
+\labelled{Publication and build}{Potentially an important standalone proof-complexity theorem or central result within the conventional paper. Compare with existing feasible witnessing, constructive hardness, student–teacher protocols and refuter results before claiming novelty. Investigate whether the generator contradicts a known principle, or whether its existence and $P\ne NP$ can be separated or proved compatible. X788 internally reviewed the argument within the stated scope.}
+\newpage
+\phead{V. Research and publication plan}
+\begin{tabularx}{\linewidth}{@{}p{.20\linewidth}X p{.27\linewidth}@{}}
+\toprule
+\textbf{Allocation} & \textbf{Focus} & \textbf{Success criterion}\\
+\midrule
+65\% & Conventional independence: Z786, L771/L778/L785 and unrestricted WTS & Remove an extra hypothesis or close a precise proof/model obstruction.\\
+25\% & E316 plus ordered independence profiles and all-exponents transfer & Self-contained manuscript, expert-level novelty and proof audit.\\
+10\% & Conditional total-decision independence & Compare assumptions, streamline proof, prepare a separate manuscript.\\
+\bottomrule
+\end{tabularx}
+\vspace{8pt}
+
+\textbf{Manuscript A:} simultaneous connectivity restriction and dense independence profiles (strongest original candidate). Lead with the exact circuit result; use the theory-hierarchy result as its principal application. Clearly identify the positive trace formulation and the conditional step from nonproof to independence. Consider PI191's all-exponents transfer where justified.
+
+\textbf{Manuscript B:} ordinary conventional total SAT-decision independence and constructive refuters (strong candidate with additional hypotheses). Lead with the exact conventional sentence, the genuinely proved conditional model theorem, and Z786's necessary standard consequence. Include the missing-clock characterization to explain both scope and what remains open.
+
+\textbf{Possible later manuscript:} tensor-geometric proof complexity. Require an algebraic result that improves a real proof barrier, a meaningful comparison with existing encodings, or a new provable cofinality principle. Archive exotic clock work and isolated finite-stage growth.
+
+\section*{Selected literature for novelty review}
+\small
+\begin{itemize}
+\setlength{\itemsep}{2pt}
+\item Beame, Impagliazzo and Pitassi (1998), \href{https://homes.cs.washington.edu/~beame/papers/stconn-journal.pdf}{Improved Depth Lower Bounds for Small Distance Connectivity}. The direct structured-restriction antecedent.
+\item Chen et al. (ITCS 2020), \href{https://drops.dagstuhl.de/storage/00lipics/lipics-vol151-itcs2020/LIPIcs.ITCS.2020.70/LIPIcs.ITCS.2020.70.pdf}{Beyond Natural Proofs: Hardness Magnification and Locality}. Especially the locality-augmented circuit model and simultaneous input-tree simplification in Theorem 52/Lemma 56.
+\item Pich (APAL 2015), \href{https://www2.karlin.mff.cuni.cz/~pich/clbaapal.pdf}{Circuit Lower Bounds in Bounded Arithmetics}. Proposition 6.1 and Corollary 6.1 provide close antecedents of the positive trace obstruction.
+\item Oliveira and Santhanam (CCC 2015), \href{https://www.pure.ed.ac.uk/ws/portalfiles/portal/19475092/Oliveira_Santhanam_2014_Majority_is_incompressible_by_AC0_p_circuits.pdf}{Majority is incompressible by $AC^0[p]$ circuits}. Locality and modular gates.
+\item Rossman (2024), \href{https://eccc.weizmann.ac.il/report/2024/107/download}{Formula Size-Depth Tradeoffs for Iterated Sub-Permutation Matrix Multiplication}. Related problem with distinct model and promise.
+\item Schlesinger (2026), \href{https://github.com/cslib-community/cslib-frontier/blob/438c4c954309b3a7af8405253ddf7dda0152a58f/CslibFrontier/Logics/BoundedArithmetic/SazonovSAT.lean}{SazonovSAT.lean}, CSLib Frontier. Prior uniform SAT-acceptance formalization.
+\end{itemize}
+\normalsize
+\textbf{Final judgment.} Invest in the ordinary statement and the strongest already obtained original theorem, not the number of cycles or claims. A conventional $P\ne NP$-only independence theorem remains the central prize.
+\end{document}

@@ -1,0 +1,48 @@
+# G32 · Avoiding formula-dependent drafts with many satisfying answers
+
+G, revision 1. Submitted for independent review. External circuit theorem and v1 counterexample. No separation or correctness proof in bounded arithmetic is assumed.
+
+## G32a · Rank of the discrepancy with the satisfying set
+
+For each sufficiently large raw code length m take a polynomially bounded multiple n of three with √n/log m tending to infinity. Set r=⌊√(n/24)⌋. Fix constants 0<α≤1 and 0≤ρ<α/2. For every family of legal tables Dₘ and every polynomial-size AC⁰[2] menu of K≤mᶜ drafts dⱼ(E,x) of length 2r, require the following for every E in Dₘ.
+
+* For every j, as x ranges over r-bit strings, the discrepancy Rⱼ(x)=x ⊕ H dⱼ(E,x) is affine of rank at least αr over the binary field. H takes the XOR of each consecutive pair of coordinates. Rank means rank of the linear part.
+* For every x, native success on the formula Fₓ below implies that some draft has Hamming distance at most ρr from **some** satisfying assignment.
+
+Then a single polynomial-size AC⁰[2] proposal on E gives a genuine verified failure at length n for every E in Dₘ. Negation would give a qualifying family for which every such proposal fails on some E at arbitrarily large lengths. The theorem allows nonuniformity. With uniform menu evaluation and uniform length and layout parameters the construction also admits uniform circuits as detailed below. The same implication holds in TC⁰ by replacing parity with exact odd-count tests.
+
+**Encoding.** For i=1,…,r let a=2i−1, b=2i. Take the signed literal u=a for xᵢ=1 and u=−a otherwise. Use clauses (u ∨ b), (¬u ∨ ¬b). These hold exactly when the two assignment bits have XOR xᵢ. Their total across all i costs 12r²+42r bits in [v1](../../baseline/Track_A/checks.py). For the remaining t=(n−12r²−42r)/3 tokens, take B in [0,7] with 11B=t mod 8, and A=(t−11B)/8. Eventually t≥77. Append A copies of (1 ∨ ¬1) and B copies of (1 ∨ ¬1 ∨ 1), with numerals denoting variable indices. This leaves exactly 2ʳ witnesses. Emit the pair with assignment (0,x₁,…,0,xᵣ), of total pair length 2n+1+2r.
+
+For every draft d the minimum distance to a solution is exactly wt(x ⊕ Hd). Each wrong pair needs a change and one flip per wrong pair suffices. Thus the invariant factors out **all** simultaneous flips within pairs, even nonlinear ones depending on E and x. In particular a highly nonlinear draft is allowed if its pair parities satisfy the premise. Any public permutation of variables with the matching permuted H gives the same calculation. An encoding mixing different pairs need not preserve distance.
+
+**Finding one x for all j.** Enlarge ρ to a rational below α/2 if necessary, then choose a fixed rational η with ρ<η<α/2. Use a small-bias sample of r-bit x with absolute expectation of every nonconstant parity sign at most ε. For each j fix h≥αr independent rows of its linear part, for analysis only. On any k distinct rows among these, the probability of obtaining k zeros is at most 2⁻ᵏ+ε. Expand the product of the k factors (1+(−1)^(row value))/2. Every nonempty product of signs has nonzero linear part, irrespective of the offsets.
+
+Set k=⌈C log₂(m+2)⌉. If wt(Rⱼ)≤ηr then a uniformly sampled k-subset of these h rows is all zero with probability at least
+
+    ∏_{i=0}^{k−1} (1−ηr/(h−i)) ≥ γᵏ
+
+for any fixed 1/2<γ<1−η/α eventually, since k=o(r). Averaging in the other order gives
+
+    Pr[wt(Rⱼ)≤ηr] ≤ (2⁻ᵏ+ε)/γᵏ.
+
+Take ε≤2⁻ᵏ and C large enough that 2K(2γ)⁻ᵏ<1. Some sample therefore has every weight above ηr. The proof never needs a circuit for rank or for finding independent rows.
+
+Test all samples in parallel. For each j use a gap test rejecting weights ≤ρr and accepting weights ≥ηr. For example pad the weight vector with ones and zeros to length 2r so its weight at the midpoint (ρ+η)r/2 is r up to rounding. The margins are constant fractions, so [Ajtai's approximate majority as stated in Theorem 2.4](https://theoryofcomputing.org/articles/v014a012/v014a012.pdf#page=6) gives uniform AC⁰ tests. Take the first sample passing every test by parallel AND and OR. Every selected discrepancy has weight above ρr. For zero corrections one may instead test nonzero by OR alone. The success premise rules out every verifying output through transition (n+2)² inclusive, including answers different from the emitted one.
+
+**Sample generation and costs.** Use [Alon, Goldreich, Håstad and Peralta, §5, Construction 3](https://johanhastad.se/almostindep.pdf), with field degree d the least 2·3ˡ at least k+⌈log₂(r+1)⌉. For all field words a,b take xᵢ=⟨aⁱ,b⟩ in a binary polynomial basis, i=1,…,r. For each nonempty subset the sum of its monomials is nonzero as a polynomial and has at most r roots. Off the roots averaging over b gives zero sign expectation, which proves the claimed bias ≤r/2ᵈ. There are 2^(2d)=poly(m) candidates.
+
+For uniform generation use [Healy and Viola, Theorem 4(2), pp. 6–7](https://www.ccs.neu.edu/~viola/papers/FieldOps.pdf#page=6) at exponent bit length O(log m), with their explicit binary field and fixed exponent parameter 1/2. This gives uniform AC⁰[2] of polynomial size here. Their Theorem 14(2) alone only states a TC⁰ generator at its smaller size budget. Equivalently, in this range the powers can be expanded directly. Put s=d/2. Modulo X^(2s)+X^s+1 we have X^(3s)=1. Form each Frobenius factor a^(2ʲ) by multiplying monomial degrees by 2ʲ modulo 3s and reducing X^(2s+i) to X^(s+i)+Xⁱ for 0≤i<s. Use factor one on inactive exponent bits. Multiply O(log m) factors in two levels of groups of size O(√log m). Each product enumerates one monomial per factor, ANDs their coefficients and XORs contributions to each reduced degree. Tuples and running degree sums fit O(√log m log log m) bits, so bounded number indexing with BIT, addition and multiplication suffices. The least suitable s is found by testing that all prime divisors are three. Thus no list of field values is required as advice. All length functions here require uniform specification for the uniform conclusion.
+
+The menu and tests are copied polynomially many times and the output is wired by fixed positions. There is one attempt, no trace, no guesses of the actual header and no native simulation. Arbitrary preprocessing, adaptive correction, caching and reuse are allowed whenever the two premises remain true. This bounds how far the trials must reach from the satisfying set to escape this selector. It gives no time charge for producing a correction.
+
+## G32b · Shift tests and a native boundary
+
+In [G28](cycle28.md) the long XOR gate reads a shifted group union in the **serialized table**. Enumerating public headers, recognizing field equalities, taking unions, and the old logarithmic block search use only AC⁰. The two-bit XOR in H is also AC⁰. In [R25](../R/cycle25.md) enumerate all stages, chunks and Lᴰ tuples, D fixed. In [R26](../R/cycle26.md) enumerate every listed tuple for each stage and chunk, including the default. For either layout a guessed header determines a draft on the first 2r variables independently of x. Hence Rⱼ has rank r even for corrupted board contents respecting the public decoder. Success on a long-arm test uses one of these drafts. Uniformity of the whole layout and public shift list is a separate obligation. The original proofs of shallow *earlier* traces use fixed originals and sparse differences, which the exterior reader does not receive.
+
+For a new formula-dependent example, let each public header use Hdⱼ=Pᵗx ⊕ bⱼ(E) where P is cyclic shift and 0<t<r. Include **all** nonzero shifts. The kernel of I+Pᵗ consists of words constant on its gcd(t,r) cycles. Rank is at least r/2, so any fixed ρ<1/4 works jointly. The threshold is sharp for the rank criterion on even r. For α=1/2 use Hd=x ⊕ (x₁,…,x_{r/2},0,…,0) and also its translate by ones on the first half. Both residuals have rank r/2 and one has weight ≤r/4 for every x. These drafts can be realized by placing zero first in each pair. A bound solely by rank cannot exclude coverage at that radius.
+
+Allowing the zero shift and offset zero gives discrepancy zero. A 37-state [native table](cycle32.py) really solves this entire paired family. Five modes read three-bit tokens via seven proper prefixes per mode. Count signs in sets of four, retaining whether the first was positive. At the second sign accept immediately if negative, which identifies padding. Otherwise emit zero, then the remembered bit on the first stroke using one of two extra states. Skip signs three and four. Accept on the right sentinel. The input advances every step, both work heads stay put, and the cost is ≤n+2. Redirect acceptance to q and pad with unreachable rows for any larger q. This alternative defeats any inference from formula geometry alone to a hard instance for unrestricted tables.
+
+Run `python3 -B results/G/cycle32.py` from atg. Expected output is `G32 finite controls 584 248 256`. These checks cover the minimum over all witnesses through three pairs, the serialized scanner through five pairs with four padding choices, and simultaneous avoidance of all nonzero shifts at eight bits with each common offset and radius one. They do not certify the asymptotic or uniformity proofs.
+
+**Review and next test.** Check the pivot-row averaging, uniform gap test and coverage on every header. Try nonlinear discrepancies that still have many balanced independent restrictions on the explicit sample. No proof status for either polarity of L⁺, M_f or L⁻ changes. This is a restricted refutation family and a counterexample to extending its premise to every solver. No implication for unrestricted NoRef₂ follows.

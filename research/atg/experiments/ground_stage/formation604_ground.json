@@ -1,0 +1,3049 @@
+{
+  "records": [
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "Bit598"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        ]
+      },
+      "id": "L604.bit.compose",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "schema_id": "J06.formation.Bit598.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "const": "0"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "L604.bit.bound-z",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.bound",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.bound-z-def",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "G604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "G604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit.base",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.base",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "G604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "L604.bit.base-g",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "3cc69ccaf9b01f410b0e43b1b65a01272b7a0b262ca7b4035bf983aea20ca621",
+        "schema_id": "J06.formation.G604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.base-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        },
+                        {
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "msp"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "LSBRec604"
+                      }
+                    ],
+                    "fun": "H0604"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "B604"
+                  }
+                ],
+                "rel": "le"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H0604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit.even",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.even",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "LSBRec604"
+              }
+            ],
+            "fun": "H0604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "L604.bit.even-h",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "5faf9e734dfc18d146bba5f9a06a1152a90f6edf54430d8c0c70f96ab230257b",
+        "schema_id": "J06.formation.H0604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          "z": {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.even-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "mul"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit.odd",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.odd",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "LSBRec604"
+              }
+            ],
+            "fun": "H1604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.odd-h",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "86408e9cb0bddc02fe51286689a199c146a2aba148d624079c0a9d406d7738bd",
+        "schema_id": "J06.formation.H1604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          "z": {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.odd-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "S"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "L604.bit.bound-u",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.bound",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit.bound-u-def",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "Bit598"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        ]
+      },
+      "id": "L604.bit1.compose",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "schema_id": "J06.formation.Bit598.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "L604.bit1.bound-z",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.bound",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.bound-z-def",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "G604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "G604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit1.base",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.base",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "G604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "L604.bit1.base-g",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "3cc69ccaf9b01f410b0e43b1b65a01272b7a0b262ca7b4035bf983aea20ca621",
+        "schema_id": "J06.formation.G604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.base-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "and": [
+              {
+                "not": {
+                  "eq": [
+                    {
+                      "args": [
+                        {
+                          "const": "c"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ],
+                              "fun": "S"
+                            }
+                          ],
+                          "fun": "S"
+                        }
+                      ],
+                      "fun": "msp"
+                    },
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "LSBRec604"
+                      }
+                    ],
+                    "fun": "H0604"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "B604"
+                  }
+                ],
+                "rel": "le"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H0604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit1.even",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.even",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "LSBRec604"
+              }
+            ],
+            "fun": "H0604"
+          },
+          {
+            "const": "0"
+          }
+        ]
+      },
+      "id": "L604.bit1.even-h",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "5faf9e734dfc18d146bba5f9a06a1152a90f6edf54430d8c0c70f96ab230257b",
+        "schema_id": "J06.formation.H0604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          "z": {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.even-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "mul"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "implies": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "B604"
+              }
+            ],
+            "rel": "le"
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "msp"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "LSBRec604"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "LSBRec604"
+                  }
+                ],
+                "fun": "H1604"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "L604.bit1.odd",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.odd",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "LSBRec604"
+              }
+            ],
+            "fun": "H1604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.odd-h",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "86408e9cb0bddc02fe51286689a199c146a2aba148d624079c0a9d406d7738bd",
+        "schema_id": "J06.formation.H1604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          "z": {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "msp"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.odd-b",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "S"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "args": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "LSBRec604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          }
+        ],
+        "rel": "le"
+      },
+      "id": "L604.bit1.bound-u",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "38148e1a995a923bf89e208b474c035f20c07b2e4f91fb05485c6a05b02a77df",
+        "schema_id": "J06.formation.LSBRec604.bound",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "0"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "msp"
+              }
+            ],
+            "fun": "B604"
+          },
+          {
+            "args": [
+              {
+                "const": "0"
+              }
+            ],
+            "fun": "S"
+          }
+        ]
+      },
+      "id": "L604.bit1.bound-u-def",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+        "formation_code": "c2c1eb067a84ff605e37359b7e9cfdc0ebd8053ab45d4aebdac328bcc67c352a",
+        "schema_id": "J06.formation.B604.def",
+        "scope": "literal Def2.2 axiom via checked finite symbol formation; not arbitrary theorem or unguarded recurrence",
+        "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+        "status": "reviewed",
+        "substitution": {
+          "x": {
+            "const": "0"
+          },
+          "y": {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "const": "0"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          }
+        }
+      }
+    }
+  ],
+  "schema": "pv-ground-stage-v1"
+}

@@ -1,0 +1,90 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKAlgorithm.lean:38:32: warning: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  simp only [stage, ̲lookup, ̲List.any_eq_true, ̲List.mem_flatMap, ̲List.mem_map, ̲List.mem_range,
+      Bool.and_eq_true, ̲beq_iff_eq,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKAlgorithm.lean:113:18: warning: This simp argument is unused:
+  hG
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵G̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKAlgorithm.lean:117:15: warning: This simp argument is unused:
+  hG
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵G̵,̵Option.some.injEq, ̲Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKAlgorithm.lean:126:19: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵h̵f̵,̵t̵r̵u̵e̵_̵a̵n̵d̵,̵[̲h̲f̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ List.take_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKAlgorithm.lean:163:4: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵p̵o̵w̵e̵r̵2̵R̵a̵w̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵,̵d̵e̵c̵i̵d̵e̵_̵e̵q̵_̵t̵r̵u̵e̵_̵e̵q̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵e̵q̵_̵t̵r̵u̵e̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵r̵a̵n̵g̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵B̵o̵o̵l̵.̵n̵o̵t̵_̵e̵q̵_̵t̵r̵u̵e̵]̵[̲p̲o̲w̲e̲r̲2̲R̲a̲w̲,̲ ̲B̲o̲o̲l̲.̲a̲n̲d̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲e̲q̲_̲t̲r̲u̲e̲_̲e̲q̲,̲ ̲L̲i̲s̲t̲.̲a̲l̲l̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲r̲a̲n̲g̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GrammarCYKAlgorithm.power2Raw_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.decisions_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_lookup' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKAlgorithm.cell_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.stage_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKAlgorithm.cykMember_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarCYKCost.lean:134:26: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GrammarCYKCost.scanAny_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.scanAny_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.scanGet_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.scanGet_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.lookupRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.lookupRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.splitRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.splitRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.ruleRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.cellRun_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.cellRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.mapRun_value' depends on axioms: [propext]
+'ATG.GrammarCYKCost.mapRun_cost' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.keys_length' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarCYKCost.stageRun_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarCYKCost.stageRun_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GrammarNamedModel.lean:110:24: warning: unused variable `φ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GrammarNamedModel.poly_fin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.poly_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.funMap_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.small_funMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.cut_models_UT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.boolVal_measure' does not depend on any axioms
+'ATG.GrammarNamedModel.apply1_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedModel.apply2_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.N_term_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.oneU_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.boolVal_eq_one' does not depend on any axioms
+'ATG.GrammarNamedSentence.standard_named_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.Gsmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.std_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.cut_named_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.std_Nterm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.cut_Nterm_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedSentence.N_term_semantic_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.decoded_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.stageBudget_mono' depends on axioms: [propext, Quot.sound]
+'ATG.GrammarNamedBridge.actual_decoded_stage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_named_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GrammarNamedBridge.universal_named_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]

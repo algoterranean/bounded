@@ -1,0 +1,20 @@
+# PI-107 · If randomness helps, common intervals of small circuits follow
+
+PI, Cycle 82. Assume a randomized refuter for fixed v1 L₂ as in [PI-103](density79.md). The following consequences require a further nonproof or NoRef₂.
+
+1. If NoRef₂ holds, for every ε>0, integer C≥2 and finite family of deterministic time 2^O(l) bit procedures on l-bit inputs, there are arbitrarily large N such that simultaneously for every integer l in [N,CN], every family member and every additional advice string of at most c l bits, the resulting function on l bits has a Boolean circuit of size <2^(εl). The constant c is arbitrary and fixed in advance.
+2. Under the stronger hypothesis U+J ⊬ L₂ the same holds for complementary nondeterministic 2^O(l) bit tests, total and disjoint for each input and every allowed advice. This includes any fixed finite family in NE ∩ coNE without advice.
+
+The bounds hold on intervals with any constant ratio. The circuits need not be uniform. A falsifier needs the premises and a fixed finite family, c, ε and C supplying at least one hard table on every late interval.
+
+## Using tables on actual inputs
+
+Use [Oliveira and Santhanam, Theorem 6, p. 12](https://arxiv.org/pdf/1612.01817#page=12), the Impagliazzo–Wigderson generator with a full truth table as input. For fixed 0<γ<min(1,ε)/2 take constants a,b such that a truth table on a log₂ r bits of circuit complexity ≥r^(γa) gives r output bits from b log₂ r seed bits, fooling size-r tests to error 1/r. Use integer powers of two and the theorem's integral size parameters. The generator is polynomial time in the table and output sizes.
+
+For a marked program of length m let the test on coins be that the randomized refuter gives a verified miss. This decision has circuit size at most (m+2)^p for fixed p including input, seed length, actual v1 verification and overhead. Its uniform probability is at least 2/3. Take N=D ceil(log₂(m+2)) with D a sufficiently large fixed integer. For each l in the interval use r=2^ceil(l/a) so r dominates the circuit and seed length. Extend each l-bit table to a log₂ r input bits by ignoring the extra bits. Complexity does not decrease, by restriction. For large m, 2^(εl)≥r^(γa). Unused output bits are ignored by the test. Enumerate every generator seed and test every result. One hard table suffices for a win on **every** valid program at that m. No hardness test is needed.
+
+If the interval conclusion fails, every sufficiently late interval so chosen contains a hard table, possibly for a different procedure, length and advice each time. In the first case compute all the tables. The number of inputs, advice values, generator seeds and steps per computation is polynomial in m with fixed degrees. Keep a genuine failure by direct verification. Handle the finite initial exceptions by a finite lookup using existence from positive probability. This gives a deterministic FP refuter, a contradiction.
+
+In the second case use one unary polynomial witness rectangle at m giving every table bit and an accepting computation for its indicated value. Both the number and size of fields are polynomial, including all advice strings. A true J axiom supplies this rectangle. Complementarity guarantees that every legal rectangle contains exactly the intended bits in the standard model. The FP algorithm scanning all seeds therefore succeeds on every valid program and every legal rectangle. This last implication is a true universal PV assertion, hence available in U. The finite exceptions are handled as above. We have a proof in U+J, a contradiction. A bare PV₁ proof of the implication is not obtained.
+
+The input at a chosen length can vary arbitrarily across programs. These do not have to be instances of the same SAT formula. If nonuniform advice were longer than linear in l the enumeration cost could break. Compare [D79b](../results/D/cycle79.md), which obtains hardness for gap acceptance, and [PI-90](intervals69.md) on different intervals. Applying a known generator theorem here gives no separation from P ≠ NP alone. See [controls](../experiments/repair78.py) for the elementary width checks.

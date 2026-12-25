@@ -1,0 +1,98 @@
+{
+  "schema": "pv-formation-604-v1",
+  "symbols": [
+    {
+      "body": {
+        "const": "0"
+      },
+      "kind": "term",
+      "name": "G604",
+      "params": [
+        "x"
+      ]
+    },
+    {
+      "body": {
+        "const": "0"
+      },
+      "kind": "term",
+      "name": "H0604",
+      "params": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "body": {
+        "args": [
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "S"
+      },
+      "kind": "term",
+      "name": "H1604",
+      "params": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "body": {
+        "args": [
+          {
+            "const": "0"
+          }
+        ],
+        "fun": "S"
+      },
+      "kind": "term",
+      "name": "B604",
+      "params": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "bound": "B604",
+      "g": "G604",
+      "h0": "H0604",
+      "h1": "H1604",
+      "kind": "rec",
+      "name": "LSBRec604",
+      "params": [
+        "x"
+      ]
+    },
+    {
+      "body": {
+        "args": [
+          {
+            "const": "0"
+          },
+          {
+            "args": [
+              {
+                "var": "x"
+              },
+              {
+                "var": "i"
+              }
+            ],
+            "fun": "msp"
+          }
+        ],
+        "fun": "LSBRec604"
+      },
+      "kind": "term",
+      "name": "Bit598",
+      "params": [
+        "x",
+        "i"
+      ]
+    }
+  ]
+}

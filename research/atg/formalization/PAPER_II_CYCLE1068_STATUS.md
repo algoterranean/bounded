@@ -1,0 +1,18 @@
+# Cycle 1068 owner verification (Paper II)
+
+- PaperIIControllerTwoClockAddress.lean: 35 printed proofs. The actual timed donor code and unary degree determine all wrapper offsets, state and physical scan indices, exact role-swapping test, bounded local source state and branch legality, without evaluating source execution.
+- PaperIIControllerTwoClockTable.lean: 13 printed proofs. Every row of the original PCMTwoClockWrapper.spec is exactly serialized at the actual whole-code state width using the verified timer, handoff, init, rewind and timed-source donor emitters. The whole marked code is emitted by one genuine native WRep, with exact table row count and real marker.
+- Independent direct756 module PaperIIControllerTwoClockPhaseArgs connects actual physical argument layouts, audited separately by owner.
+
+Final owner theorem:
+`ControllerTwoClockTable.serialize_rep : WRep serialize`
+and `serialize_exact (P:Source)(d:Nat) : serialize (ctx P d) = markedCode .decision (PCMDecisionTwin.code (PCMTwoClockWrapper.spec P d))`.
+Context is the encoded actual timed donor decision code and ordinary unary degree d. All 48 printed owner checks depend only on standard Lean axioms. No precomputation of a high-degree witness or altered original clock enters the code serializer. Source assembly and model theorem still require separate integration; no independence claim from this milestone alone.
+
+## Exact reverse conventional endpoint progress
+- PaperIIConventionalSDWords.lean (6 printed checks): two actual fixed-clock native streaming decoders, exact left/right projections on every PNP.Complexity.encodeSD (doubled prefix + 01 separator). Total even on malformed input.
+- PaperIIConventionalNPBridge.lean (7 printed checks): complete native verifier composed with those projections; actual native routine totalization and prior native→conventional single-tape simulation produce a genuine PNP verifier; actual assignment bound plus the axiom-free self-delimiting verifier-to-NP theorem yield `nativeSAT_inNP : inNP nativeSATLanguage` and `conventional_PeqNP_implies_nativeSAT_inP : PeqNP → inP nativeSATLanguage`. PNP.Complexity.ForwardNP.Reduce imported from the verified complete PNP source/olean closure, not legacy flat-encoding NP equivalence axiom.
+
+Total **61 printed owner checks across four source modules**. Remaining converse: conventional PNP.TM polynomial decision of nativeSATLanguage → genuine native first-terminal polynomial decision. Existing earlier `singleTapeSimulation` is exclusively native→single tape, not this direction.
+
+Concrete reverse simulation design, not yet formalized: PNP's four-symbol bi-infinite single tape is represented by two synchronized two-track stacks on four native ternary one-way work tapes. Encode the four symbols by {1,2}² (native blank 0 at/beyond a stack bottom). Finite controller carries current head symbol and conventional control state. Input is physically scanned to its right wall and backwards, pushes reversed symbols onto right stack, pops initial head (empty stack gives conventional blank). A conventional stay updates the state and head symbol in finite control; a move pushes the written symbol to the opposite stack then pops the destination side, blank on empty bottom. Each step costs constant native microsteps; initial input scan takes O(n). Need actual legal code, origin and stack invariants, exact simulation/terminal state, clock bound. Do NOT claim full conventional standard equivalence until this direction is checked. The separately checked flagship PCM + conventional PneqNP two-sided nonproof does not require that converse.

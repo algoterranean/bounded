@@ -1,0 +1,27 @@
+### PaperIITraceRowLaws
+'ATG.PaperII.TraceRowLaws.decision_rowLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIITraceTotalCore
+'ATG.PaperII.TraceTotalCore.total_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotalCore.decision_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotalCore.search_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotalCore.decision_stream' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceTotalCore.search_stream' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceTotalCore.fixed_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotalCore.fixedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotalCore.produce' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIITraceTotal
+'ATG.PaperII.TraceTotal.fixed_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotal.fixedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TraceTotal.produce' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIITraceSearchLaw
+'ATG.PaperII.TraceRowLaws.search_rowLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIIPCMRemaining1058
+'ATG.PaperII.PCMRemaining1058.to1055' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRemaining1058.concrete_pcm_lcc_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+### PaperIITraceBound
+'ATG.PaperII.TraceBound.budget_arithmetic' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceBound.abstract_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TraceBound.bound' depends on axioms: [propext, Quot.sound]
+### PaperIITracePayloadExact
+'ATG.PaperII.TracePayloadExact.payload_shift' depends on axioms: [propext]
+'ATG.PaperII.TracePayloadExact.payload_makeChain' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyLoadFinish.clearScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadFinish.rewindFinish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyLoadFinish.loaded' depends on axioms: [propext, Classical.choice, Quot.sound]

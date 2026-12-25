@@ -1,0 +1,12 @@
+# Cycle 1056 handoff
+
+Maintain first-three-papers priority; no standalone ATG/geometric variants. User wants every loop summary and independent source audit. No automatic GitHub push.
+
+I: calibrated native PMM depth obstruction has been achieved; finish graph-independent finite advice packing/portfolio, actual uniform PathOmission / HardFinite, same-hull arbitrary successor, exact legal guarded L_j+ original projection.
+II: complete actual verify, permit, produce kernels; no theorem-level native closure from partial routines.
+III: actual K compact and generated finite closed lattice now covered; complete exact Turing degree on original Cantor D theorem and Boolean fragments if not already completed. Lower S recovered by real Mathlib Turing reduction, rational uniform point query and conservative tail established; full ordinary halting hardness still needs effective arithmetic history formula, no assumption-free shortcut.
+
+Owner updates: I same-hull arbitrary successor no longer open (actual local row repacking done); II verify fully discharged, leave permit/produce as exactly the residual two kernels; III full old-language theorem Turing sandwich established, ordinary H ≤T F and exact Boolean degree equality remaining. Do not reopen the already checked compact actual K and finite-call theorem upper machinery.
+Concrete same-hull joint theorem PaperIHardJointConcrete.actual_hard_joint_concrete now has sole HardFinite finite avoidance hypothesis for the joint literals. PMM actual graph-independent finite advice portfolio already proved in PaperIPMMPortfolioUniform.finite_avoid_at; finish fixed host polynomial packing and exact HardFinite wrapper, then intended theory semantics and original legal guarded syntax. Paper II producer reduced to a single actual row stream emitter; focus actual implementation there, permit separate general supplied-certificate checking at logarithmic record bits with polynomial unary stage.
+
+**Most important final update:** PaperIPMMHardFinite.hardFinite_of_subpower owner kernel-clean: ∀C SmallAtScale(fun t=>H(2^(C*t))) ⇒ ∃C>0 actual HardFinite H (fun x=>2^(C*x.t)). Finite PMM/portfolio/host packing is now proved, no need repeat it. Compose with actual_hard_joint_concrete; check exact full subpower-theory adequacy of seed and guard caps, original L_j+ legal/default/projection and standard-truth bridge. Check whether this yields flagship unconditional nonproof/conditional independence throughout precisely the intended proper chains; do not extend to PV1/ordinary P≠NP as a theorem.

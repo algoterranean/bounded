@@ -1,0 +1,2 @@
+'ATG.CanonicalChoiceHull.diagonal_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.diagonal_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]

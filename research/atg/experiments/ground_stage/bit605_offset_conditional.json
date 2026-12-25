@@ -1,0 +1,2042 @@
+{
+  "records": [
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.bit.offset.hi.range",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "detail": "Actual universal Bit theorem checked, but Qprefix598 term realization/identity not yet authenticated. No native claim.",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "conditional",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ],
+                        "fun": "Qprefix598"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix598"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ],
+                "fun": "add"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "add"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix598"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix598"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "c"
+                                              }
+                                            ],
+                                            "fun": "Qprefix598"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "add"
+                                      }
+                                    ],
+                                    "fun": "len"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "const": "0"
+                                                      }
+                                                    ],
+                                                    "fun": "S"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              },
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "mul"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "Bit598"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "id": "E605.bit.offset.hi.decomp",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "detail": "Actual universal Bit theorem checked, but Qprefix598 term realization/identity not yet authenticated. No native claim.",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.decomp",
+        "schema_sha256": "9e4113e99c9846a9b5af1c56a62eb40fb885596f464aa5e83ed690d7d96bea55",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "conditional",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "c"
+                          }
+                        ],
+                        "fun": "Qprefix598"
+                      },
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix598"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "len"
+                  }
+                ],
+                "fun": "add"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "mul"
+              }
+            ],
+            "fun": "add"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "or": [
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix598"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  }
+                                ],
+                                "fun": "len"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "const": "0"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix598"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  }
+                                ],
+                                "fun": "len"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              },
+              {
+                "args": [
+                  {
+                    "const": "0"
+                  }
+                ],
+                "fun": "S"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "E605.bit.offset.lo.range",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "detail": "Actual universal Bit theorem checked, but Qprefix598 term realization/identity not yet authenticated. No native claim.",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.range",
+        "schema_sha256": "a731cf4b040ab41c12d2f98f4e5bcc85a979aa0d07a6fb04ccd3aa9471df5e73",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "conditional",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix598"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    },
+    {
+      "formula": {
+        "eq": [
+          {
+            "args": [
+              {
+                "const": "c"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "len"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "S"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "mul"
+                      }
+                    ],
+                    "fun": "add"
+                  }
+                ],
+                "fun": "S"
+              }
+            ],
+            "fun": "msp"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "const": "0"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "S"
+                  },
+                  {
+                    "args": [
+                      {
+                        "const": "c"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "c"
+                                              }
+                                            ],
+                                            "fun": "Qprefix598"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "add"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "c"
+                                                  }
+                                                ],
+                                                "fun": "Qprefix598"
+                                              },
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "add"
+                                          }
+                                        ],
+                                        "fun": "len"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "const": "0"
+                                                      }
+                                                    ],
+                                                    "fun": "S"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              },
+                                              {
+                                                "args": [
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "args": [
+                                                          {
+                                                            "const": "0"
+                                                          }
+                                                        ],
+                                                        "fun": "S"
+                                                      }
+                                                    ],
+                                                    "fun": "S"
+                                                  },
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "const": "0"
+                                                      }
+                                                    ],
+                                                    "fun": "S"
+                                                  }
+                                                ],
+                                                "fun": "mul"
+                                              }
+                                            ],
+                                            "fun": "mul"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "add"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "msp"
+                  }
+                ],
+                "fun": "mul"
+              },
+              {
+                "args": [
+                  {
+                    "const": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "c"
+                                      }
+                                    ],
+                                    "fun": "Qprefix598"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "add"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "c"
+                                          }
+                                        ],
+                                        "fun": "Qprefix598"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "add"
+                                  }
+                                ],
+                                "fun": "len"
+                              }
+                            ],
+                            "fun": "add"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "const": "0"
+                                                  }
+                                                ],
+                                                "fun": "S"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          },
+                                          {
+                                            "args": [
+                                              {
+                                                "const": "0"
+                                              }
+                                            ],
+                                            "fun": "S"
+                                          }
+                                        ],
+                                        "fun": "mul"
+                                      }
+                                    ],
+                                    "fun": "mul"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "add"
+                      }
+                    ],
+                    "fun": "S"
+                  }
+                ],
+                "fun": "Bit598"
+              }
+            ],
+            "fun": "add"
+          }
+        ]
+      },
+      "id": "E605.bit.offset.lo.decomp",
+      "kind": "pv_instance",
+      "provenance": {
+        "citation": "experiments/ground_stage/bit605_certificate.json; Jeřábek 2006 Def2.1/2.2 pp.2-3",
+        "detail": "Actual universal Bit theorem checked, but Qprefix598 term realization/identity not yet authenticated. No native claim.",
+        "formation_code": "c8da8928a4e2e36dff5ee3de34a17b1a9e84cb756c3f64602cda381c67c0ad46",
+        "proof_certificate_sha256": "d55099523f9028957b7c970a6928e3eafe4a0b0071ecde10f09a168aec991d70",
+        "schema_id": "E605.Bit598.decomp",
+        "schema_sha256": "9e4113e99c9846a9b5af1c56a62eb40fb885596f464aa5e83ed690d7d96bea55",
+        "source": "E605 checked finite source-instance RUP proof, discharge negated conjunction, generalize fresh c and i605, project conjunction",
+        "status": "conditional",
+        "substitution": {
+          "i": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "c"
+                              }
+                            ],
+                            "fun": "Qprefix598"
+                          },
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "add"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "const": "c"
+                                  }
+                                ],
+                                "fun": "Qprefix598"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "const": "0"
+                                  }
+                                ],
+                                "fun": "S"
+                              }
+                            ],
+                            "fun": "add"
+                          }
+                        ],
+                        "fun": "len"
+                      }
+                    ],
+                    "fun": "add"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "const": "0"
+                              }
+                            ],
+                            "fun": "S"
+                          }
+                        ],
+                        "fun": "S"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "S"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "const": "0"
+                                          }
+                                        ],
+                                        "fun": "S"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "const": "0"
+                                      }
+                                    ],
+                                    "fun": "S"
+                                  }
+                                ],
+                                "fun": "mul"
+                              }
+                            ],
+                            "fun": "mul"
+                          }
+                        ],
+                        "fun": "S"
+                      }
+                    ],
+                    "fun": "mul"
+                  }
+                ],
+                "fun": "add"
+              }
+            ],
+            "fun": "S"
+          },
+          "x": {
+            "const": "c"
+          }
+        }
+      }
+    }
+  ],
+  "schema": "pv-ground-stage-v1"
+}

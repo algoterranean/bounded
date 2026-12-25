@@ -1,0 +1,59 @@
+'ATGPaperIIINative.sym_bit' does not depend on any axioms
+'ATGPaperIIINative.code_bound' does not depend on any axioms
+'ATGPaperIIINative.decode_encode' does not depend on any axioms
+'ATGPaperIIINative.word_length' does not depend on any axioms
+'ATGPaperIIINative.decoder_word' depends on axioms: [propext]
+'ATGPaperIIINative.write_same' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.write_bit' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.command_physical' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.scan_nonfinal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.run_append' depends on axioms: [propext]
+'ATGPaperIIINative.prefix_physical' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.proj_withDecoder' does not depend on any axioms
+'ATGPaperIIINative.final_scan' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.word_split' does not depend on any axioms
+'ATGPaperIIINative.preword_length' depends on axioms: [propext]
+'ATGPaperIIINative.preword_decode' depends on axioms: [propext]
+'ATGPaperIIINative.final_fields' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.physical_word' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rawStream_length' depends on axioms: [propext]
+'ATGPaperIIINative.physical_stream' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.ctrlDecode_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.symNum_bound' does not depend on any axioms
+'ATGPaperIIINative.inputNum_bound' does not depend on any axioms
+'ATGPaperIIINative.symDecode_num' does not depend on any axioms
+'ATGPaperIIINative.inputDecode_num' does not depend on any axioms
+'ATGPaperIIINative.symNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.inputNum_decode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowAt_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.destNum_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.digits_length' depends on axioms: [propext]
+'ATGPaperIIINative.digitValue_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.digits_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.rowBits_length' depends on axioms: [propext]
+'ATGPaperIIINative.every_row_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.row_fields_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.actual_destination_width' does not depend on any axioms
+'ATGPaperIIINative.rowTable_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.rowTable_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.row_bits_total' depends on axioms: [propext]
+'ATGPaperIIINative.rawTable_length' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.row_slice' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.raw_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.initialControl_num' depends on axioms: [propext]
+'ATGPaperIIINative.initial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.terminal_freeze' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.right_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.commandRow_live' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.dataRow_live' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.scan_head' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.input_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.native_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.native_stream_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINative.nativeSteps_last' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.supplied_history' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIINative.supplied_stream_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

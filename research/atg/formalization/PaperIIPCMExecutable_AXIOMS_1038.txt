@@ -1,0 +1,8 @@
+6
+false
+'ATG.PaperII.PCMExecutable.progressFast_exact' depends on axioms: [propext]
+'ATG.PaperII.PCMExecutable.permit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMExecutable.checker_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMExecutable.R_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMExecutable.R_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMExecutable.R_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

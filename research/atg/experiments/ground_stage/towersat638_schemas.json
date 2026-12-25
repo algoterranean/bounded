@@ -1,0 +1,531 @@
+{
+  "J06.formation.TowerSat638G.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "M"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "TowerSat638G",
+          "args": [
+            {
+              "var": "M"
+            }
+          ]
+        },
+        {
+          "fun": "Cap606",
+          "args": [
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "var": "M"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "b0891a214872aaa1889723cb872c6461697ba37920b18b7224966507b3128eb4",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.TowerSat638H.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "M",
+      "y",
+      "z"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "TowerSat638H",
+          "args": [
+            {
+              "var": "M"
+            },
+            {
+              "var": "y"
+            },
+            {
+              "var": "z"
+            }
+          ]
+        },
+        {
+          "fun": "PowSat630",
+          "args": [
+            {
+              "fun": "S",
+              "args": [
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "const": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "var": "M"
+            },
+            {
+              "var": "z"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "de616336632da5604980e8cecac90d77558b45741781a95868dbea56c03663cc",
+    "def2_2_schema": "term_definition"
+  },
+  "J06.formation.TowerSat638.bound": {
+    "kind": "pv_instance",
+    "vars": [
+      "M",
+      "y"
+    ],
+    "formula": {
+      "rel": "le",
+      "args": [
+        {
+          "fun": "TowerSat638",
+          "args": [
+            {
+              "var": "M"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        },
+        {
+          "fun": "SubRec606G",
+          "args": [
+            {
+              "var": "M"
+            },
+            {
+              "var": "y"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "5ff1dcf02398fc4192a3401924e774bd6bcdf6455ab75dfd6ec2b79f5f15747e",
+    "def2_2_schema": "rec_bound"
+  },
+  "J06.formation.TowerSat638.base": {
+    "kind": "pv_instance",
+    "vars": [
+      "M"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "TowerSat638G",
+              "args": [
+                {
+                  "var": "M"
+                }
+              ]
+            },
+            {
+              "fun": "SubRec606G",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "TowerSat638",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "const": "0"
+                }
+              ]
+            },
+            {
+              "fun": "TowerSat638G",
+              "args": [
+                {
+                  "var": "M"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "5ff1dcf02398fc4192a3401924e774bd6bcdf6455ab75dfd6ec2b79f5f15747e",
+    "def2_2_schema": "rec_base_guarded"
+  },
+  "J06.formation.TowerSat638.even": {
+    "kind": "pv_instance",
+    "vars": [
+      "M",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "and": [
+            {
+              "not": {
+                "eq": [
+                  {
+                    "var": "y"
+                  },
+                  {
+                    "const": "0"
+                  }
+                ]
+              }
+            },
+            {
+              "rel": "le",
+              "args": [
+                {
+                  "fun": "TowerSat638H",
+                  "args": [
+                    {
+                      "var": "M"
+                    },
+                    {
+                      "var": "y"
+                    },
+                    {
+                      "fun": "TowerSat638",
+                      "args": [
+                        {
+                          "var": "M"
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "fun": "SubRec606G",
+                  "args": [
+                    {
+                      "var": "M"
+                    },
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "TowerSat638",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "fun": "mul",
+                  "args": [
+                    {
+                      "fun": "S",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "const": "0"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "TowerSat638H",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "TowerSat638",
+                  "args": [
+                    {
+                      "var": "M"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "5ff1dcf02398fc4192a3401924e774bd6bcdf6455ab75dfd6ec2b79f5f15747e",
+    "def2_2_schema": "rec_even_guarded"
+  },
+  "J06.formation.TowerSat638.odd": {
+    "kind": "pv_instance",
+    "vars": [
+      "M",
+      "y"
+    ],
+    "formula": {
+      "implies": [
+        {
+          "rel": "le",
+          "args": [
+            {
+              "fun": "TowerSat638H",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "TowerSat638",
+                  "args": [
+                    {
+                      "var": "M"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "SubRec606G",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eq": [
+            {
+              "fun": "TowerSat638",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "fun": "S",
+                  "args": [
+                    {
+                      "fun": "mul",
+                      "args": [
+                        {
+                          "fun": "S",
+                          "args": [
+                            {
+                              "fun": "S",
+                              "args": [
+                                {
+                                  "const": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "var": "y"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fun": "TowerSat638H",
+              "args": [
+                {
+                  "var": "M"
+                },
+                {
+                  "var": "y"
+                },
+                {
+                  "fun": "TowerSat638",
+                  "args": [
+                    {
+                      "var": "M"
+                    },
+                    {
+                      "var": "y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "5ff1dcf02398fc4192a3401924e774bd6bcdf6455ab75dfd6ec2b79f5f15747e",
+    "def2_2_schema": "rec_odd_guarded"
+  },
+  "J06.formation.TowerClock638.def": {
+    "kind": "pv_instance",
+    "vars": [
+      "a",
+      "tau",
+      "H"
+    ],
+    "formula": {
+      "eq": [
+        {
+          "fun": "TowerClock638",
+          "args": [
+            {
+              "var": "a"
+            },
+            {
+              "var": "tau"
+            },
+            {
+              "var": "H"
+            }
+          ]
+        },
+        {
+          "fun": "Eq606",
+          "args": [
+            {
+              "fun": "PowSat630",
+              "args": [
+                {
+                  "var": "a"
+                },
+                {
+                  "var": "tau"
+                },
+                {
+                  "fun": "TowerSat638",
+                  "args": [
+                    {
+                      "var": "tau"
+                    },
+                    {
+                      "var": "H"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "var": "tau"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Emil Je\u0159\u00e1bek, The strength of sharply bounded induction (2006), Definition 2.2, p.3: PV1 function formation and the associated defining axioms.",
+    "citation": "https://users.math.cas.cz/~jerabek/papers/t02.pdf#page=3",
+    "formation_code": "4b5ae2e37c2e772b9cd370abc9c1760a553bcbe1f8f143d8764e57931b579e36",
+    "def2_2_schema": "term_definition"
+  }
+}

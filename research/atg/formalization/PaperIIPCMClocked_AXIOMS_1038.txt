@@ -1,0 +1,8 @@
+'ATG.PaperII.PCMClocked.exactClock_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMClocked.exactClock_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.fullLast_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.fullLast_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.decisionCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.searchCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.decisionCert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClocked.searchCert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

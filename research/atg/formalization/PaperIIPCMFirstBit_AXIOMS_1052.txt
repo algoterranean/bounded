@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMFirstBit.boolComp_of_native_closures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstBit.mirror_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstBit.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstBit.from_total_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]

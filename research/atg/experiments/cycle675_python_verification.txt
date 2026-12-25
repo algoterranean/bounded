@@ -1,0 +1,630 @@
+PASS 9 original members and 8 manifest entries b6232c881b231349316cf76a23eea9270eb9b3f4b9baa6f0d9dabd66f4528e7f
+PASS baseline/Track_A checks.py expected.json
+PASS results/G enumerate_geometry.py collisions.json
+PASS results/E packets.py controls.json
+PASS results/R predictor_checks.py controls.json
+PASS results/A batches.py raw.json
+PASS results/D replay.py trace.json
+independent controls passed
+PASS results/X audit.py observations.json
+PASS results/X fourier.py fourier.json
+PASS experiments audit.py pi.json
+PASS results/A cycle5.py cycle5.json
+PASS results/R cycle5.py cycle5.json
+PASS X cycle6 174729 1650 17060 57630 50394
+PASS X cycle7 312 2048 [629, 317, 212, 127, 81, 51]
+PASS X cycle9 376 (50529027, 53, 70497195, 378890830) (93165374109644200, 135750, 147204471041702480, 876835482207463304)
+PASS E cycle5 E5 passed: margins through 31, 108 promised formulas, 500 walks
+PASS experiments batch.py batch.json
+PASS experiments tiles.py tiles.json
+PASS experiments tiles_review.py tiles_review.json
+PASS experiments blind.py blind.json
+PASS experiments locality.py locality.json
+PASS experiments retrieval.py retrieval.json
+PASS experiments lists.py lists.json
+PASS experiments rank.py rank.json
+PASS experiments dialogue.py dialogue.json
+PASS results/R cycle12.py cycle12.json
+PASS results/E cycle12 59049 128 4621 3016 256
+PASS experiments geometry4 Integer interpolation cases 78125
+PASS experiments trace28.py trace28.json
+PASS G28 finite controls 32768 1000 381
+PASS A28 finite controls 125000 8192 10000
+PASS Z28 checked 511 counter inputs and 16689 monotone circuits
+PASS experiments/selection207.py Coverage 50948 15088 30
+Descent 8192
+Moments 57
+D207 22880
+4095 level patterns
+15474
+E213 98241
+R214 6912
+1 ['101', '001', '010']
+2 ['010', '010', '101']
+X216 42 71
+L217 47904
+21504
+scores pass
+62720 checks
+100 boundaries
+PASS experiments/rewind192.py Restored traces 26244
+Overrides and suppression 676664
+E192 468
+R193 OK
+D195 24576
+X196 8192
+L197 7116
+A198 OK
+Z199 16384
+X200 2048
+X201 4374
+A202 1024
+X204 256
+R205 OK
+X206 7293
+PASS experiments/gates177.py PI159-truth-tables 65535 4023
+PI160-projection 65536
+PI162-reserve 102400
+E177 [1, 3, 6, 10, 15]
+R178 2564
+G179 4680
+D180 24334
+A181 26244
+X182 8322
+L183 1953 43
+Z184 4096
+R185 262144
+X186 120028
+G187 19302
+E188 7290
+D189 45
+A190 88209
+L191 4164
+PASS experiments/frontier163.py PI154 97865
+R171-digits 18675
+PI155-private 4165
+PI156-flats 376
+PI157-masks 4890
+PI158 16384
+R163 12884
+D164 8533
+1024 523776
+E166 19764
+A167 20099
+X168 418 940
+L169 574
+Z170 96768
+R171 152526
+X172 7194
+G173 4
+E174 174592
+X175 216
+X176 14400
+PASS experiments/intercept149.py PI150 32297
+PI151 554533 124
+PI152 3520
+PI153 166375
+11145
+X149 575
+R150 21844
+G151 25420
+True
+186258
+D153 1240
+L154 81
+X154 62748
+Z155 52
+L157 768
+E158 10240
+R158 16380
+X159 270
+A159 604725
+X160 43435
+G160 61104
+D161 41776
+E162 14950
+X162 69300
+PASS results/E/cycle32.py E32 checked 511 parity and counter words and 43 heap evaluations
+PASS results/G/cycle32.py G32 finite controls 584 248 256
+PASS experiments/guards32.py 1996 timer lengths and 20480 guard tests
+PASS experiments/masks32.py 150 552 262144
+PASS experiments/repairs32.py 8214
+PASS experiments/schedules32.py Z34 native schedules 302
+PASS experiments/boundary32.py boundary and path controls 3458 162
+PASS results/G/cycle36.py G36 finite controls 1552 14 768 512
+PASS results/R/cycle36.py R36 central products and omitted inputs 1648 32904
+PASS experiments/choice36.py choice controls 84 336 34368 1364 4020
+PASS experiments/anchors38.py 15676
+PASS experiments/intervals38.py R38 epoch counts 340
+PASS experiments/phases39.py phase checks 3244
+PASS results/R/cycle40.py R40 diagonal orders erasures 256 512 64
+PASS results/D/cycle40.py D40 layer and list checks 256 104976
+PASS experiments/funded138.py PI146-148 34150 1404 19683
+PI149 32
+E138 19708
+G138 147456
+X138 38637
+A139 6561 2280
+R139 4096
+D140 6688
+L141 16384
+Z141 5320 1024
+X142 31023
+E143 2048
+D143 8262
+X145 21870
+R145 15
+G146 50978
+A147 26244
+X147 13158 329 311
+Z148 4367
+PASS experiments/restore128.py PI141-143 10000 5670
+PI144-145 2835 4823
+G128 19683
+E128 32256
+X128 7155
+D129 20412
+A129 115150
+R129 171465
+L130 45
+Z130 448
+X131 9960
+G132 2016
+E132 90298
+X133 1416
+D133 43688
+A134 7447
+R134 24696
+X135 80385
+G136 816 846
+R137 178061
+PASS experiments/recovery119.py PI135 75600 710 169
+PI136-140 5880 5684
+G119 8384
+E119 23328
+X119 3741
+A120 26244
+D120 4580
+R120 253125
+X121 2166
+G122 10795
+D122 4880
+E122 4080
+R123 501
+X123 510
+A124 4 8 16 32
+G124 1100
+X124 6800 3279
+G125 65259
+X125 8 2 34592
+X126 87360 127
+A127 258750
+X127 8736
+G127 checks passed
+PASS experiments/traffic108.py PI125 114 972
+PI126 209952
+PI128 24035
+PI130 15376 999
+G108 26244
+A108 15309
+E109 65636
+X109 224
+R109 5000
+D110 1728
+A110 15688
+G111 324
+X111 1296
+D111 3076
+E112 157
+L112 32896
+R112 4191
+X113 128
+X114 89118
+X115 2048
+X116 97
+L117 121680
+Z117 1710
+PI133 14604
+PASS experiments/batches99.py PI120 2464 16
+PI121-122 8192
+PI123 1540
+G99 6015
+A99 1710
+E100 51200
+X100 272
+D101 4608 144
+G102 OK
+X102 265
+R103 8100
+E104 256
+A105 13
+G106 250
+D107 4851
+A107 16384
+PASS experiments/walk92.py PI116 32768
+PI117 10/3 1/4
+PI118 11264
+PI119 16024
+G92 81 48
+A92 3072
+L92 2048
+E93 343
+R93 4096
+X93 4 32
+D94 52488
+Z94 1080
+E95 4096 256
+X96 165
+L96 1060
+D97 8192
+G97 32768
+PASS experiments/geometry85.py PI111 10 40
+PI112 256
+PI113 2 4 8 16
+PI115 3
+PI114 576
+G85 8 4 32
+A85 324
+X86 225
+E86 188 135549 72
+R86 256 11160 [2, 2, 3, 2, 3, 2, 2]
+D87 276
+Z87 1022
+2 2
+8 20
+32 170
+128 1410
+E88 32768
+X89 1024
+L89 8192
+A90 18769
+2 2
+8 20
+32 170
+D90 34208
+R90 7 255
+E91 64 2
+R91 32 66
+PASS experiments/repair78.py stacks 1296
+window 168
+extension 380
+L78 64
+X78 256
+Z78 176
+D79 4096
+A79 3375
+R79 414 1494
+E80 414 571164
+E80c 256
+G80 6 21120
+X81 112
+Z81 196
+R82 414 9989
+G82 8192 496
+D83 539
+L83 420 9990
+A84 96
+PASS experiments/clocks72.py prefix 512
+decision 34992
+X72 128 3
+D73 3304 22656
+A73 2444
+R73 14641 216
+G74 4923 6561
+E74 49152 3840
+X74 32400
+shared pair 12288
+X75 139 10240
+Z75 clocks 10500
+floor 3680
+G76 9548
+Z77 8 10000
+timeout 1296
+PASS experiments/local69.py 36
+256 15309
+R67 12 140 10
+DFS 2055
+6884
+intersections 65536
+D69 676352
+true prefixes 576
+forced 44240
+cover 104960
+unary 5832
+PASS experiments/advice65.py 27
+R62 filtered systems 3276
+98304
+131072
+batch runs 9
+shrink 173239
+first change 16384
+PASS experiments/ascent57.py 2 8
+3 128
+4 32768
+530
+2527
+512
+cover 50601 14935
+cosets 4374
+PASS experiments/controls51.py R51 cyclic 1024
+14112
+99923
+16384
+81499
+3072
+45955
+40320
+26502
+32000
+correction 46080
+PASS experiments/transfer53.py transfer 11 51 6144 offsets 42410
+PASS experiments/native48.py 3724
+680 2401
+15624
+192
+PASS results/R/cycle44.py R44 polar and cube 512 256
+PASS experiments/total44.py rollback 32768
+4096
+625
+X44 path counts 36
+4096
+36
+4094 words
+D46 quadratic maximum 14091
+147456
+PASS experiments/circuits40.py products 256 scatter 625
+4096 words checked
+R41 exact distance 62496
+PASS resumed loop resumed231.py Z227 255; X230 16384; L231 900; G232: 1000 factored constraint systems; D235 policy control 10496
+PASS resumed loop probes236.py E236 3003
+PASS resumed loop policy237.py A237: 3000 join-tree controls; 1000 arbitrary binary interaction controls
+PASS resumed loop 2 resumed239.py L239 5050; D241 profiles 256
+PASS resumed loop 2 gates243.py E243 33392; E243 abstract (True, 55) (False, 127)
+PASS resumed loop 2 policy245.py A245: 1200 Horn learning systems; 28 fiber ranks; 16000 mixed-language assignments
+PASS resumed loop 2 productive247.py PI-171 finite prefix search 1200
+PASS resumed loop 3 resumed248.py L248 672
+PASS resumed loop 3 productive249.py Z249 native decorated table/equality slice: 64 controls, identity rank 8
+PASS resumed loop 3 prefix252.py D252 bounded output common misses: 52032
+PASS resumed loop 3 policy254.py A254: 4200 raw Horn/learning tests; 7 all-output and shared-anchor cases
+PASS resumed loop 3 moments256.py PI-172 cross-moment controls 508
+PASS resumed loop 4 branch257.py L257 finite context controls 4789
+PASS resumed loop 4 productive258.py Z258 field branching: 54 legal words, 5 leaves, all 255 prefixes checked
+PASS resumed loop 4 union259.py G259 union frontier 72 occurrence checks 45
+PASS resumed loop 4 sign260.py D260 sign-box checks: 17700
+PASS resumed loop 4 pump262.py E262 28320; E262 late-native 54 57 5 6
+PASS resumed loop 4 affine265.py PI-173 affine controls 2730 stronger instances 565
+PASS resumed loop 5 relative266.py L266 finite omission controls 10500
+PASS resumed loop 5 forget268.py G268 forgetful-field controls 570
+PASS resumed loop 5 transfer269.py D269 same-clock stroke transfers 5424; D269 paired insertions 29400
+PASS resumed loop 5 transfer270.py E270 two-way 77 83; E270 compensated 45 48 48 45 1111 11111 11111 1111
+PASS resumed loop 5 class271.py R271 1279 6130 37
+PASS resumed loop 5 symmetric272.py A272: 54400 symmetric emission alternatives; 56 fresh-name sign cases
+PASS resumed loop 5 pump_sign274.py PI-174 pump/sign controls 525
+PASS resumed loop 5 batch276.py PI-176 exact template/tag controls 17280
+PASS resumed loop 6 tag279.py G279 checks passed: exact min-sum, distinct class OR, strict tuple progress, unary MaxCut, fixed-control clause compilation
+PASS resumed loop 6 causal280.py D280 prefix sign profiles 3108; D280 native late discrimination 7 84 92
+PASS resumed loop 6 shifts281.py E281 streaming 45 45 1111 1111 42; E281 return 77 83 111 111 0 bad demand/clip rejected
+PASS resumed loop 6 resource283.py PI-177 resource controls 22688
+PASS resumed loop 6 crosscut284.py A284: 16 field codewords; 120 pair distances; 1140 phase profiles/splice checks
+PASS resumed loop 6 width286.py PI-178 causal width controls 1600
+PASS resumed loop 7 native_tag289.py G289 actual serialized native checks passed: 208 routed edge runs; conflict-cover threshold exact
+PASS resumed loop 7 archive290.py D290 native accepting runs, assignment verification, exact crossing record counts: 2032
+PASS resumed loop 7 guards291.py E291 guard splice 33 35 00 11 00 free guard 0 literal guard 3; E291 latent guard propagation [0, 1, 1, 0]
+PASS resumed loop 7 splice292.py R292 950 341
+PASS resumed loop 7 projection293.py PI-179 projected splice controls 1200
+PASS resumed loop 7 interface294.py A294: 900 padded actual raw local-pair profiles; 8400 seed assignment checks; 900 exact cover intersections
+PASS resumed loop 8 interface298.py G298 checks passed: 100 support joins, 426 balanced grid cuts, induced matching and fooling sets
+PASS resumed loop 8 interface299.py R299 640 2342 7205
+PASS resumed loop 8 guard300.py D300 paired exact-width guard controls: 4752
+PASS resumed loop 8 charts302.py A302: 900 chart intersections/membership/clauses; 8000 mixed checks; 1500 sampled cover charts
+PASS resumed loop 9 avoid305.py L305 padding assignment checks 5220 batch maps 9600 width splits 9600
+PASS resumed loop 9 mixed308.py G308 finite checks passed: 320 quotient joins, basis-cover checks and grid measure inequalities
+PASS resumed loop 9 monitor309.py R309 1200 579 822 2070 672
+PASS resumed loop 9 compress310.py D310 dispatch/silent-event controls: 511
+PASS resumed loop 9 short_degree307.py E307 9410
+PASS resumed loop 9 quotient312.py A312: 360 invariant-subspace searches; 655 certified rank cuts
+PASS resumed loop 10 zero315.py Z315 prefix completions 1758 native products 800 live endpoints 3819
+PASS resumed loop 10 factored317.py G317 800 151 253 716 1022
+PASS resumed loop 10 cylinder318.py R318 4080 4000 1031
+PASS resumed loop 10 cache319.py D319 cache and output-batch controls: 756 1536
+PASS resumed loop 10 chart321.py A321 1100 64016 293 22038 188
+PASS resumed loop 11 modular326.py E326 modular digit checks 15841, low-rank/sparse normalization checks 48220
+PASS resumed loop 11 window327.py R327 1800 163894 520 1524
+PASS resumed loop 11 trellis328.py G328 500 500 1000 426 261 739 1022
+PASS resumed loop 11 exceptional329.py PI183 exceptional-gate controls: 1020 embed checks, 76800 transcript checks; PI183 prefix rigidity controls: 1000
+PASS resumed loop 12 tail333.py E333 rotation counts 510, OR-form probabilities 33, exact potentials 1490, residue shifts 60000
+PASS resumed loop 12 residual334.py R334 truth guesses 17996, BFS rounds 1190, closed certificates 346, listed distinct words 844
+PASS resumed loop 12 residual335.py G335 1200 21542 3000
+PASS resumed loop 12 sparse336.py D336 short extension families 150, actual witnessed misses 1588
+PASS resumed loop 13 crossings342.py crossings342: 4681 honest reconstructions; 2789 cap rejections; 4732 corrupted boundary rejections; 8 full two-direction sweeps
+PASS resumed loop 13 routing343.py abstract routing word/table checks: 16320; epsilon-NFA capped count threshold sanity checks: 256
+PASS resumed loop 13 cover344.py D344 mask checks 567, covered distinct tautology raws 32, unique cube sizes 2,4,8,16
+PASS resumed loop 14 highname350.py R350: 2000 random high-name controls passed; 1141 deliberate upper overcounts.
+PASS resumed loop 14 portfolio351.py passed 15000 exact OR replay steps; 37043 removed-state instances; 60000 overlapping eligibility cases; passed 5000 threshold-chart clause/output-prefix comparisons
+PASS resumed loop 14 frontier352.py {'patch': 747, 'held_patch': 627, 'late_patch': 453, 'held': 3373, 'tests': 5256, 'prior_success': 86}
+PASS resumed loop 15 acquire358.py R358: 3000 acquisition controls (1700 sparse targets, 1300 refutations); 1000 rank controls passed.
+PASS resumed loop 15 tensor359.py passed 200 exhaustive gadget, polynomial tensor, common-zero and prefix-compatibility controls
+PASS resumed loop 15 returns360.py actual native runs 11430 crossings 29534 rank-pass tables 30 zig height 3
+PASS resumed loop 15 information362.py PI187 finite helper controls 1800 positive success 1789
+PASS resumed loop 16 compress366.py R366: 1222 exact projection/expansion checks, 790 overflow checks; terminal-wall success preservation passed.
+PASS resumed loop 16 tensor367.py passed 300 exact nonlinear chart/basis controls and explicit empty feature-preimage control
+PASS resumed loop 16 context368.py native traces 2520 crossing records 10028 monotone refinements 980 strict example rank 2
+PASS resumed loop 16 poset370.py PI188 guard implications 23400 marked count arrays 2046
+PASS resumed loop 17 kernel374.py R374: 1301 exact kernel equivalences, 1699 structural overflow controls, 90 unbounded-name-family samples and one-variable fallback passed.
+PASS resumed loop 17 gate375.py passed 400 dynamic gate-graph source/solution checks and provenance mutations
+PASS resumed loop 17 trigger376.py {'runs': 5336, 'regular': 224, 'reject': 1344, 'repeat': 448, 'patched': 636, 'success_fallback': 4}
+PASS resumed loop 17 balanced378.py balanced native tables 9 variable fields 11232 marked prefix positions 3259602 independent pair bits 28
+PASS resumed loop 18 branch382.py R382: 3000 random cases; 2097 exact structural comparisons, 1488 failed-tree checks, 258 rejected missing-child certificates, 84 deliberate incomplete sparse-search cases.
+PASS resumed loop 18 gate383.py passed 400 dynamic gate-graph source/solution checks and provenance mutations; passed 400 acquired growing-chart raw/compatible controls, 390 register controls and 1000 clock checks
+PASS resumed loop 18 portfolio384.py passed 400 dynamic gate-graph source/solution checks and provenance mutations; conditioned kernel exact 724 kernel positive 514 overflow 776 local chart exact 497 local overflow 53
+PASS resumed loop 18 sparse386.py PI190 sparse sketch controls 1800 prefixes 303628 active deviations 15943
+PASS resumed loop 18 control381.py
+PASS resumed loop 19 barrier390.py R390: 828 exact tag/witness checks; 348 dense-cube avoidance and common residual family checks.
+PASS resumed loop 19 gate391.py passed 600 scattered chart/actual raw controls, 2013 accepted certificate comparisons, sparse-name prefix case
+PASS resumed loop 19 splice392.py exact splice pairs 750 pairs with genuine same-side local returns 750 same-width CNF misses 3
+PASS resumed loop 19 width394.py PI192 exact NFA cases 300 distinct selected 419 exhaustion checks 216 pump checks 500 fixed bands 1600 short alignments 1600
+PASS resumed loop 19 control389.py
+PASS resumed loop 20 project398.py R398: 500 synchronized traces (423 held halts, 486 lag/no-join), 275 exact native prefix conflicts passed.
+PASS resumed loop 20 projection399.py passed 40 exhaustive graph/helper projections, 10 full padded native raw/V controls, 200 gate valuation controls
+PASS resumed loop 20 decision400.py physical decision wrappers 135 projected original checkpoints 44715 verified YES 17
+PASS resumed loop 21 complete406.py R406: 140 output-aware live-cycle completions, 750 complete splice traces, 375 visited-block revisitation cases passed.
+PASS resumed loop 21 monotone407.py passed 256 pair gadget valuations, 50 projection cases, 5 full native raw/V cases and 100 rank/carry matrices
+PASS resumed loop 21 flat408.py rank slices 159 same-clock trace conversions 2040 checkpoint comparisons 73440
+PASS resumed loop 21 floor410.py PI194 no-scan native endpoint and length-floor checks 160
+PASS resumed loop 21 control405.py
+PASS resumed loop 22 resolution412.py resolution412 actual tables 16 canonical width3 steps 32722 phase-only width3 steps 28256
+PASS resumed loop 22 control413.py E413 controls passed: 4 actual native permutation tables; control-only unit contradiction without selecting endpoint
+PASS resumed loop 22 repeat414.py R414: 316 variable-copy complete trace controls, 300 nontrivial ordinal-orbit cases, 16 positive canonical-style wrong-answer/reject pumps passed.
+PASS resumed loop 22 affine415.py passed 456 affine one-hot sets, 384 affine branch identities, 580 actual native reset-window trace rows, swap and polynomial identity controls; passed 200 joint affine/Segre-incidence rank cover controls
+PASS resumed loop 22 allocation416.py exact-width wall-reading allocations 21 unique forbidden correct-length slope case 1
+PASS resumed loop 22 menu418.py PI195 dense promise-gap selected paths 830 finite cardinality menus 620; PI195 padded canonical inverse-vector 2442
+PASS resumed loop 23 menu420.py L420 menu interpolation 540 dual columns 301 checked inverse evaluations 1375 duplicate-image controls 349 noninjective exception 1
+PASS resumed loop 23 control421.py E421 native compiler control passed: 16 exact runs; active runtime independent of trailing padding
+PASS resumed loop 23 interval422.py R422: 1082 exact virtual-tag trials, 2 virtual right-wall scans, first-invalid/later-verifying trial and 1000 threshold checks passed.
+PASS resumed loop 23 incidence423.py passed 25 actual same-width translated misses; Segre tuple rank 25, affine chart bound 7; 32025 reconstructed/real native row comparisons
+PASS resumed loop 23 compress424.py annotated-deletion successes 224 exact virtual suffix trials 1080 short-menu comparisons 45
+PASS resumed loop 23 sample426.py PI196 exact finite field character controls 431 affine predictor checks 862 exact sample lengths 50
+PASS resumed loop 24 guard428.py L428 native payload roundtrips 340 identical immediate-reject runs 2040 guard branch controls 1700
+PASS resumed loop 24 hybrid430.py R430: 81 distinct canonical tagged cases (18 actual long successes have short menu members), 1751 actual positive short-witness rank steps (181 rank exits), 1000 interval checks.
+PASS resumed loop 24 incidence431.py passed 27 actual canonical-width misses; common-row rank 27, affine cover bound 4; 28485 reconstructed/real rows; determinant -24; actual factor label counts [3, 9, 27]; combined G415 affine lower bound 14
+PASS resumed loop 24 cartesian431.py passed 125 true Cartesian native tuples, marginals [5, 5, 5], Segre rank 125, chart bound 16; 194625 actual matched replay rows
+PASS resumed loop 24 levels432.py marker entry profiles 378 unbounded-name examples 6 annotated deletions 6 cut-range comparisons 6027
+PASS resumed loop 24 trap434.py PI197 actual native trap branch gate controls 96
+PASS resumed loop 25 universal436.py L436 scale boundary checks 62 fixed-clock inequality checks 262 actual padded marked valid code cases 99
+PASS resumed loop 25 chart438.py R438: 181 actual accepted-output hull checks (239 extracted points), 5 verified original canonical rank steps, common-decoder and marker arithmetic passed.
+PASS resumed loop 25 incidence439.py passed 4 actual basis pin rows, 7 full prior-affine checks, native degree-one jet rank 4; 108 actual canonical words, common tuple rank 27, joint tensor rank 108, 135756 reconstructed/real rows; rho=1 multiplicity bound 14; passed 200 additional overlapping actual-matrix-shaped triangular block rank controls
+PASS resumed loop 25 marker440.py actual boundary-entry composition comparisons 38880 greedy and exact marker construction passed; non-fence marker passed
+PASS resumed loop 25 degree442.py PI198 actual affine CNF truth functions 420 span upper certificates 420 random derivative escapes 191 constructed true high-degree escapes 18
+PASS resumed loop 26 steps444.py L444 exact balanced prefix path cases 65 actual expanded extension-value checks 176
+PASS resumed loop 26 control445.py E445 controls passed: 320 finite elimination proofs/queries, 616 actual reversed-layout native runs
+PASS resumed loop 26 frontier446.py R446: 500 random event families, 60 actual native backward traces (56 nonmonotone output-site orders), 1556 exact narrow/wide comparisons, unsafe-retirement and wrong-output hull controls passed.
+PASS resumed loop 26 deriv447.py passed 4 actual in-span epoch rows, derivative rank 4, 4 actual order-2 selected cubes; 108 actual canonical misses, physical tuple rank 27, derivative/history rank 108, 137700 actual replay row comparisons
+PASS resumed loop 26 suffix448.py exact clock/trace comparisons 576 actual expanded rows 593546 macro cases {'return': 40, 'accept': 36, 'reject': 36, 'loop': 32, 'macro_truncated': 48, 'event_loop': 38}
+PASS resumed loop 26 simulation450.py PI199 finite checker equivalence 64 toy tagged validation cases 16
+PASS resumed loop 27 skeleton452.py PI200 short-line skeleton controls 6 enumerated rule-reference skeletons 902 occurs check passed
+PASS resumed loop 27 control453.py E453 controls passed: 75 cover-vs-active-set minima and 60 unique tagged OR nodes
+PASS resumed loop 27 exception454.py R454: 400 exhaustive small-subspace comparisons, 1180 branch nodes, 17 small-hull successes without any full-width cover, 400 seeded unique-append tests; actual repeated-bit native source frontier 6→0.
+PASS resumed loop 27 moments455.py passed 300 linear updates, 300 finite cyclic graph span controls, 9 actual reverse-append native source words/72 genuine events, degree1/2/3 ranks [9, 9, 9], actual moment-relation verifier escape; passed exact 256-candidate source membership scan (nine outputs), four actual independent relative moment-nullity escapes
+PASS resumed loop 27 append456.py exact source trace comparisons 648 expanded rows 397746 overflowed native runs 90 genuine valid macro outputs 63 macro cases {'return': 36, 'accept': 72, 'reject': 36, 'loop': 36, 'truncated': 72, 'event_loop': 36}
+PASS resumed loop 27 schema458.py PI200 exact independent/shared core checks 8 schematic image abstraction checks 12
+PASS resumed loop 27 rigid452.py
+PASS resumed loop 28 base462.py R462: 12 actual compressed wall-reading traces (20 spatial-cap, 4 retreat-window, 24 high-high classifications), 400 exhaustive pin comparisons, 1405 search nodes passed.
+PASS resumed loop 28 tapecap463.py passed actual blank far-head rank0, write rank escape5, blank bounce crossing escape, simultaneous/terminal-write priority; 76 genuine prefix row comparisons; passed 150 random serialized finite-source cap controls, 3704 actual prefix row comparisons; cases {('closed', False): 128, ('rank', False): 18, ('closed', True): 4}; passed time-indexed chart contrast: sequential writer global rank escape, layered rank0 on 18 elapsed layers; genuine same-row independent pair at t=7; 615 prefix row comparisons
+PASS resumed loop 28 delta464.py actual successful high-work entries 5 delta/traffic escapes 2 adequate scripts 3 affine entry dimension 4 base mismatch checks 416
+PASS resumed loop 28 moment_search466.py PI201 exhaustive actual-event-shaped moment exception cases 500 branch nodes 1128 successes 290 successes without full-width cover 183
+PASS resumed loop 29 control469.py E469 control passed: 78732 budget rectangle inclusions; diagonal shrink counterexample
+PASS resumed loop 29 prefix470.py R470: 24 actual dual-guard tagged traces, 7176 authentic prefix rows, 48 suffix-entry checks, 24 actual completion cubes; rank-zero far-head atlas and same-row rank escape at t=7 passed.
+PASS resumed loop 29 causal471.py passed 4 actual causal rows with affine rank obstruction, 4340 actual quotient/native row comparisons, real profile maxima 363/724 vs quotient 1/2, 8 real suffix portal visits, actual clock-timeout loop 289 rows
+PASS resumed loop 29 layer472.py exact rows 6171 compressed events 249 time-layer singleton atlas records [(41, 41, 1), (81, 81, 1)]
+PASS resumed loop 29 joint474.py PI202 joint conflict/moment finite controls 400 nodes 3322 successes 237 strict joint random successes 15 explicit joint-only example passed
+PASS resumed loop 30 residual478.py R478: 16 authentic dual-stop source cases; 48 wrong-output work conflicts eliminated by pin, complete cache exact; 300 exhaustive two-kind pin corpora / 1587 nodes passed.
+PASS resumed loop 30 quotient479.py passed greedy actual writer quotient1 (32 descriptors), functional/source search 5/5 nodes; true toggle C=1 negative tree 3 nodes/1 actual BAD leaves, C=2 success 9 nodes; correlated raw candidate source-equivalent but functional class conflict, actual mismatch on enlarged source; checked extracted 1-word genuine finite antichecker against all 531441 literal one-state transducer tables; actual greedy non-minimality: 35 genuine descriptors, locally maximal 5 classes (80 failed merge trials), complete functional search finds 2 classes in 9 nodes
+PASS resumed loop 30 learn480.py delay row states 8 event class 1 actual finite learner rounds 3 unit obstruction rounds 2
+PASS resumed loop 30 padded482.py PI203 padded clocks 100800 nested-budget comparisons 5389 passing menus 3290 short code-inclusion repairs 800 finite maximum checks
+PASS resumed loop 31 orbit484.py L484 orbit finite controls 270 exhaustive labeled comparisons, 90 full partition coefficient comparisons, 8 separator join counts
+PASS resumed loop 31 lower486.py R486: 72 actual native replays from rank sample inputs incl. 64 incoherent samples; 8 exact sandwiches; 280 exhaustive quotient-pair corpora, 1691 nodes, 4835 probes, 628 genuine lower acquisitions, 42 true-rank escapes.
+PASS resumed loop 31 partition487.py passed 100 exact synthetic partition contractions (ordinary/closed/brute), genuine PV-term fragment quotient spectrum [0, 0, 4, 5, 1, 0, 0, 0, 0]; weak forced-private merge, local-collapse/rel conflicts and optional-match counts 1/4/2
+PASS resumed loop 31 persistent488.py delay row states 8 event class 1 actual finite learner rounds 3 unit obstruction rounds 2; persistent C=1 ('record obstruction', 2, 2, 8) persistent C=2 ('covered', 4, 4, 395) actual traffic events 101 max-coordinate multiplicity 7 average cap 267
+PASS resumed loop 31 orbit490.py PI204 orbit stage controls 240 SAT 45 local impossible reason/literal checks 18183 partition extensions 1155
+PASS resumed loop 32 sort492.py L492 sort controls 1426 exhaustive records, 600 randomized records, 500 ordered-gluing pairs
+PASS resumed loop 32 degree494.py R494: 1200 exact clause-event monitors, 125 exhaustive three-resource corpora / 249 nodes, 59 safe functional certificates, 11 genuine degree obstructions.
+PASS resumed loop 32 interface495.py passed 225 actual-term fragment private-pattern joins: rank15, genuine length equations rank1; 4624 shared-label/Boolean-bit joins rank68; actual nested interface rank2 vs first-level rank1 with two forced secondary conflicts; passed non-sink actual partial-interface identity minor rank2, full weak-compatibility rank4
+PASS resumed loop 32 rectangle496.py actual successful words 16 joint incidence rank 4 actual source transcripts 4 partial samples 10 splice conflicts 6 duration rank mod2 1
+PASS resumed loop 32 canonical498.py PI205 canonical quotient controls 120 positive 110 labeled checks 364848 total quotient models 1931 numeric-order caveat passed
+PASS resumed loop 33 minor500.py L500 cube-minor controls 14 exact high-level/mux graphs to 128 wires, 36408 canonical stage visits; all branch and layer-bag checks passed
+PASS resumed loop 33 product502.py actual successful words 16 joint incidence rank 4 actual source transcripts 4 partial samples 10 splice conflicts 6 duration rank mod2 1; R502: 32 real cross-word native histories (16 cut-product); direct product moment ranks 3 degree1 and 4 degree2; real conjunction degree1 obstruction; 240 exact rank/staircase/dual controls (73 nonrepresentable).
+PASS resumed loop 33 interface503.py passed 225 actual-term fragment private-pattern joins: rank15, genuine length equations rank1; 4624 shared-label/Boolean-bit joins rank68; actual nested interface rank2 vs first-level rank1 with two forced secondary conflicts; passed non-sink actual partial-interface identity minor rank2, full weak-compatibility rank4; passed 60 anchored graph spectra; 41239 genuine length-fragment weak joins with ranks 203→5→2→1; 225 constructor-tower joins with 60 private keys/base rank15; actual missing length-stratum counterexample; verified common formal generated interface covers every actual recorded operation key in all 225 tower comparisons
+PASS resumed loop 33 hole504.py actual spoke histories 8 cross count 2 conflict edges 12 completion rank 4 hole-local palette lower 7 optional hole success time 611
+PASS resumed loop 33 gap506.py PI206 gap identities 900 exact DP palette comparisons 800 positive corpora 139 deterministic comparator root coefficients 1,2 passed
+PASS resumed loop 34 dict508.py L508 dictionary controls 1350 exhaustive capacity/count cases, 500 random lists, 180 exact streamed decompositions and payload bicliques
+PASS resumed loop 34 control509.py lists=800 root_evaluations=5184 equal_product_pairs=639
+PASS resumed loop 34 erasure510.py actual successful words 16 joint incidence rank 4 actual source transcripts 4 partial samples 10 splice conflicts 6 duration rank mod2 1; R510: 240 exact erasure/shortening/distance corpora (133 distance-stable); 12 genuine observed native cells rank3, 4 unknown holes, one prioritized positive real replay gives genuine degree-one obstruction.
+PASS resumed loop 34 fingerprint511.py passed 220 exact signed-imbalance matrix/count cuts, including 80 p+q>m cuts, 3086 feasible product-ratio checks; palette 4, anchors 0, occurrences 4: literal rank 256, orbit rank 15; palette 5, anchors 2, occurrences 3: literal rank 125, orbit rank 37; palette 3, anchors 1, occurrences 4: literal rank 81, orbit rank 41; palette 2, anchors 0, occurrences 4: literal rank 16, orbit rank 8; passed 4 palette orbit/multiplicity controls and 60-occurrence tiered partition signature rank15 control
+PASS resumed loop 34 split512.py normalized same-cut trials 10 actual reconstructed rows 53950 compressed events 2746 seam exit moves 36
+PASS resumed loop 34 fingerprint514.py PI207 exact product controls 5421 multisets 300 record cases 123 passing congruence 2605 wrong-record/order rejections; too-small base counterexample
+PASS resumed loop 35 biclique516.py L516 biclique controls 272 high-level/low-bit graph checks (to 16x16), 1593 exact products, 10469 parity/shift-add steps; branch and layer bags passed
+PASS resumed loop 35 control517.py arrays=1092 forward_difference_checks=14769 lists=800 fingerprint_equalities=639
+PASS resumed loop 35 offset518.py actual successful words 16 joint incidence rank 4 actual source transcripts 4 partial samples 10 splice conflicts 6 duration rank mod2 1; normalized same-cut trials 10 actual reconstructed rows 53950 compressed events 2746 seam exit moves 36; R518: 4 real serialized D512 normalized variable-length native runs, 2 raw widths, common cut, no absolute coordinate side ownership; 200 exact offset/partial erasure tests.
+PASS resumed loop 35 evaluation519.py passed 57151 exact valuation/product equivalences, 100 partial evaluation matrix-rank cuts; size2 collision 9 vs10 and full augmented rank example; passed CRT group isolation 28236 known valuation checks and 4588 injective multiset/evaluation-budget controls; passed 770 exact coordinate-projected signed compatibility matrix/rank checks
+PASS resumed loop 35 forced520.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked
+PASS resumed loop 35 multipoint522.py PI208 exact evaluation controls 40 palette/length/channel cases 20264 multiset checks 500 root-height checks 818 wrong-record rejections
+PASS resumed loop 36 prune524.py L524 Horn controls 1441 exact implication comparisons, 300 full greedy/reverse checks, 1065 deletions; actual-term alias fragment 190 pair→15 star clauses
+PASS resumed loop 36 control525.py synthetic_eval_checks=6000 root_propagation_checks=2235 height_cases=300 lists=2720 equal_fingerprint_checks=2190
+PASS resumed loop 36 rigidity526.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R526: 32 real forced native histories, affine joint rank 11, quadratic joint rank 13, genuine original-name degree-two obstruction; 220 erasure rigidity controls (98 strictly larger).
+PASS resumed loop 36 crossed527.py crossed block identities and erasure bound=22824; sharp min examples=584; FD/equal ordinary ranks=1900; fields=2,3
+PASS resumed loop 36 coded528.py C=1,k=1: new independent bits 18, repeated names 54; old independent bits/names 64; physical trial k not K.; C=2,k=8: new independent bits 24, repeated names 120; old independent bits/names 154; physical trial k not K.; C=3,k=32: new independent bits 32, repeated names 224; old independent bits/names 256; physical trial k not K.; C=6,k=10000: new independent bits 64, repeated names 832; old independent bits/names 602; physical trial k not K.; C=20,k=1234: new independent bits 278, repeated names 11398; old independent bits/names 2574; physical trial k not K.; actual native positive repeated-tag cube 16 actual transcript/phase groups 4 all cyclic phases checked
+PASS resumed loop 36 forced_rank530.py PI209 Boolean weight controls 15 degree/dimension cases 4505 coefficient tests; 500 punctures 175 full-rank erasure cases 500 arbitrary prefix lifts; actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked
+PASS resumed loop 37 seed532.py L532 Horn-seed controls 150 exact CNFs (52 SAT), 165 seed nodes, 19200 direct-substitution/backdoor checks
+PASS resumed loop 37 control533.py fragment_checks=300 function_redundancy=300 relation_redundancy=300
+PASS resumed loop 37 monorig534.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R534: 128 actual ordinary monomial-gate native histories, degree2 prefix rank 57, degree3 prefix rank 60, 8 true original-witness fiber degree obstructions; 120 erasure controls (63 strict).
+PASS resumed loop 37 library535.py graph library enumeration=33867; pair minima h=1..6=[0, 0, 1, 2, 5, 9]; optimum degree-two omitted graphs=75; rank/erasure=150
+PASS resumed loop 37 feature536.py actual positive feature target layouts 16 exact width 2220 actual old rows 35648 unique forced auxiliary values, all prefix overlaps and invalid suffix comparisons checked
+PASS resumed loop 37 feature538.py PI210 feature graph controls 10668 AND-clause checks 210 library cases 4875 observed rows 33 full-rank erasure cases 823 arbitrary prefix projections; h8 d2 b2 rank163
+PASS resumed loop 38 activation540.py L540 activation controls 7 polarity gate/triple cases, 220 exact projected CNFs (169 SAT), 3266 active-choice closure nodes
+PASS resumed loop 38 control541.py tag_checks=510 max_union=256 path_candidate_checks=1; weighted_dags=250 enumerated_paths=1253
+PASS resumed loop 38 shortfiber542.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R542: 64 actual monomial-gate native histories; true minimal 3-unit and 3-actual-clause fixture escapes, rank57→58; 240 exhaustive filtrations (40 unit escapes, 31 clause escapes, 167 small-image automatic coverage).
+PASS resumed loop 38 library543.py graphs=66624 sufficient=7751 feasible=26801; cyclic sampled matchings=900; exact serialized cost checks=940
+PASS resumed loop 38 ordinal544.py actual positive feature target layouts 16 exact width 2220 actual old rows 35648 unique forced auxiliary values, all prefix overlaps and invalid suffix comparisons checked; ordinal atlas: 16 actual feature traces 35656 old rows 592 events 37 ordinal layers; shifted elapsed layers 20 first chart and traffic escapes verified
+PASS resumed loop 38 leading546.py PI211 leading support controls 300 cases 21568 columns 164 erasure-stable 72 coefficient-rank-strict cases; overlap example 57+4=61
+PASS resumed loop 39 support548.py L548 support controls 280 stages caps passed [185, 254, 278, 280] complete choice checks 38828 triple obstruction 1
+PASS resumed loop 39 control549.py resolution_traces=510 frontier_dags=350 enumerated_paths=1283 max_frontier=8
+PASS resumed loop 39 support550.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R550: 240 exhaustive mask/anchor and dependency-preserving corpora (181 strict savings); 64 actual serialized monomial family histories, genuine fixture 4-clause pool separator vs 3-clause full-dependency support (126→102 bits).
+PASS resumed loop 39 library551.py packing layouts=11; top matching tests=1362; exact small union closure=5; native serialized width savings=21
+PASS resumed loop 39 symbolic552.py actual positive feature target layouts 16 exact width 2220 actual old rows 35648 unique forced auxiliary values, all prefix overlaps and invalid suffix comparisons checked; symbolic affine atlas: 16 actual feature histories 35648 old rows, max rank 3, 96 variable-write rows certified without point enumeration; outside/control/nonaffine dependence checked
+PASS resumed loop 39 escape_spectrum554.py PI212 weighted quotient controls 250 pattern cases 4435 charged queue nodes 4920 cost spectrum checks 737 independent escapes 1844 common dual witness rows
+PASS resumed loop 40 dominance556.py L556 dominance controls 400 stages 102400 valuations 3687 deletions 2565 inactive-only 1281 collapses 886 common implications; constructor projection 2
+PASS resumed loop 40 control557.py boundary_cases=12775 weighted_cases=12775 threshold_cases=1125; choice_systems=350 unsat_systems=94 actual_row_descents=5768
+PASS resumed loop 40 portfolio558.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R558: 160 exhaustive partition/weighted-syndrome tests (29 multi-direction, 3 strict shared-library reductions); 64 real serialized native histories, genuine fixture full spectrum from 3 shared clauses vs 4 with full separator.
+PASS resumed loop 40 choice559.py ideal rank identities=898; arbitrary-mask unequal-intersection examples=806; exact forbidden-vector counts=300; exact rank reductions=600
+PASS resumed loop 40 convergent560.py convergent exact fibers: 4 actual positive native feature histories, common tail duration 242 nonaffine writes and distinct old states; B=2 certified, B=1 genuine key obstruction
+PASS resumed loop 40 choice562.py PI213 choice controls 3129 conditional avoidance comparisons 113 rational local-lemma certificates 184 deterministic union cases; compatible-overlap example passed
+PASS resumed loop 41 guard564.py L564 guard controls 8890 ordinary actual constructor edges 8224 explicit inferred guard valuations; limits [2, 6, 254] each one base binary row
+PASS resumed loop 41 control565.py systems=180 unsat=66 actual_trace_paths=413 weighted_order_checks=250
+PASS resumed loop 41 visibility566.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R566: 180 exhaustive exact/quotient visibility corpora (75 quotient advantages), 100 exact multi-query cost cases; 4 genuine D560-style common-entry histories, convergent descriptor and real degree-defect intermediate key captured by 2 clause probes (45 bits).
+PASS resumed loop 41 choice567.py weighted exact contractions=400; factor monotonicity checks=4498; nontrivial shared cases=260; nontrivial cut cases=151; strict association cases=255; rank checks=800
+PASS resumed loop 41 piece568.py actual punctured tape flat: 8 positive width1200 native histories; common good duration 244 bad duration 245 ; rank3 needs 3 pieces, all genuine hole patterns checked; exact quotient merge rank52/delta2
+PASS resumed loop 41 components570.py PI214 conflict-component controls 500 full choice cases 271 SAT 239 multi-component 500 separator comparisons; shared-away example passed
+PASS resumed loop 42 occupancy572.py L572 numeric occupancy controls 1200 finite fragments 223 realizable 418 recorded half links in realized assignments; parity-capacity obstruction passed
+PASS resumed loop 42 control573.py fragments=350 diagnostics={'suffix': 184, 'length': 33, 'diseq': 4} satisfying_bounded_assignments=50251 relative_checks=1446764
+PASS resumed loop 42 manybad574.py actual punctured tape flat: 8 positive width1200 native histories; common good duration 244 bad duration 245 ; rank3 needs 3 pieces, all genuine hole patterns checked; exact quotient merge rank52/delta2; actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R574: 160 finite many-bad ball/cover and degree-codim controls (36 nontrivial ball lower); 8 real common-key native successes, 4 good/4 bad need 2 pieces vs single-bad bound1, true profile degree2 and output degree1 verifier escape.
+PASS resumed loop 42 affine575.py triple sums/recovery=47244; sharp finite cover cases=76; exact saturated quotient cases=40
+PASS resumed loop 42 paths576.py actual punctured tape flat: 8 positive width1200 native histories; common good duration 244 bad duration 245 ; rank3 needs 3 pieces, all genuine hole patterns checked; exact quotient merge rank52/delta2; entry-path atlas: 8 genuine width1200 histories rank53/codim3 leaves, disjoint exact coverage and missing acquisition; actual bad-line variant 2 bad/6 good same-key profiles, sharp two-piece quotient complement
+PASS resumed loop 42 constructor578.py PI215 constructor fragment controls 400 word/length cases 29 random SAT 160 bounded exhaustive comparisons; suffix/cycle/disequality obstructions passed
+PASS resumed loop 43 residues580.py L580 dyadic elimination controls 2400 bounded numeric fragments 719 SAT 16896 actual difference edges; heterogeneous large modulus and residue cycle controls passed
+PASS resumed loop 43 control581.py explicit_list_cases=400 hall_failures=257 suffix_cases=756 fixed_lengths=12
+PASS resumed loop 43 graph582.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R582: 64 new serialized actual successful independent-unit histories, genuine common tail durations 247/248, 8 quadratic good profiles +56 incompatible triple-XOR bads ⇒4 safe pieces; actual consistency verifier degree4; 140 matching-degree/min grouped-cost checks.
+PASS resumed loop 43 sparse583.py sparse code layouts=63; unique outside-graph triple sums=140787; greedy extraction checks=60; exact cover controls=60
+PASS resumed loop 43 legal584.py actual punctured tape flat: 8 positive width1200 native histories; common good duration 244 bad duration 245 ; rank3 needs 3 pieces, all genuine hole patterns checked; exact quotient merge rank52/delta2; entry-path atlas: 8 genuine width1200 histories rank53/codim3 leaves, disjoint exact coverage and missing acquisition; actual bad-line variant 2 bad/6 good same-key profiles, sharp two-piece quotient complement; legal gap completion: rank53/8 paths; rank54 one illegal field/3 legal fibers/12 local paths, exact legal cover despite binary deficit; actual singleton boundary witness matched genuine target 111
+PASS resumed loop 43 fixed_roots586.py PI216 fixed root controls 600 matching cases 202 SAT 398 Hall obstructions 5856 append comparisons 150 coloring reductions; symbolic huge length passed
+PASS resumed loop 44 endpoint590.py actual positive cube 16 actual cut signature groups 4 remote constraints passed; example budgets checked; R590: unchanged R582 table (224 live states), actual 64 successful source records verified; one-name positive miss F length15, Q=289, actual 24 rows, output '01', actual acceptance=True, W witness='0'. Overlong from row2 independent of future. No new source fixture.
+PASS resumed loop 44 trim594.py PI217 exact local trimming controls 500 cases 475 SAT 250 forest messages 386 actual recolorings
+PASS resumed loop 45 test_provenance601.py Independent schemas: {'records': 12, 'by_kind': {'pv_instance': 12, 'type_valid': 0, 'type_exclusion': 0}, 'statuses': {'reviewed': 12, 'conditional': 0}, 'syntax_only': False, 'basis_sha256': '33d49ec6bf2030a770f2d576cf994cfc64431b9bb24859752f2c7ca545492823'}; REJECT formula changed under same substitution; REJECT wrong substituted value; REJECT free variable in ground formula; REJECT unregistered symbol; REJECT wrong arity; REJECT review status self-conditional; REJECT unknown schema id; REJECT kind confused; REJECT fresh generator installed in source signature; REJECT fresh generator slipped into reviewed universal schema; Delivered L596 manifest: {'records': 14, 'by_kind': {'pv_instance': 14, 'type_valid': 0, 'type_exclusion': 0}, 'statuses': {'reviewed': 14, 'conditional': 0}, 'syntax_only': False, 'basis_sha256': '33d49ec6bf2030a770f2d576cf994cfc64431b9bb24859752f2c7ca545492823'}; Strict native gate BLOCKED: record not reviewed; Proposed R598 syntax-only: {'records': 22, 'by_kind': {'pv_instance': 20, 'type_valid': 1, 'type_exclusion': 1}, 'statuses': {'reviewed': 0, 'conditional': 22}, 'syntax_only': True, 'basis_sha256': 'b6296672fbe68f9c4caed53505a2fb89a83591400bc88dd7553323d970f3f595'}; D600 formula syntax-only 9 conditional records; no source templates supplied
+PASS resumed loop 45 test_encoder597.py synthetic valuation checks 64 prefix stability passed; 7 rejection tests passed
+PASS resumed loop 45 check_native598.py baseline_chain_emit0 q 1 hi 0 lo 1 T598 7689240575 baseline_actual_W True; baseline_chain_emit1 q 1 hi 1 lo 0 T598 5543854079 baseline_actual_W True; baseline_walk_idle_start q 3 hi 0 lo 0 T598 7689240575 baseline_actual_W False; exact literal substitutions and digests checked 22 all conditional; no native PV function/proof authentication claimed
+PASS resumed loop 45 d600_native.py D600 native reference: 2187 legal first-row cases; both actual type exclusions satisfied by a valid q2 table of raw length 1011; Conditional manifest records 9 written to d600_native_fragment.json
+PASS resumed loop 45 arithmetic602_reference.py Actual original marked reference: 506 raw bits; c.bit_length= 507 ; t= 2 ; Valid=1 G=1 W=0; inclusive Q=4, terminal step1 with verifying empty output; Actual standard reference satisfies 14 selected genuine arithmetic ground instances; no full bad-type valuation claimed
+PASS resumed loop 45 diagnostic602.py Conditional selected stage diagnostic: both first-append terms unequal to both 0 and 1 in checked symbolic model; omitted genuine Boolean range constraints must be restored
+PASS resumed loop 45 Independent decoded symbolic partial model: {"authentication": "externally_reviewed", "classes": 14, "clauses": 7020, "functions": 23, "gates": 11, "relations": 4, "roots": {"pv_instance": 14}, "terms": 25, "vars": 340}
+PASS resumed loop 45 rank check arithmetic597_stage 1 {"checked_columns_or_derivation_terms": 78, "rank_metadata_not_independently_verified": true, "verification_seconds": 0.0038, "verified": "constant_outside_span"}
+PASS resumed loop 45 rank check arithmetic597_stage 2 {"checked_columns_or_derivation_terms": 26644, "rank_metadata_not_independently_verified": true, "verification_seconds": 0.0608, "verified": "constant_outside_span"}
+PASS resumed loop 45 Independent decoded symbolic partial model: {"authentication": "conditional", "classes": 19, "clauses": 12371, "functions": 28, "gates": 29, "relations": 11, "roots": {"pv_instance": 22, "type_exclusion": 2, "type_valid": 1}, "terms": 30, "vars": 505}
+PASS resumed loop 45 rank check combined597_stage 1 {"checked_columns_or_derivation_terms": 110, "rank_metadata_not_independently_verified": true, "verification_seconds": 0.007, "verified": "constant_outside_span"}
+PASS resumed loop 45 rank check combined597_stage 2 {"checked_columns_or_derivation_terms": 55814, "rank_metadata_not_independently_verified": true, "verification_seconds": 0.1267, "verified": "constant_outside_span"}
+PASS resumed loop 46 test_formation604.py REJECT fresh c in source definition : undeclared constant (c barred in definitions); REJECT undeclared opaque function : undeclared/forward function; REJECT forward dependency : undeclared/forward function; REJECT self recursion in term : undeclared/forward function; REJECT unbound free variable : unbound variable; REJECT wrong primitive arity : wrong function arity; REJECT logical formula supplied as term : nonterm/opaque AST; REJECT duplicate structural alias : duplicate structural formation; use existing symbol rather than fresh alias; REJECT wrong rec constituent arity : constituent arity mismatch; REJECT missing value bound : unexpected rec declaration fields; REJECT user supplied unguarded step : unexpected rec declaration fields; REJECT duplicate name : duplicate/conflated/reserved name; REJECT ungrounded substitution : unbound variable; L604 controls 6 valid declarations,9 exact schema matrices,28 grounded instances via Z601 syntax/substitution checker;13 invalid cases rejected;
+PASS resumed loop 46 test_header604.py L604 header ordinary recurrence controls 4296 codes 133468 checked recursive guard instances, zero overflow; marker, bit offsets, candidate matched R598 intended arithmetic;
+PASS resumed loop 46 bit605.py E605 independently replayed all literal RUP reasons; source review remains separate;
+PASS resumed loop 46 append605.py formed append range proof 18 177 2501 3 RUP additions 83 reasons; formed append range proof literal replay passed; exported 6 actual formed offset/range/decomp theorem instances (proposed review);
+PASS resumed loop 46 check_stream606.py R606 exact elementary formed recursion checks; packed reference matched 40 baseline actual native W/run cases plus 24 malformed pairs; large formed guards/proof equivalence not machine checked;
+PASS resumed loop 46 Independent decoded symbolic partial model: {"authentication": "conditional", "classes": 27, "clauses": 34698, "functions": 40, "gates": 31, "relations": 11, "roots": {"pv_instance": 26, "type_exclusion": 2, "type_valid": 1}, "terms": 42, "vars": 945}
+PASS resumed loop 46 Independent decoded symbolic partial model: {"authentication": "externally_reviewed", "classes": 27, "clauses": 39956, "functions": 42, "gates": 13, "relations": 4, "roots": {"pv_instance": 20}, "terms": 44, "vars": 1007}
+PASS resumed loop 46 Independent decoded symbolic partial model: {"authentication": "externally_reviewed", "classes": 39, "clauses": 113829, "functions": 60, "gates": 17, "relations": 4, "roots": {"pv_instance": 26}, "terms": 62, "vars": 1974}
+PASS resumed loop 47 Independent decoded symbolic partial model: {"authentication": "conditional", "classes": 22, "clauses": 23458, "functions": 35, "gates": 13, "relations": 4, "roots": {"pv_instance": 17, "type_exclusion": 2, "type_valid": 1}, "terms": 37, "vars": 720}
+PASS resumed loop 47 Independent decoded symbolic partial model: {"authentication": "externally_reviewed", "classes": 22, "clauses": 23458, "functions": 35, "gates": 13, "relations": 4, "roots": {"pv_instance": 17, "type_exclusion": 2, "type_valid": 1}, "terms": 37, "vars": 720}
+PASS resumed loop 47 independent mathematical review artifact binding; no machine PV proof claim
+PASS resumed loop 49 R630: 7 literal formation schemas; explicit finite arithmetic checks 15912 plus very large binary exponents with small cap.
+PASS resumed loop 50 R638: 7 literal formation schemas; 7095 finite clock checks; 999 absorption checks; capped height >= 10000.
+PASS resumed loop 51 R646: 23 literal schemas; 21450 packed cell checks; 6500 clock checks; heights >=1000, cap 289.
+PASS resumed loop 54 R670: 119 actual symbols, 155 schemas; 5 composition-only descendants; exact frozen parser branch verified.
+PASS ledger 2013 entries and acyclic dependencies
+PASS local Markdown links 10209
+PASS all requested controls

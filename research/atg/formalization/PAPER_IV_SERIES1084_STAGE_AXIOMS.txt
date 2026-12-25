@@ -1,0 +1,37 @@
+'ATG.PaperIVSeries1084.ev_num' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_zero' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_one' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_add' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_mul' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_succ' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_free' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_bound' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.stable_free' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVSeries1084.stable_num' does not depend on any axioms
+'ATG.PaperIVSeries1084.stable_zero' does not depend on any axioms
+'ATG.PaperIVSeries1084.stable_add' does not depend on any axioms
+'ATG.PaperIVSeries1084.stable_mul' does not depend on any axioms
+'ATG.PaperIVSeries1084.stable_from' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVSeries1084.stable_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVSeries1084.ev_k' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.ev_h' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.ev_main' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.ev_stage' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.ev_power' depends on axioms: [propext]
+'ATG.PaperIVSeries1084.ev_conj_cons' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_conj_nil' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_imp' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_not' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.ev_eq' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_all' does not depend on any axioms
+'ATG.PaperIVSeries1084.ev_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.stage_addr_small' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVSeries1084.pow_addr_small' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVSeries1084.pow_literal_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.stage_literal_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.pow_literal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.stage_literal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.concrete_pow_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.concrete_stage_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVSeries1084.generated_header_adds' depends on axioms: [propext, Classical.choice, Quot.sound]

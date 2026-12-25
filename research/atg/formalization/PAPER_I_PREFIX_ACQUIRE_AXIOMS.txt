@@ -1,0 +1,47 @@
+'PaperI.PrefixAcquire.val_powT' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_span' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_child' depends on axioms: [propext]
+'PaperI.PrefixAcquire.val_lift' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.val_boundChild' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.knownT_exact' depends on axioms: [propext]
+'PaperI.PrefixAcquire.root_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.fixed_exact' depends on axioms: [propext]
+'PaperI.PrefixAcquire.spec_const' does not depend on any axioms
+'PaperI.PrefixAcquire.spec_atom' does not depend on any axioms
+'PaperI.PrefixAcquire.leaf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.fin_two' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.bounded_fin' does not depend on any axioms
+'PaperI.PrefixAcquire.val_childT' depends on axioms: [propext]
+'PaperI.PrefixAcquire.spec_updateν' does not depend on any axioms
+'PaperI.PrefixAcquire.spec_boundChild' does not depend on any axioms
+'PaperI.PrefixAcquire.acquire_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.native_NoSE' does not depend on any axioms
+'PaperI.PrefixAcquire.unit_clause_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.pair_clause_exact' does not depend on any axioms
+'PaperI.PrefixAcquire.range_clause_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.unit_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.pair_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.range_sat' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_single' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_pair' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.slots_range' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.gate_record_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.table_acquire_v0_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.native_table_v0_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.padded_desc_length' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_formula_local' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_cases' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.field_formula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.gateCheck_root' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_split' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_children' does not depend on any axioms
+'PaperI.PrefixAcquire.param_child' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_const' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_all' does not depend on any axioms
+'PaperI.PrefixAcquire.gate_from_any' does not depend on any axioms
+'PaperI.PrefixAcquire.gateCheck_compile' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.span_mono_step' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.spec_bounds' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAcquire.acquired_slots_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.acquired_slots_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAcquire.acquired_native_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

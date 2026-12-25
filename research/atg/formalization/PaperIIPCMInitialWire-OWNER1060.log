@@ -1,0 +1,50 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:83:59: warning: This simp argument is unused:
+  List.replicate_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵s̵u̵c̵c̵,̵i̵h̵,̵N̵a̵t̵.̵m̵u̵l̵_̵s̵u̵c̵c̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵a̵d̵d̵]̵[̲L̲i̲s̲t̲.̲r̲e̲p̲l̲i̲c̲a̲t̲e̲_̲s̲u̲c̲c̲,̲ ̲i̲h̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:86:52: warning: This simp argument is unused:
+  hzeros
+
+Hint: Omit it from the simp argument list.
+  simp [List.map_append, ̲List.map_replicate, ̲hQ, ̲hN, ̲hT,h̵z̵ ̲er̵o̵s̵,̵e̵ncodeWire, ̲initial, ̲hrows, ̲hcell,
+  ̲ ̲ ̲ ̲ ̲outputHot, ̲outputZeros, ̲zeros, ̲ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:86:84: warning: This simp argument is unused:
+  hcell
+
+Hint: Omit it from the simp argument list.
+  simp [List.map_append, ̲List.map_replicate, ̲hQ, ̲hN, ̲hT, ̲hzeros, ̲encodeWire, ̲initial, ̲hrows,h̵c̵e̵l̵l̵,̵
+  ̲ ̲ ̲ ̲ ̲outputHot, ̲outputZeros, ̲zeros, ̲ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:86:118: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  simp [List.map_append, ̲List.map_replicate, ̲hQ, ̲hN, ̲hT, ̲hzeros, ̲encodeWire, ̲initial, ̲hrows, ̲hcell,
+  ̲ ̲ ̲ ̲ ̲outputHot, ̲outputZeros, ̲zeros,̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:88:43: warning: This simp argument is unused:
+  outputHot
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵T̵,̵h̵t̵,̵h̵t̵w̵,̵h̵c̵e̵l̵l̵'̵,̵z̵e̵r̵o̵s̵,̵o̵u̵t̵p̵u̵t̵H̵o̵t̵,̵o̵u̵t̵p̵u̵t̵Z̵e̵r̵o̵s̵]̵[̲h̲T̲,̲ ̲h̲t̲,̲ ̲h̲t̲w̲,̲ ̲h̲c̲e̲l̲l̲'̲,̲ ̲z̲e̲r̲o̲s̲,̲ ̲o̲u̲t̲p̲u̲t̲Z̲e̲r̲o̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMInitialWire.lean:88:53: warning: This simp argument is unused:
+  outputZeros
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵T̵,̵h̵t̵,̵h̵t̵w̵,̵h̵c̵e̵l̵l̵'̵,̵z̵e̵r̵o̵s̵,̵o̵u̵t̵p̵u̵t̵H̵o̵t̵,̵o̵u̵t̵p̵u̵t̵Z̵e̵r̵o̵s̵]̵[̲h̲T̲,̲ ̲h̲t̲,̲ ̲h̲t̲w̲,̲ ̲h̲c̲e̲l̲l̲'̲,̲ ̲z̲e̲r̲o̲s̲,̲ ̲o̲u̲t̲p̲u̲t̲H̲o̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMInitialWire.initialRecord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitialWire.initialCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitialWire.initialRecord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitialWire.physicalFields_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMInitialWire.initialCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

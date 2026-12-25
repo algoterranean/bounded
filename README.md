@@ -1,0 +1,53 @@
+Computational Complexity, Independence, and the Limits of Bounded Arithmetic
+
+Whether P vs. NP is independent of ZFC is an open problem. In the process of exploring routes to a successful resolution, we have derived a number of independence results in weaker axiomatic systems, particularly bounded arithmetic. We also establish connections between computational complexity, bounded arithmetic, and algebraic tensor geometry.
+
+We are sharing these results in the hope that others interested in the questions, and with perhaps more resources, will be able to use the results and tools developed to continue climbing the axiomatic hierarchy to stronger systems; it is our firm belief that P vs. NP is independent of ZFC. 
+
+The current audited formalization contains 15,753 named Lean theorem and lemma declarations across 2,123 research modules. These include supporting lemmas and alternative formulations, not 15,753 distinct research results. The manuscripts and verification ledger distinguish the kernel-checked claims from remaining paper-level arguments. 
+
+Claims of novelty and significance are deferred to the judgement of the peer review process. 
+
+Generally speaking, the first three pre-prints concern independence using traditional techniques, while the fourth is focused specifically on exploring relationships between computational complexity and algebraic tensor geometry:
+
+1. Natural Language Lower Bounds and Trace Independence in Bounded Arithmetic  We construct a problem for which no algorithm meets a specified fixed-time bound, yet several systems of arithmetic cannot prove that lower bound. We also identify familiar computational problems whose correct evaluation cannot be established in weaker systems.
+    1. Natural non-context-freeness independence. The true statement that the unary language {0^(2ʲ) : j ≥ 0} is not context-free has three literal relational formulations independent of V⁰ and TV⁰; its specified named formulation is also independent in the explicitly formed binary polynomial-time calculus and the typed VPV presentation.
+    2. Unconditional fixed-time independence. For every separately fixed positive degree s ≥ 1, an explicit native polynomial-time decision problem has fixed-time lower-bound sentences independent of V⁰, TV⁰ and the specified formed binary PV calculus with ordinary term-bounded induction. 
+    3. Independent SAT lower-bound bridge. For every separately fixed d ≥ 2, Θ → Lᐩ_d is unconditionally independent throughout the specified proper rational V⁰-based trace hierarchy and its union, where Θ is the negation of the conventional total-decision SAT sentence and Lᐩ_d is the literal fixed-degree positive SAT-search trace lower bound. Under P ≠ NP, Lᐩ_d itself is independent there. This is not unrestricted independence of P vs. NP.
+2. Conditional Independence of Conventional SAT Decision We identify additional, precise conditions under which even fairly powerful bounded-arithmetic systems cannot settle P vs. NP. We also isolate a remaining obstacle to eliminating those conditions.
+    1. Conditional conventional SAT independence. If P ≠ NP and either the partial-count condition (PCM) or the infinitely-often unary-search condition (IO-US) holds, then the specified conventional polynomial-time SAT total-decision sentence is independent of the verified binary PV₁ and TV⁰ presentations. The ordinary mathematical meaning of that sentence is exactly P = NP. 
+    2. Hard-anchor theorem. P ≠ NP alone implies the existence of a genuine nonstandard SAT instance that is satisfiable in the ambient model but lacks a represented satisfying assignment in its polynomial-time hull. 
+    3. Degree-preserving cone compression. A nonempty countable family of internally negative formulas in a canonical finite-parameter hull can be compressed into one new common negative anchor while preserving the entire projected old ultrafilter, every old negative formula, and every old reduction and nonreduction. This does not settle cofinality over newly generated terms.
+3. Native Trace-Resource Hierarchies in Weak Bounded Arithmetic We construct infinitely many distinct axiomatic systems between familiar levels of arithmetic, measure exactly how particular computational resources change their power, and construct uncountably many theories with identical individual resource profiles but different deductive strengths.
+    1. Prime-indexed dense hierarchies. For every prime p, an explicitly constructed countably infinite, strictly ordered dense chain of theories runs from V⁰ to TV⁰, with modular computation at its characteristic anchor. These are specified chains, not a classification of all intermediate theories.
+    2. Continuum-many distinct theories with matching resource profiles. There are continuum-many deductively distinct theories in the constructed families that agree on their individual resource limits. Thus those computational-power coordinates do not uniquely determine deductive strength.
+    3. Exact deductive lattice structure. Actual intersections of theories can prove disjunctive statements that the coordinatewise resource minimum cannot. We characterize finite and compact-family orders and their effective axiomatizability, including exact computability-degree results for the specified Cantor families.
+4. Tensor Geometry, Computational Complexity and Independence We show that remarkably simple geometric constraints can force exponentially large exact solutions, that even polynomial-size solutions can exist beyond the proving power of certain mathematical systems, and that compressing geometric representations can introduce substantial computational difficulties of its own. Together, these results establish a bridge between algebraic tensor geometry, computational complexity, and the fundamental limits of mathematical reasoning.
+    1. Sharp exponential complexity of geometric solutions. We construct explicit systems of low-degree homogeneous equations over finite fields whose solutions exist, but every solution requires an exponentially large field extension. In one family, the degree is exactly 2ᴺ, even though the equations are local and have linear-size descriptions.
+    2. Independence of polynomial-size rank-one tensor certificates. For any two distinct primes p and q, we construct an explicit rank-one matrix existence statement encoding opposite-prime modular computation that is standard-true but independent of V⁰ augmented by every fixed positive p-power modular-prefix axiom. The witnesses themselves have polynomial size.
+    3. Compact geometric descriptions do not guarantee efficient computation. Even testing whether one coefficient of an element in an explicitly specified compact extension tower is nonzero is ModₚP-complete in the ordinary complexity-theoretic proof. Uniformly across small primes, exact retrieval is #P-hard under polynomial-time Turing reductions; efficient general retrieval would imply P = NP. The exact coordinate semantics, parsimonious circuit/CNF reductions and bounded-register verification are checked in Lean; the remaining native implementation and machine-to-typed-circuit bridge are not yet fully formalized.
+    4. Algebraic complexity can change between models of arithmetic. We construct an explicit efficiently computable binary sequence with infinite Hankel rank in standard mathematics, but whose literal unary- and binary-index stationary matrix representation sentences hold in a nonstandard model of V⁰ and TV⁰. The corresponding independence is kernel-checked for the precise literal statements; no PV₁ extension is claimed. A proposed change of formal-series relation ideal to that of a translated elliptic curve, u² + u = z³ over 𝔽₂, remains unfinished research, not an established result.
+
+Potential future work:
+1. We identified a Pareto frontier within our constructed resource hierarchy under an explicitly imposed resource-budget constraint. Explore whether an intrinsic tradeoff exists beyond this illustrative constraint. In particular, investigate whether there is an inherent conservation relationship at play. Identify whether there are relationships between this and the No Free Lunch Theorem.
+2. Develop tensor and algebraic-geometric problems whose solutions are polynomial-size but whose existence cannot be proved in increasingly powerful theories, ideally reaching PV₁.
+3. Find a way to derive the necessary compatibility or cofinality conditions from P ≠ NP alone. Demonstrate that, if P ≠ NP, it is independent of PV₁.
+4. Demonstrate that P vs. NP is independent of PA and ZFC. 
+5. [Extra credit] Determine the relationship, if any, between Hilbert’s 10th, Chaitin information measures, and the independence of P vs. NP. 
+6. [Extra credit] An infinite number of problems in P are not tractable, and non-deterministic machines are not physically realizable, yet the notions are in practice highly useful. Why? Are there other definitions of P vs. NP that are more fundamental? Can we define non-deterministic class separation in terms of a continuous boundary specifying the minimum number of externally supplied bits needed to recover a valid witness? Can we characterize families where each additional bit reduces the necessary computational work by a predictable amount? After all, something cannot come from nothing. 
+
+AI disclosure: Yes. 
+
+
+---
+
+## Repository and verification status (25 December 2026)
+
+The description above has been aligned with the scope of the latest checked manuscripts. For exact theorem scope, the audited declaration count, and outstanding proof bridges, please read [VERIFICATION_STATUS.md](VERIFICATION_STATUS.md). The [replication instructions](REPRODUCING.md) describe the pinned Lean verification and PDF rebuild process.
+
+### Four preprints
+
+- Paper I: Natural Language Lower Bounds and Trace Independence: [PDF](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.tex)
+- Paper II: Conditional Independence of Conventional SAT Decision: [PDF](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.tex)
+- Paper III: Native Trace-Resource Hierarchies: [PDF](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.pdf) | [TeX](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.tex)
+- Paper IV: Tensor Geometry, Computational Complexity and Independence: [PDF](papers/PAPER_IV_Tensor_Geometry_Rev1088.pdf) | [TeX](papers/PAPER_IV_Tensor_Geometry_Rev1088.tex)

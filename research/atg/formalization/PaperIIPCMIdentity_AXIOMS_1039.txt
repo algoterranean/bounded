@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMIdentity.code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIdentity.step_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIdentity.identity_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMIdentity.identity_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

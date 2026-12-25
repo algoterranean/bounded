@@ -1,0 +1,71 @@
+'PaperI.PrefixAssemble.stable_weaken' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.stable_free' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.stable_boundVar' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.stable_N' depends on axioms: [propext]
+'PaperI.PrefixAssemble.stable_zero' does not depend on any axioms
+'PaperI.PrefixAssemble.stable_one' does not depend on any axioms
+'PaperI.PrefixAssemble.stable_plus' depends on axioms: [propext]
+'PaperI.PrefixAssemble.stable_times' depends on axioms: [propext]
+'PaperI.PrefixAssemble.stable_succ' depends on axioms: [propext]
+'PaperI.PrefixAssemble.stable_span' depends on axioms: [propext]
+'PaperI.PrefixAssemble.shift_val' depends on axioms: [propext]
+'PaperI.PrefixAssemble.val_boundVar' depends on axioms: [propext]
+'PaperI.PrefixAssemble.eval_ex' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_conj' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_disj' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_neg' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_eqE' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_ltE' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_false' does not depend on any axioms
+'PaperI.PrefixAssemble.eval_true' does not depend on any axioms
+'PaperI.PrefixAssemble.val_plus' does not depend on any axioms
+'PaperI.PrefixAssemble.val_times' does not depend on any axioms
+'PaperI.PrefixAssemble.val_succ' does not depend on any axioms
+'PaperI.PrefixAssemble.val_N' does not depend on any axioms
+'PaperI.PrefixAssemble.val_zero' does not depend on any axioms
+'PaperI.PrefixAssemble.val_one' does not depend on any axioms
+'PaperI.PrefixAssemble.val_spanE' depends on axioms: [propext]
+'PaperI.PrefixAssemble.val_free' does not depend on any axioms
+'PaperI.PrefixAssemble.shift_stable' depends on axioms: [propext]
+'PaperI.PrefixAssemble.stable_vals_2' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.stable_vals_3' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.stable_vals_4' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.std_le' does not depend on any axioms
+'PaperI.PrefixAssemble.recordField_sem' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.fieldRaw_record' does not depend on any axioms
+'PaperI.PrefixAssemble.fieldRaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.recRaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.slotField_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.spec_updateW' does not depend on any axioms
+'PaperI.PrefixAssemble.spec_to_param' depends on axioms: [propext]
+'PaperI.PrefixAssemble.gateRel_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.hasGate_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.nodeField_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.rowField_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.tableBit_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.nativeν_stable' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.nativeTable_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.param_root_unique' does not depend on any axioms
+'PaperI.PrefixAssemble.spec_child_inside' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.not_root_child' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.spec_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.selectedNode_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.nodeField_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.divmod_rect' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.div_lt_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.rowField_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedTable_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedTable_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.rowField_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.tableWire_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.tableWire_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.tableAddr_inside' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.tableAddr_total' depends on axioms: [propext, Quot.sound]
+'PaperI.PrefixAssemble.tableCoordinate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.nativeTable_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedRow_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedRow_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedRow_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedCNF_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.selectedCNF_canonical_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixAssemble.assembled_native_sat' depends on axioms: [propext, Classical.choice, Quot.sound]

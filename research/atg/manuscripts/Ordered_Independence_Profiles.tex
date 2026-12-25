@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\TV}{TV^{0}}
+\newcommand{\V}{V^{0}}
+\newcommand{\Lp}{L^{+}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Pmm}{\mathrm{PMM}}
+\title{Ordered Profiles and Independent Coordinates in Intermediate Bounded-Arithmetic Theories}
+\author{Patrick Sullivan research program\\\small ATG working addendum, Cycles 356--371}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the positive native-trace nonprovability method of the companion research manuscript. A size--depth tradeoff in the simultaneous matching restriction gives an unbounded succession of strictly ordered old-language guarded parity and counting principles, including supplied iterated-log-height profiles. All constructed stages and their directed finite-proof unions are proper subtheories of $\TV$ and do not prove the bare positive quadratic lower-bound sentence $\Lp$. Separately, independent matching-product, parity and count grants yield an exact three-coordinate partially ordered family of theories. These are internal mathematical results, conditional on the established matching restriction and term-hull arguments; two-sided independence of the translated lower bound additionally requires its standard truth. No nonprovability in $\TV$, unrestricted modular or threshold theories, or $PV_1$ is shown.
+\end{abstract}
+
+\section{Setting and previously proved restriction}
+The underlying old-language sentence $\Lp$ is the positive supplied-trace translation for the native marked 36-row model of L22: a candidate includes a genuine positive raw input and its complete actual failing trace under the inclusive clock $(n+2)^2$. The verifier checks the pure bounded matrix, rather than computing an execution from scratch. On the special layered full-permutation tables of E316, every valid failing witness exposes an endpoint of the matching product. Thus extraction of checked witnesses in the ordinary circuit class yields an exact fixed-endpoint permutation matrix product ($\Pmm$) circuit. The standard truth of $L_2$ follows in particular from $P\ne NP$; it is an additional premise for the conditional independence conclusion, not a premise of the circuit lower bounds.
+
+Write $L_j(u)$ for $j$ repeated natural logarithms at sufficiently large budgets and put $U=\log W$. In E349, for a full matching product of width $W$, length $2\le k\le U^2$, aggregate gate count $M$ including all endpoint copies, ordinary depth $d$, and maximum extra arbitrary-gate fan-in $K$, let
+\[
+ T=1+\frac{\log M}{U},\qquad H=C(1+\log T)\lambda^d,
+ \qquad\lambda=\frac{3+\sqrt5}{2}.
+\]
+The simultaneous restriction excludes an exact product endpoint circuit if
+\begin{equation}
+ H=o(\log U),\quad \log(K+2)=o(Ue^{-H}),\quad e^H<k. \label{eq:margin}
+\end{equation}
+The proof is the coupled rank and remaining-width recurrence of E349, with the terminal unused-layer transposition. The entire switching argument is external mathematics; its finite progress, incidence and completion-count ingredients are separately formalized in Lean, not the whole lower bound.
+
+For old-language guarded array grants, the same finite-term covering argument as E316 and PI-185 is used throughout. Name polynomial-output nonuniform functions closed under finite padded composition and bounded-number truth, least witness, comprehension and pure checking. The term hull in an elementary extension satisfies the realized axioms, and compactness turns a provable pure checked existential array grant into a finite covering list of candidate functions in the named class. Pure verification, first passing selection and unique output projection are ordinary bounded-depth operations within the class.
+
+\section{Profiles beyond fixed iterated logarithms}
+For a positive profile $F(u)$ suppose
+\begin{equation}
+ L_5(u)=o(F(u)),\qquad F(u)=o(L_2(u)), \label{eq:profile}
+\end{equation}
+and suppose that for each fixed power budget increase, uniformly over $n\le u^C$ with $\log(n+2)\ge\sqrt{\log u}$, $F(n)\ge d_CF(u)$ for a fixed $d_C>0$ eventually. Let $\mathcal B_F$ consist of polynomial-output names, fixed ordinary depth per family, ordinary AND/OR/NOT and arbitrary extra gates satisfying
+\[
+ M\le\exp(O(L_1(u)L_4(u)^a)),\qquad
+ \log K\le L_1(u)e^{-cF(u)}
+\]
+for fixed $a,c>0$ per family. This is a \emph{superpolynomial circuit-size budget, not a superpolynomial output budget}. Polynomial padding preserves the gate cap by the stated high-range comparison; for the low range, $\log K\le\sqrt{\log u}+O(1)$ is dominated by $L_1(u)e^{-c'F(u)}$. Fixed finite composition and polynomial parallel copies preserve all resources after increasing $a$ and decreasing $c$. The earlier fixed-four-bitlength matching array $J_g$ belongs: expand every prefix product of length $k\le g(W)=O(L_4(W))$ as the OR of its $W^{k-1}$ path conjunctions. Counting all prefixes, endpoints, wires and padded cases gives depth $O(1)$ and log size $O(L_1 L_4)$.
+
+For the native hard family, $\log T=O(L_5(W))$ and $H=O(L_5(W))$ in (\ref{eq:margin}). Conditions (\ref{eq:profile}) ensure the required cap margin, and $e^H<k$ for the chosen $k\asymp\log W$. Therefore every such realized hull omits $\Lp$.
+
+A pure guard using bounded bit-length $h$ and the bounded graph $D(t,v)$ for $v=2^t$ asks for the marked prefix parity array through $r$ where
+\[
+ 1\le r\le n,\quad \exists t,v\le n+2:\ D(t,v),\quad
+ t\ge\text{guarded threshold},\quad h(r)v\le h(n+2).
+\]
+Choose the threshold by fixed-power integer inequalities with standard scale $F(n)$. The permitted maximum $R_F(n)$ satisfies
+\[
+ L_1(n)e^{-C F(n)}\le\log R_F(n)\le L_1(n)e^{-c F(n)}
+\]
+eventually for fixed positive constants. This describes a standard guard bound, not an internally asserted total exponential function. Each prefix bit is one capped parity gate and all outputs have polynomial size. The full parity principle is a theorem of $\TV$.
+
+The $\mathbb F_3$ approximation of PI-36/E349 uses $O(\log M)$ random linear forms per ordinary gate, exact interpolation for arbitrary gates of reach $K$, and yields a polynomial of uniform Boolean-cube error at most $1/8$ with
+\[
+ \log(\Delta+2)\le O(d[\log(K+2)+\log\log(M+2)]).
+\]
+If $F'/F\to0$, a proposed checked parity-array circuit on $r=R_{F'}(n)$ free bits in $\mathcal B_F$ has $\log\Delta=o(\log r)$, impossible by the parity annihilator argument ($\Delta=o(\sqrt r)$ is excluded). For full parity take $r=n$. Strictness of cumulative tiers follows by this checked projection and the finite-proof property; same-base guards compare by fixed integer powers.
+
+Explicit examples, each admitting the profile and padded hypotheses, are
+\[
+ b_5^p\ (p>1),\qquad
+ b_5 b_j^\delta\ (j\ge6,\ \delta>0),\qquad
+ b_5[h^d(H(n+2))]^\delta\ (d\ge0,\ \delta>0),
+\]
+where $b_j(n)=h^j(n+2)$ and the last family uses an extra supplied valid chain down to 2 with height $H$, not an axiom of chain totality in $\V$. For high-range padded inputs, $H(n+2)\ge H(u+2)-1$ by monotonicity and $h^2(u+2)\le h(n+2)$. This proves stability including height jumps. At a fixed base the exponents vary densely over rationals; successive displayed bases give strictly slower profiles and hence stronger parity grants. Finite-proof unions are genuine proper cuts, and the countable cumulative parity union, denoted $\mathcal P_\infty$, is strictly below $\TV$ and omits $\Lp$. The bound $F=O(L_5)$ is not covered.
+
+\section{Counting beyond the entire parity union}
+Fix an admissible arbitrary-gate profile $F$, and augment that hull by dedicated XOR gates whose fan-in is permitted at \emph{any one fixed per-family} admissible parity profile $G$ of the above ladder. In a finite composition choose the asymptotically smallest finitely used $G$; both profiles remain within the $L_5=o(F),L_5=o(G)$ margins. With fixed depth and the same size bounds, (\ref{eq:margin}) still applies treating XOR gates as arbitrary of their actual fan-in. This mixed hull realizes every axiom of $\mathcal P_\infty$.
+
+Replace the parity grant at any profile F by the full marked prefix-count array under the identical pure guard. Use one-hot rows for counts $0\le j\le r$, and a pure recurrence increasing by one precisely at an input 1. Each row coordinate is one arbitrary gate at its guarded fan-in, with polynomial output. Strict-majority of $r$ independent bits is recovered by projecting the final row to positions $j>\lfloor r/2\rfloor$.
+
+In the field $\mathbb F_2$, the dedicated XOR gates are exact \emph{linear} polynomials, whatever their allowed fan-in. Thus the approximate degree inequality depends only on the arbitrary-gate cap at F, not the larger XOR cap at G. The PI-36 majority annihilator proves $\Delta=o(\sqrt r)$ impossible: multiply the approximant by a nonzero multilinear polynomial of degree at most $\lfloor r/2\rfloor-\Delta-1$ vanishing on the errors. The product vanishes on the lower half and by triangular subset evaluation is identically zero; the multiplier then vanishes on the upper half and by complementing inputs is itself zero, a contradiction.
+
+Consequently the entire parity tower can be lifted to count towers, starting with fourth-log count guards above $\mathcal P_\infty$, then every fifth-log, later fixed-log and supplied-height profile. The count cumulative union $\mathcal C_\infty$ satisfies
+\[
+ \mathcal P_\infty\subsetneq\mathcal C_\infty\subsetneq\TV .
+\]
+It omits full count, full parity, and bare $\Lp$. Strictness of all individual tiers and their unions is by the two field-specific degree obstructions and finite-proof containment. The proper upper inclusion uses full parity/count in $\TV$, not a lower-bound independence result at $\TV$ itself.
+
+\section{A three-coordinate family of incomparable theories}
+The above ladder is not the entire order. Let $\mathcal A_4$ denote the previous fourth-log parity union. For rational $1<s<p<q$, define a guarded matching array $J_s^5$ by supplying a pure bounded guard $D(t,v)$, $t^b\le b_5(W)^a$, $1\le k\le\min(W,v)$ where $s=a/b$. Standard maximum length $k_s$ satisfies $\log k_s=\Theta(L_5^s)$. Its entire prefix array has an ordinary constant-depth path expansion at size $\exp(O(U\exp(C L_5^s)))$. Define $P_p^5$ and $C_q^5$ to be the fifth-log power parity and count grants. Consider
+\[
+ \mathcal T_{s,p}=\mathcal A_4+J_s^5+P_p^5,\qquad
+ \mathcal V_{s,p,q}=\mathcal T_{s,p}+C_q^5.
+\]
+Use fixed-depth polynomial-output names with the enlarged size bound just stated, dedicated XOR at fan-in $\exp(Ue^{-c L_5^p})$ and arbitrary gates at $\exp(Ue^{-c' L_5^q})$. For $\mathcal T_{s,p}$ one may use arbitrary gates at its p-cap, or a dedicated parity cap at p and a smaller arbitrary cap. Polynomial padding and composition preserve these estimates. The E349 recurrence gives $H=O(L_5^s)$, so $p>s$ supplies the margin and the ordinary native-hard choice $k\asymp\log W$ still exceeds $e^H$. Also any target $J_{s'}^5$ with $s'>s$ has $k_{s'}>e^H$. Hence $\Lp$ and every such $J_{s'}^5$ are omitted. The $\mathbb F_3$ bound, treating both caps as arbitrary at the larger p-cap, excludes $P_{p'}^5$ if $p'<p$ and full parity. The $\mathbb F_2$ bound, treating XOR as linear, excludes $C_{q'}^5$ if $q'<q$.
+
+Monotonicity of the pure fixed-power guards supplies the converse positive comparisons. Thus we have the exact order:
+\begin{theorem}
+For allowed rational parameters,
+\[
+ \mathcal T_{s,p}\subseteq\mathcal T_{s',p'}
+ \iff s\le s',\ p\ge p',
+\]
+\[
+ \mathcal V_{s,p,q}\subseteq\mathcal V_{s',p',q'}
+ \iff s\le s',\ p\ge p',\ q\ge q'.
+\]
+All these theories strictly extend $\mathcal A_4$ and are strictly contained in $\TV$; the triple theories strictly extend their corresponding pair theories.
+\end{theorem}
+The strict triple-over-pair comparison uses a mixed hull realizing the pair with an arbitrary cap at $q_0>q$, whose $\mathbb F_2$ bound omits $C_q^5$. Strictness over $\mathcal A_4$ uses its fourth-log parity approximation to omit $P_p^5$. Thus these comparisons concern provable old-language principles, rather than merely intuitive circuit resources. Mixed-coordinate examples are genuinely incomparable, and every pair/triple stage is incomparable with $\mathcal P_\infty$ (the latter's size bound yields $H=O(L_5)$, omitting $J_s^5$, while it supplies every fifth-log parity p grant). It is not asserted that arbitrary joins of incomparable branches preserve $\Lp$ nonproof.
+
+\section{Conclusions and review boundary}
+Every displayed constructed theory and each specified directed finite-proof union omits the bare positive native-trace lower-bound sentence unconditionally. Under standard truth of $L_2$ (in particular $P\ne NP$), the corresponding old-language independence follows. Full $\V(2)$, $VTC^0$, $\TV$, $PV_1$ and the stronger NoRef$_2$ target are unresolved. No statement of journal acceptance or priority is made. This document is a working addendum to the E316 manuscript and summarizes the internally checked cycle arguments, not a standalone fully formalized demonstration of simultaneous switching.
+
+\paragraph{Research record.}
+ATG files: E316 and E349 (restriction and quantitative recurrence); PI-36 (finite-field degree proof); PI-185 and L356 (supplied matching arrays and ordered ladder); E357 (third/fourth log profiles); E365 (fixed-depth size tradeoff and supplied-height profiles); L364 (mixed parity/count hierarchy); PI-188 (independent coordinates). The complete cycle reports contain verification details, scope limits, and the local arguments referred to above.
+\end{document}

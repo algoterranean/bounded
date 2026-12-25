@@ -1,0 +1,47 @@
+'PaperI.HardNative.sample_single_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardGuardSample_subpower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardGuardSample_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardCap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardCap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardCap_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardCap_small_every_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.hardFinite_at_length_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_seed_actual_appointments_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_joint_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hardCap_seed_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_subpower_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_subpower_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_subpower_joint_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_subpower_ordinary_UDec_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_anchored_union_joint_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_anchored_union_ordinary_UDec_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.bareProperUnion_subset' depends on axioms: [propext, Quot.sound]
+'PaperI.HardNative.bare_stage_subset' does not depend on any axioms
+'PaperI.HardNative.hard_proper_union_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_bare_union_joint_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.hard_bare_union_ordinary_UDec_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.actual_hard_original_subpower_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_hard_proper_union_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_subpower_joint_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bare_union_joint_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_lower_independent_if_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bridge_independent_if_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bridge_of_standard_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bare_union_independent_if_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_bare_stage_independent_if_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.standard_bridge_of_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.HardNative.original_bare_union_bridge_independent_of_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_bare_union_both_independent_of_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.HardNative.original_bare_stage_bridge_independent_of_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,19 @@
+# C1085 — local-optimum compiler CLOSED
+Independent pinned Lean 4.26.0 replay: 30 new modules, 126 named theorem/lemma declarations, cumulative 2,067 modules / 15,397 declarations. Prior 2,037 exact unchanged. Separate sidecar #print axioms for all new declarations, no sorryAx. These counts are declarations, not distinct research breakthroughs.
+
+## Flagship II: complexity to geometry — internal original LOC certificate reduction
+`PaperIVBalancedOriginalLOC1085.internal_original_loc_sparse` unconditional compiler theorem in every model of V0 from the actual separately sized legal N/C AND/XOR descriptors, actual bounded one-hot N/C selectors, common state positions and chart output0 selector, to an actual sparse quadratic constraint input with normalized rank-one witness existence iff OriginalLocalOpt (three original consistent valuation certificates, selected current/next inputs, non-improving cost). No unverified comparator or padding premise remains.
+- Padding and selector restriding: Pad, PadLegal, PadWitness, PadSelector, PadPrefix, Spare; actual old-language bounded comprehension, marker-safe lift/project with exact support; dedicated fresh false wire, no fake input equality assumptions.
+- Original source unpack/pack: ProjectLOC, BlockPack, LinkedPack, LOCDecode, LOCPack. Both directions preserve every original wire/selected output, links, constant chart and original inferred cost.
+- Exact comparator descriptor allocation, legal WF, semantics, bridge, compiler and marker-safe fill: CmpEmit, CmpAddress, CmpExact, CmpWF, CmpSem, CmpBridge, CmpFill, LOCCompiler. Four gates per bit, low→high strict candidate<current, actual self-XOR pins force initial/final false, no improvement. 
+- Compare, CompareFinite, CostProjection, SelectedOptimal, CmpOptimal, CmpStd: literal bounded induction greatest-differing-bit comparator, genuine selected cost strings, exact standard finite LOC optimality and normalized neighbor fixed-point interpretation.
+- CompareState, CmpTraceComplete, CmpFillComplete: actual state and auxiliary bits produced by bounded comprehension, exact marker and all old wire bits, full actual trace reverse.
+- OriginalCompiler and OriginalLOC: assemble actual literal target and both directions, discharge the comparator-fill interface with checked lemma. Standard foundations only.
+- Scope: exact relational reduction for well-formed supplied gate descriptors with one-hot selectors and chart. Not an unconditional PLS model separation, arbitrary circuit evaluation totality or conventional SAT independence. The finite standard LOC-to-sparse reduction and local optimum decoding were checked in earlier cycles; compare with standard PLS framework carefully.
+
+## Flagship III: geometry to weak proof theory
+C1084 binary-index stationary GF2 exact literal representation sentence independent of V0 and TV0 remains closed and unchanged. Unary and binary encoding theorems both verified, not single-sorted PV1.
+## Flagship I: geometry to computational resources and same-model representation
+Prior exact finite-field locality degree, compact/flat F5 contrast, opposite-prime rank, counting hard coordinate results remain unchanged. 
+## Literature/novelty audit
+`results/G/cycle1085_prior_art_review.md` independent primary-source focused crosswalk. Strongest specific publication candidate exact binary stationary theorem, no direct duplicate found (not exhaustive); explicit AGR ITCS2026 Theorem45 sparse-root encoding prior art, Sazonov/Bydzovsky-Muller cut method, WRank and Meta-Mathematics of Algebraic Complexity 2026 rank-lower-bound refutations, classical weighted automata and coefficient counting. Manuscript Rev1085 corrects prior-art, ultra slope recurrence/horizon, actual field parameter order, quartic full reference bound and exact claim scope. 20 primary bibliography entries with hyperlinks. Curves remain separately incomplete.

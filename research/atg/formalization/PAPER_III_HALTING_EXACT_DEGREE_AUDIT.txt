@@ -1,0 +1,57 @@
+
+==== PaperIIIHaltingPRBase ====
+'ATG.PaperIIIHalting.app_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.app_std' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.pair_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.pair_std' depends on axioms: [propext]
+'ATG.PaperIIIHalting.repr_zero' does not depend on any axioms
+'ATG.PaperIIIHalting.repr_succ' does not depend on any axioms
+'ATG.PaperIIIHalting.repr_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.repr_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.repr_pair' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.repr_comp' depends on axioms: [propext, Quot.sound]
+exit=0
+
+==== PaperIIIHaltingPRRec ====
+'ATG.PaperIIIHalting.graphApp_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.gsem_true' does not depend on any axioms
+'ATG.PaperIIIHalting.gsem_std' does not depend on any axioms
+'ATG.PaperIIIHalting.pair_sem' does not depend on any axioms
+'ATG.PaperIIIHalting.psem_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.psem_std' depends on axioms: [propext]
+'ATG.PaperIIIHalting.NatMember_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.finite_bits' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.rec_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIIIHalting.table_index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.table_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIHaltingPRRepresent ====
+'ATG.PaperIIIHalting.nv_std' does not depend on any axioms
+'ATG.PaperIIIHalting.rec_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.rec_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.repr_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.primitive_recursive_representable' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIHaltingArithmeticLower ====
+'ATG.PaperIIIHalting.haltEval_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltWithin_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltingSet_iff_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltRaw_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltRaw_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltSentence_provable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltSentence_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.HaltRaw_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.HaltSentence_code_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.std_twoPrime_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltSentence_D_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.haltSentence_K_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.halting_D_turing_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.halting_K_turing_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+==== PaperIIIHaltingExactDegree ====
+'ATG.PaperIIIHalting.joinedOracle_below_of_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIIIHalting.cantorFiber_exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

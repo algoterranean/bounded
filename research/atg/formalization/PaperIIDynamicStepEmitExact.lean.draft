@@ -1,0 +1,105 @@
+import PaperIIDynamicStepInputExact
+set_option maxHeartbeats 900000
+set_option maxRecDepth 2500
+namespace ATG.PaperII.DynamicStepEmit
+open PaperI.Native PCMKernelClosure PCMRecordFields PCMRecordCompose
+open PCMRecordMeasuredRule PCMRecordTransition PCMRecordHeadStep PCMRecordLengthOrder
+open PCMRecordCanonical PCMRecordTapeCells PCMWireFields ConePack
+open CanonicalClockNative (U)
+open DynamicRowEmit
+open Loader (Legal markedCode serialize_exact)
+
+theorem actualRule_good (A:Code) (F:Word) (T:Nat) (c:Config) (hA:Legal .decision A)
+    (hc:LocalShape .decision A.q F.length T c) (hs:c.state<A.q):
+    rowOK .decision A.q (actualRule .decision A F c)=true:=by
+  exact (rowOK_iff _ _ _).mpr (actualRule_legal (serialize_exact .decision A hA) hs (scannedWork_good _ _ _ _ _ hc))
+
+theorem selected_fields (A:Code) (F:Word) (T:Nat) (c:Config) (hA:Legal .decision A)
+    (hc:LocalShape .decision A.q F.length T c) (hs:c.state<A.q):
+    let r:=actualRule .decision A F c
+    let w:=rowData A F T c
+    dest w=beBits (width A.q) r.dest ∧
+      ∀ j<11,act j w=beBits 2 (r.actions.getD j 0) :=by
+  intro r w
+  have hsel:selected w=codeRecord A.q r:=selected_exact _ _ _ _ hA hc hs
+  have hgood:=actualRule_good _ _ _ _ hA hc hs
+  have hlen:r.actions.length=11:=(rowOK_iff _ _ _).mp hgood |>.2.1
+  refine ⟨?_,?_⟩
+  · rw [dest,hsel,dest_nth]
+  · intro j hj
+    rw [act,hsel,action_nth _ _ _ (by omega)]
+
+theorem activeRow_exact (A:Code) (F:Word) (T:Nat) (c:Config) (hA:Legal .decision A)
+    (hc:LocalShape .decision A.q F.length T c) (hs:c.state<A.q):
+    activeRow (rowData A F T c)=
+      encode (physicalFields (encodeWire .decision A.q F.length T (applyRow .decision F c (actualRule .decision A F c)))) :=by
+  let w:=rowData A F T c
+  let r:=actualRule .decision A F c
+  have hgood:rowOK .decision A.q r=true:=actualRule_good _ _ _ _ hA hc hs
+  have hlen:r.actions.length=11:=(rowOK_iff _ _ _).mp hgood |>.2.1
+  have hd:r.dest≤A.q+1:=(rowOK_iff _ _ _).mp hgood |>.1
+  obtain ⟨ho,hin,hh,ht⟩:=rowData_oldFields A F T c hc
+  obtain ⟨hdest,hact⟩:=selected_fields A F T c hA hc hs
+  have hS:newState w=oneHot (A.q+2) r.dest:=by
+    rw [newState,ho,hdest,stateEmit_exact _ _ _ hd]
+  have hI:newInput w=oneHot (F.length+2) (moveInput F.length c.inputHead (r.actions.getD 5 1)):=by
+    rw [newInput,hin,hact 5 (by decide)]
+    have hi:c.inputHead<(F.length+1)+1:=by exact hc.input
+    have hm: r.actions.getD 5 0<3:=act_bound _ _ _ hgood _
+    have he:=headMove_exact true (F.length+1) c.inputHead (r.actions.getD 5 0) hi hm
+    simp only [if_true] at he
+    rw [he,act_getD _ _ 0 1 (by omega:5<r.actions.length)]
+    rfl
+  have hH (j:Nat) (hj:j<5):
+      newHead j w=oneHot (T+1) (moveHead (c.workHeads.getD j 0) (r.actions.getD (6+j) 1)):=by
+    rw [newHead,hh j hj,hact _ (by omega)]
+    have hi:=hc.head j hj
+    have hm:=act_bound _ _ _ hgood (6+j)
+    rw [headMove_exact false T _ _ hi hm]
+    simp only [Bool.false_eq_true,if_false]
+    rw [act_getD _ _ 0 1 (by omega:6+j<r.actions.length)]
+  have hT (j:Nat) (hj:j<5):
+      newTape j w=flatTrit ((c.workCells.getD j []).set (c.workHeads.getD j 0) (r.actions.getD j 0)):=by
+    unfold newTape writeRecord packFields
+    simp only [List.map_cons,List.map_nil]
+    rw [hh j hj,ht j hj,hact j (by omega),←hc.cells j hj]
+    exact tapeWrite_exact _ _ _ (by rw [hc.cells j hj];exact hc.head j hj)
+  change activeRow w=encode (physicalFields (encodeWire .decision A.q F.length T (applyRow .decision F c r)))
+  unfold activeRow packFields fieldFunctions
+  simp only [List.map_append,List.map_cons,List.map_nil,List.map_map]
+  rw [hS,hI]
+  have hHM:(List.range 5).map ((fun f=>f w)∘newHead)=
+      (List.range 5).map (fun j=>oneHot (T+1) (moveHead (c.workHeads.getD j 0) (r.actions.getD (6+j) 1))):=by
+    apply List.map_congr_left
+    intro j hj
+    exact hH j (List.mem_range.mp hj)
+  have hTM:(List.range 5).map ((fun f=>f w)∘newTape)=
+      (List.range 5).map (fun j=>flatTrit ((c.workCells.getD j []).set (c.workHeads.getD j 0) (r.actions.getD j 0))):=by
+    apply List.map_congr_left
+    intro j hj
+    exact hT j (List.mem_range.mp hj)
+  rw [hHM,hTM]
+  apply congrArg encode
+  simp [physicalFields,encodeWire,applyRow,tapes,flatTrit,List.flatMap_def,List.map_map,Function.comp_def]
+
+/-- Actual emitted successor of a legal variable decision code, on a
+physical well-shaped row. All 12 successor fields are computed from
+the literal old fields and selected actual row; terminal is frozen. -/
+theorem emit_exact (A:Code) (F:Word) (T:Nat) (c:Config) (hA:Legal .decision A)
+    (hc:LocalShape .decision A.q F.length T c):
+    emit (rowData A F T c)=encode (physicalFields (encodeWire .decision A.q F.length T (step .decision (some A) F c))) :=by
+  unfold emit
+  by_cases h:c.state<A.q
+  · rw [if_pos ((live_exact _ _ _ _ hc).mpr h)]
+    simp only [step,h,if_true]
+    exact activeRow_exact _ _ _ _ hA hc h
+  · have hB:live (rowData A F T c)=false:=Bool.eq_false_iff.mpr (fun he=>h ((live_exact _ _ _ _ hc).mp he))
+    rw [hB]
+    simp only [Bool.false_eq_true,if_false,step,h,if_false]
+    exact nth_encode _ _ (by simp)
+
+#print axioms actualRule_good
+#print axioms selected_fields
+#print axioms activeRow_exact
+#print axioms emit_exact
+end ATG.PaperII.DynamicStepEmit

@@ -1,0 +1,5 @@
+'ATG.PaperII.PCMRecordFields.pairOK_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFields.arity_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFields.arity_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFields.nth_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordFields.nth_encode' depends on axioms: [propext, Classical.choice, Quot.sound]

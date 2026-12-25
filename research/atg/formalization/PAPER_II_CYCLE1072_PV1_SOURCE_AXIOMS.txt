@@ -1,0 +1,34 @@
+'ATG.PaperII.BinaryPrintedAxioms1072.lSharp_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BinaryPrintedAxioms1072.closeAll_derives' depends on axioms: [propext]
+'ATG.PaperII.BinaryPrintedAxioms1072.ax_close' depends on axioms: [propext]
+'ATG.PaperII.BinaryPrintedAxioms1072.discharge' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedAxioms1072.printedAx_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BinaryPrintedAxioms1072.collect_sharp' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedAxioms1072.printed_to_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BinaryPrintedAxioms1072.printedOrdinary_iff' depends on axioms: [propext]
+'ATG.PaperII.BinaryPrintedAxioms1072.printedPIND_iff' depends on axioms: [propext]
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIBinaryPrintedOrder1072.lean:35:10: warning: This simp argument is unused:
+  rotBTerm
+--
+'ATG.PaperII.BinaryPrintedOrder1072.comp_eq' depends on axioms: [propext]
+'ATG.PaperII.BinaryPrintedOrder1072.rotB_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.rotH_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.printRec_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.val_appY' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.val_appStep' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.val_appBase' depends on axioms: [propext]
+'ATG.PaperII.BinaryPrintedOrder1072.val_zero' depends on axioms: [Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.val_succ' does not depend on any axioms
+'ATG.PaperII.BinaryPrintedOrder1072.val_mul' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.lead_guards' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedOrder1072.printed_guards' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedFinal1072.printed_sat_independent_from_PneqNP_PCM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BinaryPrintedFinal1072.printed_sat_independent_from_PneqNP_IOUS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BinaryPrintedLanguage1072.term_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedLanguage1072.compose_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedLanguage1072.notation_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPrintedLanguage1072.form_exact' depends on axioms: [propext, Quot.sound]

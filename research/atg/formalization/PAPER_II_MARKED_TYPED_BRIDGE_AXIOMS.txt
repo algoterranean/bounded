@@ -1,0 +1,7 @@
+'ATG.PaperII.MarkedTypedBridge.raw_marked' depends on axioms: [propext]
+'ATG.PaperII.MarkedTypedBridge.marked_raw' depends on axioms: [propext]
+'ATG.PaperII.MarkedTypedBridge.marked_rep' depends on axioms: [propext]
+'ATG.PaperII.MarkedTypedBridge.raw_rep' does not depend on any axioms
+'ATG.PaperII.MarkedTypedBridge.marked_rep_surjective' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.MarkedTypedBridge.marked_name_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.MarkedTypedBridge.typed_sat_exact' depends on axioms: [propext]

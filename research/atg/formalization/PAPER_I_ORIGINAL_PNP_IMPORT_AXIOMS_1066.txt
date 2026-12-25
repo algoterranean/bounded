@@ -1,0 +1,18 @@
+'PNP.Intuitionistic.SATArithmetic.TotalSATReduction.SAT_NPcomplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_PneqNP_implies_native_clock_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.conventional_PneqNP_implies_standard_Theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.original_lower_independent_conventional_PneqNP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.original_bare_union_independent_conventional_PneqNP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.ConventionalSourceMachine.original_bare_stage_independent_conventional_PneqNP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

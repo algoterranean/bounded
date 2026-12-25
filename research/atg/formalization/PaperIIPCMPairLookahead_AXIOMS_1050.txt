@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMPairLookahead.delayStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPairLookahead.prefixRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMPairLookahead.delayedTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]

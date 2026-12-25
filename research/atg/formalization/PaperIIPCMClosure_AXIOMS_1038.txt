@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMClosure.bound_code_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClosure.concrete_tailoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClosure.concrete_certifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMClosure.concrete_pcm_lcc' depends on axioms: [propext, Classical.choice, Quot.sound]

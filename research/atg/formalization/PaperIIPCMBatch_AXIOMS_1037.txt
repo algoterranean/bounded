@@ -1,0 +1,6 @@
+'ATG.PaperII.PCMBatch.suppliedDecision_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.suppliedSearch_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMBatch.batchAux_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.memberBatch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMBatch.failuresAux_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMBatch.firstFailures_sound' depends on axioms: [propext, Quot.sound]

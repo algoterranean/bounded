@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMFirstClockFront.metadata_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFront.front_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFront.indexed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMFirstClockFront.firstClock_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]

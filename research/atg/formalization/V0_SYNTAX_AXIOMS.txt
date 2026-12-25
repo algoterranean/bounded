@@ -1,0 +1,5 @@
+'ATG.TwoSorted.V0.eval_lt' does not depend on any axioms
+'ATG.TwoSorted.V0.eval_iffB' does not depend on any axioms
+'ATG.TwoSorted.V0.comp_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.V0.satisfies_base' depends on axioms: [propext, Quot.sound]
+'ATG.TwoSorted.V0.base_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,41 @@
+[
+  {
+    "term": "actual Z713 width |c|",
+    "marked_code_length": 38293,
+    "raw_formula_length": 114891,
+    "answer_length": 38293,
+    "actual_elapsed": 191480,
+    "deadline": 13200401449
+  },
+  {
+    "term": "actual Pstar694(c)",
+    "raw_formula_length": 574395,
+    "answer_length": 1,
+    "actual_elapsed": 612692,
+    "deadline": 329931913609
+  },
+  {
+    "term": "actual table-bit fragment forced units",
+    "answer_length": 16,
+    "raw_formula_length": 600,
+    "actual_elapsed": 755
+  },
+  {
+    "term": "actual table-bit fragment forced units",
+    "answer_length": 64,
+    "raw_formula_length": 7008,
+    "actual_elapsed": 9155
+  },
+  {
+    "term": "actual table-bit fragment forced units",
+    "answer_length": 128,
+    "raw_formula_length": 26304,
+    "actual_elapsed": 34691
+  },
+  {
+    "term": "actual table-bit fragment forced units",
+    "answer_length": 256,
+    "raw_formula_length": 101760,
+    "actual_elapsed": 134915
+  }
+]

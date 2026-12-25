@@ -1,0 +1,40 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIIInterpreterCode.state_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterCode.state_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCode.state_encode' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterCode.command_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterCode.BRow_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterCode.BRows_length' depends on axioms: [propext]
+'ATGPaperIIIInterpreterCode.BRows_legal' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterCode.fixed_table_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCode.BCode_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterCode.BRow_idx' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterGrant.host_body_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterGrant.host_check_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterGrant.host_full_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterGrant.prefix_check_sem' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterGrant.TV0_prefix_grant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterGrant.TV0_BGrant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterHost.host_full_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterHost.host_full_sensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterLive.live_sem_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterLive.dynamic_full_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterRuleStep.live_fixed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterRuleStep.B_live_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInstruction.raw_bit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInstruction.commit_bit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInstruction.B_initial_sentinel' does not depend on any axioms
+'ATGPaperIIIInterpreterInstruction.B_terminal_sentinel' does not depend on any axioms
+'ATGPaperIIIInterpreterInstruction.sensorBit_bound' does not depend on any axioms
+'ATGPaperIIIInterpreterInstruction.buffer_bound' depends on axioms: [propext]
+'ATGPaperIIIInterpreterInstruction.buffer95' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIInterpreterInstruction.phase_state_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIInterpreterInstruction.phase_commit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+05d2a2a219dcab8593da6855f125ba6387ad4cf9ecd9718a6c8cf6dfd3807e47  PaperIIIInterpreterCode.lean
+5ada56cef59d56fce6bdea4c212f2c8de2e864a007e1e22638435d976c1c2d9f  PaperIIIInterpreterGrant.lean
+fa2f08f63754c71aeae538373ae9ced8b577d3074cb4ac738cad77167997760b  PaperIIIInterpreterHost.lean
+d648afc193f910eafc27d6b88644bca6717c4bba827092aab280db2f87e9b759  PaperIIIInterpreterLive.lean
+6d49f0defd9f9209e6d3103f4bd0fa86348cf89594daa22705c1b09be5b15c98  PaperIIIInterpreterRuleStep.lean
+c0568a554247996300b53854e59b1a119a57a833acde68823c32cdc6c64b356d  PaperIIIInterpreterInstruction.lean
+9a52a6355431c27c8f199bfb50efe8b6caa60713ed4d6232d585cd94be949c4c  verify_paperIII_interpreter_code.sh

@@ -1,0 +1,6 @@
+'ATG.CoordinateSelector.raw_eq_std' does not depend on any axioms
+'ATG.CoordinateSelector.selected_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.selected_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.selected_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.omit_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CoordinateSelector.common_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]

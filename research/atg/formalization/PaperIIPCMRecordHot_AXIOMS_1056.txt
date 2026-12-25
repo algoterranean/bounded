@@ -1,0 +1,4 @@
+'ATG.PaperII.PCMRecordHot.bits_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordHot.hotShape_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordHot.hotShape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRecordHot.hotIndex_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

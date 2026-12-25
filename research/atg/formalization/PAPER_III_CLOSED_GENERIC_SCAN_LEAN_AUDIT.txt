@@ -1,0 +1,43 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'ATGPaperIIICNClosedGuard.bracket_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.bracket_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedPureGuard_eval' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIICNClosedGuard.pureGuard_rebase' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIICNClosedGuard.pureGuard_implies_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.modal_rebase' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIICNClosedGuard.nativeOnly_rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedNativeH_iff_pureNativeH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedNative_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedNative_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedNative_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIICNClosedGuard.closedGuard_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperIIICNClosedGuard exit=0
+'ATGPaperIIIGenericScanRank.finiteWord_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanRank.finiteWord_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanRank.rect_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanRank.rank_model_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperIIIGenericScanRank exit=0
+'ATGPaperIIIGenericScanRows.dynamic_rows_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperIIIGenericScanRows exit=0
+'ATGPaperIIIGenericScanStep.rankPrefix_rankWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanStep.scanRowM_nv' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanStep.codeRowM_nv' does not depend on any axioms
+'ATGPaperIIIGenericScanStep.actionM_nv' does not depend on any axioms
+'ATGPaperIIIGenericScanStep.model_next_dest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanStep.model_next_input_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanStep.symbol_left' does not depend on any axioms
+'ATGPaperIIIGenericScanStep.symbol_data' does not depend on any axioms
+'ATGPaperIIIGenericScanStep.input_act_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanStep.live_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperIIIGenericScanStep exit=0
+'ATGPaperIIIGenericScanBlock.pos_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanBlock.elapsed_next' depends on axioms: [propext]
+'ATGPaperIIIGenericScanBlock.expectedState_bound' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanBlock.expectedState_step' depends on axioms: [propext, Quot.sound]
+'ATGPaperIIIGenericScanBlock.generic_block_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanBlock.elapsed_zero' depends on axioms: [propext]
+'ATGPaperIIIGenericScanBlock.elapsed_block_end' depends on axioms: [propext]
+'ATGPaperIIIGenericScanBlock.generic_initial_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanBlock.generic_successor_checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIIGenericScanBlock.generic_valid_scan_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperIIIGenericScanBlock exit=0

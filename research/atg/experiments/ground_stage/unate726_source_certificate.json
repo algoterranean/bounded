@@ -1,0 +1,41 @@
+[
+  {
+    "term": "actual Z713 width |c|",
+    "marked_code_length": 59597,
+    "raw_formula_length": 178803,
+    "answer_length": 59597,
+    "actual_elapsed": 298000,
+    "deadline": 31971228025
+  },
+  {
+    "term": "actual Pstar694(c)",
+    "raw_formula_length": 893955,
+    "answer_length": 1,
+    "actual_elapsed": 953556,
+    "deadline": 799159117849
+  },
+  {
+    "term": "table-bit fragment units+nonunit same-sign clause",
+    "answer_length": 16,
+    "raw_formula_length": 759,
+    "actual_elapsed": 959
+  },
+  {
+    "term": "table-bit fragment units+nonunit same-sign clause",
+    "answer_length": 64,
+    "raw_formula_length": 7599,
+    "actual_elapsed": 9935
+  },
+  {
+    "term": "table-bit fragment units+nonunit same-sign clause",
+    "answer_length": 128,
+    "raw_formula_length": 27471,
+    "actual_elapsed": 36239
+  },
+  {
+    "term": "table-bit fragment units+nonunit same-sign clause",
+    "answer_length": 256,
+    "raw_formula_length": 104079,
+    "actual_elapsed": 137999
+  }
+]

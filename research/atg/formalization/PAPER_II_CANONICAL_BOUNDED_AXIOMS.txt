@@ -1,0 +1,6 @@
+'ATG.PaperII.CanonicalBounded.boundedTime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalBounded.clock_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalBounded.trace_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalBounded.clockAt_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalBounded.boundedTime_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalBounded.canonical_event' depends on axioms: [propext, Classical.choice, Quot.sound]

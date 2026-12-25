@@ -1,0 +1,29 @@
+'PaperI.PMM.gateArity_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.PMM.gateChild_depth' does not depend on any axioms
+'PaperI.PMM.gateChild_fan' does not depend on any axioms
+'PaperI.PMM.gateChild_small' does not depend on any axioms
+'PaperI.PMM.gateChild_noMod' does not depend on any axioms
+'PaperI.PMM.gateChildPad_bounds' does not depend on any axioms
+'PaperI.PMM.unionTree_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.unionTree_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.localFamily_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.localDecode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.gate_layer_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.gate_depth_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.gate_depth_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.polynomial_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.small_poly_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.calibrated_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.eventual_depth_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.native_read_tree' depends on axioms: [propext, Quot.sound]
+'PaperI.PMM.eventual_native_gate_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.joined_length_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.advicePortfolio_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.portfolio_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.portfolio_advice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.portfolio_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.finite_avoid_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.joinedPoly_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.joinedLength_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.portfolio_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PMM.hardFinite_of_subpower' depends on axioms: [propext, Classical.choice, Quot.sound]

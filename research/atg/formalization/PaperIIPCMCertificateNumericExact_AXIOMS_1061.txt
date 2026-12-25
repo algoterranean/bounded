@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMCertificateNumericExact.lean:17:10: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [h̵h̵,̵Bind.bind, ̲Option.bind, ̲noneRecord, ̲optionalOutput]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMCertificateNumericExact.lean:21:10: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [h̵h̵,̵Bind.bind, ̲Option.bind, ̲optionalOutput, ̲successRecord, ̲noneRecord, ̲Bool.and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PCMCertificateNative.nativeFirstAcceptKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMCertificateNative.numericGate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

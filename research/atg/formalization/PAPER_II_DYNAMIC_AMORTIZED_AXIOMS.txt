@@ -1,0 +1,4 @@
+'ATG.PaperII.DynamicAmortized.step_amortized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicAmortized.suffix_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicAmortized.verify_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DynamicAmortized.positive_linear' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+'PaperI.ActualDecisionSyntax.rawValidCNFFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.emitted_raw_validI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.markedFormula_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.rawSatFull_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.validDecCodeFull_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.terminalFull_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.UDecFormula_semI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.rawSat_numericI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.terminalI_verdictI' does not depend on any axioms
+'PaperI.ActualDecisionSyntax.UDecI_implies_verdict' depends on axioms: [propext]
+'PaperI.ActualDecisionSyntax.rawValid_markedI' does not depend on any axioms
+'PaperI.ActualDecisionSyntax.clockedTerminalFull_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.TDecFormula_semI' depends on axioms: [propext, Quot.sound]
+'PaperI.ActualDecisionSyntax.clockedTerminal_forgetI' does not depend on any axioms
+'PaperI.ActualDecisionSyntax.TDecI_implies_UDecI' does not depend on any axioms
+'PaperI.ActualDecisionSyntax.TDec_implies_UDec_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.UDec_refute_familyI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.TDec_refute_familyI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.ActualDecisionSyntax.rawValidCNFFormula_scoped' depends on axioms: [propext]
+'PaperI.ActualDecisionSyntax.UDecFormula_closed' does not depend on any axioms
+'PaperI.ActualDecisionSyntax.TDecFormula_closed' does not depend on any axioms

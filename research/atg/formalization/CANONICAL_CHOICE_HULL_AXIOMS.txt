@@ -1,0 +1,3 @@
+'ATG.CanonicalChoiceHull.actual_hull_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.actual_hull_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.CanonicalChoiceHull.retainedBound_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]

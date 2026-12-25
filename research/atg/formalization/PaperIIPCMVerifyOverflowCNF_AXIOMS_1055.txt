@@ -1,0 +1,3 @@
+'ATG.PaperII.PCMVerifyOverflowCNF.clauseOverflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyOverflowCNF.cnfOverflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMVerifyOverflowCNF.emptyAssignmentReject' depends on axioms: [propext, Classical.choice, Quot.sound]

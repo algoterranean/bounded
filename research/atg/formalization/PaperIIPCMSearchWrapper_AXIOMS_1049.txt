@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMSearchWrapper.skip1_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.skip2_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.drain_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.decisionUntil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMSearchWrapper.advance' depends on axioms: [propext, Classical.choice, Quot.sound]

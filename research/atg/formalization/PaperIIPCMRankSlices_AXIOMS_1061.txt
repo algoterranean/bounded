@@ -1,0 +1,7 @@
+'ATG.PaperII.PCMRankSlices.rankSlice_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.rankSlice_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.replaceIndex_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.replaceIndex_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.indexedRank_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.suppliedRanks_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMRankSlices.suppliedRanks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

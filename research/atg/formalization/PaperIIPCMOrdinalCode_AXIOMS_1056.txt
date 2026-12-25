@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMOrdinalCode.lean:32:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIIPCMOrdinalCode.lean:49:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.PCMOrdinalCode.inc_code' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PCMOrdinalCode.bump_wordAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PCMOrdinalCode.rawStep' depends on axioms: [propext, Classical.choice, Quot.sound]

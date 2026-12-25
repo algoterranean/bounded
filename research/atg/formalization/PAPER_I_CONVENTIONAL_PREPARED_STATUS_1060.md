@@ -1,0 +1,22 @@
+# Cycle 1060: exact actual conventional physical row compiler
+
+This resolves the main Cycle 1059 physical row-composition gap. On a prepared sufficiently wide grid, the **same actual finite single-tape PNP.TM** executes every active native decision row, preserving the genuine original row semantics, including five independently moving work heads, input head/left and right sentinels, and write-before-move.
+
+## Verified modules
+
+- PaperIConventionalTrackCoordinates (13): exact output coordinates after actual physical forward and backward sweep, old head payload writes, noncascading movement, preservation of nonmoving flags.
+- PaperIConventionalNativePlan (4): original finite row, scanned tuple and first-column origin flags give exactly native clamped moves. Input-right sentinel flag is determined by true scanned input symbol 3, not a guessed location. Every left clamp is determined by the corresponding origin marker.
+- PaperIConventionalNativeFlag (3): exact equality at all native post-row flag coordinates for the combined sweep modes.
+- PaperIConventionalNativePayload (6): exact work array update, read-only input untouched, checked actual row action and old-head overwrite. The theorem active_native_grid_exact equates the entire transformed physical grid to the actual original native step.
+- PaperIConventionalBoundaries (7): physical marks outside the tape grid, exact forward and backward sweep boundary exits; a zero-motion backward pass recovers all six first-column flags while preserving the complete grid and external frames.
+- PaperIConventionalDispatcher (7): actual single finite PNP.TM, fullMachine C, with fixed native source control state and finite memories for all six scanned symbols, six origin flags, six carry flags and phase/track counters. Four original physical sweeps embedded exactly in this same machine, with literal row lookup and fixed finite boundary dispatch.
+- PaperIConventionalPhysicalEntries (7): exact full-machine ordinary transition embeddings and real one/two-transition movement at the two grid boundaries, no hidden tape reset.
+- PaperIConventionalPreparedRow (2): native_ready_row is the actual complete single-tape physical row theorem. Given the original parsed legal native code, original Inv, active source row, i≤T, H≥i and H≥|F|+1, it proves existence of exact finite destination state d with correct original native post-row state and physical PNP.TM execution of fullMachine C from correctly prepared grid to correctly prepared next native grid in exactly 48*(H+1)+12 actual physical transitions. It includes the input right-sentinel clamp and all six left-origin clamps. No independent simulation oracle or assumed machine step.
+
+- PaperIConventionalPreparedTrace (3): prepared_first_terminal now proves exact iteration of the full actual single-tape machine along any original native firstTerminalRows record of elapsed t, on correctly prepared original initial configuration of horizon t with H≥t and H≥|F|+1. It starts at the actual fullMachine C start state, follows all active original native rows, and halts accept/reject according to the actual first terminal in exactly t*(48*(H+1)+12)+1 physical transitions, with entire output grid exact. Choosing H=max(t,|F|+1) gives a quadratic-in-time prepared execution bound, or any polynomial global width bound may be supplied.
+
+52 theorem declarations in 9 modules, pinned Lean 4.26.0 and original frozen PNP dependency closure. Complete selected per-file axiom print output in PAPER_I_CONVENTIONAL_PREPARED_AXIOMS_1060.txt, no sorryAx.
+
+## Scope and remaining work
+
+The physical machine proof starts on prepared tape (correct native configuration grid and boundary marks), not the conventional binary input tape. It handles original decision machine semantics, not search-output append. The source encoding conversion was established semantically in Cycle1058, but the clean physical source decoder/transducer is still missing. The ordinary PNP inP native simulator still needs a polynomial fresh-input initialization process, adequate polynomial grid capacity from the native polynomial clock, with the initial native tapes correctly represented. The iteration through first native terminal has now also been proved. Prepared-row and prepared-trace execution are fully proved using actual PNP steps and exact original native transition system. The prior cycle's unconditional Paper I bridge independence remains intact; no new unconditional conventional P≠NP theorem is claimed by this cycle.

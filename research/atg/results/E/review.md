@@ -1,0 +1,29 @@
+# Cycle four review of PI-3, PI-4 and PI-5
+
+E, reviewing revision 1 of `proofs/menus.md`, `proofs/parity.md` and the cited portions of `proofs/probe.md`. Independent mathematical review in v1. **Sign off on all three statements within their stated domains.** No appeal to R0, P versus NP, a decoder for unknown formulas, or a stronger machine. This is a proof audit. No full table generator or proof assistant was run.
+
+## PI-5. Nonuniform finite menu
+
+The potentially circular choice of alphabet and time constant can be separated. For fixed a the alphabet size is at most 2^(a+1) including partial symbols and the end marker. Its code and constant field offset fit in one d-bit word once q is large enough. The largest skip counter is at most m² and hence fits, for example, in ten d-bit words eventually. A pointer through q fits in four. **Clarification** for the leaf offsets, use starting and inclusive final word addresses. Keep these two on fixed tracks of A and compare in each iteration. This costs one additional sweep per word and removes any dependence on padding to signal the end. Clear the counter tape before interpreting gaps.
+
+At internal nodes only a selected field and the skip count need be read. Rectangular padding to powers of two permits addressing by bit concatenation. The offset can be buffered in the control rather than on a separate track for each possible value. Traversing a fixed block representation of each address bit multiplies the address tree by a constant, with one branch point per logical bit. The word itself is recovered by a common suffix DAG with two choices of first bit followed by the corresponding shorter suffix. A fixed number of return modes and a fixed number of tracks suffice. Even a factor depending on a in the *state count* is harmless. No q-dependent factor per address-tree vertex is needed. The O(log q) work for one chosen field can thus have an absolute leading coefficient. Moving over one skipped symbol adds a input steps and a constant number of counter sweeps independent of a. Width a never multiplies the number of those sweeps.
+
+After dispatch, fetching ceil(L/d) consecutive words costs O(log q+L). Rewinding and clearing the final word padding costs O(log q+L) as well. For n>h the leading dispatch term is at most 4C₁ n²/a plus O(log q). Even in the limiting case n=h+1 every remaining charge divided by n² is O_a((1+log n)/n), tending to zero uniformly with q. Choose a first. Since m/d=O(q), next shrink η so all O_a(1+ηq+ηm/d) address storage and replicated trees use at most half of q. The suffix DAG, low-order controller and short trie are o(q). Short words include n=0 with at most three steps. Prefix-related menu words branch at the explicit end symbol. Last partial symbols cannot be internal skipped symbols. Thus the support for the table size and inclusive deadline is sufficient.
+
+## PI-3. Affine certificates
+
+Let U be the binary span of the equations in designated coordinates translated through the all-zero point. Projecting off A identifies the kernel with the row space supported within A. Equations supported on S after projection therefore have dimension r(A∪S)−r(A), bounded by t|S|/8 by maximality. The empty choice limits the number removed to 8p/t. This holds for mixed-block equations even when no individual equation is initially local.
+
+For each nontrivial projected field character and each linear mask, summing over the second operand annihilates all but one first operand. The normalized absolute value is 2^(−t/2). The ratio of total nonzero-frequency contribution to zero-frequency contribution is bounded by
+
+    exp(q · 2^(−t/8)/(1−2^(−t/4))) − 1 = O(q^(−3)).
+
+This uses the projected dimension bound for each support before summing over supports. Hence all desired remaining colors are attained *jointly*. The argument would fail for arbitrary nonlinear cells.
+
+The number of chunk pairs is bounded absolutely since each length is at most 32k and the chunk size is floor(k/3). The temporary control that retains both chunks costs O(poly(k)·2^(2 floor(k/3))) states, still o(q). The additional aligned last-slot dictionary and ordinary dictionary have disjoint intervals and both use o(q) states. The tree uses 2B−1 states. A stays at its blank after traversal while B receives the scratch block. The accumulator lies entirely beyond the scratch so moving its payload back cannot destroy an unread source. Clearing unused scratch, returning B, incrementing A or erasing A at finalization all fit O(t) steps per block. The stream consumes O(√n+t) bits including padding and a discarded block costs O(t), giving O(p+√n+log q) pre-decode time. Taking c and δ sufficiently small handles capacity and time separately. A run through timeout can pin every visited leaf at cost k per d preceding moves, hence O(min(m,n²)) in total.
+
+## PI-4. Subcube selector
+
+The two unit strings differ before the trie cutoff on large q but both leave that trie without output or work-tape changes at the same step. After rewind, all later input scans are of the sentinel. Equal deadlines and incompatible unique outputs suffice, even with a timeout. On any completion the number of probes for the first simulation is O(n²) because each visited leaf costs d traversals for k queried bits. The lower bound at E uses n>H for every failure, provided the selected length cap is present. A common failing formula with different accompanying assignments would still admit one fixed valid assignment across the entire subcube, contrary to PI-3.
+
+For the uncapped example, summing unit lengths 3i+12 gives exactly 3m(m+1)/2+12m. The output must have m ones and each requires a fresh payload tag. Even the raw stream contains fewer than m bits. This applies to the two special families, while PI-5 permits other tables to distinguish those same units. No inference to NoRef₂ survives a change to unrestricted computation and unrestricted output length.
