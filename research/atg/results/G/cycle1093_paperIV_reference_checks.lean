@@ -1,0 +1,278 @@
+import PaperIVCNFQuotient1078
+import FiveBoundedRecord
+import FivePowerPath
+import FiveRecordConsequences
+import FiveRecordModel
+import PaperIHorizonCanonical1072
+import PaperIHorizonCut1072
+import PaperIVBalancedCmpFillComplete1085
+import PaperIVBalancedGateFormula1083
+import PaperIVBalancedGateNormalize1083
+import PaperIVBalancedLOC1080
+import PaperIVBalancedLiteral1080
+import PaperIVBalancedOriginalLOC1085
+import PaperIVBalancedProofBridge1081
+import PaperIVBalancedRows1079
+import PaperIVBalancedScope1082
+import PaperIVBalancedSolver1082
+import PaperIVBalancedTotality1082
+import PaperIVBalancedTypedLOC1087
+import PaperIVBalancedTypedSparse1087
+import PaperIVBalancedUniform1082
+import PaperIVCNFEmit1088
+import PaperIVCRTOracleBit1089
+import PaperIVCRTRecover1079
+import PaperIVCharTwoCount1081
+import PaperIVClassBoundary1092
+import PaperIVCompilerBudget1092
+import PaperIVCompilerSerialize1091
+import PaperIVCompletePassCompiler1092
+import PaperIVCoordinateField1087
+import PaperIVCoordinateFixedBitVerify1088
+import PaperIVCoordinateOracle1087
+import PaperIVCoordinateReduction1087
+import PaperIVCopiedExact1087
+import PaperIVCopiedNormalize1087
+import PaperIVCountingEquiv1088
+import PaperIVFieldCoordinate1080
+import PaperIVFixedWitness1088
+import PaperIVGeneralDegree1087
+import PaperIVGeneralRoots1087
+import PaperIVLocal1078Extension
+import PaperIVLocal1078Matched
+import PaperIVLocal1078Three
+import PaperIVLocal1079FieldSentence
+import PaperIVLocal1079Model
+import PaperIVLocal1079Syntax
+import PaperIVLocal1079Witness
+import PaperIVLocalBinary1080
+import PaperIVLocalBinaryContrast1081
+import PaperIVLocalContrast1081
+import PaperIVLocalDescriptor1081
+import PaperIVLocalNamed1082
+import PaperIVLocalNamedBridge1082
+import PaperIVLocalNormalization1080
+import PaperIVLocalRelative1081
+import PaperIVLocalRootBinary1080
+import PaperIVLocalSymbolicCode1082
+import PaperIVLocalTower1081
+import PaperIVLocalTowerPoint1081
+import PaperIVNativeCoordinate1089
+import PaperIVNativeFullOracle1092
+import PaperIVNativeLayerCount1088
+import PaperIVNativeTableauCount1088
+import PaperIVOddPrimeEnum1090
+import PaperIVOracleBudget1091
+import PaperIVPhysicalMultiwordBound1092
+import PaperIVPhysicalMultiwordTotal1093
+import PaperIVPowerChain1087
+import PaperIVPowerExact1087
+import PaperIVPrimeQuery1081
+import PaperIVPrimeSupply1079
+import PaperIVProtocolField1091
+import PaperIVRankClosed1093
+import PaperIVRawCNFReduction1090
+import PaperIVSeries1081CandidatePack
+import PaperIVSeries1081Independence
+import PaperIVSeries1081ReferencePack
+import PaperIVSeries1081ReferenceSound
+import PaperIVSeries1081Sentence
+import PaperIVSeries1084BinaryIndependence
+import PaperIVSeries1084ReferenceSound
+import PaperIVTokenChain1092
+import PaperIVTokenReject1092
+import PaperIVTower1079
+import PaperIVTrueFieldCount1080
+import PaperIVUnaryParamChoice1090
+import PaperIVUnaryPreparedPair1090
+import PaperIVUniformCount1079
+import PaperIVVerifierTyped1089
+import RankOneModCertificate
+import RankOneModIndependence
+
+#check ATG.FiveBoundedRecord.Syn.check
+#print axioms ATG.FiveBoundedRecord.Syn.check
+#check ATG.FiveBoundedRecord.FiveSentence_V0_independent
+#print axioms ATG.FiveBoundedRecord.FiveSentence_V0_independent
+#check ATG.FiveBoundedRecord.FiveSentence_TV0_independent
+#print axioms ATG.FiveBoundedRecord.FiveSentence_TV0_independent
+#check ATG.PaperIHorizonCanonical1072.canonical_TV0
+#print axioms ATG.PaperIHorizonCanonical1072.canonical_TV0
+#check ATG.PaperIVBalanced1085.cmp_trace_extend
+#print axioms ATG.PaperIVBalanced1085.cmp_trace_extend
+#check ATG.PaperIVBalanced1083.literal_pinned_sparse_reduction
+#print axioms ATG.PaperIVBalanced1083.literal_pinned_sparse_reduction
+#check ATG.PaperIVBalanced1083.loc_binary_totality
+#print axioms ATG.PaperIVBalanced1083.loc_binary_totality
+#check ATG.PaperIVBalanced1080.loc_rank_optimal_iff
+#print axioms ATG.PaperIVBalanced1080.loc_rank_optimal_iff
+#check ATG.PaperIVBalanced1080.loc_rank_totality
+#print axioms ATG.PaperIVBalanced1080.loc_rank_totality
+#check ATG.PaperIVBalanced1080.loc_literal_totality
+#print axioms ATG.PaperIVBalanced1080.loc_literal_totality
+#check ATG.PaperIVBalanced1085.internal_original_loc_sparse
+#print axioms ATG.PaperIVBalanced1085.internal_original_loc_sparse
+#check ATG.PaperIVBalanced1079.rankOnly_iff_vectorOnly
+#print axioms ATG.PaperIVBalanced1079.rankOnly_iff_vectorOnly
+#check ATG.PaperIVBalanced1082.finite_witness_size
+#print axioms ATG.PaperIVBalanced1082.finite_witness_size
+#check ATG.PaperIVBalanced1082.rank_solver_solves_LOC
+#print axioms ATG.PaperIVBalanced1082.rank_solver_solves_LOC
+#check ATG.PaperIVBalanced1082.totality_equivalence
+#print axioms ATG.PaperIVBalanced1082.totality_equivalence
+#check ATG.PaperIVBalanced1087.typed_certificate_optimal
+#print axioms ATG.PaperIVBalanced1087.typed_certificate_optimal
+#check ATG.PaperIVBalanced1087.typed_sparse_target
+#print axioms ATG.PaperIVBalanced1087.typed_sparse_target
+#check ATG.PaperIVBalanced1082.uniform_emitted_sparse_reduction
+#print axioms ATG.PaperIVBalanced1082.uniform_emitted_sparse_reduction
+#check ATG.PaperIVCNFEmit1088.emitTicks_bound
+#print axioms ATG.PaperIVCNFEmit1088.emitTicks_bound
+#check ATG.PaperIVCNFEmit1088.emitted_exact
+#print axioms ATG.PaperIVCNFEmit1088.emitted_exact
+#check ATG.PaperIVCRTOracleBit1089.reconstruct_count
+#print axioms ATG.PaperIVCRTOracleBit1089.reconstruct_count
+#check ATG.PaperIVCharTwoField1081.parity_true_field_query
+#print axioms ATG.PaperIVCharTwoField1081.parity_true_field_query
+#check ATG.PaperIVClassBoundary1092.class_exact_boundary
+#print axioms ATG.PaperIVClassBoundary1092.class_exact_boundary
+#check ATG.PaperIVCompilerBudget1092.nativeCircuitRun_polynomial
+#print axioms ATG.PaperIVCompilerBudget1092.nativeCircuitRun_polynomial
+#check ATG.PaperIVCompiler1090.emitted_native_query
+#print axioms ATG.PaperIVCompiler1090.emitted_native_query
+#check ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial
+#print axioms ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial
+#check ATG.PaperIVCompletePassCompiler1092.completeQuery_exact
+#print axioms ATG.PaperIVCompletePassCompiler1092.completeQuery_exact
+#check ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial
+#print axioms ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial
+#check ATG.PaperIVCoordinate1087.odd_actual_query
+#print axioms ATG.PaperIVCoordinate1087.odd_actual_query
+#check ATG.PaperIVCoordinate1087.parity_actual_query
+#print axioms ATG.PaperIVCoordinate1087.parity_actual_query
+#check ATG.PaperIVCoordinate1088.fixedBitVerify_exact
+#print axioms ATG.PaperIVCoordinate1088.fixedBitVerify_exact
+#check ATG.PaperIVCoordinate1087.oracleRecover_correct
+#print axioms ATG.PaperIVCoordinate1087.oracleRecover_correct
+#check ATG.PaperIVCoordinate1087.reduction_count_all
+#print axioms ATG.PaperIVCoordinate1087.reduction_count_all
+#check ATG.PaperIVPowerChain1087.concrete_copied_F5
+#print axioms ATG.PaperIVPowerChain1087.concrete_copied_F5
+#check ATG.PaperIVPowerChain1087.copied_local_affine
+#print axioms ATG.PaperIVPowerChain1087.copied_local_affine
+#check ATG.PaperIVCounting1088.extension_unique
+#print axioms ATG.PaperIVCounting1088.extension_unique
+#check ATG.PaperIVFixedWitness1088.fixedCount_exact
+#print axioms ATG.PaperIVFixedWitness1088.fixedCount_exact
+#check ATG.PaperIVGeneralDegree1087.power_chain_irreducible
+#print axioms ATG.PaperIVGeneralDegree1087.power_chain_irreducible
+#check ATG.PaperIVGeneralDegree1087.power_chain_quotient_splits
+#print axioms ATG.PaperIVGeneralDegree1087.power_chain_quotient_splits
+#check ATG.PaperIVLocal1080.homogeneous_point_binary_exact
+#print axioms ATG.PaperIVLocal1080.homogeneous_point_binary_exact
+#check ATG.PaperIVLocal1080.every_root_binary_field_iff
+#print axioms ATG.PaperIVLocal1080.every_root_binary_field_iff
+#check ATG.PaperIVNativeCoordinate1089.native_query_count
+#print axioms ATG.PaperIVNativeCoordinate1089.native_query_count
+#check ATG.PaperIVNativeCoordinate1089.native_query_size_polynomial
+#print axioms ATG.PaperIVNativeCoordinate1089.native_query_size_polynomial
+#check ATG.PaperIVNativeFullOracle1092.nativeRequest_genuine
+#print axioms ATG.PaperIVNativeFullOracle1092.nativeRequest_genuine
+#check ATG.PaperIVNativeLayerCount1088.nativeCount_layers
+#print axioms ATG.PaperIVNativeLayerCount1088.nativeCount_layers
+#check ATG.PaperIVNativeTableauCount1088.nativeCount_tableaus
+#print axioms ATG.PaperIVNativeTableauCount1088.nativeCount_tableaus
+#check ATG.PaperIVOddPrimeEnum1090.actual_odd_prime_list
+#print axioms ATG.PaperIVOddPrimeEnum1090.actual_odd_prime_list
+#check ATG.PaperIVOracleBudget1091.fullProtocol_polynomial
+#print axioms ATG.PaperIVOracleBudget1091.fullProtocol_polynomial
+#check ATG.PaperIVPhysical1092.row_loop_polynomial
+#print axioms ATG.PaperIVPhysical1092.row_loop_polynomial
+#check ATG.PaperIVPhysical1093.native_parser_rawWords
+#print axioms ATG.PaperIVPhysical1093.native_parser_rawWords
+#check ATG.PaperIVPhysical1093.native_parser_total
+#print axioms ATG.PaperIVPhysical1093.native_parser_total
+#check ATG.PaperIVPowerChain1087.chain_affine
+#print axioms ATG.PaperIVPowerChain1087.chain_affine
+#check ATG.PaperIVPowerChain1087.chain_chart_nonzero
+#print axioms ATG.PaperIVPowerChain1087.chain_chart_nonzero
+#check ATG.PaperIVPowerChain1087.rootPointEquiv
+#print axioms ATG.PaperIVPowerChain1087.rootPointEquiv
+#check ATG.PaperIVPowerChain1087.general_power_chain_exact_transverse
+#print axioms ATG.PaperIVPowerChain1087.general_power_chain_exact_transverse
+#check ATG.PaperIVPrimeConstruct1081.exact_searched_field_count
+#print axioms ATG.PaperIVPrimeConstruct1081.exact_searched_field_count
+#check ATG.PaperIVProtocolField1091.emitted_request_genuine
+#print axioms ATG.PaperIVProtocolField1091.emitted_request_genuine
+#check ATG.RankOneModCertificate.opposite_prime_rank_closed_independence
+#print axioms ATG.RankOneModCertificate.opposite_prime_rank_closed_independence
+#check ATG.RankOneModCertificate.opposite_prime_rankonly_closed_independence
+#print axioms ATG.RankOneModCertificate.opposite_prime_rankonly_closed_independence
+#check ATG.PaperIVRawCNF1090.rawReduction_polynomial
+#print axioms ATG.PaperIVRawCNF1090.rawReduction_polynomial
+#check ATG.PaperIVSeries1081.Literal.literal_independence_TV0
+#print axioms ATG.PaperIVSeries1081.Literal.literal_independence_TV0
+#check ATG.PaperIVSeries1084.binary_stationary_independence_TV0
+#print axioms ATG.PaperIVSeries1084.binary_stationary_independence_TV0
+#check ATG.PaperIVSeries1084.literal_reference_complete
+#print axioms ATG.PaperIVSeries1084.literal_reference_complete
+#check ATG.PaperIVSeries1084.literal_reference_sound
+#print axioms ATG.PaperIVSeries1084.literal_reference_sound
+#check ATG.PaperIVToken1092.binary_arith_clock_bound
+#print axioms ATG.PaperIVToken1092.binary_arith_clock_bound
+#check ATG.PaperIVToken1092.raw_decoder_bounded
+#print axioms ATG.PaperIVToken1092.raw_decoder_bounded
+#check ATG.PaperIVTower1079.balanced_optimum
+#print axioms ATG.PaperIVTower1079.balanced_optimum
+#check ATG.PaperIVFieldCoordinate1080.exact_true_field_count
+#print axioms ATG.PaperIVFieldCoordinate1080.exact_true_field_count
+#check ATG.PaperIVUnaryParamChoice1090.uChooseBase_exact
+#print axioms ATG.PaperIVUnaryParamChoice1090.uChooseBase_exact
+#check ATG.PaperIVUnaryPreparedPair1090.prepared_pair
+#print axioms ATG.PaperIVUnaryPreparedPair1090.prepared_pair
+#check ATG.PaperIVExprProgram1089.verifier_compiled_exact
+#print axioms ATG.PaperIVExprProgram1089.verifier_compiled_exact
+#check ATG.RankOneModCertificate.rankOnly
+#print axioms ATG.RankOneModCertificate.rankOnly
+#check ATG.PaperIVLocal1078.all_matched_rows
+#print axioms ATG.PaperIVLocal1078.all_matched_rows
+#check ATG.PaperIVLocal1078.matched_in_quadratic_quotient
+#print axioms ATG.PaperIVLocal1078.matched_in_quadratic_quotient
+#check ATG.PaperIVLocal1079.GeoSentence_TV0_independent
+#print axioms ATG.PaperIVLocal1079.GeoSentence_TV0_independent
+#check ATG.PaperIVLocal1079.GeoSentence_V0_independent
+#print axioms ATG.PaperIVLocal1079.GeoSentence_V0_independent
+#check ATG.PaperIVLocal1079.FieldSentence_TV0_independent
+#print axioms ATG.PaperIVLocal1079.FieldSentence_TV0_independent
+#check ATG.PaperIVLocal1079.FieldSentence_V0_independent
+#print axioms ATG.PaperIVLocal1079.FieldSentence_V0_independent
+#check ATG.PaperIVLocal1080.GeoBinary_PV1_independent
+#print axioms ATG.PaperIVLocal1080.GeoBinary_PV1_independent
+#check ATG.PaperIVLocal1080.FieldBinary_PV1_independent
+#print axioms ATG.PaperIVLocal1080.FieldBinary_PV1_independent
+#check ATG.PaperIVLocal1080.GeoBinary_true_universal_independent
+#print axioms ATG.PaperIVLocal1080.GeoBinary_true_universal_independent
+#check ATG.PaperIVLocal1080.FieldBinary_true_universal_independent
+#print axioms ATG.PaperIVLocal1080.FieldBinary_true_universal_independent
+#check ATG.PaperIVLocal1081.same_cut_input_separation
+#print axioms ATG.PaperIVLocal1081.same_cut_input_separation
+#check ATG.PaperIVLocal1081.same_cut_sentence_separation
+#print axioms ATG.PaperIVLocal1081.same_cut_sentence_separation
+#check ATG.PaperIVLocal1081.symbolic_to_flat_rich_nonproof
+#print axioms ATG.PaperIVLocal1081.symbolic_to_flat_rich_nonproof
+#check ATG.PaperIVLocal1081.symbolic_to_flat_extended_nonproof
+#print axioms ATG.PaperIVLocal1081.symbolic_to_flat_extended_nonproof
+#check ATG.PaperIVLocal1082.named_to_flat_rich_nonproof
+#print axioms ATG.PaperIVLocal1082.named_to_flat_rich_nonproof
+#check ATG.RankOneModCertificate.opposite_prime_rankonly_independence
+#print axioms ATG.RankOneModCertificate.opposite_prime_rankonly_independence
+#check ATG.PaperIVSeries1081.Literal.literal_independence_V0
+#print axioms ATG.PaperIVSeries1081.Literal.literal_independence_V0
+#check ATG.PaperIVSeries1084.binary_stationary_independence_V0
+#print axioms ATG.PaperIVSeries1084.binary_stationary_independence_V0
+#check ATG.PaperIVPrimeConstruct1081.chooseParams
+#print axioms ATG.PaperIVPrimeConstruct1081.chooseParams
+#check ATG.PaperIVCoordinate1077.cnf_quotient_coefficient
+#print axioms ATG.PaperIVCoordinate1077.cnf_quotient_coefficient
+#check ATG.PaperIVNativeCoordinate1089.nativeQuery
+#print axioms ATG.PaperIVNativeCoordinate1089.nativeQuery

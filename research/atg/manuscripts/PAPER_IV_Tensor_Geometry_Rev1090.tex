@@ -29,7 +29,7 @@
 \newcommand{\card}{\operatorname{card}}
 \title{Tensor Geometry, Computational Complexity and Independence}
 \author{Patrick Sullivan\thanks{Working attribution for private mathematical review; not submitted.}}
-\date{December 25, 2026 --- Paper IV, formalization update (Cycle 1088)}
+\date{December 25, 2026 --- Paper IV, formalization update (Cycle 1090)}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -914,9 +914,17 @@ passes output precisely the binary target and weights from their decimal
 digit rows in at most $200(n+m+1)^3$ counted ticks
 (\path{PaperIVCNFEmit1088.emitted_exact},
 \path{PaperIVCNFEmit1088.emitTicks_bound}).
-CRT intermediate register widths are bounded by a polynomial, and an
-explicit unary-small-modulus remainder scanner has a polynomial tick
-bound; the complete native CRT routine is not yet formalized.
+Cycle 1089 closes the reconstruction algorithm in the same counted
+bit-pass model: from the explicit list of small-prime unary residues,
+the bit-register CRT algorithm tests at most $p$ candidates at each
+merge, each differing by the previous product, and multiplies that
+product by the small prime through bounded repeated additions. Its
+output equals the canonical CRT representative and hence the exact
+count (\path{PaperIVCRTOracleBit1089.reconstruct_count}).
+All large registers remain fixed-width binary words, and the total
+pass bound is a polynomial in the explicit prime cutoff and register
+width. This is not yet a native Turing-machine clock proof, and
+generation of the list and field-parameter queries is separate.
 
 For hardness, the native counting definition now ranges over actual
 deterministic clocked Turing machines with polynomial certificate
@@ -931,13 +939,60 @@ compiler forces each gate valuation uniquely, preserves the number
 of accepting inputs exactly, and yields the genuine field-coordinate
 queries via the previous construction
 (\path{PaperIVCountingEquiv1088.extension_unique}).
-The remaining connection is the literal serialization of the layered
-verifier circuit into that typed circuit compiler, together with
-native polynomial-time execution of the reduction and finite oracle
-postprocessing. The class-level composition is checked conditional on
-these explicit native transducer witnesses. Thus the ordinary
-complexity-class conclusions are not yet entirely kernel-verified;
-no native runtime certificate is inferred from a mere output-size bound.
+Cycle 1089 now closes the representation adapter. The actual initial
+and transition expression forests are compiled into strict-prior typed
+gate programs, retaining each previous layer's output indices;
+the designated output equals actual clock-bounded native acceptance
+(\path{PaperIVVerifierTyped1089.verifier_compiled_exact}).
+For every clocked verifier and raw input, the complete generated
+bitstring query has accepting count exactly equal to the native
+verifier's count (\path{PaperIVNativeCoordinate1089.native_query_count});
+its serialized length has a genuine polynomial bound
+(\path{PaperIVNativeCoordinate1089.native_query_size_polynomial}).
+Thus the entire extensional count-preserving construction is checked,
+not just its separate representations.
+Cycle 1090 adds a complete bit-level emitter for the ordinary raw
+3-CNF source. It strictly checks the literal encoding and index
+bounds, computes each decimal digit row by actual unary counters
+and binary comparisons, and runs the preceding Horner emitter.
+It equals the specified binary reduction on every raw input, with
+a charged bit-pass bound of $600(L+1)^4$
+(\path{PaperIVRawCNFReduction1090.rawReduction_polynomial}).
+The actual repeated layer-rewiring program now preserves literal
+gate indices and output selectors with a polynomial measured
+scan cost; ripple-carry conversion packs the raw unary gate fields.
+Generation of the initial and transition raw templates and the
+complete serialized stream remain separate obligations.
+
+The prime enumeration no longer assumes a primality-test oracle:
+unary repeated cancellation and trial division generate exactly
+the odd-prime list with polynomial numerical cutoff. The genuine
+quadratic-base parameter searches now use explicitly represented
+small residues, modular addition and multiplication, halving to
+extract the two-primary exponent, and bounded pair-power tests.
+See \path{PaperIVOddPrimeEnum1090.actual_odd_prime_list},
+\path{PaperIVUnaryParamChoice1090.uChooseBase_exact},
+and \path{PaperIVUnaryPreparedPair1090.prepared_pair}.
+These arithmetic and search bounds are polynomial in the numeric
+prime cutoff, not in the logarithm of an arbitrary prime.
+
+There is also now a checked physical native Turing-machine
+implementation of the core arithmetic: a ten-state machine reads
+literal interleaved input triples, writes one output per bit and the
+final carry in exactly $3W+1$ transitions; a six-state reverse pass
+prepares the same tape for a subsequent operation. The actual
+sixteen-state composed update has exact transition count $6W+3$
+and hands its literal output tape to the next add. These are genuine
+native execution proofs for prepared equal-width registers, not
+a theorem about arbitrary separated or raw register layouts.
+
+The remaining native resource obligation is to pack and route raw
+inputs and registers, assemble the full verifier and query generator,
+and compose these checked physical routines into a polynomial-clock
+machine for the complete task. The compositional class-level
+deductions require such transducer witnesses. No native runtime
+certificate for the full reduction is inferred from a polynomial
+output-size bound or a bit-pass cost alone.
 
 
 \begin{figure}[ht]
@@ -1271,7 +1326,7 @@ witness sizes; and the stationary example uses a sequence agreement horizon
 with retained reference and candidate certificates. The coordinate hardness connects compact algebraic representation
 to conventional counting complexity. Generalizing these to natural tensor totalities
 in polynomial-time arithmetic is the main open objective of this work.
-All Lean sources and proof status are linked by the Cycle 1088 theorem ledger, exact-source audit and independent kernel replay. The work is preliminary; novelty beyond the specific combinations stated here
+All Lean sources and proof status are linked by the Cycle 1090 theorem ledger, exact-source audit and independent kernel replay. The work is preliminary; novelty beyond the specific combinations stated here
 requires comparison and expert review.
 
 \begin{thebibliography}{20}

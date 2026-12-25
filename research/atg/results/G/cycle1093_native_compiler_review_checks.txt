@@ -1,0 +1,87 @@
+ATG.PaperIVCompletePassCompiler1092.completeQuery_exact (V : ATG.PaperIVNativeCounting1088.ClockVerifier)
+  (x : List Bool) (d : ℕ) (hd : 2 ≤ d) :
+  (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).bits = ATG.PaperIVNativeCoordinate1089.nativeQuery V x ∧
+    ATG.PaperIVCoordinate1087.acceptedCount d (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).bits =
+      ATG.PaperIVNativeCounting1088.nativeCount V x
+ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p, ∀ (x : List Bool), (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).ticks ≤ p.eval x.length
+ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p,
+    ∀ (x : List Bool) (O : List Bool → List Unit),
+      (∀
+          s ∈
+            (ATG.PaperIVSourceRequests1091.sourceRequests
+                (ATG.PaperIVCompletePassCompiler1092.completeCNF V x).bits).requests,
+          ATG.PaperIVReplyCollect1091.answerOK O s) →
+        ATG.BinaryPVCut.decodeBits (ATG.PaperIVCompletePassCompiler1092.completeNativeOracle V x O).answer =
+            ATG.PaperIVNativeCounting1088.nativeCount V x ∧
+          (ATG.PaperIVCompletePassCompiler1092.completeNativeOracle V x O).ticks ≤ p.eval x.length
+ATG.PaperIVClassBoundary1092.class_exact_boundary (p : ℕ) (triple : Bool)
+  (hc :
+    ∀ (W : ATG.PaperIVNativeCounting1088.ClockVerifier),
+      PNP.TM.CleanPolyTimeFunction (ATG.PaperIVNativeCoordinate1089.nativeQuery W))
+  (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (hw : ∀ (k : ℕ), V.width.eval k = k)
+  (hv :
+    ∀ (x w : List Bool),
+      w.length = x.length →
+        ATG.PaperIVNativeCounting1088.clockAccept V x w = (ATG.PaperIVCoordinate1088.fixedBitVerify triple x w).1) :
+  ATG.PaperIVNativeCounting1088.InHashP
+      (ATG.PaperIVCoordinate1087.acceptedCount (ATG.PaperIVCoordinate1088.radix triple)) ∧
+    ATG.PaperIVCountingReduction1088.HashHard
+        (ATG.PaperIVCoordinate1087.acceptedCount (ATG.PaperIVCoordinate1088.radix triple)) ∧
+      (ATG.PaperIVNativeCounting1088.InModP p fun x =>
+          ATG.PaperIVCoordinate1087.modAccept p (ATG.PaperIVCoordinate1088.radix triple) x = true) ∧
+        ATG.PaperIVCountingReduction1088.ModHard p fun x =>
+          ATG.PaperIVCoordinate1087.modAccept p (ATG.PaperIVCoordinate1088.radix triple) x = true
+'ATG.PaperIVCompletePassCompiler1092.completeQuery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVClassBoundary1092.class_exact_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PNP.TM.CleanPolyTimeFunction (f : PNP.Strings.BitString → PNP.Strings.BitString) : Prop
+PNP.TM.CleanPolyTimeFunction.comp {f g : PNP.Strings.BitString → PNP.Strings.BitString}
+  (hf : PNP.TM.CleanPolyTimeFunction f) (hg : PNP.TM.CleanPolyTimeFunction g) : PNP.TM.CleanPolyTimeFunction (g ∘ f)
+PNP.TM.FramedFor.Body (n : ℕ) : Type
+PNP.TM.FramedSourceLoop.run {n : ℕ} (M : PNP.TM.TM n) (data : ℕ → List PNP.TM.Symbol) (count bodyBudget : ℕ)
+  (left : List PNP.TM.Symbol)
+  (hbody :
+    ∀ i < count,
+      ∀ (frame : List PNP.TM.Symbol),
+        ∃ k ≤ bodyBudget,
+          PNP.TM.steps M
+              { state := PNP.TM.MachineState.running M.start, tape := PNP.TM.FramedSourceLoop.marked (data i) frame }
+              k =
+            { state := PNP.TM.MachineState.halted PNP.TM.HaltState.accept,
+              tape := PNP.TM.FramedSourceLoop.marked (data (i + 1)) frame }) :
+  ∃ k ≤ count * (bodyBudget + 2 * count + 4) + 2,
+    PNP.TM.steps (PNP.TM.FramedFor.controller M)
+        { state := PNP.TM.MachineState.running (PNP.TM.FramedFor.controller M).start,
+          tape := PNP.TM.FramedSourceLoop.inputTape count (data 0) left }
+        k =
+      { state := PNP.TM.MachineState.halted PNP.TM.HaltState.accept,
+        tape := PNP.TM.FramedSourceLoop.marked (data count) (PNP.TM.RemoteUnaryAppend.innerFrame count left) }
+PNP.TM.UnaryRegisterProgram.run {n : ℕ} (p : PNP.TM.UnaryRegisterProgram.Program n) (fields : List ℕ) (index : ℕ)
+  (word : PNP.Strings.BitString) (spare : ℕ) (left right : List PNP.TM.Symbol) (hlen : fields.length = n) :
+  ∃ k ≤ PNP.TM.UnaryRegisterProgram.runtime p fields index (List.length word),
+    PNP.TM.steps (PNP.TM.UnaryRegisterProgram.machine p)
+        { state := PNP.TM.MachineState.running (PNP.TM.UnaryRegisterProgram.machine p).start,
+          tape :=
+            PNP.TM.UnaryFieldOutput.tape fields index word
+              (PNP.TM.UnaryRegisterProgram.space p fields index + spare + 1) left right }
+        k =
+      { state := PNP.TM.MachineState.halted PNP.TM.HaltState.accept,
+        tape :=
+          PNP.TM.UnaryFieldOutput.tape (PNP.TM.UnaryRegisterProgram.eval p fields index).1
+            (PNP.TM.UnaryRegisterProgram.eval p fields index).2 word (spare + 1) left right }
+PNP.Intuitionistic.SATArithmetic.TotalSATReduction.clean_polynomial_time :
+  PNP.TM.CleanPolyTimeFunction PNP.Intuitionistic.SATArithmetic.BoundedSAT.reduce
+PNP.Intuitionistic.SATArithmetic.TotalSATReduction.inNP_has_clean_reduction {L : PNP.Problems.Language}
+  (hL : PNP.Complexity.inNP L) :
+  ∃ f,
+    PNP.TM.CleanPolyTimeFunction f ∧
+      ∀ (raw : PNP.Strings.BitString), L raw ↔ PNP.Intuitionistic.SATArithmetic.MachineComplexity.language (f raw)
+PaperI.ConventionalInit.single_tape_simulation_exact : PaperI.ConventionalDecode.singleTapeSimulation
+'PaperI.ConventionalInit.single_tape_simulation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

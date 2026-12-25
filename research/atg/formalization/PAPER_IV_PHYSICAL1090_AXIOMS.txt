@@ -1,0 +1,38 @@
+'ATG.PaperIVPhysical1090.prepareBits_map' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.prepareBits_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVPhysical1090.init_eq' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.outputBits_filled' does not depend on any axioms
+'ATG.PaperIVPhysical1090.addControl_eq' does not depend on any axioms
+'ATG.PaperIVPhysical1090.addOutput_eq' does not depend on any axioms
+'ATG.PaperIVPhysical1090.compareControl_eq' does not depend on any axioms
+'ATG.PaperIVPhysical1090.native_add_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.native_compare_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.native_add_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.native_compare_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.physical_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.physical_scan_sentinel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.physical_add_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.ready_next_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.physical_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.halted_frozen' does not depend on any axioms
+'ATG.PaperIVPhysical1090.running_prefix_before' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVPhysical1090.first_running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.seq_finish_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVPhysical1090.native_scan_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.transition_q0' does not depend on any axioms
+'ATG.PaperIVPhysical1090.transition_q1' does not depend on any axioms
+'ATG.PaperIVPhysical1090.transition_q2' does not depend on any axioms
+'ATG.PaperIVPhysical1090.step_A' does not depend on any axioms
+'ATG.PaperIVPhysical1090.step_B' does not depend on any axioms
+'ATG.PaperIVPhysical1090.step_Z' does not depend on any axioms
+'ATG.PaperIVPhysical1090.step_finish' does not depend on any axioms
+'ATG.PaperIVPhysical1090.physical_row' does not depend on any axioms
+'ATG.PaperIVPhysical1090.physical_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVPhysical1090.reset_begin' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.reset_row' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.reset_finish' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.reset_rows' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVPhysical1090.scanRows_len' depends on axioms: [propext]
+'ATG.PaperIVPhysical1090.coded_scanRows' does not depend on any axioms
+'ATG.PaperIVPhysical1090.recoded_scanRows' does not depend on any axioms
+'ATG.PaperIVPhysical1090.reset_exact' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,15 @@
+# C1091 actual separated-register packing and native routing
+
+Seven new Lean modules, 72 checked named declarations. Existing C1090 and prior sources unchanged.
+
+The fixed 21-state PNP machine works on a literal physical tape with three distinguished mark symbols delimiting two equally wide binary fields and an output region. Every round physically erases the next bit of each source field, appends the three actual cells x_i,y_i,0 to the contiguous output region at its right end, and returns left across the literal populated regions to the first mark. Erased source slots remain physically present as blanks. No arbitrary mathematical list reorganization is performed by the machine: all movement is proved using the native zipper step operation, and no width is built into the finite transition table.
+
+- PaperIVPackSweep1091 (7): actual native per-step and exact length-counted left/right sweeps, including direction changes and writing.
+- PaperIVPackMachine1091 (24): literal finite-state packer, exact transition read/write/head movement, marker versus ordinary bit/blank handling, blank extension.
+- PaperIVPackScans1091 (18): literal scans across consumed blanks and remaining bits; exact physical append of three cells and reverse traversal.
+- PaperIVPackRound1091 (5): complete physical forward+reverse packer round. Exact clock 4i+2|x|+2|y|+2|o|+15 for i consumed positions, remaining tails x,y and prior output o. Literal next-state tape matches one new three-cell row.
+- PaperIVPackExact1091 (7): complete packer at equal lengths L, exact quadratic physical 7L²+10L+3 transitions, all input blanks and marks retained to the left, head parked at first result row. All earlier states running; no spurious terminal step. Exact physical clock bounded by polynomial in raw marker-delimited input length.
+- PaperIVPackChain1091 (4): actual PNP seq handoff to arbitrary next native machine, no hidden register copy or movement. Composed packer→adder and packer→comparator exact 7L²+13L+4 transitions, actual output/carry and strict comparison. Prepared tape is the literal packer output, not a separate supplied bit array.
+- PaperIVPackReset1091 (7): actual marker-aware six-state reverse sweep terminates at the literal output region's left mark, preserves every preceding tape cell, resets carry and placeholders and routes sum into first operand. Exact 3L+2 physical steps. Another actual native adder consumes that tape immediately, preserving explicit boundary marks and blanks.
+
+Scope: the native raw input format here is a physical **marker-delimited** tape configuration with two equal-width fields, not a complete raw binary query at the standard PNP initConfig. The separate binary encoding-to-marker preprocessing and whole query parser/register orchestration are not yet proved. A raw register-level machine-to-machine transfer and actual polynomial physical clock are now verified without hidden list packing. Result-to-next-register update discards carry; no-overflow/adequate width premises are still needed for exact repeated integer arithmetic. This is not the whole native coordinate verifier, CRT, or class-hardness bridge.

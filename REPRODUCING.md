@@ -9,13 +9,26 @@ Clone this repository (private repository access is required), then install Pyth
 ```bash
 elan toolchain install leanprover/lean4:v4.26.0
 python3 scripts/verify_archive.py
-python3 replay-portable1088.py --check
-python3 replay-portable1088.py --module TwoSortedSemantics
-python3 replay-portable1088.py --module MathlibModelTheorySmoke
-python3 replay-portable1088.py --jobs 2
+python3 replay-portable1093.py --check
+python3 replay-portable1093.py --module TwoSortedSemantics
+python3 replay-portable1093.py --module MathlibModelTheorySmoke
+python3 replay-portable1093.py --jobs 2
 ```
 
-The first two checks verify immutable archived bytes, the exact 516 PNP source dependencies, the 2,123 audited research source modules and their import graph. The subsequent commands rebuild selected or all Lean source modules in a fresh ignored build directory. The complete replay may take many hours. No compiled research objects are used. The script pins Lean 4.26.0 and Mathlib v4.26.0, verifies the upstream commit and locked dependency versions, and can rebuild Mathlib from source using `--no-mathlib-cache`. See [PORTABLE_REPLICATION_1088.md](PORTABLE_REPLICATION_1088.md) for details and prerequisites.
+The first two checks verify immutable archived bytes, the exact 516 PNP source dependencies, the 2,226 audited research source modules and their import graph. The subsequent commands rebuild selected or all Lean source modules in a fresh ignored build directory. The complete replay may take many hours. No compiled research objects are used. The script pins Lean 4.26.0 and Mathlib v4.26.0, verifies the upstream commit and locked dependency versions, and can rebuild Mathlib from source using `--no-mathlib-cache`. See [PORTABLE_REPLICATION_1093.md](PORTABLE_REPLICATION_1093.md) for details and prerequisites.
+
+## Target individual flagship theorems
+
+The following source-only replay commands select each module and all its local dependencies. They are useful alternatives to rebuilding the full 2,742-module closure.
+
+    python3 replay-portable1093.py --module GrammarClosed
+    python3 replay-portable1093.py --module PaperIIBinarySATFinal1071
+    python3 replay-portable1093.py --module PaperIIIInterpreterFullPathOrder
+    python3 replay-portable1093.py --module PaperIVSeries1084BinaryIndependence
+    python3 replay-portable1093.py --module PaperIVCompletePassCompiler1092 --module PaperIVClassBoundary1092
+    python3 replay-portable1093.py --module PaperIVRankClosed1093 --module PaperIVPhysicalMultiwordTotal1093
+
+The final Paper IV audit in [cycle1093_paperIV_reference_checks.lean](research/atg/results/G/cycle1093_paperIV_reference_checks.lean) records the exact 93 named probes and their [checked output](research/atg/results/G/cycle1093_paperIV_reference_checks.txt). The final class-boundary result still has the two explicit native-machine implementation premises documented in [VERIFICATION_STATUS.md](VERIFICATION_STATUS.md).
 
 ## Rebuild the four PDFs
 

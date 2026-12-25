@@ -1,0 +1,629 @@
+ATG.FiveBoundedRecord.Syn.check : ATG.TwoSorted.Formula
+'ATG.FiveBoundedRecord.Syn.check' does not depend on any axioms
+ATG.FiveBoundedRecord.FiveSentence_V0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.FiveBoundedRecord.FiveSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.FiveBoundedRecord.FiveSentence.not
+'ATG.FiveBoundedRecord.FiveSentence_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.FiveBoundedRecord.FiveSentence_TV0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.FiveBoundedRecord.FiveSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.FiveBoundedRecord.FiveSentence.not
+'ATG.FiveBoundedRecord.FiveSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIHorizonCanonical1072.canonical_TV0 (a : ATG.PaperIHorizonCut1072.Base) :
+  ATG.TwoSorted.FullFormula.Satisfies (ATG.PaperIHorizonCanonical1072.canonical a) ATG.MonotoneTV0.TV0Axiom
+'ATG.PaperIHorizonCanonical1072.canonical_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1085.cmp_trace_extend.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (rp r w : M.Num) (s : ATG.TwoSorted.SEnv M)
+  (U : M.Str) (hD : ATGPaperIIIV0Arith.suc M rp = ATG.PaperIVBalanced1084.blockAreaM M r)
+  (hWF : ATG.PaperIVBalanced1085.CostWF M r w s) (hU : M.bit M.zero U)
+  (hNon : ¬ATG.PaperIVBalanced1085.SelectedLess M r w s U) :
+  ∃ W,
+    ATG.PaperIVBalanced1079.VLayout M (ATG.PaperIVBalanced1085.cmpMaxM M rp w) W ∧
+      (∀ (v : M.Num), M.le v rp → (M.bit v W ↔ M.bit v U)) ∧ ATG.PaperIVBalanced1085.CmpTrace M rp r w s W
+'ATG.PaperIVBalanced1085.cmp_trace_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1083.literal_pinned_sparse_reduction.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (n : ATG.TwoSorted.NEnv M)
+  (s : ATG.TwoSorted.SEnv M) (hz : M.le (n 2) (n 0)) (ht : M.le (n 3) (n 0))
+  (hWF : ATG.TwoSorted.Eval M n s ATG.PaperIVBalanced1083.gateWFFormula) :
+  ∃ q I rp O,
+    ATG.PaperIVBalanced1083.PinnedSource M (n 0) (n 1) (n 2) (n 3) s q ∧
+      ATG.PaperIVBalanced1083.GateWord M (n 0) (ATG.PaperIVBalanced1083.pinRows M (n 1)) q I ∧
+        ATGPaperIIIV0Arith.suc M rp =
+            ATG.PaperIVBalanced1081.rectAreaM M (n 0) (ATG.PaperIVBalanced1083.pinRows M (n 1)) ∧
+          ATG.PaperIVBalanced1081.EmittedWord M (n 0) (ATG.PaperIVBalanced1083.pinRows M (n 1)) I O ∧
+            ATG.TwoSorted.Eval M
+                (ATG.PaperIVBalanced1082.numEnv rp
+                  (ATG.PaperIVBalanced1081.outRowsM M (n 0) (ATG.PaperIVBalanced1083.pinRows M (n 1))))
+                (ATG.PaperIVBalanced1082.strEnv O O) ATG.PaperIVBalanced1079.sparseInput ∧
+              (ATG.TwoSorted.FullFormula.Holds M
+                  (ATG.PaperIVBalanced1082.numEnv rp
+                    (ATG.PaperIVBalanced1081.outRowsM M (n 0) (ATG.PaperIVBalanced1083.pinRows M (n 1))))
+                  (fun x => O) ATG.PaperIVBalanced1079.sparseRankOnly ↔
+                ATG.TwoSorted.FullFormula.Holds M n s ATG.PaperIVBalanced1083.pinnedOnly)
+'ATG.PaperIVBalanced1083.literal_pinned_sparse_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1083.loc_binary_totality {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w) :
+  ∃ x,
+    x (Sum.inl ATG.PaperIVBalanced1079.chart) = true ∧
+      ∀ q ∈ ATG.PaperIVBalanced1083.locBinaryRows L, ATG.PaperIVBalanced1083.BinaryRow.accepts x q
+'ATG.PaperIVBalanced1083.loc_binary_totality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1080.loc_rank_optimal_iff {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w)
+  (s : Fin n → Bool) :
+  L.optimal s ↔
+    ∃ W, ATG.PaperIVBalanced1077.CoordinatePoint (ATG.PaperIVBalanced1078.canonicalRows L.system) W ∧ L.recover W = s
+'ATG.PaperIVBalanced1080.loc_rank_optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1080.loc_rank_totality {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w) :
+  ∃ W, ATG.PaperIVBalanced1077.CoordinatePoint (ATG.PaperIVBalanced1078.canonicalRows L.system) W
+'ATG.PaperIVBalanced1080.loc_rank_totality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1080.loc_literal_totality {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w) :
+  ATG.TwoSorted.FullFormula.Holds ATG.StandardV0.stdCanonical
+    (fun i =>
+      if i = 0 then (ATG.PaperIVBalanced1078.coordinateList L.system).length - 1
+      else (ATG.PaperIVBalanced1078.canonicalRows L.system).length)
+    (fun x => ATG.PaperIVBalanced1080.canonWord (ATG.PaperIVBalanced1079.coefficientWord L.packed))
+    ATG.PaperIVBalanced1079.rankOnly
+'ATG.PaperIVBalanced1080.loc_literal_totality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1085.internal_original_loc_sparse.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (sN sC : ATG.TwoSorted.SEnv M)
+  (rN rC mN mC e w : M.Num) (Nout Cout : M.Str) (heN : M.le e rN) (heC : M.le e rC)
+  (hN : ATG.PaperIVBalanced1083.GateWF M rN mN sN) (hC : ATG.PaperIVBalanced1083.GateWF M rC mC sC)
+  (hn : ATG.PaperIVBalanced1085.SelectorWF M rN e Nout) (hc : ATG.PaperIVBalanced1085.PrefixSelectorWF M rC w Cout)
+  (hChart : ATG.PaperIVBalanced1083.tableM M rN M.zero M.zero Nout) :
+  have R := ATGPaperIIIV0Arith.suc M (M.add rN rC);
+  have L := M.add mN mC;
+  ∃ rp D O,
+    ATGPaperIIIV0Arith.suc M rp = ATG.PaperIVBalanced1084.blockAreaM M R ∧
+      ATGPaperIIIV0Arith.suc M D =
+          ATG.PaperIVBalanced1081.rectAreaM M (ATG.PaperIVBalanced1085.cmpMaxM M rp w)
+            (ATG.PaperIVBalanced1083.pinRows M
+              (ATG.PaperIVBalanced1085.cmpCountM M
+                (ATG.PaperIVBalanced1084.glueCountM M (ATG.PaperIVBalanced1084.blockCountM M L) e) w)) ∧
+        ATG.TwoSorted.Eval M
+            (ATG.PaperIVBalanced1082.numEnv D
+              (ATG.PaperIVBalanced1081.outRowsM M (ATG.PaperIVBalanced1085.cmpMaxM M rp w)
+                (ATG.PaperIVBalanced1083.pinRows M
+                  (ATG.PaperIVBalanced1085.cmpCountM M
+                    (ATG.PaperIVBalanced1084.glueCountM M (ATG.PaperIVBalanced1084.blockCountM M L) e) w))))
+            (ATG.PaperIVBalanced1082.strEnv O O) ATG.PaperIVBalanced1079.sparseInput ∧
+          (ATG.TwoSorted.FullFormula.Holds M
+              (ATG.PaperIVBalanced1082.numEnv D
+                (ATG.PaperIVBalanced1081.outRowsM M (ATG.PaperIVBalanced1085.cmpMaxM M rp w)
+                  (ATG.PaperIVBalanced1083.pinRows M
+                    (ATG.PaperIVBalanced1085.cmpCountM M
+                      (ATG.PaperIVBalanced1084.glueCountM M (ATG.PaperIVBalanced1084.blockCountM M L) e) w))))
+              (fun x => O) ATG.PaperIVBalanced1079.sparseRankOnly ↔
+            ATG.PaperIVBalanced1085.OriginalLocalOpt M rN rC mN mC e w sN sC Nout Cout)
+'ATG.PaperIVBalanced1085.internal_original_loc_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1079.rankOnly_iff_vectorOnly.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (n : ATG.TwoSorted.NEnv M)
+  (s : ATG.TwoSorted.SEnv M) :
+  ATG.TwoSorted.FullFormula.Holds M n s ATG.PaperIVBalanced1079.rankOnly ↔
+    ATG.TwoSorted.FullFormula.Holds M n s ATG.PaperIVBalanced1079.vectorOnly
+'ATG.PaperIVBalanced1079.rankOnly_iff_vectorOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1082.finite_witness_size {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w)
+  (W : ATG.StandardV0.stdCanonical.Str)
+  (hW :
+    ATG.TwoSorted.Eval ATG.StandardV0.stdCanonical
+      (ATG.PaperIVBalanced1082.numEnv ((ATG.PaperIVBalanced1078.coordinateList L.system).length - 1)
+        (ATG.PaperIVBalanced1078.canonicalRows L.system).length)
+      (ATG.PaperIVBalanced1082.strEnv
+        (ATG.PaperIVBalanced1080.canonWord (ATG.PaperIVBalanced1079.coefficientWord L.packed)) W)
+      ATG.PaperIVBalanced1079.sparseRankSpec) :
+  (↑W).length ≤
+    (ATG.PaperIVBalanced1082.sourceD n k l w + 3 * ATG.PaperIVBalanced1082.sourceM n k l w) *
+        (ATG.PaperIVBalanced1082.sourceD n k l w + 3 * ATG.PaperIVBalanced1082.sourceM n k l w) +
+      1
+'ATG.PaperIVBalanced1082.finite_witness_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1082.rank_solver_solves_LOC {n k l w : ℕ} (solve : ATG.PaperIVBalanced1082.StdRankSolver)
+  (hsolve : ATG.PaperIVBalanced1082.CorrectRankSolver solve) (L : ATG.PaperIVBalanced1080.LOC n k l w) :
+  L.optimal (ATG.PaperIVBalanced1082.solveLOC solve L)
+'ATG.PaperIVBalanced1082.rank_solver_solves_LOC' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1082.totality_equivalence.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (n : ATG.TwoSorted.NEnv M)
+  (s : ATG.TwoSorted.SEnv M) :
+  ATG.TwoSorted.FullFormula.Holds M n s ATG.PaperIVBalanced1082.WidthTotalClosed ↔
+    ATG.TwoSorted.FullFormula.Holds M n s ATG.PaperIVBalanced1082.SparseRankTotalClosed
+'ATG.PaperIVBalanced1082.totality_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1087.typed_certificate_optimal {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w)
+  (x : Fin n → Bool) : ATG.PaperIVBalanced1087.TypedCertificate L x ↔ L.optimal x
+'ATG.PaperIVBalanced1087.typed_certificate_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1087.typed_sparse_target {n k l w : ℕ} (L : ATG.PaperIVBalanced1080.LOC n k l w) :
+  ∃ rp D O,
+    rp + 1 = ATG.PaperIVBalanced1084.blockAreaM ATG.StandardV0.stdCanonical (ATG.PaperIVBalanced1087.typedR n k l) ∧
+      D + 1 = ATG.PaperIVBalanced1087.typedDim n k l w rp ∧
+        ATG.TwoSorted.Eval ATG.StandardV0.stdCanonical
+            (ATG.PaperIVBalanced1082.numEnv D (ATG.PaperIVBalanced1087.typedRows n k l w rp))
+            (ATG.PaperIVBalanced1082.strEnv O O) ATG.PaperIVBalanced1079.sparseInput ∧
+          (ATG.TwoSorted.FullFormula.Holds ATG.StandardV0.stdCanonical
+                (ATG.PaperIVBalanced1082.numEnv D (ATG.PaperIVBalanced1087.typedRows n k l w rp)) (fun x => O)
+                ATG.PaperIVBalanced1079.sparseRankOnly ↔
+              ∃ x, L.optimal x) ∧
+            ATG.TwoSorted.FullFormula.Holds ATG.StandardV0.stdCanonical
+              (ATG.PaperIVBalanced1082.numEnv D (ATG.PaperIVBalanced1087.typedRows n k l w rp)) (fun x => O)
+              ATG.PaperIVBalanced1079.sparseRankOnly
+'ATG.PaperIVBalanced1087.typed_sparse_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVBalanced1082.uniform_emitted_sparse_reduction.{u_1, u_2} (M : ATG.TwoSorted.Model)
+  (HV : ATG.TwoSorted.FullFormula.Satisfies M ATG.TwoSorted.V0.Axiom) (r m : M.Num) (I : M.Str)
+  (hI :
+    ATG.TwoSorted.Eval M (ATG.PaperIVBalanced1082.numEnv r m) (ATG.PaperIVBalanced1082.strEnv I I)
+      ATG.PaperIVBalanced1079.inputWellFormed)
+  (hwidth :
+    ATG.TwoSorted.Eval M (ATG.PaperIVBalanced1082.numEnv r m) (ATG.PaperIVBalanced1082.strEnv I I)
+      ATG.PaperIVBalanced1079.rowWidth) :
+  ∃ rp O,
+    ATGPaperIIIV0Arith.suc M rp = ATG.PaperIVBalanced1081.rectAreaM M r m ∧
+      ATG.PaperIVBalanced1081.EmittedWord M r m I O ∧
+        ATG.TwoSorted.Eval M (ATG.PaperIVBalanced1082.numEnv rp (ATG.PaperIVBalanced1081.outRowsM M r m))
+            (ATG.PaperIVBalanced1082.strEnv O O) ATG.PaperIVBalanced1079.inputWellFormed ∧
+          ATG.TwoSorted.Eval M (ATG.PaperIVBalanced1082.numEnv rp (ATG.PaperIVBalanced1081.outRowsM M r m))
+              (ATG.PaperIVBalanced1082.strEnv O O) ATG.PaperIVBalanced1079.sparseInput ∧
+            (ATG.TwoSorted.FullFormula.Holds M
+                (ATG.PaperIVBalanced1082.numEnv rp (ATG.PaperIVBalanced1081.outRowsM M r m)) (fun x => O)
+                ATG.PaperIVBalanced1079.sparseRankOnly ↔
+              ATG.TwoSorted.FullFormula.Holds M (ATG.PaperIVBalanced1082.numEnv r m) (fun x => I)
+                ATG.PaperIVBalanced1079.vectorOnly)
+'ATG.PaperIVBalanced1082.uniform_emitted_sparse_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCNFEmit1088.emitTicks_bound {n m : ℕ} (F : ATG.PaperIVCoordinate1077.CNF3 n m) :
+  ATG.PaperIVCNFEmit1088.emitTicks F ≤ 200 * (n + m + 1) ^ 3
+'ATG.PaperIVCNFEmit1088.emitTicks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCNFEmit1088.emitted_exact {n m : ℕ} (F : ATG.PaperIVCoordinate1077.CNF3 n m) :
+  ATG.PaperIVCNFEmit1088.emitted F = ATG.PaperIVCoordinate1087.cnfBits F
+'ATG.PaperIVCNFEmit1088.emitted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCRTOracleBit1089.reconstruct_count (n a : ℕ) (ha : a ≤ 2 ^ n) (r : ℕ → ℕ)
+  (hr : ∀ p ∈ ATG.PaperIVPrimeSupply1079.oddPrimeList n, r p = a % p) :
+  have B := ATG.PaperIVPrimeSupply1079.primeBound n;
+  have s :=
+    ATG.PaperIVCRTBitFold1089.reconstruct (ATG.PaperIVCRTOracleBit1089.crtWidth B)
+      (ATG.PaperIVCRTBitFold1089.residueInput (ATG.PaperIVPrimeSupply1079.oddPrimeList n) r);
+  ATG.BinaryPVCut.decodeBits s.answer = a ∧
+    s.ticks ≤
+      (B + 1) * ATG.PaperIVCRTBitFold1089.stageBudget B (ATG.PaperIVCRTOracleBit1089.crtWidth B) +
+          2 * ATG.PaperIVCRTOracleBit1089.crtWidth B +
+        2
+'ATG.PaperIVCRTOracleBit1089.reconstruct_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCharTwoField1081.parity_true_field_query {n m : ℕ} (F : ATG.PaperIVCoordinate1077.CNF3 n m)
+  [Fintype (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))]
+  [Fintype (ATG.PaperIVCoordinate1077.MaskLists F)] :
+  (ATG.PaperIVCharTwoField1081.parityBase (ATG.PaperIVCharTwoField1081.parityCoordinate F)).val =
+    Fintype.card (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F)) % 2
+'ATG.PaperIVCharTwoField1081.parity_true_field_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVClassBoundary1092.class_exact_boundary (p : ℕ) (triple : Bool)
+  (hc :
+    ∀ (W : ATG.PaperIVNativeCounting1088.ClockVerifier),
+      PNP.TM.CleanPolyTimeFunction (ATG.PaperIVNativeCoordinate1089.nativeQuery W))
+  (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (hw : ∀ (k : ℕ), V.width.eval k = k)
+  (hv :
+    ∀ (x w : List Bool),
+      w.length = x.length →
+        ATG.PaperIVNativeCounting1088.clockAccept V x w = (ATG.PaperIVCoordinate1088.fixedBitVerify triple x w).1) :
+  ATG.PaperIVNativeCounting1088.InHashP
+      (ATG.PaperIVCoordinate1087.acceptedCount (ATG.PaperIVCoordinate1088.radix triple)) ∧
+    ATG.PaperIVCountingReduction1088.HashHard
+        (ATG.PaperIVCoordinate1087.acceptedCount (ATG.PaperIVCoordinate1088.radix triple)) ∧
+      (ATG.PaperIVNativeCounting1088.InModP p fun x =>
+          ATG.PaperIVCoordinate1087.modAccept p (ATG.PaperIVCoordinate1088.radix triple) x = true) ∧
+        ATG.PaperIVCountingReduction1088.ModHard p fun x =>
+          ATG.PaperIVCoordinate1087.modAccept p (ATG.PaperIVCoordinate1088.radix triple) x = true
+'ATG.PaperIVClassBoundary1092.class_exact_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCompilerBudget1092.nativeCircuitRun_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p, ∀ (x : List Bool), (ATG.PaperIVCompilerBudget1092.nativeCircuitRun V x).ticks ≤ p.eval x.length
+'ATG.PaperIVCompilerBudget1092.nativeCircuitRun_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCompiler1090.emitted_native_query (V : ATG.PaperIVNativeCounting1088.ClockVerifier)
+  (x : PNP.Strings.BitString) :
+  ATG.PaperIVCounting1088.rawCircuitReduction
+      (ATG.PaperIVCompiler1090.emitVerifierInput V.tm x (ATG.PaperIVNativeTableauCount1088.width V x)
+          (ATG.PaperIVNativeCounting1088.clockBudget V x)).bits =
+    ATG.PaperIVNativeCoordinate1089.nativeQuery V x
+'ATG.PaperIVCompiler1090.emitted_native_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p,
+    ∀ (x : List Bool) (O : List Bool → List Unit),
+      (∀
+          s ∈
+            (ATG.PaperIVSourceRequests1091.sourceRequests
+                (ATG.PaperIVCompletePassCompiler1092.completeCNF V x).bits).requests,
+          ATG.PaperIVReplyCollect1091.answerOK O s) →
+        ATG.BinaryPVCut.decodeBits (ATG.PaperIVCompletePassCompiler1092.completeNativeOracle V x O).answer =
+            ATG.PaperIVNativeCounting1088.nativeCount V x ∧
+          (ATG.PaperIVCompletePassCompiler1092.completeNativeOracle V x O).ticks ≤ p.eval x.length
+'ATG.PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVCompletePassCompiler1092.completeQuery_exact (V : ATG.PaperIVNativeCounting1088.ClockVerifier)
+  (x : List Bool) (d : ℕ) (hd : 2 ≤ d) :
+  (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).bits = ATG.PaperIVNativeCoordinate1089.nativeQuery V x ∧
+    ATG.PaperIVCoordinate1087.acceptedCount d (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).bits =
+      ATG.PaperIVNativeCounting1088.nativeCount V x
+'ATG.PaperIVCompletePassCompiler1092.completeQuery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p, ∀ (x : List Bool), (ATG.PaperIVCompletePassCompiler1092.completeQuery V x).ticks ≤ p.eval x.length
+'ATG.PaperIVCompletePassCompiler1092.completeQuery_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVCoordinate1087.odd_actual_query (p : ℕ) (hp : Nat.Prime p) (hp2 : p ≠ 2) (xs : List Bool)
+  (q : ATG.PaperIVCoordinate1087.Query) (hq : ATG.PaperIVCoordinate1087.decode xs = some q)
+  (hv : ATG.PaperIVCoordinate1087.valid 2 q = true) :
+  ∃ b x,
+    ∃ (hb : Irreducible (Polynomial.X ^ 2 - Polynomial.C b)),
+      ATG.PaperIVPrimeConstruct1081.chooseParams p = some (b, x) ∧
+        Irreducible
+            (ATG.PaperIVFieldCoordinate1080.powerBinomial (ATG.PaperIVPrimeConstruct1081.pairEval b x) q.depth) ∧
+          (ATG.PaperIVFieldCoordinate1080.baseCoordinate b
+                (ATG.PaperIVCoordinate1087.actualFieldCoordinate 2 q (ATG.PaperIVPrimeConstruct1081.pairEval b x)
+                  ⋯)).val =
+            ATG.PaperIVCoordinate1087.acceptedCount 2 xs % p
+'ATG.PaperIVCoordinate1087.odd_actual_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCoordinate1087.parity_actual_query (xs : List Bool) (q : ATG.PaperIVCoordinate1087.Query)
+  (hq : ATG.PaperIVCoordinate1087.decode xs = some q) (hv : ATG.PaperIVCoordinate1087.valid 3 q = true) :
+  Irreducible (Polynomial.X ^ 3 ^ q.depth - Polynomial.C ATG.PaperIVCharTwoField1081.a4) ∧
+    (ATG.PaperIVCharTwoField1081.parityBase
+          (ATG.PaperIVCoordinate1087.actualFieldCoordinate 3 q ATG.PaperIVCharTwoField1081.a4 ⋯)).val =
+      ATG.PaperIVCoordinate1087.acceptedCount 3 xs % 2
+'ATG.PaperIVCoordinate1087.parity_actual_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCoordinate1088.fixedBitVerify_exact (triple : Bool) (input w : List Bool) :
+  (ATG.PaperIVCoordinate1088.fixedBitVerify triple input w).1 =
+      ATG.PaperIVFixedWitness1088.fixedVerify (ATG.PaperIVCoordinate1088.radix triple) input w ∧
+    (ATG.PaperIVCoordinate1088.fixedBitVerify triple input w).2 ≤ 180 * (input.length + 1) ^ 2
+'ATG.PaperIVCoordinate1088.fixedBitVerify_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCoordinate1087.oracleRecover_correct (R : ℕ → List Bool → ℕ) (xs : List Bool)
+  (hR :
+    ∀ (p : ℕ) (ys : List Bool),
+      (p, ys) ∈ ATG.PaperIVCoordinate1087.requestList xs → R p ys = ATG.PaperIVCoordinate1087.acceptedCount 2 ys % p) :
+  ATG.PaperIVCoordinate1087.oracleRecover R xs = ATG.PaperIVCoordinate1087.sourceCount xs
+'ATG.PaperIVCoordinate1087.oracleRecover_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCoordinate1087.reduction_count_all (xs : List Bool) (d : ℕ) (hd : 2 ≤ d) :
+  ATG.PaperIVCoordinate1087.acceptedCount d (ATG.PaperIVCoordinate1087.reduction xs) =
+    ATG.PaperIVCoordinate1087.sourceCount xs
+'ATG.PaperIVCoordinate1087.reduction_count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPowerChain1087.concrete_copied_F5 (n : ℕ) :
+  Nat.card (ATG.PaperIVPowerChain1087.CopiedPoint n 2) = 2 ^ (n + 1) ∧
+    ∀ (z : ATG.PaperIVPowerChain1087.CopiedPoint n 2),
+      ∃ y, ATG.PaperIVPowerChain1087.copiedPoint ↑y = ↑z ∧ (ATG.PaperIVPowerChain1087.copiedJacobian n 2 ↑y).det ≠ 0
+'ATG.PaperIVPowerChain1087.concrete_copied_F5' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPowerChain1087.copied_local_affine.{u_1} {K : Type u_1} [Field K] (n : ℕ) (a : K) (ha : a ≠ 0)
+  (p : ATG.PaperIVLocal1078.Factor n → ATG.BilinearPath.Line K)
+  (hp : ∀ (r : ATG.PaperIVLocal1078.Factor n), ATG.PaperIVLocal1078.rowValue n a p r) :
+  (∀ (r : ATG.PaperIVLocal1078.Factor n), (p r).v ≠ 0) ∧
+    (ATG.PaperIVPowerChain1087.Affine n 2 a fun i => (p (i, false)).u / (p (i, false)).v) ∧
+      ∀ (i : Fin (n + 1)), (p (i, true)).u / (p (i, true)).v = (p (i, false)).u / (p (i, false)).v
+'ATG.PaperIVPowerChain1087.copied_local_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCounting1088.extension_unique {n k : ℕ} (G : ATG.PaperIVBalanced1079.Program n k)
+  (out : ATG.PaperIVBalanced1079.Wire n k) (a : Fin n → Bool) :
+  ATG.PaperIVBalanced1079.valuation G true a out = true ↔
+    ∃! x,
+      (∀ (i : Fin (2 + (n + k) * 8)),
+          1 ≤ ATG.PaperIVCoordinate1077.clauseTally (ATG.PaperIVCounting1088.circuitCNF G out) x i) ∧
+        ATG.PaperIVCounting1088.restrict x = a
+'ATG.PaperIVCounting1088.extension_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVFixedWitness1088.fixedCount_exact (d : ℕ) (input : List Bool) :
+  ATG.PaperIVFixedWitness1088.fixedCount d input = ATG.PaperIVCoordinate1087.acceptedCount d input
+'ATG.PaperIVFixedWitness1088.fixedCount_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVGeneralDegree1087.power_chain_irreducible.{u_1} {K : Type u_1} [Field K] [Fintype K] (d N : ℕ) (hd : 0 < d)
+  (hsupport : ∀ (p : ℕ), Nat.Prime p → p ∣ d → p ∣ Fintype.card K - 1) (h4 : 2 ∣ d → 4 ∣ Fintype.card K - 1) (a : K)
+  (ha : orderOf a = Fintype.card K - 1) (ha0 : a ≠ 0) : Irreducible (Polynomial.X ^ d ^ N - Polynomial.C a)
+'ATG.PaperIVGeneralDegree1087.power_chain_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVGeneralDegree1087.power_chain_quotient_splits.{u_1} {K : Type u_1} [Field K] [Fintype K] (d N : ℕ)
+  (hd : 0 < d) (hsupport : ∀ (p : ℕ), Nat.Prime p → p ∣ d → p ∣ Fintype.card K - 1)
+  (h4 : 2 ∣ d → 4 ∣ Fintype.card K - 1) (a : K) (ha : orderOf a = Fintype.card K - 1) (ha0 : a ≠ 0) :
+  have f := Polynomial.X ^ d ^ N - Polynomial.C a;
+  ∃ (hi : Irreducible f),
+    (Polynomial.map (algebraMap K (AdjoinRoot f)) f).Splits ∧ ∃ i, Fintype.card (AdjoinRoot f) = Fintype.card K ^ d ^ N
+'ATG.PaperIVGeneralDegree1087.power_chain_quotient_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.homogeneous_point_binary_exact (N : ℕ) {f : Polynomial ATG.FivePowerQuotient.F5} (hf : f.Monic)
+  (hi : Irreducible f) [Fact (Irreducible f)] (x y : ℕ → ATG.BilinearPath.Line (AdjoinRoot f))
+  (he : ∀ i ≤ N.size, ATG.PaperIVLocal1078.copyRow (x i) (y i))
+  (hr : ∀ i < N.size, ATG.PaperIVLocal1078.threeRow (x i) (y i) (x (i + 1)))
+  (ht : ATG.PaperIVLocal1078.lastRow (x N.size) (y N.size) 2) :
+  ∃ D W P,
+    D.size = f.natDegree ∧
+      ATG.BinaryPVFOL.Holds ATG.BinaryPVFOL.standardStructure ![W, P, D, N] ATG.PaperIVLocal1080.FieldBody ∧
+        ATG.PaperIVLocal1079.flatModulus D.size W.bits = f ∧
+          ∀ i ≤ N.size,
+            (AdjoinRoot.mk f) (ATG.PaperIVLocal1079.flatU D.size W.bits i) = (x i).u / (x i).v ∧
+              (AdjoinRoot.mk f) (ATG.PaperIVLocal1079.flatU D.size P.bits i) = (y i).u / (y i).v ∧
+                ATG.PaperIVLocal1079.flatPivot D.size P.bits 1 i = 1 ∧
+                  ATG.PaperIVLocal1079.flatPivot D.size P.bits 2 i = 1
+'ATG.PaperIVLocal1080.homogeneous_point_binary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.every_root_binary_field_iff (N : ℕ) {f : Polynomial ATG.FivePowerQuotient.F5} (hf : f.Monic)
+  (hi : Irreducible f) (r : AdjoinRoot f) :
+  r ^ 2 ^ (N.size + 1) = 2 ↔
+    ∃ D W P,
+      D.size = f.natDegree ∧
+        ATG.BinaryPVFOL.Holds ATG.BinaryPVFOL.standardStructure ![W, P, D, N] ATG.PaperIVLocal1080.FieldBody ∧
+          ATG.PaperIVLocal1079.flatModulus D.size W.bits = f ∧
+            (AdjoinRoot.mk f) (ATG.PaperIVLocal1079.flatU D.size W.bits 0) = r
+'ATG.PaperIVLocal1080.every_root_binary_field_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVNativeCoordinate1089.native_query_count (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (x : List Bool)
+  (d : ℕ) (hd : 2 ≤ d) :
+  ATG.PaperIVCoordinate1087.acceptedCount d (ATG.PaperIVNativeCoordinate1089.nativeQuery V x) =
+    ATG.PaperIVNativeCounting1088.nativeCount V x
+'ATG.PaperIVNativeCoordinate1089.native_query_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVNativeCoordinate1089.native_query_size_polynomial (V : ATG.PaperIVNativeCounting1088.ClockVerifier) :
+  ∃ p, ∀ (x : List Bool), (ATG.PaperIVNativeCoordinate1089.nativeQuery V x).length ≤ p.eval x.length
+'ATG.PaperIVNativeCoordinate1089.native_query_size_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVNativeFullOracle1092.nativeRequest_genuine (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (x : List Bool)
+  (r : ATG.PaperIVRequestEncode1091.EncodedRequest)
+  (hr :
+    r ∈
+      List.filterMap ATG.PaperIVRequestEncode1091.decodeRequest (ATG.PaperIVNativeFullOracle1092.nativeRequests V x)) :
+  ∃ q,
+    ATG.PaperIVCoordinate1087.decode r.query = some q ∧
+      ATG.PaperIVCoordinate1087.valid 2 q = true ∧
+        ∃ b y,
+          b = ↑r.b ∧
+            y = (↑r.a, ↑r.c) ∧
+              ∃ (hp : Nat.Prime r.p) (hb : Irreducible (Polynomial.X ^ 2 - Polynomial.C b)),
+                Irreducible
+                    (ATG.PaperIVFieldCoordinate1080.powerBinomial (ATG.PaperIVPrimeConstruct1081.pairEval b y)
+                      q.depth) ∧
+                  (ATG.PaperIVFieldCoordinate1080.baseCoordinate b
+                        (ATG.PaperIVCoordinate1087.actualFieldCoordinate 2 q
+                          (ATG.PaperIVPrimeConstruct1081.pairEval b y) ⋯)).val =
+                    ATG.PaperIVNativeCounting1088.nativeCount V x % r.p
+'ATG.PaperIVNativeFullOracle1092.nativeRequest_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVNativeLayerCount1088.nativeCount_layers (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (x : List Bool) :
+  ATG.PaperIVNativeCounting1088.nativeCount V x = Nat.card (ATG.PaperIVNativeLayerCount1088.LayerAccepting V x)
+'ATG.PaperIVNativeLayerCount1088.nativeCount_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVNativeTableauCount1088.nativeCount_tableaus (V : ATG.PaperIVNativeCounting1088.ClockVerifier)
+  (x : List Bool) :
+  ATG.PaperIVNativeCounting1088.nativeCount V x = Nat.card (ATG.PaperIVNativeTableauCount1088.Tableaus V x)
+'ATG.PaperIVNativeTableauCount1088.nativeCount_tableaus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVOddPrimeEnum1090.actual_odd_prime_list (n : ℕ) :
+  have B := ATG.PaperIVPrimeSupply1079.primeBound n;
+  have R := ATG.PaperIVOddPrimeEnum1090.enum (List.replicate B ());
+  List.map List.length R.values = ATG.PaperIVPrimeSupply1079.oddPrimeList n ∧
+    R.ticks ≤ B * ATG.PaperIVOddPrimeEnum1090.enumBudget B + 1
+'ATG.PaperIVOddPrimeEnum1090.actual_odd_prime_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVOracleBudget1091.fullProtocol_polynomial :
+  ∃ p,
+    ∀ (xs : List Bool) (O : List Bool → List Unit),
+      (∀ s ∈ (ATG.PaperIVSourceRequests1091.sourceRequests xs).requests, ATG.PaperIVReplyCollect1091.answerOK O s) →
+        ATG.BinaryPVCut.decodeBits (ATG.PaperIVFullOracleProtocol1091.fullProtocol xs O).answer =
+            ATG.PaperIVCoordinate1087.sourceCount xs ∧
+          (ATG.PaperIVFullOracleProtocol1091.fullProtocol xs O).ticks ≤ p.eval xs.length
+'ATG.PaperIVOracleBudget1091.fullProtocol_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPhysical1092.row_loop_polynomial (L : List PNP.TM.Symbol) (k : ℕ) (rows : List (List Bool)) (hne : rows ≠ [])
+  (hw : ∀ w ∈ rows, w.length = k) :
+  ∃ s ≤ 100 * (ATG.PaperIVPhysical1092.parserSize rows.length k + 1) ^ 3,
+    PNP.TM.steps ATG.PaperIVPhysical1092.rowLoop
+        (ATG.PaperIVPhysical1092.rowStart L rows.length 0 k [] (List.flatMap id rows)) s =
+      { state := PNP.TM.MachineState.halted PNP.TM.HaltState.accept,
+        tape := ATG.PaperIVPhysical1092.lastTape L (rows.length - 1) k (List.flatMap id rows) [] }
+'ATG.PaperIVPhysical1092.row_loop_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPhysical1093.native_parser_rawWords (L : List PNP.TM.Symbol) (n k : ℕ) (raw : List Bool) (hn : 0 < n) :
+  (PNP.TM.steps ATG.PaperIVPhysical1092.rowLoop (ATG.PaperIVPhysical1092.rowStart L n 0 k [] raw)
+          (ATG.PaperIVPhysical1093.parserClock n k)).state =
+      PNP.TM.MachineState.halted PNP.TM.HaltState.accept ↔
+    (ATG.PaperIVCoordinate1088.rawWords k n raw).1.isSome = true
+'ATG.PaperIVPhysical1093.native_parser_rawWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPhysical1093.native_parser_total (L : List PNP.TM.Symbol) (n k : ℕ) (raw : List Bool) (hn : 0 < n) :
+  (PNP.TM.steps ATG.PaperIVPhysical1092.rowLoop (ATG.PaperIVPhysical1092.rowStart L n 0 k [] raw)
+        (ATG.PaperIVPhysical1093.parserClock n k)).state =
+    PNP.TM.MachineState.halted (if raw.length = n * k then PNP.TM.HaltState.accept else PNP.TM.HaltState.reject)
+'ATG.PaperIVPhysical1093.native_parser_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPowerChain1087.chain_affine.{u_1} {K : Type u_1} [Field K] (n d : ℕ) (a t : K) (x : Fin (n + 1) → K)
+  (hd : 2 ≤ d) (h : ATG.PaperIVPowerChain1087.Chain n d a t x) : ATG.PaperIVPowerChain1087.Affine n d a fun i => x i / t
+'ATG.PaperIVPowerChain1087.chain_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPowerChain1087.chain_chart_nonzero.{u_1} {K : Type u_1} [Field K] (n d : ℕ) (a t : K) (x : Fin (n + 1) → K)
+  (hd : 2 ≤ d) (h : ATG.PaperIVPowerChain1087.Chain n d a t x) : t ≠ 0
+'ATG.PaperIVPowerChain1087.chain_chart_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPowerChain1087.rootPointEquiv.{u_1} {K : Type u_1} [Field K] (n d : ℕ) (a : K) :
+  ATG.PaperIVPowerChain1087.Root n d a ≃ ATG.PaperIVPowerChain1087.Point n d a
+'ATG.PaperIVPowerChain1087.rootPointEquiv' depends on axioms: [propext, Quot.sound]
+ATG.PaperIVPowerChain1087.general_power_chain_exact_transverse.{u_1, u_2} {K : Type u_1} {E : Type u_2} [Field K]
+  [Fintype K] [Field E] [Algebra K E] (n d : ℕ) (hd : 2 ≤ d)
+  (hsupport : ∀ (p : ℕ), Nat.Prime p → p ∣ d → p ∣ Fintype.card K - 1) (h4 : 2 ∣ d → 4 ∣ Fintype.card K - 1) (a : K)
+  (ha : orderOf a = Fintype.card K - 1) (ha0 : a ≠ 0)
+  (hsplit : (Polynomial.map (algebraMap K E) (Polynomial.X ^ d ^ (n + 1) - Polynomial.C a)).Splits) :
+  Nat.card (ATG.PaperIVPowerChain1087.Point n d ((algebraMap K E) a)) = d ^ (n + 1) ∧
+    ∀ (y : ATG.PaperIVPowerChain1087.Point n d ((algebraMap K E) a)),
+      (minpoly K (↑y 0)).natDegree = d ^ (n + 1) ∧
+        (∀ (i : Fin (n + 1)), ↑y i = ↑y 0 ^ d ^ ↑i) ∧
+          (ATG.PaperIVPowerChain1087.jacobian n d ((algebraMap K E) a) ↑y).det ≠ 0
+'ATG.PaperIVPowerChain1087.general_power_chain_exact_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVPrimeConstruct1081.exact_searched_field_count {n m : ℕ} (F : ATG.PaperIVCoordinate1077.CNF3 n m)
+  [Fintype (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))]
+  [Fintype (ATG.PaperIVCoordinate1077.MaskLists F)] :
+  ATG.PaperIVPrimeSupply1079.crtList (ATG.PaperIVPrimeSupply1079.oddPrimeList n)
+      (ATG.PaperIVPrimeConstruct1081.searchResidue F) =
+    Fintype.card (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))
+'ATG.PaperIVPrimeConstruct1081.exact_searched_field_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVProtocolField1091.emitted_request_genuine (xs : List Bool) (r : ATG.PaperIVRequestEncode1091.EncodedRequest)
+  (hr :
+    r ∈
+      List.filterMap ATG.PaperIVRequestEncode1091.decodeRequest
+        (ATG.PaperIVSourceRequests1091.sourceRequests xs).requests) :
+  ∃ q,
+    ATG.PaperIVCoordinate1087.decode r.query = some q ∧
+      ATG.PaperIVCoordinate1087.valid 2 q = true ∧
+        ∃ b x,
+          b = ↑r.b ∧
+            x = (↑r.a, ↑r.c) ∧
+              ∃ (hp : Nat.Prime r.p) (hb : Irreducible (Polynomial.X ^ 2 - Polynomial.C b)),
+                Irreducible
+                    (ATG.PaperIVFieldCoordinate1080.powerBinomial (ATG.PaperIVPrimeConstruct1081.pairEval b x)
+                      q.depth) ∧
+                  (ATG.PaperIVFieldCoordinate1080.baseCoordinate b
+                        (ATG.PaperIVCoordinate1087.actualFieldCoordinate 2 q
+                          (ATG.PaperIVPrimeConstruct1081.pairEval b x) ⋯)).val =
+                    ATG.PaperIVCoordinate1087.sourceCount xs % r.p
+'ATG.PaperIVProtocolField1091.emitted_request_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.RankOneModCertificate.opposite_prime_rank_closed_independence (p q : ℕ) [Fact (Nat.Prime p)] [Fact (Nat.Prime q)]
+  (hpq : p ≠ q) :
+  ¬ATG.TwoSorted.FullFormula.Provable (ATG.MixedPortfolioLower.PrimePowerTheory p)
+        (ATG.RankOneModCertificate.rankClosed q) ∧
+    ¬ATG.TwoSorted.FullFormula.Provable (ATG.MixedPortfolioLower.PrimePowerTheory p)
+        (ATG.RankOneModCertificate.rankClosed q).not
+'ATG.RankOneModCertificate.opposite_prime_rank_closed_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.RankOneModCertificate.opposite_prime_rankonly_closed_independence (p q : ℕ) [Fact (Nat.Prime p)]
+  [Fact (Nat.Prime q)] (hpq : p ≠ q) :
+  ¬ATG.TwoSorted.FullFormula.Provable (ATG.RankOneModCertificate.RankOnePowerTheory p)
+        (ATG.RankOneModCertificate.rankClosed q) ∧
+    ¬ATG.TwoSorted.FullFormula.Provable (ATG.RankOneModCertificate.RankOnePowerTheory p)
+        (ATG.RankOneModCertificate.rankClosed q).not
+'ATG.RankOneModCertificate.opposite_prime_rankonly_closed_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVRawCNF1090.rawReduction_polynomial (xs : List Bool) :
+  ATG.PaperIVRawCNF1090.rawReduction xs = ATG.PaperIVCoordinate1087.reduction xs ∧
+    ATG.PaperIVRawCNF1090.rawReductionTicks xs ≤ 600 * (xs.length + 1) ^ 4
+'ATG.PaperIVRawCNF1090.rawReduction_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVSeries1081.Literal.literal_independence_TV0 :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVSeries1081.Literal.totalSentence.not ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVSeries1081.Literal.totalSentence
+'ATG.PaperIVSeries1081.Literal.literal_independence_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVSeries1084.binary_stationary_independence_TV0 :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVSeries1084.binaryStationarySentence.not ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVSeries1084.binaryStationarySentence
+'ATG.PaperIVSeries1084.binary_stationary_independence_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVSeries1084.literal_reference_complete :
+  ATG.PaperIVSeries1082.BinaryRefComplete ATG.PaperIVSeries1083.referenceFormula
+'ATG.PaperIVSeries1084.literal_reference_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVSeries1084.literal_reference_sound :
+  ATG.PaperIVSeries1082.BinaryRefSound ATG.PaperIVSeries1083.referenceFormula
+'ATG.PaperIVSeries1084.literal_reference_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVToken1092.binary_arith_clock_bound (x y : List Bool) :
+  ATG.PaperIVToken1092.decodePackClock x y + 3 * x.length + 1 ≤
+    12 * (ATG.PaperIVToken1092.registerInput x y).length ^ 2 + 25 * (ATG.PaperIVToken1092.registerInput x y).length + 13
+'ATG.PaperIVToken1092.binary_arith_clock_bound' depends on axioms: [propext, Quot.sound]
+ATG.PaperIVToken1092.raw_decoder_bounded (w : List Bool) :
+  ∃ k ≤ 7 * w.length ^ 2 + 12 * w.length + 9,
+    (PNP.TM.steps ATG.PaperIVToken1092.decodeMachine (PNP.TM.initConfig ATG.PaperIVToken1092.decodeMachine w)
+        k).IsHalted
+'ATG.PaperIVToken1092.raw_decoder_bounded' depends on axioms: [propext, Quot.sound]
+ATG.PaperIVTower1079.balanced_optimum (d N h : ℕ) (hd : 1 ≤ d) (hh : 0 < h) (bs : List ℕ) (hl : bs.length = h)
+  (hs : bs.sum = N) :
+  ATG.PaperIVTower1079.towerCost d (ATG.PaperIVTower1079.balancedBlocks N h) ≤ ATG.PaperIVTower1079.towerCost d bs
+'ATG.PaperIVTower1079.balanced_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVFieldCoordinate1080.exact_true_field_count {n m : ℕ} (F : ATG.PaperIVCoordinate1077.CNF3 n m)
+  [Fintype (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))]
+  [Fintype (ATG.PaperIVCoordinate1077.MaskLists F)] :
+  ATG.PaperIVPrimeSupply1079.crtList (ATG.PaperIVPrimeSupply1079.oddPrimeList n)
+      (ATG.PaperIVFieldCoordinate1080.trueFieldResidue F) =
+    Fintype.card (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))
+'ATG.PaperIVFieldCoordinate1080.exact_true_field_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVUnaryParamChoice1090.uChooseBase_exact (p : List Unit) (hp : 0 < p.length) :
+  Option.map (fun b => ↑b.length) (ATG.PaperIVUnaryParamChoice1090.uChooseBase p).result =
+      ATG.PaperIVPrimeConstruct1081.chooseBase p.length ∧
+    (ATG.PaperIVUnaryParamChoice1090.uChooseBase p).ticks ≤
+      p.length * (ATG.PaperIVUnaryFieldSearch1090.baseTestCost p.length + 1) + 1 + 5 * (p.length + 1) ^ 3
+'ATG.PaperIVUnaryParamChoice1090.uChooseBase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVUnaryPreparedPair1090.prepared_pair (p b : List Unit) (hp : Nat.Prime p.length) (hp2 : p.length ≠ 2)
+  (hb : b.length < p.length) :
+  have e := (ATG.PaperIVUnaryPreparedPair1090.preparedExponent p).value;
+  have r := ATG.PaperIVUnaryParamChoice1090.uChoosePair p b e;
+  Option.map (ATG.PaperIVUnaryPair1090.interpret p) r.result = ATG.PaperIVPrimeConstruct1081.choosePair ↑b.length ∧
+    r.ticks ≤
+      p.length * p.length * (ATG.PaperIVUnaryParamChoice1090.orderCost p.length (p.length ^ 2) + 1) + 1 +
+        14 * (p.length + 1) ^ 3
+'ATG.PaperIVUnaryPreparedPair1090.prepared_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVExprProgram1089.verifier_compiled_exact {n d : ℕ} (tm : PNP.TM.TM n) (input : PNP.Strings.BitString) (T : ℕ)
+  (a : Fin d → Bool) :
+  ATG.PaperIVExprProgram1089.value (ATG.PaperIVExprProgram1089.verifierCompiled tm input d T) a = true ↔
+    PNP.TM.acceptsIn tm (PNP.Complexity.encodeSD input (ATG.PaperIVVerifier1088.certWord a)) T
+'ATG.PaperIVExprProgram1089.verifier_compiled_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.RankOneModCertificate.rankOnly (m : ℕ) : ATG.TwoSorted.FullFormula
+'ATG.RankOneModCertificate.rankOnly' does not depend on any axioms
+ATG.PaperIVLocal1078.all_matched_rows.{u_1, u_2, u_3, u_4} {F : Type u_1} {E : Type u_2} {V : Type u_3} {I : Type u_4}
+  [Field F] [Field E] [Fintype F] [Fintype E] [Algebra F E] [Fintype V] [DecidableEq V]
+  (hc : Fintype.card E = Fintype.card F ^ 2) (rows : I → ATG.PaperIVLocal1078.LocalRow F V) (owner : I → V)
+  (hinj : Function.Injective owner) (hs : ∀ (i : I), ATG.PaperIVLocal1078.Supported (owner i) (rows i)) :
+  ∃ a, ∀ (i : I), ATG.PaperIVLocal1078.RowHolds a (rows i)
+'ATG.PaperIVLocal1078.all_matched_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1078.matched_in_quadratic_quotient.{u_1, u_2, u_3} {F : Type u_1} [Field F] [Fintype F] {V : Type u_2}
+  {I : Type u_3} [Fintype V] [DecidableEq V] (rows : I → ATG.PaperIVLocal1078.LocalRow F V) (owner : I → V)
+  (hinj : Function.Injective owner) (hs : ∀ (i : I), ATG.PaperIVLocal1078.Supported (owner i) (rows i)) :
+  ∃ g, ∃ (hg : Irreducible g), g.natDegree = 2 ∧ ∃ a, ∀ (i : I), ATG.PaperIVLocal1078.RowHolds a (rows i)
+'ATG.PaperIVLocal1078.matched_in_quadratic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1079.GeoSentence_TV0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVLocal1079.GeoSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVLocal1079.GeoSentence.not
+'ATG.PaperIVLocal1079.GeoSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1079.GeoSentence_V0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVLocal1079.GeoSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVLocal1079.GeoSentence.not
+'ATG.PaperIVLocal1079.GeoSentence_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1079.FieldSentence_TV0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVLocal1079.FieldSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.MonotoneTV0.TV0Axiom ATG.PaperIVLocal1079.FieldSentence.not
+'ATG.PaperIVLocal1079.FieldSentence_TV0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1079.FieldSentence_V0_independent :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVLocal1079.FieldSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVLocal1079.FieldSentence.not
+'ATG.PaperIVLocal1079.FieldSentence_V0_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.GeoBinary_PV1_independent :
+  ¬ATG.BinaryPVInheritedInduction.ExtendedProvable ATG.PaperIVLocal1080.GeoBinary ∧
+    ¬ATG.BinaryPVInheritedInduction.ExtendedProvable ATG.PaperIVLocal1080.GeoBinary.not
+'ATG.PaperIVLocal1080.GeoBinary_PV1_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.FieldBinary_PV1_independent :
+  ¬ATG.BinaryPVInheritedInduction.ExtendedProvable ATG.PaperIVLocal1080.FieldBinary ∧
+    ¬ATG.BinaryPVInheritedInduction.ExtendedProvable ATG.PaperIVLocal1080.FieldBinary.not
+'ATG.PaperIVLocal1080.FieldBinary_PV1_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.GeoBinary_true_universal_independent :
+  ¬PaperI.SparseUniversal1075.RichProvable ATG.PaperIVLocal1080.GeoBinary ∧
+    ¬PaperI.SparseUniversal1075.RichProvable ATG.PaperIVLocal1080.GeoBinary.not
+'ATG.PaperIVLocal1080.GeoBinary_true_universal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1080.FieldBinary_true_universal_independent :
+  ¬PaperI.SparseUniversal1075.RichProvable ATG.PaperIVLocal1080.FieldBinary ∧
+    ¬PaperI.SparseUniversal1075.RichProvable ATG.PaperIVLocal1080.FieldBinary.not
+'ATG.PaperIVLocal1080.FieldBinary_true_universal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1081.same_cut_input_separation (n : ATG.TwoSorted.NEnv ATG.CanonicalStrings.canonicalCut)
+  (s : ATG.TwoSorted.SEnv ATG.CanonicalStrings.canonicalCut) :
+  ATG.TwoSorted.FullFormula.Holds ATG.CanonicalStrings.canonicalCut
+      (ATG.TwoSorted.push ATG.FiveBoundedRecord.inputCut n) s
+      (ATG.TwoSorted.V0.comp ATG.PaperIVLocal1081.towerBoundTerm ATG.PaperIVLocal1081.bitFormula) ∧
+    ¬∃ d W P,
+        ATG.TwoSorted.Eval ATG.CanonicalStrings.canonicalCut
+          (fun j => if j = 0 then d else ATG.FiveBoundedRecord.inputCut) (ATG.PaperIVLocal1079.cutSEnv W P)
+          ATG.PaperIVLocal1079.Syn.check
+'ATG.PaperIVLocal1081.same_cut_input_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1081.same_cut_sentence_separation (n : ATG.TwoSorted.NEnv ATG.CanonicalStrings.canonicalCut)
+  (s : ATG.TwoSorted.SEnv ATG.CanonicalStrings.canonicalCut) :
+  ATG.TwoSorted.FullFormula.Holds ATG.CanonicalStrings.canonicalCut n s ATG.PaperIVLocal1081.SymbolicSentence ∧
+    ¬ATG.TwoSorted.FullFormula.Holds ATG.CanonicalStrings.canonicalCut n s ATG.PaperIVLocal1079.FieldSentence
+'ATG.PaperIVLocal1081.same_cut_sentence_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1081.symbolic_to_flat_rich_nonproof :
+  ¬PaperI.SparseUniversal1075.RichProvable (ATG.PaperIVLocal1081.SymbolicBinary.imp ATG.PaperIVLocal1080.FieldBinary)
+'ATG.PaperIVLocal1081.symbolic_to_flat_rich_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1081.symbolic_to_flat_extended_nonproof :
+  ¬ATG.BinaryPVInheritedInduction.ExtendedProvable
+      (ATG.PaperIVLocal1081.SymbolicBinary.imp ATG.PaperIVLocal1080.FieldBinary)
+'ATG.PaperIVLocal1081.symbolic_to_flat_extended_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVLocal1082.named_to_flat_rich_nonproof :
+  ¬PaperI.SparseUniversal1075.RichProvable (ATG.PaperIVLocal1082.namedSentence.imp ATG.PaperIVLocal1080.FieldBinary)
+'ATG.PaperIVLocal1082.named_to_flat_rich_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.RankOneModCertificate.opposite_prime_rankonly_independence (p q : ℕ) [Fact (Nat.Prime p)] [Fact (Nat.Prime q)]
+  (hpq : p ≠ q) :
+  ¬ATG.TwoSorted.FullFormula.Provable (ATG.RankOneModCertificate.RankOnePowerTheory p)
+        (ATG.RankOneModCertificate.rankOnly q) ∧
+    ¬ATG.TwoSorted.FullFormula.Provable (ATG.RankOneModCertificate.RankOnePowerTheory p)
+        (ATG.RankOneModCertificate.rankOnly q).not
+'ATG.RankOneModCertificate.opposite_prime_rankonly_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ATG.PaperIVSeries1081.Literal.literal_independence_V0 :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVSeries1081.Literal.totalSentence.not ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVSeries1081.Literal.totalSentence
+'ATG.PaperIVSeries1081.Literal.literal_independence_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVSeries1084.binary_stationary_independence_V0 :
+  ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVSeries1084.binaryStationarySentence.not ∧
+    ¬ATG.TwoSorted.FullFormula.Provable ATG.TwoSorted.V0.Axiom ATG.PaperIVSeries1084.binaryStationarySentence
+'ATG.PaperIVSeries1084.binary_stationary_independence_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVPrimeConstruct1081.chooseParams (p : ℕ) : Option (ZMod p × ATG.PaperIVPrimeConstruct1081.Pair p)
+'ATG.PaperIVPrimeConstruct1081.chooseParams' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVCoordinate1077.cnf_quotient_coefficient.{u_1} {R : Type u_1} [CommRing R] [Nontrivial R] {n m : ℕ}
+  (F : ATG.PaperIVCoordinate1077.CNF3 n m) (a : R)
+  [Fintype (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F))]
+  [Fintype (ATG.PaperIVCoordinate1077.MaskLists F)] :
+  (ATG.PaperIVCoordinate1077.generating (ATG.PaperIVCoordinate1077.literalWeights F) %ₘ
+          (Polynomial.X ^ ATG.PaperIVCoordinate1077.extensionDegree n m - Polynomial.C a)).coeff
+      (ATG.PaperIVCoordinate1077.digitCode (ATG.PaperIVCoordinate1077.targetDigits n m)) =
+    ↑(Fintype.card (ATG.PaperIVCoordinate1077.SatAssignments (ATG.PaperIVCoordinate1077.clauseTally F)))
+'ATG.PaperIVCoordinate1077.cnf_quotient_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.PaperIVNativeCoordinate1089.nativeQuery (V : ATG.PaperIVNativeCounting1088.ClockVerifier) (x : List Bool) :
+  List Bool
+'ATG.PaperIVNativeCoordinate1089.nativeQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
