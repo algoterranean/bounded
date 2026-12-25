@@ -18,7 +18,7 @@ every named declaration.
 
 ## Requirements
 
-- Python 3.9 or newer, Git and a supported native Lean host (macOS or Linux).
+- Python 3.11 or newer is recommended for the complete quickstart, plus Git and a supported native Lean host (macOS or Linux). The Lean-only replay script targets Python 3.9+, but that lower version has not been freshly tested for the full workflow.
 - Official Lean leanprover/lean4:v4.26.0, commit
   d8204c9fd894f91bbb2cdfec5912ec8196fd8562; install with Elan:
   elan toolchain install leanprover/lean4:v4.26.0.
@@ -66,13 +66,8 @@ default checkout is .replication/mathlib4.
 
 ## Thesis/manuscript PDFs
 
-The four canonical TeX sources are in the package's manuscript directory.
-Their existing PDF versions are included separately. Install a TeX Live
-distribution with TikZ, AMS mathematical fonts/environments and hyperref,
-then run (inside the corresponding TeX directory):
+The four canonical TeX/PDF pairs are in [papers/](papers/). Install TeX Live with pdfLaTeX, TikZ, AMS math/fonts and hyperref, then run from the repository root:
 
-    latexmk -pdf -interaction=nonstopmode -halt-on-error PAPER.tex
+    scripts/build_papers.sh
 
-Repeat for each of the four TeX files. This does not automatically certify
-the manuscript's ordinary mathematical claims; use each theorem crosswalk
-and the Lean audit as the precise record of formal coverage.
+This helper uses a temporary compatibility copy of Paper III for TeX Live 2026, preserving the archived source, and rebuilds all four current editions in an ignored output directory. Use the paper-specific theorem crosswalks and Lean audit for the precise record of formal coverage; rebuilding the PDFs does not certify mathematical claims. See [REPRODUCING.md](REPRODUCING.md#rebuild-the-four-pdfs) for details.

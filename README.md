@@ -63,4 +63,4 @@ The description above has been aligned with the scope of the latest checked manu
 - Paper I: Natural Language Lower Bounds and Trace Independence: [PDF](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.tex)
 - Paper II: Conditional Independence of Conventional SAT Decision: [PDF](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.tex)
 - Paper III: Native Trace-Resource Hierarchies: [PDF](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.pdf) | [TeX](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.tex)
-- Paper IV: Tensor Geometry, Computational Complexity and Independence: [PDF](papers/PAPER_IV_Tensor_Geometry_Rev1093.pdf) | [TeX](papers/PAPER_IV_Tensor_Geometry_Rev1093.tex)
+- Paper IV: Tensor Geometry, Computational Complexity and Independence: [PDF](papers/PAPER_IV_Tensor_Geometry_Rev1093_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_IV_Tensor_Geometry_Rev1093_Expanded_Diagrams.tex)

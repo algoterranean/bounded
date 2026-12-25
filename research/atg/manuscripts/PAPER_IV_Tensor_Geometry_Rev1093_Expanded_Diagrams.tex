@@ -1,0 +1,1597 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.00in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl,lmodern}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb F}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\V}{\mathsf V^0}
+\newcommand{\TV}{\mathsf{TV}^0}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\Pcls}{\mathsf P}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\FP}{\mathsf{FP}}
+\newcommand{\PLS}{\mathsf{PLS}}
+\newcommand{\ModP}{\mathsf{Mod}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\rkcert}{\operatorname{RankCert}}
+\newcommand{\card}{\operatorname{card}}
+\title{Tensor Geometry, Computational Complexity and Independence}
+\author{Patrick Sullivan\thanks{Working attribution for private mathematical review; not submitted.}}
+\date{December 25, 2026 --- Paper IV, formalization update (Cycle 1093)}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exhibit a fixed binary sequence and a bounded-language assertion that it has a finite stationary linear representation over $\F_2$, indexed by binary-coded integers. Both the assertion and its negation are unprovable in $\V$ and $\TV$, although the assertion is false in ordinary mathematics. Its reference and matrix-power witnesses have polynomial size. We also give finite-field locality and degree bounds, an exact symbolic-versus-flat geometric certificate contrast, a polynomial-size opposite-prime rank-one separation, and a witness-preserving geometric compiler for local-search constraints. These results relate geometry to computational resources and to proof strength without conflating them. We do not establish unrestricted tensor-rank independence or independence of $\Pcls\ne\NP$.
+\end{abstract}
+\section{Introduction}
+An algebraic problem can be small to describe but difficult to solve, verify, or even prove soluble.
+These are different obstructions. This paper compares three precise notions of resource: the minimal
+field degree of an algebraic point, the cost of selected computations on a symbolic description,
+and the strength of an arithmetic theory required to prove that a witness exists.
+
+The paper develops three concrete, complementary bridges.
+\begin{enumerate}
+\item \textbf{Geometry to computational resources.} Matched local homogeneous
+constraints over finite fields have a sharp two-local versus three-local
+degree boundary (\S\ref{s:field}). A polynomial-size symbolic tower can
+describe a point whose flat coefficient representation is exponentially
+long. A selected coordinate of a compact tower can encode a counting
+problem (\S\ref{s:compact}).
+\item \textbf{Computation to geometry.} Theorems~\ref{thm:balanced}
+and~\ref{thm:internal-loc} transfer modular-prefix and local-optimum
+certificates to normalized rank-one matrix existence. In the latter
+case the entire compiler operates by bounded comprehension in the same
+model of $\V$. The equivalence is between actual witness relations,
+not a blanket statement about polynomial local search in stronger theories.
+\item \textbf{Geometry to proof theory.} Different representations of
+the same equations have different provability properties
+(Theorem~\ref{thm:representationcontrast}). Theorem~\ref{thm:stationary-binary}
+gives both nonproofs of one fixed, literal stationary matrix-product
+representation statement with binary indices in $\V,\TV$, even though
+its local reference and candidate witnesses have polynomial size.
+\end{enumerate}
+These examples address a shared question: which invariants and certificates of a
+geometric representation remain available when the arithmetic theory can represent
+only certain computations? They do not establish an unrestricted complexity-class
+separation, but give explicit interfaces through which future separation and
+proof-strength arguments can be attempted.
+
+The proof system used for the two-sorted statements is the literal
+Cook--Nguyen old language: numbers, finite-set strings, constants $0,1$,
+addition, multiplication, length, bit membership and order, with bounded
+number quantifiers for the checker matrices. The presentation of $\V$
+uses fifteen basic formulas plus bounded comprehension; the presentation
+of $\TV$ adds the polynomially bounded monotone circuit value principle.
+The proof soundness theorem is for actual derivations in this language,
+so statements are interpreted with their displayed quantifiers, not with
+unrestricted external encodings. Classical Lean axioms used by the
+metatheory are not additional axioms of $\V$ or $\TV$.
+
+We use literal arithmetic predicates for coefficients, rows and witnesses. A missing represented
+output is not the same as a false geometric identity. Stronger results must state which encoding
+and theory they use. In particular, a formalization of a standard finite-field theorem is not yet
+a formalization of a bounded-arithmetic independence theorem.
+
+\section{Prior Research}
+The two-sorted theories $\V$ and $\TV$ and the proof-complexity framework are developed by Cook
+and Nguyen~\cite{cn}. Their modular counting theory is described in Nguyen--Cook~\cite{nc}. Cook and Fontes~\cite{cf} study bounded arithmetic for linear algebra,
+including determinant complexity. Smolensky's modular-circuit lower bounds~\cite{smolensky}
+are a classical source of the finite-program avoidance used in our opposite-prime example.
+
+Finite-field extensions and their feasible representations in bounded arithmetic are studied by
+Jalali and Je\v{z}il~\cite{jj}. Classical projective intersection theory and the irreducibility
+criteria for finite-field binomials are not new contributions here. Aldi, Gharibian and Rudolph~\cite{agr}, Theorem 45,
+already implement exact sparse-root embedding by repeated powering
+with 3-local product-state equations and a system of distinct representatives.
+The geometric encoding technique itself is therefore not new.
+Our distinct emphasis is exact finite-field extension degrees, explicit normalized
+field certificates, and their bounded-arithmetic provability.
+Transfer-matrix methods for 2-local product constraints have antecedents in
+Bravyi~\cite{bravyi} and Laumann et al.~\cite{laumann}.
+The finite-field binomial criterion is classical~\cite{ln}.
+The underlying polynomial-time ultrapower and restricted output mechanisms
+are also established techniques~\cite{sazonov,bm}.
+
+The hardness of modulo-counting and Chevalley--Warning search with symmetry is established by
+G\H{o}\H{o}s, Kamath, Sotiraki and Zampetakis~\cite{gksz}; polynomial local search and its
+bounded-arithmetic characterization are classical~\cite{jpy,bk}. Koiran and Perifel~\cite{kp}
+already give complexity bounds for extracting coefficients from polynomials specified by
+arithmetic circuits. Our counting argument specializes that obstruction to one coordinate
+of a named, explicit compact finite-field extension. The Weak Rank Principle~\cite{wrank} and Meta-Mathematics of Algebraic
+Complexity~\cite{metaalg} connect algebraic matrix/tensor-rank obstructions with
+proof complexity. They concern factorization and lower-bound refutations;
+our normalized symmetric rank-one witness totalities are distinct.
+The classical equivalence of finite Hankel rank and stationary linear
+representations (cf. Carlyle and Paz~\cite{cp}), irrational mechanical words
+(Morse and Hedlund~\cite{mh}), and weak-arithmetic automata methods
+(Kuty\l{}owski~\cite{kut}) all have clear antecedents.
+The proposed contribution here is the exact bounded-language
+certificate-retaining model construction, including binary indices.
+
+\section{Sharp finite-field degree and locality}\label{s:field}
+\subsection{A degree-sharp projective linear section}
+Let $N\ge1$, let $q$ be a fixed prime power, let $d\ge2$ be relatively prime to $q$, suppose
+$q\equiv1\pmod{\operatorname{rad}(d)}$, and suppose also $q\equiv1\pmod4$ if $d$ is even.
+Choose a generator $a$ of $\F_q^\times$. The classical binomial criterion uses
+$\operatorname{rad}(d^N)\mid\operatorname{ord}(a)$,
+$\gcd(d^N,(q-1)/\operatorname{ord}(a))=1$ and $q\equiv1\pmod4$ when $4\mid d^N$.
+On $\PP^N$ with coordinates
+$[t:x_0:\cdots:x_{N-1}]$ consider $N$ homogeneous degree-$d$ equations
+\begin{equation}\label{eq:powerchain}
+ x_{i+1}t^{d-1}-x_i^d=0\quad(0\le i<N-1),\qquad x_{N-1}^{d}-at^d=0.
+\end{equation}
+For fixed $d$ this is a critical linear section of the degree-$d$ Veronese variety.
+\begin{theorem}[Exact extension degree]\label{thm:degree}
+The section~\eqref{eq:powerchain} has exactly $d^N$ distinct transverse geometric points over
+$\overline{\F}_q$. Every point has minimal field of definition $\F_{q^{d^N}}$.
+\end{theorem}
+\begin{proof}
+The chart $t=0$ has no point, since it forces every $x_i=0$. In the chart $t=1$,
+the section is exactly $x_i=b^{d^i}$ where $b^{d^N}=a$. Write $M=d^N$.
+For any prime $\ell\mid d$, put $c=v_\ell(q-1)$. Since $a$ generates the base multiplicative
+group, $v_\ell(\operatorname{ord} b)=c+v_\ell(M)$. A root in $\F_{q^D}$
+then requires $v_\ell(q^D-1)\ge c+v_\ell(M)$. The elementary lifting-of-exponent identity
+$v_\ell(q^D-1)=v_\ell(q-1)+v_\ell(D)$ applies by the hypotheses (including the separate
+condition at 2). Thus $M\mid D$. A root of the degree-$M$ binomial has degree at most $M$;
+therefore every root has degree $M$. The characteristic is prime to $M$, so the binomial has
+$M$ simple roots, one Frobenius orbit. The triangular affine Jacobian has nonzero diagonal
+entries proportional to $d x_i^{d-1}$, since none of the coordinates vanishes.
+\end{proof}
+In particular $q=5,d=2,a=2$ gives exponential minimal field degree even
+with a sparse $N$-row description. The general finite-field theorem is now
+kernel-checked, not restricted to that example. The actual homogeneous chart
+normalization and equivalence between finite normalized tuples and roots are
+\path{PaperIVPowerChain1087.chain_chart_nonzero},
+\path{PaperIVPowerChain1087.chain_affine}, and
+\path{PaperIVPowerChain1087.rootPointEquiv}. The general multiplicity/LTE and
+irreducibility theorem is
+\path{PaperIVGeneralDegree1087.power_chain_irreducible}.
+For every root the checked minimal polynomial has exact degree $d^N$,
+and the actual embedding of its irreducible quotient preserves all normalized
+coordinates. The quotient has cardinal $q^{d^N}$ and itself splits the
+binomial (\path{PaperIVGeneralRoots1087.power_chain_quotient_splits}).
+The normalized-point cardinality and actual multivariate-polynomial
+Jacobian determinant are combined in
+\path{PaperIVPowerExact1087.general_power_chain_exact_transverse}.
+The affine Jacobian is not a stipulated matrix: each entry is obtained
+by the formal partial derivative of its literal polynomial row in
+Mathlib. These checks give the exact point count, degree, and nonsingularity
+of the affine chart at every geometric point; the usual interpretation as
+a transverse projective section follows from the excluded boundary chart.
+
+\subsection{The locality boundary on products of projective lines}
+A local system on $(\PP^1)^L$ consists of equations each homogeneous of degree one in each of
+its indicated factor variables. The input gives the local coefficient arrays, not the entire
+ambient Segre tensor. A supplied system of distinct representatives (SDR) assigns each equation
+to a distinct factor in its support. This is the exact matching promise. An assignment with
+coordinates all in one finite extension satisfies the system when every literal equation
+evaluates to zero and every projective coordinate pair is nonzero.
+
+\begin{theorem}[Matched binary locality]\label{thm:binary}
+Every finite matched system of unary and bilinear homogeneous equations on $\PP^1$ over
+$\F_q$ has a simultaneous point over $\F_{q^2}$. The uniform extension-degree bound two is sharp, already over $\F_5$.
+\end{theorem}
+\begin{proof}
+Write a unary row as a linear condition on its owner and a binary row as
+$x^\top A y=0$, with owner $x$ and other factor $y$.
+An unowned factor can be assigned an arbitrary line. A unary owner or an owner
+whose parent $y$ is already assigned solves one homogeneous linear equation in two coordinates,
+so has a nonzero solution. In the remaining finite vertices, each owner has exactly
+one binary parent. Following parents either reaches an assigned factor or finds a simple cycle.
+
+A singular matrix on a cycle factors into rank-at-most-one terms; one endpoint can be chosen
+to satisfy the singular row identically as a function of the other, breaking the cycle. For a
+cycle of invertible $2\times2$ matrices, orthogonality gives an invertible projective transfer
+on each edge (the perpendicular vector to $Ay$). Its composition is a $2\times2$ projective
+map whose fixed line solves a homogeneous equation of degree two.
+Every nonzero affine fixed-line polynomial of degree one or two over
+$\F_q$ splits over the same $\F_{q^2}$; a constant nonzero affine
+equation has a projective root at infinity, and a projectively scalar
+transfer fixes every line.
+Assign that fixed line, propagate around the cycle, then attach the remaining branches.
+Every step preserves previously solved rows. Induction on the finite unassigned set finishes
+the solution without assuming a path or cycle decomposition as extra input.
+
+Sharpness over $\F_5$ follows from two variables $[u:v]$, $[s:w]$ with rows
+$uw-vs=0$ and $us-2vw=0$. The equality row identifies the two lines, and the product row
+becomes $u^2=2v^2$, which has no base-field nonzero line but has one over $\F_{25}$.
+\end{proof}
+The matched-system theorem is directly kernel-checked in the C1078
+\texttt{PaperIVLocal1078Matched} development, including singular and zero rows. The checked extension theorem also constructs a genuine irreducible
+degree-two field quotient over an arbitrary finite field; the theorem is not yet a statement of totality in a particular bounded theory.
+For fixed $q$, the constructive graph proof gives a polynomial-time
+algorithm in the size of the row list over a fixed explicit quadratic
+extension. No uniform bit-complexity bound for binary-encoded $q$
+is asserted here, and the result does not by itself separate two
+complexity classes.
+
+\begin{theorem}[Three local factors suffice for exponential degree]\label{thm:three}
+For each $N\ge1$, a matched system on $2N$ copies of $\PP^1$ over $\F_5$,
+each row using at most three factors, has exactly $2^N$ transverse geometric points
+and every point has field degree $2^N$.
+\end{theorem}
+\begin{proof}
+At stage $i$ use two factors $[u_i:v_i]$ and $[s_i:w_i]$. Impose
+$u_iw_i-v_is_i=0$ and, for $i<N-1$, impose
+\[
+u_{i+1}v_iw_i-v_{i+1}u_is_i=0;
+\qquad
+u_{N-1}s_{N-1}-2v_{N-1}w_{N-1}=0
+\]
+for the final recurrence. Assign equality rows to the second factor at their stage,
+and recurrence rows to the first. This is an SDR. The equality rows give identical
+projective coordinates at each stage. The recurrence and final row exclude both zero and
+infinite affine values by backward propagation. In the affine chart they prescribe
+$x_{i+1}=x_i^2$ and $x_{N-1}^2=2$. Apply Theorem~\ref{thm:degree}.
+The equality rows contribute independent copy-coordinate differentials, and the
+chain contributes the invertible triangular Jacobian, proving transversality.
+\end{proof}
+The explicit matched three-local family, its degree divisibility lower
+bound and sharp genuine quotient witness are checked in
+\texttt{PaperIVLocal1078Three} and its literal-input companion.
+The updated checks now normalize every accepted homogeneous local-row
+assignment (\path{PaperIVCopiedNormalize1087.copied_local_affine}),
+identify normalized copied solutions by an actual finite-point equivalence,
+and prove the determinant of the copied multivariate Jacobian is nonzero.
+In particular \path{PaperIVCopiedExact1087.concrete_copied_F5} counts
+exactly $2^N$ normalized points in the concrete minimal field and proves
+their nonsingularity. The copy-coordinate Jacobian kernel argument
+reduces to the already checked triangular power-chain determinant.
+
+Without the joint projective-line and matching hypotheses,
+two-local bilinear equations alone need not give the quadratic upper bound.
+A mixed $\PP^1/\PP^2$ chain with literal bilinear rows
+$v_i w_{i,j}=u_i w_{i,j+1}$ links coordinates to implement a square.
+The exact path theorem and its sharp degree are checked in \texttt{FivePowerPath}.
+This example does not satisfy the distinct-owner matching promise
+and so does not settle the higher-dimensional matched analogue.
+Adjacency locality alone is not a universal bound.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex, node distance=11mm, every node/.style={font=\small}]
+\node[draw,rounded corners,fill=blue!6,text width=31mm,align=center] (A) {Matched unary/binary\\$\PP^1$ factors};
+\node[draw,right=of A,rounded corners,fill=blue!6,text width=30mm,align=center] (B) {Projective transfer\\and cycle};
+\node[draw,right=of B,rounded corners,fill=green!10,text width=28mm,align=center] (C) {Common field\\$\F_{q^2}$};
+\draw[->] (A)--(B);\draw[->] (B)--(C);
+\node[draw,below=of A,rounded corners,fill=orange!9,text width=31mm,align=center] (D) {Three-local\\matched chain};
+\node[draw,right=of D,rounded corners,fill=orange!9,text width=30mm,align=center] (E) {$b^{2^N}=2$\\over $\F_5$};
+\node[draw,right=of E,rounded corners,fill=orange!13,text width=28mm,align=center] (G) {Minimum field\\degree $2^N$};
+\draw[->] (D)--(E);\draw[->] (E)--(G);
+\end{tikzpicture}
+\caption{The local product geometry boundary: cycles of projective-line transfers have
+a common quadratic extension, whereas a copied squaring chain forces an exponential degree.}
+\end{figure}
+
+\section{Two forms of independence}\label{s:indep}
+\subsection{Flat coefficient certificates}
+We now change from ordinary algebra to arithmetic syntax.
+Fix $\V$ in the two-sorted language with bounded comprehension, and $\TV$
+with the monotone circuit value axiom, in the literal model/proof calculus described in
+\cite{cn}. A flat polynomial is an explicit coefficient list. A flat monogenic quotient
+has a written monic modulus of positive degree $D$ and full coefficient vectors; arithmetic
+identities are supplied with ordinary coefficient and convolution records.
+
+Define $\mathrm{FiveSentence}$ to be the old-language statement that for every number $n$,
+there exist a positive quotient degree and a finite string containing the complete
+coefficient, quotient and accumulator records for $n+1$ squarings with terminal value
+$2$ in characteristic $5$. The coefficient symbols are explicit one-hot bits, and the
+polynomial identities, monic marker, and signed prefix-convolution records are verified
+by bounded-number formulas. No primitive exponentiation or irreducibility oracle enters this
+predicate. Its checked source is \texttt{FiveBoundedRecord.Syn.check}. The stationarity
+and length claims below concern exactly this stored representation.
+
+\begin{theorem}[Literal flat certificate independence]\label{thm:flat}
+Both $\V$ and $\TV$ prove neither $\mathrm{FiveSentence}$ nor its negation.
+\end{theorem}
+\begin{proof}
+In the standard model choose a root of $X^{2^{n+1}}-2$ in its actual irreducible
+quotient over $\F_5$ and construct the complete rows. Conversely any valid coefficient
+record reduces in a quotient of its written monic modulus. Even if the modulus is
+reducible, passing to an actual irreducible residue factor retains the root. The degree
+bound of Theorem~\ref{thm:degree} gives $D\ge2^{n+1}$, and the written coefficient
+marker implies stored length strictly greater than $2^{n+1}$.
+In the verified canonical polynomial length cut at a nonstandard anchor $n$,
+every represented string has length bounded by a standard polynomial in the anchor.
+No valid such record exists there, while the cut satisfies $\TV$ and hence $\V$.
+The standard model satisfies the sentence and both theories; checked proof-model
+soundness therefore excludes both derivations.
+\end{proof}
+This theorem is fully machine-checked in \texttt{FiveRecordModel.FiveSentence\_TV0\_independent}
+and \texttt{FiveRecordConsequences.FiveSentence\_V0\_independent}. It says neither
+that a short symbolic field presentation is impossible nor that a polynomially
+bounded witness search is unconditionally unprovable at a polynomial-time endpoint.
+
+
+\begin{theorem}[Literal three-local flat product-certificate independence]\label{thm:geo}
+For the normalized matched three-local $\F_5$ family of Theorem~\ref{thm:three},
+the literal sentence $\mathrm{GeoSentence}$ asserting the existence of a complete flat
+two-string point and arithmetic certificate for every stage count is independent of both
+$\V$ and $\TV$. The stronger sentence $\mathrm{FieldSentence}$, additionally imposing
+the literal no-factor condition on the written monic modulus, is likewise independent of both theories.
+\end{theorem}
+\begin{proof}
+The checker has two physically different strings $W,P$. The first contains the
+first factor numerator coordinates, monic modulus and quotient/convolution rows;
+the second contains the second factor numerators and both unit pivots. It verifies
+copy equalities coefficientwise, both pivots equal to one, every actual product term
+using one coefficient read from each of the two different factor strings, and the
+terminal constant $2$. For $n+1$ squarings, the closed syntax is
+$\forall n\,\exists D\,\exists P\,\exists W\;\mathrm{GeoCheck}(n,D,W,P)$.
+Only after checking the literal copy rows may it be projected to the ordinary
+flat squaring record of Theorem~\ref{thm:flat}. Consequently every accepted
+record has $D\ge 2^{n+1}$ and $|W|>2^{n+1}$. These implications require
+no irreducibility assumption on an arbitrary supplied modulus: even a reducible monic
+quotient has a genuine field residue factor retaining the point.
+In the standard model the explicit degree-$2^{n+1}$ binomial quotient is irreducible and
+both actual coordinate strings and convolution rows can be constructed. In the
+canonical polynomial-length cut the stored length requirement excludes the checked
+record, and the checked bounded-formula transfer makes this the actual truth value
+of the closed sentence. Standard/cut models and proof-model soundness give both
+nonproofs in each theory. For the stronger sentence, quantify universally over any
+coefficient string purporting to factor the written modulus into two nonconstant factors.
+The factor checker verifies the two positive degrees, coefficient arrays and every
+product/convolution identity; there is no trusted irreducibility flag. In standard
+arithmetic this is equivalent to genuine irreducibility, since any reducible modulus
+has a full ordinary factor record. The explicit standard binomial has no such factor.
+In any model the stronger sentence implies the weaker one, so the same cut refutes it,
+and standard soundness excludes its negation.
+\end{proof}
+The precise syntax, standard interpretation, and nonproofs are kernel-checked in three
+modules: \path{PaperIVLocal1079Syntax}, \path{PaperIVLocal1079Witness}, and
+\path{PaperIVLocal1079Model}, with the additional no-factor formulation in
+\path{PaperIVLocal1079FieldSentence}. This is an actual normalized local product certificate,
+not a statement that the verifier supplies a hidden root. It concerns that
+complete flat monic quotient representation, not every succinct point encoding.
+
+\begin{corollary}[Literal binary polynomial-time arithmetic transfer]\label{cor:binarygeometry}
+Let $\widehat{\mathrm{Geo}}$ and $\widehat{\mathrm{Field}}$ be the intrinsic formed
+binary translations of the two bounded formulas above, including the universal
+factor-record quantifier. Each is independent in the literal binary polynomial-time
+function calculus with ordinary term-bounded induction, even augmented by
+every standard-true universally closed term-bounded matrix in that language.
+\end{corollary}
+\begin{proof}
+The old-language compilation replaces number variables by the lengths of actual binary
+words and string variables by genuine binary words. Its compositional truth equivalence
+holds in both the standard and canonical polynomial-length-cut models. Apply this to
+the identical checker and no-factor formula; the former standard witness and cut
+obstruction therefore transfer without a new encoding of the geometric point.
+The binary cut is closed under every formed polynomial-output function, and the
+checked bounded interpretation preserves every ordinary term-bounded induction
+instance and every standard-true universal bounded matrix. Proof soundness in these
+two models yields both nonprovabilities.
+\end{proof}
+The four nonprovability pairs are checked in \path{PaperIVLocalBinary1080}.
+The standard binary field body has also been shown complete for every actual root in any supplied monic irreducible quotient, preserving that exact modulus and initial root through canonical bit normalization (\path{PaperIVLocalRootBinary1080.every_root_binary_field_iff}).
+Moreover every supplied homogeneous point in the specified three-local family over a genuine monic irreducible $\F_5$ quotient has nonzero denominators and both stored numerator arrays preserve its projective ratios, not merely a substitute root (\path{PaperIVLocalNormalization1080.homogeneous_point_binary_exact}).
+Here the binary presentation is the explicitly formed $\PV$-style proof calculus,
+not an identification of every axiomatization of $\PV$ or of every equivalent
+formulation of geometric existence. In particular the output-size mechanism remains.
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,node distance=9mm, every node/.style={font=\small}]
+\node[draw,rounded corners,fill=blue!8,text width=42mm,align=center] (local) {Actual local rows\\two coefficient strings};
+\node[draw,right=of local,rounded corners,fill=blue!8,text width=47mm,align=center] (degree) {Checked copy + product\\forces $|W|>2^{n+1}$};
+\node[draw,below left=7mm and 0mm of degree,rounded corners,fill=green!9,text width=43mm,align=center] (std) {Standard arithmetic\\explicit irreducible quotient\\certificate exists};
+\node[draw,below right=7mm and -4mm of degree,rounded corners,fill=orange!12,text width=43mm,align=center] (cut) {Polynomial-length cut\\same checker; no such\\stored string};
+\draw[->] (local)--(degree);\draw[->] (degree)--(std);\draw[->] (degree)--(cut);
+\node[below=7mm of $(std.south)!0.5!(cut.south)$,font=\small,align=center] (last) {Both models satisfy $\V$ and $\TV$;\\soundness gives both nonproofs};
+\draw[->] (std.south)--(last.north west);\draw[->] (cut.south)--(last.north east);
+\end{tikzpicture}
+\caption{Proof of the literal local flat-certificate independence. The arithmetic identities
+are checked before the exponential output-size obstruction is applied; the two models have
+opposite truth values for the same sentence.}
+\end{figure}
+
+\subsection{Polynomial-size rank-one certificates}
+For a fixed prime $q$, input $x=(x_0,\ldots,x_{r-1})$ binary, use coordinates
+$t,z_{i,a}$ for $0\le i\le r$, $a\in\mathbb Z/q\mathbb Z$, over $\F_2$.
+Impose $z_{i,a}^2=t z_{i,a}$, a one-hot row (sum equal to $t$ after chart normalization
+and every distinct product zero), prescribed initial state, and
+\[
+ z_{i,a}z_{i+1,b}=0\quad\text{when } b\ne a+x_i\pmod q.
+\]
+Any nonzero point has $t\ne0$; normalize $t=1$. Then the unique point is the actual
+modular prefix. Equivalently write the normalized coordinate-only matrix
+$W=vv^\top$ with $W_{tt}=1$, all entries binary and
+$W_{uv}=W_{tu}W_{tv}$. Substitute linear equations on $W$ for the quadrics.
+The complete dense matrix is polynomial size for fixed $q$.
+
+Let $\rkcert_q(r,X)$ be the actual single-string rank-only existential formula
+with free number $r$ and free string $X$, evaluated over all environments.
+The marker is on the output matrix; input bits outside the represented
+string read as zero in the standard list semantics. The output matrix has dimension $1+(r+1)q$ and uses
+the fixed entry addresses and marker of
+\texttt{RankOneModCertificate.rankOnly}. In every model of bare $\V$ the literal
+bounded comprehension formulas construct the matrix from a checked modular-prefix
+array and extract that array from its first row.
+
+Define $T_p=\V+\{\mathrm{MODPrefix}_{p^{e+1}}: e\in\mathbb N\}$ and
+$R_p=\V+\{\rkcert_{p^{e+1}}:e\in\mathbb N\}$; these are schemes over separate
+ordinary exponents $e$, not a single input modulus allowed to vary.
+
+\begin{theorem}[Opposite-prime balanced independence]\label{thm:balanced}
+For distinct primes $p,q$, neither the literal open formula
+$\rkcert_q(r,X)$ nor its pointwise negation is provable in $T_p$ or $R_p$,
+with the proof calculus evaluating formulas over all environments.
+The same countermodels imply both nonproofs for the closed universal
+closure $\forall r\,\forall X\,\rkcert_q(r,X)$.
+\end{theorem}
+\begin{proof}
+The standard model satisfies the certificate formula at every environment and satisfies both theories. The actual opposite-prime
+finite-program avoidance construction, based on the modular lower bound~\cite{smolensky},
+gives a seed and a canonically represented hull satisfying every fixed positive
+$p$-power prefix grant but omitting a $q$ prefix. The same hull satisfies the
+rank-only powers by the explicit bare-$\V$ equivalence. If it contained a valid
+$q$ rank-only matrix, the extraction comprehension would supply the omitted prefix,
+a contradiction. Checked soundness gives the two nonproofs for the open formula; the same models refute provability of the universal closure and its negation.
+\end{proof}
+The source \texttt{RankOneModIndependence} proves both open-formula nonproofs in the literal proof
+calculus. The actual universal closure is now also checked directly in
+\path{PaperIVRankClosed1093.opposite_prime_rank_closed_independence}
+and \path{PaperIVRankClosed1093.opposite_prime_rankonly_closed_independence}. This is a balanced certificate result: the missing witness is polynomial in
+the input length. It is not an unexplained consequence of a storage ceiling, but
+neither is it a general separation of $\PV$ or $\TV$.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,>=Latex,every node/.style={font=\small},
+card/.style={draw,rounded corners,align=center,text width=61mm,inner sep=3.5pt},
+smallcard/.style={draw,rounded corners,align=center,text width=63mm,inner sep=3.5pt}]
+\node[card,fill=blue!7] (prefix) at (-37,0)
+{Checked $q$-prefix array $Z$\\
+one-hot states, $a_{i+1}\equiv a_i+x_i\pmod q$};
+\node[card,fill=blue!7] (rank) at (37,0)
+{Normalized rank-one matrix\\
+$v=(1,(z_{i,a})),\quad W=vv^\top$};
+\draw[<->] (prefix.east)--node[above,font=\scriptsize]{$\V$}(rank.west);
+\node[align=center,font=\footnotesize] at (0,-13)
+{Construct the matrix, or extract the prefix from its chart row.};
+\node[smallcard,fill=green!10] (std) at (-37,-31)
+{\textbf{Standard model}\\
+satisfies $T_p$ and $R_p$; all $q$-prefix arrays exist};
+\node[smallcard,fill=orange!13] (hull) at (37,-31)
+{\textbf{Opposite-prime hull}\\
+satisfies $T_p$ and $R_p$; some $q$-prefix array is omitted};
+\node[smallcard,fill=green!6] (yes) at (-37,-57)
+{Construct $W$ for every input.\\
+$\rkcert_q(r,X)$ holds.};
+\node[smallcard,fill=orange!8] (no) at (37,-57)
+{Any $W$ at the omitted input would extract the missing prefix.\\
+$\rkcert_q(r,X)$ fails there.};
+\node[smallcard] (left) at (-37,-83)
+{$T\nvdash\neg\rkcert_q(r,X)$\\
+\footnotesize standard-model soundness};
+\node[smallcard] (right) at (37,-83)
+{$T\nvdash\rkcert_q(r,X)$\\
+\footnotesize hull-model soundness};
+\draw[->] (std)--(yes);
+\draw[->] (hull)--(no);
+\draw[->] (yes)--(left);
+\draw[->] (no)--(right);
+\node[align=center,font=\footnotesize,text width=135mm] at (0,-99)
+{$p\ne q$ are primes; $T\in\{T_p,R_p\}$. Both directions also hold for the closed universal sentence.};
+\end{tikzpicture}
+\caption{Opposite-prime nonproofs from a polynomial-size rank certificate.
+The same-model equivalence in bare $\V$ preserves the modular-prefix witness.
+The standard model allows every $q$-prefix, while finite-program avoidance supplies a
+hull with the separately fixed $p$-power grants and an omitted $q$-prefix.
+Hence the missing rank witness is due to omitted computation, not a size obstruction.}
+\label{fig:oppositeprime}
+\end{figure}
+
+\subsection{Sparse rational points and total search}
+The previous result is an explicit modular encoding. We also study a broader class of
+balanced point problems generated by polynomial local search. A normalized circuit
+$N(x)$ and cost circuit $C(x)$ define the map
+$H(x)=N(x)$ when its cost is strictly smaller, and $H(x)=x$ otherwise.
+Every finite instance has a fixed point by a minimum-cost argument.
+Boolean gate equations homogenize over $\F_2$ using a chart bit $t$; for example, an XOR
+gate gives $z^2+u^2+v^2=0$, an AND gate $z^2+uv=0$, and a field guard
+$x_i^2+t x_i=0$ on each free input. Use actual gate order, retain copies of the anchor for
+constants, and impose $H(x)=x$. At $t=0$ all free inputs vanish and all gate values
+vanish by induction; hence a genuine nonzero point has $t=1$.
+
+To enforce cross-row sparsity, give each occurrence of a variable in a source row
+a fresh coordinate and join successive copies by homogeneous equality quadrics.
+Reuse the fresh coordinate for repeated appearances within the same row.
+A copy occurs in its own equation and at most two equality rows. If the source row
+has at most three variables and three monomials these bounds survive.
+The deduplicated source compiler preserves projective points bijectively:
+extension assigns each new coordinate its original value, and equality paths force
+every solution back to the original. A normalized symmetric rank-one matrix $W=vv^\top$ over $\F_2$ with $W_{00}=1$
+has its factor uniquely recoverable from the first row (or diagonal); no factorization oracle is
+hidden in this step. The verified C1077--1078 finite ordinary compiler proves the
+explicit copy/point/occurrence interfaces.
+The C1080 ordinary compiler additionally joins the actual typed normalization and
+cost circuits by substituting the candidate outputs as the inputs to a second
+copy of the cost circuit, with earlier-gate indices renumbered. With no assumed
+composition identity, the generated sparse row system admits a point encoding a
+designated input exactly when that input is a local optimum. For each designated local optimum the point is unique, and every finite instance
+has such a point by minimum-cost selection. The exact global row allocation
+satisfies all three stated sparsity bounds; see
+\path{PaperIVBalancedLOC1080.loc_rank_optimal_iff} and
+\path{PaperIVBalancedLOC1080.loc_rank_totality}.
+The actual packed coefficient word and chart vector also give the literal rank-only predicate in the standard canonical model (\path{PaperIVBalancedLiteral1080.loc_literal_totality}).
+C1081 additionally verifies the literal three-way incidence condition
+for every packed standard instance and the reverse extraction of an
+actual optimum from any supplied literal sparse matrix. In every bare
+$\V$ model an alternative rectangular, polynomially padded copy layout
+has exactly the same vector existence as the original (by bounded
+comprehension and bounded induction), and an actual marked coefficient
+emitter with exact legal coefficient addresses is checked. Whole-source
+compiler/row coverage and literal sparse-incidence transfer in arbitrary
+models are distinct from this standard-instance result; their closures are described below. A checked model bridge transports any actual vector-witness omission to rank-only, sparse-rank and rectangular witness nonproof, and matching environment truth/omission gives conditional nonproofs of the
+open sparse-rank formula and its pointwise negation
+(\path{PaperIVBalancedProofBridge1081}); no closed totality sentence is
+inferred from this fact alone. C1082 closes the entire emitted rectangular sparsification step for
+arbitrary bare $\V$ models. Given an actual legal three-slot homogeneous
+source of width at most three, with no degree bound on the incidence of a
+coordinate across rows, the literal compiler constructs the actual marked
+polynomial-size coefficient word. Bounded quotient/remainder coverage
+identifies every output row as a source row or an equality link. Exact
+emitted-slot/equality-path semantics establish all three incidence promises
+and prove the literal output sparse rank-only existence if and only if the
+source normalized chart-vector existence (\path{PaperIVBalancedUniform1082.uniform_emitted_sparse_reduction}).
+The two universal feasibility closures are equivalent in every bare $\V$
+model (\path{PaperIVBalancedTotality1082.totality_equivalence}); these
+unrestricted feasibility assertions are not true in the standard model,
+e.g. a chart coordinate constrained to zero contradicts normalization.
+For a meaningful total-search theorem one must restrict to an always-feasible
+source subclass such as the compiled LOC instances and internalize its
+actual source circuit generator. The standard promised-input solver contract now proves that a solver for feasible sparse point instances yields a genuine LOC optimum; its actual output coefficient and matrix-word sizes have polynomial bounds (\path{PaperIVBalancedSolver1082.rank_solver_solves_LOC}, \path{PaperIVBalancedSolver1082.finite_witness_size}). The unrestricted standard falsity is also machine-checked (\path{PaperIVBalancedScope1082}). C1083 additionally closes an actual literal bounded-model compiler from a
+well-formed AND/XOR circuit description with pinned true output to the
+sparse rank-only point existence formula in every bare $\V$ model
+(\path{PaperIVBalancedGateFormula1083.literal_pinned_sparse_reduction}).
+The internal pinning rows are supplied by bounded comprehension and have
+exact semantics. The ordinary finite allocated LOC gate language normalizes
+to these rows and its witness exists and is correct
+(\path{PaperIVBalancedGateNormalize1083.loc_binary_totality}).
+The source-side compiler now constructs the full three-block circuit
+in arbitrary bare $\V$ models: one next-state circuit $N$ and two copies
+of the cost circuit $C$. The current-state and candidate-state links use
+actual one-hot output selectors. The cost comparator is emitted with four
+AND/XOR gates per bit. With candidate bit $a_i$, current bit $b_i$, and
+state $s_i$, the low-to-high recurrence is
+\[
+ s_0=0,\quad d_i=a_i\oplus b_i,\quad e_i=b_i\oplus s_i,\quad
+ f_i=d_i e_i,\quad s_{i+1}=s_i\oplus f_i.
+\]
+The state is true exactly when the candidate's lower-order prefix is smaller.
+The final state is pinned false, so the candidate is not an improvement.
+Actual bounded comprehension constructs the correct prefix-state word
+and all auxiliary gate values from any non-improving pair of costs.
+This is not an assumed comparator or oracle.
+
+\begin{theorem}[Internal local-optimum certificate--rank reduction]\label{thm:internal-loc}
+In every model of $\V$, let the two independently sized legal
+relational AND/XOR gate-row descriptions $N,C$ have largest wire indices $r_N,r_C$
+and row counts $m_N,m_C$. Let $0,\ldots,e$ be the state input
+positions (including the normalized chart wire~0), and let
+$0,\ldots,w-1$ be the cost bit positions in low-to-high order.
+Assume one-hot next and cost output selectors, $e\le r_N,r_C$,
+and that next output zero denotes chart wire zero.
+A legal description here specifies precisely one wire triple per row;
+it does not require acyclicity or functional totality. There is an actual
+boundedly constructed sparse quadratic constraint instance for which a normalized symmetric rank-one witness exists
+if and only if the original local-optimum certificate exists.
+The latter is a triple of legal valuations of $N,C,C$, each with chart bit one, with
+equal current inputs, next inputs from $N$'s selected output wires,
+and no strict improvement in selected cost. This is a semantic certificate
+relation over actual model strings; the literal target is a rank existence formula
+with free input parameters.
+\end{theorem}
+\begin{proof}[Proof architecture]
+Pad both descriptors to largest wire index
+$R=r_N+r_C+1$ and common row count $L=m_N+m_C$ by tautological
+AND rows. Both selectors are restrided, and all original live coordinates
+are preserved in both directions; the new last wire is a reserved false
+coordinate. Construct three disjoint blocks with $3(R+1)$ wires,
+$3L$ gate rows, and $2(e+1)$ equality-link rows.
+The comparator adds $4w+1$ auxiliary wires and $4w+2$ gate rows,
+including the initial/final self-XOR zero pins. Two chart/zero pin
+rows complete the gate constraints. Each is encoded by a fixed set
+of degree-two monomials using normalized rank-one coordinate products.
+Write $d=3(R+1)+4w+1$ and $q=3L+2(e+1)+4w+4$,
+the respective wire and row counts after the two pin rows.
+The final rectangle has $D+1=(q+1)d$ coordinates and $q(1+d)$ rows;
+the constructed coefficient string length is $1+3q(1+d)((q+1)d)^2$ and the
+accepted matrix string has length at most $1+((q+1)d)^2$. This is polynomial in the
+numeric (unary) dimensions of the actual dense input layout;
+no polynomial bound in their binary encodings alone is asserted.
+
+In one direction, a rank witness yields the actual enlarged gate
+valuation; a marker-safe bounded projection recovers the original
+three blocks and then their unpadded valuations. The gate relation
+and selected-cost non-improvement are exact. In the other direction,
+from original valid valuations pad them preserving all original
+coordinates, pack the three blocks by bounded comprehension, fill
+the actual comparator state and carry-free Boolean auxiliary values,
+and lift to the normalized rank-one witness. Each construction is
+checked in the very same $\V$ model.
+\end{proof}
+
+The closed compiler theorem is
+\path{PaperIVBalancedOriginalLOC1085.internal_original_loc_sparse};
+the comparator extension is
+\path{PaperIVBalancedCmpFillComplete1085.cmp_trace_extend}. The
+standard typed acyclic LOC serialization is also now machine-checked:
+\path{PaperIVBalancedTypedLOC1087.typed_certificate_optimal} constructs
+the literal independent descriptors and selector strings, derives the
+exact ordinary evaluator from each accepted valuation, and proves the
+original source certificate relation for a recovered state if and only if
+that state is an ordinary local optimum. No cost-output identity is assumed.
+\path{PaperIVBalancedTypedSparse1087.typed_sparse_target} instantiates
+the same internal compiler for those actual standard descriptors and
+proves the generated target feasible for every ordinary finite typed LOC
+instance. Exact bit-size bounds and source uniqueness are checked;
+the final padded target is not claimed unique. This proves a literal
+witness-preserving reduction for supplied legal gate descriptions
+and selectors, not internal totality of arbitrary circuit evaluations
+or independence of general $\PLS$ in $\V$ or stronger theories.
+The always-feasible standard typed LOC subclass and its proof-theoretic
+totality remain important distinctions. For example, a legal one-row table
+requiring the true chart wire XOR itself to equal the chart wire has no
+valuation. The theorem preserves this failure as well as feasibility.
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,every node/.style={font=\small},node distance=8mm and 9mm,
+box/.style={draw,rounded corners,align=center,text width=36mm,minimum height=12mm}]
+\node[box,fill=blue!10] (n) {Next-state circuit\\$N(x)$};
+\node[box,fill=blue!10,right=of n] (c0) {Cost circuit\\$C(x)$};
+\node[box,fill=blue!10,right=of c0] (c1) {Cost circuit\\$C(N(x))$};
+\node[box,fill=orange!12,below=of c0,text width=77mm] (cmp) {Common padded layout, exact input links\\and four gates per unsigned cost bit\\pin final improvement bit to $0$};
+\draw[->] (n.south) |- (cmp.west);
+\draw[->] (c0)--(cmp);
+\draw[->] (c1.south) |- (cmp.east);
+\node[box,fill=green!10,below=of cmp,text width=77mm] (quad) {Sparse homogeneous quadratic rows\\chart $1$, zero pin, equality links};
+\node[box,fill=green!14,below=of quad,text width=77mm] (rank) {Normalized symmetric rank-one matrix\\$W=zz^\top$, $W_{00}=1$};
+\draw[<->] (cmp)--node[midway,right,xshift=2mm,font=\scriptsize]{pack / project} (quad);
+\draw[<->] (quad)--node[midway,right,xshift=2mm,font=\scriptsize]{monomial / entry} (rank);
+\end{tikzpicture}
+\caption{The internal local-optimum compiler for ordinary circuit-shaped inputs.
+All layout, selector, and comparator witness data are constructed in the same
+model of $\V$; projection recovers the three original valuations. The
+bidirectional arrows preserve witness existence and do not assert existence
+of a witness for arbitrary gate tables.}
+\label{fig:loccompiler}
+\end{figure}
+
+\begin{proposition}[General bounded rank--point equivalence]\label{prop:rankvector}
+For an input coefficient-slot array of variable dimension with at most one ordered
+coordinate pair per slot and three slots per row, the literal normalized chart-vector
+existence assertion and the rank-only dense normalized matrix existence assertion are
+equivalent in every model of bare $\V$.
+\end{proposition}
+\begin{proof}
+The bounded matrix layout forces the rectangle formula
+$W_{ij}=W_{0i}W_{0j}$ and a marked chart entry $W_{00}=1$.
+Bounded comprehension extracts the marked chart vector from the first row.
+Conversely, from the vector it constructs the complete product rectangle.
+For each literal row slot, replacing a monomial $z_i z_j$ by $W_{ij}$
+preserves its truth value. The three-slot parity check is a fixed bounded
+formula, so every row check and the input validity constraints transfer in both
+directions. No matrix factorization oracle or stronger witness closure is needed.
+\end{proof}
+This strengthens the earlier fixed-modulus encoding to actual variable
+quadratic-row data. The exact syntax and semantic equivalence are checked in
+\path{PaperIVBalancedRows1079.rankOnly_iff_vectorOnly}. A generic
+rank--point equivalence is not itself a new unprovability result: the input-generator
+and model omission arguments are separate.
+
+A standard total-search completeness reduction from circuit FLIP to normalized local
+optimization is classical~\cite{jpy}. The promised standard search problem with a supplied legal, always-feasible
+typed LOC instance and its generated point constraints is consequently
+$\PLS$-complete via the ordinary standard reductions; arbitrary
+quadratic feasibility is not such a total search problem. In the ordinary bounded-arithmetic setting, the
+strength-$T^1_2$ minimization principle proves such local search totality~\cite{bk}.
+The internal point-language equivalence above holds for the specified
+certificate relation. A \emph{universal} always-feasible source scheme and
+its exact witnessing transfer into an endpoint theory remain separate;
+if that formulation meets the usual polynomial-output witnessing
+hypotheses, its provability in $\PV$ or $\TV$ would give $\PLS\subseteq\FP$.
+Thus $\PLS\nsubseteq\FP$ would suffice for the conditional nonproof
+route once the required endpoint witnessing bridge is established; it does
+not follow merely from $\Pcls\ne\NP$ and is not asserted to be necessary
+for every possible independence argument. Analogous prime-modular total search gives conditional
+$\mathsf{PPA}_p$ statements using the known complete problems~\cite{gksz}.
+These are natural next targets, not additional unconditional endpoint results.
+
+\section{Compact towers and counting hardness}\label{s:compact}
+The degree-$d^N$ field of Section~\ref{s:field} has a concise named-generator tower.
+Partition $N=b_1+\cdots+b_h$ into positive integer block sizes.
+Count the nonleading coefficient slots of each monic defining
+polynomial (possibly referencing earlier named generators), with
+$1\le h\le N$. The declared degree-list cost satisfies
+\[
+ S=\sum_{j=1}^h d^{b_j}\ \ge\ h d^{N/h}.
+\]
+This is the arithmetic--geometric mean inequality. Writing the leading coefficient explicitly adds $h$ slots. The result minimizes this declared cost, not general bit length. More precisely, write $N=hq_0+r$ with $0\le r<h$. Among all positive integer block
+sizes summing to $N$ with length $h$, the exact minimum of the degree-list cost is
+\[
+ S_{\min}=(h-r)d^{q_0}+r d^{q_0+1}.
+\]
+It is attained by $h-r$ blocks of size $q_0$ and $r$ of size $q_0+1$.
+A useful discrete proof is the supporting-line inequality
+$d^b+q_0\Delta\ge d^{q_0}+b\Delta$ for $\Delta=d^{q_0}(d-1)$,
+which follows by summing the monotonically increasing adjacent differences of
+$d^k$. Summing over the blocks and substituting $N=hq_0+r$ gives the exact bound.
+The entire integer optimum and the balanced witness are checked in
+\texttt{PaperIVTower1079.balanced\_optimum}. Consequently fixed depth in this syntax incurs exponential coefficient
+cost, whereas towers of $N$ elementary named-generator steps admit small syntax.
+This does not prove an intrinsic lower bound for all possible symbolic representations
+or say that generic operations on an implicit power basis are efficient.
+
+\begin{theorem}[Literal representation contrast]\label{thm:representationcontrast}
+For the matched three-local $\F_5$ family above, there is a literal bounded
+old-language symbolic tower descriptor totality provable in $\V$ and hence
+$\TV$, while the complete flat field-certificate totality from
+Theorem~\ref{thm:geo} is independent of both. For $n\ge18$ its stored
+descriptor is strictly shorter than any accepted flat certificate on the
+same $n$; at the nonstandard input of the very same canonical cut model the
+compact descriptor is represented but no flat certificate is.
+\end{theorem}
+\begin{proof}
+Let $K_j=\F_5[T]/(T^{2^j}-2)$ with root $r_j$.
+The polynomials are irreducible by the previous degree theorem.
+The map taking $r_j$ to $r_{j+1}^2$ gives an actual injective field
+embedding, and the relative extension degree is exactly two. The stage
+$j+1$ can thus be named by the single equation $r_{j+1}^2=r_j$,
+starting with $r_0=2$. The successive squares give the original product
+point with normalized factors in the final field, not fictitious coordinates.
+The literal descriptor is a marked six-tag string: the base constant, a
+named predecessor-square relation for every next generator, both copies of
+the numerator-generator label and both unit-pivot labels. Fixed pairing
+addresses and a bounded comprehension formula specify all and only these
+slots. Its written length is at most
+\[
+ L(n)=n^4+36n^3+449n^2+2252n+3911 .
+\]
+Universal comprehension proves descriptor existence, even in the weak
+theory. The ordinary interpretation into the actual tower is exact.
+For $n\ge18$, $L(n)<2^{n+1}$ by the base inequality and
+$L(n+1)\le2L(n)$. Every accepted flat record needs more than $2^{n+1}$
+stored bits, and that same obstruction applies to the canonical cut.
+Consequently the implication from compact descriptor totality to literal
+flat certificate totality is not provable in either theory.
+\end{proof}
+The field embeddings, actual relative degrees, standard normalized point,
+descriptor comprehension, size comparison and same-input cut separation
+are checked in \path{PaperIVLocalTower1081},
+\path{PaperIVLocalDescriptor1081}, \path{PaperIVLocalTowerPoint1081},
+and \path{PaperIVLocalContrast1081}. The relative quadratic quotient is algebra-isomorphic to the next actual stage (\path{PaperIVLocalRelative1081}). The exact binary translation of the symbolic descriptor is true in the standard and same canonical binary-cut models, and its implication to the flat field sentence is unprovable in both the extended formed calculus and its rich true-universal extension (\path{PaperIVLocalBinaryContrast1081}); C1082 now explicitly constructs a formed polynomial-output binary program
+with no supplied witness, producing exactly the original six-tag descriptor,
+and a formed verifier correct for every candidate input pair, not merely
+the produced certificates (\path{PaperIVLocalSymbolicCode1082},
+\path{PaperIVLocalNamed1082}). The named statement
+$\forall x\exists W\;\mathrm{Verify}(W,x)=1$ has an actual syntactic
+derivation in the rich true-universal bounded calculus: use the single
+true universal open equation checking the constructed witness, then
+existential and universal introduction. The generic bounded-matrix evaluator
+is checked in the standard model and binary length cut. The named compact
+sentence and the original literal symbolic sentence agree in both models,
+and the named sentence does not imply the independent literal flat field
+sentence in the rich calculus (\path{PaperIVLocalNamedBridge1082}).
+This is a named proof in that precise envelope, not a bare extended
+calculus proof or a syntactic proof of the un-named literal translation. The compact descriptor is symbolic
+syntax with an ordinary exact mathematical interpretation, not a uniform
+internal verifier of arbitrary succinct field arithmetic or irreducibility.
+This exhibits a genuine distinction between two representations of this
+specific family; the flat independence theorem is not automatically
+formulation-invariant.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,every node/.style={font=\small},node distance=7mm]
+\node[draw,rounded corners,fill=blue!7,align=center,text width=50mm] (a) {Same normalized family\\$r_{j+1}^2=r_j$, $r_0=2$};
+\node[draw,rounded corners,fill=green!10,align=center,text width=55mm,below=10mm of a,xshift=-34mm] (b) {Named quadratic tower\\polynomial-size descriptor};
+\node[draw,rounded corners,fill=orange!15,align=center,text width=55mm,below=10mm of a,xshift=34mm] (c) {Flat monic quotient\\explicit coefficient arrays};
+\node[draw,rounded corners,align=center,text width=55mm,below=of b] (d) {Literal $\V$ comprehension\\descriptor exists in the cut};
+\node[draw,rounded corners,align=center,text width=55mm,below=of c] (e) {At the very same cut input\\$|W|>2^{n+1}$ is impossible};
+\draw[->] (a)--(b);\draw[->] (a)--(c);
+\draw[->] (b)--(d);\draw[->] (c)--(e);
+\end{tikzpicture}
+\caption{Representation contrast at the same input in the same canonical model.
+Both descriptions have ordinary algebraic meaning, but the literal symbolic
+descriptor exists at the cut input while no complete flat certificate does.
+This does not imply an efficient generic symbolic field verifier.}
+\end{figure}
+
+Fix a prime $p$, choose $d=2,q=p^2$ for odd $p$ and $d=3,q=4$ when $p=2$,
+and for odd $p$ choose $a\in\F_q^\times$ of order exactly
+$2^{v_2(q-1)}$; for $p=2$ choose order three. A primitive element is also a
+sufficient option for the odd-prime construction, but the actual bounded
+parameter search does not require one. For a binary-list of nonnegative weights $w_i$,
+select a unary tower depth $N$ with $M=d^N>\sum_i w_i$ and $M>b$.
+The usual degree-$M$ basis in $K_N=\F_q[T]/(T^M-a)$ is unambiguous.
+The binomial product
+\[
+ P(T)=\prod_{i=1}^s(1+T^{w_i})
+\]
+has degree less than $M$, so its canonical remainder is precisely $P$. A requested
+coordinate $[T^b]P$ is a single residue in $\F_p$, although the represented field degree
+can be exponentially large.
+
+\begin{theorem}[One coordinate is counting-hard]\label{thm:count}
+For each fixed prime $p$ fix the above base parameters. A valid query
+is an explicit binary list $(w_1,\ldots,w_s,b)$ and a unary $N$
+satisfying $\max(b,\sum_i w_i)<d^N$. It specifies the sparse binomial modulus
+and the factored product without expanding either coefficient list.
+The promise is polynomial-time checkable; reject invalid encodings.
+The decision whether the requested coordinate is nonzero is
+$\mathsf{Mod}_p\mathsf P$-complete under polynomial-time many-one reductions,
+where $\mathsf{Mod}_p\mathsf P$ uses acceptance when the number of accepting paths is nonzero
+modulo $p$. The uniform exact-residue function, additionally supplied
+with the prime and valid base parameters, is $\#\mathsf P$-hard under
+polynomial-time Turing reductions, already on the numerically polynomially
+bounded odd primes used in the reduction.
+\end{theorem}
+\begin{proof}
+Selecting a term from each factor shows
+$[T^b]P=\#\{I\subseteq[s]:\sum_{i\in I}w_i=b\}\pmod p$.
+Repeated weights and zero weights are indexed, not deduplicated. The nondeterministic
+counter chooses one bit per item and verifies its selected sum, proving membership.
+
+For a 3-CNF with $n$ variables and $m$ clauses, use $n+m$ decimal positions.
+For each variable create two indexed items (truth values). Its own digit is 1
+and its clause digit counts the literal occurrences satisfied by that value.
+For each clause add independent slack items with digits 1 and 2 in that clause alone.
+The target has all variable digits 1 and all clause digits 4. Any selected column is
+at most 6, so no decimal carry occurs. Equality forces exactly one truth value per
+variable. A satisfied clause has one, two, or three true literal occurrences
+and respectively one unique subset of the slack items filling digit 4; a false
+clause has none. Thus there is a literal bijection between satisfying assignments
+and selected indexed subsets summing to the target, even with repeated occurrences.
+All weights and target have $O(n+m)$ bits. Choose $N=O(n+m)$ so that the field
+degree exceeds the sum of the weights, ensuring the no-wrap promise.
+This is an explicit parsimonious reduction from counting 3-SAT. Parsimonious
+Boolean circuit-to-3-CNF conversion with unique gate assignments gives completeness
+for modulo counting.
+
+For the uniform statement use the explicit list of distinct odd primes at most
+$B=64(n+2)^2$. Here is an elementary bound avoiding asymptotic prime estimates.
+Set $t=n+2$, $K=32t^2$, $h=16t$ so $B=2K\le2^h$. In the prime factorization of
+the central binomial coefficient $\binom{2K}{K}$, Legendre's formula
+gives $e=\sum_{j\ge1}(\lfloor 2K/p^j\rfloor-2\lfloor K/p^j\rfloor)$.
+Each term is zero or one and vanishes for $p^j>2K$, hence $p^e\le2K$
+and $e\le h$. If $P$ is the product of all primes
+up to $2K$, then
+\[
+ 2^K\le\binom{2K}{K}\le P^h.
+\]
+If the product of the odd primes were at most $2^n$, then $P\le2^{n+1}$
+and $K\le h(n+1)$, contradicting the chosen constants. Thus the odd prime product
+exceeds $2^n$. Recover the integer count in $[0,2^n]$ by Chinese remaindering.
+The list is polynomial in $n$ and each modulus is polynomially bounded. This is a Turing reduction, not a claim that one
+single fixed-$p$ residue is $\#\mathsf P$-complete.
+\end{proof}
+In particular efficient uniform general retrieval would imply $\Pcls=\NP$.
+This does not establish that a prescribed specific geometric generator point
+requires hard verification. The standard arithmetic-circuit coefficient complexity
+is prior work~\cite{kp}; the precise application is to one explicit no-wrap coordinate
+in a compact, genuine extension.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,>=Latex,every node/.style={font=\small},
+wide/.style={draw,rounded corners,align=center,text width=136mm,inner sep=3.5pt},
+card/.style={draw,rounded corners,align=center,text width=61mm,inner sep=3.5pt}]
+\node[wide,fill=blue!7] (input) at (0,0)
+{\textbf{3-CNF formula:} $n$ variables, $m$ clauses\\
+Count satisfying assignments; use $n+m$ decimal positions.};
+\node[card,fill=blue!5] (items) at (-37,-24)
+{\textbf{Truth-value items}\\
+two indexed weights per variable; its own digit is $1$,
+clause digits count satisfied literals.};
+\node[card,fill=blue!5] (slack) at (37,-24)
+{\textbf{Slack items}\\
+two per clause, with digits $1$ and $2$ only in that clause;
+target clause digit $4$.};
+\node[wide,fill=green!8] (bijection) at (0,-53)
+{\textbf{Exact subset-sum bijection}\\
+target digits $1$ in variable columns, $4$ in clause columns;
+column sums $\le 6$ (no carry).\\
+For $k=1,2,3$ true literals, the unique slack choices are
+$\{1,2\},\{2\},\{1\}$ respectively; for $k=0$ none.};
+\node[wide,fill=blue!6] (coordinate) at (0,-81)
+{\textbf{Factored geometric query}\\
+$P(T)=\prod_{i=1}^{s}(1+T^{w_i})$ in
+$\F_{q}[T]/(T^{d^N}-a)$, with $d^N>\max(b,\sum_i w_i)$.\\
+$[T^b]P(T)=\#\{I:\sum_{i\in I}w_i=b\}\pmod p$
+(no wrap).};
+\node[card,fill=green!9] (fixed) at (-37,-109)
+{\textbf{Fixed prime $p$}\\
+nonzero coordinate $\Longleftrightarrow$\\
+number of satisfying assignments nonzero modulo $p$.};
+\node[card,fill=orange!12] (crt) at (37,-109)
+{\textbf{Uniform odd-prime queries}\\
+$p\le64(n+2)^2$, $\prod p>2^n$.\\
+CRT recovers the integer count exactly.};
+\draw[->] (input.south) -| (items.north);
+\draw[->] (input.south) -| (slack.north);
+\draw[->] (items.south) -- (items.south |- bijection.north);
+\draw[->] (slack.south) -- (slack.south |- bijection.north);
+\draw[->] (bijection)--(coordinate);
+\draw[->] (coordinate.south) -| (fixed.north);
+\draw[->] (coordinate.south) -| (crt.north);
+\end{tikzpicture}
+\caption{The counting-hard coordinate proof. The digit encoding is parsimonious:
+each satisfying assignment gives exactly one indexed subset summing to the
+target $b$, and the no-wrap promise preserves its coefficient in the extension
+field of characteristic $p$. A fixed prime gives modulo counting; polynomially
+bounded odd primes and Chinese remaindering give exact counting via an oracle.
+This is the ordinary complexity reduction, not a completed native
+single-tape-machine implementation proof.}
+\label{fig:countreduction}
+\end{figure}
+
+The C1077--1078 Lean development proves the polynomial expansion, indexed mask
+enumeration, monic remainder equality, explicit decimal rows and no-carry bounds,
+assignment/selection bijection, cardinality equality, and actual no-wrap quotient
+coefficient equality. The final theorem \texttt{cnf\_quotient\_coefficient}
+uses a power-of-two degree bound for the odd-characteristic case; the analogous power-of-three bound and genuine characteristic-two quotient are verified in \path{PaperIVCharTwoCount1081}.
+The C1079 developments also check the explicit odd-prime product bound,
+actual recursive CRT reconstruction of the full satisfying count from the residue queries,
+and a polynomial bit-size envelope for the intermediate product and CRT output.
+See \texttt{PaperIVPrimeSupply1079}, \texttt{PaperIVCRTRecover1079},
+and \texttt{PaperIVUniformCount1079}. The C1080 development closes the genuine field step for every odd prime.
+Write $q=p^2$ and let $c=v_2(q-1)$. An actual irreducible quadratic base over
+$\F_p$ exists by the nonsquare argument. Its multiplicative group is cyclic;
+choose $a$ of exact order $2^c$ (the choice depends only on $p$, not the CNF).
+A root of $T^{2^N}-a$ has exact order $2^{c+N}$.
+If it belongs to a degree-$e$ extension, that order divides $q^e-1$.
+The integer lifting-the-exponent identity gives
+$v_2(q^e-1)=c+v_2(e)$, so $2^N\mid e$. Every irreducible factor of the
+binomial thus has degree at least $2^N$, proving the binomial irreducible.
+This also proves that the chosen quadratic base and binomial define actual fields.
+The queried coordinate is taken via the canonical monic representative of an
+actual quotient element; to decode it, extract the constant coordinate in the
+quadratic base. That value equals the assignment count modulo $p$.
+The prime choices, quotient-field coordinate correctness and exact CRT composition
+are checked in \path{PaperIVFieldCoordinate1080} and
+\path{PaperIVTrueFieldCount1080.exact_true_field_count}.
+C1081 also closes the actual parameter-generation interface. A finite
+\texttt{chooseParams} routine searches the $p$ residues for a nonsquare
+and then the $p^2$ residue pairs in the quadratic field. Its pair multiplication
+is $(u,v)(u',v')=(uu'+bvv',uv'+vu')$, where $b$ is the nonsquare.
+The pair encoding is bijective and multiplication and powers agree with
+the actual quadratic quotient. A pair is accepted exactly when its
+$2^c$ power is one and its $2^{c-1}$ power is not one. The tested exponents
+are at most $p^2-1$; even sequential powering gives polynomial work in
+the numerical prime bound $p\le64(n+2)^2$. The algorithm is independent of
+the formula, and Lean checks exact search success and genuine binomial
+irreducibility for the returned parameters, followed by the full CRT count
+(\path{PaperIVPrimeQuery1081.exact_searched_field_count}).
+For characteristic two the literal base is
+$\F_2[S]/(S^2+S+1)$ with its actual root of order three. The analogous
+valuation identity $v_3(4^e-1)=1+v_3(e)$ proves every binomial
+$T^{3^N}-S$ irreducible; the no-wrap canonical coefficient over this
+true field decodes to the exact parity of the assignment count
+(\path{PaperIVCharTwoCount1081.parity_true_field_query}).
+Thus the genuine query is verified for every prime. The new Lean
+encoding layer makes the standard reduction explicit on all input bitstrings.
+It uses unary depth, width, and item count, fixed-width little-endian
+binary target/weights, and an actual strict parser. It maps malformed
+binary 3-CNF data to a rejected query and preserves the independent
+satisfying-assignment count exactly on every raw input. If the input
+has length $L$, the emitted query length is at most
+$8L^2+16L+6$. Successful decodes have at most $L$ selected-mask bits and
+all subset sums and target/degree registers are bounded by $2L+1$ bits
+for $d\le3$. The actual generated odd-prime and characteristic-two
+field coordinates are equal to the modular accepting counts for
+arbitrary correctly decoded promise-valid queries.
+The explicit finite oracle request schedule has at most
+$64(L+2)^2+1$ requests with primes at most $64(L+2)^2$; CRT recovery
+is equal to the independent source count when the requested residues are
+returned. See \path{PaperIVCoordinateReduction1087.reduction_count_all},
+\path{PaperIVCoordinateField1087.odd_actual_query},
+\path{PaperIVCoordinateField1087.parity_actual_query} and
+\path{PaperIVCoordinateOracle1087.oracleRecover_correct}.
+The Cycle 1088 formalization makes two further bridges explicit.
+For coordinate membership, each mask has a unique zero-padding to the
+raw input length; exact counts are unchanged
+(\path{PaperIVFixedWitness1088.fixedCount_exact}). An actual
+finite-control synchronous bit-register parser and verifier accepts
+exactly these fixed-width witnesses, including on malformed input,
+with a counted bit-pass budget at most $180(L+1)^2$
+(\path{PaperIVCoordinateFixedBitVerify1088.fixedBitVerify_exact}).
+These are compositional bit-pass costs including scanning and rewinding;
+the translation to a single-tape native machine is not yet checked.
+For the reduction's emission stage, verified ripple-carry Horner
+passes output precisely the binary target and weights from their decimal
+digit rows in at most $200(n+m+1)^3$ counted ticks
+(\path{PaperIVCNFEmit1088.emitted_exact},
+\path{PaperIVCNFEmit1088.emitTicks_bound}).
+Cycle 1089 closes the reconstruction algorithm in the same counted
+bit-pass model: from the explicit list of small-prime unary residues,
+the bit-register CRT algorithm tests at most $p$ candidates at each
+merge, each differing by the previous product, and multiplies that
+product by the small prime through bounded repeated additions. Its
+output equals the canonical CRT representative and hence the exact
+count (\path{PaperIVCRTOracleBit1089.reconstruct_count}).
+All large registers remain fixed-width binary words, and the total
+pass bound is a polynomial in the explicit prime cutoff and register
+width. This is not yet a native Turing-machine clock proof, and
+generation of the list and field-parameter queries is separate.
+
+For hardness, the native counting definition now ranges over actual
+deterministic clocked Turing machines with polynomial certificate
+width, a self-delimiting input pair, and an exact count of accepting
+certificates. Each witness determines exactly one bounded computation
+tableau, and the generated layered Boolean network evaluates
+the actual native machine's accepting bit with polynomial size.
+See \path{PaperIVNativeTableauCount1088.nativeCount_tableaus}
+and \path{PaperIVNativeLayerCount1088.nativeCount_layers}.
+Independently, the typed acyclic Boolean circuit-to-literal-3-CNF
+compiler forces each gate valuation uniquely, preserves the number
+of accepting inputs exactly, and yields the genuine field-coordinate
+queries via the previous construction
+(\path{PaperIVCountingEquiv1088.extension_unique}).
+Cycle 1089 now closes the representation adapter. The actual initial
+and transition expression forests are compiled into strict-prior typed
+gate programs, retaining each previous layer's output indices;
+the designated output equals actual clock-bounded native acceptance
+(\path{PaperIVVerifierTyped1089.verifier_compiled_exact}).
+For every clocked verifier and raw input, the complete generated
+bitstring query has accepting count exactly equal to the native
+verifier's count (\path{PaperIVNativeCoordinate1089.native_query_count});
+its serialized length has a genuine polynomial bound
+(\path{PaperIVNativeCoordinate1089.native_query_size_polynomial}).
+Thus the entire extensional count-preserving construction is checked,
+not just its separate representations.
+Cycle 1090 adds a complete bit-level emitter for the ordinary raw
+3-CNF source. It strictly checks the literal encoding and index
+bounds, computes each decimal digit row by actual unary counters
+and binary comparisons, and runs the preceding Horner emitter.
+It equals the specified binary reduction on every raw input, with
+a charged bit-pass bound of $600(L+1)^4$
+(\path{PaperIVRawCNFReduction1090.rawReduction_polynomial}).
+The actual repeated layer-rewiring program now preserves literal
+gate indices and output selectors with a polynomial measured
+scan cost; ripple-carry conversion packs the raw unary gate fields.
+Cycle 1091 adds the actual typed expression compiler, forest
+construction, initial template prefix scan, literal transition
+field-reference scan, and complete serialized circuit stream with
+its headers and accept wire. Reduction of that stream yields the
+exact native geometric query
+(\path{PaperIVCompilerSerialize1091.emitted_native_query}).
+The Cycle 1092 resource bridge evaluates the verifier's fixed width
+and clock polynomials by literal unary Horner passes starting from
+the actual input cells. It proves one ordinary polynomial bound
+for the counted compiler passes in the original input length
+(\path{PaperIVCompilerBudget1092.nativeCircuitRun_polynomial}).
+The initial and transition templates themselves are now explicitly
+generated: the raw unary field-record enumeration, input-prefix
+scan, fixed transition-table scan, local move action, and serial
+field-token lookup produce the original strict-prior gate family.
+Their generation costs are included in the integrated bound.
+The raw gate records also generate the chart, acceptance and
+truth-table clauses directly, pack the literal 3-CNF source, and
+produce the exact canonical source with polynomial counted work.
+The composed native-source and geometric-query emitters preserve
+the original accepting-witness count
+(\path{PaperIVCompletePassCompiler1092.completeQuery_exact})
+and have a checked polynomial pass budget
+(\path{PaperIVCompletePassCompiler1092.completeQuery_polynomial}).
+These are implementation-level pass bounds for the stated stages, not
+a claim that the complete compiler has been translated to the native
+single-tape model.
+
+The prime enumeration no longer assumes a primality-test oracle:
+unary repeated cancellation and trial division generate exactly
+the odd-prime list with polynomial numerical cutoff. The genuine
+quadratic-base parameter searches now use explicitly represented
+small residues, modular addition and multiplication, halving to
+extract the two-primary exponent, and bounded pair-power tests.
+See \path{PaperIVOddPrimeEnum1090.actual_odd_prime_list},
+\path{PaperIVUnaryParamChoice1090.uChooseBase_exact},
+and \path{PaperIVUnaryPreparedPair1090.prepared_pair}.
+These arithmetic and search bounds are polynomial in the numeric
+prime cutoff, not in the logarithm of an arbitrary prime.
+Cycle 1091 composes these stages: each emitted request has a
+literal self-delimiting prime, base and pair header and actual
+coordinate query; the selected field is genuine
+(\path{PaperIVProtocolField1091.emitted_request_genuine}).
+The entire finite oracle protocol on raw 3-CNF input collects
+the actual returned unary-small residues and reconstructs the
+original count on binary registers, including malformed rejection.
+It has a checked ordinary polynomial dominating its explicit
+bit-pass cost (\path{PaperIVOracleBudget1091.fullProtocol_polynomial}).
+Cycle 1092 composes the generated source with the actual oracle
+protocol, eliminating the previously supplied CNF input. Every emitted
+request has a genuine field coordinate equal to the original native
+accepting count modulo its prime
+(\path{PaperIVNativeFullOracle1092.nativeRequest_genuine}),
+and exact replies recover the original accepting count. A single
+ordinary polynomial dominates the measured compilation and oracle
+postprocessing work
+(\path{PaperIVCompletePassCompiler1092.completeNativeOracle_polynomial}).
+Oracle evaluation itself is excluded. The proof measures the specified
+passes; it still does not establish a physical native-machine clock.
+
+There is also now a checked physical native Turing-machine
+implementation of the core arithmetic: a ten-state machine reads
+literal interleaved input triples, writes one output per bit and the
+final carry in exactly $3W+1$ transitions; a six-state reverse pass
+prepares the same tape for a subsequent operation. The actual
+sixteen-state composed update has exact transition count $6W+3$
+and hands its literal output tape to the next add. These are genuine
+native execution proofs for prepared equal-width registers, not
+a theorem about arbitrary raw register layouts.
+Cycle 1091 now verifies a fixed twenty-one-state native packer
+from marker-delimited separated equal-width source registers into
+the arithmetic layout, with exact $7W^2+10W+3$ physical transitions
+and direct handoff to arithmetic. Marker-aware reverse reset
+prepares the literal output for the next operation. A native
+three-state raw header scanner marks the three actual delimiters
+and preserves the untouched payload, an actual unary-width
+debit-and-copy scan takes a variable-width part with bound
+$W(4W+7)$, and an actual twenty-one-state masked update reads
+the literal mask bit and performs conditional addition or identity.
+Its composition with reset takes $6W+4$ transitions. These stages
+retain explicit tape semantics and do not assume a hidden copy;
+the same transition semantics also now apply to actual raw binary
+register input under an explicit token encoding. A fixed 23-state
+native machine consumes binary pairs (including encoded marker
+tokens), creates the separated marker layout and erases the source.
+It halts on every raw binary string within $7L^2+12L+9$ transitions,
+rejecting invalid pairs and odd suffixes
+(\path{PaperIVTokenReject1092.raw_decoder_bounded}).
+A fixed 54-state composition packs the two separated equal-width
+words and performs actual addition or comparison, with clock
+bounded by $12L^2+25L+13$ in the raw encoded input length
+(\path{PaperIVTokenChain1092.binary_arith_clock_bound}).
+There is also a fixed 22-state native parser that reads an arbitrary
+positive number $n$ of equal-width $k$-bit words from a prepared
+unary row-count, width and payload layout. It consumes the actual
+row counter, restores width between rows and preserves every bit
+in order. The native clock is at most $100(nk+n+k+4)^3$
+(\path{PaperIVPhysicalMultiwordBound1092.row_loop_polynomial}).
+The same fixed native loop is now total on every raw payload
+for positive count $n$, including short input, extra trailing bits,
+and width zero. At the single physical clock $100(nk+n+k+4)^3$
+it accepts exactly when the payload length is $nk$, and otherwise
+rejects. This coincides with success of the measured raw-word parser
+(\path{PaperIVPhysicalMultiwordTotal1093.native_parser_total},
+\path{PaperIVPhysicalMultiwordTotal1093.native_parser_rawWords}).
+The existing PNP self-delimiting pair decoder already provides the
+separated input and witness tape. The remaining general raw-query
+layout and multi-weight accumulation require further orchestration.
+
+The distinction between ordinary complexity and machine formalization
+is now explicit. The mathematical proof of Theorem~\ref{thm:count}
+uses standard computation and polynomial-time reductions.
+The kernel-checked class-level theorem
+\path{PaperIVClassBoundary1092.class_exact_boundary}
+isolates two remaining implementation premises: a clean polynomial-time
+native transducer computing the exact \texttt{nativeQuery} for each
+clocked verifier, and a native polynomial-clock implementation of the
+specified fixed-witness checker. Under precisely those two premises
+the native counting and modulo classes satisfy the claimed membership
+and hardness. No additional count-preservation assumption is needed.
+The remaining physical obligation is integration of the finite-state
+packing, routing, arithmetic and parser stages and generic compilation
+of the counted bit-pass programs. We do not infer a native runtime
+certificate from a polynomial output-size bound or bit-pass cost alone.
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,node distance=10mm,every node/.style={font=\small}]
+\node[draw,rounded corners,fill=orange!10,align=center,text width=32mm] (a) {Flat coefficient list\\length $d^N$};
+\node[draw,rounded corners,fill=blue!6,align=center,right=of a,text width=34mm] (b) {Named tower\\$N$ elementary steps};
+\node[draw,rounded corners,fill=green!9,align=center,right=of b,text width=31mm] (c) {One exact coordinate\\modulo $p$};
+\draw[->] (a)--node[above,font=\scriptsize]{compress}(b);
+\draw[->] (b)--node[above,font=\scriptsize]{query}(c);
+\node[below=5mm of c,align=center,font=\footnotesize] {Counting hardness};
+\node[below=5mm of a,align=center,font=\footnotesize] {Output-size barrier};
+\end{tikzpicture}
+\caption{Changing representation removes one size obstruction but may introduce
+a computational bottleneck for selected coordinate operations.}
+\end{figure}
+
+\section{Stationary tensor representations and algebraic relation ideals}\label{s:series}
+This section gives the separate model-dependent stationary-series result, and records the remaining curve-model work.
+A stationary one-letter matrix representation over a finite field is $s(n)=uA^nv$.
+Its finite Hankel blocks factor into a matrix of rows $uA^i$ times a matrix of columns
+$A^jv$; thus no invertible $(d+1)$-minor is possible for a $d$-state representation.
+The factorization is kernel-checked over semirings, and the no-left-inverse
+consequence over $\F_2$; over other fields the usual dimension argument
+gives the ordinary result. A fixed finite-field representation is eventually
+periodic.
+
+For irrational $\alpha\in(0,1)$, consider the mechanical word
+\[
+ s(n)=\lfloor(n+1)\alpha\rfloor-\lfloor n\alpha\rfloor.
+\]
+Its limiting proportion of ones is $\alpha$, precluding eventual periodicity.
+If $p/q<\alpha$ and $0<\alpha-p/q<1/(q(H+1))$, then
+$s(n)$ agrees with the rational mechanical word for all $0\le n\le H$:
+for every integer $k\le H+1$ the next integer above $kp/q$ is at least $1/q$ away,
+and the perturbation is smaller. The rational word is $q$-periodic, and its
+explicit cyclic permutation matrix of dimension $q$ gives a genuine stationary
+representation throughout the horizon.
+For the classical Liouville slope $\sum_{j\ge1}10^{-j!}$, these agreement horizons
+are superpolynomial in the literal periodic matrix code along an unbounded schedule.
+For binary indices use the explicitly defined faster schedule
+\[
+ E_0=1,\qquad E_{j+1}=10^{10^{E_j}},\qquad
+ \alpha=\sum_{j\ge0}10^{-E_j},\qquad q_j=10^{E_j},\quad
+ \frac{p_j}{q_j}=\sum_{k=0}^j10^{-E_k}.
+\]
+All approximants are strictly below $\alpha$. The exact verified horizon is
+$H_j=\lfloor q_{j+1}/(4q_j)\rfloor-1$. For every fixed $c$ and $j\ge c$,
+$2^{q_j^c}<H_j$, by the growth estimate
+$E_{j+1}\ge E_j+q_j^c+2$. Consequently the agreement horizon exceeds
+the binary magnitude of any input whose length is retained in the
+polynomial cut. This is why binary encoding does not defeat the model.
+The C1078 proof checks exact rational floor stability and actual supergrowth
+schedules, and standard nonexistence of finite stationary representations of the explicit ultra-approximable irrational word. The actual literal bounded old-language checker comprises a dense
+$\F_2$ matrix/vector code $E$ of dimension $q$, a full chronological
+matrix-product trace $W$, and a rectangular one-hot reference computation
+record $R$ for the explicitly capped unary-index target-bit algorithm.
+There is a shared bit $b$, and a reference-stage count $t$.
+The arithmetic algorithms use only bounded local checks; no real slope
+or matrix-power oracle occurs in these formulas.
+
+For clarity, the actual reference program on a standard input integer $n$
+starts with $(p,q)=(1,10)$. At each stage form the cap
+$C=2(n+1)q+1$ and the two clipped powers
+\[
+ u=\min(C,10^q),\qquad v=\min(C,10^u).
+\]
+If $v=C$, the next true denominator is greater than $2(n+1)q$.
+The strict approximation error is less than $2/q_{\rm next}$,
+so the rational floor difference at $n$ is the actual target bit.
+If $v<C$, both powers are exact and the next rational approximant is
+$(p(v/q)+1,v)$; here $q$ divides $v$.
+This continues until the first passing stage. A verified fuel bound
+$\operatorname{size}(n+1)+1$ suffices (at most
+$\operatorname{size}(n+1)+2$ stages), where $\operatorname{size}$ is binary
+length. Clipped powers are themselves checked by a binary
+exponent-halving recursion with clipped squares and a conditional
+multiply-by-ten. The certificate explicitly checks quotient/remainder
+and the two terminal floors. Neither unbounded exponentiation in the
+object language nor a supplied slope value is needed.
+
+The cut used below is equally explicit. Let $\mathcal U$ be the chosen
+nonprincipal ultrafilter on $\mathbb N$ and form the two-sorted
+ultrapower of standard numbers and finite binary strings. Retain the
+number classes $[f]_{\mathcal U}$ such that
+$f(j)\le q_j^c$ on a $\mathcal U$-large set for some fixed ordinary $c$.
+Retain all canonical string classes whose lengths belong to that
+initial segment; canonically marked strings are empty or end in a one.
+The cut is closed under addition and multiplication, downward closed,
+and includes all canonical strings of retained length, not just a
+selected family. Bounded formulas transfer by coordinatewise
+semantics and initiality. In the ultrapower a bounded comprehension
+witness has length at most its defining bound; it is therefore
+retained. The same argument using the standard polynomially bounded
+monotone circuit evaluation witness shows that the literal Cook--Nguyen
+$\TV=\V+\mathrm{MCVP}$ axiom is satisfied. These carrier, initial
+embedding, comprehension and MCVP statements are checked in
+\path{PaperIHorizonCut1072} and
+\path{PaperIHorizonCanonical1072.canonical_TV0}.
+
+
+\begin{theorem}[Literal stationary-representation independence]\label{thm:stationary}
+Let $\mathrm{Stat}$ be the closed literal old-language formula
+\[
+ \exists q,E\;[\mathrm{Valid}(q,E)\wedge
+ \forall n\;\exists t,b,R,W\,
+ (\mathrm{RefCheck}(n,t,b,R)\wedge\mathrm{TraceCheck}(q,n,b,E,W))].
+\]
+Here the index $n$ is a number-sort unary length, not an arbitrary
+binary magnitude. Both $\V$ and $\TV$ prove neither $\mathrm{Stat}$
+nor its negation.
+\end{theorem}
+\begin{proof}
+Every accepted reference record has the actual target sequence bit;
+every accepted stationary chronology has the actual product $uA^nv$.
+Completeness constructs both physical marked records with explicit
+polynomial bounds in the unary inputs and candidate dimension.
+In the standard canonical model, $\mathrm{Stat}$ is false because the
+actual target word of the ultra-approximable irrational slope is not
+eventually periodic, whereas every finite stationary representation
+over $\F_2$ is eventually periodic.
+In the canonical ultra length-initial cut, choose the nonstandard
+rational-cycle code of dimension $q_i$ along the fast approximants.
+Every retained number sequence $n_i$ is eventually bounded by a fixed
+power of $q_i$. The checked horizon exceeds this bound, and the actual
+cycle and reference bits agree eventually. The reference and stationary
+packed rows have explicit polynomial length bounds and canonical final
+markers, hence both are retained strings. Bounded absoluteness and
+coordinate transfer prove the literal checker conjunction for every retained
+number $n$ in that same model. The model therefore satisfies $\mathrm{Stat}$.
+Both standard and cut models satisfy $\V$ and $\TV$, and the two
+nonprovabilities follow by checked soundness.
+\end{proof}
+The exact syntax and semantic soundness/completeness, polynomial
+retention and opposite truth values of the closed sentence are checked in
+\path{PaperIVSeries1081ReferenceSound},
+\path{PaperIVSeries1081ReferencePack},
+\path{PaperIVSeries1081CandidatePack},
+\path{PaperIVSeries1081Sentence}, and
+\path{PaperIVSeries1081Independence.literal_independence_TV0}
+(with the separate $\V$ theorem). The binary-index coordinate agreement
+result has now been strengthened to actual binary-input syntax and
+polynomially sized witnesses on the candidate side. An arbitrary marked MSB-first
+binary word of length $\ell$ specifies the exponent, not a represented
+number variable of that magnitude. For an arbitrary dense $q$-state code,
+repeated squaring and the optional multiplication by the stationary matrix
+have actual local dot-product/parity rows; the two boundary vector products
+are included. The exact packed trace has length
+$(3\ell+3)q^2(q+1)+1$ and any passing trace returns the ordinary stationary
+scalar. Its canonical cut interpretation is checked for \emph{all} retained
+binary word families, including unrepresented magnitudes.
+A preliminary numerical-field-only serialization of the reference stage and
+recursive-power data has explicit cubic bound
+$(\ell+3)(6+8(3\ell+10))(3\ell+12)+1$ and exact field retrieval/retention.
+The literal binary-index totality sentence is the full old-language sentence
+\[
+\begin{split}
+ \mathrm{Stat}_{\mathrm{bin}}:\quad
+ \exists q\,\exists E\,\bigl[ \mathrm{Valid}(q,E)\wedge
+ \forall\ell\,\forall X\,(&|X|=\ell+1\wedge X[\ell]=1\\
+ {}\longrightarrow&\exists t,b,Y,W\,
+ (\mathrm{RefBin}(\ell,t,b,X,Y)\\[-2pt]
+ &{}\qquad\wedge\mathrm{TraceBin}(q,\ell,b,E,X,W)))\bigr].
+\end{split}
+\]
+Here $\mathrm{Valid}$ checks $q>0$ and a marked dense code of
+$q^2+2q+1$ bits, including its final marker, for $u,A,v$;
+the two bounded checker matrices enforce $b\in\{0,1\}$. The input
+$X$ contains $\ell$ payload bits and a final one marker.
+No number variable is required to equal the potentially much larger
+binary magnitude. The formula is instantiated and closed, not a schema
+of individual fixed-exponent formulas.
+ 
+\begin{theorem}[Literal binary-index stationary independence]\label{thm:stationary-binary}
+For the actual closed, old-language $\mathrm{Stat}_{\mathrm{bin}}$
+constructed above, both $\V$ and $\TV$ prove neither it nor its
+negation, without a complexity separation assumption:
+\[
+ T\nvdash \mathrm{Stat}_{\mathrm{bin}},\qquad
+ T\nvdash \neg\mathrm{Stat}_{\mathrm{bin}},\qquad
+ T\in\{\V,\TV\}.
+\]
+\end{theorem}
+
+\begin{proof}[Proof architecture]
+For every numerical input, fixed-width binary fields, ripple addition,
+bit comparison/equality, full-width schoolbook multiplication,
+halving and quotient/remainder are checked by actual bounded local
+formulas. The auxiliary multiplication witness has length
+$(3k+3)(2k+1)+1$, with every partial product, sum and carry checked.
+The reference formula uses $K=6\ell+30$ and $H=3\ell+10$, with
+$t\leq\ell+3$ stages. Define
+\[
+ A=\bigl(8+t(15+12H)+(2+t(10+4H))(3K+3)\bigr)(2K+1)+1.
+\]
+The explicit generated marked reference arena has exactly $A$ bits,
+which is $O(\ell^4)$; the earlier cubic bound concerns primary fields alone.
+Every accepted reference record, including one with arbitrary supplied
+auxiliary bits, has the correct target bit: the literal constant,
+arithmetic, clipping, recursive-power and stage-transition gates imply
+the decoded numerical topology. Conversely, all literal gates accept
+the generated arena, with exact input decoding, all carry and product
+rows, and exact marker. Since $A$ is polynomial in $\ell$, these
+witnesses remain represented in the canonical length cut.
+
+Thus the ordinary model refutes a finite stationary representation
+by aperiodicity, while the constructed polynomial-cut model admits the
+single code by coordinate agreement, with retained witnesses on all
+marked binary inputs. Soundness of bounded arithmetic gives both
+nonproofs. For the binary candidate, starting from the identity matrix, if a
+prefix has matrix $B$, the next bit updates it to $B^2$ or $B^2 A$.
+The full trace checks both matrix operations and selects the appropriate
+result, then checks the two boundary vector products.
+The same canonical cut supplies all represented strings, not just selected
+input families. The previous two reference obligations are now discharged.
+\end{proof}
+
+The complete formal dependencies include
+\path{PaperIVSeries1084ReferenceSound.literal_reference_sound},
+\path{PaperIVSeries1084BinaryIndependence.literal_reference_complete},
+and the closed machine-checked theorems
+\path{PaperIVSeries1084BinaryIndependence.binary_stationary_independence_TV0}
+and its $\V$ counterpart. The result concerns this precise finite-field
+stationary representation sentence, not arbitrary tensor
+representations, general Hankel rank, or $\Pcls\ne\NP$.
+In standard mathematics the literal sentence is equivalent to finite
+stationary representability: both complete packers accept whenever the
+representation gives the correct bit, and arbitrary accepted records
+are sound. This does not establish equivalence to every alternative
+formalization inside $\V$ or $\TV$.
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,every node/.style={font=\small},node distance=7mm]
+\node[draw,rounded corners,fill=blue!8,align=center,text width=112mm] (a)
+{Fixed literal $\mathrm{Stat}_{\mathrm{bin}}$: one finite stationary code,\\
+every marked binary input has two agreeing accepted records};
+\node[draw,rounded corners,fill=orange!14,align=center,text width=56mm,below=10mm of a,xshift=-34mm] (b)
+{Standard model\\all binary integers represented\\target aperiodic, finite code eventually periodic};
+\node[draw,rounded corners,fill=green!11,align=center,text width=56mm,below=10mm of a,xshift=34mm] (c)
+{Polynomial-length ultra cut\\
+$\ell_j\le q_j^c$, hence $n_j<2^{q_j^c}<H_j$\\
+one rational cycle agrees};
+\node[draw,rounded corners,align=center,text width=56mm,below=of b] (d)
+{$\mathrm{Stat}_{\mathrm{bin}}$ false\\$\V,\TV\nvdash\mathrm{Stat}_{\mathrm{bin}}$};
+\node[draw,rounded corners,align=center,text width=56mm,below=of c] (e)
+{$\mathrm{Stat}_{\mathrm{bin}}$ true\\$\V,\TV\nvdash\neg\mathrm{Stat}_{\mathrm{bin}}$};
+\draw[->] (a)--(b);\draw[->] (a)--(c);
+\draw[->] (b)--(d);
+\draw[->] (c)--node[midway,right,font=\scriptsize]{retained records}(e);
+\end{tikzpicture}
+\caption{Binary-index two-model independence. The cut retains all necessary
+reference and candidate records of polynomial length in the represented input size
+and matrix dimension, even when the integer encoded by the input is itself
+outside the number cut. The fast agreement horizon, not unary indexing, is
+essential.}
+\label{fig:binarymodels}
+\end{figure}
+
+A second related construction over characteristic two uses a robust lacunary
+series $B(t)$ of positive order and rare perturbation $A(t)$, with
+$U(t)=\sum_{j\ge0}B(t)^{3\cdot2^j}$. The formal identity $U^2+U=B^3$ follows by
+telescoping. There is an elementary exact finite-prefix coefficient construction of the
+unique positive-order root. The norm
+$a(z)^2+a(z)b(z)+z^3b(z)^2$ is nonzero when $(a,b)\ne(0,0)$ over a coefficient
+domain: either $2\deg a$ strictly dominates, or $3+2\deg b$ does.
+This gives actual nonzero coefficient certificates for reduced linear remainders,
+provided the robust series has the requisite mismatch bound. The checked C1077
+modules prove those finite root and norm kernels.
+
+The stronger intended model claim is that a fixed pair of series algebraically
+independent in the standard domain has in a chosen canonical model exactly the
+translated principal relation ideal $( (Y_2-a)^2+(Y_2-a)-Y_1^3 )$, where $a$
+is a retained nonstandard polynomial truncation of the rare perturbation.
+The nonstandard translation is essential. The smooth projective completion
+of the curve $u^2+u=z^3$ is genus one, hence nonrational even over an algebraic closure.
+Literal polynomial coefficient algorithms, nonstandard transport and exact
+relation-ideal equality must be fully verified before claiming an end-to-end
+Lean independence theorem for this statement. This strand may merit its own
+manuscript.
+
+\section{Open research directions}
+The exact results suggest three paths that do not rely on assuming
+$\Pcls\ne\NP$ resolves the logical questions.
+First, seek natural geometric witnesses whose length is polynomial in their input
+but whose existence is unprovable in theories stronger than the modular
+weak fragments. The chart-only and high-degree flat examples separate
+different resources; a new theorem must fix the actual encoding.
+Second, turn Theorem~\ref{thm:internal-loc} into a total-search
+proof-strength comparison for explicitly described acyclic circuits
+and provably total source evaluators. The certificate equivalence itself
+does not prove such totality, nor does an ordinary completeness reduction
+by itself settle which arithmetic theory can prove it.
+Third, identify broader families of tensor representations for which
+agreement horizons and boundedly checkable records can be retained
+simultaneously. The stationary example demonstrates why an
+external identity or finite-field rank bound alone is insufficient.
+The translated-curve relation problem above remains a separate,
+uncompleted model-theoretic question.
+
+The general challenge is to find representation-invariant obstacles:
+a negative result about longer certificates does not exclude short
+equivalent formulations. The compact-versus-flat comparison and the
+binary-index stationary construction show two ways of confronting
+that issue for precise representations, rather than claiming an
+all-formulations theorem.
+
+\section{Verification scope and limitations}
+\begin{center}\small
+\begin{tabular}{p{0.30\linewidth}p{0.61\linewidth}}
+\toprule
+Claim & Current verification status\\
+\midrule
+Flat $\F_5$ record independence & Squaring, normalized two-string three-local quotient and genuine no-factor field certificate nonproofs in $\V,\TV$ checked. The two latter sentences also have checked literal formed binary-calculus and true universal term-bounded-extension nonproofs.\\
+Compact descriptor & Genuine named quadratic tower, literal $\V$ comprehension, exact ordinary semantics and same-input nonstandard cut contrast checked.\\
+Matched geometry and degree & General finite-field binomial irreducibility, minimal field and exact point count, actual affine and copied Jacobian determinant, all-matched rows and quadratic extension checked. Not a new internal bounded totality result.\\
+Opposite-prime rank-only & Open-formula and closed universal nonproofs in the precise fixed-power schemes checked directly. General bounded rank--point equivalence checked.\\
+Sparse PLS points & Actual original-source LOC certificate compiler, common padding, selected-cost comparator and exact sparse rank-only equivalence in bare $\V$ checked. Standard typed LOC serialization, evaluation and local optimum correctness checked. Arbitrary circuit totality and PLS independence not claimed.\\
+Compact coordinate & Actual all-input binary parsimonious CNF-to-coordinate reduction, no-wrap parser/verifier, genuine field queries, full native-verifier count reduction and CRT oracle protocol checked in measured bit-pass semantics. Complete single-tape clock witnesses remain external.\\
+Stationary / curve models & Closed literal unary- and binary-index stationary representation independence in $\V,\TV$ verified; actual reference and candidate gates and generated polynomial-size witnesses checked. Curve ideal remains separate.\\
+\bottomrule
+\end{tabular}
+\end{center}
+We explicitly do not claim new unrestricted tensor rank lower bounds, a proof
+of $\Pcls\ne\NP$, or independence of that statement from arbitrary formulations
+or stronger theories. The three exact nonproof mechanisms are distinct.
+The flat large-degree example demonstrates a storage barrier for a literal output;
+the opposite-prime example demonstrates a computational restriction with feasible
+witness sizes; and the stationary example uses a sequence agreement horizon
+with retained reference and candidate certificates. The coordinate hardness connects compact algebraic representation
+to conventional counting complexity. Generalizing these to natural tensor totalities
+in polynomial-time arithmetic is the main open objective of this work.
+The final proof-coverage review distinguishes exact kernel-checked
+model and certificate statements, ordinary mathematical consequences
+(such as the projective interpretation of a checked nonsingular chart),
+and the remaining physical native implementation hypotheses in the
+counting-complexity interface. The ordinary complexity proof does not
+require this particular single-tape realization, but the native-model
+Lean class theorem still does. All Lean sources and proof status are
+linked by the Cycle 1093 theorem ledger, exact-source audit and independent
+kernel replay. The work is preliminary; novelty beyond the specific combinations stated here
+requires comparison and expert review.
+
+{\small\begin{thebibliography}{20}
+\bibitem{cn} S.~Cook and P.~Nguyen. \emph{Logical Foundations of Proof Complexity}.
+Cambridge, 2010. \href{https://doi.org/10.1017/CBO9780511676277}{Publisher DOI}.
+\bibitem{cf} S.~Cook and L.~Fontes. Formal theories for linear algebra.
+\emph{Logical Methods in Computer Science}, 2012.
+\href{https://lmcs.episciences.org/716}{Journal article}.
+\bibitem{smolensky} R.~Smolensky. Algebraic methods in the theory of lower bounds
+for Boolean circuit complexity. STOC, 1987.
+\href{https://doi.org/10.1145/28395.28404}{DOI}.
+\bibitem{jj} R.~Jalali and O.~Je\v{z}il. Feasibility of primality in bounded arithmetic.
+\emph{Forum of Mathematics, Sigma}, 2026.
+\href{https://doi.org/10.1017/fms.2026.10194}{DOI}.
+\bibitem{agr} M.~Aldi, S.~Gharibian and D.~Rudolph. An unholy trinity: TFNP,
+polynomial systems, and the quantum satisfiability problem. ITCS, 2026.
+\href{https://doi.org/10.4230/LIPIcs.ITCS.2026.7}{Proceedings}.
+\bibitem{gksz} M.~G\H{o}\H{o}s, P.~Kamath, K.~Sotiraki and M.~Zampetakis.
+On the complexity of modulo-$q$ arguments and the Chevalley--Warning theorem. CCC, 2020.
+\href{https://doi.org/10.4230/LIPIcs.CCC.2020.19}{Proceedings}.
+\bibitem{jpy} D.~S.~Johnson, C.~H.~Papadimitriou and M.~Yannakakis. How easy
+is local search? \emph{Journal of Computer and System Sciences}, 1988.
+\href{https://doi.org/10.1016/0022-0000(88)90046-3}{DOI}.
+\bibitem{bk} S.~Buss and J.~Kraj\'{i}\v{c}ek. An application of Boolean complexity
+to separation problems in bounded arithmetic.
+\href{https://doi.org/10.1112/plms/s3-69.1.1}{Proceedings of the London Mathematical Society, 1994}.
+\bibitem{kp} P.~Koiran and S.~Perifel. The complexity of two problems on arithmetic circuits.
+\emph{Theoretical Computer Science}, 2007.
+\href{https://doi.org/10.1016/j.tcs.2007.08.008}{DOI}.
+\bibitem{cp} J.~W.~Carlyle and A.~Paz. Realizations by stochastic finite automata.
+\emph{Journal of Computer and System Sciences}, 1971.
+\href{https://doi.org/10.1016/S0022-0000(71)80005-3}{DOI}.
+\bibitem{nc} P.~Nguyen and S.~Cook. Theories for TC0 and other small complexity classes.
+\emph{Logical Methods in Computer Science}, 2006.
+\href{https://doi.org/10.2168/LMCS-2(1:3)2006}{DOI}.
+\bibitem{ln} R.~Lidl and H.~Niederreiter. \emph{Finite Fields}, Theorem 3.75.
+\href{https://www.cambridge.org/core/books/abs/finite-fields/polynomials-over-finite-fields/37F7A7A02B180011F26F2E863A58BAD4}{Publisher chapter}.
+\bibitem{bravyi} S.~Bravyi. Efficient algorithm for a quantum analogue of 2-SAT (2006).
+\href{https://arxiv.org/abs/quant-ph/0602108}{Preprint}.
+\bibitem{laumann} C.~Laumann, A.~L\"auchli, R.~Moessner, A.~Scardicchio and S.~Sondhi.
+Product, generic, and random generic quantum satisfiability. \emph{Phys. Rev. A}, 2010.
+\href{https://doi.org/10.1103/PhysRevA.81.062345}{DOI}.
+\bibitem{sazonov} V.~Sazonov. A logical approach to the problem P versus NP? MFCS, 1980.
+\href{https://doi.org/10.1007/BFB0022533}{DOI}.
+\bibitem{bm} J.~Byd\v{z}ovsk\'y and M.~M\"uller.
+Polynomial time ultrapowers and the consistency of circuit lower bounds.
+\href{https://www.dmg.tuwien.ac.at/bydzovsky/ultra_M_30_5.pdf}{Author manuscript}.
+\bibitem{wrank} M.~Garl\'{i}k, S.~Gryaznov, H.~Ren and I.~Tzameret.
+The Weak Rank Principle: Lower Bounds and Applications. STOC, 2026.
+\href{https://arxiv.org/abs/2608.08760}{Author manuscript}.
+\bibitem{metaalg} M.~Garl\'{i}k, S.~Gryaznov, J.~Lu, R.~Santhanam and I.~Tzameret.
+Meta-Mathematics of Algebraic Complexity. LICS, 2026.
+\href{https://doi.org/10.4230/LIPIcs.LICS.2026.49}{Proceedings}.
+\bibitem{mh} M.~Morse and G.~Hedlund. Symbolic Dynamics II. Sturmian Trajectories.
+\emph{American Journal of Mathematics}, 1940.
+\href{https://doi.org/10.2307/2371431}{DOI}.
+\bibitem{kut} M.~Kuty\l{}owski. Finite automata, real time processes and counting problems in bounded arithmetics.
+\emph{Journal of Symbolic Logic}, 1988.
+\href{https://doi.org/10.2307/2274442}{DOI}.
+\end{thebibliography}}
+\end{document}
