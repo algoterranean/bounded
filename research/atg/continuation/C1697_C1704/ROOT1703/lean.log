@@ -1,0 +1,4 @@
+'ROOT1703.existential_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1703.forall_exists_reflect' does not depend on any axioms
+'ROOT1703.all_old_omissions_preserve' does not depend on any axioms
+'ROOT1703.verifier_must_change' does not depend on any axioms

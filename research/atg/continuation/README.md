@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1697_C1704 synthesis](C1697_C1704/SYNTHESIS.md) — all-model existential-elementary coNP verifier extension and Π₂-open conservation; standard-degree boundaries.
+
 - [C1689_C1696 synthesis](C1689_C1696/SYNTHESIS.md) — primary novelty audit, stronger U_FP protected coNP model; standard machine proof schemas.
 
 - [C1681_C1688 synthesis](C1681_C1688/SYNTHESIS.md) — existential-code NP=coNP independence under NP≠coNP and direct deterministic barriers.

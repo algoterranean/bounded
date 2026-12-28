@@ -1,3 +1,12 @@
+# Cycle 1704 — All-model verifier extension and open-search conservation
+
+- [Loop 1697–1704 synthesis](continuation/C1697_C1704/SYNTHESIS.md), [8 claims](continuation/C1697_C1704/MASTER_CLAIMS.csv), [independent X1704 audit](continuation/C1697_C1704/X1704/AUDIT.md).
+- ROOT1703: every model of every universal-open LPV extension of PV₁ has an existential-elementary extension satisfying the same internal-variable-degree NCO_op, even NCO_safe with unbounded acceptance soundness. No hardness assumption; all old universal open facts and witness omissions preserved. Π₂-open conservativity (no new open total search principles), hence conditional independence over U_FP under NP≠coNP; specific bounded-certificate variant under P≠NP, not original deterministic D. Under P≠NP theory with NCO_safe is not bounded-model-complete.
+- R1700 closest primary result Krajíček LMCS 2026 Thm2.1 already equates all fixed-checker omissions to extension falsifiability, not same-verifier existential-elementary extension. No priority claim. A1697/D1698 fixed-degree actual soundness windows also omit every fixed sound checker; L1699 exact cut-stability criterion. G1701/Z1702 full-record fixed-degree and standard-code obstruction, sequential advice route would collapse PH. Fixed standard code+input bound and original D open.
+- User prioritized protected result; continue manuscript-grade proof and exact bounded witness selection, not alternate syntax cosmetics. No remote push.
+
+---
+
 # Cycle 1696 — Primary novelty audit and true-universal protected coNP model
 
 - [Loop 1689–1696 synthesis](continuation/C1689_C1696/SYNTHESIS.md), [8 claims](continuation/C1689_C1696/MASTER_CLAIMS.csv), [independent X1696 audit](continuation/C1689_C1696/X1696/AUDIT.md).

@@ -1,0 +1,4 @@
+'A1697.protected_reflection' does not depend on any axioms
+'A1697.positive_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1697.negative_mismatch' does not depend on any axioms
+'A1697.bounded_exists_restrict' does not depend on any axioms

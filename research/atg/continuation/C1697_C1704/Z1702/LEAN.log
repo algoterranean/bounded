@@ -1,0 +1,5 @@
+'Z1702.guarded_sound' does not depend on any axioms
+'Z1702.protected_guard_impossible' does not depend on any axioms
+'Z1702.rank_header_bound' depends on axioms: [propext, Quot.sound]
+'Z1702.select_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1702.table_outside_failure' does not depend on any axioms
