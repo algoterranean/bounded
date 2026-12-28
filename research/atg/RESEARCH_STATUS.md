@@ -1,3 +1,14 @@
+# Cycle 1320 — global proof normalization and exact hard-key constraints
+
+- [Loop 1313–1320 synthesis](continuation/C1313_C1320/SYNTHESIS.md), [29 claim records](continuation/C1313_C1320/MASTER_CLAIMS.csv), [X1320 audit](continuation/C1313_C1320/X1320/NOTE.md).
+- ROOT1319 unconditional logical substitution of any alleged winning native KPT disjunction: cache one record per exact raw key. With genuine responses and first-key candidate checking, failure reduces to first valid-witness upgrade at earlier real NO. No unrestricted causal recovery established.
+- R1316 raw unary distinct-variable bounds: hypothetical FP hard-pair sampler above log² d, every genuine winning failure against variable-threshold actual E_d exceeds Ω(d log N) variables and Ω(d² log² d) bits; direct subcritical refuter impossible. Universal syndetic hardness plus padding still compatible with polylog sampler.
+- G1315 exact whole-clock finite-period affine streaming menus; Z1318 finite-information-cut/source fragment and failure-preserving witness cover; A1313 restricted arbitrary-alternative domain-preserving normalization obstruction, including unconditional time-diagonal hidden list; L1314 arbitrary-word safe-equivalence undecidability.
+- E1317 fresh actual original source status → normalized gate → native raw SAT verifier integration, with original_ready; remaining represented variable-code serializer separate. 63 source theorem declarations checked, including 32-module root replay (final execution controls checked separately); no general independence theorem.
+- No push. Next priority: prove an early, failure-preserving candidate cover for the first valid upgrade of a globally normalized actual proof, not broad speculative premises.
+
+---
+
 # Cycle 1312 — proving exact causal subconditions for restricted source learners
 
 - [Loop 1305–1312 synthesis](continuation/C1305_C1312/SYNTHESIS.md), [30 claim records](continuation/C1305_C1312/MASTER_CLAIMS.csv), [X1312 audit](continuation/C1305_C1312/X1312/NOTE.md).

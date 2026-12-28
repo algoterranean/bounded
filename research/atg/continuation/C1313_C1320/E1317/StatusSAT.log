@@ -1,0 +1,12 @@
+true
+false
+true
+false
+false
+'ATG.PaperII.StatusSAT1317.positive_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.originalCode_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.original_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.runtime_status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.positiveCode_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.report_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusSAT1317.positive_runs' depends on axioms: [propext, Classical.choice, Quot.sound]

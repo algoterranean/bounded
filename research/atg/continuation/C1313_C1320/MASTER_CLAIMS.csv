@@ -1,0 +1,30 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1313.1,1,A,X,Actual raw grammar fact,PaperII,Tagged clauses with two polarity orders,2^v distinct keys; actual all-zero valid assignment,A1313/NOTE.md
+A1313.2,1,A,X,Restricted actual native protocol,"R1309,Z1310",External synchronized native compiler and designated query domain,Unique NO key G_y encodes hidden SAT witness,A1313/NOTE.md
+A1313.3,1,A,X,Conditional alternative-learner obstruction,"A1313.1,A1313.2",P≠NP and compact predictable all-YES projections; log leakage; same domain,No alternative winning compact learner on local protocol,A1313/NOTE.md
+A1313.4,1,A,X,Scope,A1313.3,Full hypothetical target proof may rewrite domain,No generic full target proof impossibility,A1313/NOTE.md
+A1313.5,1,A,X,Restricted unconditional diagonal obstruction,A1313.3,Explicit time-diagonal hidden word and domain-preserving subexponential learner,All-YES candidate list misses selected word; full target unaffected,A1313/NOTE.md
+L1314.1,1,L,X(self),Computability obstruction,ROOT1311,Arbitrary word semantic equivalence,Safe Boolean term equivalence not r.e.,L1314/NOTE.md
+L1314.2,1,L,X(self),Proof-normalization undecidability,L1314.1,Ordinary PV-provable safe equivalence on all words,Existence r.e. but undecidable; uniform FP evaluator obstructed,L1314/NOTE.md
+L1314.4,1,L,X(self),Ground proof conversion,ROOT1264,Certified finite disjunction and actual ground false instance,PV valuation yields concrete contradiction without global compiler proof,L1314/NOTE.md
+G1315.1,1,G,X,Actual pinned native clock identity,PaperI,Genuine capped clock,Rows exact zero runs separated by single 1,G1315/NOTE.md
+G1315.2,1,G,X,Exact finite menu theorem,G1315.1,Numeric zero-map transient s and period p; compact operations,O(ds+dp) coherent adaptive whole-clock fold summaries,G1315/NOTE.md
+G1315.3,1,G,X,Algebraic periodicity certificate,G1315.2,Fixed characteristic ℓ; M^s(M−I)^r=0,p=ℓ^ceil(logℓ r)≤ℓr gives exact periodicity,G1315/NOTE.md
+G1315.4,1,G,X,Unconditional restricted learner nonproof,"G1315.3,G1307",Whole-clock folds and bounded other observations,Global polynomial menu defeats old Q; no general normalization,G1315/NOTE.md
+R1316.1,1,R,X,Raw grammar quantitative bound,PaperII,Distinct unary variable names,v=O(√N); brute force only occurring variables,R1316/NOTE.md
+R1316.2,1,R,X,Necessary proof consequence,"ROOT1287,R1316.1",Hypothetical winning proof; fixed partial finder A,All-large FP genuine A-missed sampler above c log² d,R1316/NOTE.md
+R1316.3,1,R,X,Exact self-refuting resource obstruction,R1316.1,Uniform direct refuter below subcritical physical clock,Direct fail selector impossible in stated budget; no KPT flattening,R1316/NOTE.md
+R1316.5,1,R,X,Necessary variable threshold,R1316.1,Actual truth-through-v native adversary and winning learner,"Failure v>Ω(d log N), N>Ω(d² log² d)",R1316/NOTE.md
+R1316.7,1,R,X,Calibration,"R1316.2,R1293",Syndetic hardness of every fixed FP finder,Padding permits polylog sampled hard pairs; no expected-hardness contradiction,R1316/NOTE.md
+E1317.1,1,E,X,Lean actual native gate composition,"E1308,PaperIIFiniteList","Legal D, normalized tagged candidate, actual horizon",Reject bypasses D; accept enters state0 at +5 offset,E1317/NOTE.md
+E1317.2,1,E,X,Lean actual native SAT verifier,"E1317.1,DynamicVerifier",Real raw candidate and status,"Exact b AND rawV(F,a) native verdict",E1317/NOTE.md
+E1317.3,1,E,X,Lean original source path integration,"E1300,E1317.2,DynamicPositive","Legal H, actual source first terminal and time slack",Original status flag to strip gate and raw Val; original_ready,E1317/NOTE.md
+E1317.4,1,E,X,Scope,E1317.3,Variable WRep extended source serializer separate,No full independence formalization,E1317/NOTE.md
+Z1318.1,1,Z,X,Exact finite-information menu theorem,"Z1310,G1307",DAG cut; finite label range and compact decoder,Enumerate whole-history predicates or certified affine output fibers,Z1318/NOTE.md
+Z1318.2,1,Z,X,Restricted source learner nonproof,"Z1318.1,Z1310",Same actual wrapper and bounded semantic patch cover,All true candidate paths covered; no HALF-GAP,Z1318/NOTE.md
+Z1318.3,1,Z,X,Typed source proof extraction,Z1318.1,Opaque universal signature including finite outputs,Herbrand substitutions preserve typed class; ordinary axioms not automatically typable,Z1318/NOTE.md
+Z1318.5,1,Z,X,Failure-preserving cover theorem,Z1318.2,Exact next raw F and candidate list with some valid witness when actual supplied w verifies,No need to recover exact late witness words,Z1318/NOTE.md
+ROOT1319.1,1,ROOT,X,Exact witness-independent factorization,"ROOT1264,PaperII",Old Q branch definitions,Q=R∧(N→¬Val); empty physical witness universally invalid,ROOT1319/NOTE.md
+ROOT1319.2,1,ROOT,X,Unconditional global proof rewrite,ROOT1319.1,Any certified Herbrand disjunction; raw-key cache,One external record per distinct key; substitute aliases,ROOT1319/NOTE.md
+ROOT1319.3,1,ROOT,X,Necessary normalized failure type,"ROOT1319.2,ROOT1287",Actual staged first-key candidate checking,Failure is valid witness upgrade of previous genuine NO; recovery open,ROOT1319/NOTE.md
+X1320.1,1,X,X,Independent audit,"A1313,G1315,R1316,E1317,Z1318,ROOT1319",Explicit external compiler caveats,Scoped results reviewed; L1314 self-audited,X1320/NOTE.md

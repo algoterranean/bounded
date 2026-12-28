@@ -1,0 +1,5 @@
+'Z1318.expand_covers' depends on axioms: [propext, Quot.sound]
+'Z1318.decoder_covers' depends on axioms: [propext, Quot.sound]
+'Z1318.opaque_boolean_covered' depends on axioms: [propext]
+'Z1318.projected_candidate' depends on axioms: [propext, Quot.sound]
+'Z1318.witness_failure_cover' does not depend on any axioms

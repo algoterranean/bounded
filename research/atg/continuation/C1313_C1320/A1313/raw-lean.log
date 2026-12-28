@@ -1,0 +1,4 @@
+'A1313.tagged_width' depends on axioms: [propext, Quot.sound]
+'A1313.tagged_zero' depends on axioms: [propext, Quot.sound]
+'A1313.tagged_clause_at' depends on axioms: [propext, Quot.sound]
+'A1313.tagged_distinct_at' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,6 @@
 # ATG continuation research record
 
+- [C1313_C1320 synthesis](C1313_C1320/SYNTHESIS.md)
 - [C1305_C1312 synthesis](C1305_C1312/SYNTHESIS.md) — safe clock/trace, causal checkpoint and observable source class theorems.
 
 - [C1297_C1304 synthesis](C1297_C1304/SYNTHESIS.md) — OWF barrier to CGL, projected-rank recovery and exact observation/source flag.
