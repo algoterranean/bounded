@@ -1,0 +1,2 @@
+'ATG.PaperII.ModeBodyLive1454.pair_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeBodyLive1454.live' depends on axioms: [propext, Classical.choice, Quot.sound]

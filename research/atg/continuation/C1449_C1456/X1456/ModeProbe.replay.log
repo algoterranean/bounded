@@ -1,0 +1,2 @@
+'ATG.PaperII.ModeProbe1454.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeProbe1454.live' depends on axioms: [propext, Quot.sound]

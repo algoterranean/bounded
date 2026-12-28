@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1449_C1456 synthesis](C1449_C1456/SYNTHESIS.md) — graded hard minimum paths, actual transformed neutral obstruction.
+
 - [C1441_C1448 synthesis](C1441_C1448/SYNTHESIS.md) — two-prime actual source exclusivity and exact global lattice split.
 
 - [C1433_C1440 synthesis](C1433_C1440/SYNTHESIS.md) — constant-gap SAT arithmetic comparison, native transcript and finite witness trace.

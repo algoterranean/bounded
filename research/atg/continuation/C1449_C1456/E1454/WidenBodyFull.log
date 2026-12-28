@@ -1,0 +1,4 @@
+'ATG.PaperII.WidenBodyFull1454.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidenBodyFull1454.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidenBodyFull1454.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidenBodyFull1454.elapsed_bound' depends on axioms: [propext, Quot.sound]

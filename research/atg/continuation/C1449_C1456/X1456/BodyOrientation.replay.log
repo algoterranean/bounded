@@ -1,0 +1,3 @@
+'ATG.PaperII.BodyOrientation1454.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BodyOrientation1454.ready_ext' does not depend on any axioms
+'ATG.PaperII.BodyOrientation1454.width_two' depends on axioms: [propext, Quot.sound]
