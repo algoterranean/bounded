@@ -1,0 +1,34 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+L1265.1,1,L,X,Conditional premise refinement,"ROOT1256,ROOT1264",Existing half-height slow finder i.o.; fixed-level accelerated recovery i.o.,"IO-T_iter-US implies HALF-GAP-US, which implies GAP proof sufficiency; no strictness known",L1265/NOTE.md
+L1265.2,1,L,X,Exact actual-checker failure classification,L1265.1,"Same actual fixed E, genuine old Q and literal clock",Only a genuine NO with submitted valid witness can fail Q; every actual YES safe for raw key,L1265/NOTE.md
+A1266.2,1,A,G X(self),Exact computational equivalence,ROOT1256,Tally NP and T_iter closure with padded promise,IO iff decision non-immunity and promised witness accessibility,A1266/NOTE.md
+A1266.3,1,A,G X(self),Relative barrier,A1266.1,Oracle-relative verifier relations,P≠NP compatible with failure of either individual component; no global independence claim,A1266/NOTE.md
+A1266.6,1,A,X(self),Exact information equivalence,ROOT1256,Conditional Levin Kt; polynomial time verification,Equivalent low-Kt witness recovery bound; unbounded conditional K constant,A1266/NOTE.md
+G1267.1,1,G,X,Explicit relative compatibility,Allender generic-oracle facts,Finite conditions; relative P languages,Oracle with P≠NP and ordinary IO-US,G1267/NOTE.md
+G1267.2,1,G,X,Explicit relative incompatibility,G1259,Random hidden singleton; relative relation; optional E hardness,P≠NP with every fast randomized or deterministic recovery eventually failing,G1267/NOTE.md
+G1267.3,1,G,X,Conditional derandomization equivalence,IW PRG,E a.e. exponential deterministic circuit hardness,Randomized IO with small verifiable success equivalent to deterministic IO,G1267/NOTE.md
+G1267.4,1,G,X,Scope discipline,"G1267.1,G1267.2",Oracle-relative verifier semantics,No ordinary raw-CNF simulation of arbitrary oracle queries or literal D oracle model,G1267/NOTE.md
+G1267.5,1,G,PI,Relative GAP-IO barrier,"L1265,G1267.2",Unique secret subpower length dominates all fixed T_iter log rates,Slow exhaustive finder exists but fast recovery fails with P≠NP relative,G1267/NOTE.md
+E1268.1,1,E,PI,Lean-checked actual native transport,"E1247,E1255,E1263",Literal candidate frame and genuine physical configs,Candidate and advice preserved through exact stem steps,E1268/NOTE.md
+E1268.2,1,E,PI,Lean-checked actual full trajectory,E1268.1,Actual native loader/stage/append and sufficient horizon,Exact original initial-to-raw-pair body in |w|+3|a|+3|F|+8 steps,E1268/NOTE.md
+E1268.3,1,E,PI,Compiler scope,E1268.2,Literal rather than dynamic candidate,No full solver dispatch or variable-code cutoff claimed,E1268/NOTE.md
+E1268.4,1,E,PI,Pinned source audit,"DynamicVerifier,DynamicPositive,DynamicConfigIndexFull,DynamicTraceAssemblyExact",Prior source inspected; not heavy fresh rebuild,"Reuse actual generated-input composition, dynamic verifier and explicit variable decision-code traces",E1268/NOTE.md
+R1269.1,1,R,PI,Conditional exact reduction,"Shaltiel-Umans,Klivans-van Melkebeek",H_SV exponential nondeterministic circuit hardness in E,IO iff weak promise-unique selector (no global UP promise),R1269/NOTE.md
+R1269.2,1,R,PI,Conditional sufficient premise,R1269.1,H_SV plus sparse coNP infinite-set low-Kt profile,IO via enumeration/projection without testing uniqueness,R1269/NOTE.md
+R1269.3,1,R,PI,Stronger sufficient assumption,Bogdanov-Trevisan,Deterministic average-case search on polynomial support samplers,"All-positive unary search in P, not implied by P≠NP",R1269/NOTE.md
+R1269.4,1,R,PI,Worst-case calibration,P≠NP,Ordinary SAT search and finite solver lists,Joint hard instances; padded exhaustive generation makes retrieval easy,R1269/NOTE.md
+Z1270.1,1,Z,X,Conditional stronger vocabulary,"ROOT1256,ROOT1264",Ordinary IO; fixed # adaptive NP queries per term,"Nonproof in true universal bounded-query vocabulary, not named full T2^1",Z1270/NOTE.md
+Z1270.4,1,Z,X,Conditional deterministic term extension,ROOT1256,Ordinary IO and fixed T_iter term rates,Staged nonproof with deterministic iterated-time queries,Z1270/NOTE.md
+Z1270.5,1,Z,PI,Conditional proof-specific oracle batch extension,Z1270.1,Arbitrary polynomial nonadaptive query batches; fixed # distinct unsolved positives,Ordinary IO gives all true answers on infinite refined degrees,Z1270/NOTE.md
+ROOT1271.1,1,ROOT,X,Exact worst-case characterization,Levin Kt,Polynomial SAT witness verifiability,P≠NP iff infinitely many formulas exceed every fixed logarithmic conditional Kt threshold,ROOT1271/NOTE.md
+ROOT1271.2,1,ROOT,X,Exact IO information characterization,ROOT1256,Fixed iterated-time class,IO iff low conditional Kt witness bound infinitely often per fixed generator,ROOT1271/NOTE.md
+ROOT1271.3,1,ROOT,X,Premise comparison,"ROOT1271.1,ROOT1271.2,G1267",Oracle-relative comparison,No implication from worst-case hardness to unary accessible witnesses established,ROOT1271/NOTE.md
+ROOT1271.4,1,ROOT,X,Resource obstruction,ROOT1256,Literal degree input d and original clock,Arbitrary poly(d) learner formula may require brute-force time beyond clock; not general proof,ROOT1271/NOTE.md
+X1272.1,1,X,PI,Independent audit,"L1265,Z1270,ROOT1271,G1267",External math scope; A1266 self-audit only,Failure-free masking and stage bounds pass outline audit; no unconditional theorem,X1272/NOTE.md
+L1265.3,1,L,X,Conditional mathematical theorem,"L1265.1,L1265.2,ROOT1264",HALF-GAP-US; exact actual native checker and fixed KPT learner,Adaptive failure-free mask induction defeats all fixed learners; conditional TPV/PV1 independence given P≠NP,L1265/NOTE.md
+L1265.4,1,L,X,Mathematical resource bound,"ROOT1256,L1265.3",Original padded scale; fixed finite stages,Full later genuine interaction fits half-height slow rate on all unary indices,L1265/NOTE.md
+L1265.5,1,L,PI,Relative barrier,"L1265.1,G1267",Random half-height unique secrets in oracle relations,"Slow always succeeds, fast eventually fails, relative P≠NP; not raw ordinary CNF",L1265/NOTE.md
+A1266.1,1,A,G X(self),Computational closure,T_iter,Fixed finite tower rates with polynomial overhead,Padded relation and time closure,A1266/NOTE.md
+A1266.4,1,A,G X(self),Relative promise counterexample,A1266.2,"Known positive domain, oracle-verifier only",Promised witness access may fail despite P≠NP,A1266/NOTE.md
+Z1270.2,1,Z,X,Mathematical finite flattening,Z1270.1,Fixed q adaptive NP calls,"Fixed finite substage slots, exact physical records and refinement",Z1270/NOTE.md
+Z1270.3,1,Z,X,Mathematical deterministic recovery,Z1270.2,Ordinary IO-T_iter-US,"Ordinary FP unary generator at every slot, true oracle bits selected",Z1270/NOTE.md

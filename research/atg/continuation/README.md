@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1265_C1272 synthesis](C1265_C1272/SYNTHESIS.md) — weaker conditional premise, exact decomposition, relative barriers, compiler progress.
+
 Public baseline is the verified published a43302e. The local branch contains ordinary Markdown notebooks, source and verification artifacts. A workspace reset on December 28, 2026 required recovery from earlier private files and retained research context; see [RECOVERY_STATUS.md](RECOVERY_STATUS.md). No remote push has occurred. Recent loop summaries:
 
 - [C1257_C1264 synthesis](C1257_C1264/SYNTHESIS.md)

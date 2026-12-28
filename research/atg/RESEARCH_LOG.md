@@ -1,3 +1,13 @@
+# Cycle 1272 — targeted recovery speedup replaces blanket witness-access hypothesis
+
+- [Loop 1265–1272 synthesis](continuation/C1265_C1272/SYNTHESIS.md), [33 claim records](continuation/C1265_C1272/MASTER_CLAIMS.csv), [X1272 audit](continuation/C1265_C1272/X1272/NOTE.md).
+- L1265 proves old literal D independence in TPV/PV1 under P≠NP + HALF-GAP-US: only already recoverable unary families need a slow-to-fast speedup. A simpler stronger sufficient GAP-IO antecedent allows any subpower-exponential recovery. Actual delayed failed Q yields the slow finder, finite failure-free masks remove all failures without requiring semantically correct NO when no witness appears. IO-T_iter-US implies both; strictness unproved.
+- A1266 exact tally decision non-immunity + promised witness-access equivalence; ROOT1271 exact conditional Levin Kt worst-case versus infinite-family recovery profiles; G1267 explicit relative barrier even GAP-IO, plus randomized/derandomization decomposition; R1269 deterministic list isolation reduces IO to weak promise-unique recovery under strong E circuit hardness. No P≠NP-only derivation.
+- Z1270 ordinary IO suffices for bounded adaptive NP-query term vocabulary and bounded unresolved-positive nonadaptive batches, not unrestricted T₂¹. E1268 actual literal initial-to-pair trajectory; pinned generated-input, DynamicVerifier and variable decision-code trace pipeline reuse. Fresh 28 Lean declaration replay and eight actual finite controls passed, no complete independence formalization.
+- Canonical Markdown/source in local branch; no GitHub push. Next focus on proof-specific or independently motivated speedup, no unrelated geometric/tower variants.
+
+---
+
 # Cycle 1264 — conditional independence in stronger theories and recovery
 
 - [Loop 1257–1264 synthesis](continuation/C1257_C1264/SYNTHESIS.md), [claim ledger](continuation/C1257_C1264/MASTER_CLAIMS.csv), [audit](continuation/C1257_C1264/X1264/NOTE.md).

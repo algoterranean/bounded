@@ -1,0 +1,23 @@
+'Cutoff1268.prep_scan' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.prep_step' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.prep_push' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.prep_hold' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.staged_header_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.staged_rewind_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.staged_copy_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.staged_prefix_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.staged_full_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1268.staged_full_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+true
+true
+'Cutoff1268.pair_start_inv' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.stage_shiftChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1268.shift_stage_inv' depends on axioms: [propext, Quot.sound]
+'Cutoff1268.full_initial_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1268.full_pair_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+true
+true

@@ -1,0 +1,28 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C1257_C1264/E1263/CandidateStage.lean:93:57: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C1257_C1264/E1263/CandidateStage.lean:100:17: warning: This simp argument is unused:
+  Cutoff1235.blankOverwrite w H w.length (by omega) hw
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵a̵g̵e̵S̵t̵a̵r̵t̵,̵s̵t̵a̵g̵e̵C̵f̵g̵,̵s̵t̵a̵g̵e̵R̵o̵w̵,̵a̵p̵p̵l̵y̵R̵o̵w̵,̵t̵a̵p̵e̵s̵,̵L̵i̵s̵t̵.̵r̵a̵n̵g̵e̵_̵s̵u̵c̵c̵,̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵p̵p̵e̵n̵d̵A̵c̵t̵i̵o̵n̵,̵C̵u̵t̵o̵f̵f̵1̵2̵3̵5̵.̵b̵l̵a̵n̵k̵O̵v̵e̵r̵w̵r̵i̵t̵e̵ ̵w̵[̲s̲t̲a̲g̲e̲S̲t̲a̲r̲t̲,̲ ̲s̲t̲a̲g̲e̲C̲f̲g̲,̲ ̲s̲t̲a̲g̲e̲R̲o̲w̲,̲ ̲a̲p̲p̲l̲y̲R̲o̲w̲,̲ ̲t̲a̲p̲e̲s̲,̲ ̲L̲i̲s̲t̲.̲r̲a̲n̲g̲e̲_̲s̲u̲c̲c̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲p̲p̲e̲n̲d̲A̲c̲t̲i̲o̲n̲,̲ ̲t̲a̲p̲e̲L̲o̲a̲d̲e̲d̲,̲ ̲L̲i̲s̲t̲.̲r̲e̲p̲l̲i̲c̲a̲t̲e̲_̲s̲u̲c̲c̲,̲ ̲s̲h̲o̲w̲ H w̵.̵l̵e̵n̵g̵t̵h̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵ ̵h̵w̵,̵
+  ̵ ̵ ̵ ̵ ̵t̵a̵p̵e̵L̵o̵a̵d̵e̵d̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵s̵u̵c̵c̵,̵s̵h̵o̵w̵ ̵H̵-̵1̵+̵1̵=̵H̵-̲ ̲1̲ ̲+̲ ̲1̲ ̲=̲ ̲H̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cutoff1263.stageLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stageParse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1263.staged_rule' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stage_first' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stage_next' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stage_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stage_trajectory' depends on axioms: [propext, Quot.sound]
+'Cutoff1263.stage_alignment' does not depend on any axioms
+'Cutoff1263.loaded_stage_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1263.loaded_stage_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1263.stage_shiftStep' depends on axioms: [propext, Quot.sound]
+true
+true
+true
+true
