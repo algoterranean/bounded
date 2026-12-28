@@ -1,0 +1,4 @@
+'ROOT1663.terminal_existence_negative' does not depend on any axioms
+'ROOT1663.prefix_guard_proof_sound' does not depend on any axioms
+'ROOT1663.portfolio_exclusion' depends on axioms: [propext, Quot.sound]
+'ROOT1663.fresh_after_pass' does not depend on any axioms

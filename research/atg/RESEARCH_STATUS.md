@@ -1,3 +1,12 @@
+# Cycle 1664 — Checked EF→ER proof pipeline, symbolic guards and P=NP alternative
+
+- [Loop 1657–1664 synthesis](continuation/C1657_C1664/SYNTHESIS.md), [8 claims](continuation/C1657_C1664/MASTER_CLAIMS.csv), [independent X1664 audit](continuation/C1657_C1664/X1664/NOTE.md).
+- A1661 actual core congruence refutation in ordinary resolution with existing circuit gates. L1662 checked explicit finite-basis EF→ER compiler adds no inference-generated cross gates; D1657 one-way actual prefix interface produces frozen-key negative C from short advice if uniform proof translation; G1658 exact one-bit native-history row mismatch illustrates why genuine synchronization is essential.
+- R1660 joint teacher-oblivious genuine refutation vs inverse-bit hard individual negative selection, no automatic terminalization. ROOT1663 standard actual negative-depth search extended to checked symbolic prefix-existence/suffix/absolute arithmetic proof certificates, not arbitrary internal proof reflection. Actual generation still missing.
+- Z1659 opposite P=NP truth branch: conditional native-to-ordinary Parikh/whole-window bridge forces PV-provable a.e. NP-predicate circuit lower bounds at every fixed exponent, or EF p-simulation of every fixed ordinary-propositional conclusion G_i fragment. Each corresponding auxiliary proof-theoretic obstruction suffices with P=NP; named FP correctness conjecture is distinct. No unconditional independence or remote push.
+
+---
+
 # Cycle 1656 — Robust witness disclosure, protected-safe source obstruction and checked ER interpolation
 
 - [Loop 1649–1656 synthesis](continuation/C1649_C1656/SYNTHESIS.md), [8 claims](continuation/C1649_C1656/MASTER_CLAIMS.csv), [independent X1656 audit](continuation/C1649_C1656/X1656/NOTE.md).

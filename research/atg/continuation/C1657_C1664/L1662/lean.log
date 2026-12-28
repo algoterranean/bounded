@@ -1,0 +1,6 @@
+'L1662.ax1' does not depend on any axioms
+'L1662.ax2' does not depend on any axioms
+'L1662.ax3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1662.alias_both' does not depend on any axioms
+'L1662.mp_unit' depends on axioms: [propext]
+'L1662.pure_inference_cut' depends on axioms: [propext]

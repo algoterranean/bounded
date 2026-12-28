@@ -1,0 +1,25 @@
+=== A1661/check.py
+checked joint congruence resolution fixtures 120 verified local resolution steps 5592
+=== D1657/split_er.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+{'code_bits': 6852837, 'native_runs': 3, 'source_controls': 384, 'actual_frozen_passing_prefixes': 32, 'hidden_assignment_bits': 6, 'crossing_advice_bits': 1, 'joint_ER_steps': 5, 'extracted_ER_steps': 4, 'accepted_relative_ER_steps': 4, 'wrong_advice_rejected': True}
+=== G1658/check.py
+fresh actual literal code bits 1088682; full source trajectory runs 4; separator lookup bits reconstructed 10112 from one index bit in 2 rows; genuine SAT frontier pair 1 and true anchor guard 1; local signed-history sections 2; checked EXTRA-equality refutation steps 2; joint raw SAT without equality 1; synchronized guard pure-side deletion cases 2, local section controls 2, checked proof steps 2
+=== L1662/check.py
+actual raw input formulas 300 EF-to-pinned-ER proofs 150 actual checked rows 13822 signed AND extensions 3040 MP uses 750 finite basis axioms 450 bounded local calls 1500 max local variables 9 tampered rejections 150
+actual translated proof to L1654 cross-cut pipelines 150 restricted side refutations 300
+=== R1660/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+actual raw inverse-bit pairs 192 unique terminal order controls 192 joint specialization controls 21
+=== ROOT1663/check.py
+1032 genuinely no-all-pass finite raw-Q-sign fixtures; 162 terminal existence guards with 181 successful prefixes; 536 conditional suffix guards, each actual UNSAT.
+=== Z1659/check.py
+tagged-union predicate cases 576 truth cells 12096 invalid tag slices 1584 size overhead comparisons 6912
+finite adaptive tables 512 axiom-satisfying tables 81 unnamed witness fixture 1

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1657_C1664 synthesis](C1657_C1664/SYNTHESIS.md) — checked proof compiler, symbolic guards and P=NP alternate route.
+
 - [C1649_C1656 synthesis](C1649_C1656/SYNTHESIS.md) — robust hidden disclosure, exact history joins and checked ER interpolation.
 
 - [C1641_C1648 synthesis](C1641_C1648/SYNTHESIS.md) — arbitrary compatibility complexes, canonical fuel and affine source sections.

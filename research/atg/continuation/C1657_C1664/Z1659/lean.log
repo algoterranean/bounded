@@ -1,0 +1,5 @@
+'CycleZ1659.tagged_specialization' does not depend on any axioms
+'CycleZ1659.combo_transfer' depends on axioms: [Quot.sound]
+'CycleZ1659.adaptive_existential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1659.fixed_combine_bound' does not depend on any axioms
+'CycleZ1659.nonproof_independent' does not depend on any axioms
