@@ -1,0 +1,4 @@
+{'v': 0, 'states': 56, 'controls': 32, 'serialized_bits': 1524154, 'max_raw': 48}
+{'v': 1, 'states': 588, 'controls': 38, 'serialized_bits': 0, 'max_raw': 6006}
+{'v': 2, 'states': 7952, 'controls': 42, 'serialized_bits': 0, 'max_raw': 6006}
+{'v': 3, 'states': 453376, 'controls': 50, 'serialized_bits': 0, 'max_raw': 6006}

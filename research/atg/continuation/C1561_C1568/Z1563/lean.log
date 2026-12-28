@@ -1,0 +1,5 @@
+'Z1563.soleLabel' does not depend on any axioms
+'Z1563.negativeCoordinate' does not depend on any axioms
+'Z1563.labelChartForbidden' does not depend on any axioms
+'Z1563.deletionPreserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1563.projectedRankBound' depends on axioms: [propext, Quot.sound]

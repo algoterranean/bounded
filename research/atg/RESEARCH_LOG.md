@@ -1,3 +1,12 @@
+# Cycle 1568 — Symbolic native replay and shared witness geometry
+
+- [Loop 1561–1568 synthesis](continuation/C1561_C1568/SYNTHESIS.md), [8 claims](continuation/C1561_C1568/MASTER_CLAIMS.csv), [independent X1568 audit](continuation/C1561_C1568/X1568/AUDIT.md).
+- D1561 exact native fixed variable namespace scanner can have giant literal code and still yield short symbolic existence proof of native records; ROOT1567 complete actual candidate domain and physical variable-degree bound, with exact local prime-power Smith torsion witness counts and functional extension. Query source can escape into independent witness variables; no arbitrary proof coverage.
+- G1562/A1565/Z1563 actual common-F sole-residual guards, arbitrary affine label tests via subset OR, extrema for monotone thresholds and small antichain label-only charts. Guess feasible residual, no extraction necessary. R1564 minimally UNSAT hard banks with genuine near-witnesses under NP≠coNP and clause-subset native closure.
+- L1566 ordinary IO-US gives non-effective common scales; effective clocked finder bound/menu suffices for literal FS. Synchronization solved conditional on IO-US; effectivity gap remains. Parallel direct hardness/ATA and FS. No remote push.
+
+---
+
 # Cycle 1560 — Negative-only replay certificate existence and dense arithmetic charts
 
 - [Loop 1553–1560 synthesis](continuation/C1553_C1560/SYNTHESIS.md), [8 claims](continuation/C1553_C1560/MASTER_CLAIMS.csv), [independent X1560 audit](continuation/C1553_C1560/X1560/AUDIT.md).

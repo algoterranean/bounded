@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1561_C1568 synthesis](C1561_C1568/SYNTHESIS.md) — symbolic native replay, shared witness geometry, minimally UNSAT banks and FS effectivity.
+
 - [C1553_C1560 synthesis](C1553_C1560/SYNTHESIS.md) — negative-only conditional replay, dense affine charts and search-condition clock audit.
 
 - [C1545_C1552 synthesis](C1545_C1552/SYNTHESIS.md) — conditional replay hardness, affine modular extraction and search compatibility.

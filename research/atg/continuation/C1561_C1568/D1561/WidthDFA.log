@@ -1,0 +1,2 @@
+'ATG.PaperII.WidthDFA1561.append_clause' depends on axioms: [propext]
+'ATG.PaperII.WidthDFA1561.query_coverage' does not depend on any axioms
