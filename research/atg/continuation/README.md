@@ -1,5 +1,6 @@
 # ATG continuation research record
 
+- [C1329_C1336 synthesis](C1329_C1336/SYNTHESIS.md) — hard-branch restricted SAT-search independence and shared solver model.
 - [C1321_C1328 synthesis](C1321_C1328/SYNTHESIS.md) — disjunctive source proof extraction and real native record certificates.
 - [C1313_C1320 synthesis](C1313_C1320/SYNTHESIS.md)
 - [C1305_C1312 synthesis](C1305_C1312/SYNTHESIS.md) — safe clock/trace, causal checkpoint and observable source class theorems.

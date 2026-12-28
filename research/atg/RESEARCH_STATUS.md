@@ -1,3 +1,14 @@
+# Cycle 1336 — opposite hard branch gives restricted variable-degree SAT-search independence
+
+- [Loop 1329–1336 synthesis](continuation/C1329_C1336/SYNTHESIS.md), [26 claim records](continuation/C1329_C1336/MASTER_CLAIMS.csv), [X1336 audit](continuation/C1329_C1336/X1336/NOTE.md).
+- ROOT1335 substantive fresh hard-branch theorem: ¬HALF-GAP gives witness-immune unary g; actual-output uniform SAT search on g is independent in true universal Titer theory (FP/PV1 for FP g). Hypothetical winning restricted proof yields M+1 real table repairs, forcing future valid g index; inverse scan contradicts immunity. Finite k generators via kM repairs, compactness supplies one represented solver/degree pair for every standard hard unary FP or fixed Titer-generated family. Not unrestricted D; separate YES witness vs actual output and arbitrary raw keys are critical.
+- R1332 INF_g true cofinal SAT-witness existence independent in TPV/PV1/S₂¹+TPV; hard hull omits future witnesses. ROOT1335 larger all-Titer-comparability proper witness cut. L1330 actual positive-only acceptance and same-code missing real NO record; Z1334 actual larger/smaller hull cross-witness solver gap.
+- A1329 exact resource escape in physical replay; G1331 hypothetical original winning proof's own first stalled mask hard g_i gives same-key critical record extension preserving rank-one affine slice and width-three witness lifts.
+- E1333 physical variable width old-body serializer, clean independent 29-module Std-only native replay with actual prior status/record/wire checks; variable header/register/tail still separate. 47 fresh Lean named declarations overall. No remote updates.
+- New focus: use shared hard-family solver model in mixed construction with original hypothetical proof and actual record availability. Need coverage of proof-induced raw keys from same code, not simply restricted SAT. P≠NP-only unrestricted independence remains open.
+
+---
+
 # Cycle 1328 — disjunctive source proof repair and actual native record certificates
 
 - [Loop 1321–1328 synthesis](continuation/C1321_C1328/SYNTHESIS.md), [27 claim records](continuation/C1321_C1328/MASTER_CLAIMS.csv), [X1328 audit](continuation/C1321_C1328/X1328/NOTE.md).

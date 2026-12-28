@@ -1,0 +1,34 @@
+REPLAY A1329/ResourceEscape.lean
+'prefix_escape' does not depend on any axioms
+'degree_guard_escape' does not depend on any axioms
+'slow_local_upgrade' does not depend on any axioms
+REPLAY G1331/RankOneTransport.lean
+'G1331.normalized_decode' depends on axioms: [propext, Quot.sound]
+'G1331.normalized_outer' depends on axioms: [propext, Quot.sound]
+'G1331.or_as_affine_rank1' does not depend on any axioms
+'G1331.and_gate_slice' depends on axioms: [propext]
+'G1331.or_gate_slice' depends on axioms: [propext]
+REPLAY L1330/HardHull.lean
+'represented_record_absent' does not depend on any axioms
+'positive_adapter' does not depend on any axioms
+'hard_projection_transport' does not depend on any axioms
+REPLAY ROOT1335/BoundedPatch.lean
+'ROOT1335.small_nodup_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.fresh_raw_key_new_index' depends on axioms: [propext, Quot.sound]
+'ROOT1335.patch_nodup' depends on axioms: [propext, Quot.sound]
+'ROOT1335.no_all_small_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.inverse_menu' depends on axioms: [propext, Quot.sound]
+REPLAY Z1334/HardAnchor.lean
+'diagonal_threshold' does not depend on any axioms
+'larger_hull_no_witness' does not depend on any axioms
+'small_hull_cover' does not depend on any axioms
+'failure_outside_small_hull' does not depend on any axioms
+All five fresh logic/geometry modules replayed. E1333 clean portable 29-module replay logged separately.
+REPLAY ROOT1335/BoundedPatch.lean (two added pair-index lemmas)
+'ROOT1335.pair_index_bound' depends on axioms: [propext, Quot.sound]
+'ROOT1335.collision_same_pair' depends on axioms: [propext, Quot.sound]
+'ROOT1335.small_nodup_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.fresh_raw_key_new_index' depends on axioms: [propext, Quot.sound]
+'ROOT1335.patch_nodup' depends on axioms: [propext, Quot.sound]
+'ROOT1335.no_all_small_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.inverse_menu' depends on axioms: [propext, Quot.sound]

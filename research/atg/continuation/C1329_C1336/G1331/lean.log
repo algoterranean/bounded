@@ -1,0 +1,5 @@
+'G1331.normalized_decode' depends on axioms: [propext, Quot.sound]
+'G1331.normalized_outer' depends on axioms: [propext, Quot.sound]
+'G1331.or_as_affine_rank1' does not depend on any axioms
+'G1331.and_gate_slice' depends on axioms: [propext]
+'G1331.or_gate_slice' depends on axioms: [propext]
