@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1665_C1672 synthesis](C1665_C1672/SYNTHESIS.md) — genuine full bounded-hierarchy certificate-completeness independence; exact conventional native bridge and direct proof gap.
+
 - [C1657_C1664 synthesis](C1657_C1664/SYNTHESIS.md) — checked proof compiler, symbolic guards and P=NP alternate route.
 
 - [C1649_C1656 synthesis](C1649_C1656/SYNTHESIS.md) — robust hidden disclosure, exact history joins and checked ER interpolation.

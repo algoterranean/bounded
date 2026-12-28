@@ -1,3 +1,12 @@
+# Cycle 1672 — Full bounded-hierarchy certificate independence and exact conventional bridge
+
+- [Loop 1665–1672 synthesis](continuation/C1665_C1672/SYNTHESIS.md), [8 claims](continuation/C1665_C1672/MASTER_CLAIMS.csv), [independent X1672 audit](continuation/C1665_C1672/X1672/AUDIT.md).
+- ROOT1671 NP≠coNP common full polynomial bit-length cut of standard ultrapower models U_b/all T₂, omits fixed sound proof systems on same actual banked UNSAT anchor. Conditional independence of banked EF/any complete checker completeness through full T₂; unconditional banked Resolution case via A1669 and Haken; P≠NP-only ordinary S₂¹ via Buss. Exact U_b proof-size characterization. Not conventional D.
+- A1669 exact selector/compiler EF/Res proof-size transfer and banked theorem scope. L1668 under P≠NP+HALF-GAP-US actual full-record unchallenged binary quantity ↔ unary challenger LPV D in U_FP, verified clipped checker/clock fuel. HALF-GAP not derived.
+- D1665/G1666 checked symbolic-prefix and terminal-negative proof slicing; source mixing/early failure remain. R1667 reflection proof extraction and NP-hard prefix barrier. Z1670 ordinary native/window circuit proof schema, fixed primitive PV proof objects still needed. Main conventional D under accepted added assumption remains open. No remote push.
+
+---
+
 # Cycle 1664 — Checked EF→ER proof pipeline, symbolic guards and P=NP alternative
 
 - [Loop 1657–1664 synthesis](continuation/C1657_C1664/SYNTHESIS.md), [8 claims](continuation/C1657_C1664/MASTER_CLAIMS.csv), [independent X1664 audit](continuation/C1657_C1664/X1664/NOTE.md).

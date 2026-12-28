@@ -1,0 +1,7 @@
+=== A1669/check.py
+exact bank rows 1434 G-to-H derivations 120 H-to-G restricted proofs 120 checked weakening/resolution lines 9182
+=== G1666/check.py
+actual native literal bits 2593390; fresh YES trajectories 6; genuine separate-witness branch checks 112; actual fresh alias checks 112; pure V-only checked slices 80; checked mixed-proof control 1
+=== Z1670/check.py
+actual code bits 7100024 rank headers 120 binary pivot rows 416 genuine terminal layouts 117 normalized row bit comparisons 56422 first mismatch controls 117
+actual raw unit augmentation truth comparisons 27456 open decision-prefix steps 805 successful final witness searches 260

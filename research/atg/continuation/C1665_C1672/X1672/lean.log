@@ -1,0 +1,34 @@
+=== A1669/BankCalib.lean
+'forbidden_single_selector' does not depend on any axioms
+'both_certificate_directions' does not depend on any axioms
+'finite_answer_refutes_unknown' does not depend on any axioms
+'dichotomy_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== D1665/Symbolic.lean
+'ATG.PaperII.Symbolic1665.verdict_independent' depends on axioms: [propext]
+'ATG.PaperII.Symbolic1665.symbolic_extend' does not depend on any axioms
+'ATG.PaperII.Symbolic1665.frozen_guard' does not depend on any axioms
+'ATG.PaperII.Symbolic1665.negative_priority' depends on axioms: [propext]
+=== L1668/LogicalBridge.lean
+'L1668.total_iff_challenge' does not depend on any axioms
+'L1668.packed_iff_challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1668.length_degree_iff' depends on axioms: [Quot.sound]
+=== L1668/TerminalBridge.lean
+L1668/TerminalBridge.lean:1:0: error: unknown module prefix 'PaperIILoader'
+
+No directory 'PaperIILoader' or file 'PaperIILoader.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+=== L1668/TerminalBridge.lean (fresh local dependency build)
+'L1668.actual_rows' depends on axioms: [propext]
+'L1668.nativeCore_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1668.clock_fuels_both' depends on axioms: [propext, Quot.sound]
+'L1668.cappedTerminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1668.materialize_degree' depends on axioms: [propext, Quot.sound]
+'L1668.typedChecked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Z1670/Bridge.lean
+'CycleZ1670.no_first_mismatch' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.rank_pivot_increment' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.canonical_rank_first' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.shared_record_verdict' does not depend on any axioms
+'CycleZ1670.open_branch_preserves' depends on axioms: [propext]
+'CycleZ1670.prefix_test_first' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.record_time_bound' depends on axioms: [propext, Quot.sound]

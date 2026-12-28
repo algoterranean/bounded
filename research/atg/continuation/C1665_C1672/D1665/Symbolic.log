@@ -1,0 +1,4 @@
+'ATG.PaperII.Symbolic1665.verdict_independent' depends on axioms: [propext]
+'ATG.PaperII.Symbolic1665.symbolic_extend' does not depend on any axioms
+'ATG.PaperII.Symbolic1665.frozen_guard' does not depend on any axioms
+'ATG.PaperII.Symbolic1665.negative_priority' depends on axioms: [propext]

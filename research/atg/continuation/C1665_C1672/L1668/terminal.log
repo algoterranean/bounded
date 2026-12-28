@@ -1,0 +1,6 @@
+'L1668.actual_rows' depends on axioms: [propext]
+'L1668.nativeCore_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1668.clock_fuels_both' depends on axioms: [propext, Quot.sound]
+'L1668.cappedTerminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1668.materialize_degree' depends on axioms: [propext, Quot.sound]
+'L1668.typedChecked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
