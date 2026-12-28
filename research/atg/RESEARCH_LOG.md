@@ -1,3 +1,14 @@
+# Cycle 1384 — Extension-stable physical decision and standard-assumption shortlist
+
+- [Loop 1377–1384 synthesis](continuation/C1377_C1384/SYNTHESIS.md), [17 claims](continuation/C1377_C1384/MASTER_CLAIMS.csv), [X1384 audit](continuation/C1377_C1384/X1384/NOTE.md).
+- User 08:55 ET: concentrate on NP≠coNP, OWF, NP⊄P/poly; preserve all five in [standard shortlist](STANDARD_ASSUMPTION_SHORTLIST.md), PH noncollapse and hard OWP/NP∩coNP⊄P/poly deferred.
+- L1378 bare P≠NP proof-certified bounded interpreter yields same-code physical total/NO-safe in every U_anchor extension, including e.c. one; ROOT1383 contextual expanded V invariants and finite-disjunction guards/stratification. Only negative YES gap remains.
+- Z1382 NP⊄P/poly without OWF/PRG supplies joint old-Q designated list repair plus all-input Phys and safe extension; robust fixed-joint-transport hard pivot, no rewrite stability. R1380/G1379 arbitrary-arity joint obstruction under either OWF or NP⊄P/poly, each proper subset extendable but full impossible. A1377 negative-only compact menu and monotone polarity fixedpoint, flip if not monotone.
+- E1381 actual native unary width emission from raw header/cycle, elapsed≤14q+19; 36 new Lean declarations independently replayed.
+- Next stable selected negative obstruction/guard recognition in e.c. dual model; focus 1–3, no extra bespoke premises or push.
+
+---
+
 # Cycle 1376 — Dual original-Q physical totality and joint positive extension
 
 - [Loop 1369–1376 synthesis](continuation/C1369_C1376/SYNTHESIS.md), [17 claims](continuation/C1369_C1376/MASTER_CLAIMS.csv), [X1376 audit](continuation/C1369_C1376/X1376/NOTE.md).

@@ -1,5 +1,9 @@
 # ATG continuation research record
 
+- [C1377_C1384 synthesis](C1377_C1384/SYNTHESIS.md) — extension-stable dual decision, nonuniform joint repair, irreducible finite joint obstruction.
+
+- [Patrick's standard-assumption shortlist](../STANDARD_ASSUMPTION_SHORTLIST.md) — active NP≠coNP, OWF, NP⊄P/poly; two deferred conjectures retained.
+
 - [C1369_C1376 synthesis](C1369_C1376/SYNTHESIS.md) — dual physical totality and cryptographic joint positive extension.
 
 - [C1361_C1368 synthesis](C1361_C1368/SYNTHESIS.md) — accepted assumptions, P≠NP parameter anchor, SAT collection independence, cryptographic closure limits.
