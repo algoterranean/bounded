@@ -1,0 +1,2 @@
+PASS 18225 actual-signature rectangle cells; 900 field rank bounds; 24 equality obstruction checks; 720 actual-summary network contractions; 48 integral gate splits; 768 modular tensor-word controls
+PASS 16 exact unique term-summary DAG extensions

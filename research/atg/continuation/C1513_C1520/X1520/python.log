@@ -1,0 +1,18 @@
+G1514/check.py
+actual separator masks, weighted contraction ranks, live state networks, local valuation paths, conditional signed mass: 120 120 100 100 500
+R1515/check.py
+phase/exclusivity controls 13743
+padding floor controls 252
+finite guard stabilization controls 2450
+L1516/check.py
+enumerated hint schedules 935 hidden-coordinate transcript controls 2656
+least non-YES bit patterns 2046 finite cut controls 20480
+Z1517/check.py
+PASS 18225 actual-signature rectangle cells; 900 field rank bounds; 24 equality obstruction checks; 720 actual-summary network contractions; 48 integral gate splits; 768 modular tensor-word controls
+PASS 16 exact unique term-summary DAG extensions
+A1518/proofkeys.py
+8 proof-carrying raw checks; 2 actual omitted-base projections; 12 resolution steps in nonlinear transport
+D1513/cofactor.py
+300 mixed-algebra expression controls; 380 single-mask cofactor identities
+actual static menu 7 distinct keys, 3 SAT; q=67, rows=65124, actual serialized-code and full prior-run masks {0: 0, 1: 0, 2: 0}, selected verdict=False
+eight mask settings verified on one actual same DFA; dynamic DATA provenance rejected

@@ -1,0 +1,5 @@
+'Z1517.actualSignature' depends on axioms: [propext]
+'Z1517.factorRectangle' depends on axioms: [propext]
+'Z1517.splitProduct' depends on axioms: [propext, Quot.sound]
+'Z1517.omittedWordDivisible' depends on axioms: [propext, Quot.sound]
+'Z1517.splitCongruence' depends on axioms: [propext, Quot.sound]

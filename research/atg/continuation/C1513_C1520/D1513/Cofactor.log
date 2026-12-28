@@ -1,0 +1,7 @@
+'ATG.PaperII.Cofactor1513.factor_one' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.expand_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.Q_pair_mix' does not depend on any axioms
+'ATG.PaperII.Cofactor1513.common_menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.common_menu_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.Q_from_leaves' depends on axioms: [propext, Quot.sound]

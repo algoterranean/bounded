@@ -1,3 +1,12 @@
+# Cycle 1520 — Actual relative-guard phase solver and atom target
+
+- [Loop 1513–1520 synthesis](continuation/C1513_C1520/SYNTHESIS.md), [9 claims](continuation/C1513_C1520/MASTER_CLAIMS.csv), [independent X1520 audit](continuation/C1513_C1520/X1520/AUDIT.md).
+- D1513 exact arbitrary-old/s cofactor mixing noncollapse for common static raw formula menu; G1514/Z1517 actual live-session and joint-signature source network bounds, min-plus modular gates, read-once equality obstruction. A1518 dynamic arbitrary-core proof-carrying witness transport, initial certificate availability remains.
+- R1515 actual native effective phase solver: any singly generated U hull, all represented positives and guard-certified negatives; nonstandard finite guard test exact on standard items, no external proof catalog. Full D for this solver iff all negative keys relative certified. Specific PRG packed counterexample. ROOT1519 packs countable saturated old K into one generator preserving omission, same solver handles all old and new positive/guarded keys, new negative coverage open. Prime bottom means ANY atom in relative witness-degree lattice suffices; seek minimal nonzero degree.
+- L1516 small ambient boundary hints exclude even variable-degree D in the specific finite disclosure standard-cut hull. 26 Lean declarations and six track scripts independently checked. No conventional independence or push.
+
+---
+
 # Cycle 1512 — Multileg ATA beyond all cut invariant data and actual runtime cut
 
 - [Loop 1505–1512 synthesis](continuation/C1505_C1512/SYNTHESIS.md), [11 claims](continuation/C1505_C1512/MASTER_CLAIMS.csv), [independent X1512 audit](continuation/C1505_C1512/X1512/AUDIT.md).

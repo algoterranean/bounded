@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+lean=$(realpath "$1")
+"$lean" "$here/Cofactor.lean"
+python "$here/cofactor.py"
