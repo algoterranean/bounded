@@ -1,0 +1,222 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,microtype,xcolor,tikz}
+\usepackage{hyperref,enumitem,fancyhdr}
+\definecolor{ink}{HTML}{172B43}\definecolor{accent}{HTML}{126C82}\definecolor{light}{HTML}{E9F4F6}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,pdftitle={Arithmetic Tensor Geometry: Research Assessment and Applications to Bounded Arithmetic},pdfauthor={Research memorandum for Patrick Sullivan}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlist{nosep,leftmargin=*}\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{ink}ARITHMETIC TENSOR GEOMETRY}\rhead{\small\color{ink}Research assessment}\cfoot{\thepage}
+\DeclareMathOperator{\rank}{rank}\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}\newcommand{\F}{\mathbb F}
+\begin{document}
+\thispagestyle{empty}
+{\color{accent}\large RESEARCH MEMORANDUM \hfill 28 December 2026}\par\vspace{0.45in}
+{\color{ink}\Huge\bfseries Arithmetic Tensor Geometry\par\medskip\Large What the New Arithmetic Structure Reveals, and Its Application to Computational Complexity and Bounded Arithmetic\par}
+\vspace{0.28in}
+\hrule\vspace{0.22in}
+\textbf{Prepared for Patrick Sullivan}\par
+\textbf{Subject:} Tokuhiro Eto's \emph{The Integers We Thought We Knew}, arXiv:2612.39031, and the primary works underlying its comparison of the Alp\"oge and OpenAI proofs.\par
+\textbf{Scope:} Literature review, mathematical assessment, and an initial constructive adaptation to our proof-certificate research. No claim of resolving $P$ versus $NP$ or its independence is made.\par
+\vspace{0.25in}
+\begin{minipage}{\textwidth}\colorbox{light}{\parbox{0.94\textwidth}{\textbf{Executive finding.} The central advance is a tensor-level analogue of the integer product formula: simultaneous savings in structural complexity at different primes are constrained by global coefficient height. The structure arises from a geometric measure of shared information combined with precise arithmetic comparison, rather than a new set of axioms for the integers. This is highly relevant to our representation-sensitive tensor research. An elementary, rigorous finite analogue already strengthens exact coefficient-space computations in our proof-recognition algorithms. A general source-proof coverage theorem, essential for conventional $PV_1$ independence, remains open.}}\end{minipage}\par
+\vspace{0.28in}
+\textbf{Recommended priorities.}\par
+1. Pursue the full arithmetic amplification technique on actual proof tensors; integrate the finite local-to-global rank construction as a starting point.\par
+2. Develop valuation-sensitive resource profiles and exact integral witness transport as a focused secondary track.\par
+3. Keep $NP\ne coNP$ and noncollapse of the polynomial hierarchy as the two primary independence routes. Do not substitute novel arithmetic conjectures for those assumptions.
+\vfill\small\color{ink}Sources checked through 28 December 2026. Numbered citations and source URLs are clickable.\newpage
+\tableofcontents\newpage
+\section{What has changed about the integers?}
+The title of Eto's paper \cite{eto} describes a substantial new way to use integer structure, not a modification of the ordinary integer operations or an alternative foundational theory. Three layers should be distinguished:
+\begin{enumerate}
+\item \textbf{Scalar arithmetic:} divisibility, valuations, absolute magnitude, and the product formula.
+\item \textbf{Geometric information:} a tensor's indices are placed at sites; the cost of correlation depends on those positions and the number of possible index values.
+\item \textbf{Arithmetic tensor comparison:} local structure over different primes or prime powers is constrained by global geometry and the size of coefficients.
+\end{enumerate}
+For a nonzero integer $n$, let $v_p(n)$ be the exponent of prime $p$ in $n$. Then
+\begin{equation}
+ \sum_p v_p(n)\log p=\log |n|.
+ \label{scalar}
+\end{equation}
+In particular $m\mid n$, $m>0$, implies $|n|\ge m$. This couples magnitude and divisibility: many large prime-power divisibility claims cannot fit into a nonzero integer of smaller magnitude.
+For integer matrices, a nonzero determinant minor can carry the argument. If it disappears modulo many primes, their product divides the minor. For higher-order tensors a single analogous determinant may not capture the relevant complexity. The primary ATG papers \cite{euc,atg,adl} give a broader mechanism through additive geometric functionals and local arithmetic measurements.
+
+\subsection{Placed tensors and shared information}
+A placed tensor $T\in\bigotimes_{i\in I} V_i$ has a location $y_i\in\mathbb R^2$ for each factor. Local maps at each site are allowed to act jointly on factors there. If the shared index takes $q$ values, its diagonal tensor is
+\[
+ D_I(q)=\sum_{j=1}^q\bigotimes_{i\in I}e_j.
+\]
+Write $w(y(I))$ for half the perimeter of the convex hull of the sites in the plane, with the usual segment-length convention. The Euclidean price of a shared index is $w(y(I))\log q$ (base two gives bits) \cite{euc,atg}. Two sites at distance one sharing a bit cost one; three vertices of a unit equilateral triangle sharing that same bit cost $3/2$.
+\begin{center}
+\begin{tikzpicture}[scale=1.25,every node/.style={font=\small}]
+\draw[very thick,accent] (0,0)--(2,0);\fill[ink] (0,0) circle(2.5pt) (2,0) circle(2.5pt);\node[above] at (1,0) {one common bit};\node[below] at (1,-.25) {cost $1$};
+\begin{scope}[xshift=5cm]\draw[very thick,accent] (0,0)--(2,0)--(1,1.732)--cycle;\fill[ink] (0,0) circle(2.5pt) (2,0) circle(2.5pt) (1,1.732) circle(2.5pt);\node at (1,.48) {one common bit};\node[below] at (1,-.25) {cost $3/2$};\end{scope}
+\end{tikzpicture}\par\small Figure 1. The price measures where correlation must be available, not only the bit count. Unit edge lengths shown schematically.
+\end{center}
+A geometric functional $H$ is monotone under local restrictions, additive under tensor products, invariant under regrouping factors at the same site, and normalized on shared labels. Under appropriate direct-sum axioms, the exponential $R_y(T)=\exp(H(T;y)/w(y))$ at a positive-width placement is a normalized point of Strassen's asymptotic spectrum \cite{strassen,euc,eto}. Thus one obtains a spectral measure of tensor-conversion resources, not a physical time bound on arbitrary Turing machines.
+
+\section{Eto's principal results and remaining open problems}
+Eto \cite{eto}, Theorems I--IV and Sections 3--8, separates the ingredients in the recent proofs. This is useful because it shows which features really require arithmetic and which already follow from geometry.
+\begin{center}\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.23\textwidth} X X}
+\toprule
+Result & Established in the paper & Not established \\
+\midrule
+Preflat versus flat & The shared-label mean-width rule already follows from the weaker preflat axioms. At positive width, the sum law is equivalent to the normalized spectral direct-sum structure. & All preflats satisfying the full arithmetic inequality; deriving the arithmetic estimate from full flat axioms.\\
+Square example & All nonzero weight entries in the specified diagonal-support four-leg family force the same maximal geometric value, independent of their magnitudes. & The general off-support lifting result for arbitrary flats, or an unrestricted conversion equivalence.\\
+Arithmetic comparison & Alp\"oge's and OpenAI's preorders agree on integral tensors; the upper-bound adelic estimate transfers to the relevant rational-tensor estimate for a given functional. & An unrestricted equivalence for literal arbitrary rational arrays; existence or uniqueness of a common functional from geometry alone.\\
+Multi-prime failure & An integrated-cut-rank preflat fails the multi-prime estimate, despite satisfying certain one-modulus estimates. & A counterexample for full flats. Their status is open.\\
+\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{The square: geometry may ignore some coefficient changes}
+Place the four legs at $(-1,0),(1,0),(0,-1),(0,1)$. Let the two diagonal pairs share labels in a set $Q$. With a matrix $C=(c_{ij})$, write the four-leg tensor as
+\[
+ T_C(a,a',b,b')=c_{ab}\,[a=a']\,[b=b'].
+\]
+For every preflat, if all $c_{ij}\ne0$, then $F(T_C)=4\log |Q|$. In particular the $2\times2$ all-ones matrix and the matrix with one entry $-1$ have the same placed price $4\log 2$ even though their associated tensors have different ordinary flattening ranks. The latter is related to a four-qubit cluster state. The proof uses a fifth, central site to copy and cancel weights; the equality depends on the support condition, not ordinary tensor equivalence. Arbitrary even off-support perturbations of the integral square tensor remain open for general flats \cite[Sec.~7]{eto}.
+\begin{center}
+\begin{tikzpicture}[scale=1.25]
+\draw[thick,accent] (-1,0)--(1,0);\draw[thick,accent] (0,-1)--(0,1);\foreach \x/\y in {-1/0,1/0,0/-1,0/1}{\fill[ink] (\x,\y) circle(2pt);}\node[left] at (-1,0) {$a$};\node[right] at (1,0) {$a'$};\node[above] at (0,1) {$b'$};\node[below] at (0,-1) {$b$};\node[align=left,anchor=west] at (1.9,.55) {$C_+=\begin{pmatrix}1&1\\1&1\end{pmatrix}$\quad $C_-=\begin{pmatrix}-1&1\\1&1\end{pmatrix}$};\node[anchor=west] at (1.9,-.35) {$F(T_{C_+})=F(T_{C_-})=4\log2$};
+\end{tikzpicture}\par\small Figure 2. The geometric functional can agree even when ordinary coefficient correlations differ.
+\end{center}
+\subsection{Why the sum law matters arithmetically}
+The Chinese remainder theorem combines congruences at different primes. It does not guarantee that the combination preserves small geometric cost. Eto's concrete Crofton-type preflat (the integral of logarithmic flattening ranks across planar cuts) satisfies wire normalization and tensor-product additivity but lacks the sum law. He constructs a tensor with separately low-price approximations modulo growing powers of two and three, where the combined precision exceeds its coefficient-size budget. The multi-prime inequality therefore fails for that weaker structure. This is a genuine logical separation of axioms, not a counterexample to the full flat hypothesis \cite[Theorem 6.2]{eto}. This distinction is especially pertinent to our own program of separating computationally meaningful axioms in weak arithmetic.
+
+\section{The arithmetic product inequality}
+The most important primary result for understanding the approach is the adelic comparison theorem \cite[Theorem A.1]{adl}. In its number-field setting, use a global geometric functional $H$, a local functional $P_v$ at each place $v$, a scale $\lambda>0$, coefficient norm $F_v(T)$ and normalized local weights $n_v$. The theorem constructs distributions of local functionals with
+\begin{align}
+ P_v(T)&\le H(T)+\lambda\log F_v(T),\label{local}\\
+ \sum_v n_v\bigl(\mathbb E P_v(T)-H(T)\bigr)&\ge0.\label{global}
+\end{align}
+Consequently the expected total of the nonnegative deficits $H(T)+\lambda\log F_v(T)-P_v(T)$ is bounded by $\lambda$ times the logarithmic coefficient height. For scalars, $H(c)=0$ and $P_v(c)=\lambda\log|c|_v$, which reduces to the familiar product formula. The actual theorem has further quantifiers and regularity conditions; it does not authorize selecting arbitrary unrelated functionals and assuming the same comparison.
+
+\textbf{Illustration.} At a normalized place above $p$, let $T_m=\operatorname{diag}(1,p^m)$. Its rank over $\Q$ is two and modulo $p$ is one for every $m\ge1$. But the local functional in the two-site example of \cite{adl} has
+\[
+ H(T_m)=\log 2,\qquad P_v(T_m)=\log(1+p^{-m\lambda}).
+\]
+The deficit increases with $m$. The local arithmetic information distinguishes precision levels that ordinary mod-$p$ and rational ranks discard.
+
+\subsection{Why powers are essential}
+For $T^{\otimes N}$, the geometric functional is exactly $NH(T)$. The sum/direct-sum law bounds combinations of polynomially many types by the largest component plus $O(\log N)$ for fixed placement. A comparison with relative norm errors or finite-place precision therefore remains informative when divided by $N$. The size-uniform control is crucial: an error growing linearly or exponentially in $N$ could destroy the per-copy bound. In contrast, merely taking the powers of a scalar does not strengthen (\ref{scalar}). The tensor case carries additional data about many correlations and their conversions \cite{atg,adl,eto}.
+\begin{center}
+\begin{tikzpicture}[node distance=2.1cm, every node/.style={font=\small,align=center}]
+\node[draw,rounded corners,fill=light,minimum width=3.2cm,minimum height=.9cm] (a) {Problem-specific\\arithmetic tensor $T$};
+\node[draw,rounded corners,fill=light,minimum width=3.2cm,minimum height=.9cm,right of=a,xshift=2.7cm] (b) {$T^{\otimes N}$\\additive cost $NH(T)$};
+\node[draw,rounded corners,fill=light,minimum width=3.2cm,minimum height=.9cm,below of=a,yshift=.3cm] (c) {Local prime-power\\approximation savings};
+\node[draw,rounded corners,fill=light,minimum width=3.2cm,minimum height=.9cm,below of=b,yshift=.3cm] (d) {Global height bound\\divide by $N$};
+\draw[->,thick,accent] (a)--(b);\draw[->,thick,accent] (b)--(c);\draw[->,thick,accent] (c)--(d);\node[below of=d,yshift=1.2cm] {Per-copy inequality};
+\end{tikzpicture}\par\small Figure 3. Common arithmetic-amplification architecture; the problem-specific construction and final comparison are different in each manuscript.
+\end{center}
+
+\section{The source proofs and their use of ATG}
+We inspected the primary PDFs at the commits cited by Eto and compared their theorem statements, rather than treating the survey as an independent proof. The following is a map of the role of the arithmetic comparison, not a validation of every argument.
+\begin{center}\small\begin{tabularx}{\textwidth}{>{\bfseries}p{.18\textwidth}p{.24\textwidth}X}
+\toprule
+Application & Form of comparison & Problem-specific use\\\midrule
+Dedekind ERH \cite{erh} & Upper bound using finite-place suprema & Frobenius congruences, tag pressure, and weighted prime-excess comparison.\\
+$abc$ \cite{abc} & All-place distributions & Constructions of tensor probes and residue geometry, with two scales for height and reduction.\\
+Elliptic RH / symmetric powers \cite{rhe} & Fixed positive averages & Frobenius savings and pressure inequalities used to control trace sums and the zero-location argument.\\
+BSD rank equality \cite{bsd} & Same fixed-average framework & Reuses the elliptic comparison, combined with quaternion phases and the explicit formula. Rank equality, not arbitrary stronger formulations of BSD.\\
+Beal \cite{beal,sim,ash} & Common per-prime laws via spectral heights & Covers of the projective line and simultaneous local frequency comparisons. This use is indirect.\\
+\bottomrule\end{tabularx}\end{center}
+The four comparison forms distinguished by Eto are not equivalent by the known results: the supremum can choose different local witnesses per tensor; a distribution works simultaneously in the stated field; a common law couples different scales at each prime; fixed averages in the elliptic work allow additional geometries. Some forward implications follow from the adelic comparison or separate existence results, but not a simple total implication order \cite[Sec.~9 and App.~G]{eto}.
+
+\subsection{Verification status and caution}
+The independently released Alp\"oge--Anonymous--Claude archive reports that all 41 published statements passed the stated proof checks \cite{suth}. This is substantial evidence for the precise formal statements; the verifier explicitly distinguishes kernel acceptance from whether a statement expresses the intended mathematical conjecture. The OpenAI source manuscripts cited here are dated preprints. Their documentation describes separate formal results: $abc$ \cite{leanabc}, extended/generalized RH \cite{leanerh}, Beal and FLT by a different formal proof \cite{leanbeal}, and elliptic RH over $\Q$ plus BSD rank equality \cite{leanbsd}. Higher symmetric powers are outside the latter formalization's stated scope. Rubinstein reports independent replay of the ERH development \cite{rubinstein}. Eto's own paper analyzes the sources and reports selected formalizations; his general-purpose library is currently private. We did not independently run these external projects or certify the full manuscript proofs.
+\section{Direct connection to computational complexity}
+A particularly useful primary source cited by Eto is Sheshadri's large computational-complexity manuscript \cite{sheshadri}. Its exact arithmetic tensor restriction problem is not the same as placed-tensor comparison with real and divisibility errors. Nevertheless it offers a remarkably direct representation-sensitive result.
+
+\subsection{An exponential arithmetic conversion gap invisible over fields}
+Let $V$ be a discrete valuation ring with uniformizer $\pi$, fraction field $K$ and residue field $k$. Set
+\[
+ T=\operatorname{diag}(1,\pi),\qquad Q=\operatorname{diag}(1,\pi^2).
+\]
+Over $K$ both matrices are equivalent to $\operatorname{diag}(1,1)$; over $k$ both reduce to $\operatorname{diag}(1,0)$. Their relative equal-power copy costs are one over both fields. In $V$, however, the spectrum has a continuum of multiplicative seminorms for which the value of $\pi$ is $\theta\in[0,1]$. The relative asymptotic conversion cost from $Q$ to $T$ is \cite[Theorem 2.21 and Example 2.22]{sheshadri}
+\[
+ \rho_V(T\mid Q)=\max_{0\le\theta\le1}\frac{1+\theta}{1+\theta^2}
+ =\frac{1+\sqrt2}{2}\approx1.2071.
+\]
+Thus a restriction using copies of $Q^{\otimes N}$ to produce $T^{\otimes N}$ over $V$ needs at least $((1+\sqrt2)/2)^N$ copies, despite both field-level comparisons having cost one. The extremum is interior, $\theta=\sqrt2-1$; the endpoints are precisely the fraction-field and residue-field comparisons. Ordinary asymptotic rank of both tensors remains two.
+\begin{center}
+\begin{tikzpicture}[xscale=6,yscale=9]
+\draw[->] (0,.97)--(1.06,.97) node[right] {$\theta$};\draw[->] (0,.97)--(0,1.235) node[above] {cost ratio};
+\draw[dashed,gray] (0,1)--(1,1);\draw[thick,accent,domain=0:1,samples=100] plot (\x,{(1+\x)/(1+\x*\x)});
+\draw[dashed,gray] ({sqrt(2)-1},.97)--({sqrt(2)-1},{(1+sqrt(2))/2});\fill[ink] ({sqrt(2)-1},{(1+sqrt(2))/2}) circle(.5pt);
+\node[above right,font=\small] at ({sqrt(2)-1},{(1+sqrt(2))/2}) {$\frac{1+\sqrt2}{2}$};\node[below left,font=\small] at (0,.97) {$0$};\node[below,font=\small] at (1,.97) {$1$};\node[left,font=\small] at (0,1) {$1$};\node[below,font=\small] at ({sqrt(2)-1},.97) {$\sqrt2-1$};
+\end{tikzpicture}\par\small Figure 4. Exact interior arithmetic conversion cost; ordinary residue- and fraction-field comparisons see only the endpoints.
+\end{center}
+This is a genuine arithmetic resource distinction. It is not an exponential Turing-machine time lower bound, not a theorem about $PV_1$ provability, and not a new result of our project. Sheshadri also relates asymptotic rank over valuation rings to ranks at precision growing linearly with tensor-power size \cite[Theorem 2.25; Theorem 3.8]{sheshadri}. Eto explicitly distinguishes that theory from his own two-error comparison problem \cite[Appendix C.7]{eto}.
+
+\section{Relevance to our bounded-arithmetic research}
+\textbf{Assessment: high relevance, with three distinct mathematical bridges to establish.}
+
+\subsection{Immediate concrete adaptation: local-to-global implicit coefficient-space rank}
+Our current geometric proof-recognition methods (cycles 1409--1424) use common-order tensor-train or matrix-product representations of Boolean-polynomial proof lines. A catalog may have exponentially many coefficient rows but polynomially many explicitly represented columns. To strengthen exact arithmetic comparisons, we derived and tested the following finite local-to-global reconstruction in cycle 1431, inspired by the basic arithmetic principle of Section 1. This is classical modular linear algebra adapted to an implicit tensor catalog, not a claim to derive the full adelic theorem.
+
+\textbf{Proposition.} Let the $j$th of $k$ integer tensor columns have explicit common-order matrix product representation
+\[
+ C_{x,j}=a_j^{\!T}A_{j,1,x_1}\cdots A_{j,n,x_n}b_j,
+ \quad x\in\{0,1\}^n.
+\]
+All local dimensions are at most $w$ and entries of the local vectors and matrices have absolute value at most $H\ge1$. Let $M=w^{n+1}H^{n+2}$ and $D=k!M^k$. For distinct primes $\mathcal P$ with $\prod_{p\in\mathcal P}p>D$,
+\begin{equation}
+ \rank_{\Q} C=\max_{p\in\mathcal P}\rank_{\F_p} C.
+ \label{rank}
+\end{equation}
+The coefficient matrix need not be expanded. Each prime's row space is found by propagating the span of the direct-sum matrix-product states through the two possible binary choices at every site. Maintain basis states selected from actual bit-prefix labels; after the final contraction retain actual independent coefficient row labels. Therefore the modular algorithm is polynomial in the explicit representation size and prime bit lengths.
+
+\textbf{Proof.} Each entry is a sum of at most $w^{n+1}$ products of $n+2$ factors, so its magnitude is at most $M$. Any minor of size at most $k$ is bounded by $D$ by the determinant expansion. Reduction modulo $p$ can only decrease rational rank. If $r=\rank_{\Q} C>0$, choose a nonzero $r\times r$ minor. It cannot be divisible by every prime in $\mathcal P$, since the product would exceed its magnitude. Thus some prime attains $r$. Zero rank is immediate. The chosen maximizing prime's actual independent rows remain independent over $\Q$; they span the rational row space and can be evaluated exactly using the original products. Their coefficient bit sizes are polynomial in the original explicit representation. This yields a faithful exact rational kernel and span-membership representation of the exponential-size matrix. $\square$
+
+A polynomial number of small primes suffices because $\log D$ is polynomial in input size. Rational local entries can first be denominator-cleared by nonzero column scalings. For a linear system, use the same prime set with the bound adjusted to the augmented matrix; consistency at every selected prime suffices for consistency over $\Q$. A single prime is not enough. The independent finite replay verified 75 rational ranks, 726 local modular rank computations and 75 faithful exact row bases.
+
+\textbf{Value for the current proof program.} This gives controlled characteristic-zero rank and linear-consistency certificates for explicit proof catalogs. It avoids an arbitrary choice of one prime, and can complement our polynomial-time negative recognition for structured EF/PV proof products. It does not imply arbitrary rational saturation has polynomial bit complexity, nor that every genuine proof source admits such a compact catalog.
+
+\subsection{Precision-sensitive resource profiles}
+Paper III's current resource hierarchy distinguishes prime-modular trace capabilities and equal individual resource profiles with distinct deductive powers. A richer profile could measure controlled lifting at each prime-power precision, on native proof or witness-transport tensors. Matrix Smith invariant factors are a natural first benchmark; the DVR example demonstrates why the full precision spectrum can matter even when familiar endpoint computations agree. The mathematical work required is to construct an explicit native statement, efficient encoding and verifier, and a genuine separation over named theories. A continuum of seminorms does not by itself imply a continuum of computational strengths or axiomatic independence results.
+
+\section{Priority investigation: transfer the full proof technique}
+\colorbox{light}{\parbox{0.94\textwidth}{\textbf{User-directed priority (28 December).} Beyond the finite modular algorithm, actively pursue the main arithmetic proof architecture: problem-specific tensors, tensor-power amplification, local arithmetic savings, a dimension-uniform global comparison, and the per-copy limit. This is the preferred route for testing whether arithmetic tensor geometry can materially advance the $NP\ne coNP$ and PH-noncollapse independence objectives.}}
+
+The two alternative targets are genuine implications
+\[
+ \begin{aligned} PV_1\vdash\neg D&\ \Longrightarrow\ NP=coNP,\\ PV_1\vdash\neg D&\ \Longrightarrow\ \mathrm{PH\ collapses}.\end{aligned}
+\]
+where $D$ is our conventional native SAT total-decision sentence expressing $P=NP$ in the standard model. This remains a research target, not a theorem. A proof of either collapse implication would imply independence under the corresponding contrasting standard assumption, since each implies $P\ne NP$.
+
+\begin{enumerate}[label=\textbf{Phase \arabic*:},leftmargin=2.1cm]
+\item \textbf{Construct actual problem tensors.} Encode a fixed hypothetical $PV_1$ proof's finite KPT interaction, its genuine verifying histories and terminal SAT witnesses into an explicitly defined tensor. Distinguish public code, private prefix data, final query, and proof/failure outputs as legs. Establish exact witness-preserving projection and soundness in the actual checker. Do not simply encode general SAT into a tensor and assume hardness survives the encoding.
+\item \textbf{Prove a geometric lower bound.} Select a placement and an additive functional for which a known hard family forces a positive resource cost per copy. Try hard UNSAT certificate families under $NP\ne coNP$ and bounded-output/selector properties whose complete availability would collapse PH. Translate any lower bound on representation into a theorem about the actual proof-produced transformation.
+\item \textbf{Extract genuinely local arithmetic savings.} Analyze whether an ordinary PV proof forces low-cost representations modulo $p^j$ (possibly different choices at different primes), or whether witness projection forces an exact integral lifting cost. Bound denominator bits, coefficient norm, and local errors independently. Establish nontrivial savings rather than assume that a small circuit is automatically a low-width tensor.
+\item \textbf{Amplify with tensor powers.} Prove the encoding and both cost estimates are stable for $N$ independent copies. Analyze grouping by types and direct sums; require a sublinear combining overhead, not merely a fixed cost in the original instance. Control growing alphabet sizes and actual binary encodings explicitly. Test on the diagonal valuation-gap example and the existing hard parity certificate catalogs before progressing to ordinary proof traces.
+\item \textbf{Apply the correct arithmetic comparison and take the limit.} For the chosen local/global quantifiers, use a justified inequality and divide by $N$. The target is a contradiction between a dimension-uniform lower bound and the sum of local savings allowed by height. If the inequality only gives a restricted-catalog result, record that scope rather than claiming an arbitrary-PV proof obstruction.
+\item \textbf{Transfer back to logic.} Verify the exact native-code/time and proof-theoretic bridge, not just the geometric lemma. Identify which statement is expressed in $PV_1$, which premise is external, and which object-theory proof or model construction remains. Develop Lean declarations for the finite lemmas and verify their correspondence with the paper before making an independence claim.
+\end{enumerate}
+
+\textbf{Near-term stopping criteria.} The first goal is a nontrivial source-specific amplification inequality with explicit local savings and uniform errors, even for a restricted native proof family. A toy example that merely reproduces known tensor rank lower bounds is insufficient. If a proposed theorem requires arbitrary EF feasible interpolation or an unproved uniform extraction of all hidden SAT histories, identify that exact bottleneck and turn effort to a route bypassing it. This makes the arithmetic approach a research program with testable milestones, not a metaphor.
+
+\section{Conclusion}
+Eto's paper is directly relevant to our effort because it develops a resource theory sensitive to both the geometry of information and the arithmetic of coefficients. Sheshadri's integral conversion gap provides a concrete computational-complexity example of structure invisible under field reductions. The finite rank reconstruction of (\ref{rank}) is an immediate technically sound adaptation. The more ambitious technique of tensor powers, local savings and global height is the main new research opportunity. None of the external results alone establishes independence of $P$ versus $NP$ from any bounded-arithmetic system. The important work now is constructing the proof-specific bridge that would make the arithmetic comparison force a complexity collapse from a hypothetical $PV_1$ proof.
+
+\small
+\begin{thebibliography}{99}
+\bibitem{eto} T. Eto. \emph{The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alp\"oge and OpenAI}. 23 Dec. 2026, v1. \href{https://arxiv.org/abs/2612.39031}{arXiv:2612.39031}.
+\bibitem{euc} OpenAI. \emph{Euclidean geometry in the asymptotic spectrum of tensors}. 24 Nov. 2026 edition. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{atg} OpenAI. \emph{Arithmetic tensor geometry}. 11 Dec. 2026 edition. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{adl} OpenAI. \emph{Adelic comparison for tensors and Hodge filtrations}. 11 Dec. 2026 edition. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{strassen} V. Strassen. \emph{The asymptotic spectrum of tensors}. J. Reine Angew. Math. 384 (1988), 102--152. \href{https://doi.org/10.1515/crll.1988.384.102}{DOI}.
+\bibitem{erh} OpenAI. \emph{The extended Riemann hypothesis for Dedekind zeta functions}. 11 Dec. 2026. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{abc} OpenAI. \emph{The abc conjecture}. 11 Dec. 2026. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{rhe} OpenAI. \emph{The Riemann hypothesis for elliptic curves over Q and their symmetric powers}. 19 Dec. 2026. \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{bsd} OpenAI. \emph{On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q}. 19 Dec. 2026. \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{beal} OpenAI. \emph{Beal's conjecture and primes of order three}. 14 Dec. 2026. \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{sim} OpenAI. \emph{Simultaneous adelic comparison and arithmetic tensor geometry}. 14 Dec. 2026. \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{ash} OpenAI. \emph{Absolute spectral height inequalities on the projective line}. 14 Dec. 2026. \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf}{Pinned manuscript}.
+\bibitem{suth} A. V. Sutherland. \emph{Verification files for Lean proofs of the Alp\"oge--Anonymous--Claude results}. Updated 16 Dec. 2026. \href{https://math.mit.edu/~drew/alpoge-anon-claude/}{Independent verification archive}.
+\bibitem{leanabc} OpenAI. Formal verification: $abc$ conjecture. \href{https://github.com/openai/math/blob/main/lean/docs/383.md}{Lean documentation 383}.
+\bibitem{leanerh} OpenAI. Formal verification: extended RH. \href{https://github.com/openai/math/blob/main/lean/docs/384.md}{Lean documentation 384}.
+\bibitem{leanbeal} OpenAI. Formal verification: Beal and Fermat's Last Theorem. \href{https://github.com/openai/math/blob/main/lean/docs/385.md}{Lean documentation 385}.
+\bibitem{leanbsd} OpenAI. Formal verification: elliptic RH and BSD rank equality. \href{https://github.com/openai/math/blob/main/lean/docs/386.md}{Lean documentation 386}.
+\bibitem{rubinstein} M. Rubinstein. \emph{Independent verification of the OpenAI ERH Lean development}. \href{https://www.math.uwaterloo.ca/~mrubinst/openai_erh/}{Verification record}.
+\bibitem{sheshadri} K. Sheshadri. \emph{Coefficient-space computation and arithmetic tensor complexity: Deterministic algorithms, integral descent, and smoothability}. 1 Dec. 2026. \href{https://arxiv.org/abs/2612.00999}{arXiv:2612.00999}.
+\end{thebibliography}
+\end{document}

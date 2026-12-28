@@ -1,3 +1,12 @@
+# Cycle 1432 — Actual terminal polarity and arithmetic tensor amplification
+
+- [Loop 1425–1432 synthesis](continuation/C1425_C1432/SYNTHESIS.md), [14 claims](continuation/C1425_C1432/MASTER_CLAIMS.csv), [independent X1432 audit](continuation/C1425_C1432/X1432/NOTE.md).
+- R1427 genuine terminal polarity certifies absolute negative without final native history on independently total codes, including relative compilers; minimum disjunction pullback covers all negative targets only semantically, not short stand-alone certificates. A1425 absolute verified own-code portfolio diagonal and compact binary-degree certificate target. G1426 minimum source residual guard escape; Z1428 multi-round actual replay/cache injury; L1429 uniform real two-round upgrade generator.
+- E1430 integrated 86-state true-origin width+mode exact first-terminal native source. 51 pinned Lean checks, 8 actual native controls independently replayed. ROOT1431 exact rational modular rank reconstruction on implicit integral tensor columns. No unrestricted independence yet.
+- User expressly prioritizes #4 PH noncollapse and #1 NP≠coNP, plus the full arithmetic tensor amplification technique from Eto/OpenAI. [Literature assessment and research priorities](continuation/C1425_C1432/LIT_Eto/RELEVANCE.md). No push.
+
+---
+
 # Cycle 1424 — Source-specific geometry and PH refinement scope
 
 - [Loop 1417–1424 synthesis](continuation/C1417_C1424/SYNTHESIS.md), [14 claims](continuation/C1417_C1424/MASTER_CLAIMS.csv), [independent X1424 audit](continuation/C1417_C1424/X1424/NOTE.md).

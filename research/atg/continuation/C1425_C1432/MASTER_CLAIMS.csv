@@ -1,0 +1,15 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1425.1,1,A,X,Verified residual portfolio diagonal,"ROOT1399,Z1420",fixed FP absolute verified negative portfolio with residual coverage,Actual own-code solver rejects all certified portfolio entries contradiction,A1425/NOTE.md
+A1425.2,1,A,X,Compact certificate diagonal,"A1425.1",nondeterministic portfolio with poly binary-degree and code-size bound,Enumerate certificate branches within literal native clock contradiction,A1425/NOTE.md
+A1425.3,1,A,X,Binary degree expansion,"A1425.2",binary checker with full original rectangle and LPV bridge,Minimum genuine winning source must grow beyond small exhaustive raw horizon,A1425/NOTE.md
+G1426.1,1,G,X,Safe-class minimum residual,"ROOT1423,Z1420",semantic C-minimum W and sound public guard,Arbitrarily large genuine terminal negative outside any fixed finite guard family,G1426/NOTE.md
+G1426.2,1,G,X,Proof-local Split calibration,"G1418,ROOT1423",arbitrary disjoint EF proof public specialization,Generic negative extraction equivalent feasible interpolation; source-specific weaker,G1426/NOTE.md
+R1427.1,1,R,X,Terminal polarity and record removal,"ROOT1391,R1419",actual physically total code and genuine final successful prefix,Invalid challenge certifies UNSAT without final Phys even relative unsafe codes,R1427/NOTE.md
+R1427.2,1,R,X,Minimal source disjunction pullback,"G1426,R1427.1",safe-class semantic minimum and exact raw disjunctive wrapper,Max passing depth distinguishes target SAT status; negative cert proves G not target,R1427/NOTE.md
+R1427.3,1,R,X,General safe lift barrier,"R1427.1",arbitrary actual always-NO old code and absolute safe total new code,Generic FP forward lift yields SAT solver,R1427/NOTE.md
+Z1428.1,1,Z,X,Multi-round genuine replay repair,"Z1420,L1394",bounded canonical cache misses and explicit resource envelope,Shorten learner via real replay and monotone positive table,Z1428/NOTE.md
+L1429.1,1,L,X,Uniform actual two-round upgrade,"Z1414,Z1420",hypothetical global 2-round winner,Each public payload produces genuine witnessed same-key upgrade but no SAT coverage,L1429/NOTE.md
+E1430.1,1,E,X,Actual integrated header mode source,"E1397,E1422",legal origin descriptor q>0 and physical workspace bound,86-state native source exact first-terminal width and mode restored,E1430/NOTE.md
+ROOT1431.1,1,ROOT,X,Implicit integral local-to-global rank,"G1418,ROOT1415",explicit integer common-order tensor column catalog,Polynomial-prime computation recovers exact rational rank and faithful labeled row basis,ROOT1431/NOTE.md
+LIT1431.1,1,ROOT,G/L,Primary literature assessment,,Eto and pinned primary sources,Identify arithmetic amplification strategy and exact ring-cost gap; proposed future proof bridges,LIT_Eto/RELEVANCE.md
+X1432.1,1,X,X,Independent audit,,stated scoped results,51 Lean checks and 8 native controls pass; unrestricted independence unproved,X1432/NOTE.md
