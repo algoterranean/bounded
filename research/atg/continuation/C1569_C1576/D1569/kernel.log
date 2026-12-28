@@ -1,0 +1,1 @@
+{'random_gate_residual_cases': 90, 'actual_witness_reconstructions': 278, 'wide_chain_variables': 32, 'unique_escape': 1, 'tautological_escape': 1, 'bank_sections': 2, 'bank_residual_rejections': 2}

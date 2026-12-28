@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1569_C1576 synthesis](C1569_C1576/SYNTHESIS.md) — actual semantic escape, banked hardness and fullcut extension.
+
 - [C1561_C1568 synthesis](C1561_C1568/SYNTHESIS.md) — symbolic native replay, shared witness geometry, minimally UNSAT banks and FS effectivity.
 
 - [C1553_C1560 synthesis](C1553_C1560/SYNTHESIS.md) — negative-only conditional replay, dense affine charts and search-condition clock audit.

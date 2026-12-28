@@ -1,0 +1,4 @@
+'Root1575.coatom_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1575.one_negative_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1575.two_negative_barrier' does not depend on any axioms
+'Root1575.candidate_sum_sound' does not depend on any axioms

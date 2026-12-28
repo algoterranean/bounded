@@ -1,3 +1,12 @@
+# Cycle 1576 — Actual source escape, computable near-witness banks and fullcut extension
+
+- [Loop 1569–1576 synthesis](continuation/C1569_C1576/SYNTHESIS.md), [8 claims](continuation/C1569_C1576/MASTER_CLAIMS.csv), [independent X1576 audit](continuation/C1569_C1576/X1576/AUDIT.md).
+- R1572 under NP≠coNP proof-hard full polynomial cut A avoids absolute guards with arbitrary H parameters, U-extension witnesses same A preserving complete signed diagram, and actual terminal negative guard excludes entire K≤A cone. No unrestricted source terminal forced into cone.
+- Z1571 explicit SAT-preserving H(G) compiler has computable exact coatom bank even on SAT input, all proper masks SAT; near-bank/Smith profile alone cannot establish full negativity. D1569 verified raw functional-generator budget (not syntactic widths); ROOT1575 same-assignment coatom branch-specific single-negative closure; A1573 one-exception profile/two negative influences on true escape; G1570 actual bank cubes and prime-power affine guard geometry.
+- L1574 IO-US + bounded positive-class advice portfolio gives actual late packed menu and D conditional model; BPC unproved, implies NE⊆E/O(n), and IO-US adds partial NE i.o.E. Continue direct proof-source coverage and separate FS route. No remote push.
+
+---
+
 # Cycle 1568 — Symbolic native replay and shared witness geometry
 
 - [Loop 1561–1568 synthesis](continuation/C1561_C1568/SYNTHESIS.md), [8 claims](continuation/C1561_C1568/MASTER_CLAIMS.csv), [independent X1568 audit](continuation/C1561_C1568/X1568/AUDIT.md).

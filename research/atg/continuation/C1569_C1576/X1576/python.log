@@ -1,0 +1,21 @@
+==== D1569/kernel.py
+{'random_gate_residual_cases': 90, 'actual_witness_reconstructions': 278, 'wide_chain_variables': 32, 'unique_escape': 1, 'tautological_escape': 1, 'bank_sections': 2, 'bank_residual_rejections': 2}
+==== G1570/check.py
+binary exact criteria 800; actual chart words 10; raw affine query tests 400; YES lifts 240; NO certified 64; needed extra chart bits 53; graded controls 979 incl field-rank failures 137
+==== R1572/check.py
+16 truth combinations checked, reverse direction counterexample checked
+==== L1574/check.py
+nested portfolio steps 800 all-advice checks 20000 late-packed advice checks 800
+unbounded raw distinctness / quotient controls 12
+==== ROOT1575/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+fresh exact raw circuit/decode+DP 180 accepted structural 178 raw bank checks 3240 valid lifts 1166 unsupported true escapes 1 explicit two-negative barrier 1
+actual coatom banks 25 one-exception tests 750 raw YES lifts 690 two-edge escape tests 750 optional full tests 490
+==== L1574/check.py (final bounded-minority addendum)
+nested portfolio steps 800 all-advice checks 20000 late-packed advice checks 800
+unbounded raw distinctness / quotient controls 12
+bounded-minority exact exhaustion controls 627
+==== Z1571/check.py
+PASS 521 explicit critical bank clauses; 76 exact SAT equivalences; 50 common arbitrary raw residual cases; 408240 legal native prefix rows; 64 actual first terminals; 320 bank-mask candidate validity checks; 31 transformed cut support/primitive profiles

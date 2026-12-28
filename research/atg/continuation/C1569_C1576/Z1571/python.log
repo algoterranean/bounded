@@ -1,0 +1,1 @@
+PASS 521 explicit critical bank clauses; 76 exact SAT equivalences; 50 common arbitrary raw residual cases; 408240 legal native prefix rows; 64 actual first terminals; 320 bank-mask candidate validity checks; 31 transformed cut support/primitive profiles
