@@ -1,3 +1,13 @@
+# Cycle 1304 — replacement premise calibration and projected affine witness recovery
+
+- [Loop 1297–1304 synthesis](continuation/C1297_C1304/SYNTHESIS.md), [35 claim records](continuation/C1297_C1304/MASTER_CLAIMS.csv), [X1304 audit](continuation/C1297_C1304/X1304/NOTE.md).
+- User asked to prove the premises replacing/partially replacing HALF-GAP. R1301/A1298 establish CGL implies no standard weak/strong uniform OWF, and advised variant conflicts with nonuniform OWF, plus both oracle-world outcomes (ordinary CNF not oracle-complete). Therefore deprioritize global good-length route; not plausible to derive from P≠NP without refuting standard crypto assumptions.
+- ROOT1303 projected low-degree PC affine nullity recovery (even huge hidden auxiliary nullity): compact exact target constraints and polylog degree/projected free bits suffice QP; actual raw formula specialization removes certificate construction assumption, high projected nullity remains for some worst-case keys under P≠NP. Amplified unique rank-one selector gadget has m unresolved projected bits in low-degree affine relaxation. Hypothetical proof gives actual total-at-scale witnessed high-nullity failure families via ROOT1287. No generic rank bound.
+- L1297 conditional affine-block/few-feedback-bit equations can recover same old witness on one genuine low-nullity path; G1299 degree-three compact affine/deterministic-gate consistency and real matrix-power observations; Z1302 source-certified exact observable quotient, generic fast final-cell predictor violates deterministic hierarchy (arbitrary machines, not special E_d). User priority to prove these for real proof-generated families, not invent more variants.
+- E1300 actual one-tick native source accept/reject flag wrapper, exact optional decoding and parser with ten native controls. 22 new Lean declarations replayed, exact algebraic finite controls logged. No complete independence formalization. Local only, no push.
+
+---
+
 # Cycle 1296 — finite good-length chains and proof-certified exact witness recovery
 
 - [Loop 1289–1296 synthesis](continuation/C1289_C1296/SYNTHESIS.md), [30 claim records](continuation/C1289_C1296/MASTER_CLAIMS.csv), [X1296 audit](continuation/C1289_C1296/X1296/NOTE.md).

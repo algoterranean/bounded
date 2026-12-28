@@ -1,0 +1,4 @@
+'Z1302.observation_iterate' depends on axioms: [propext]
+'Z1302.invariant_observation_iterate' does not depend on any axioms
+'Z1302.iterate_add' depends on axioms: [propext]
+'Z1302.decoded_actual' depends on axioms: [propext]

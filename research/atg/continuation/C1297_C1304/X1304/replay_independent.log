@@ -1,0 +1,12 @@
+====ROOT1303
+28222 genuine-model PC soundness controls; 2410 affine projection controls; 483 final raw Val recovery controls.
+====L1297
+1280 prefix-dependent affine path-budget checks passed.
+====Z1302
+periodic affine controls 720
+finite quotient controls 1540
+====Lean
+'Z1302.observation_iterate' depends on axioms: [propext]
+'Z1302.invariant_observation_iterate' does not depend on any axioms
+'Z1302.iterate_add' depends on axioms: [propext]
+'Z1302.decoded_actual' depends on axioms: [propext]
