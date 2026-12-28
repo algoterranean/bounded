@@ -1,0 +1,1 @@
+'Bank1500.extend_bank' depends on axioms: [propext, Quot.sound]

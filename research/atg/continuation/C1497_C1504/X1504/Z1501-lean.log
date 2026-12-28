@@ -1,0 +1,5 @@
+'Z1501.validMenu' does not depend on any axioms
+'Z1501.weightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.signedWeightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.observableWeightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.tensorPopulation' depends on axioms: [propext]

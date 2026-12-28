@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1497_C1504 synthesis](C1497_C1504/SYNTHESIS.md) — nonlinear source comparison, primitive moment slice, affine and collection bank advances.
+
 - [C1489_C1496 synthesis](C1489_C1496/SYNTHESIS.md) — ordinary proof-conditioned residual routing and synchronized source constraints.
 
 - [C1481_C1488 synthesis](C1481_C1488/SYNTHESIS.md) — independent signed source normalizations, stable arithmetic maps and nested source hardness.

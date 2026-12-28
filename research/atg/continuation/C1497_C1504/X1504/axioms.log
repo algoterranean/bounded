@@ -1,0 +1,15 @@
+'chooseUnit' depends on axioms: [propext]
+'twoRound' does not depend on any axioms
+'selectorHard' does not depend on any axioms
+'twoReplyFailure' does not depend on any axioms
+'ATG.PaperII.AffineTransport1502.xor_gate_exact' does not depend on any axioms
+'ATG.PaperII.AffineTransport1502.guarded_clause' does not depend on any axioms
+'ATG.PaperII.AffineTransport1502.parity_has_true' does not depend on any axioms
+'ATG.PaperII.AffineTransport1502.dual_forces_omitted' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AffineTransport1502.negative_forces_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1501.validMenu' does not depend on any axioms
+'Z1501.weightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.signedWeightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.observableWeightBalance' depends on axioms: [propext, Quot.sound]
+'Z1501.tensorPopulation' depends on axioms: [propext]
+'Bank1500.extend_bank' depends on axioms: [propext, Quot.sound]

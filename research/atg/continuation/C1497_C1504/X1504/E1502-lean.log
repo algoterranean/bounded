@@ -1,0 +1,3 @@
+'ATG.PaperII.AffineTransport1502.xor_gate_exact' does not depend on any axioms
+'ATG.PaperII.AffineTransport1502.dual_forces_omitted' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AffineTransport1502.negative_forces_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,3 +1,12 @@
+# Cycle 1504 — Nonlinear ATA beyond additive lattice and actual bank/collection interfaces
+
+- [Loop 1497–1504 synthesis](continuation/C1497_C1504/SYNTHESIS.md), [13 claims](continuation/C1497_C1504/MASTER_CLAIMS.csv), [independent X1504 audit](continuation/C1497_C1504/X1504/NOTE.md).
+- ROOT1503.2 source-defined moving rank-one failure tensor directions span full Mat2 lattice; odd-path rectangle native family strict two-prime A1 beyond linear lattice separation (determinant/parity also suffice). Primitive normalized linear system tensor slice exact no precision gain; actual native signed context regression. G1497 sector gcd and boundary scalar dual, fixed sublattice reduction.
+- E1502 genuine affine nonmonotone support transport and dual rank-basis repair, R1499 adaptive branch witness menus and actual maximal-prefix hard YES, Z1501 target-conditioned leakage and padding fibers. L1500 actual local Q valid but no represented collected bank in nonfull U hull, conditional D→D_out needs actual collection. A1498 witnessed hard pair actual two-round and one-shot selector limitation.
+- Next fresh genuine multileg nonlinear source bounds and actual proof-generated support/witness closure. User asked keep pushing. No conventional independence or push.
+
+---
+
 # Cycle 1496 — Proof-conditioned ATA residual routing and ordinary source constraints
 
 - [Loop 1489–1496 synthesis](continuation/C1489_C1496/SYNTHESIS.md), [13 claims](continuation/C1489_C1496/MASTER_CLAIMS.csv), [independent X1496 audit](continuation/C1489_C1496/X1496/NOTE.md).
