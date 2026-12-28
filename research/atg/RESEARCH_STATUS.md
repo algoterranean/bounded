@@ -1,3 +1,12 @@
+# Cycle 1656 — Robust witness disclosure, protected-safe source obstruction and checked ER interpolation
+
+- [Loop 1649–1656 synthesis](continuation/C1649_C1656/SYNTHESIS.md), [8 claims](continuation/C1649_C1656/MASTER_CLAIMS.csv), [independent X1656 audit](continuation/C1649_C1656/X1656/NOTE.md).
+- ROOT1655 under PH noncollapse extends protected face complexes to arbitrary logarithmic hidden side advice, including selected shared superpoly explicit fuel (log L side advice). A1653 actual Boolean selected-support compiler and shared chosen fuel support bounded-disclosure finite W; no arbitrary source proof.
+- Z1651 every-arm-safe public code cannot satisfy D over independent protected arms; safe essential two-query branch and raw guard visibility barrier. D1649 compatible but nonrepresented hard positive in essential actual degree-one all-YES proof core defeats automatic recovery funnel. G1650 exact actual history separators diagnose prior separate-witness mismatch and cyclic pairwise-compatible empty joint.
+- R1652 NP≠coNP actual robust hard-negative window enables all real positive teacher assignments, forces fresh UNSAT YES negative certificate/terminal guard depth, with short-advice lower bound. L1654 checked low-cross-wire ER interpolation refutes one original raw frontier side with no trusted advice, actual proof section/translation still required. Conventional independence open; no remote push.
+
+---
+
 # Cycle 1648 — Exact protected compatibility complexes, canonical fuel and affine source sections
 
 - [Loop 1641–1648 synthesis](continuation/C1641_C1648/SYNTHESIS.md), [8 claims](continuation/C1641_C1648/MASTER_CLAIMS.csv), [independent X1648 audit](continuation/C1641_C1648/X1648/NOTE.md).

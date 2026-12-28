@@ -1,0 +1,28 @@
+=== A1653/check.py
+actual raw selector circuits 560 YES lifts 546 relative NO support cases 14 raw projections 274 face disclosure steps 800 fuel size controls 100
+forbidden full-support actual anchor lifts 150 explicit accumulated-disclosure obstruction 1
+=== D1649/minimal_core.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+joint specialization ER steps 2
+joint specialization ER steps 2
+joint specialization ER steps 2
+{'native_code_bits': [1251984, 1251984, 843729], 'native_runs': 9, 'source_controls': 60, 'essential_deletion_checks': 4, 'decoded_codes': 3, 'd': 1, 'protected_NO_calls': 0}
+=== G1650/check.py
+literal native code bits 4302230; actual full trajectory runs 14; Z1643 local rows 2, separator mismatch 1, false history-only match 1; pair actual source checks 24; exact equal separator supports 3; pair partial joins 12; positive actual selected witness section 1; cyclic joint empty 1; checked reduced ER proofs 2 (1+5 steps)
+=== L1654/check.py
+actual checked mixed resolution fixtures 180 restricted leaf side proofs 846 local genuine gate fills 446 protocol parent combinations 666 equality rectangle separations 5334
+exact hypergraph maxflow vs exhaustive coloring 250
+=== ROOT1655/check.py
+300 public affine metadata cases, 300 observed actual vectors, 1097 roster decoding controls, 300 adaptive concatenation cases; 1260 checked finite short-advice candidates, 434 genuine toy certificate selections.
+=== Z1651/check.py
+actual native code bits 2508823 original physical runs 7 marked/opaque cases 5 header witness decodes 1 repaired physical NO cases 1 one-leaf realizations 2 shared-gate reduced checked proofs 1 two-arm polarity fixtures 4
+=== R1652/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+raw formulas 400 positive 384 negative 16 safe branch checks 800 fresh failures 516 Levin budget checks 14

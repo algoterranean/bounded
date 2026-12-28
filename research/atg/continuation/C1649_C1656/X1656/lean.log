@@ -1,0 +1,27 @@
+=== A1653/Supported.lean
+'nonface_support_no' does not depend on any axioms
+'accepted_face_yes' does not depend on any axioms
+'disclosure_step' depends on axioms: [propext]
+'face_fuel_compatible' does not depend on any axioms
+=== D1649/MinimalCore.lean
+'ATG.PaperII.MinimalCore1649.joint_unsat' depends on axioms: [propext]
+'ATG.PaperII.MinimalCore1649.each_essential' does not depend on any axioms
+'ATG.PaperII.MinimalCore1649.no_funnel' does not depend on any axioms
+=== L1654/CrossProof.lean
+'L1654.left_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1654.right_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1654.pure_pivot' does not depend on any axioms
+'L1654.relative_mux' depends on axioms: [propext]
+'L1654.equality_rectangle' does not depend on any axioms
+=== ROOT1655/Advice.lean
+'ROOT1655.checked_portfolio' does not depend on any axioms
+'ROOT1655.byte_budget' depends on axioms: [propext, Quot.sound]
+'ROOT1655.protected_after_short_observation' does not depend on any axioms
+'ROOT1655.bounded_blocks' depends on axioms: [propext, Quot.sound]
+=== Z1651/Safe.lean
+'CycleZ1651.safe_yes' does not depend on any axioms
+'CycleZ1651.no_protected_joint' does not depend on any axioms
+'CycleZ1651.prefix_relative_guard' does not depend on any axioms
+'CycleZ1651.raw_only_guard_impossible' does not depend on any axioms
+'CycleZ1651.conditional_yes_refute' does not depend on any axioms
+'CycleZ1651.decoder_safe' does not depend on any axioms

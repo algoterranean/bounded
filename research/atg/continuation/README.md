@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1649_C1656 synthesis](C1649_C1656/SYNTHESIS.md) — robust hidden disclosure, exact history joins and checked ER interpolation.
+
 - [C1641_C1648 synthesis](C1641_C1648/SYNTHESIS.md) — arbitrary compatibility complexes, canonical fuel and affine source sections.
 
 - [C1633_C1640 synthesis](C1633_C1640/SYNTHESIS.md) — hard-support forcing, type isolation and joint tensor section.

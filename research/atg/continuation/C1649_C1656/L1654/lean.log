@@ -1,0 +1,5 @@
+'L1654.left_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1654.right_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1654.pure_pivot' does not depend on any axioms
+'L1654.relative_mux' depends on axioms: [propext]
+'L1654.equality_rectangle' does not depend on any axioms

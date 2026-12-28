@@ -1,0 +1,4 @@
+'ROOT1655.checked_portfolio' does not depend on any axioms
+'ROOT1655.byte_budget' depends on axioms: [propext, Quot.sound]
+'ROOT1655.protected_after_short_observation' does not depend on any axioms
+'ROOT1655.bounded_blocks' depends on axioms: [propext, Quot.sound]
