@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1593_C1600 synthesis](C1593_C1600/SYNTHESIS.md) — causal anticipation, actual prime-power witness density and signed source minorants.
+
 - [C1585_C1592 synthesis](C1585_C1592/SYNTHESIS.md) — universal arithmetic witness menus, symbolic prefix replay and delayed-upgrade density.
 
 - [C1577_C1584 synthesis](C1577_C1584/SYNTHESIS.md) — self-guard prefix repair, joint terminal covers and resource-bounded search obstruction.

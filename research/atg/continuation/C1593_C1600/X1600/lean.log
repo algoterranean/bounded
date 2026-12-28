@@ -1,0 +1,22 @@
+==== A1597/LateImage.lean
+'adaptive_path_hits' does not depend on any axioms
+'late_descriptor_provider' does not depend on any axioms
+'observed_path_only' does not depend on any axioms
+'clock_product_bound' does not depend on any axioms
+==== D1593/Anticipate.lean
+'ATG.PaperII.Anticipate1593.candidate_sound' does not depend on any axioms
+'ATG.PaperII.Anticipate1593.no_delayed' does not depend on any axioms
+'ATG.PaperII.Anticipate1593.same_step' does not depend on any axioms
+'ATG.PaperII.Anticipate1593.branch_bound' does not depend on any axioms
+==== ROOT1599/Density.lean
+'Root1599.support_transport' does not depend on any axioms
+'Root1599.hidden_recovery' does not depend on any axioms
+'Root1599.block_mass' does not depend on any axioms
+'Root1599.nonzero_fiber' does not depend on any axioms
+==== Z1595/Density.lean
+'CycleZ1595.avg_pos_child' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.avg_child' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.positive_minorant_accepts' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.union_minorant' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.nonzero_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1595.support_lower_step' depends on axioms: [propext, Quot.sound]

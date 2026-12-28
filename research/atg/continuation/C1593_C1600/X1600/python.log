@@ -1,0 +1,31 @@
+==== A1597/check.py
+raw old/late controls 436 short adaptive paths 232 other high-read paths 204 menu+eta hits 232 clock checks 500
+==== A1597/native_fixture.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'fresh_native_runs': 2, 'anticipated_descriptor_repeats': 1, 'deliberate_uncovered_upgrades': 1}
+==== D1593/anticipate.py
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+{'physical_runs': 3, 'initial_no_elapsed': 3491, 'anticipated_yes_elapsed': 3491, 'actual_late_witness': (0, 1, 1), 'speculative_valid_witness': (0, 1, 1), 'streams_to_find': 2, 'distinct_guesses': 2, 'one_bit_cap_rejected': True, 'short_time_cap_rejected': True}
+8-bit parity obstruction; 16 adaptive actual transcript checks
+==== G1594/check.py
+exact Smith base charts 180; actual image cardinalities 180; uniform fibres 1153; p-ary congruence degrees 1432; mixed field density 111; actual raw residue candidates 80, positive 26
+==== L1598/check.py
+affine bad-fibre controls: 1500
+exact rational LLL thresholds: 300
+low-degree controls: 800 attempted (skip zero polynomial)
+disjoint exact resampling tails: 34
+==== R1596/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+affine checks 5580 menus 5 prime-power fiber checks 421 actual raw exclusion assignments 252
+==== ROOT1599/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+fresh leading layer cases 980 outside fibers checked 11532 explicit sparse coefficient recovery 980 grid footprints 720 mixed block tables 63 actual singleton raw fixtures 120
+fresh stored-menu unique fibers 636 one-affine precision selector fibers 1022
+==== Z1595/check.py
+Bonferroni source CNF cases 630 literal truth checks 45720 strict positive greedy witnesses 443 high full-degree controls 4
+Prime-power polynomial cases 1680 Boolean cells 86016

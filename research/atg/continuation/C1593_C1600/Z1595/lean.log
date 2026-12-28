@@ -1,0 +1,6 @@
+'CycleZ1595.avg_pos_child' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.avg_child' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.positive_minorant_accepts' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.union_minorant' depends on axioms: [propext, Quot.sound]
+'CycleZ1595.nonzero_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1595.support_lower_step' depends on axioms: [propext, Quot.sound]

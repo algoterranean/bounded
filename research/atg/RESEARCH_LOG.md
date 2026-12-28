@@ -1,3 +1,12 @@
+# Cycle 1600 — Actual causal anticipation and prime-power density
+
+- [Loop 1593–1600 synthesis](continuation/C1593_C1600/SYNTHESIS.md), [8 claims](continuation/C1593_C1600/MASTER_CLAIMS.csv), [independent X1600 audit](continuation/C1593_C1600/X1600/AUDIT.md).
+- D1593 exact speculative future-bit source interpreter accepts only actual Val; observation/time budget escape. A1597 actual late descriptor and branch-local low-degree witness menu, controlled base-exponential native clock. R1596 independently bounded density menu family and code-visible exclusion barrier.
+- G1594 actual uniform mixed-prime chart/quotient/Smith degree probability; ROOT1599 leading p-adic layer and grid footprint density, actual hidden decoder required; high-precision affine selector and tight degree-menu lower bounds. Z1595 signed genuine positive-mean minorant gives causal deterministic recovery (Bonferroni actual failure events).
+- L1598 actual chart sparse-rank bad-event Moser–Tardos sampling even tiny naive density; proof-local EHARD leads to contradiction if valid sampler on exact conflict. No extraction of coverage or actual useful low-degree/density from arbitrary ordinary W. No remote push.
+
+---
+
 # Cycle 1592 — Algebraic universal menus and delayed-positive witness replay
 
 - [Loop 1585–1592 synthesis](continuation/C1585_C1592/SYNTHESIS.md), [8 claims](continuation/C1585_C1592/MASTER_CLAIMS.csv), [independent X1592 audit](continuation/C1585_C1592/X1592/AUDIT.md).
