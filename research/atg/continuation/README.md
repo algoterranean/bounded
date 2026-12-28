@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1473_C1480 synthesis](C1473_C1480/SYNTHESIS.md) — genuine ATA source calibration, signed failure types, arithmetic operation barriers.
+
 - [C1465_C1472 synthesis](C1465_C1472/SYNTHESIS.md) — ordinary equational noncollapse, coherent protected prime ideals, actual positive feasibility.
 
 - [C1457_C1464 synthesis](C1457_C1464/SYNTHESIS.md) — strategic pivot to positive finite model consistency and adelic tensor amplification.

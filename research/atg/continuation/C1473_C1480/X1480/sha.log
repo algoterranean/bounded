@@ -1,0 +1,13 @@
+NOTE.md: OK
+check.py: OK
+python.log: OK
+NOTE.md: OK
+check.py: OK
+check.log: OK
+SourceExport.lean: OK
+placed.py: OK
+SourceExport.log: OK
+placed.log: OK
+placed_model.json: OK
+NOTE.md: OK
+replay.sh: OK

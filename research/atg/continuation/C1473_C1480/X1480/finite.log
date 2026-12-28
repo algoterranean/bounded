@@ -1,0 +1,12 @@
+==== G1473
+modular endpoint, exact mixed powers, shared selector/Q, weighted valuation, dense unit ratio: 180 20 500 2160 360
+==== R1474
+lattice pairs: 400 valuation controls: 9600
+symbolic SAT reductions: 472
+==== A1475
+1360 difference-of-power controls; 18 majority controls; 12 OR controls
+==== Z1476
+720 idempotent repairs; 240 joint commuting repairs; 40 mixed-word counts; 20 integral modular-rank controls; 120 tensor perturbation controls
+==== L1477
+3060 mixing/rank controls; 60 tensor complement counts; 360 prime-power unit checks; 1000 homomorphic/congruent padding controls; 1000 diagonal extraction controls
+2250 integral local-map congruence/rank controls; 700 matrix-coefficient scalar Lagrange controls; 15 small-characteristic collision cases

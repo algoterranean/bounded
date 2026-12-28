@@ -1,3 +1,12 @@
+# Cycle 1480 — Genuine ATA source calibration and signed failure type comparison
+
+- [Loop 1473–1480 synthesis](continuation/C1473_C1480/SYNTHESIS.md), [13 claims](continuation/C1473_C1480/MASTER_CLAIMS.csv), [independent X1480 audit](continuation/C1473_C1480/X1480/NOTE.md).
+- ROOT1479 fully worked signed actual E1470 native four-choice diagram, m14 signed failure sectors, rank4 anchor same field/residue ranks, strict multi-prime A1 type-discard per-copy budget. Previously known successful example; mechanistic calibration only. General signed type-entropy criterion and boundary cancellation. ROOT1479 inverse-projector equality + simultaneous p-unit matrix companion labels; not a full model.
+- E1478 actual placed source and simultaneous-growing precision truncation, denominator/endpoint power limits. G1473 actual endpoint/anchor mismatch and Gibbs signed criterion; A1475 raw/OR/majority incompatible with actual Boolean equations; L1477 genuine integral local-path composition and scalar equality obstruction; Z1476 approximate sector and mixed-power complement obstruction.
+- R1474 countably independent witness coordinates under OWF or NP⊄P/poly separately, prime compatibility exact but symbolic mixed NP-complete. New generated keys unresolved. 12 Lean independently checked; focus actual ATA signed source cancellation and non-scalar arithmetic models, no solution or push.
+
+---
+
 # Cycle 1472 — Ordinary equational noncollapse and positive model preparation
 
 - [Loop 1465–1472 synthesis](continuation/C1465_C1472/SYNTHESIS.md), [13 claims](continuation/C1465_C1472/MASTER_CLAIMS.csv), [independent X1472 audit](continuation/C1465_C1472/X1472/NOTE.md).

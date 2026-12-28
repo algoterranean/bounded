@@ -1,0 +1,2 @@
+'notDefect' depends on axioms: [propext, Quot.sound]
+'selectorDefect' depends on axioms: [propext, Quot.sound]

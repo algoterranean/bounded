@@ -1,0 +1,5 @@
+'ATG.PaperII.FiniteDiagram1470.active_trace_clock' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FiniteDiagram1470.Q_factor' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FiniteDiagram1470.next_congruence' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FiniteDiagram1470.all_realized' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FiniteDiagram1470.bounded_exact' depends on axioms: [propext, Quot.sound]

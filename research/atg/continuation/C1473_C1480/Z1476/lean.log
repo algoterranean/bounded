@@ -1,0 +1,5 @@
+'Z1476.idempotence_from_selector' does not depend on any axioms
+'Z1476.selector_mix_forces_commutation' does not depend on any axioms
+'Z1476.not_mix_forces_complement' does not depend on any axioms
+'Z1476.mixed_two_copy_dimension' depends on axioms: [propext, Quot.sound]
+'Z1476.mixed_two_copy_nonzero' depends on axioms: [propext, Quot.sound]
