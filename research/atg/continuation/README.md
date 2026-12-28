@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1537_C1544 synthesis](C1537_C1544/SYNTHESIS.md) — sparse/advised conditional models and constructive source/feedback criteria.
+
 - [C1529_C1536 synthesis](C1529_C1536/SYNTHESIS.md) — stronger theory conditional independence and constructive relational/ATA sections.
 
 - [C1521_C1528 synthesis](C1521_C1528/SYNTHESIS.md) — atom mechanisms, actual conservative splitting and finite proof-relative closure.

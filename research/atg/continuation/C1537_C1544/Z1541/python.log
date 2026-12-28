@@ -1,0 +1,1 @@
+PASS strict envelope slack; 300 exact residue-module spans; 200 detector controls; 146 nonzero-word decodes; 128 shared-coordinate residue decodes; 496 actual affine/branch feature synthesis words

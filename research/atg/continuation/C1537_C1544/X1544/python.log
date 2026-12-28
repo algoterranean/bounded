@@ -1,0 +1,21 @@
+ROOT1543/check.py
+table packing 66 self-including compact padding 52 first match 24
+combined padding majority controls 378
+ROOT1543/mask_fixed.py
+signed balanced map controls 320 actual marked prototype cases 800 negative-loop controls 2
+R1537/check.py
+bounded-ambiguity exact-list controls 256
+certified adaptive transcript controls 1060
+nested finite mask controls 3375
+L1538/check.py
+actual length-header padded indices 58 adversarial padding-majority controls 553 sparse access-window bounds 330
+D1539/replay_branch.py
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+{'native_stage0': 4, 'native_stage1': 8, 'witness_transfers': 32, 'chosen_final_masks': [(1, 1), (1, 0)], 'diagonal': [(0, False, True), (1, True, False)], 'positive_class_keys': 4, 'negative_class_keys': 4}
+G1540/check.py
+functional seed sections, exact seed tables, actual palette raw assignments, fixed observer truth identities, paired signed extraction: 150 2400 32346 3840 78
+Z1541/check.py
+PASS strict envelope slack; 300 exact residue-module spans; 200 detector controls; 146 nonzero-word decodes; 128 shared-coordinate residue decodes; 496 actual affine/branch feature synthesis words
+A1542/check.py
+300 common-scale fixtures; 1201 first-match correctness controls; 741 compact robust coverage controls
