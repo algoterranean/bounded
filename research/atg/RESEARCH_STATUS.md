@@ -1,3 +1,12 @@
+# Cycle 1496 — Proof-conditioned ATA residual routing and ordinary source constraints
+
+- [Loop 1489–1496 synthesis](continuation/C1489_C1496/SYNTHESIS.md), [13 claims](continuation/C1489_C1496/MASTER_CLAIMS.csv), [independent X1496 audit](continuation/C1489_C1496/X1496/NOTE.md).
+- G1489 exact one-sided tuple-label operation maps and direct first-failed-premise complete type routing on actual hypothetical ordinary E collapse, fixed integral local-map count to erased anchor. Strict initial signed block estimates remain. R1491 adaptive polynomial hard bank under OWF or NP⊄P/poly and inflationary same-bank solver repair, new keys not covered.
+- ROOT1495 optimal signed observer-algebra quotient / p-digit capacity and robust indicator rank bound; E1494 actual signed marginal selector/s mixing counterexample and unimodular metadata. G actual compressed anchor restoration exponential/linear-precision loss.
+- A1490/L1492/Z1493 actual physical trace seam relaxations blocked by ordinary PIND-derived jump / equality constraints; no fake computation proof. Focus genuine source-derived signed failure blocks from hypothetical ordinary proof and coherent new keys, no unrestricted independence or push.
+
+---
+
 # Cycle 1488 — Independent signed normalizations and stable arithmetic operation maps
 
 - [Loop 1481–1488 synthesis](continuation/C1481_C1488/SYNTHESIS.md), [13 claims](continuation/C1481_C1488/MASTER_CLAIMS.csv), [independent X1488 audit](continuation/C1481_C1488/X1488/NOTE.md).

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1489_C1496 synthesis](C1489_C1496/SYNTHESIS.md) — ordinary proof-conditioned residual routing and synchronized source constraints.
+
 - [C1481_C1488 synthesis](C1481_C1488/SYNTHESIS.md) — independent signed source normalizations, stable arithmetic maps and nested source hardness.
 
 - [C1473_C1480 synthesis](C1473_C1480/SYNTHESIS.md) — genuine ATA source calibration, signed failure types, arithmetic operation barriers.

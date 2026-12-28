@@ -1,0 +1,3 @@
+(true, false, some 8, true)
+'TraceJump1492.badChain_none' depends on axioms: [propext]
+'TraceJump1492.badChain_some' depends on axioms: [propext]

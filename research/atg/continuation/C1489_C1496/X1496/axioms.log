@@ -1,0 +1,26 @@
+'scanStep' depends on axioms: [propext]
+'seamOne' depends on axioms: [propext]
+'modProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'eqConflict' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Aggregate1494.constants' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.marginals' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.joint_and' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.joint_eq' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.selected_tag' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.selected_witness' does not depend on any axioms
+'ATG.PaperII.Aggregate1494.no_shared_and' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Aggregate1494.no_shared_skolem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.observed_and' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.observed_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.actual_query_selector' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.actual_skolem_selector' depends on axioms: [propext, Quot.sound]
+'TraceJump1492.badChain_none' depends on axioms: [propext]
+'TraceJump1492.badChain_some' depends on axioms: [propext]
+'Z1493.legal_scanner' depends on axioms: [propext, Quot.sound]
+'Z1493.initial_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.live_before' depends on axioms: [propext, Quot.sound]
+'Z1493.terminal_yes' depends on axioms: [propext]
+'Z1493.actual_no' depends on axioms: [propext, Quot.sound]
+'Z1493.step_except_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.altered_step_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.altered_path' depends on axioms: [propext, Classical.choice, Quot.sound]

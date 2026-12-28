@@ -1,0 +1,12 @@
+false
+false
+false
+true
+'Z1493.altered_step_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.altered_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.legal_scanner' depends on axioms: [propext, Quot.sound]
+'Z1493.initial_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1493.live_before' depends on axioms: [propext, Quot.sound]
+'Z1493.terminal_yes' depends on axioms: [propext]
+'Z1493.actual_no' depends on axioms: [propext, Quot.sound]
+'Z1493.step_except_one' depends on axioms: [propext, Classical.choice, Quot.sound]
