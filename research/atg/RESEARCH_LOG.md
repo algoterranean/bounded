@@ -1,3 +1,12 @@
+# Cycle 1624 — Frozen record invariance, causal certificate extraction and online source tensors
+
+- [Loop 1617–1624 synthesis](continuation/C1617_C1624/SYNTHESIS.md), [8 claims](continuation/C1617_C1624/MASTER_CLAIMS.csv), [independent X1624 audit](continuation/C1617_C1624/X1624/NOTE.md).
+- R1620 exact fixed-code B/Bad ordinary finite diagram characterization. Cofinal model extensions cannot supply missing old physical records under a frozen code with ordinary verified bounded replay; separate YES witnesses remain extendible. D1617 causal guarded proof certificate from earliest blocked YES, with actual native lookup fixture; nonuniform template retrieval remains.
+- Z1619 deterministic ground-collapse extraction to failed genuine Q and protected J_A guard, actual proof-cut support/risk criterion. A1621 elementary complete nonstandard raw/pin profile window below anchor fuel ceiling. G1618 actual bounded separator and automatic join-tree module contraction. ROOT1623 actual positive-only online refinement extracts class escape or rules out source with fixed-catalog first-failure coverage. No arbitrary W normalization.
+- L1622 weaker robustness frequency for actual local derandomization: stretched E-hardness over selected polynomial windows, not a.e.; source must succeed on those same selected conflicts. No implication from PH noncollapse or P≠NP, no global FS assumption. No conventional ordinary PV independence or remote push.
+
+---
+
 # Cycle 1616 — Protected ordinary model under P≠NP alone and uniform certificate closure
 
 - [Loop 1609–1616 synthesis](continuation/C1609_C1616/SYNTHESIS.md), [8 claims](continuation/C1609_C1616/MASTER_CLAIMS.csv), [independent X1616 audit](continuation/C1609_C1616/X1616/NOTE.md).

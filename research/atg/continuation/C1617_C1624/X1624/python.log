@@ -1,0 +1,23 @@
+==== A1621/check.py
+distinct raw padded codes 510 lex-gap cases 560 pin-profile cases 29040 positive 11230 negative 17810 fuel controls 100
+==== D1617/finite_replay.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+==== G1618/check.py
+join-tree checks 220; exhaustive tree criterion 220; raw conjunction controls 220; liveness 220; actual positive witnesses 88, negative support 132; conditioned cutsets 216; aliases 81, gated 236; actual private grouping 220
+==== L1622/check.py
+robust interval refinement controls 3348
+all-stage hard-length exponent controls 7854
+Levin growing exponent controls 1085
+exact probability margin controls 88
+==== R1620/check.py
+fixed-code Q polarity 6 joint obstruction atom-model controls 33824 phase cap controls 352
+==== ROOT1623/check.py
+140 finite source catalogs, 508 strict profile updates, 25920 exact raw-query decisions, 12518 reconstructed actual YES, 140 positive undecomposed escape controls.
+==== Z1619/check.py
+finite actual-table derivation nodes 20800 source cuts 16800 extracted false-path node visits 2323
+polarity truth cases 8 raw CNF submitted candidate checks 1800 known valid NO conflicts 745

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1617_C1624 synthesis](C1617_C1624/SYNTHESIS.md) — frozen record invariance, causal certificates and online source tensor refinement.
+
 - [C1609_C1616 synthesis](C1609_C1616/SYNTHESIS.md) — P≠NP-only protected ordinary model, uniform certificates and tensor closure.
 
 - [C1601_C1608 synthesis](C1601_C1608/SYNTHESIS.md) — ordinary cofinal protected saturation and proof-source normalization.

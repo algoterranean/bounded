@@ -1,0 +1,5 @@
+'G1618.glue_assignments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1618.separator_support' does not depend on any axioms
+'G1618.activation_support' depends on axioms: [propext]
+'G1618.boundary_parent' does not depend on any axioms
+'G1618.joint_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ROOT1623.missing_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1623.positive_only_sound' does not depend on any axioms
+'ROOT1623.insert_new' depends on axioms: [propext]
+'ROOT1623.grows' depends on axioms: [propext, Quot.sound]
+'ROOT1623.cannot_all_extend' depends on axioms: [propext, Quot.sound]

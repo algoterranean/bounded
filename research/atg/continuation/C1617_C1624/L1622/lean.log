@@ -1,0 +1,3 @@
+'interval_subwindow' does not depend on any axioms
+'all_stage_exponent' depends on axioms: [propext, Quot.sound]
+'accepted_seed_hit' depends on axioms: [propext, Quot.sound]
