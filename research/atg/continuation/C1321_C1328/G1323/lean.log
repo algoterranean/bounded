@@ -1,0 +1,5 @@
+'G1323.count_bound' depends on axioms: [propext]
+'G1323.count_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1323.mod_count_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1323.literal_signed_contribution' does not depend on any axioms
+'G1323.block_count_add' depends on axioms: [propext]

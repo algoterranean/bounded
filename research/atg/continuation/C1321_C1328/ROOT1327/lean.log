@@ -1,0 +1,5 @@
+'ROOT1327.negative_continuation_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1327.short_continuations_force_repair' does not depend on any axioms
+'ROOT1327.repair_new_class' does not depend on any axioms
+'ROOT1327.bounded_strict_growth_impossible' depends on axioms: [propext, Quot.sound]
+'ROOT1327.taut_clause_any' depends on axioms: [propext]

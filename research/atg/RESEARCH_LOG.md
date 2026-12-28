@@ -1,3 +1,14 @@
+# Cycle 1328 — disjunctive source proof repair and actual native record certificates
+
+- [Loop 1321–1328 synthesis](continuation/C1321_C1328/SYNTHESIS.md), [27 claim records](continuation/C1321_C1328/MASTER_CLAIMS.csv), [X1328 audit](continuation/C1321_C1328/X1328/NOTE.md).
+- A1321 uniform compact quotient failure cover, maximal nonuniform actual witness table; L1322 negative-assumption conditional record existence gives finite early witness/record alternatives, genuine superpoly W rules out record; Z1326 detached local ordinary PV proof slices, no need predict prior entire records.
+- ROOT1327 multi-key negative continuation + maximal table: actual failed class need not in finite menu; any valid witness in omitted compact class contradicts table. Actual delay is real; proof obligations remain open (winning consequence alone has opposite record-existence polarity).
+- G1323 signed-incidence rank-effect DP combines large independent candidate products; actual rank-capped solver necessary r log p and v thresholds. R1324 stronger genuine failure v, incidence treewidth, Horn/dual-Horn/2CNF backdoor thresholds; easy satisfiable high-parameter counterexample. These machines need not yield delayed upgrades; no generic source rank proof.
+- E1325 real original packed trace, capped W, exact verdict for status-aware controller, exact variable marked-code wire transform. Full WRep linker draft excluded due heavy missing compiler imports. 36 fresh Lean source declarations, 33-module independent replay; all checked scoped results, no general P≠NP-only proof.
+- No push. Next focus: substantive hard-branch/alternative proof argument and derivation of source certificates, not more restricted cover variants.
+
+---
+
 # Cycle 1320 — global proof normalization and exact hard-key constraints
 
 - [Loop 1313–1320 synthesis](continuation/C1313_C1320/SYNTHESIS.md), [29 claim records](continuation/C1313_C1320/MASTER_CLAIMS.csv), [X1320 audit](continuation/C1313_C1320/X1320/NOTE.md).
