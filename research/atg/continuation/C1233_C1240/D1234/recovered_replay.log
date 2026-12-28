@@ -1,0 +1,7 @@
+'D1234.length_words' depends on axioms: [propext]
+'D1234.mem_words' depends on axioms: [propext, Quot.sound]
+'D1234.words_length_sound' depends on axioms: [propext, Quot.sound]
+'D1234.exhaustive_query_correct' depends on axioms: [propext, Quot.sound]
+'D1234.adaptive_oracle_elimination' depends on axioms: [propext]
+'D1234.combined_failure' depends on axioms: [propext, Quot.sound]
+'D1234.linear_core_cost' depends on axioms: [propext]

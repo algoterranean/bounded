@@ -1,0 +1,4 @@
+'Root1240.patch_extends' does not depend on any axioms
+'Root1240.permanent_no_exclusion' depends on axioms: [propext]
+'Root1240.vector_diff' depends on axioms: [propext]
+'Root1240.no_old_prefix_even_with_other_leak' depends on axioms: [propext]

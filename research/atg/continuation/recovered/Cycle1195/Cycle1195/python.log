@@ -1,0 +1,3 @@
+partial inverse-query histories and final protections: 60000
+exact inversion-prefix controls: 10056 {'timeout': 4900, 'wrong-no': 2620, 'wrong-yes': 2280, 'all-correct': 256}
+forced degree arithmetic controls: 100000

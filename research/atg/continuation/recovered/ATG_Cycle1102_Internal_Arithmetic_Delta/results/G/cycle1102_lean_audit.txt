@@ -1,0 +1,54 @@
+Cycle 1102 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 + 18 + 8 + 12 files verified; zero failures.
+9 modules / 86 theorem declarations / 108 named declaration lines.
+PASS GeoCutPVModelClockArith1102 0 (148/156 elapsed 2.6s)
+PASS GeoCutPVModelCompareClosed1102 0 (149/156 elapsed 4.9s)
+PASS GeoCutPVModelRing1102 0 (150/156 elapsed 4.9s)
+PASS GeoCutPVModelClockMul1102 0 (151/156 elapsed 7.2s)
+PASS GeoCutPVModelPowerShift1102 0 (152/156 elapsed 9.6s)
+PASS GeoCutPVModelBisectionStep1102 0 (153/156 elapsed 11.8s)
+PASS GeoCutPVModelBisectionLoop1102 0 (154/156 elapsed 14.1s)
+PASS GeoCutPVModelDivision1102 0 (155/156 elapsed 16.2s)
+PASS GeoCutPVModelForall1102 0 (156/156 elapsed 18.5s)
+DONE 156 FAILED 0 PENDING 0 seconds 18.5
+Python C1099 controls replayed exactly:
+{"fixed_points": 286, "flip_deltas": 6192, "invalid_headers": 4, "marked_reads": 1320, "rank_matrices": 75, "sign_assignments": 1488, "weight_graphs": 120}
+--- GeoCutPVModelBisectionLoop1102.log
+'ATG.GeoCutPVModelBisectionLoop1102.bisLoop_bracketM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBisectionLoop1102.witness_specM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelBisectionStep1102.log
+'ATG.GeoCutPVModelBisectionStep1102.bis_step_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBisectionStep1102.bis_bracket_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBisectionStep1102.bis_step_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelClockArith1102.log
+'ATG.GeoCutPVModelClockArith1102.mul_addM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelClockArith1102.len_sh_oneM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelClockArith1102.len_power_productM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelClockMul1102.log
+'ATG.GeoCutPVModelClockMul1102.sh_zeroM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelClockMul1102.len_shM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelClockMul1102.clockMul_lengthM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelCompareClosed1102.log
+'ATG.GeoCutPVModelCompareClosed1102.clockAdd_lengthM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCompareClosed1102.leCode_correctM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCompareClosed1102.eqCode_correctM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelDivision1102.log
+'ATG.GeoCutPVModelDivision1102.subM_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDivision1102.divM_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDivision1102.modM_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDivision1102.cellTerm_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelForall1102.log
+'ATG.GeoCutPVModelForall1102.rawFlag_all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelForall1102.rawFlag_bad_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelForall1102.allT_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelPowerShift1102.log
+'ATG.GeoCutPVModelPowerShift1102.pow_shiftM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPowerShift1102.delta_at_endM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPowerShift1102.delta_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPowerShift1102.pow_dominatesM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelRing1102.log
+'ATG.GeoCutPVModelRing1102.mul_commM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelRing1102.mul_assocM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelRing1102.mul_cancel_oneM' depends on axioms: [propext, Classical.choice, Quot.sound]

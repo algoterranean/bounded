@@ -1,0 +1,59 @@
+== c1112_checkpoint/c1110/EqualPowerSelection1110.lean ==
+'EqualPowerSelection.exact_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.strict_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.weighted_bound' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.mass_bound' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.advice_tail' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.Cube.subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.Cube.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.Cube.completion_count' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.Cube.completion_nodup' depends on axioms: [propext, Quot.sound]
+== c1112_checkpoint/c1111/GuardedInterval1111.lean ==
+c1112_checkpoint/c1111/GuardedInterval1111.lean:186:22: warning: unused variable `hdB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ResourceFollowup.Guarded.endpoint_guard_iff' does not depend on any axioms
+'ResourceFollowup.Guarded.guard_synergy_top' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.restrict_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResourceFollowup.Guarded.guard_iff' does not depend on any axioms
+'ResourceFollowup.Guarded.extend_restrict' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.restrict_maximal' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.guard_synergy' does not depend on any axioms
+== c1112_checkpoint/c1111/SuppliedTrace1111.lean ==
+'ResourceFollowup.Trace.finite_to_valid' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.finite_trap_excludes_halt' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.prefix_unique' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.trap_persistent' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.trap_excludes_halt' depends on axioms: [propext, Quot.sound]
+== c1112_checkpoint/c1112/UniversalChoice1112.lean ==
+'ResourceFollowup.UniversalChoice.prefix_agreement' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.first_halt_unique' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.halt_certifies_guard' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.nohalt_implies_guard' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.opposite_guards_nohalt' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.disagree_profiles_nohalt' does not depend on any axioms
+== c1113/SharedWitness1113.lean ==
+'SharedWitness1113.complement_decreases' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.degree_bound_of_nonheavy' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.prod_bound' depends on axioms: [propext]
+'SharedWitness1113.weighted_joint_bound' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.guaranteed_status_cost' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.full_joint_cover_cost' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.cancel_profile_cost' depends on axioms: [propext]
+'SharedWitness1113.hint_enumeration_sound' does not depend on any axioms
+== c1114/PrefixWitness1114.lean ==
+'PrefixWitness1114.translated_step' does not depend on any axioms
+'PrefixWitness1114.unique_prefix' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.next_coordinates' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.glue_step' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.glue_initial' depends on axioms: [propext]
+'PrefixWitness1114.glue_step_local' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.modShift_compat' depends on axioms: [propext]
+'PrefixWitness1114.modShift_zero' depends on axioms: [propext]
+'PrefixWitness1114.clause_exact' depends on axioms: [propext]
+'PrefixWitness1114.path_2cnf_exact' depends on axioms: [propext]
+== c1114/RelativeCoverage1114.lean ==
+'RelativeCoverage1114.total_swap' depends on axioms: [propext, Quot.sound]
+'RelativeCoverage1114.relative_half' depends on axioms: [propext, Quot.sound]
+'RelativeCoverage1114.relative_rank_cap' depends on axioms: [propext, Quot.sound]

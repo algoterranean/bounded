@@ -1,0 +1,6 @@
+'Cycle1160.clock_floor' does not depend on any axioms
+'Cycle1160.no_fast_self_refuter' does not depend on any axioms
+'Cycle1160.refuter_requires_large_self_cost' does not depend on any axioms
+'Cycle1160.time_description_budget' depends on axioms: [propext]
+'Cycle1160.uniform_advice_budget_obstruction' depends on axioms: [propext]
+'Cycle1160.constant_output_has_failure' does not depend on any axioms

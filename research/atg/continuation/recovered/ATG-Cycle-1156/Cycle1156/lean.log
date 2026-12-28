@@ -1,0 +1,5 @@
+'C1156.guard_extract_or_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1156.base_fdp_blocks_guard' does not depend on any axioms
+'C1156.guard_monotone' does not depend on any axioms
+'C1156.no_first_extra' depends on axioms: [propext]
+'C1156.finite_prefix_disables' does not depend on any axioms

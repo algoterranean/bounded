@@ -1,0 +1,5 @@
+single-bit predictor identities: 4096
+positive density recurrences: 22000
+multi-seed conditional prefix checks: 6000
+self-mask-access counterexamples: 16
+prefix and repeated-key replay controls: 24000

@@ -1,0 +1,6 @@
+'Cycle1152.negate_by_reflection' does not depend on any axioms
+'Cycle1152.finite_safety' depends on axioms: [propext]
+'Cycle1152.ambient_certificate_safety' does not depend on any axioms
+'Cycle1152.pick_eligible' depends on axioms: [propext]
+'Cycle1152.pick_exists' depends on axioms: [propext, Quot.sound]
+'Cycle1152.large_uniform_window' depends on axioms: [propext, Quot.sound]

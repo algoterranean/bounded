@@ -1,0 +1,12 @@
+'FastHard1119.adaptive_smallness' does not depend on any axioms
+'FastHard1119.selected_index_exact' does not depend on any axioms
+'FastHard1119.reserve_domination' depends on axioms: [propext]
+'FastHard1119.constant_help_reserve' depends on axioms: [propext]
+'FastHard1119.protected_anchor' does not depend on any axioms
+'FastHard1119.polynomial_portfolio_contradiction' does not depend on any axioms
+'FastHard1119.reservation_sound' does not depend on any axioms
+'FastHard1119.lower_override_preserves_higher' does not depend on any axioms
+'FastHard1119.modulus_count_exceeded' depends on axioms: [propext, Quot.sound]
+'FastHard1119.modulus_last_exceeded' does not depend on any axioms
+'FastHard1119.stable_negative_query' does not depend on any axioms
+'FastHard1119.excluded_candidate' does not depend on any axioms

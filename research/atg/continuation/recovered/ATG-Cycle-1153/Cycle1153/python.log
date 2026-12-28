@@ -1,0 +1,3 @@
+TT actual-row span checks: 27312; actual pivots: 548; rank equalities: 240
+exact lifted three-clause evaluations: 11000; finite-rank menu controls: 120
+point-error identity entries: 87380; ranks 2^k for k=1,...,8

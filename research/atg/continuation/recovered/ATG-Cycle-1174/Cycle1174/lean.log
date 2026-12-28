@@ -1,0 +1,6 @@
+'Cycle1174.cover_requires_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1174.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1174.program_budget_has_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1174.valid_not_printed' does not depend on any axioms
+'Cycle1174.anchor_safe' does not depend on any axioms
+'Cycle1174.budget_compose' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,10 @@
+'PrefixWitness1114.translated_step' does not depend on any axioms
+'PrefixWitness1114.unique_prefix' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.next_coordinates' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.glue_step' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.glue_initial' depends on axioms: [propext]
+'PrefixWitness1114.glue_step_local' depends on axioms: [propext, Quot.sound]
+'PrefixWitness1114.modShift_compat' depends on axioms: [propext]
+'PrefixWitness1114.modShift_zero' depends on axioms: [propext]
+'PrefixWitness1114.clause_exact' depends on axioms: [propext]
+'PrefixWitness1114.path_2cnf_exact' depends on axioms: [propext]

@@ -1,0 +1,2 @@
+'JointStatus1115.joint_weighted_bound' depends on axioms: [propext, Quot.sound]
+'JointStatus1115.status_threshold' depends on axioms: [propext, Quot.sound]

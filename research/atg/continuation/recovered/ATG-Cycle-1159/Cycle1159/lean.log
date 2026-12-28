@@ -1,0 +1,6 @@
+'C1159.selector_forward' does not depend on any axioms
+'C1159.selector_backward' does not depend on any axioms
+'C1159.witness_exists_iff' does not depend on any axioms
+'C1159.switch_false_anchor' depends on axioms: [propext]
+'C1159.switch_extend' depends on axioms: [propext]
+'C1159.nonempty_horizon' does not depend on any axioms

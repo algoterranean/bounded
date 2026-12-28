@@ -1,0 +1,8 @@
+greedy orbit inclusion 49897
+prefix transport 20000
+exact finite candidate rate 60113
+native trace inequalities 40000
+clock budget countermodel 3081
+polynomial scale closure 2610
+example circuit-hardness threshold 8000
+TOTAL 183701

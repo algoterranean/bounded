@@ -1,3 +1,11 @@
+# Cycle 1264 — conditional independence in stronger theories and recovery
+
+- [Loop 1257–1264 synthesis](continuation/C1257_C1264/SYNTHESIS.md), [claim ledger](continuation/C1257_C1264/MASTER_CLAIMS.csv), [audit](continuation/C1257_C1264/X1264/NOTE.md).
+- ROOT1264 standard all-FP language literal checker: direct Herbrand nonproof in true universal U_FP under IO-T_iter-US, with external finite native compilation, P≠NP gives independence. L1257 extends same premise to explicitly strictly stronger base-language B_iter; T₂¹ under stronger recovery and full T₂ under additional NP=coNP (not consensus). Z1262 gives T₂¹ and U_FP^NP under NP-oracle-generated unary recovery or sound partial lex-max recovery, no NP=coNP needed for that branch. A1258 IO-GAP-US broadens allowed times; recovery remains conjectural. R1261 easy-witness upper bound and G1259 oracle barrier. E1263 actual native literal candidate staging.
+- Cloud workspace reset. Public baseline and older Library checkpoints restored; reconstructed recent notes/source and provenance in [RECOVERY_STATUS.md](continuation/RECOVERY_STATUS.md). Fresh current Lean replay passed. Local repo only; no pushes.
+
+---
+
 # Research log · updated 23 December 2026
 
 [Cycle832](INTERNAL_BRIDGE_COUNTERMODEL_832.md), [X829](results/X/cycle829.md): L828/L823 one proper weak-hierarchy hull models actual Θ true and all separate fixed L_k false, via ambient bounded numeric boundary appointments with hard path omission. Exact internal implication unconditionally independent proper stages, positive TotalDec_cert unprovable; not negative conventional nonproof. Z824 genuine bare endpoint fixed-k internal bridge, E825 scalar dyadic batch equivalent to full trace, P826 vector gate adaptation of Datta orbit proof, P827 internal bridge manuscript. L830 natural parity V0(2)+subpower positive nonproof, check X831 status. [Cycle833 handoff](CYCLE_833_HANDOFF.md). User asked Oliveira relevance and regards separate weak-hierarchy nonproof paper promising.

@@ -1,0 +1,1 @@
+PASS: 67277 encoders; 288584 fiber inequalities; 18434 exact profile-probe predicates; 18434 prime divisor controls.

@@ -1,0 +1,6 @@
+'A1242.decBits_length' depends on axioms: [propext]
+'A1242.decBits_positive' depends on axioms: [propext, Quot.sound]
+'A1242.tickCost_exact' depends on axioms: [propext, Quot.sound]
+'A1242.runCost_exact' depends on axioms: [propext, Quot.sound]
+'A1242.horizon_dominates' depends on axioms: [propext, Quot.sound]
+'A1242.phase_decompose' depends on axioms: [propext]

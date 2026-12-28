@@ -1,0 +1,6 @@
+'Cycle1182.step_increases' does not depend on any axioms
+'Cycle1182.profile_closure' does not depend on any axioms
+'Cycle1182.iter_add' does not depend on any axioms
+'Cycle1182.iter_double' depends on axioms: [propext]
+'Cycle1182.fits_degree' depends on axioms: [propext, Quot.sound]
+'Cycle1182.least_bad_induction' depends on axioms: [propext, Classical.choice, Quot.sound]

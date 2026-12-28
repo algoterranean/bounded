@@ -1,0 +1,20 @@
+'AdvisedDichotomy1132.trusted_flag_cover' depends on axioms: [propext]
+'AdvisedDichotomy1132.certified_GLOBAL_sound' does not depend on any axioms
+'AdvisedDichotomy1132.certified_GLOBAL_complete' does not depend on any axioms
+'AdvisedDichotomy1132.certified_dense_failure' does not depend on any axioms
+'AdvisedDichotomy1132.agreement_certificate' depends on axioms: [propext]
+'AdvisedDichotomy1132.disagreement_prediction' depends on axioms: [propext]
+'AdvisedDichotomy1132.gap_disagreement_exact' depends on axioms: [propext]
+'AdvisedDichotomy1132.gap_agreement_predicts' depends on axioms: [propext]
+'AdvisedDichotomy1132.gadget_complete' does not depend on any axioms
+'AdvisedDichotomy1132.query_count' depends on axioms: [propext, Quot.sound]
+'AdvisedDichotomy1132.eval_agree' depends on axioms: [propext]
+'AdvisedDichotomy1132.miss_forces_all_certs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdvisedDichotomy1132.certified_answer_unique' does not depend on any axioms
+'AdvisedDichotomy1132.negative_sound' does not depend on any axioms
+'AdvisedDichotomy1132.negative_complete_on_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdvisedDichotomy1132.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdvisedDichotomy1132.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdvisedDichotomy1132.advice_sum_bound' depends on axioms: [propext, Quot.sound]
+'AdvisedDichotomy1132.package_bound' depends on axioms: [propext, Quot.sound]
+'AdvisedDichotomy1132.bad_scale_select' does not depend on any axioms

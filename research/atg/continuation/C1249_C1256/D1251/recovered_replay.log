@@ -1,0 +1,4 @@
+'D1251.actual_failure_avoids' does not depend on any axioms
+'D1251.concrete_bad_proves_nonrange' does not depend on any axioms
+'D1251.finite_reply_transfer' depends on axioms: [propext, Quot.sound]
+'D1251.universal_local_decoder_avoids' does not depend on any axioms

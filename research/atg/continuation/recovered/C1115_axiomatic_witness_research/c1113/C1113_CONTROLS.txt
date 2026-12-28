@@ -1,0 +1,1 @@
+PASS: 720 cross-block polynomial agreements; 720 clipped-span rank checks; 72000 cube evaluations; 1296 joint message-cover controls.

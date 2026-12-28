@@ -1,0 +1,7 @@
+'Execution1223.known_candidate_forces_yes' does not depend on any axioms
+'Execution1223.yes_reply_all_valid_assignments' does not depend on any axioms
+'Execution1223.every_exact_width_assignment_verifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Execution1223.pairPrefix_length' depends on axioms: [propext, Quot.sound]
+'Execution1223.padPair_exact_capacity' depends on axioms: [propext, Quot.sound]
+'Execution1223.all_prefix_cover_contains_every_witness' does not depend on any axioms
+'Execution1223.canonical_hit_rules_out_negative_reversal' does not depend on any axioms

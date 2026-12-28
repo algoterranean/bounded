@@ -1,0 +1,3 @@
+# Recovery provenance — L role
+
+The prior cloud checkout was reset. These three NOTE.md files reconstruct the substantive arguments, limitations, and verification status from the retained L1233/L1241/L1249 assistant/tool messages, not by recovering the original git objects. They are not byte-identical originals. Supporting Lean source is reproduced from those messages (including the successful corrections), and the earlier patch-controls Python source is likewise reproduced. Original raw logs are not available and are not fabricated. The historical recorded outcomes are distinguished from any future fresh replay. No remote changes.

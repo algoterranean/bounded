@@ -1,0 +1,6 @@
+literal tag roundtrip and direct projection 255
+valid and invalid native failure certs 510
+tagged native machine rejects arbitrary raw input 500
+guard correctness conjunction controls 120292
+tag code size bound 10000
+TOTAL 131557

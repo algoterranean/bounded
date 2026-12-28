@@ -1,0 +1,99 @@
+Cycle 1104 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 + 18 + 8 + 12 + 12 + 12 files verified; zero failures.
+11 modules / 89 theorem declarations / 121 named declaration lines.
+PASS GeoCutPVModelEntries1104 0 (166/176 elapsed 3.0s)
+PASS GeoCutPVModelFlip1104 0 (167/176 elapsed 5.3s)
+PASS GeoCutPVModelBest1104 0 (168/176 elapsed 8.4s)
+PASS GeoCutPVModelPrefix1104 0 (169/176 elapsed 10.9s)
+PASS GeoCutPVModelCostPrefix1104 0 (170/176 elapsed 13.8s)
+PASS GeoCutPVModelProgress1104 0 (171/176 elapsed 16.7s)
+PASS GeoCutPVModelProgressStep1104 0 (172/176 elapsed 19.0s)
+PASS GeoCutPVModelEnergyEntry1104 0 (173/176 elapsed 21.8s)
+PASS GeoCutPVModelEnergy1104 0 (174/176 elapsed 24.6s)
+PASS GeoCutPVModelResidual1104 0 (175/176 elapsed 27.3s)
+PASS GeoCutPVModelMinimum1104 0 (176/176 elapsed 29.9s)
+DONE 176 FAILED 0 PENDING 0 seconds 29.9
+Python C1099 controls replayed exactly:
+{"fixed_points": 286, "flip_deltas": 6192, "invalid_headers": 4, "marked_reads": 1320, "rank_matrices": 75, "sign_assignments": 1488, "weight_graphs": 120}
+--- GeoCutPVModelBest1104.log
+'ATG.GeoCutPVModelBest1104.best_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBest1104.best_seenM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBest1104.tightNext_le_all_flipsM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelCostPrefix1104.log
+'ATG.GeoCutPVModelCostPrefix1104.sumPref_freezeM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCostPrefix1104.score_prefixM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCostPrefix1104.inc_prefixM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelEnergy1104.log
+'ATG.GeoCutPVModelEnergy1104.energy_prefixM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelEnergy1104.exact_energyM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelEnergyEntry1104.log
+'ATG.GeoCutPVModelEnergyEntry1104.flat_hit_balanceM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelEnergyEntry1104.flat_nohitM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelEntries1104.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelEntries1104.lean:18:63: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GeoCutPVModelEntries1104.costEntry_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelEntries1104.entryT_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelEntries1104.product_guardM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelFlip1104.log
+'ATG.GeoCutPVModelFlip1104.flip_bitM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelFlip1104.flip_boundM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelFlip1104.xor_eq_oneM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelMinimum1104.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelMinimum1104.lean:16:58: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GeoCutPVModelMinimum1104.minimum_from_oneBlockM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelMinimum1104.cutStatement_internalM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelPrefix1104.log
+'ATG.GeoCutPVModelPrefix1104.prefixClock_lenM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPrefix1104.prefixClock_parentM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPrefix1104.sumPref_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelProgress1104.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgress1104.lean:90:16: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [hr, ̲hc, ̲h1̵,̵h̵2, ̲h3, ̲h4, ̲one_ne_zero M h, ̲not_succ_le_self M h, ̲ltM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgress1104.lean:90:19: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [hr, ̲hc, ̲h1, ̲h2̵,̵h̵3, ̲h4, ̲one_ne_zero M h, ̲not_succ_le_self M h, ̲ltM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPVModelProgress1104.divmod_successorM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelProgress1104.progressCode_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelProgress1104.progress_fullM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelProgressStep1104.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:15:41: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:15:54: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:15:73: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:19:40: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:19:53: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelProgressStep1104.lean:29:78: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GeoCutPVModelProgressStep1104.progress_hit_boundM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelProgressStep1104.progress_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelResidual1104.log
+'ATG.GeoCutPVModelResidual1104.actual_acceptM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelResidual1104.closedResidual_internalM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelResidual1104.cutStatement_from_min_internalM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

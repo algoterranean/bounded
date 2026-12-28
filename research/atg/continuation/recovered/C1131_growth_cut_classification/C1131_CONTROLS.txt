@@ -1,0 +1,1 @@
+{'clock_envelope': 6000, 'rescale': 240, 'log_galois': 15000, 'tier_height': 8000, 'tier_dominance': 52000, 'tower_band': 17, 'barriers': 1358}

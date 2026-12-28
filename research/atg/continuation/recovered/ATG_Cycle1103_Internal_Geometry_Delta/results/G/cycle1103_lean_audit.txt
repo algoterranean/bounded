@@ -1,0 +1,55 @@
+Cycle 1103 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 + 18 + 8 + 12 + 12 files verified; zero failures.
+9 modules / 71 theorem declarations / 81 named declaration lines.
+PASS GeoCutPVModelPackShift1103 0 (157/165 elapsed 2.4s)
+PASS GeoCutPVModelPacked1103 0 (158/165 elapsed 4.9s)
+PASS GeoCutPVModelPackedBit1103 0 (159/165 elapsed 7.6s)
+PASS GeoCutPVModelDigits1103 0 (160/165 elapsed 9.8s)
+PASS GeoCutPVModelCorr1103 0 (161/165 elapsed 12.0s)
+PASS GeoCutPVModelRank1103 0 (162/165 elapsed 14.5s)
+PASS GeoCutPVModelLift1103 0 (163/165 elapsed 17.2s)
+PASS GeoCutPVModelSum1103 0 (164/165 elapsed 19.5s)
+PASS GeoCutPVModelSumBound1103 0 (165/165 elapsed 22.0s)
+DONE 165 FAILED 0 PENDING 0 seconds 22.0
+Python C1099 controls replayed exactly:
+{"fixed_points": 286, "flip_deltas": 6192, "invalid_headers": 4, "marked_reads": 1320, "rank_matrices": 75, "sign_assignments": 1488, "weight_graphs": 120}
+--- GeoCutPVModelCorr1103.log
+'ATG.GeoCutPVModelCorr1103.pairSign_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCorr1103.corr_sizeM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCorr1103.corr_bitM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCorr1103.corr_rankM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelDigits1103.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelDigits1103.lean:59:4: warning: 'change ¬M.le (addM M (mulM M i q) q) (addM M (mulM M i q) j)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.GeoCutPVModelDigits1103.div_mod_decompM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDigits1103.row_index_ltM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDigits1103.xor_gaugeM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelLift1103.log
+'ATG.GeoCutPVModelLift1103.cappedLift_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelLift1103.cappedLift_verifier_reductionM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelPackShift1103.log
+'ATG.GeoCutPVModelPackShift1103.shift_lt_implies_ltM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPackShift1103.shift_add_powM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPackShift1103.bit_add_pow_belowM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPackShift1103.shift_end_lt_powM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelPacked1103.log
+'ATG.GeoCutPVModelPacked1103.pack_clearM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPacked1103.pack_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPacked1103.pack_lengthM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelPackedBit1103.log
+'ATG.GeoCutPVModelPackedBit1103.pack_bit_ltM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPackedBit1103.pack_bit_geM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelPackedBit1103.pack_freeze_lengthM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelRank1103.log
+'ATG.GeoCutPVModelRank1103.legalT_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelRank1103.corr_rank_acceptedM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelSum1103.log
+'ATG.GeoCutPVModelSum1103.sumStep_modelM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelSum1103.sum_stepM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelSum1103.sumT_modelM' depends on axioms: [propext, Quot.sound]
+--- GeoCutPVModelSumBound1103.log
+'ATG.GeoCutPVModelSumBound1103.sum_length_boundM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelSumBound1103.sum_active_unmoddedM' depends on axioms: [propext, Classical.choice, Quot.sound]

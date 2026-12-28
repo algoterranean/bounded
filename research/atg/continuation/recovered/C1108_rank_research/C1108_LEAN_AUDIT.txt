@@ -1,0 +1,53 @@
+CHECK ActualMatrix1108.lean
+ActualMatrix1108.lean:94:47: warning: This simp argument is unused:
+  Semiring.zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp [kron, eye, h₁, h₂, Semiring.mul_one, S̵e̵m̵i̵r̵i̵n̵g̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵Semiring.mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualMatrix1108.lean:201:35: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵ ̵Semiring.one_mul, Semiring.zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RankFollowup.ActualMatrix.actual_block_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.one_defect_split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.actualDefect_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.actualDefect_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.actualDefect_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.one_defect_augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.kron_interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.kron_eye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.matPower_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.matMul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.eye_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.ActualMatrix.mul_eye' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK CyclicTrace1108.lean
+'RankFollowup.Cyclic.path_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.Cyclic.cyclic_trace_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK InverseLadder1108.lean
+InverseLadder1108.lean:25:0: warning: automatically included section variable(s) unused in theorem `RankFollowup.Ladder.cancel_succ`:
+  mul_id
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit mul_id in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RankFollowup.Ladder.cancel_succ' does not depend on any axioms
+'RankFollowup.Ladder.cancel_left' depends on axioms: [propext]
+'RankFollowup.Ladder.cancel_right' depends on axioms: [propext]
+'RankFollowup.Ladder.ladder_entry' depends on axioms: [propext, Quot.sound]
+CHECK RankDefect1108.lean
+'RankFollowup.Defect.left_annihilates_defect' does not depend on any axioms
+'RankFollowup.Defect.defect_annihilates_right' does not depend on any axioms
+'RankFollowup.Defect.defect_idempotent' does not depend on any axioms
+'RankFollowup.Defect.split_defect_blocks' does not depend on any axioms
+CHECK TraceTelescoping1108.lean
+TraceTelescoping1108.lean:33:5: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RankFollowup.telescope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.placeholders_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.placeholders_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+'WindowProfiles1134.iter_succ' does not depend on any axioms
+'WindowProfiles1134.iter_mono' does not depend on any axioms
+'WindowProfiles1134.iter_increasing' depends on axioms: [propext, Quot.sound]
+'WindowProfiles1134.orbit_minimal' does not depend on any axioms
+'WindowProfiles1134.orbit_good_from_chain' does not depend on any axioms
+'WindowProfiles1134.orbit_good_prefix' depends on axioms: [propext, Quot.sound]
+'WindowProfiles1134.orbit_from_uniform_bound' does not depend on any axioms
+'WindowProfiles1134.allowed_mono' does not depend on any axioms
+'WindowProfiles1134.allowed_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowProfiles1134.common_bound' does not depend on any axioms
+'WindowProfiles1134.good_prefix_down' does not depend on any axioms
+'WindowProfiles1134.good_excludes_bounded_failure' does not depend on any axioms
+'WindowProfiles1134.no_windows_all_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowProfiles1134.no_windows_iff_bounded_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowProfiles1134.polynomial_scale_power' depends on axioms: [propext]
+'WindowProfiles1134.polynomial_scale_monotone' does not depend on any axioms
+'WindowProfiles1134.trace_budget_from_components' depends on axioms: [propext, Quot.sound]
+'WindowProfiles1134.cap_bound' depends on axioms: [propext, Quot.sound]
+'WindowProfiles1134.clock_can_exceed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,33 @@
+c1126/CircuitInformation1126.lean:252:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'CircuitInformation1126.extend_length' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.extend_prefix' depends on axioms: [propext]
+'CircuitInformation1126.eval_success_iff' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.output_in_range' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.gate_record_roundtrip' does not depend on any axioms
+'CircuitInformation1126.gates_roundtrip' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.circuit_parse' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.portfolio_sound' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.portfolio_complete' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.wordUnits_truth' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.word_read_exact' depends on axioms: [propext]
+'CircuitInformation1126.equality_cnf' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.word_units_same_length' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.word_units_length_le' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.equality_raw_concat_length' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.assignment_mem' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.assignments_length' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.exclude_false' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.toggle_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitInformation1126.mask_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitInformation1126.restrict_read' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.mask_intersection_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircuitInformation1126.lit_length_exact' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.toggle_length_same' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.mask_length_same' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.flat_length_le' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.toggle_length_le' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.mask_length_le' depends on axioms: [propext, Quot.sound]
+'CircuitInformation1126.equality_rectangles_injective' does not depend on any axioms
+'CircuitInformation1126.left_inverse_injective' does not depend on any axioms

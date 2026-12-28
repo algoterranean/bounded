@@ -1,0 +1,993 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\V}{\mathsf V^0}
+\newcommand{\TV}{\mathsf{TV}^0}
+\newcommand{\VP}{\mathsf V^0(2)}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\AC}{\mathsf{AC}^0}
+\newcommand{\SAT}{\operatorname{SAT}}
+\newcommand{\Tr}{\operatorname{Trace}}
+\newcommand{\DTr}{\operatorname{DTrace}}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\Succ}{\operatorname{Succ}}
+\newcommand{\Cert}{\operatorname{ClockCert}}
+\newcommand{\TD}{\operatorname{TotalDec}_{\rm cert}}
+\newcommand{\Pcls}{\mathsf P}
+\newcommand{\NP}{\mathsf{NP}}
+\title{Conditional Independence of Conventional SAT Decision: Polynomial-Time Hulls and Compatible Certificates}
+\author{Patrick Sullivan\thanks{Private working draft for mathematical review; not submitted.}}
+\date{December 25, 2026 (Cycle 1078 schematic revision)}
+
+\date{December 25, 2026 (Cycle 1079 expanded schematic revision)}
+
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can bounded arithmetic settle P versus NP? Assuming $\mathrm{P}\ne\mathrm{NP}$ and an additional local search or certificate-count condition, we construct models with genuine correct YES and NO terminal histories for every represented SAT input. Lean checks both nonproofs for an explicit conventional sentence in the specified $\TV$ and binary $\PV$ presentations, with no further implementation assumptions. We also verify a hard negative anchor from $\mathrm{P}\ne\mathrm{NP}$ alone, and the compression of a countable old family of negative degrees under explicit functional closure conditions. This does not establish coverage of newly generated terms. A separate recursive-oracle limitation remains a paper proof. Independence of conventional P versus NP from $\mathrm{P}\ne\mathrm{NP}$ alone is open.
+\end{abstract}
+\section{Introduction}\label{sec:introduction}
+The problem of deciding whether Boolean satisfiability (SAT) can be solved in polynomial time is a central instance of P versus NP. Our question is different from proving a complexity separation directly: can a bounded-arithmetic theory establish the separation from its own axioms? To study this question, we specify a sentence $\TD$ asserting that a deterministic machine actually admits a correct polynomial-clock terminal computation on every represented input. In particular, each negative answer must have a genuine NO computation; absence of a represented satisfying assignment is not an execution record.
+
+Write $\Theta=\neg\TD$ for the precise actual machine sentence defined in Section~\ref{sec:syntax}. In the standard model $\Theta$ is equivalent to P not equal to NP. Thus if P not equal to NP, standard soundness excludes a proof of $\TD$ in the arithmetic theories under consideration; to prove independence one must also exclude a proof of $\Theta$. Our method constructs a model of $\TD$ conditional on independently stated search/certification hypotheses. No implication of these hypotheses from P not equal to NP is asserted. The new verification results at Cycle 1076 are exact standard equivalence for the stated native terminal sentence, separate old-language and binary endpoint nonproofs under the same mathematical hypotheses, and a hard-anchor construction directly from conventional hardness. Section~\ref{sec:lean-endpoints} states the formal theorem and the proof-presentation scope, and Section~\ref{sec:lean-audit} records the remaining implementation and model interfaces. In particular the conditional endpoint result is fully implemented in Lean for the PCM/IO-US route; this is not a claim that all subsequent alternative routes or the oracle theorem are fully formalized.
+
+The first contribution is an exact model criterion for conventional totality within a canonical finite-parameter polynomial-time hull: actual positive and negative certificate relations must be compatible and jointly cover the represented inputs (Theorem~\ref{thm:lcc}). We provide explicit sufficient unary-search and partial conflict-count-modulus premises (Theorem~\ref{thm:pcm}), and construct a recursive relative oracle demonstrating why the latter premise cannot simply be assumed from hardness (Theorem~\ref{thm:oracle}). The second contribution concerns a hard negative anchor. Witness-preserving reduction cofinality would yield a totality model (Theorem~\ref{thm:anchor}); genuine witness extensions and their finite obstructions characterize the reduction problem. We show that any countable old family of negative degrees can be compressed into one actual common lower anchor while preserving old reduction relations (Theorem~\ref{thm:cone}). The new terms generated by the enlarged parameter remain a substantive obstacle. We close by contrasting unconditional known-true lower-bound examples that do not settle the conventional SAT sentence.
+
+\section{Prior Research}\label{sec:prior}
+\paragraph{Bounded arithmetic and polynomial-time models.}
+Polynomial-time ultrapowers are an established method in bounded arithmetic; see Byd\v{z}ovsk\'{y}--M\"{u}ller~\cite{bm} and the canonical polynomial-time expansions of Cook--Nguyen~\cite{cn}. KPT witnessing and the complexity of proving uniform correctness of SAT search are surveyed by Oliveira~\cite{oliveira}, whose Open Problem 5.3 concerns a different fixed named-function schema. These results motivate the use of actual computation and certificate formulas but do not identify their formal statements with our variable-machine terminal assertion. Je\v{r}\'abek's explicit description of $\PV$ with sharply bounded ordinary induction~\cite[Defs. 2.1--2.2]{jerabek} is used for a precise binary-source comparison in the verification. His conservativity result (Theorem 4.8) is prior work, not an additional theorem claimed here.
+
+\paragraph{Verified acceptance and proof complexity.}
+The Sazonov countermodel to verified acceptance has a public Lean formalization by Schlesinger~\cite{schlesinger}; acceptance alone does not necessarily supply correct negative terminal histories for the present all-input assertion. Polynomial-time propositional proof systems and circuit lower bounds in weak arithmetic have extensive prior literature~\cite{cr,pich}. In the present argument a negative certificate relation in a computational hull need not be a globally sound proof system for standard unsatisfiability. This distinction is essential: compatibility with every represented verifying assignment, rather than external ambient correctness of the negative checker, is the model criterion.
+
+\paragraph{Oracle search and decision.}
+Oracle search/decision separation and immunity phenomena have extensive prior literature~\cite{bg,jha}. For the related decision-versus-search topic, see Impagliazzo--Tardos~\cite{it} (bibliographic context; no specific theorem from that paper is invoked here). Our relative construction tests the particular local conflict-modulus condition; it is not a relativized proof of ordinary CNF SAT independence.
+
+We make no priority claim for general model techniques, the established proof complexity results or conditional implications of strong search assumptions. Our particular focus is the exact compatibility criterion for genuine terminal certificates, effective local count-modulus relaxation and its relative limitation, and the finite-parameter hard-anchor and cone-compression criteria. Their precise scopes and residual assumptions are central.
+
+\section{The exact machine statements}\label{sec:syntax}
+We work in the old two-sorted language of Cook--Nguyen arithmetic, with unary-measured numbers and finite strings (sets of bit positions). A pure bounded-number formula, written $\Sigma^B_0$, has bounded number quantifiers and no string quantifiers. For every binary word append a single terminal marker 1; the physical raw content excludes this marker. The empty set is an invalid marked word; the raw empty word has its own valid marker. All constructions below use genuine marked words, not fake computation summaries.
+
+\paragraph{Raw SAT.}
+The six three-bit tokens $000,001,010,011,100,101$ respectively open a clause, close a clause, denote a positive sign, negative sign, unary name stroke, and literal terminator. A literal consists of its sign, at least one stroke, then a terminator. A formula is a concatenation of zero or more clauses, each a concatenation of zero or more literals within its delimiters. The empty conjunction is true; the empty clause is false. A satisfying assignment has exactly the greatest literal index many bits (zero if no index occurs), and makes every clause true. Duplicates and tautologies are allowed. Invalid raw formula words never verify.
+
+Let $V(F,a)$ be the bounded-number verifier on these actual words, $\SAT(F):=\exists a\,V(F,a)$. The token adjacency, index differences, greatest index and existence of an agreeing literal in each clause are bounded-number tests. A paired word $Y=1^{|F|}0Fa$ is good if it parses and $V(F,a)$, denoted $\Good(Y)$. On malformed pairs use a fixed default for the extracted length. Unary variable names make reductions from ordinary CNF polynomial by first densely renaming the variables.
+
+\paragraph{Native search machine.}
+A search table has header $1^q0$, $q\geq1$; live states $0,\ldots,q-1$, initial 0, accepting state $q$, rejecting state $q+1$. Two right-infinite work tapes initially blank, with heads at cell zero and alphabet blank, 0, 1. A read-only input has left sentinel, 0, 1, right sentinel and starts at the left sentinel. Prohibited boundary moves stall. The output is append-only and unreadable. Each live state has all $4\cdot3^2=36$ scanned-symbol rows. In lexicographic scan order a row contains a big-endian $b=\lceil\log_2(q+2)\rceil$-bit destination and six two-bit fields (two writes, three head moves, one output action); each field uses $00,01,10$ for its three designated actions, and $11$ is invalid. Wrong destinations, missing rows, invalid actions or trailing bits invalidate the table. The raw length is $q+1+36q(b+12)$. Entering a terminal state and appending a bit may occur on the same update. Invalid machines start frozen rejecting. Terminal configurations freeze all fields, including output.
+
+\paragraph{Native decision machine.}
+Use a flat binary finite table with the same input and true origins, now five ternary right-infinite work tapes and no append output. Header $1^q0$ and ordinal live/YES/NO labels as above. A live state has $4\cdot3^5=972$ scan rows; a row contains the same $b$-bit destination and eleven two-bit action fields (five writes, six unit/clipped moves). All rows must be legal and present; trailing bits invalidate. The actual state-label choice is static, not a runtime arithmetic instruction. Invalid tables start frozen NO. In $\TD$ we require actual positive-time first terminal histories; invalid tables cannot witness it. A fixed polynomial-time ordinary deterministic algorithm can be compiled to this five-tape model with fixed polynomial overhead by ordinary finite-tape simulation.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.9,2.3) {A literal decision-table code for $q$ live states};
+\node[cell,minimum width=1.7cm] at (-4.9,1.5) {$1^q0$};
+\node[cell,minimum width=2.3cm] at (-2.8,1.5) {state $0$};
+\node[tag] at (-.95,1.5) {$\cdots$};
+\node[cell,minimum width=2.3cm] at (1.0,1.5) {state $q-1$};
+\node[tag,text width=3.5cm] at (4.1,1.5) {Each state: $972$ rows\\ no trailing bits};
+\draw[arr] (-2.8,1.05) -- (-2.8,.6);
+\node[head,anchor=west] at (-5.9,.25) {One selected scan row: $4\times3^5=972$ choices};
+\node[cell,text width=2.2cm] at (-4.6,-.6) {destination\\$b$ bits};
+\node[cell,text width=3.75cm] at (-.9,-.6) {5 work writes\\$5\times 2$ bits};
+\node[cell,text width=3.75cm] at (3.5,-.6) {6 head moves\\$6\times 2$ bits};
+\node[tag,text width=11.4cm] at (0,-1.55)
+ {$b=\lceil\log_2(q+2)\rceil$; row width $b+22$ bits. Total raw length $q+1+972q(b+22)$.};
+\node[head,anchor=west] at (-5.9,-2.25) {Bounded rank certificate (illustration: $q=3$, $b=3$)};
+\foreach \i/\bits in {0/000,1/001,2/010,3/011,4/100}{
+  \node[cell,minimum width=1.72cm] at ({-4.4+2.2*\i},-3.1) {$\bits$};
+  \node[tag] at ({-4.4+2.2*\i},-3.64) {$\i$};
+}
+\foreach \i in {0,1,2,3}{\draw[arr] ({-3.51+2.2*\i},-3.1)--({-3.11+2.2*\i},-3.1);}
+\node[tag,text width=11.5cm] at (0,-4.28)
+ {Rows begin at zero, increase exactly by one, and the last has high bit $1$. The checker can validate the encoding and offsets using this supplied bounded record.};
+
+\end{tikzpicture}
+\caption{Technique detail for Section~\ref{sec:syntax}: native decision-table representation and the actual rank-width check. A scan consists of one of four input symbols and five ternary work symbols, giving $972$ rows for each live state. The rank record runs over $0,\ldots,q+1$; the illustrative $q=3$ gives destinations $0,1,2,$ YES $=3,$ NO $=4$. It certifies the width without assuming a runtime arithmetic instruction.}
+\label{fig:table-layout}
+\end{figure}
+
+\paragraph{Supplied trace checker.}
+For either model a full trace through time $t$ includes a static rank certificate: a $b$-column matrix of binary integers $0,\ldots,q+1$, starting with zero, increasing by one without overflow, last row with top bit one. This forces the actual destination width; use dummy rank header 1 when the raw code has no usable positive header. The static check validates every scan row by bounded offset and rank comparisons. In a row for time $i\leq t$, store one-hot state, input and work head positions, each work trit through cell $t$, and for search output length and output bits through $t$. Bounds use the true work origins and unit moves; unvisited cells are blank. Include every chronological row, initial configuration, local row transition with the indicated scanned symbols, unchanged cells, clipped moves, actual terminal append and frozen halts. Fields use a fixed injective polynomial pairing, e.g. $(u+v)^2+u$ with a fixed number of tags/indices, and a fixed polynomial length ceiling in the supplied code, raw input and time. Padding/markers and unused fields are fixed. Denote the pure bounded checks by $\Tr_t(E,F,Z)$ and $\DTr_t(A,F,Z)$ respectively. Reading a field or truncating at an existing earlier row is bounded comprehension. No checker constructs missing rows.
+
+The initial rank certificate is obtainable at its given unary header in $\V$. Indeed use the bounded bit-length/place-value graph: powers up to the first crossing of $q+1$ are bounded by $2(q+1)$; a bounded crossing argument and the doubling/predecessor laws yield the bit-length graph (see Cook--Nguyen~\cite[2006 draft, Sec. 3.3.3, Thm. 5.9 and Cor. 8.77]{cn}). Each binary digit is given by bounded division by the corresponding witnessed power and parity of the quotient. The increment rule follows from bounded remainders/carry. This uses no unbounded exponentiation. Thus the trace through 0 is available, including on invalid-table defaults.
+
+If a supplied history checks, its semantic fields are unique at each common time. Bounded induction on the two supplied histories proves common-prefix agreement: the initial rows agree, the genuine table selects the same action from equal rows, and freeze preserves it. In particular two actual first terminal histories for the same machine and input cannot give different verdicts. This fact applies in every ambient elementary extension and is a bounded assertion on the supplied histories, not a totality theorem.
+
+\paragraph{Ordinary elapsed clock.}
+For raw length $n=|F|_{\rm raw}$, positive numerical degree $d\geq1$ and elapsed $\tau\geq1$, let $\Cert(n+2,d,\tau,W)$ assert that a supplied rectangle encodes values $v_0,\ldots,v_d$ (one-hot rows with columns $0,\ldots,\tau$), with
+\[
+ v_0=1,\qquad v_{i+1}=\min(\tau,(n+2)v_i),\qquad v_d=\tau.
+\]
+All products and positions use the supplied numbers and a fixed polynomial in $d+\tau+n+2$; the row and mark checks are pure bounded-number. Standardly such a certificate exists exactly when $\tau\leq(n+2)^d$. It does not materialize $(n+2)^d$. The degree is an ordinary object-language number; its unary budget is charged, and there is no external standardness restriction. A literal marked binary-degree convention also works by the usual supplied capped repeated-squaring chain, processing each bit with a capped square and, if one, multiply by $n+2$. Here we use the displayed sorted unary-number convention to be precise.
+
+Define the predicate $\operatorname{Term}(A,d,F,\tau,Z,W)$ to require a genuine $\DTr_\tau$, the clock certificate, $\tau\geq1$, all earlier states live and the final state YES or NO. Define
+\begin{align*}
+ \TD :=\ &\exists A\exists d\geq1\bigl[\operatorname{ValidDecCode}(A)\wedge\forall F\bigl(\operatorname{Mark}(F)\to
+ \exists\tau,Z,W\; (\operatorname{Term}(A,d,F,\tau,Z,W)\\[-2pt]
+ &\qquad\wedge ((\operatorname{YES}(Z)\wedge\SAT(F))\vee
+ (\operatorname{NO}(Z)\wedge\neg\SAT(F))))\bigr)\bigr].
+\end{align*}
+Here $\operatorname{ValidDecCode}(A)$ is the existence of a genuine static rank certificate validating the entire decision table, available equivalently by the bounded rank construction above. The formula quantifies the actual raw word, not a supplied checking assignment. This statement requires a represented terminal trace even for malformed or unsatisfiable inputs. Standard equivalence to $\Pcls=\NP$ follows because each fixed standard degree sets an ordinary polynomial runtime, and a conventional algorithm with fixed polynomial overhead fits some $(n+2)^d$ including the small lengths.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  row/.style={draw=blue!55!black,fill=blue!5,rounded corners=2pt,
+  minimum height=9mm,text width=2.25cm,align=center,font=\small,inner sep=3pt},
+  lead/.style={font=\small\bfseries,text=blue!55!black,align=left},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.1mm]},thick,black!65}]
+\node[lead,anchor=west] at (-6,1.3) {1. The actual computation history};
+\node[row] (r0) at (-4.7,0) {Row $0$\\initial state (live)};
+\node[row] (r1) at (-1.8,0) {Row $1$\\live state};
+\node[tag] (dots) at (.6,0) {$\cdots$};
+\node[row,fill=teal!10,text width=2.7cm,draw=teal!65!black] (rt) at (4.3,0)
+  {Row $\tau$\\first YES or NO};
+\draw[arr] (r0) -- (r1);
+\draw[arr] (r1) -- (dots);
+\draw[arr] (dots) -- (rt);
+\node[tag,text width=10.9cm] at (0,-1.17)
+  {Every adjacent row is checked against the genuine native machine table; no missing row is inferred.};
+\node[lead,anchor=west] at (-6,-2.2) {2. A separate, capped elapsed-clock certificate};
+\node[row] (v0) at (-4.7,-3.25) {$v_0=1$};
+\node[row] (v1) at (-1.8,-3.25) {$v_1=\min(\tau,n+2)$};
+\node[tag] (vdots) at (.6,-3.25) {$\cdots$};
+\node[row,fill=teal!10,draw=teal!65!black] (vd) at (4.3,-3.25) {$v_d=\tau$};
+\draw[arr] (v0) -- (v1);
+\draw[arr] (v1) -- (vdots);
+\draw[arr] (vdots) -- (vd);
+\node[tag,text width=11.5cm] at (0,-4.45)
+  {At every step $v_{i+1}=\min(\tau,(n+2)v_i)$. Reaching the cap certifies
+  $\tau\leq(n+2)^d$ without storing the huge full power.};
+\node[draw=black!50,fill=orange!9,rounded corners=2pt,text width=11.1cm,align=center,
+  inner sep=5pt,font=\small] at (0,-5.65)
+  {Both supplied histories must check; a negative terminal outcome is not inferred from the absence of a represented SAT assignment.};
+\end{tikzpicture}
+\caption{Anatomy of the exact native terminal certificate of Section~\ref{sec:syntax}.
+The chronology records genuine transitions, while the separate capped multiplication chain certifies the ordinary elapsed-time bound. The final YES or NO must also satisfy the corresponding internal SAT condition in $\TD$.}
+\label{fig:trace-clock}
+\end{figure}
+
+
+Figure~\ref{fig:trace-clock} illustrates these two independently checked histories. For fixed standard $j\geq2$ let $Q_j(n)=(n+2)^j$ and let $\Succ_{Q_j}(E,Y,Z)$ mean that the supplied $Q_j$-trace ends accepted with a verifying emitted word. It need not equal the checking assignment in $Y$. The separate positive fixed-degree trace statement is
+\[
+ L_j^+:=\forall E\exists Y,Z\,[\Good(Y)\wedge
+ \Tr_{Q_j(n)}(E,F(Y),Z)\wedge\neg\Succ_{Q_j}(E,Y,Z)].
+\]
+There is no displayed bound on the challenged formula length. Standardly $\Theta$ implies $L_j^+$: otherwise one native code succeeds on all positive inputs by the fixed clock; run it for that clock and verify its emitted assignment to decide SAT in polynomial time. This uses actual standard finite computations and makes no internal weak-theory transfer.
+
+\section{Exact local compatibility and coverage}
+Fix the actual standard structure expanded by names for polynomial-time functions. In its flat binary-word presentation use a canonical polynomial-time function expansion; separately in its two-sorted presentation use the canonical universal VPV expansion of $\TV$ (Cook--Nguyen~\cite{cn}). The exact proof calculi used by the formal verification are specified in Section~\ref{sec:lean-endpoints}; in particular the verified binary theorem refers to a formed-function, sharply-bounded-induction presentation and its normalized Je\v{r}\'abek source deduction calculus, not to an unspecified extension by additional axioms. We take an ultrapower by a nonprincipal ultrafilter $U$ on ordinary finite index data $x$ (a single word or fixed finite tuple); the combined length $m$ tends to infinity along $U$. Let $M_U$ be the computational hull of the classes $[f(x)]$ for all fixed ordinary FP functions $f$ of that parameter tuple, with actual unary-number representatives in the sorted setting. Composition gives closure and universal truths descend. In particular the hull models the corresponding endpoint and its weaker old-language reducts. It need not be arithmetically initial. The two presentations are constructed separately; we do not infer an alternating-sentence transfer merely from conservation. Actual fixed checkers, trace tests and field projections are evaluated on representatives. The bounded trace/clock formulas agree with these checkers in the hull: bounded counterexamples can be found by the relevant fixed polynomial-time bounded-number search, so all the needed bounded-number matrices are absolute to the ambient ultrapower. Existential SAT truth need not be absolute.
+
+Enumerate all ordinary clocked FP generators $g_i(x)$ of raw words and all ordinary FP word routines $h_j(x)$, using explicit polynomial clocks; every actual fixed FP function has such a description. For malformed raw inputs the verifier always fails. Let $p(x)$ be an FP parameter sequence and $R(p,F,c)$ a fixed genuine FP relation. It need not be standard-sound as a refutation system. Put
+\[
+\begin{split}
+ D_{ijl}&=\{x:\neg(V(g_i(x),h_j(x))\wedge R(p(x),g_i(x),h_l(x)))\},\\
+ S_i&=\{x:V(g_i(x),h_{a_i}(x))\vee R(p(x),g_i(x),h_{b_i}(x))\},
+\end{split}
+\]
+where each pair of ordinary indices $a_i,b_i$ is chosen externally, not necessarily uniformly effectively.
+\begin{definition}
+Local compatibility and coverage (LCC) for $U$ means that some such $p,R,a_i,b_i$ have every $D_{ijl},S_i$ in $U$. Existence of such a nonprincipal $U$ with unbounded parameter lengths is equivalently infinite finite-intersection compatibility including the cofinite length sets.
+\end{definition}
+\begin{theorem}\label{thm:lcc}
+In this fixed finite-parameter computational hull, LCC is equivalent to $M_U\models\TD$.
+\end{theorem}
+\begin{proof}
+If $A,d$ witness totality, pack their representatives into $p$. Use for $R$ the genuine supplied first terminal NO and ordinary elapsed-clock checker. For each $g_i$, totality supplies a negative trace representative when internally unsatisfiable and an actual assignment representative when internally satisfiable. This gives $S_i$; actual first-terminal uniqueness and correctness give every $D_{ijl}$. Equivalently an eligible NO cannot coexist with the YES required on a represented positive key.
+
+Conversely in the hull an actual existential positive verifier succeeds precisely if some fixed routine $h_j$ succeeds $U$-largely; the same description applies to negative $R$ certificates. The $S_i$ ensure at least one polarity by the ultrafilter property, and the $D_{ijl}$ prohibit both. The remaining task is to construct a genuinely terminating code with an ordinary clock, not simply to label those two predicates.
+
+Choose one computable fair enumeration of ordered pairs of generator and certificate-routine descriptions. At size $m$, run the fixed list producer for $m$ actual elementary steps, retaining only complete committed entries; every fixed pair occurs eventually and the literal length is polynomial in $m$. A single FP constructor compiles a native decision code $A_x$ containing the finite literal list and actual $x,p(x)$. To see the size bound, use a fixed multitape interpreter with a literal loader (one finite path writing each literal bit) followed by fixed interpreter states, and encode the resulting legal finite-state table in the explicit native syntax; its length is polynomial in the literal data. A fixed interpreter can simulate any listed fixed polynomial-time machine by storing its explicit state and tape strings, scanning its transition table and updating the bounded visited cells. For each fixed source and fixed clock the overhead remains polynomial, and serialization to the native five work tapes has fixed polynomial overhead. No uniform degree in the variable listed machine is claimed.
+
+On the physical input $F$ the code examines each entry $(i,l)$ in order: run that clocked $g_i(x)$, compare its raw output with $F$ including boundaries, and on equality run $h_l(x)$, then apply the actual $V$ and $R$ to its resulting certificate. Return YES if $V$ succeeds, otherwise NO if $R$ succeeds; else continue. If the finite list is exhausted return NO. This is actual deterministic code, not an oracle for either ambient or internal SAT, and on every ordinary input it terminates (without a common polynomial bound in $m$ for the entire variable list).
+
+For a represented $F=[g_i(x)]$, on a $U$-large subset of $S_i$ the list has both fixed pairs $(i,a_i),(i,b_i)$ and at least one succeeds. The actual first terminal occurs by a fixed finite initial segment of that fair list, all of whose routines have fixed polynomial runtime in $m$ and output lengths there. Its elapsed tally and complete native chronology therefore have fixed polynomial bounds in $m$ (depending on this particular representative). A fixed sufficiently generous bounded simulation constructs those actual records as an FP representative, with dummy default when its bound is exceeded outside the relevant domain. The actual degree $d=[m]$ is ordinary; eventually $m^C<2^m\leq(|F|_{\rm raw}+2)^m$ for each such fixed exponent. The capped comparison certificate is constructed in time polynomial in the supplied tally and unary degree, not in the full power.
+
+On the positive branch, intersection with the finitely many relevant compatibility events excludes all earlier negative successes on the same key. On the negative branch no earlier positive success can persist $U$-largely, since recording its actual certificate by the bounded simulation would give a represented satisfying assignment. Thus the actual first terminal is correct relative to the internal SAT predicate. All represented keys obtain such actual first terminal histories with the same $A=[A_x]$ and $d=[m]$. This proves $\TD$.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.25) {Actual fair enumeration, bounded at parameter length $m$};
+\foreach \i/\lab in {0/{(i_0,l_0)},1/{(i_1,l_1)},2/{(i,a_i)},3/{(i_3,l_3)},4/{(i,b_i)},5/{\cdots}}{
+  \node[cell,minimum width=1.73cm] (c\i) at ({-4.6+1.84*\i},1.3) {$\lab$};
+}
+\draw[teal!65!black,thick] (-5.53,.84) -- (-5.53,.53) -- (3.66,.53) -- (3.66,.84);
+\node[tag,text width=8.8cm] at (-.95,.15) {Fixed initial prefix containing both preselected pairs; length independent of $m$};
+\node[tag,text width=2cm] at (4.62,.3) {variable later entries};
+\node[cell,text width=3.1cm] (key) at (-3.95,-1.35) {Compute listed $g_i(x)$; compare raw key};
+\node[cell,text width=3.1cm] (run) at (0,-1.35) {Run listed witness routine $h_l(x)$};
+\node[good,text width=3.1cm] (check) at (3.95,-1.35) {Check $V$ or $R$; halt on first success};
+\draw[arr] (key)--(run); \draw[arr] (run)--(check);
+\node[good,text width=11.15cm] at (0,-2.95)
+ {For this fixed represented key, the actual halt takes at most $m^C$ eventually, where $C$ may depend on its fixed prefix.};
+\node[tag,text width=11cm] at (0,-4.04)
+ {For large $m$, $m^C<2^m\leq (|F|_{\rm raw}+2)^m$. The one common internal degree is $d=[m]$; no common external exponent $C$ is claimed.};
+
+\end{tikzpicture}
+\caption{The fixed-prefix termination technique in Theorem~\ref{thm:lcc}. A literal finite list is generated from the first $m$ actual enumeration steps. Eventual inclusion of the two fixed coverage entries guarantees a success within a fixed standard prefix on its coverage event; the first success may precede either entry. Fixed-prefix time, not the time to exhaust a variable list, supplies bounded trace and clock certificates.}
+\label{fig:fixed-prefix}
+\end{figure}
+
+\begin{corollary}
+Any sufficient premise for LCC implies $\PV\nvdash\Theta$ and, in the separate sorted presentation, $\TV\nvdash\Theta$. With standard P not equal to NP, $\Theta$ is independent in both endpoints and covered sound subtheories. This criterion neither covers all possible models nor asserts closure under arbitrary polynomial-hierarchy functions. The general arbitrary-parameter criterion is a mathematical result of the stated construction; the exact Lean formalization proves sufficiency and necessity at explicit represented source interfaces. It discharges the implementation interfaces for the concrete unary PCM/IO-US construction below, not for every arbitrary raw-word LCC hull.
+\end{corollary}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=9mm and 8mm,
+  box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,align=center,font=\small,inner sep=5pt},
+  result/.style={box,fill=teal!9},
+  note/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\node[box,text width=11cm] (input) {Represented raw key $F=[g_i(x)]$\par Actual fair list of candidate routines};
+\node[box,text width=5.0cm] (pos) at (-3.0,-1.9) {Actual positive check\\ $V(F,c)$ for a supplied $c$};
+\node[box,text width=5.0cm] (neg) at (3.0,-1.9) {Actual negative check\\ $R(p,F,c')$ for supplied $c'$};
+\draw[arr] (input.south) -- ++(0,-2mm) -| (pos.north);
+\draw[arr] (input.south) -- ++(0,-2mm) -| (neg.north);
+\node[result,below=of pos,text width=5.0cm] (yes) {Genuine terminal YES};
+\node[result,below=of neg,text width=5.0cm] (no) {Genuine terminal NO};
+\draw[arr] (pos) -- node[right,note]{verifies} (yes);
+\draw[arr] (neg) -- node[right,note]{verifies} (no);
+\node[box,fill=orange!9,text width=11cm] (reason) at (0,-5.6) {Proof conditions, not extra runtime oracles:\\
+Coverage $S_i\in U$: at least one check succeeds within a fixed list prefix.\\
+Compatibility $D_{ijl}\in U$: the two polarities cannot coexist internally.};
+\end{tikzpicture}
+\caption{How the local compatibility-and-coverage condition yields actual terminal histories. The program evaluates explicit certificate checks; it does not query internal or ambient SAT. The lower box states the two logical conditions, rather than any additional step of the program.}
+\label{fig:coverage}
+\end{figure}
+
+\section{Unary search and partial conflict-count safety}
+Here the finite parameter is unary $x=1^m$. All routines in this section are fixed ordinary FP unary routines. Define IO-US to mean: for every such generator $g$, if its outputs are genuinely satisfiable at infinitely many indices, some fixed FP routine verifies its outputs at infinitely many indices. A neighborhood means an infinite P-decidable subset of positive integers with unary input.
+\begin{definition}[Partial conflict-count dichotomy, PCM]
+For every generator $g$ and every neighborhood $S$, either some fixed $h_j$ genuinely verifies $g(1^m)$ at infinitely many $m\in S$, or there exist a neighborhood $S'\subseteq S$ and an ordinary partial computable function $b(j)$ such that, for
+\[
+ A_j=\{m\in S':V(g(1^m),h_j(1^m))\},
+\]
+whenever $A_j$ is nonempty, $b(j)$ halts with a nonnegative integer $B_j$ and $|A_j|\leq B_j$. Empty rows require no convergence. The premise does not give an effective choice of $S'$ or $b$, no uniform running time for $b$, and no computable bound on the largest exceptional index.
+\end{definition}
+IO-US implies PCM: replace $g$ off $S$ by a fixed contradictory CNF. If there are infinitely many positive outputs on $S$, IO-US gives the first branch; otherwise remove the finitely many positive indices, giving a genuinely negative infinite P neighborhood and the trivial modulus. A partial bound on last conflict indices also implies the count condition.
+
+\begin{theorem}[Partial counts suffice]\label{thm:pcm}
+PCM implies LCC for a unary canonical hull, hence the conventional conditional independence consequence above. In particular IO-US suffices, without optimal proof systems, deterministic exponential-time collapse or a computable common good set.
+\end{theorem}
+\begin{proof}
+Enumerate every finite specification $r=(Q_r,S_r,b_r)$, where $Q_r(1^m,F,c_0)$ is an actual clocked FP relation, $S_r$ an actual clocked unary P membership program, and $b_r$ any ordinary partial computation on $j$. Do not test their semantic validity. A conflict length for $(r,j)$ is a standard $m\in S_r$ with some actual $F,c_0$ satisfying both $Q_r(1^m,F,c_0)$ and $V(F,h_j(1^m))$. The intended validity of a specification is that on every nonempty row its $b_r(j)$ halts numerically and bounds the number of DISTINCT conflict lengths (not the number of keys or certificates).
+
+One presentation of an actual computable learner dovetails all finite tuples $(r,j,m,F,c_0)$ and literally executes the specified finite membership/acceptance/verifier tests. On the first discovered conflict at $(r,j)$ initiate a persistent obligation to compute $b_r(j)$, dovetailing it thereafter. Record observed distinct conflict lengths. If a numeric result arrives, and the observed count exceeds it, emit a committed permanent blacklist flag for $r$ (also continue comparing later observed conflicts with recorded numbers). Every genuine violation of a converged bound is thus eventually detected; no valid spec is flagged. A nonnumeric result is treated like an unresolved obligation. All records are finite effective data. The algorithm may take arbitrary time to discover a conflict; only its bounded actual prefixes will be used.
+
+At learner step $s$, put
+\[
+ K_r(s)=\max\{k\leq s:\text{no discovered unresolved obligation }(r,j)\text{ with }1\leq j\leq k\}.
+\]
+Use a fixed pre-enumeration default. If the spec is valid then $K_r(s)\to\infty$: each fixed finite prefix of indices is eventually free of permanently unresolved obligations, since nonempty rows have actual convergent computations. New low-index conflicts can temporarily reduce progress; monotonicity is not assumed. If an actual conflict at some $j$ has an undefined numeric bound, $K_r$ is eventually bounded by $j-1$. Violated convergent bounds eventually blacklist the spec.
+
+Permit $r$ at index $m$ exactly when it is actually enumerated by learner step $m$, not blacklisted, $m\in S_r$, and
+\[
+ K_r(m)>K_r(s)\quad\text{for every } s<m\text{ with }s\in S_r .
+\]
+Use maximum $-1$ on an empty previous set. The all-time rather than adjacent record condition matters. A valid spec on an infinite neighborhood has infinitely many permits, whereas an eventually bounded progress function has only finitely many record highs; a blacklisted spec also has finitely many permits. For variable $r$ the certificate supplies actual complete deterministic membership histories on EVERY unary input $1^s$ with $1\leq s\leq m$, including negative verdicts and exact consecutive indices. The checker verifies those records and recomputes the first $m$ elementary learner steps (or all prefixes separately). This is a fixed FP computation in unary $m$ and supplied data. For each fixed $r$ the membership histories on all previous indices have one fixed polynomial total bound, so the permit set is P and its certificate is FP constructible. No trusted nontermination test or unbounded execution of $b_r$ occurs.
+
+Define the single fixed checker $R(1^m,F,c)$ as follows. Require the actual enumeration transcript identifying the selected $r$, the just-described complete permit record, the actual complete acceptance history of $Q_r(1^m,F,c_0)$, and actual enumeration/execution histories for EVERY first-$r$ witness routine $h_j(1^m)$, all of whose actual outputs fail $V(F,\cdot)$. Each ordinal is bounded by explicit lists; all computations that have variable degree are checked via supplied complete histories, not forced to run in a common degree. Thus $R$ is genuine FP. For a fixed spec and fixed FP base certificates all these records are FP constructible.
+
+For each fixed $j$, any conflict of $R$ with $h_j$ must have $r<j$ by its first-$r$ guard. For each of these finitely many fixed $r$, either the row has no conflict, a conflict with undefined numeric bound eventually makes permits finite, a violated count eventually blacklists, or the numeric bound is obeyed and the row has only finitely many distinct conflict lengths. Hence for all sufficiently large $m$, no actual raw $F$ and accepted certificate $c$ conflict with this $h_j$. The uniformity is over all keys and supplied data, for each fixed $j$. This is eventual represented compatibility, not ordinary ambient soundness or a Cook--Reckhow proof-system theorem.
+
+Choose nested infinite P neighborhoods $S_0=\mathbb N,S_1,\ldots$ for each successive generator $g_i$ by PCM. In the first alternative take the infinite P subset where one fixed witness verifies. Otherwise let the safe branch supply $S'$ and $b$ and choose the tailored $Q(1^m,F,c_0)$ checking membership in $S'$ and exact equality of the genuine raw output $g_i(1^m)$ with $F$, ignoring a dummy $c_0$. This spec is valid by PCM. Its fixed index $r$ has an infinite P permit set inside $S'$. Remove the finitely many actual verifying successes of its first-$r$ routines (finite deletion is P by hardwiring; no effective discovery is required). The remaining infinite P set is $S_i$. On it all permit/acceptance/first-$r$ records are genuine, and a fixed FP negative certificate routine produces them. This establishes coverage with the SAME checker $R$ at all indices $i$.
+
+Extend the nested infinite neighborhoods to a nonprincipal ultrafilter. All coverage sets belong to it; all compatibility sets are cofinite by the uniform exclusion above. Apply Theorem~\ref{thm:lcc}.
+
+For exact mechanization, a different fair realization of the same count-safety idea is used: the formal learner enumerates literal finite certificates in numerical rounds, with actual bounded event tests, rather than asserting that its log is byte-for-byte the prefix of the elementary-step dovetail just described. Its event soundness, completeness for each fixed discovery, count/blacklist and first-record permit tests, and bounded execution are verified for that very realization. The final compiler and typed-model proofs use those exact records. This change of schedule does not assume a uniform degree for a variable routine or a convergence time for a partial modulus.
+\end{proof}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  box/.style={draw=black!55,rounded corners=2pt,align=center,fill=blue!5,
+       text width=3.45cm,inner sep=5pt,font=\small},
+  tag/.style={font=\footnotesize,text=black!80,align=center},
+  arr/.style={-{Latex[length=2.1mm]},thick,black!70}]
+\node[box,text width=11cm] (event) at (0,1.2)
+ {Discover literal conflicts at lengths $m$ for specification $r$ and witness routine $h_j$};
+\node[box] (ob) at (-4.1,-1.05) {A discovered row has no numeric bound};
+\node[box] (count) at (0,-1.05) {A converged count bound is violated};
+\node[box] (valid) at (4.1,-1.05) {Valid specification: all nonempty rows have valid count bounds};
+\draw[arr] (event.south) -- ++(0,-.22) -| (ob.north);
+\draw[arr] (event.south) -- (count.north);
+\draw[arr] (event.south) -- ++(0,-.22) -| (valid.north);
+\node[box,fill=orange!12] (stall) at (-4.1,-3.1)
+ {Persistent unresolved obligation\\$K_r$ eventually bounded};
+\node[box,fill=orange!12] (bad) at (0,-3.1)
+ {Learner discovers excess\\permanent blacklist};
+\node[box,fill=teal!10] (good) at (4.1,-3.1)
+ {$K_r(s)\to\infty$\\infinitely many record highs};
+\draw[arr] (ob) -- (stall);
+\draw[arr] (count) -- (bad);
+\draw[arr] (valid) -- (good);
+\node[box,text width=11cm,fill=teal!7] (permit) at (0,-5.2)
+ {Issue a permit only at a new all-time $K_r$ record on $S_r$.
+  The actual finite learner prefix and membership histories are supplied.\par
+  The negative checker also excludes all first-$r$ witnesses.};
+\draw[arr] (good.south) -- ++(0,-.35) -| ([xshift=4cm]permit.north);
+\node[tag,text width=11.8cm] at (0,-6.5)
+ {The proof divides into cases; runtime checks do not decide whether a partial bound is undefined or globally valid.};
+\end{tikzpicture}
+\caption{Proof sketch of Theorem~\ref{thm:pcm}: the partial conflict-count learner.
+A valid specification on an infinite neighborhood produces infinitely many permits, while a permanently unresolved nonempty row (once discovered) or a count violation precludes infinitely many permits. The separate first-$r$ exclusion guard makes conflicts with a fixed witness routine possible only for finitely many spec indices $r<j$.}
+\label{fig:pcm-learner}
+\end{figure}
+
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.0) {Illustrative valid specification: progress can fall and later recover};
+\begin{scope}[shift={(-4.9,-1.6)},x=.95cm,y=.52cm]
+ \draw[arr] (0,0)--(10.5,0) node[right,tag] {$s$};
+ \draw[arr] (0,0)--(0,5.8) node[above,tag] {$K_r(s)$};
+ \foreach \i in {1,...,10}{\draw[black!30] (\i,0)--(\i,-.13) node[below,tag] {$\i$};}
+ \foreach \j in {1,...,5}{\draw[black!25,dotted] (0,\j)--(10,\j); \node[tag,anchor=east] at (-.12,\j) {$\j$};}
+ \draw[blue!60!black,thick] (1,1)--(2,2)--(3,3)--(4,1)--(5,2)--(6,2)--(7,3)--(8,4)--(9,3)--(10,5);
+ \foreach \x/\y in {1/1,2/2,3/3,4/1,5/2,6/2,7/3,8/4,9/3,10/5}{
+  \fill[blue!55!black] (\x,\y) circle (2pt);}
+ \foreach \x/\y in {1/1,3/3,8/4,10/5}{\draw[teal!65!black,line width=1pt] (\x,\y) circle (5pt);}
+ \foreach \x/\y in {5/2,7/3,9/3}{\draw[orange!80!black,thick] (\x-.13,\y-.20)--(\x+.13,\y+.20);\draw[orange!80!black,thick] (\x-.13,\y+.20)--(\x+.13,\y-.20);}
+ \draw[teal!60!black,densely dashed] (3,3)--(8,3);
+\end{scope}
+\node[tag,text width=11.5cm] at (0,-2.45) {Neighborhood $S_r=\{1,3,5,7,8,9,10,\ldots\}$ (illustrative initial segment)};
+\node[good,text width=5.1cm] at (-3.02,-3.5) {Permits at $1,3,8,10$\\new strict all-time highs on $S_r$};
+\node[bad,text width=5.1cm] at (3.02,-3.5) {No permits at $5,7,9$\\lower or equal to an earlier high};
+\node[tag,text width=11cm] at (0,-4.55) {The checker also requires actual enumeration, membership and no blacklist at that step.};
+
+\end{tikzpicture}
+\caption{Technique detail for Theorem~\ref{thm:pcm}: strict all-time progress records. The illustrative progress can fall when a newly discovered low-index obligation remains unresolved. A rise from the immediately preceding neighborhood index is not enough, and equality to the earlier maximum is not enough. With other permit tests assumed met, only the green circled points qualify. All prior neighborhood memberships, including NO outcomes, are supplied or checked.}
+\label{fig:progress-record}
+\end{figure}
+
+Figure~\ref{fig:pcm-learner} summarizes the safety cases. The partial count condition is genuinely less restrictive as a form of modulus than a last-index bound; no strict separation between the corresponding SAT premises is asserted. For ordinary uniformly decidable abstract rows, let row $j$ contain $1$ and also $\max(2,t,v+1)$ if the $j$th partial computable function on $j$ halts at step $t$ with numeric output $v$. Membership is checked by bounded simulation up to the proposed index. Each row has count at most two, but a last-index bound defined on every nonempty row would be total, and its own row defeats it. Even abstract finiteness alone does not give a partial count bound: enumerate clocked P sets $S_e$ and partial functions $b_f$. For row $j=(e,f)$ include the first element of $S_e$ if any; if $b_f(j)$ converges with $B$, include also the first $B+1$ available elements after both its computation time and that first element. Every row is finite and membership is decidable by bounded simulation at the proposed unary index. On any infinite $S_e$, row $(e,f)$ defeats the proposed partial count modulus $b_f$ after intersecting with $S_e$. These are abstract rows, not an ordinary SAT realization. The next section gives an actual relative analogue.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.35) {Distinct lengths, not discoveries: one illustrative conflict row $(r,j)$};
+\node[cell,minimum width=2.35cm] at (-4.15,1.45) {$(m_1,F,c)$};
+\node[cell,minimum width=2.35cm] at (-1.45,1.45) {$(m_1,F',c')$};
+\node[cell,minimum width=2.35cm] at (1.25,1.45) {$(m_2,F,c'')$};
+\node[cell,minimum width=2.35cm] at (3.95,1.45) {$(m_3,F'',c)$};
+\draw[arr] (-4.15,1)--(-2.8,.45);\draw[arr] (-1.45,1)--(-2.8,.45);
+\draw[arr] (1.25,1)--(1.25,.45);\draw[arr] (3.95,1)--(3.95,.45);
+\node[good,minimum width=1.8cm] at (-2.8,.02) {$m_1$};
+\node[good,minimum width=1.8cm] at (1.25,.02) {$m_2$};
+\node[good,minimum width=1.8cm] at (3.95,.02) {$m_3$};
+\node[tag,text width=11.4cm] at (0,-.84) {For $B_j=2$, three distinct lengths blacklist $r$; a second discovery at $m_1$ does not.};
+\node[head,anchor=west] at (-5.8,-1.55) {First-$r$ witness exclusion (illustrative fixed $j=3$)};
+\foreach \i in {0,1,2,3,4,5}{
+ \node[tag] at ({-4.25+1.7*\i},-2.16) {$r=\i$};
+ \ifnum\i<3
+  \node[bad,text width=1.35cm] at ({-4.25+1.7*\i},-2.9) {possible};
+ \else
+  \node[good,text width=1.35cm] at ({-4.25+1.7*\i},-2.9) {excluded};
+ \fi
+}
+\node[tag,text width=11.35cm] at (0,-3.85) {A conflicting $h_3$ cannot pass the check for $r\geq 3$, since its actual output then occurs among all inspected first-$r$ routines.};
+
+\end{tikzpicture}
+\caption{Technique detail for Theorem~\ref{thm:pcm}: the finite-index and distinct-length mechanisms are different. Repeated evidence at one unary length does not increase the conflict count. The checker separately requires failure of every first-$r$ witness, hence a conflict with fixed $h_j$ can occur only for the finitely many $r<j$. Invalid or finite-conflict rows are then excluded eventually by the learner's safety cases, rather than by a runtime test of global validity.}
+\label{fig:conflict-guard}
+\end{figure}
+
+\subsection{Exact endpoint theorem and proof-presentation scope}\label{sec:lean-endpoints}
+
+For the formal statement, the routine enumeration $H$ is the actual native clocked unary enumeration, with $\mathrm{FP}$ the functions represented by a fixed such routine, $\mathrm{PS}$ the sets decided by a fixed clocked unary decision routine, and $\mathrm{PC}$ the partial numerical outputs represented by actual native computations with a decoded accepted output. The verification uses precisely these classes in Definition 5.1. The formal predicate of IO-US quantifies over the same $H$ and $\mathrm{FP}$. It is a premise, not a theorem about all hard instances.
+
+Write $D_{\mathrm{form}}$ for the actual closed formed-function terminal-totality sentence in the typed two-sorted source, $D_{\mathrm{old}}$ for its literal old two-sorted terminal-computation counterpart (both terminal polarities with the elapsed-clock certificate), and $D_{\mathrm{bin}}$ for the actual closed single-sorted binary compilation of $D_{\mathrm{old}}$. These are specific syntactic objects, not a single formula identified across languages by naming convention.
+
+\begin{theorem}[Exact formal endpoint independence]\label{thm:formalendpoints}
+For the actual representations above, each of $D_{\mathrm{form}}$, $D_{\mathrm{old}}$, and $D_{\mathrm{bin}}$ is true in its standard interpretation if and only if the conventional complexity-theoretic assertion $\Pcls=\NP$ holds. Assume conventional $\Pcls\ne\NP$. If either the specified PCM or IO-US premise holds, then
+\[
+\begin{array}{ll}
+\mathsf{LiteralVPV}\nvdash D_{\mathrm{form}},&
+\mathsf{LiteralVPV}\nvdash\neg D_{\mathrm{form}},\\
+\TV\nvdash D_{\mathrm{old}},&
+\TV\nvdash\neg D_{\mathrm{old}},\\
+\mathsf{SharpPV}\nvdash D_{\mathrm{bin}},&
+\mathsf{SharpPV}\nvdash\neg D_{\mathrm{bin}},\\
+\mathsf{PrintedPV}\nvdash D_{\mathrm{bin}},&
+\mathsf{PrintedPV}\nvdash\neg D_{\mathrm{bin}} .
+\end{array}
+\]
+Here $\mathsf{SharpPV}$ is the checked intrinsic formed binary PV calculus with open polynomial induction and ordinary induction whose quantifier bounds are binary lengths of formed terms. $\mathsf{PrintedPV}$ is the normalized source axiom calculus described below. No further native-compiler, representation, or model-closure premises occur in these particular conditional independence theorems.
+\end{theorem}
+\begin{proof}
+The standard equivalence follows by the actual native simulation in both directions and conventional SAT completeness; the formed and old-language verifier/clock correctness lemmas use complete supplied histories. In Lean the conventional standard equivalence is proved in \path{PaperIIConventionalFullEquivalence1069} and \path{PaperIIOrdinaryTV0Standard1070}; the same binary sentence is checked by the literal compiler in \path{PaperIIBinarySharpSAT1071}.
+
+On the model side the PCM implementation produces a genuinely represented source hull and actual terminal-totality witness, with all compiler premises discharged by \path{PaperIIPCMOnlyMathematical1068} and \path{PaperIIActualPCMModel1070}. The source hull satisfies full old $\V$ comprehension and the formed circuit-value witness construction proves the actual MCVP axiom, hence the literal old $\TV$ theory. The exact old-language terminal transfer establishes $D_{\mathrm{old}}$ in that model. Standard-model soundness and the assumed conventional hardness exclude proofs of the positive sentence; the PCM source model excludes proofs of its negation. The actual masking and tail-deletion construction, checked in \path{PaperIIPCMIOUSActual1068}, gives IO-US $\Rightarrow$ PCM in the same routine families.
+
+For the binary theorem the carrier consists of the represented canonical string quotient, not an unrestricted full binary ultraproduct; number magnitude, onto projections, arithmetic, formed-function closure, and induction are proved on that carrier. A literal compiler transports the exact formula with both terminal polarities and its standard interpretation. The resulting theorems in \path{PaperIIBinarySATFinal1071} are proofs about the actual sharply-bounded source calculus, not an appeal to standard equivalence alone.
+
+Finally the normalized printed source axioms consist of the twelve basic matrices in Je\v{r}\'abek's basic numerical language, finite formed composition, guarded notation recursion with its four equations, open polynomial induction, and ordinary induction on sharply bounded base-language formulas (bounds inclusive $\leq |t|$), universally closed. The first-argument and curried-induction conventions are notational. The checked proof map \path{PaperIIBinaryPrintedAxioms1072} embeds each finite deduction of the normalized source into $\mathsf{SharpPV}$; \path{PaperIIBinaryPrintedOrder1072} verifies interpretation of the printed argument order by actual composition axioms. Both nonproofs then transfer by the inclusion, as checked in \path{PaperIIBinaryPrintedFinal1072}. This uses a direct normalized presentation; a separately indexed printed-order language has a checked forward interpretation, but no asserted inverse adapter for all arbitrary target formulas or every alternative theory called $\PV$.
+\end{proof}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,text width=5.1cm,
+    align=center,inner sep=5pt,font=\small},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!65}]
+\node[box,text width=11.3cm] (std) at (0,1.7)
+  {Standard interpretation: $D_{\rm form},D_{\rm old},D_{\rm bin}$ each expresses conventional $\Pcls=\NP$};
+\node[box,fill=orange!9] (hard) at (-3.15,-.05)
+  {Assume $\Pcls\ne\NP$\\standard structures refute the three positive sentences};
+\node[box,fill=teal!9] (comp) at (3.15,-.05)
+  {Assume PCM (or IO-US)\\construct actual terminal-totality witnesses};
+\draw[arr] (std.south) -- ++(0,-.25) -| (hard.north);
+\draw[arr] (std.south) -- ++(0,-.25) -| (comp.north);
+\node[box] (sorted) at (-3.15,-2.05) {Two-sorted source and old reduct\\
+    $\mathsf{LiteralVPV}$, $\TV$};
+\node[box] (binary) at (3.15,-2.05) {Separate canonical binary model\\
+    $\mathsf{SharpPV}$};
+\draw[arr] (comp.south) -- ++(0,-.24) -| (sorted.north);
+\draw[arr] (comp) -- (binary);
+\node[box,fill=teal!9] (res) at (0,-4.1)
+  {For each specified calculus: neither the appropriate $D$ nor its negation is derivable};
+\draw[arr] (sorted.south) -- ++(0,-.65) -| ([xshift=-2.2cm]res.north);
+\draw[arr] (binary.south) -- ++(0,-.65) -| ([xshift=2.2cm]res.north);
+\draw[arr] (hard.west) -- ++(-.45,0) |- (res.west);
+\node[box,text width=5.1cm] (printed) at (0,-5.75)
+   {$\mathsf{PrintedPV}$\\proofs embed in $\mathsf{SharpPV}$};
+\draw[arr] (res) -- (printed);
+\end{tikzpicture}
+\caption{The exact endpoint proof of Theorem~\ref{thm:formalendpoints}.
+Standard soundness excludes a positive proof under conventional hardness; actual typed models exclude a negative proof under PCM or IO-US. The sorted and binary arguments are separate. The normalized printed source inherits the binary nonproofs by the checked finite proof embedding, not merely by a similarity of names or standard truth.}
+\label{fig:endpoint-proof}
+\end{figure}
+
+
+Figure~\ref{fig:endpoint-proof} summarizes the exact proof-presentation scope. Consequently one may also transfer the result to another sentence $E$ when \emph{both directions of implication are actually provable within the target calculus}. In the old-language proof system this transfer is independently checked in \path{PaperIIOrdinaryFormulationTransfer1070}: from $\TV\vdash D_{\mathrm{old}}\leftrightarrow E$ and the same hypotheses, neither $E$ nor $\neg E$ is derivable. A proof of equivalence only in ordinary standard mathematics is insufficient for this conclusion.
+
+\section{Recursive oracle limitation of the local premises}
+\noindent\emph{Formalization status.} The theorem and proof in this section remain a paper-level oracle construction. The Cycle 1076 independent Lean inventory does not contain the complete recursive oracle, its relative circuit evaluator, or the finite-injury and modulus/biimmunity proofs. It is not included among the kernel-verified endpoint results of Theorem~\ref{thm:formalendpoints}.
+
+The following construction uses the genuine relative satisfiability problem for explicit Boolean circuits with oracle gates, actual oracle evaluation, and query-writing time charged. It is not ordinary CNF SAT with independent free oracle answers. Earlier work gives separation and immunity phenomena relative to oracles~\cite{bg,jha}. Our particular assertion concerns local partial conflict moduli, not priority for oracle separation.
+\begin{theorem}\label{thm:oracle}
+There is a recursive oracle $O$ with P$^O\ne$NP$^O$ and an always-positive FP$^O$ unary oracle-circuit generator whose verifying successes are finite for every FP$^O$ witness routine, yet have NO partial $O$-computable count (or last-index) modulus on any infinite P$^O$ unary subneighborhood. The same oracle admits a tally P$^O$-biimmune NP$^O\cap$coNP$^O$ language.
+\end{theorem}
+\begin{proof}
+Use tags $0H,1W$ for two oracle components. Exactly one hidden word $z_m$ of each positive length $m$ belongs to $H$. The generator on $1^m$ writes a circuit with $m$ free bits and one tagged membership query; its sole satisfying assignment is $z_m$. Enumerate actual clocked polynomial unary witness routines $h_j$, unary P deciders $D_i$, and arbitrary partial oracle numerical programs $b_e$. Requirement $r$ pairs $(i,e)$ with $r\geq i$. For each fixed $r$ choose a fixed exponent $d_r$ so that $L_r(m)=(r+m+2)^{d_r}$ exceeds the clocks of every one of the first $r$ witness and membership routines on inputs up to length $m$. Canonical distinct addresses of this exact length encode $(r,m,j)$, $1\leq j\leq m$, with padding. Planting a hint at $(r,m)$ inserts precisely the addresses for 1 bits of $z_m$ in $W$. The fixed actual polynomial routine querying these $m$ addresses reads $z_m$ when planted; denote a literal clocked enumeration index for it by $j_r$. Its degree is allowed to depend on $r$. The query length restraint protects previously observed short computations.
+
+At stage $m$ lower hidden lengths are fixed, all current/future hidden queries provisionally answered NO, and unplanted hint addresses answered NO. Previously planted hints stay fixed. Keep permanent exclusions of all future/current hidden words queried NO, and all tested candidate answers at the current length. Choose a computable prefix $f(m)\to\infty$ slowly so the sum of clocks of its first witness and decision routines, plus $f(m)$ simulations capped at $m$ steps and candidate counts, is at most $2^{m/4}$ for large $m$. Such a prefix exists by fixed polynomial bounds. Simulate these routines at $1^m$ against the provisional oracle and record the stated hidden exclusions. In a priority epoch, requirement $r=(i,e)\leq f(m)$ is eligible at a simulated accepted $m$ for $D_i$ if it has not yet planted once, OR if the actual $m$-step capped simulation of $b_e(j_r)$ gives a number $B$ and fewer than $B+1$ further distinct plants have been made in that epoch. In the latter case require $m>B$. Record all observed NO hidden queries of these capped simulations too. Take the least eligible priority and plant once at that stage, reset lower priority epoch counters, never remove any actual hint. If none eligible do not plant. At each stage choose $z_m$ outside all exclusions; there are at most $O(\sum_{n\leq m}2^{n/4})<2^{m-1}$ exclusions for large $m$. For finitely small stages suppress tests if necessary.
+
+For the additional biimmunity requirements, for each $i$ and each $a\in\{0,1\}$ request an accepted index for $D_i$ at which the first bit of $z_m$ is $a$. Reset the pending flags for $i>r$ on a planted priority $r$ event. Among unfulfilled pairs with $i\leq f(m)$ and simulated acceptance (also $i\leq r$ if planting occurs), choose the least and prescribe the corresponding first bit; otherwise prescribe zero. Each half of the hidden words has room because the exclusion count is less than $2^{m-1}$. Commit this $z_m$ and the selected hint. All computations are finite. Membership at address length $n$ is determined by stages through $n$, since future hints have address length greater than their stage. Thus $O$ is recursive.
+
+For any capped simulation of $b_e(j_r)$ that halts numerically, its actual output is preserved: future/current hidden NO queries are permanently forbidden, and future/current hint addresses exceed the cap $m$. A truly halting computation is eventually faithfully simulated when its actual finite computation and query lengths fit the stage. The bound $B$ in an epoch cannot change. Each requirement plants finitely per epoch (once if never convergent, else at most $B+2$); inductively there are finitely many higher-priority resets. For each fixed witness or membership routine, all sufficiently late simulations are exact in the final oracle: no future/current hint with rank below its index remains, and higher-ranked hints exceed its clock at that input; hidden queries are permanently protected. Every tested witness's current output is excluded, proving eventual failure for every fixed routine.
+
+Fix any infinite actual neighborhood decided by $D_i$ and proposed partial bound $b_e$; after the last higher priority plant for their requirement $r$, unbounded accepted stages are faithfully recognized. Its first plant occurs (if not already done), proving that row $j_r$ is nonempty. Surviving plant acceptance is actual because all later hint ranks are at least $r\geq i$, and hidden responses were preserved. If $b_e(j_r)$ is undefined it already fails the necessary domain condition. If it converges to $B$, all its $B+1$ later distinct plants at accepted indices $m>B$ eventually occur; all those successes survive. The row exceeds both the count and last-index claim. Every candidate partial oracle-computable modulus and every infinite P$^O$ neighborhood were enumerated. If P$^O$=NP$^O$, ordinary relative self-reduction would find a witness for every positive circuit in P$^O$, contradicting eventual failure.
+
+Finally each bit flag for an infinite $D_i$ is fulfilled after its last reset, because its actual accepted indices are unbounded and earlier priorities act finitely; surviving acceptance and prescribed first bit are genuine by the same restraint. Hence both first-bit values occur in every infinite P$^O$ unary neighborhood. The tally first-bit language and its unary complement are each NP$^O$ by guessing the unique hidden word and verifying the bit. Neither contains an infinite P$^O$ subset, and both are infinite. This establishes the claimed biimmunity.
+\end{proof}
+The oracle theorem excludes a relativizing proof of the stated local search/modulus premise from P not equal to NP. It is not a counterexample to the nonrelativized PCM implication, nor an oracle proof of independence of ordinary CNF SAT.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.55) {A typical oracle stage $m$ (schematic, not a runtime solver)};
+\node[cell,text width=3.5cm] (hidden) at (-3.75,1.35) {Hidden component\\$0H$: one eventual $z_m$};
+\node[cell,text width=3.5cm] (hints) at (3.75,1.35) {Hint component\\$1W$: $(r,m,j)$};
+\node[bad,text width=3.5cm] (neg) at (-3.75,-.35) {Provisional NO queries about hidden words};
+\node[bad,text width=3.5cm] (short) at (3.75,-.35) {First-$r$ routines\\short query clocks};
+\draw[arr] (hidden)--(neg); \draw[arr] (hints)--(short);
+\node[good,text width=3.9cm] (choose) at (-3.75,-2.2) {Choose $z_m$ outside the retained exclusions};
+\node[good,text width=3.9cm] (plant) at (3.75,-2.2) {Plant 1-bit hints\\at length $L_r(m)$};
+\draw[arr] (neg)--(choose); \draw[arr] (short)--(plant);
+\draw[arr] (choose)--node[above,tag]{bits of $z_m$}(plant);
+\node[tag,text width=11.4cm] at (0,-3.4) {Long-address restraint protects the earlier bounded computations. The fixed hint reader for requirement $r$ may have its own larger polynomial clock.};
+
+\end{tikzpicture}
+\caption{The proof-only relative construction of Theorem~\ref{thm:oracle}: stage restraint separates the hidden assignment from a deliberately planted long hint. Short computations are simulated provisionally, and hidden exclusions are retained. The distinct long-address length $L_r(m)$ exceeds first-$r$ clocks, while the fixed hint-reader for $r$ can query those addresses. Eligibility, exclusions, and requirements still follow the proof; the diagram illustrates the restraint mechanism only, not a separate oracle-independence theorem or a Lean formalization.}
+\label{fig:oracle-restraint}
+\end{figure}
+
+\section{A hard anchor from standard P not equal to NP}
+Suppose P not equal to NP. On actual raw marked inputs $x$ the sets of genuine positives defeating each selected fixed finite portfolio of FP witness routines have infinitely many members. Otherwise one polynomial routine tries the portfolio and hardwires genuine witnesses for the finitely many exceptional satisfiable inputs, deciding SAT, a contradiction. Extend these conditions to a nonprincipal ultrafilter containing ambient positive inputs and failure of every fixed FP solver of $x$. In the canonical hull of $x$, the parameter $X=[x]$ is therefore internally negative even though it is positive in the ambient ultrapower. This uses neither unary hardness nor a conflict modulus. In the exact native raw-word setting Lean now establishes the following statement directly from conventional hardness, with no extra implementation or source-closure hypotheses: for some ultrafilter $U$ on raw-word representatives, every set $\{x:|x|>n\}$ belongs to $U$, the identity word is internally negative against every actual ordinary fixed-clock FP witness routine, and the identity is ambient positive. This is \path{PaperIIHardPortfolioNative1073}, theorem \path{actual_conventional_hard_anchor}, using the actual native compiled portfolios, hardwiring and conventional search-to-decision bridge. It gives the original model-theoretic anchor only, not $\TD$ or a negative certification scheme.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,align=center,
+    text width=10.9cm,inner sep=5pt,font=\small},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\node[box] (finite) at (0,2.1)
+  {For every fixed finite portfolio $(h_1,\ldots,h_k)$:\\
+    infinitely many satisfiable raw inputs defeat every portfolio member};
+\node[box] (filter) at (0,.65)
+  {Infinite finite intersections give a nonprincipal $U$\\
+  concentrating on positive inputs and failure of every fixed FP solver};
+\draw[arr] (finite) -- (filter);
+\draw[draw=black!55,fill=blue!4,rounded corners=3pt] (-5.8,-1.0) rectangle (5.8,-5.25);
+\node[tag] at (0,-1.4) {Ambient ultrapower: the actual formula $X=[x]$ is satisfiable};
+\draw[draw=teal!65!black,fill=teal!9,rounded corners=4pt] (-5.4,-1.95) rectangle (.45,-4.8);
+\node[align=center,font=\small,text width=5.1cm] at (-2.45,-2.45)
+  {Computational hull $M_U$\\all represented classes $[f(x)]$};
+\node[draw=teal!65!black,fill=white,rounded corners=2pt,text width=4.9cm,font=\small,align=center,inner sep=4pt] (X) at (-2.45,-3.75)
+  {$X=[x]$ is internally negative:\\every FP assignment fails};
+\node[draw=orange!65!black,fill=orange!12,rounded corners=2pt,text width=4cm,font=\small,align=center,inner sep=5pt] (a) at (3.05,-3.55)
+  {Ambient SAT witness\\outside the FP hull};
+
+\draw[arr] (filter.south) -- (0,-1.0);
+\end{tikzpicture}
+\caption{Why conventional hardness alone produces the hard anchor.
+The ambient ultrapower has a satisfying assignment, but no fixed polynomial-time function of the chosen parameter succeeds on a $U$-large set. Thus the same formula is internally negative in the computational hull. This is not a proof that every negative key has a certificate, or that the hull satisfies $\TD$.}
+\label{fig:hard-anchor}
+\end{figure}
+
+
+Figure~\ref{fig:hard-anchor} distinguishes the ambient and represented interpretations. For a finite tuple parameter $x$ (which may include auxiliary words), let $A=[a(x)]$ be any internally negative anchor. A represented raw $F=[f(x)]$ \emph{reduces to} $A$ if there are fixed FP relation and transformer $Q(x,F,c),T(x,F,c,w)$ and an FP-represented certificate $c(x)$ with $Q(x,f(x),c(x))$ true $U$-largely, such that in actual standard arithmetic
+\[
+ Q(x,F,c)\wedge V(F,w)\quad\Longrightarrow\quad V(a(x),T(x,F,c,w))
+\]
+for all actual finite inputs and assignments. The universal implication concerns ALL supplied genuine witnesses, not just FP-produced witnesses. Equivalently there is an FP transformer of $(x,w)$ witnessing preservation on a P-decidable $U$-large guard; absorb the represented certificate and $F=f(x)$ into the actual program. This reduction makes $A$ no harder than $F$ in the specified local degree order.
+
+\begin{theorem}[Hard-anchor cofinality suffices]\label{thm:anchor}
+If every internally negative represented raw formula in this finite-parameter hull reduces to one internally negative anchor $A$, then $M_U\models\TD$.
+\end{theorem}
+\begin{proof}
+Enumerate all actual clocked relation/transformer pairs $(Q_r,T_r)$ without testing semantic admissibility. Invalidity of the global witness-preservation implication has a genuine finite counterexample and is c.e.; a single ordinary computable learner dovetails actual tests and emits committed flags. Its bounded prefix of $m$ elementary steps has polynomial simulation cost in $m$, detects every fixed invalid pair eventually, and never flags a valid one.
+
+A negative certificate for $F$ at parameter $x$ comprises actual enumeration identification of $r$, genuine complete acceptance history of $Q_r(x,F,c_0)$, the condition that $r$ is not blacklisted in the first $m$ learner steps, and actual complete histories of all first-$r$ witness routines on $x$, whose outputs fail $V(F,\cdot)$. This defines one actual FP relation; fixed $r$ and a represented base certificate give FP records. Suppose some fixed represented witness $h_j(x)$ conflicts $U$-largely with this checker and a represented certificate. The guard forces $r<j$. A fixed standard $r$ then occurs on a $U$-large subevent. It cannot be invalid by the eventual blacklist; apply the actual fixed transformer to the represented base certificate and $h_j$ there to give an FP representative verifying the anchor, contradiction. So all LCC compatibility sets are in $U$. For a negative $F$ with an admissible reduction choose its fixed $r$ and represented certificate. The required first-$r$ failures hold on the finite intersection of their $U$-large failure sets, its true reduction is never blacklisted, and all actual histories can be produced. Thus every negative has negative certification by cofinality. Every internally positive key has a represented assignment by definition. Apply Theorem~\ref{thm:lcc}.
+\end{proof}
+The hypothesis is sufficient, not necessary for arbitrary totality witnesses: a compatible negative checker need not furnish a globally admissible reduction. In particular P not equal to NP supplies the original hard anchor, NOT the cofinality hypothesis.
+
+The formal anchor route verifies actual finite bad-reduction certificates, permanent eventual flags for invalid reductions and no flags for valid ones; the negative checker includes exact supplied $Q$-accepting histories and all required first fixed-index native witness failures. The verified \path{PaperIIAnchorNativeInterfaces1073} theorem \path{concrete_anchor_lcc} establishes LCC from cofinality with explicit guard/key and transformer compilation, FP composition, fixed-index negative certificate production and routine-coverage interfaces. The variable-index uniform native polynomial-time implementation of this particular checker, and its LCC-to-terminal-totality transfer in an arbitrary raw-word finite-parameter hull, are not discharged by the separate PCM endpoint construction. Thus the proof of this general sufficient condition remains partly at the paper/explicit-interface level.
+
+\subsection{Exact one-witness extension and the strict descending alternative}
+The P-type of an ultrafilter is its restriction to P-decidable sets of the parameter, modulo finite sets. All actual FP equalities and checker truths on old representatives are unchanged when this type is preserved; no requirement is made to preserve arbitrary ambient SAT sets. A one-witness extension for $F$ is a canonical hull on $(x,w)$ under an ultrafilter with the same projected old P-type, in which $V(f(x),w)$ holds and $A$ remains internally negative.
+\begin{theorem}[Extension criterion]\label{thm:extension}
+$F$ reduces to $A$ if and only if no such one-witness extension exists.
+\end{theorem}
+\begin{proof}
+A reduction's P guard is preserved, so any actual new verifying assignment yields an actual represented witness of $A$ under the fixed transformer. Conversely if there is no reduction, consider the ordinary family of conditions on $(x,w)$ consisting of the inverse images of all old P sets in the type, $V(f(x),w)$, and $\neg V(a(x),h(x,w))$ for every fixed FP function $h$. Each finite selection has arbitrarily large actual $x$. Otherwise intersect the finite P guards and remove finitely many exceptional $x$. On the resulting old P guard, every genuine $w$ verifying $F$ would yield a witness of $A$ by some member of the finite selected transformer list. Try them all, verify and select the first genuine answer (dummy off success). This is one actual FP transformer globally witness-preserving on that P guard, a reduction, contradiction. Finite intersections therefore extend to a nonprincipal ultrafilter with all the desired conditions. The actual canonical hull on pairs is the required extension.
+\end{proof}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.15) {How a failed finite witness-extension test yields a reduction};
+\node[cell,text width=11.3cm] at (0,1.3)
+ {Intersect finitely many old P guards and delete finite exceptional parameters: fix $x$ in the resulting guard.};
+\node[tag,text width=11.0cm] at (0,.37)
+ {Every genuine $w$ verifying $F=f(x)$ must satisfy at least one of the selected tests (illustration).};
+\draw[blue!60!black,fill=blue!4,rounded corners=2pt] (-5.75,-2.05) rectangle (.5,-.05);
+\fill[teal!20] (-5.55,-1.85) rectangle (-3.3,-.25);
+\fill[orange!22] (-3.3,-1.85) rectangle (-1.45,-.25);
+\fill[blue!22] (-1.45,-1.85) rectangle (.3,-.25);
+\node[tag] at (-4.4,-.65) {$h_1$ verifies};
+\node[tag] at (-2.38,-.65) {$h_2$ verifies};
+\node[tag] at (-.58,-.65) {$h_3$ verifies};
+\node[tag] at (-4.4,-1.43) {$w$'s};
+\node[tag] at (-2.38,-1.43) {$w$'s};
+\node[tag] at (-.58,-1.43) {$w$'s};
+\node[good,text width=4cm] (out) at (3.4,-1.03) {Try $h_1,h_2,h_3$; verify and return first genuine witness of $A$};
+\draw[arr] (.5,-1.03)--(out.west);
+\node[tag,text width=11.5cm] at (0,-2.65) {The colors depict first-success regions, not a promise of disjoint original tests. The union covers all genuine incoming witnesses on the guard.};
+\node[good,text width=11.15cm] at (0,-3.65)
+ {One fixed finite portfolio is an actual FP transformer: $V(F,w)\Rightarrow V(A,T(x,w))$ on the guard.};
+
+\end{tikzpicture}
+\caption{Finite inconsistency mechanism in Theorem~\ref{thm:extension}. A finite family of omission tests fails to admit arbitrary large parameters only if a finite list of actual transformers covers every genuine incoming witness on an old large P guard. Trying the finite list and verifying its candidate answers produces one globally witness-preserving FP reduction on that guard, contradicting nonreduction. The witness domain in the drawing is all genuine witnesses, not merely represented ones.}
+\label{fig:finite-cover}
+\end{figure}
+
+Modulo mutual reductions, order the degrees by $A\leq F$ when $F$ reduces to $A$. The order is reflexive and transitive by FP composition and intersections of old P guards. For two internally negative formulas $A,F$, their actual native disjunction (using selectors and disjoint renamed variables) remains internally negative: any verifying assignment determines a selected branch and projects to a represented assignment. Its degree is below both by direct witness injections. Thus negative degrees are downward directed; a minimal negative degree would be least and give Theorem~\ref{thm:anchor}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=10mm and 9mm,
+  box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,align=center,font=\small,inner sep=6pt},
+  note/.style={font=\footnotesize,align=center,text=black!85},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\node[box,text width=5.1cm] (red) {Old local reduction $F\rightsquigarrow A$\\ Actual global witness transformer on an old P guard};
+\node[box,fill=orange!10,text width=5.1cm,right=of red] (no) {No one-witness extension\\ that makes $F$ positive\\ while keeping $A$ negative};
+\draw[{Latex[length=2mm]}-{Latex[length=2mm]},thick,black!70] (red) -- node[above,note]{iff} (no);
+\node[box,text width=5.1cm,below=of red] (nor) {No old reduction};
+\node[box,fill=teal!9,text width=5.1cm,below=of no] (yes) {Actual new parameter $(x,w)$\\ $V(F,w)$ and $A$ still negative};
+\draw[{Latex[length=2mm]}-{Latex[length=2mm]},thick,black!70] (nor) -- node[above,note]{iff} (yes);
+
+\end{tikzpicture}
+\caption{Theorem~\ref{thm:extension}: reductions go from witnesses of $F$ to witnesses of $A$. The extension preserves the old P-type, not necessarily the old full ambient ultrafilter projection.}
+\label{fig:extension}
+\end{figure}
+
+\begin{theorem}[A common region of infinite descent]
+Assume standard P not equal to NP and that no canonical finite-parameter hull admits $\TD$. There is one nonempty compact set of P-types of actual raw words $x$, compatible with positive inputs and hard against every fixed FP solver of $x$, and a fixed infinite sequence of actual FP generators $A_0=x,A_1,A_2,\ldots$ of strictly descending negative degrees throughout that set. Each is ambient positive along extensions containing actual positive $x$.
+\end{theorem}
+\begin{proof}
+The countable Boolean algebra of P-decidable raw-input sets modulo finite sets has a compact metrizable Stone space. Let $K_0$ be its closed hard region: omit every solver success clopen and every P set meeting genuine positives only finitely. It is nonempty by the finite-portfolio argument. For a generator $F$ its represented positivity region $O_F$ is open, the union of actual fixed witness success clopens. For an anchor $A$, the reduction region $R_{F,A}$ is open, the union of actual P guard clopens over standard-admissible witnesses of reduction (no effective enumeration of admissibility is required).
+
+Suppose $K$ is a nonempty relatively clopen subset of $K_0$ on which a fixed anchor $A$ is internally negative and ambient positive. By the no-total-model hypothesis and Theorem~\ref{thm:anchor}, the closed sets $K\setminus(O_F\cup R_{F,A})$ as $F$ ranges over the countable FP generators cover $K$. Baire category gives nonempty relative interior to one of them. Choose a nonempty relatively clopen $K'$ inside it. On $K'$, $F$ is negative and does not reduce to $A$. Set $A'=A\vee F$: its genuine disjunction is negative, below $A$, and strictly below since $A\leq A'$ would imply $F$ reduces to $A$ by composition. It remains ambient positive because $A$ is. Iterate, starting with $K_0,A_0=x$. Compactness of nested nonempty closed regions yields a common nonempty intersection on which the entire fixed, not necessarily computably selected, sequence is strictly descending.
+\end{proof}
+In the actual checked common-region construction, the conclusion is represented by a single nonempty live filter inside the hard-input filter (see \path{PaperIICommonDescent1073}; the hard-input specialization is \path{PaperIIHardCommonDescent1073}): every ultrafilter extending it simultaneously makes all the fixed native anchor disjunctions internally negative, ambient positive, and strictly descending. The precise negative premise is the absence of a least negative generator in the specified order. \path{PaperIIAnchorDescentFinal1073} discharges that premise from absence of LCC for the actual anchor checker under the explicit native closure interfaces described above. The general step from no terminal-totality hull to that no-LCC hypothesis still depends on the arbitrary raw-hull model/compiler bridge; it is not a new unconditional descent result.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.15) {A common compact region, not a different model for every descent step};
+\draw[blue!55!black,fill=blue!4,rounded corners=3pt] (-5.7,-3.05) rectangle (.85,1.55);
+\node[tag,anchor=west] at (-5.5,1.2) {$K_0$: closed hard region};
+\draw[blue!55!black,fill=blue!10,rounded corners=3pt] (-4.95,-2.58) rectangle (.36,.63);
+\node[tag,anchor=west] at (-4.77,.32) {$K_1$};
+\draw[teal!65!black,fill=teal!13,rounded corners=3pt] (-4.05,-2.15) rectangle (-.22,-.22);
+\node[tag,anchor=west] at (-3.87,-.49) {$K_2$};
+\draw[teal!65!black,fill=teal!27,rounded corners=3pt] (-3.1,-1.77) rectangle (-.72,-1.02);
+\node[tag] at (-1.91,-1.39) {$\bigcap_i K_i\ne\varnothing$};
+\node[tag,text width=6.2cm] at (-2.35,-3.55) {Baire supplies relative interior of a closed obstruction; a smaller nonempty relatively clopen region is chosen.};
+\node[cell,text width=4.25cm] (a0) at (3.65,1.08) {$A_0=x$};
+\node[cell,text width=4.25cm] (a1) at (3.65,-.15) {$A_1=A_0\vee F_0$};
+\node[cell,text width=4.25cm] (a2) at (3.65,-1.38) {$A_2=A_1\vee F_1$};
+\node[tag] (d) at (3.65,-2.38) {$\vdots$};
+\draw[arr] (a0)--node[right,tag] {$>$}(a1);
+\draw[arr] (a1)--node[right,tag] {$>$}(a2);
+\draw[arr] (a2)--(d);
+\node[tag,text width=4.3cm] at (3.65,-3.09) {At each step: genuine disjunction, preserved negativity and ambient positivity.};
+
+\end{tikzpicture}
+\caption{Common-region descent proof: on a current region $K$, the closed obstructions $K\setminus(O_F\cup R_{F,A})$ cover it under the stated no-totality hypothesis. Baire category yields an interior for one obstruction; choose a nonempty relatively clopen subset $K'$. On it $F$ is negative and does not reduce to $A$, so $A\vee F$ is strictly below $A$. Compactness keeps every strict comparison simultaneously on the nonempty intersection. This is conditional on the descent hypothesis, not a separation inferred from hardness alone.}
+\label{fig:nested-regions}
+\end{figure}
+
+There is no contradiction in infinite descending degrees: finite native disjunctions need not have a represented infinite limit. The extension criterion gives external countable saturation by adding witnesses when possible while preserving the hard anchor. Every remaining negative in the direct union then reduces to the anchor, but may depend on many old parameters. A one-word compression in an elementary extension can pack all old parameters with projections to each fixed ordinal, preserving chosen old negative formulas by compactness (any finite constraints use a genuine finite old packing, whose FP projections were already represented). This creates new term keys depending on the whole packed word. Cofinality for those new keys is unproved. Hence the finite-parameter construction of Theorem~\ref{thm:lcc} cannot be inferred merely from a countably generated saturated union. This is an actual remaining model-existence problem.
+
+\subsection{A common lower negative anchor preserving all old degrees}\label{sec:cone}
+
+The descending-chain alternative does not imply impossibility of compressing a countable chain in a larger finite-parameter hull. In fact we can compress an entire countable family of old negative degrees into one genuine negative lower bound while preserving every old nonreduction. The remaining issue is new terms created by the enlargement. The actual packed-filter theorem in Lean (\path{PaperIIConePackedFilter}) checks the conclusion under explicit specialization of new routines at each fixed finite packing, old guard/transformer/term lifts, and slot-test and witness-injection closure. These are the compositional hypotheses used in the proof below; no common exponent over the countable family is required.
+
+\paragraph{Actual list disjunction.}
+For a length-delimited finite list $z$ of marked raw formula words, let $D(z)$ be their actual native disjunction. For each entry use a selector bit and a separate block of renamed dense variable names. Include a clause requiring at least one selector true, and guard every clause of the corresponding component by the negation of its selector. Malformed formula entries are replaced by the fixed contradictory CNF; malformed or empty lists yield the fixed contradiction. The record construction, renaming and unary-name expansion have fixed polynomial cost in $|z|$. A genuine verifying word of $D(z)$ yields a verifying word for the first selected actual entry by fixed polynomial-time projection. Conversely a supplied genuine witness of a valid entry injects into a witness of $D(z)$ by setting its selector true, all other selectors false, placing the assignment in its block, and using zeros in other blocks. These transformations apply to all actual standard input data. For a \emph{fixed standard finite} list of internally negative represented formulas, its disjunction is internally negative, because any represented verifying assignment would choose one of the fixed finite entries on a $U$-large event. This argument alone does not handle a list of variable length.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=blue!55!black,fill=blue!5,rounded corners=1pt,inner sep=4pt,align=center,font=\small},
+  good/.style={cell,draw=teal!65!black,fill=teal!10},
+  bad/.style={cell,draw=orange!70!black,fill=orange!12},
+  tag/.style={font=\footnotesize,align=center,text=black!80},
+  head/.style={font=\small\bfseries,text=blue!60!black,align=left},
+  arr/.style={-{Latex[length=2mm]},thick,black!65}]
+
+\node[head,anchor=west] at (-5.8,2.3) {Actual guarded CNF with disjoint variable blocks};
+\node[cell,minimum width=3.1cm] (x1) at (-3.9,1.48) {$F_1(x_1,x_2)$};
+\node[cell,minimum width=3.1cm] (x2) at (0,1.48) {$F_2(y_1)$};
+\node[cell,minimum width=3.1cm] (x3) at (3.9,1.48) {$F_3(z_1,z_2)$};
+\node[cell,minimum width=3.1cm] (f1) at (-3.9,.18) {$\neg s_1\vee C$\\for each clause $C$};
+\node[cell,minimum width=3.1cm] (f2) at (0,.18) {$\neg s_2\vee C$\\for each clause $C$};
+\node[cell,minimum width=3.1cm] (f3) at (3.9,.18) {$\neg s_3\vee C$\\for each clause $C$};
+\draw[arr] (x1)--(f1);\draw[arr] (x2)--(f2);\draw[arr] (x3)--(f3);
+\node[good,text width=11.05cm] at (0,-1.08)
+ {$D(z):\quad(s_1\vee s_2\vee s_3)\ \wedge\ \text{all guarded clauses above}$};
+\node[head,anchor=west] at (-5.8,-1.95) {Example of witness injection into the second slot};
+\foreach \i/\lab/\val in {0/s_1/0,1/s_2/1,2/s_3/0,3/x_1/0,4/x_2/0,5/y_1/w,6/z_1/0,7/z_2/0}{
+ \node[tag] at ({-4.9+1.4*\i},-2.57) {$\lab$};
+ \ifnum\i=1
+ \node[good,minimum width=1.15cm] at ({-4.9+1.4*\i},-3.05) {$\val$};
+ \else
+ \ifnum\i=5
+ \node[good,minimum width=1.15cm] at ({-4.9+1.4*\i},-3.05) {$\val$};
+ \else
+ \node[cell,minimum width=1.15cm] at ({-4.9+1.4*\i},-3.05) {$\val$};
+ \fi\fi
+}
+\node[tag,text width=11.05cm] at (0,-4.05)
+ {A genuine witness $w$ for $F_2$ extends by choosing $s_2=1$ and zeroing other blocks. Conversely project the first selected actual slot from any valid combined witness.};
+
+\end{tikzpicture}
+\caption{Concrete three-slot case of the list disjunction in Section~\ref{sec:cone}. Every component's variables are renamed into a distinct dense block and its clauses receive a selector guard. At least one selector must be true; multiple selected branches are allowed. A selected genuine branch yields a witness by projection, while an old witness injects by selecting only its own branch. This actual CNF construction gives the needed order arrows $D(z)\le F_i$ in the local degree convention.}
+\label{fig:selector-cnf}
+\end{figure}
+
+\begin{theorem}[Full-projection, degree-preserving cone compression]\label{thm:cone}
+Let $M_U$ be a canonical finite-parameter computational hull on a tuple $x$ with nonprincipal ultrafilter $U$ and unbounded parameter length. Let $(F_i)_{i\geq1}$ be any nonempty countable family of old internally negative raw formulas, $F_i=[f_i(x)]$, with fixed actual FP generators $f_i$ (no uniform effective enumeration is assumed). There is a canonical finite-parameter computational hull $M_{U'}$ on $(x,z)$ with the following properties:
+\begin{enumerate}
+\item the projection of $U'$ to $x$ equals the entire original $U$, hence preserves the old P-type, the actual FP diagram, and old ambient ultrapower truth;
+\item every old negative raw formula remains negative, and every old reduction and nonreduction between represented raw formulas is preserved;
+\item $z$ has the genuine old formula $F_i$ as its $i$th entry for every fixed standard $i$, and the actual finite native disjunction $G=[D(z)]$ is internally negative; each old $F_i$ reduces to $G$. If one of the included $F_i$ was ambient positive, so is $G$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Use ordinary actual finite pairs $(x,z)$ as the new index domain. Impose the following requirements on the ultrafilter:
+\begin{itemize}
+\item the inverse image of every old set in $U$;
+\item $z$ is a valid nonempty list, and its $i$th entry equals $f_i(x)$, for each fixed $i$;
+\item $\neg V(D(z),t(x,z))$ for every fixed actual FP function $t$;
+\item $\neg V(b(x),t(x,z))$ for every old internally negative raw formula $[b(x)]$ and every fixed FP function $t$.
+\end{itemize}
+Add conditions for old nonreductions. For each represented old pair $F=[f(x)],A=[a(x)]$ such that $F$ does not reduce to $A$ in $M_U$, consider every actual fixed FP candidate relation $Q(x,z,F,c)$, transformer $T(x,z,F,c,w)$ and certificate routine $c(x,z)$ having the following true standard global implication:
+\[
+ Q(x,z,F,c)\wedge V(F,w)\ \Longrightarrow\ V(a(x),T(x,z,F,c,w))
+\]
+for all actual finite data. For each such triple impose
+\[
+ \neg Q(x,z,f(x),c(x,z)).
+\]
+These are external constraints indexed by genuine admissibility, not claims that global soundness can be tested in polynomial time or uniformly effectively.
+
+For finite consistency, choose an ordinary $N\geq1$ covering all the finitely stipulated slots. Substitute $z=z_N(x)$, the genuine fixed finite packing of $f_1(x),\ldots,f_N(x)$. This is an actual FP function of $x$, since all these finitely many programs are fixed. Its degree may depend on $N$. The actual old formula $D(z_N(x))$ is internally negative by the finite disjunction observation. For each selected $t$, its specialization $t(x,z_N(x))$ is a fixed old FP routine; hence failure of that routine on $D(z_N(x))$ holds $U$-largely. The same holds for each stipulated old negative formula and specialized witness routine. For a selected old nonreduction constraint, specialize the actual $Q,T,c$ at the actual FP packing $z_N(x)$. The true global implication remains valid on \emph{all} standard finite data, so this is a genuine admissible old pair and represented certificate. Its acceptance cannot hold $U$-largely, since that would give the forbidden old reduction. Thus its asserted failure is in $U$.
+
+Intersect these finitely many old $U$-large conditions with the finitely selected old $U$ sets. On the resulting unbounded set of $x$, the actual pairs $(x,z_N(x))$ meet every chosen requirement. The entire family has infinite finite intersections, and extends to a nonprincipal ultrafilter $U'$. Its projection equals $U$ because it contains inverse images of all members of the ultrafilter $U$. Old positive witnesses persist, old negatives remain negative by the imposed failures of every new term, and old reductions persist by ignoring $z$. Any new reduction of an old nonreducing pair would have one fixed relation, transformer and certificate routine that were specifically prohibited. Thus the complete old degree order embeds order-reflectingly.
+
+The actual slot tests and all witness injections from $F_i$ to $D(z)$ are globally valid for every actual list meeting the prescribed slot equality. They therefore give each claimed genuine reduction to the one new represented lower bound $G$. Every possible represented witness of $G$ was excluded by the term-failure requirements. If some old entry was ambient positive then, by equality of the full projected ultrafilter and genuine slot membership, its ambient witness injects into the actual disjunction in the ambient ultrapower. This gives ambient positivity of $G$, not a represented witness.
+\end{proof}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+ box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,text width=11.1cm,
+   align=center,inner sep=5pt,font=\small},
+ tag/.style={font=\footnotesize,align=center,text=black!80},
+ arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\node[box] (req) at (0,1.8)
+ {Choose any finite subset of the desired constraints:\\old sets, required slots, omitted witnesses, forbidden old nonreductions};
+\node[box] (pack) at (0,.2)
+  {Pick one standard $N$ covering those slots; substitute the genuinely finite FP packing $z_N(x)$};
+\draw[arr] (req) -- (pack);
+\foreach \k/\lab in {0/{F_1},1/{F_2},2/{F_3},3/{\cdots},4/{F_N}} {
+ \node[draw=blue!50!black,fill=blue!8,minimum width=1.85cm,minimum height=.72cm,
+   font=\small] at ({-3.7+1.85*\k},-1.1) {$\lab$};
+}
+\node[tag,anchor=west] at (-5.65,-1.85) {Specialize every selected new routine: $t(x,z)\mapsto t(x,z_N(x))$};
+\node[box] (old) at (0,-3.0)
+  {All specialized routines are fixed old FP routines.
+   Old negativity and old nonreduction then force the chosen failures $U$-largely.};
+\draw[arr] (pack.south) -- (0,-.72);
+\draw[arr] (0,-2.15) -- (old.north);
+\node[box,fill=teal!10] (new) at (0,-4.65)
+  {Extend all constraints to one $U'$ with full projection to $U$.
+   Every old slot is preserved and $G=D(z)$ remains internally negative.};
+\draw[arr] (old) -- (new);
+\end{tikzpicture}
+\caption{The finite-intersection mechanism in Theorem~\ref{thm:cone}.
+The auxiliary list $z$ may eventually contain every fixed old slot, but each finite proof obligation is realized by an ordinary finite packing. This is why no single polynomial degree is required for all members of the countable old family. It does not supply cofinality for arbitrary new whole-$z$ terms.}
+\label{fig:packing-proof}
+\end{figure}
+
+
+Figure~\ref{fig:packing-proof} shows the finite-packing argument.\par\medskip
+\begin{corollary}\label{cor:strictcone}
+Assume no canonical finite-parameter computational hull admits $\TD$, and the old hull has at least one negative raw key. There is a finite-parameter extension preserving all old reduction comparisons, with a new negative degree strictly below \emph{every} old negative degree.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{thm:anchor}, the old negative degree order has no least element. Enumerate its entire countable family of negative raw keys externally and apply Theorem~\ref{thm:cone}. The new $G$ lies weakly below every old negative $F$. If an old negative $A$ lay below $G$, transitivity would give $A\leq F$ for every old negative $F$ in the enlarged hull. Order reflection then gives those same reductions already in the old hull. This would make $A$ least, contradiction.
+\end{proof}
+In particular any countable strictly descending chain of old negative degrees admits a strict lower bound in such an extension, even if the old hull happened to have a least negative degree outside that chain: equivalence between the new lower bound and one chain member would reverse an old strict comparison, which the construction preserves. This is a statement about achieved finite-parameter extension, not a same-hull FP bound on every finite packing. The strictness and chain versions are both checked for the actual packed construction with the stated specialization/closure and no-least or adjacent nonreduction hypotheses in \path{PaperIIStrictCone1072}. Neither no-least nor the stronger no-totality hypothesis has been obtained from P not equal to NP alone.
+
+One can iterate over successive finite-parameter extensions, always retaining the old degree order. At a countable limit the old tuples can be packed into one new parameter with fixed slot projections. Indeed impose the old FP diagram and negative/nonreduction term omissions as above for the history of tuples. Each finite set of stipulations is realized by a genuine finite packing from a sufficiently late old stage that contains all its referenced tuples and preserves the earlier reductions and failures. The full old ultrafilter projections may also be imposed when these extensions are coherent: finitely many earlier projected sets lift to sets in that same late-stage ultrafilter. Standard finite consistency then gives one finite-parameter hull containing the old family of FP generators with the stated preservation. This does not ensure any cofinality for newly generated terms.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,align=center,font=\small,inner sep=5pt},
+  note/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\draw[dashed,rounded corners,draw=black!50] (-5.7,.3) rectangle (5.7,2.9);
+\node[note,text width=10.6cm] at (0,2.42) {Old finite-parameter hull: arbitrary countable negative family\\ All old degree comparisons preserved};
+\node[box,minimum width=2.6cm] (a) at (-3.7,1.3) {$F_1$ negative};
+\node[box,minimum width=2.6cm] (b) at (-.9,1.3) {$F_2$ negative};
+\node[note] at (1.25,1.3) {$\cdots$};
+\node[box,minimum width=2.6cm] (c) at (3.7,1.3) {$F_i$ negative};
+\node[box,fill=teal!10,text width=4.0cm] (g) at (0,-1.65) {$G=D(z)$ negative\\ one actual lower anchor};
+\draw[arr] (a.south) to[out=-90,in=160] (g.west);
+\draw[arr] (b.south) -- (g.north west);
+\draw[arr] (c.south) to[out=-90,in=20] (g.east);
+
+\node[box,fill=orange!10,text width=3.25cm] (new) at (3.75,-3.55) {New negative\\ $F(x,z)$};
+\draw[densely dotted,-{Latex[length=2.2mm]},thick,black!70] (new.north west) -- (g.south east);
+\node[note,text width=5.8cm] at (-2.55,-3.45) {Solid arrows: actual reductions $F_i\rightsquigarrow G$.\\ Degree convention: $G\leq F_i$.\\ Strict if there is no old least degree.};
+\end{tikzpicture}
+\caption{Theorem~\ref{thm:cone} and Corollary~\ref{cor:strictcone}: full-projection cone compression preserves old ambient truth and degree comparisons while adding one actual common lower anchor. The dotted arrow is the unresolved new-term cofinality condition, not an established reduction.}
+\label{fig:cone}
+\end{figure}
+
+\subsection{Protecting several negative anchors: the finite-obstruction test}
+
+There is a complementary exact strengthening of Theorem~\ref{thm:extension}. Here, as in that theorem, a new witness-adding extension is required to preserve the old P-type, \emph{not} necessarily the full ambient ultrafilter projection.
+
+\begin{theorem}[Simultaneous protected negatives]\label{thm:multianchor}
+Fix any nonempty family $(B_i)_{i\in I}$ of old internally negative represented raw formulas, and any old $F=[f(x)]$. A genuine one-witness finite-parameter extension for $F$ preserving every $B_i$ negative exists if and only if $F$ does not reduce to $D(B_i:i\in J)$ for any nonempty fixed finite $J\subseteq I$.
+\end{theorem}
+\begin{proof}
+If such a finite disjunctive reduction exists, its actual P guard persists in an extension and its fixed admissible transformer converts the new witness to a genuine witness of the disjunction. A first selected branch is one of finitely many fixed protected keys and hence some selected index occurs on an ultrafilter-large set; true FP projection supplies a witness of that protected key, contrary to the requirement.
+
+Conversely use actual pairs $(x,w)$ with all old P guards, $V(f(x),w)$ and all conditions $\neg V(b_i(x),h(x,w))$ for $i\in I$ and fixed actual FP $h$. If a finite intersection were bounded in $x$, intersect its finitely used old P guards and delete finitely many exceptional $x$. On the resulting old P-large set, every actual $w$ verifying $f(x)$ yields a genuine witness of one of the finitely selected protected keys by one of the finitely selected $h$. Let $J$ be their finite index set. A fixed actual FP transformer tries these finite candidates with their genuine verifier checks, then injects the first verified assignment into the actual disjunction of $J$. It preserves all genuine witnesses on that old P guard. If the failed intersection had no negative-anchor constraint, there were no verifying $w$ on this guard; choose any protected singleton and the witnessing implication is vacuous. In either case this is an old globally admissible reduction to a nonempty fixed finite disjunction, a contradiction. Hence all finite intersections are unbounded; extend to the required actual ultrafilter over pairs.
+\end{proof}
+Nonreduction to each protected key individually need not suffice: different genuine incoming assignments may be transformed into witnesses of different protected keys. The obstruction is exactly one finite disjunctive reduction. Moreover, cone compression of the protected family makes each fixed finite disjunction of its members reduce to the new $G$ by genuine branch projection followed by one of finitely many fixed slot injections. If no one-witness extension can make an old negative $F$ positive while protecting the whole family, the finite obstruction therefore implies that $F$ reduces to the compressed $G$ in the new hull. If the protected family obstructs every old negative term, the compression is cofinal over the entire \emph{old} negative order. The exact finite-obstruction equivalence for an arbitrary nonempty protected family, preservation of the entire old P-guard type and unbounded old length, and old-order cofinality are verified by \path{PaperIIMultiAnchorObstruction1072}, \path{PaperIIMultiAnchorPType1072}, and \path{PaperIIProtectedCone1072}. The first extension only fixes the projected P-type, whereas the subsequent cone theorem fixes the whole old ultrafilter. Both verifications retain the specified finite transformer closure or packing specialization and lifting hypotheses. They do not provide self-cofinality over new terms.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+ box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,text width=4.4cm,
+   align=center,inner sep=5pt,font=\small},
+ tag/.style={font=\footnotesize,align=center,text=black!80},
+ arr/.style={-{Latex[length=2.1mm]},thick,black!70}]
+\node[box,text width=11.1cm] (w) at (0,2.4)
+ {Try to add a genuine witness $w$ of the old key $F$ while keeping every protected $B_i$ negative.};
+\node[box] (red) at (-3.1,.55)
+ {There is a fixed finite $J$ and admissible reduction $F\rightsquigarrow D(B_i:i\in J)$};
+\node[box] (nored) at (3.1,.55)
+ {No admissible reduction to any nonempty fixed finite disjunction of protected keys};
+\draw[arr] (w.south) -- ++(0,-.25) -| (red.north);
+\draw[arr] (w.south) -- ++(0,-.25) -| (nored.north);
+\node[box,fill=orange!10] (contr) at (-3.1,-1.55)
+ {Any $w$ yields a witness of the disjunction; branch projection verifies at least one protected key.};
+\node[box,fill=teal!10] (fip) at (3.1,-1.55)
+ {All finite witness-omission tests and old P guards are jointly consistent.};
+\draw[arr] (red) -- (contr);
+\draw[arr] (nored) -- (fip);
+\node[box,fill=orange!12] (no) at (-3.1,-3.6)
+ {Extension impossible};
+\node[box,fill=teal!12] (yes) at (3.1,-3.6)
+ {Actual $(x,w)$ hull exists with every protected key negative};
+\draw[arr] (contr) -- (no);
+\draw[arr] (fip) -- (yes);
+\node[tag,text width=11.75cm] at (0,-4.95)
+ {Protection of the old P-type is exact; extension need not preserve every old ambient set.};
+\end{tikzpicture}
+\caption{The finite protected-anchor obstruction of Theorem~\ref{thm:multianchor}.
+It is not enough to check reductions to each protected key separately; a single finite disjunctive reduction can route different incoming witnesses to different protected keys. If no such reduction exists, the finite-intersection proof builds the desired one-witness extension.}
+\label{fig:protected-anchor}
+\end{figure}
+
+
+Figure~\ref{fig:protected-anchor} summarizes this exact extension criterion.
+
+\paragraph{The unresolved self-cofinality step.}
+Neither theorem ensures that the new negative formulas computed using the entire $z$ also reduce to $G$. Therefore the coverage condition in Theorem~\ref{thm:anchor} is not yet achieved for the enlarged hull. Literal storage of all newly represented raw negative keys is impossible even if old slots are arbitrarily extensive: append sufficiently many actual tautology blocks to an old genuine negative formula to obtain a new FP-represented padded formula longer than $|z|$, still negative by witness projection. It cannot equal any raw slot of $z$. This padding clone is not itself a counterexample to reduction-cofinality, since it reduces to the old formula and hence to $G$; it shows only why literal storage cannot prove full coverage. Likewise a variable list of purported witness-preserving reductions is not one globally admissible fixed FP transformer. Its individual varying descriptions do not certify preservation on arbitrary supplied witnesses. We have not claimed that $G$ is a greatest lower bound among old lower bounds, nor exhausted the new negative terms. In particular the countable saturation and compression method cannot yet prove existence of a self-cofinal finite parameter. It identifies a sharper obstruction than merely the length of an infinite disjunction.
+
+\section{Contrasting known-true lower bounds and formulation sensitivity}\label{sec:contrast}
+
+The conditional SAT problem above must be distinguished from unconditional independence of particular standard-true lower bounds in smaller or even endpoint arithmetic. In a separate construction, the language $\{0^{2^j}:j\geq0\}$ is in deterministic logarithmic space and is not context-free by the ordinary pumping lemma~\cite{bps}. Its fixed membership predicate (all zero bits, positive length and no odd divisor of length greater than one) is bounded-number, or equivalently an ordinary polynomial-time term. A literal Chomsky-normal grammar with $J$ auxiliary symbols producing $0,00,0000,\ldots$ by successive binary doubling and with the appropriate start productions has size $O(J\log(J+2))$ and agrees with the language on all words of length at most $2^J$. All polynomial horizons in its literal description therefore have genuine finite correctness instances. In an elementary extension, compactness yields a designated grammar with correctness through every standard polynomial in its nonstandard size. Retain every word up to some such polynomial length and the corresponding numerical cut. Closure under actual fixed polynomial-output functions gives the canonical $\PV$ and, separately, $\TV$ reducts. True complete CYK arrays and positive parse trees are polynomial in the grammar and retained input lengths, so are retained; actual negative membership is unchanged. Thus the named non-context-freeness statement is independently unprovable there with both semantic parse-tree membership and genuine complete membership certificates, although standardly true. This concerns that fixed language and its exact lower statement, not the entire existential class-separation assertion. Its finite language-grammar compression is not a SAT decision compression.
+
+By contrast, a further parallel result for $\{0^a1^a:a\geq0\}$ separates two ordinarily equivalent DFA lower-bound formulations inside weak arithmetic. For the finite promise $0^a1^b$ with $a,b\leq m$ and an $m$-state DFA encoded by explicit transition matrices, negation of all-input total correct represented acceptance is equivalent in $\V$ to the explicit injective pigeonhole principle: a genuine accepting run on $0^m1^m$ and a collision among its first $m+1$ state rows give a spliced wrong acceptance, while a represented injection of $m+1$ states into $m$ permits a genuine cyclic-counter decision table and explicit runs on the finite promise. Standard PHP is unprovable in $\V$ and provable in VTC$^0$ and VNC$^1$~\cite{ajtai,cn}. The alternative lower statement requiring a SUPPLIED complete counterexample run instead reverses to uniform DFA-run collection, equivalent to the standard VL SinglePATH axiom~\cite{nguyen}. The reason is that one can hide an arbitrary fixed-input DFA path in an additional coordinate of a machine correct on every short supplied run; any actual wrong run must then expose the whole hidden path. In the other direction, genuine run collection supplies the accepting run or a wrong rejection on $0^m1^m$ and supports the pigeonhole splice. These reversals are scoped to the exact promise and encoding; a full supplied lower statement has the analogous run-collection obstruction, but the finite-promise negative totality reversal is not automatically a full-word negative lower reversal.
+
+These examples illustrate why the present manuscript keeps the actual two terminal polarities and never replaces totality by a mere supplied-failure sentence. Standard equivalence of lower statements need not entail weak internal equivalence. Neither the natural known-true context-free lower model nor the DFA reversals provide a conventional SAT totality model, an implication from P not equal to NP alone, or transfer of their independence to $\Theta$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=black!55,rounded corners=2pt,fill=blue!5,align=center,font=\small,inner sep=5pt},
+  note/.style={font=\footnotesize,align=center,text=black!80},
+  arr/.style={-{Latex[length=2.2mm]},thick,black!70}]
+\node[box,text width=3.7cm] (neq) at (-3.85,3.0) {Standard $\Pcls\ne\NP$};
+\node[box,text width=4.0cm] (pcm) at (3.5,3.0) {IO-US or PCM\\ additional external assumption};
+\node[box,text width=3.7cm] (anchor) at (-3.85,1.3) {Actual internally negative\\ ambient-positive hard anchor};
+\node[box,fill=orange!10,text width=3.7cm] (cof) at (-3.85,-.85) {Plus self-cofinality\\ of negative degrees};
+\node[box,fill=teal!10,text width=4cm] (lcc) at (3.5,1.3) {Local compatibility\\ and coverage (LCC)};
+\node[box,fill=teal!10,text width=4cm] (model) at (3.5,-.85) {Actual $\TD$ model\\ $\Theta$ unprovable};
+\node[box,text width=11cm] (ind) at (0,-2.9) {Standard $\Pcls\ne\NP$ + a genuine $\TD$ model $\Longrightarrow$ two-sided conditional independence};
+\draw[arr] (neq) -- (anchor);
+\draw[arr,densely dashed] (anchor) -- node[right,note]{extra premise} (cof);
+\draw[arr] (pcm) -- (lcc);
+\draw[arr] (lcc) -- (model);
+\draw[arr] (cof.east) -- (model.west);
+\draw[arr] (model.south) -- ++(0,-4mm) -| ([xshift=3.5cm]ind.north);
+\node[note,text width=2.25cm] at (-.15,2.25) {No implication from $\Pcls\ne\NP$ alone to these sufficiency conditions is established.};
+\end{tikzpicture}
+\caption{Conditional proof scope. Standard P not equal to NP alone provides a hard anchor and excludes a standard-sound proof of positive totality; neither forces the necessary negative certification coverage by itself. The dashed step denotes an additional unproved premise, not an implication.}
+\label{fig:scope}
+\end{figure}
+
+\section{Lean verification audit and exact remaining obligations}\label{sec:lean-audit}
+The independent Cycle 1076 frozen audit is based on Lean 4.26.0 and Mathlib v4.26.0 (commit \path{2df2f0150c275ad53cb3c90f7c98ec15a56a1a67}). The project inventory contains 1,826 modules and 13,979 named theorem declarations across all papers and supporting results, not that many independent headline results in this manuscript. The source manifest and exact independently replayed theorem interfaces are in \path{FIFTYFIRST_PASS_AUDIT.txt} and \path{REVIEW_FIFTYFIRST.md}; the companion \path{PAPER_II_Lean_Consistency_Audit_1076.md} gives the source-hash crosswalk.
+
+\begin{center}
+\small
+\begin{tabular}{p{.26\linewidth}p{.64\linewidth}}
+\hline
+\textbf{Result} & \textbf{Scope of kernel verification}\\ \hline
+Theorem~\ref{thm:lcc} & Sufficiency and necessity at explicit source interfaces; arbitrary raw-hull full model transfer not closed.\\
+Theorems~\ref{thm:pcm}, \ref{thm:formalendpoints} & Actual native PCM/IO-US route, conventional standard equivalence and both nonproofs in the specified calculi checked without extra implementation hypotheses. PCM/IO-US and $\Pcls\ne\NP$ remain external assumptions.\\
+Theorem~\ref{thm:oracle} & Paper proof only; separate recursive priority construction not formalized end-to-end.\\
+Theorem~\ref{thm:anchor} & Genuine hard anchor from conventional hardness; cofinality-to-LCC with explicit native interfaces; general raw-hull LCC-to-totality transfer pending.\\
+Theorem~\ref{thm:extension} & Exact finite-consistency extension obstruction with guard and finite transformer closure.\\
+Common-region descent & Actual common live filter and descent under no-least, or under the exact native no-LCC/closure interface; no-terminal-totality bridge in arbitrary raw hulls pending.\\
+Theorem~\ref{thm:cone}, Corollary~\ref{cor:strictcone} & Packed full-projection and strict negative bound under specialization, lifting, enumeration and (where needed) no-least or adjacent nonreduction.\\
+Theorem~\ref{thm:multianchor} & Exact finite protected-family obstruction and projected P-type with closure, plus cofinality over old negatives under the obstruction hypothesis.\\ \hline
+\end{tabular}
+\end{center}
+The formal result distinguishes the mathematical premises of the main independence theorem from implementation premises and alternate-route gaps. In particular, native raw-anchor checker construction still has guard/key and transformer lifting, composition and fixed-index certificate production interfaces. Even if the old negative family can be compressed, there is no proved cofinality over arbitrary newly generated terms of the enlarged parameter. The paper-level oracle theorem and these alternate-route gaps are not consequences of the positive PCM endpoint construction. Nor does kernel verification replace a mathematical and literature review of the original theorem statements, especially claims of external novelty.
+
+\section{Conclusion}
+Our conditional result concerns the same conventional SAT lower sentence with ordinary exponent and both genuine terminal polarities at the canonical endpoints. The partial-count and anchor conditions give explicit distinct sufficient resources; neither is established from P not equal to NP alone. The oracle limitation shows why eventual local finiteness is not automatically an effective modulus. The finite-parameter criterion identifies a precise obstruction to upgrading the actual hard-anchor model: cofinal negative certification, equivalently the specified local witness-extension maximality. Cone compression now gives an actual common lower negative anchor in an enlarged finite parameter with full old projection and order preservation. The remaining issue is cofinality for new whole-parameter terms, not compression of an old countable chain. These conditional statements are not a solution to the unrestricted independence problem, arbitrary standard-equivalent formulations, or a fixed-degree named-function unprovability schema. The specified PCM/IO-US endpoint theorem, standard conventional-equivalence bridge, and hard-anchor construction now have exact independently replayed formal proofs; the separate structural results have the explicit interfaces described in Section~\ref{sec:lean-audit}. The arbitrary raw-hull anchor route, recursive oracle theorem, and new-term self-cofinality are not claimed mechanized or settled. Independent mathematical and literature assessment remains necessary before a novelty or publication claim.
+
+\begin{thebibliography}{99}\small
+\bibitem{cn} S. Cook and P. Nguyen. \emph{Logical Foundations of Proof Complexity}. Cambridge University Press, 2010. \href{https://doi.org/10.1017/CBO9780511676277}{Publisher DOI}; \href{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}{2006 preliminary draft consulted}; \href{https://www.cs.toronto.edu/~sacook/homepage/book/}{author book page}.
+\bibitem{jerabek} E. Je\v{r}\'abek. The strength of sharply bounded induction. \emph{Mathematical Logic Quarterly} 52(6) (2006), 613--624. \href{https://doi.org/10.1002/malq.200610019}{Publisher DOI}; \href{https://users.math.cas.cz/~jerabek/papers/t02.pdf}{author manuscript}, Definitions 2.1--2.2 and Theorem 4.8.
+\bibitem{bm} J. Byd\v{z}ovsk\'{y} and M. M\"{u}ller. Polynomial time ultrapowers and the consistency of circuit lower bounds. \emph{Archive for Mathematical Logic} 59 (2020), 127--147 (online 2019). \href{https://doi.org/10.1007/s00153-019-00681-y}{Publisher DOI}; \href{https://www.dmg.tuwien.ac.at/bydzovsky/ultra_M_30_5.pdf}{Author PDF}.
+\bibitem{oliveira} I. C. Oliveira. Meta-Mathematics of Computational Complexity Theory. SIGACT News Complexity Theory Column 124, 2025. \href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}; \href{https://doi.org/10.1145/3726856.3726862}{Publication DOI}.
+\bibitem{schlesinger} S. Schlesinger. SAT search with an internally quantified exponent. CSLib Frontier, \texttt{SazonovSAT.lean}, 2026. \href{https://github.com/cslib-community/cslib-frontier/blob/438c4c954309b3a7af8405253ddf7dda0152a58f/CslibFrontier/Logics/BoundedArithmetic/SazonovSAT.lean}{Pinned Lean source}; \href{https://www.cslib.io/cslib-frontier/CslibFrontier/Logics/BoundedArithmetic/SazonovSAT.html}{library documentation}. Software formalization, not a journal article.
+\bibitem{cr} S. A. Cook and R. A. Reckhow. The relative efficiency of propositional proof systems. \emph{Journal of Symbolic Logic} 44(1) (1979), 36--50. \href{https://doi.org/10.2307/2273702}{Publisher DOI}; \href{https://www.cs.toronto.edu/~sacook/homepage/cook_reckhow.pdf}{Author copy}.
+\bibitem{pich} J. Pich. Circuit lower bounds in bounded arithmetics. \emph{Annals of Pure and Applied Logic} 166(1) (2015), 29--45. \href{https://doi.org/10.1016/j.apal.2014.08.004}{Publisher DOI}; \href{https://www2.karlin.mff.cuni.cz/~pich/clbaapal.pdf}{Author PDF}.
+\bibitem{bg} C. H. Bennett and J. Gill. Relative to a Random Oracle $A$, P$^A\ne$NP$^A\ne$co-NP$^A$ with Probability 1. \emph{SIAM Journal on Computing} 10(1) (1981), 96--113. \href{https://doi.org/10.1137/0210008}{Publisher DOI}; \href{https://www.cs.cornell.edu/courses/cs682/2006sp/Handouts/BennettGill.pdf}{Primary paper}.
+\bibitem{it} R. Impagliazzo and G. Tardos. Decision versus search problems in super-polynomial time. Proceedings of the 30th IEEE Symposium on Foundations of Computer Science (FOCS), 1989, 222--227. \href{https://www.renyi.hu/~tardos/publications.html}{Coauthor's publication list, item 6}; \href{https://ieee-focs.org/focs1989/program.pdf\#page=12}{official conference program}. Full text not obtained.
+\bibitem{jha} S. K. Jha. Defying Upward Separation. University of Rochester Computer Science Department, Technical Report TR384, June 1991. \href{https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemVersionId=4663}{Institutional record and original report}.
+\bibitem{bps} Y. Bar-Hillel, M. Perles and E. Shamir. On formal properties of simple phrase structure grammars. \emph{Zeitschrift f\"{u}r Phonetik, Sprachwissenschaft und Kommunikationsforschung} 14 (1961), 143--172. \href{https://doi.org/10.1524/stuf.1961.14.14.143}{Publisher DOI}.
+\bibitem{ajtai} M. Ajtai. Complexity of the pigeonhole principle. FOCS 1987. \href{https://research.ibm.com/publications/complexity-of-the-pigeonhole-principle}{IBM Research publication record}. For the arithmetic formulations see Cook--Nguyen, \href{https://assets.cambridge.org/97805215/17294/excerpt/9780521517294_excerpt.pdf}{publisher's introductory excerpt}, pp. 2--3.
+\bibitem{nguyen} P. Nguyen. \emph{Bounded Reverse Mathematics}. PhD thesis, University of Toronto, 2008. \href{https://www.cs.toronto.edu/~pnguyen/studies/thesis.pdf}{Author PDF}, Sec. 3.6, Proposition 3.32 and Definition 3.33.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,5 @@
+14319 exact padding, parsing, semantics, and variable bound controls
+111 verified portfolio controls with one good length and two decoys
+8188 malformed input controls
+4975 logarithmic resource enumeration bound controls
+465 abstract sparse block scale inequalities (not a SAT oracle)

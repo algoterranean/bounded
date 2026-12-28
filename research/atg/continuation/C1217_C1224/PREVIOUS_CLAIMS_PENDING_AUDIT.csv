@@ -1,0 +1,12 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+C1206-1,1,prior cycles,pending,conditional mathematical lemma,,universal ordinary PV and internal negative anchor,"Protected extension obstruction characterized by finite open guard and PV selector; countable protected extensions provide local certs, not finite uniform parameters",../C1206/NOTE.md
+C1207-1,1,prior cycles,pending,conditional negative result,,"secure OWF, common base hull",Two protected extensions may have no protected amalgam,../C1207/NOTE.md
+C1208-1,1,prior cycles,pending,paper-level model lemma,,ambient true-arithmetic model and hard anchor,Proper one-parameter protected extension of finite hull exists; no old SAT cofinality theorem,../C1208/NOTE.md
+C1209-1,1,prior cycles,pending,sufficient criterion,,finite test trace-closure consistency,Compactness yields model of D_old; depth-zero tests only established,../C1209/NOTE.md
+C1210-1,1,prior cycles,pending,paper-level replay lemma,,exact clock and fixed KPT protocol,Winning learner must reveal a witness to an earlier NO at width Ω(d log d); not a full refutation of KPT,../C1210/NOTE.md
+C1211-1,1,prior cycles,pending,conditional paper-level lemma,,P=NP and EF not p-bounded,Simultaneous refutation of old code-degree pairs in PV extension; new pairs remain,../C1211/NOTE.md
+C1212-1,1,prior cycles,pending,conditional paper-level lemma,,EF-complete cofinal extensions,Old failures persist under cofinal extension; not elimination of all new candidates,../C1212/NOTE.md
+C1213-1,1,prior cycles,pending,conditional draft theorem,,P=NP and certified fixed-scale hardness profile HP or EFCol nonproof,Candidate elimination in cofinal EF-complete extension yields literal D_old independence; audit underway,../C1213/NOTE.md
+C1214-1,1,prior cycles,pending,conditional draft theorem,,"P=NP, EF non-pboundedness and reflection-only disjunction property RC",Certified intermediate hardness ladder implies HP; RC not established,../C1214/NOTE.md
+C1215-1,1,prior cycles,pending,conditional draft theorem; plausibility challenged,,P=NP and finite-level proof system hierarchy HIER,Literal D_old independence in PV plus universal reflection; new audit indicates HIER likely vacuous under constructive NP-hard EF proof-size gap reduction,../C1215/NOTE.md
+C1216-1,1,prior cycles,pending,conditional negative result,,hypothetical setup-free deterministic fully succinct uniform-sound computation argument,Failure of PCM and IO-US; no standard construction of required primitive established,../C1216/NOTE.md

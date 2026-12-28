@@ -1,0 +1,7 @@
+'Cycle1144.winning_supported_has_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1144.list_support_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1144.two_round_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1144.proposal_list_sound_complete' does not depend on any axioms
+'Cycle1144.global_candidate_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1144.pointwise_cover_not_global' does not depend on any axioms
+'Cycle1144.bounded_portfolio_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

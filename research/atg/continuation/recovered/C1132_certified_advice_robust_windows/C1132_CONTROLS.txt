@@ -1,0 +1,1 @@
+{'local': 32, 'gadget': 32, 'tree': 5000, 'scale': 4000, 'flag': 4000, 'certification': 4000, 'packing': 6000}

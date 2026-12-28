@@ -1,0 +1,8 @@
+'SharedWitness1113.complement_decreases' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.degree_bound_of_nonheavy' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.prod_bound' depends on axioms: [propext]
+'SharedWitness1113.weighted_joint_bound' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.guaranteed_status_cost' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.full_joint_cover_cost' depends on axioms: [propext, Quot.sound]
+'SharedWitness1113.cancel_profile_cost' depends on axioms: [propext]
+'SharedWitness1113.hint_enumeration_sound' does not depend on any axioms

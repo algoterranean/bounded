@@ -1,0 +1,219 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{booktabs,array,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!55!black,citecolor=blue!50!black]{hyperref}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*,itemsep=2pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\PV}{\mathrm{PV}_1}
+\newcommand{\PLS}{\mathsf{PLS}}
+\newcommand{\FP}{\mathsf{FP}}
+\newcommand{\Tg}{\mathsf{T}_{\mathrm{geom}}}
+\newcommand{\U}{\mathsf{U}_{\mathrm{PV}}}
+\newcommand{\clen}[1]{\lvert#1\rvert}
+\newcommand{\ttt}[1]{\texttt{#1}}
+\title{A Rank-One Geometric Local-Search Principle in Bounded Arithmetic}
+\author{Patrick Sullivan\\\small Research note accompanying the algebraic tensor geometry program}
+\date{December 25, 2026 --- internal review draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a literal polynomial-time verifiable search relation for sign-correlation matrices of rank one. Its solutions encode single-vertex local optima of binary-weighted cuts. The totality sentence is proved in every model of a specified binary-PV presentation augmented by open and one-block bounded ordinary induction; the actual arithmetic, packed witness and local checker are verified in Lean. The language and induction schemes fit the PV-language presentation of $T_2^1$. Classical witnessing and local Max-Cut completeness give conditional independence from weaker theories if $\PLS\not\subseteq\FP$. This is a formalized geometric representative of an established local-search barrier, not a resolution of $P$ versus $NP$ or a new hardness theorem for Max-Cut.
+\end{abstract}
+
+\section{Introduction}
+What aspects of geometric optimization can be proved using restricted systems of arithmetic? We study the problem of finding a rank-one matrix of signs that is locally optimal under a coordinate reflection. The solution object is geometric, rather than an encoded computation with an added provenance tag. This makes the example particularly useful for connecting algebraic tensor geometry (here in order two) to the expressiveness of bounded arithmetic.
+
+The main technical result is about a specified, ordinary first-order totality sentence, not only its truth on standard natural numbers. Every arithmetic operation, bounded scan and verifier in the sentence participates in a model-level proof. Earlier versions assumed that an evaluation law was true on nonstandard inputs or supplied a cost minimum as an extra premise. The proof developed through C1104 eliminates both premises. C1105 expresses the conclusion as semantic consequence of an explicit closed theory.
+
+\section{Prior research and scope}
+The underlying optimization task is classical. Johnson, Papadimitriou and Yannakakis introduced polynomial local search~\cite{jpy}; Sch\"affer and Yannakakis proved the PLS-completeness of weighted local Max-Cut~\cite{sy}, and Els\"asser and Tscheuschner strengthened the bounded-degree result~\cite{et}. The rank-one sign matrices are likewise standard cut-correlation objects; their relation to the positive semidefinite relaxation of the cut polytope is discussed by Laurent and Poljak~\cite{lp}. The relationship between $T_2^1$ and PLS is due to Buss and Kraj\'i\v{c}ek~\cite{bk}. The language here is taken from Je\v{r}\'abek's numeric presentation of PV~\cite{jerabek}, supplemented by the bounded-induction schemes used in the proof. Manthey et al.~\cite[Thm.~2, v3]{mmrs} additionally establish PLS-completeness when the Max-Cut weights are Euclidean or squared Euclidean distances. That work imposes geometric restrictions on the inputs; our example instead imposes rank-one geometry on the solution representation and formalizes totality inside bounded arithmetic. In particular, ours is not the first geometric PLS-complete problem. Related witnessing and true-universal-theory formulations are discussed in~\cite{kt,buss}.
+
+Accordingly, we do not claim a new complexity classification of FLIP-Max-Cut or a first general PLS witnessing theorem. The contribution is a concrete natural geometric totality sentence, elementary coordinate reductions, and a machine-checked interpretation of the complete proof in arbitrary models of the stated restricted arithmetic. A targeted literature search found the general ingredients but no exact match for this particular packed-matrix verifier and Lean model proof. This is not a proof of priority; the significance is presently that of a formalization and reusable worked example.
+
+\section{The geometric relation}
+Let $n\geq1$, with vertices $0,\ldots,n-1$. Binary nonnegative weights $A_{ij}$ are given on the upper triangle (diagonal ignored), with $A_{ji}=A_{ij}$ for $i<j$ in the induced undirected graph. A sign word $s\in\{-1,1\}^n$ determines
+\[
+  X=ss^{\mathsf T},\qquad X_{ij}=s_i s_j.
+\]
+Equivalently, $X$ is symmetric, all entries are signs, the diagonal is $1$, and its $2\times2$ minors vanish. It has rank exactly one and unique normalized factor $s_0=1$, since then $s_i=X_{i0}$. Reflecting a single sign coordinate gives a new rank-one matrix $D_vXD_v$, where $D_v$ is diagonal, equal to $-1$ at $v$ and $1$ elsewhere.
+
+Write $b_{ij}=0$ for $X_{ij}=1$ and $b_{ij}=1$ for $X_{ij}=-1$. The sign-correlation condition has a particularly economical Boolean form:
+\begin{equation}
+  b_{ij}=b_{0i}\oplus b_{0j}\quad(0\le i,j<n).
+  \label{eq:rank}
+\end{equation}
+The cut weight is $\sum_{i<j} A_{ij}b_{ij}$; the complementary cost is
+\[
+ C(s)=\sum_{i<j}A_{ij}(1-b_{ij}).
+\]
+Define, for $e\in\{0,1\}$,
+\[
+ I_e(v)=\sum_{j\ne v,\ b_{vj}=e}A_{\min(v,j),\max(v,j)}.
+\]
+Flipping vertex $v$ toggles exactly the incident off-diagonal bits, so
+\begin{equation}
+ C(s)+I_1(v)=C(\operatorname{flip}_v(s))+I_0(v).
+ \label{eq:energy}
+\end{equation}
+Consequently, a cut is locally optimal under all single-vertex flips if and only if $I_0(v)\le I_1(v)$ for every $v$. This is not global Max-Cut optimization.
+
+\paragraph{Literal packed input and output.}
+Use binary length $\clen x=\lceil\log_2(x+1)\rceil$ and the smash operation $x\#y=2^{\clen x\clen y}$. The input parameters are $q,n,a$; a legal input has $q,n\ne0$ and
+\[
+ \clen a=n^2\clen q+1.
+\]
+The high bit of $a$ is a length marker, and its lower bits carry the $n^2$ row-major digits in base $2^{\clen q}$. Each digit is obtained via shift and remainder. Symmetric edge access uses the upper-triangle digit in either orientation. For any finite graph with nonnegative binary weights choose $q$ larger than the weights, encode zeros for absent edges, and set the length marker. The overhead is polynomial in a standard explicit graph encoding. There is no primality condition on $q$.
+
+The witness $w$ encodes $n^2$ bits, with $\clen w\le n^2$ for legal inputs. The formed checker $V(q,n,a,w)$ tests~\eqref{eq:rank} and all the local inequalities. For malformed inputs it instead accepts exactly $w=0$. The totality sentence is
+\begin{equation}
+ \Gamma:\quad \forall q\,\forall n\,\forall a\,
+ \exists w\le a\#1\;[V(q,n,a,w)=1].
+ \label{eq:gamma}
+\end{equation}
+The exact Lean sentence is \ttt{GeoCutPVSentence1099.cutStatement}.\\
+The verifier $V$ is \ttt{GeoCutPVVerify1099.cutVerifierCode}. Its matrix is open in the formed function language. The redundant witness bound allows a fixed-length closed sentence and covers invalid inputs.
+
+\begin{proposition}
+In the standard model, the search problem of~\eqref{eq:gamma} is PLS-complete under polynomial-time search reductions.
+\end{proposition}
+\begin{proof}
+Given an original weighted graph, the marked encoding described above is computable in polynomial time; each accepted legal witness yields its normalized sign factor by inspecting the first column. This factor is a local optimum of the original graph. This reduces weighted FLIP-Max-Cut, which is PLS-complete by~\cite{sy,et}, to the geometric search. Conversely, starting from any sign word, test each single-vertex flip and keep a strict improvement if one exists. A cost with polynomial bit length, a feasible sign-state space of polynomial bit length, an initial state, and this formed neighbor routine constitute a PLS problem; a fixed point yields the packed rank-one correlation witness. On invalid inputs the zero witness is immediate. Thus the claimed search problem belongs to PLS. The exact packing, readback, normalized sign and fixed-point implications are checked by Lean; the polynomial runtime argument follows from bounded-notation formation and the explicit encoding. The external PLS completeness theorem is not mechanized here.
+\end{proof}
+
+\section{The restricted arithmetic and the internal theorem}
+We use the formed language with primitive $0,S,+,\cdot,\le,\clen{\cdot},\operatorname{MSP},\#$, where $\operatorname{MSP}(x,j)=\lfloor x/2^j\rfloor$. Its symbols are generated by finite terms and guarded bounded recursion on binary notation. The defining equations include an unconditional numeric bound and conditional base, even and odd step identities. This is the alphabet and the guarded equations of Je\v{r}\'abek~\cite[Defs.~2.1--2.2]{jerabek}, with reordered arguments. The implementation uses the twelve base arithmetic matrices and actual open polynomial induction (PIND). It does not need to assume the intended values of a recursion at an overflowing step.
+
+Define $\Tg$ by the following universally closed axiom families:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item The twelve base matrices, all formed-term definitions, all four guarded notation-recursion axioms for every formed code, and open PIND.
+\item Ordinary successor induction for every open formula of the formed language.
+\item Ordinary successor induction for every $\exists u\le t\,\varphi$ and $\forall u\le t\,\varphi$ with open $\varphi$, parameters allowed and $t$ independent of $u$.
+\end{enumerate}
+There is no search-totality axiom or true-universal oracle among these families. In Lean the schema is the inductive predicate \ttt{NativeGeomAx}. Its satisfaction is precisely the conjunction of \ttt{AxModel}, \ttt{OpenINDModel}, and \ttt{OneBlockINDModel}.
+
+\begin{theorem}[Machine-checked native model theorem]\label{thm:main}
+Every model of $\Tg$ satisfies the literal sentence $\Gamma$.
+\end{theorem}
+
+The checked Lean statement in its original equivalent schema form is:
+\begin{verbatim}
+theorem cutStatement_internalM (M : Structure)
+    (h : AxModel M) (hi : OpenINDModel M)
+    (hb : OneBlockINDModel M) :
+    Holds M Fin.elim0 cutStatement
+\end{verbatim}
+The C1105 closed-theory theorem \ttt{native\_geometry\_consequence} proves the consequence directly from \ttt{NativeGeomModel M}. Neither theorem assumes the standard integers, correctness of the local checker, nor an independently supplied minimum axiom. The ordinary standard model and the particular length-cut model used in prior work satisfy $\Tg$ as checked separately; thus the semantic premises are nonvacuous.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=6mm and 8mm, every node/.style={font=\small}, box/.style={draw,rounded corners,align=center,inner sep=6pt,text width=3.4cm,minimum height=9mm}, >={Stealth}]
+\node[box,fill=blue!6] (arith) {Actual PV arithmetic\quad\textbullet\quad bounded scans};
+\node[box,fill=blue!6,right=of arith] (clock) {Exact prefix clocks\quad\textbullet\quad no modular wrap};
+\node[box,fill=green!8,below=of arith] (rank) {Packed rank-one witness and rank test};
+\node[box,fill=green!8,below=of clock] (energy) {Synchronized sums energy identity};
+\node[box,fill=orange!10,below=of energy] (opt) {Attained cost minimum and actual best flip};
+\node[box,fill=purple!8,below=of rank] (accept) {Full verifier\\accepts capped lift};
+\node[box,fill=purple!8,below=of accept] (gamma) {$\Gamma$ holds in every model of $\Tg$};
+\draw[->] (arith)--(rank); \draw[->] (arith)--(clock); \draw[->] (clock)--(energy); \draw[->] (energy)--(opt); \draw[->] (opt)--(accept); \draw[->] (rank)--(accept); \draw[->] (accept)--(gamma);
+\end{tikzpicture}
+\caption{Proof structure. Arrows indicate dependencies between checked native components, not additional axioms.}
+\end{figure}
+
+\subsection{Proof overview}
+\textbf{Actual arithmetic.} First derive arithmetic identities, discrete order, binary shifting and exact length of the additive and multiplicative clocks in every indicated model. The code for comparison has a literal open-PIND invariant. The actual witness bisection gives a true-to-false transition even for a nonmonotone predicate; it then yields Euclidean quotient and remainder. A guarded universal scan is certified using PIND, in two directions, for an all-good sequence and for a fixed failing index. No new primitive for global search is introduced.
+
+\textbf{Packed geometric witness.} Binary-notation recursion preserves the invariant that shifting its result by the represented clock length is zero. A fixed-index open-PIND proof verifies the bit at every represented index below that clock. This proves the exact size and coordinates of the correlation constructor, including row-major division and modulus. XOR gauge identities yield~\eqref{eq:rank}. The original nested universal rank test now accepts the actual constructed witness. A zero-clock capped lift agrees with the original lift, and the full verifier reduces to the actual local test on valid inputs.
+
+\textbf{Energy identity in the model.} The key nonstandard-model issue is that flat cost scans run over $n^2$ coordinates, whereas incident scans run over $n$. We cannot replace either scan with Lean's standard finite sum. Instead, take an input clock $a$ and form the prefix clock
+\[
+ p(a,k)=\operatorname{MSP}(a,\clen a\mathbin{\dot-}k)\quad(k\le\clen a).
+\]
+Internal arithmetic proves $\clen{p(a,k)}=k$ and that the parent of $p(a,k+1)$ is $p(a,k)$. For a guarded sum with at most $b$ entries bounded by $a$, choose modulus $(b+1)(a+1)$. Every active step is exact addition, since the whole guard bound $ba$ lies strictly below the modulus. After the guard, the accumulator is frozen.
+
+Fix the flip coordinate $v$. For a row-major flat index $k=rn+c$, $0\le c<n$, use the following incident-prefix progress counter:
+\[
+ t(k)=
+ \begin{cases}
+ r+\mathbf 1_{v<c}, & r<v,\\
+ \max(v,c),&r=v,\\
+ n,&r>v.
+ \end{cases}
+\]
+It runs from $0$ to $n$, incrementing precisely at positions $(j,v)$ with $j<v$ and $(v,j)$ with $j\ge v$ (including the diagonal, whose contribution is zero). Its term uses only actual comparison, division, modulus and successor. Both the ordinary and carry steps of the counter are checked. At a hit, the actual pointwise energy contributions balance; away from the hit, the two costs agree.
+
+This gives a literal open induction invariant on the synchronized scans:
+\[
+ C_{<k}(s)+I_{1,<t(k)}(v)=
+ C_{<k}(\operatorname{flip}_v(s))+I_{0,<t(k)}(v).
+\]
+At $k=n^2$ it is precisely~\eqref{eq:energy} for the original formed summation codes. The proof retains equality on represented values in all allowed models, not just standard values.
+
+\textbf{Minimum and acceptance.} A feasible sign word is bounded by $a\#1$. The actual tightly capped neighbor scan examines every represented vertex and returns a candidate no costlier than any individual flip. The generic attained-value minimum is obtained using single-block bounded universal induction: supposing there is an attained value but no minimum, induction shows that every feasible attained value is at least $k$ for each represented $k$. The successor of one attained value contradicts that assertion. Applying this to the original actual cost yields a sign word whose cost cannot decrease under any flip. By the exact energy identity the actual local test accepts; by the prior rank test and capped-lift correctness the full checker accepts. Invalid inputs already accept the zero witness. The theorem follows.
+
+\section{Interpretation and conditional independence}
+\subsection{Upper bound in the PV-language hierarchy}
+In the PV-language convention of~\cite[\S1.1]{kt}, $T_2^1$ means PV with ordinary $\Sigma^b_1$ induction. Je\v{r}\'abek's $\PV$ includes the twelve matrices, guarded symbol axioms, open PIND and inherited sharply bounded induction. The actual $\Tg$ base omits the latter as a separate family. Its open formulas and one bounded existential over an open matrix are $\Sigma^b_1$ formulas in this language. The one-block universal family is also available in $T_2^1$: if a $\Pi^b_1$ formula is inductive but has a counterexample, minimize the $\Sigma^b_1$ negation using the usual minimum principle, contradicting the base or successor step~\cite[Thm.~5.2]{bk}. Thus every axiom of $\Tg$ is available in $T_2^1$ with the indicated PV symbol presentation.
+
+There is no issue of choosing a Boolean or numeric relation on an external set. The upper theorem is for arbitrary interpretations of the guarded definitions satisfying the printed axioms (including either zero or clipped completion where guards fail). The canonical standard evaluation uses zero on overflow, whereas the interpretation in~\cite[Thm.~4.8]{jerabek} clips using a minimum. Their values need not coincide on every arbitrary guarded symbol; the model theorem does not rely on their coincidence.
+
+By ordinary first-order completeness applied to the closed native theory (a countable language of finite formed terms), the semantic consequence entails derivability in the usual first-order sense. In particular:
+\begin{corollary}
+In the PV-language presentation of $T_2^1$ described above, $T_2^1\vdash\Gamma$ unconditionally, without appending a true-universal correctness theory.
+\end{corollary}
+The interpretation and the application of classical completeness are mathematical metatheory, not a Lean-generated syntactic \ttt{Derives} proof object. If one works in a different presentation of Buss's basic language, the claim refers to its usual definitional expansion by the provably total PV functions, rather than a claim about an arbitrary alternative encoding.
+
+\subsection{Lower side and its exact hypothesis}
+Let $\U$ be the true universal theory in the PV language, interpreted using the chosen standard polynomial-time functions (including the canonical zero completion for the intrinsic codes).
+\begin{theorem}[Conditional lower side]
+If $\PLS\not\subseteq\FP$, then $\Gamma$ is independent of $\U$. Under the corresponding standard polynomial-time witnessing theorem it is also independent of $\PV$ and $S_2^1$ in their indicated PV-language presentations.
+\end{theorem}
+\begin{proof}
+If $\U\vdash\Gamma$, Herbrand's theorem for universal axioms and an existential open-matrix conclusion supplies a finite list of terms in the input variables, one of which must meet the witness bound and checker. Terms of this language compute polynomial-time functions. Evaluating and checking the fixed list is a polynomial-time selector. The preceding graph reduction and local Max-Cut completeness would give a polynomial-time solution of every PLS search problem, contrary to the hypothesis. The standard truth of $\Gamma$ excludes proving its negation in sound theories. The weaker-theory conclusion is the analogous standard witnessing argument; see~\cite{buss,kt}. This is an external application of the witnessing and completeness literature.
+\end{proof}
+Conversely, if all PLS problems admit polynomial-time selectors, $\Gamma$ has such a selector; its universal correctness and bound belong to $\U$, so $\U\vdash\Gamma$. Accordingly
+\[
+  \U\vdash\Gamma\quad\Longleftrightarrow\quad\PLS\subseteq\FP.
+\]
+This exact metatheoretic classification concerns $\U$, not an assertion that an arbitrary standard-correct selector is provably correct in bare PV. It does not show that $P\ne NP$ implies the hypothesis. It is not an unconditional separation of any of the usual circuit or time classes.
+
+\section{Verification, significance, and further work}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Verified component & Principal theorem or family \\ \midrule
+Literal standard encoding & \ttt{cutStatement\_standard}, \ttt{graph\_read}, \ttt{accepted\_original\_cut} \\
+Arbitrary-model packing & \ttt{pack\_bit\_ltM}, \ttt{corr\_rank\_acceptedM} \\
+Actual capped lift & \ttt{cappedLift\_verifier\_reductionM} \\
+Exact neighbor loop & \ttt{tightNext\_le\_all\_flipsM} \\
+Prefix/incident map & \ttt{sumPref\_stepM}, \ttt{progress\_stepM} \\
+Original cost identities & \ttt{energy\_prefixM}, \ttt{exact\_energyM} \\
+Full internal proof & \ttt{closedResidual\_internalM}, \ttt{cutStatement\_internalM} \\
+Closed theory bridge & \ttt{native\_models\_iff}, \ttt{native\_geometry\_consequence} \\ \bottomrule
+\end{tabularx}
+\end{center}
+The attached replication bundle supplies the transitive local source closure of the C1105 entry point, an explicit dependency manifest, toolchain pin and reproducible build command. Lean is pinned to 4.26.0 and Mathlib to commit {\ttfamily\small 2df2f0150c275ad53cb3c90f7c98ec15a56a1a67}. The theorem's only Lean axiom dependencies are \ttt{propext}, \ttt{Classical.choice}, and \ttt{Quot.sound}; these are foundational Lean axioms rather than extra object-theory statements. The external complexity-theoretic metatheorems and first-order completeness are deliberately distinguished from the kernel-checked native model proof.
+
+The main reusable method is the synchronization of represented prefix scans and exact geometric witness verification. This is a credible candidate for a formalization or methodological note, especially when paired with the full source; the broad conditional separation follows established PLS theory so it should not be presented as a new solution to the hierarchy separation problem. The natural next investigation is applying the same actual-code invariant method to a geometric problem whose complexity-theoretic status is not already determined by weighted local Max-Cut, rather than proliferating equivalent versions of this example.
+
+\begin{thebibliography}{9}
+\bibitem{jpy} D. S. Johnson, C. H. Papadimitriou, M. Yannakakis. How easy is local search? \emph{J. Comput. Syst. Sci.} 37 (1988), 79--100. \href{https://doi.org/10.1016/0022-0000(88)90046-3}{DOI}.
+\bibitem{sy} A. A. Sch\"affer, M. Yannakakis. Simple local search problems that are hard to solve. \emph{SIAM J. Comput.} 20 (1991), 56--87. \href{https://doi.org/10.1137/0220004}{DOI}.
+\bibitem{et} R. Els\"asser, T. Tscheuschner. Settling the complexity of local max-cut (almost) completely. ICALP 2011. \href{https://arxiv.org/abs/1004.5329}{arXiv:1004.5329}.
+\bibitem{mmrs} B. Manthey, N. Morawietz, J. van Rhijn, F. Sommer. Complexity of Local Search for Euclidean Clustering Problems. \href{https://arxiv.org/abs/2312.14916v3}{arXiv:2312.14916v3}, 2025.
+\bibitem{lp} M. Laurent, S. Poljak. On a positive semidefinite relaxation of the cut polytope. \emph{Linear Algebra Appl.} 223--224 (1995), 439--461. \href{https://pure.uvt.nl/ws/portalfiles/portal/1216891/Positive.pdf}{Author paper}.
+\bibitem{bk} S. R. Buss, J. Kraj\'i\v{c}ek. An application of Boolean complexity to separation problems in bounded arithmetic. \emph{Proc. London Math. Soc.} 69 (1994), 1--21. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/Si2Ti2sep/paper.pdf}{Preprint}; \href{https://doi.org/10.1112/plms/s3-69.1.1}{DOI}.
+\bibitem{jerabek} E. Je\v{r}\'abek. The strength of sharply bounded induction. \emph{Math. Log. Quart.} 52 (2006), 613--624. \href{https://users.math.cas.cz/~jerabek/papers/t02.pdf}{Author manuscript}; \href{https://doi.org/10.1002/malq.200610019}{DOI}.
+\bibitem{kt} L. A. Ko\l odziejczyk, N. Thapen. Approximate counting and NP search problems. \href{https://users.math.cas.cz/~thapen/APC_CPLS.pdf}{Author manuscript}, 2021, \S1.1--1.3.
+\bibitem{buss} S. R. Buss. Bounded arithmetic and propositional proof complexity. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/marktoberdorf95/paper.pdf}{Author manuscript}, \S4.2--4.3.
+\end{thebibliography}
+\end{document}

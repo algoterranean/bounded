@@ -1,0 +1,11 @@
+note: "version 2" Tectonic command-line interface activated
+note: Running TeX ...
+warning: Equal_Power_Deductive_Frontiers.tex:91: Overfull \hbox (4.59094pt too wide) in paragraph at lines 90--91
+warning: Equal_Power_Deductive_Frontiers.tex:196: Underfull \hbox (badness 10000) in paragraph at lines 195--196
+note: Rerunning TeX because "Equal_Power_Deductive_Frontiers.aux" changed ...
+warning: Equal_Power_Deductive_Frontiers.tex:91: Overfull \hbox (4.59094pt too wide) in paragraph at lines 90--91
+warning: Equal_Power_Deductive_Frontiers.tex:196: Underfull \hbox (badness 10000) in paragraph at lines 195--196
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `Equal_Power_Deductive_Frontiers.pdf` (93.4814453125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

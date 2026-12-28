@@ -1,0 +1,6 @@
+injective literal equal-length pads 10080
+literal witness projection 60984
+finite certified probe selection 20000
+fixed clock circuit-size envelope 30000
+polynomially dense hard horizon 20000
+TOTAL 141064

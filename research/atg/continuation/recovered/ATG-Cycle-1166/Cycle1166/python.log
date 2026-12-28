@@ -1,0 +1,5 @@
+Native ROM execution controls: 12308
+Exact serialized transition rows: 37764 bits: 792275
+One-hot tensor transitions: 4104
+Length-honest replay controls: 79
+Total controls excluding raw bits: 54255

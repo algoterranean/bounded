@@ -1,0 +1,2 @@
+'ATGAudit1222.violated_le_extra' depends on axioms: [propext, Quot.sound]
+'ATGAudit1222.weighted_gap' depends on axioms: [propext, Quot.sound]

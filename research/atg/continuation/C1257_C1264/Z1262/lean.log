@@ -1,0 +1,4 @@
+'Z1262.true_first_divergence' depends on axioms: [propext, Quot.sound]
+'Z1262.validated_not_above_truth' depends on axioms: [propext, Quot.sound]
+'Z1262.maximal_cannot_first_differ' depends on axioms: [propext, Quot.sound]
+'Z1262.same_key_same_truth' does not depend on any axioms

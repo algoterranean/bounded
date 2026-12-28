@@ -1,0 +1,1 @@
+Boolean CNFs=256; masked prefix/count cases=11776; symbolic identities=5; formal-vs-functional and modular-cancellation regressions passed

@@ -1,0 +1,16 @@
+'RefuterProofGate1136.safe_tag' depends on axioms: [propext]
+'RefuterProofGate1136.tag_injective' depends on axioms: [propext]
+'RefuterProofGate1136.safe_of_truth' does not depend on any axioms
+'RefuterProofGate1136.guarded_extensional' depends on axioms: [propext, Quot.sound]
+'RefuterProofGate1136.guarded_tag_reflects' depends on axioms: [propext]
+'RefuterProofGate1136.guarded_correct_iff' depends on axioms: [propext, Quot.sound]
+'RefuterProofGate1136.guarded_correct_at_tag_iff' depends on axioms: [propext]
+'RefuterProofGate1136.guarded_reflects_soundness' depends on axioms: [propext]
+'RefuterProofGate1136.bound_monotone' does not depend on any axioms
+'RefuterProofGate1136.selector_gives_total' does not depend on any axioms
+'RefuterProofGate1136.total_all_lengths' does not depend on any axioms
+'RefuterProofGate1136.proof_certificate_selector' does not depend on any axioms
+'RefuterProofGate1136.tag_initial_reject' depends on axioms: [propext]
+'RefuterProofGate1136.tag_output_legal' depends on axioms: [propext]
+'RefuterProofGate1136.tag_payload' depends on axioms: [propext]
+'RefuterProofGate1136.tag_code_size' depends on axioms: [propext, Quot.sound]

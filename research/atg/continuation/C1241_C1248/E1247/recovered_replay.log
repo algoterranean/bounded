@@ -1,0 +1,25 @@
+'Cutoff1247.prefixLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.pcfg_rule' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.header_bit' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.header_delim' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.rewind_bit' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.rewind_start' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.copy_bit' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.copy_marker' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.header_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.rewind_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.copy_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.prefix_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.prefix_trajectory' depends on axioms: [propext, Quot.sound]
+true
+true
+true
+true
+'Cutoff1247.loaded_prefix_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1247.loaded_prefix_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+'Cutoff1247.pair_body_alignment' depends on axioms: [propext]
+'Cutoff1247.withContinuationLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.withContinuation_prefixStep' depends on axioms: [propext, Quot.sound]
+'Cutoff1247.withContinuation_shiftStep' depends on axioms: [propext, Quot.sound]

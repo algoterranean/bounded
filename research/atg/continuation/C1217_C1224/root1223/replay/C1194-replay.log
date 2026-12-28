@@ -1,0 +1,11 @@
+'C1194.firstGood_sound' depends on axioms: [propext, Quot.sound]
+'C1194.firstGood_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1194.runMore' depends on axioms: [propext]
+'C1194.candidateSound' depends on axioms: [propext]
+'C1194.candidateMono' depends on axioms: [propext]
+'C1194.schedulerSound' depends on axioms: [propext, Quot.sound]
+'C1194.schedulerComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1194.schedulerMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1194.universalEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1194.leftInverseInjective' does not depend on any axioms
+'C1194.failOfCollision' depends on axioms: [propext, Classical.choice, Quot.sound]

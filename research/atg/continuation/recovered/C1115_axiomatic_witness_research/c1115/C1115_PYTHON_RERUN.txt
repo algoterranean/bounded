@@ -1,0 +1,10 @@
+== c1112_checkpoint/c1110/check_selection.py ==
+PASS: 67277 encoders; 288584 fiber inequalities; 18434 exact profile-probe predicates; 18434 prime divisor controls.
+== c1112_checkpoint/c1111/check_guard_and_trace.py ==
+PASS: 1560 interval map controls, 109 maximal-pair joins, 1912 guarded pairs, 1782 finite trace checks, 1296 schematic self-code event checks.
+== c1112_checkpoint/c1112/check_universal_choice.py ==
+PASS: 82480 finite deterministic machines; 898020 prefixes; 9797208 prefix comparisons; 3590299 bit controls; 1012 finite guard profiles; 43435 distinct-profile joins.
+== c1113/check_shared_witness.py ==
+PASS: 720 cross-block polynomial agreements; 720 clipped-span rank checks; 72000 cube evaluations; 1296 joint message-cover controls.
+== c1114/check_relative_witness.py ==
+PASS: 84 pointwise random-gate counts; 22800 relative-seed subset checks; 30705 table reconstructions; 149907 wrong boundary rejects; 43690 exact path-2CNF assignments; 25 binomial block bounds.

@@ -1,0 +1,8 @@
+'Cycle1172.cap_apply' depends on axioms: [propext, Quot.sound]
+'Cycle1172.capIterate_exact' depends on axioms: [propext, Quot.sound]
+'Cycle1172.rise_mono' does not depend on any axioms
+'Cycle1172.rise_expansive' depends on axioms: [propext, Quot.sound]
+'Cycle1172.cap_rise_exact' depends on axioms: [propext, Quot.sound]
+'Cycle1172.max_member' depends on axioms: [propext, Quot.sound]
+'Cycle1172.finite_tiers_global' depends on axioms: [propext, Quot.sound]
+'Cycle1172.cap_fixed' depends on axioms: [propext]

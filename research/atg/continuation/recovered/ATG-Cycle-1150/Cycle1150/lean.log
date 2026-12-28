@@ -1,0 +1,7 @@
+'Cycle1150.first_mem_eligible' depends on axioms: [propext]
+'Cycle1150.first_exists' depends on axioms: [propext, Quot.sound]
+'Cycle1150.fixed_prefix_covers_window' depends on axioms: [propext, Quot.sound]
+'Cycle1150.chosen_verdict_correct' depends on axioms: [propext]
+'Cycle1150.universal_window_decider' depends on axioms: [propext, Quot.sound]
+'Cycle1150.mem_le_maxStd' depends on axioms: [propext]
+'Cycle1150.finite_prefix_misses_standard' depends on axioms: [propext, Quot.sound]

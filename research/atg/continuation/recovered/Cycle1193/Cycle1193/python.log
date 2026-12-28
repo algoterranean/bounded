@@ -1,0 +1,4 @@
+hash family seeds 4096 isolation inequalities 256
+coalescence graph transitions 5013504
+selector domination systems 59194
+biased oracle cover checks 65536 Ebad 7/8 bound 1

@@ -1,0 +1,1 @@
+PASS: 1800 joint variable-status encoding controls; 160 clipped/aggregate combinatorial bounds.

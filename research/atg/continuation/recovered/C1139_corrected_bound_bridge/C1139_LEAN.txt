@@ -1,0 +1,17 @@
+'NativeBoundAudit1139.assignment_bound' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.assignment_nonempty_bound' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.representative_exists' does not depend on any axioms
+'NativeBoundAudit1139.representative_magnitude' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.two_round_guard' does not depend on any axioms
+'NativeBoundAudit1139.first_prefix_iff' depends on axioms: [propext]
+'NativeBoundAudit1139.guard_sat_soundness' does not depend on any axioms
+'NativeBoundAudit1139.time_from_rectangle' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.move_bound' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.same_scan' depends on axioms: [Quot.sound]
+'NativeBoundAudit1139.same_row' depends on axioms: [Quot.sound]
+'NativeBoundAudit1139.row_preserves_agreement' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.step_preserves_agreement' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.step_head_bound' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.run_head_bound' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.run_prefix_agreement' depends on axioms: [propext, Quot.sound]
+'NativeBoundAudit1139.terminal_verdict_same' depends on axioms: [propext, Quot.sound]

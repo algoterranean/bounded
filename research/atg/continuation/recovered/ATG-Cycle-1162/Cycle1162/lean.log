@@ -1,0 +1,7 @@
+'Cycle1162.threshold_positive_scale' depends on axioms: [propext]
+'Cycle1162.repair_exact' depends on axioms: [Quot.sound]
+'Cycle1162.hamming_near_represented' depends on axioms: [Quot.sound]
+'Cycle1162.repair_cover' depends on axioms: [Quot.sound]
+'Cycle1162.sign_equality_iff' depends on axioms: [propext, Quot.sound]
+'Cycle1162.equality_chart' depends on axioms: [propext, Quot.sound]
+'Cycle1162.chart_correct' depends on axioms: [propext, Quot.sound]

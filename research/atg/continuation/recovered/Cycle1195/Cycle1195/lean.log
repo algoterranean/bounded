@@ -1,0 +1,13 @@
+'C1195.nodupSubsetLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1195.freshIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1195.lookupFunctional' depends on axioms: [propext, Quot.sound]
+'C1195.extendMatch' depends on axioms: [propext]
+'C1195.replyCompressor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1195.replyDecompressor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1195.protectFinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1195.lowerHorizon' does not depend on any axioms
+'C1195.tupleFailure' depends on axioms: [propext, Quot.sound]
+'C1195.wrongNoBlocked' depends on axioms: [propext]
+'C1195.wrongYesBlocked' depends on axioms: [propext]
+'C1195.traceMustExceed' does not depend on any axioms
+'C1195.forcedClock' does not depend on any axioms

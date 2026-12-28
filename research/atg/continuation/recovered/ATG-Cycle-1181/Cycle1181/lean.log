@@ -1,0 +1,6 @@
+'Cycle1181.bounded_search_exact' does not depend on any axioms
+'Cycle1181.late_stage' does not depend on any axioms
+'Cycle1181.monotone_budget' does not depend on any axioms
+'Cycle1181.late_fraction' depends on axioms: [propext, Quot.sound]
+'Cycle1181.fits_clock' depends on axioms: [propext, Quot.sound]
+'Cycle1181.correct_polarity' depends on axioms: [propext]

@@ -1,0 +1,12 @@
+'IteratedGrowth1118.original_to_challenge' does not depend on any axioms
+'IteratedGrowth1118.challenge_to_original' does not depend on any axioms
+'IteratedGrowth1118.challenge_to_original_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IteratedGrowth1118.exact_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IteratedGrowth1118.step_domination' does not depend on any axioms
+'IteratedGrowth1118.cut_downward' does not depend on any axioms
+'IteratedGrowth1118.cut_closed_H' does not depend on any axioms
+'IteratedGrowth1118.cut_closed_square' does not depend on any axioms
+'IteratedGrowth1118.clock_from_coarse' depends on axioms: [propext, Quot.sound]
+'IteratedGrowth1118.sufficient_stress' depends on axioms: [propext, Quot.sound]
+'IteratedGrowth1118.reply_strategy_impossible' does not depend on any axioms
+'IteratedGrowth1118.finite_prefix_iteration' does not depend on any axioms

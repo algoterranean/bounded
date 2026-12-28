@@ -1,0 +1,12 @@
+# ATG continuation research record
+
+Public baseline is the verified published a43302e. The local branch contains ordinary Markdown notebooks, source and verification artifacts. A workspace reset on December 28, 2026 required recovery from earlier private files and retained research context; see [RECOVERY_STATUS.md](RECOVERY_STATUS.md). No remote push has occurred. Recent loop summaries:
+
+- [C1257_C1264 synthesis](C1257_C1264/SYNTHESIS.md)
+- [C1249_C1256 synthesis](C1249_C1256/SYNTHESIS.md)
+- [C1241_C1248 synthesis](C1241_C1248/SYNTHESIS.md)
+- [C1233_C1240 synthesis](C1233_C1240/SYNTHESIS.md)
+- [C1225_C1232 synthesis](C1225_C1232/SYNTHESIS.md)
+- [C1217_C1224 synthesis](C1217_C1224/SYNTHESIS.md)
+
+Older exact recovered archive members indexed by RECOVERY_MANIFEST_20261228.json. Reconstructed recent notebooks and source indexed by RECOVERY_RECENT_PROVENANCE.json. No claim byte-identical reconstruction where unavailable.

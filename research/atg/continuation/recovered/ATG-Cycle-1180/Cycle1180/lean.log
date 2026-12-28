@@ -1,0 +1,6 @@
+'Cycle1180.no_certified_portfolio' does not depend on any axioms
+'Cycle1180.bounded_proof_impossible' does not depend on any axioms
+'Cycle1180.default_failure' does not depend on any axioms
+'Cycle1180.horizon_mono' does not depend on any axioms
+'Cycle1180.reduction_transport' does not depend on any axioms
+'Cycle1180.count_le' depends on axioms: [propext, Quot.sound]

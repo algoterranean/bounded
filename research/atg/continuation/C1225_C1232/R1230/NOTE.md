@@ -1,0 +1,3 @@
+# R1230 restored scope summary
+
+Actual finite-control trie of exact raw formula keys plus stored validated witness, reads left marker/bits/right sentinel and emits stored marked witness, otherwise default NO, elapsed≤2n+3≤(n+2)^2 independent of table size (code-size cost charged). Any winning learner over all finite sound tables must generate infinitely many distinct first failures; at budget B weighted support of all such failures >B, cost 2|F|+2 each. Hybrid trie preserving actual witness-hard keys uses universal cutoff on miss and accounted self-code; finite support sufficient for contradiction but not established. Pure trie can be defeated with fresh easy tautologies. Original 11 Lean checks and controls reported previously; source/log unavailable.

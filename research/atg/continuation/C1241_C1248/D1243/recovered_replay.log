@@ -1,0 +1,5 @@
+'D1243.prefix_weakening' does not depend on any axioms
+'D1243.finite_bad_prefix' depends on axioms: [propext]
+'D1243.list_find_verified' depends on axioms: [propext, Quot.sound]
+'D1243.cover_yields_preimage' depends on axioms: [propext, Quot.sound]
+'D1243.no_list_normalization' does not depend on any axioms

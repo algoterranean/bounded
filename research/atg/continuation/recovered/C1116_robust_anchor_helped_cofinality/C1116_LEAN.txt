@@ -1,0 +1,9 @@
+'RobustAnchor1116.slow_budget' depends on axioms: [propext]
+'RobustAnchor1116.pack_length' depends on axioms: [propext, Quot.sound]
+'RobustAnchor1116.pack_budget' depends on axioms: [propext, Quot.sound]
+'RobustAnchor1116.helped_compatibility' does not depend on any axioms
+'RobustAnchor1116.finite_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustAnchor1116.polynomial_list_preserves' does not depend on any axioms
+'RobustAnchor1116.packed_hints_length' depends on axioms: [propext, Quot.sound]
+'RobustAnchor1116.packed_hints_budget' depends on axioms: [propext, Quot.sound]
+'RobustAnchor1116.robust_parameter_preservation' depends on axioms: [propext, Quot.sound]

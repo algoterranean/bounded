@@ -1,0 +1,18 @@
+Hubs [1, 6, 7, 8]
+Implication matrix (I=known implication, X=incompatible, .=unclassified):
+       1  2  3  4  5  6  7  8  9 10 11 12 13 14
+B1     I  .  .  .  .  .  .  .  .  .  .  .  .  .
+B2     I  I  .  .  .  .  .  .  .  .  .  .  .  .
+B3     .  .  I  .  .  .  I  .  .  .  .  .  .  .
+B4     .  .  I  I  I  .  I  .  X  .  X  .  .  X
+B5     .  .  .  .  I  .  I  .  X  .  X  .  .  X
+B6     .  .  .  .  .  I  .  .  .  .  .  .  .  .
+B7     .  .  .  .  .  .  I  .  .  .  .  .  .  .
+B8     .  .  .  .  .  .  .  I  .  .  .  .  .  .
+B9     I  I  .  X  X  .  I  .  I  .  .  .  .  .
+B10    I  I  .  .  .  .  I  .  .  I  .  .  .  .
+B11    I  I  .  X  X  .  I  .  I  .  I  .  .  .
+B12    .  .  I  .  .  .  I  .  .  .  .  I  X  X
+B13    .  .  I  .  .  .  I  .  .  .  .  X  I  .
+B14    .  .  .  X  X  .  .  I  .  .  .  X  .  I
+Known nontrivial implications 21 incompatible unordered pairs 8

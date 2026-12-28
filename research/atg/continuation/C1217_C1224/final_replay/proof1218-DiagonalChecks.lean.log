@@ -1,0 +1,5 @@
+'ATG.C1218.avoidTable_ne' does not depend on any axioms
+'ATG.C1218.explicitAvoidance' does not depend on any axioms
+'ATG.C1218.canonicalHistory_length' depends on axioms: [propext]
+'ATG.C1218.teacherWinsAll' depends on axioms: [propext]
+'ATG.C1218.finiteRoundDiagonal' depends on axioms: [propext]

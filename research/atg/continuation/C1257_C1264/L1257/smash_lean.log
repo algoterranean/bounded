@@ -1,0 +1,2 @@
+'CycleL1257.growth_lower' depends on axioms: [propext]
+'CycleL1257.growth_upper' depends on axioms: [propext, Quot.sound]

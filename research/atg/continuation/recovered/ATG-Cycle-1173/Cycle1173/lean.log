@@ -1,0 +1,7 @@
+'Cycle1173.cap_apply' depends on axioms: [propext, Quot.sound]
+'Cycle1173.row_reaches_next' depends on axioms: [propext, Quot.sound]
+'Cycle1173.mapped_in_union' does not depend on any axioms
+'Cycle1173.bounded_in_union' does not depend on any axioms
+'Cycle1173.no_greatest_standard' depends on axioms: [propext, Quot.sound]
+'Cycle1173.reach_successor' does not depend on any axioms
+'Cycle1173.counterexample_in_cut' does not depend on any axioms

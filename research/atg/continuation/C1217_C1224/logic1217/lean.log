@@ -1,0 +1,6 @@
+'Cutoff.scale_le_clock' depends on axioms: [propext, Quot.sound]
+'Cutoff.product_clock' depends on axioms: [propext, Quot.sound]
+'Cutoff.clock_with_constant' depends on axioms: [propext, Quot.sound]
+'Cutoff.none_excludes' depends on axioms: [propext, Quot.sound]
+'Cutoff.some_valid' depends on axioms: [propext]
+'Cutoff.local_failure_forces_reversal' depends on axioms: [propext]

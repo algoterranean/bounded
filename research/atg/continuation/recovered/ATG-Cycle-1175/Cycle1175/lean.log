@@ -1,0 +1,6 @@
+'Cycle1175.diagonal_conflict' does not depend on any axioms
+'Cycle1175.short_source_no_reduction' depends on axioms: [propext, Quot.sound]
+'Cycle1175.no_common_anchor' depends on axioms: [propext, Quot.sound]
+'Cycle1175.represented_diagonal' does not depend on any axioms
+'Cycle1175.size_gap' depends on axioms: [propext]
+'Cycle1175.reflect_conflict' does not depend on any axioms

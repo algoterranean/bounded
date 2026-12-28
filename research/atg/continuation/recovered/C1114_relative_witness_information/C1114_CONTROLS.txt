@@ -1,0 +1,1 @@
+PASS: 84 pointwise random-gate counts; 22800 relative-seed subset checks; 30705 table reconstructions; 149907 wrong boundary rejects; 43690 exact path-2CNF assignments; 25 binomial block bounds.

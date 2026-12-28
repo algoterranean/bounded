@@ -1,0 +1,5 @@
+# C1249_C1256 — reconstructed loop summary
+
+Z1254 staged finite actual-history proof yields ordinary PV1 literal conditional independence under restricted IO-US, then IO-QP-US; ROOT1256 extends to IO-T_iter-US, any fixed finite iterated-quasipolynomial level deterministic finder, under exact native/KPT interface and standard P≠NP. Independent search/Kt formulation. L1249 deep causal witnesses on special machine; A1250/G1252 physical trace length can itself amplify time; R1253 same-record materialization limit and active mod metric; D1251 demibit source/direct local reply barrier; E1255 actual candidate append. X1256 reviewed. Main substantive proofs reconstructed including ROOT1256 and tower source with fresh replay; original files/logs incomplete.
+
+See individual role notes and RECOVERY_STATUS.md. Original commit unavailable after reset; this summary is reconstructed from retained coordinator/worker context, not original byte-for-byte. No fresh replay claim unless separately recorded.

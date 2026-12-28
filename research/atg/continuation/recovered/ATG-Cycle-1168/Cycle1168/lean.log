@@ -1,0 +1,7 @@
+'Cycle1168.grow_eq_pow' does not depend on any axioms
+'Cycle1168.grow_bound' depends on axioms: [propext]
+'Cycle1168.no_bounded_refuter' does not depend on any axioms
+'Cycle1168.perfect_smaller' does not depend on any axioms
+'Cycle1168.rate_bound' depends on axioms: [propext]
+'Cycle1168.maximal_no_extension' depends on axioms: [propext, Quot.sound]
+'Cycle1168.selector_impossible' does not depend on any axioms

@@ -1,0 +1,5 @@
+'C1158.iter_mono' does not depend on any axioms
+'C1158.iter_ge' does not depend on any axioms
+'C1158.backward_budget' depends on axioms: [propext]
+'C1158.fdp_threshold' depends on axioms: [propext, Quot.sound]
+'C1158.profile_witness' does not depend on any axioms

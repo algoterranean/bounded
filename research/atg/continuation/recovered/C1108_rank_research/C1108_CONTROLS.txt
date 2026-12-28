@@ -1,0 +1,1 @@
+PASS: 1621 defect pivots, 180 split complements, 18 Weyl pairs, 7590 matrix-unit products, 10680 cyclic trace identities and 10680 telescopes.

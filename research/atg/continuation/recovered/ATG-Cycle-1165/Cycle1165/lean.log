@@ -1,0 +1,7 @@
+'Cycle1165.pow_ge_base' depends on axioms: [propext]
+'Cycle1165.long_branch_budget' depends on axioms: [propext, Quot.sound]
+'Cycle1165.time_absorption' depends on axioms: [propext, Quot.sound]
+'Cycle1165.prefix_plus_two' depends on axioms: [propext, Quot.sound]
+'Cycle1165.query_horizon' depends on axioms: [propext, Quot.sound]
+'Cycle1165.combined_code_horizon' depends on axioms: [propext, Quot.sound]
+'Cycle1165.hybrid_correct' does not depend on any axioms

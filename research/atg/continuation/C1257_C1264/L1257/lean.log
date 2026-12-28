@@ -1,0 +1,6 @@
+'CycleL1257.positive_max_unique' depends on axioms: [propext]
+'CycleL1257.actual_length' depends on axioms: [propext]
+'CycleL1257.lex_antisymm' does not depend on any axioms
+'CycleL1257.full_unique' does not depend on any axioms
+'CycleL1257.actual_positive' does not depend on any axioms
+'CycleL1257.positive_le_actual' does not depend on any axioms

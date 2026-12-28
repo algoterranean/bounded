@@ -1,0 +1,6 @@
+'Cycle1184.selector_composes' does not depend on any axioms
+'Cycle1184.restricted_selector' does not depend on any axioms
+'Cycle1184.dictionary_no_test' does not depend on any axioms
+'Cycle1184.half_pow' depends on axioms: [propext]
+'Cycle1184.union_budget' depends on axioms: [propext, Quot.sound]
+'Cycle1184.list_length_floor' depends on axioms: [propext, Quot.sound]

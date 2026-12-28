@@ -1,0 +1,10 @@
+Cycle1148/PLSMin.lean:56:11: warning: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Cycle1148.repair_feasible' does not depend on any axioms
+'Cycle1148.repair_nonincrease' does not depend on any axioms
+'Cycle1148.repair_changes' depends on axioms: [propext]
+'Cycle1148.no_optimum_of_uniform_descent' depends on axioms: [propext]
+'Cycle1148.pair_no_optimum' depends on axioms: [propext, Quot.sound]
+'Cycle1148.choose_from_finite_descent' depends on axioms: [propext, Quot.sound]
+'Cycle1148.finite_portfolio_no_optimum' depends on axioms: [propext, Quot.sound]

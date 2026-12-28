@@ -1,0 +1,27 @@
+/workspace/scratch/b5b7365c2bdb/recovered_recent/D/C1249_C1256/E1255/AppendCandidate.lean:41:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Cutoff1255.appendLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.rule_acfg' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.rewind_init' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.rewind_one' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.rewind_origin' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.copy_one' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.copy_end' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.rewind_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.copy_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.append_run' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.append_trajectory' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.append_pair_wire' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.full_pair_marker' depends on axioms: [propext]
+true
+true
+true
+true
+'Cutoff1255.acfg_inv' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.shifted_append_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1255.combined_append_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1255.appendThenLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.appendThen_prefixStep' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.appendThen_shiftStep' depends on axioms: [propext, Quot.sound]
+'Cutoff1255.combined_parse' depends on axioms: [propext, Classical.choice, Quot.sound]

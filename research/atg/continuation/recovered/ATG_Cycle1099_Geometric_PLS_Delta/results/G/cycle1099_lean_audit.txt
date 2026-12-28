@@ -1,0 +1,107 @@
+Cycle 1099 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 files verified; 0 failures. Python exact replay passed.
+12 modules / 128 theorem declarations / 227 named declaration lines
+PASS GeoSISPVSentence1097 existing (119/132 elapsed 0.0s)
+PASS GeoSISInputEncode1097 existing (120/132 elapsed 0.0s)
+PASS GeoCutPVSum1099 0 (121/132 elapsed 3.0s)
+PASS GeoCutRank1099 0 (122/132 elapsed 3.2s)
+PASS GeoCutPVIncident1099 0 (123/132 elapsed 5.8s)
+PASS GeoCutPVVerify1099 0 (124/132 elapsed 9.1s)
+PASS GeoCutPackedBridge1099 0 (125/132 elapsed 12.7s)
+PASS GeoCutPVCorr1099 0 (126/132 elapsed 12.8s)
+PASS GeoCutPVCost1099 0 (127/132 elapsed 16.0s)
+PASS GeoCutPVSentence1099 0 (128/132 elapsed 16.1s)
+PASS GeoCutPVMinBridge1099 0 (129/132 elapsed 18.7s)
+PASS GeoCutPVNeighbor1099 0 (130/132 elapsed 21.8s)
+PASS GeoCutPVMinTheory1099 0 (131/132 elapsed 24.9s)
+PASS GeoCutPVPLS1099 0 (132/132 elapsed 27.4s)
+DONE 132 FAILED 0 PENDING 0 seconds 27.4
+--- GeoCutPVCorr1099.log
+'ATG.GeoCutPVCorr1099.corrCode_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVCorr1099.corrCode_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVCost1099.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVCost1099.lean:87:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵n̵e̵g̵[̲i̲f̲_̲n̲e̲g̲ (by d̵e̵c̵i̵d̵e̵:̵1̵≠̵0̵)̵]̵d̲e̲c̲i̲d̲e̲ ̲:̲ ̲1̲ ̲≠̲ ̲0̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVCost1099.lean:87:26: warning: This simp argument is unused:
+  if_neg (by decide : 1 ≠ 0)
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos rfl,̵i̵f̵_̵n̵e̵g̵ ̵(̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵:̵1̵≠̵0̵)̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPVCost1099.costCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVCost1099.costCode_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVCost1099.flipCode_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVIncident1099.log
+'ATG.GeoCutPVIncident1099.incidentCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVMinBridge1099.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVMinBridge1099.lean:29:55: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVMinBridge1099.lean:45:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵diagFlip]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPVMinBridge1099.formed_cost_min_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVMinTheory1099.log
+'ATG.GeoCutPVMinTheory1099.closedLaws_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVMinTheory1099.closed_min_implies_cutStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVMinTheory1099.universalLaws_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVMinTheory1099.literal_minimum_implies_goal' depends on axioms: [propext, Quot.sound]
+--- GeoCutPVNeighbor1099.log
+'ATG.GeoCutPVNeighbor1099.nextCode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVNeighbor1099.nextCode_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVNeighbor1099.no_strict_improvement_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVPLS1099.log
+'ATG.GeoCutPVPLS1099.strictNext_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVPLS1099.strictNext_fixed_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVPLS1099.cutStatement_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVSentence1099.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVSentence1099.lean:116:21: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [hjl,i̵f̵_̵t̵r̵u̵e̵,̵ ̲weight, ̲weightOriginal, ̲edgeWeight,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲if_pos (show j.val ̲≤ ̲l.val by exact Nat.le_of_lt hjl.1)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPVSentence1099.cutStatement_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVSentence1099.accepted_original_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVSum1099.log
+'ATG.GeoCutPVSum1099.sumT_unmodded' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVVerify1099.log
+'ATG.GeoCutPVVerify1099.cutVerifier_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPackedBridge1099.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPackedBridge1099.lean:88:16: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp_all [hs̵,̵h̵.2.1, ̲eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPackedBridge1099.formed_standard_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutRank1099.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutRank1099.lean:138:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GeoCutRank1099.cut_variety_iff_unique_factor' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutRank1099.flip_corr' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutRank1099.matrix_flip_involutive' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutRank1099.flip_variety' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutRank1099.flip_entry' depends on axioms: [propext]
+'ATG.GeoCutRank1099.energy_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutRank1099.energy_flip_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutRank1099.local_iff_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutRank1099.local_corr_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutRank1099.cut_local_iff_normalized_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutRank1099.finite_cut_local' depends on axioms: [propext, Classical.choice, Quot.sound]

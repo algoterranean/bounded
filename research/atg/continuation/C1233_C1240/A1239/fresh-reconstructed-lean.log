@@ -1,0 +1,5 @@
+'A1239.cover_excludes_delayed_valid' does not depend on any axioms
+'A1239.put_changes_negative' depends on axioms: [propext]
+'A1239.put_preserves_stored' does not depend on any axioms
+'A1239.old_path_not_repeated' depends on axioms: [propext]
+'A1239.covered_answer_inherits' does not depend on any axioms

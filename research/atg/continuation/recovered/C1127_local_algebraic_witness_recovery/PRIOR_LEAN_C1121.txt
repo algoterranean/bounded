@@ -1,0 +1,20 @@
+'RobustWindow1121.taut_true' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.append_taut' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.padding_preserves_truth' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.padding_preserves_sat' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.taut_code' does not depend on any axioms
+'RobustWindow1121.encode_padding' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.taut_bits_length' does not depend on any axioms
+'RobustWindow1121.padding_length' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.raw_padding_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustWindow1121.pow_mul_bound' depends on axioms: [propext]
+'RobustWindow1121.pow_add_bound' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.nat_le_two_pow' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.literal_clock_from_poly' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.linear_scale_bound' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.base_scale_bound' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.prefix_restrict' does not depend on any axioms
+'RobustWindow1121.prefix_clock' depends on axioms: [propext, Quot.sound]
+'RobustWindow1121.window_pullback' does not depend on any axioms
+'RobustWindow1121.max_bound_all' does not depend on any axioms
+'RobustWindow1121.portfolio_correct' does not depend on any axioms

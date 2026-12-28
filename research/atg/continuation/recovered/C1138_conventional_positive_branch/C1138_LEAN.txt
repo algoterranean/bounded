@@ -1,0 +1,12 @@
+'BoundedWitness1138.nested_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedWitness1138.nested_bound_mono' does not depend on any axioms
+'BoundedWitness1138.elapsed_from_record' depends on axioms: [propext, Quot.sound]
+'BoundedWitness1138.degree_from_clock' depends on axioms: [propext, Quot.sound]
+'BoundedWitness1138.elapsed_from_clock' depends on axioms: [propext, Quot.sound]
+'BoundedWitness1138.circuit_scale_bound' depends on axioms: [propext, Quot.sound]
+'BoundedWitness1138.poly_compose' depends on axioms: [propext]
+'BoundedWitness1138.toy_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedWitness1138.toy_ordinary_iff' does not depend on any axioms
+'BoundedWitness1138.toy_exception_invalid' does not depend on any axioms
+'BoundedWitness1138.finite_merge' does not depend on any axioms
+'BoundedWitness1138.exact_verdict' does not depend on any axioms

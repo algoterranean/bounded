@@ -1,0 +1,9 @@
+'Cycle1185.disjunction_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.filtered_cost' does not depend on any axioms
+'Cycle1185.next_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.halving' depends on axioms: [propext, Quot.sound]
+'Cycle1185.it_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.it_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.adjacent_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.mixed_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1185.run_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

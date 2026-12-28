@@ -1,0 +1,11 @@
+'C1192.splitLengths' depends on axioms: [propext, Quot.sound]
+'C1192.dualSupportBound' depends on axioms: [propext, Quot.sound]
+'C1192.twoSlices' depends on axioms: [propext, Quot.sound]
+'C1192.parityBase' depends on axioms: [propext, Quot.sound]
+'C1192.relationTooSmall' depends on axioms: [propext, Quot.sound]
+'C1192.imageClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1192.decoderTransfer' does not depend on any axioms
+'C1192.iterClosed' does not depend on any axioms
+'C1192.iterAdd' depends on axioms: [propext]
+'C1192.repeatedCreatesCycle' depends on axioms: [propext]
+'C1192.cycleCertificateSound' depends on axioms: [propext, Quot.sound]

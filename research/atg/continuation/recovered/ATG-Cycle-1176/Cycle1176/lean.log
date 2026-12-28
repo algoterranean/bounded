@@ -1,0 +1,7 @@
+'Cycle1176.unmask_bit' does not depend on any axioms
+'Cycle1176.unmask' depends on axioms: [Quot.sound]
+'Cycle1176.any_preimage_recovers' depends on axioms: [Quot.sound]
+'Cycle1176.indexed_transfer' depends on axioms: [Quot.sound]
+'Cycle1176.guarded_selector' depends on axioms: [Quot.sound]
+'Cycle1176.positive_extract' does not depend on any axioms
+'Cycle1176.no_positive_family' does not depend on any axioms

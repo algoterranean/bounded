@@ -1,0 +1,1 @@
+PASS: 82480 finite deterministic machines; 898020 prefixes; 9797208 prefix comparisons; 3590299 bit controls; 1012 finite guard profiles; 43435 distinct-profile joins.
