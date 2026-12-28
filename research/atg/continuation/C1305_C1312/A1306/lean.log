@@ -1,0 +1,3 @@
+'A1306.first_safe' depends on axioms: [propext]
+'A1306.repeated_safe' depends on axioms: [propext]
+'A1306.two_round_safe' depends on axioms: [propext]

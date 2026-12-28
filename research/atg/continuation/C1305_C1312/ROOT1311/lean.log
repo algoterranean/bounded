@@ -1,0 +1,4 @@
+'ROOT1311.hot_last' depends on axioms: [propext, Quot.sound]
+'ROOT1311.clock_flat' depends on axioms: [propext, Quot.sound]
+'ROOT1311.rows_last' depends on axioms: [propext, Quot.sound]
+'ROOT1311.genuine_suffix' depends on axioms: [propext, Quot.sound]

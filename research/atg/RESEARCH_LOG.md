@@ -1,3 +1,13 @@
+# Cycle 1312 — proving exact causal subconditions for restricted source learners
+
+- [Loop 1305–1312 synthesis](continuation/C1305_C1312/SYNTHESIS.md), [30 claim records](continuation/C1305_C1312/MASTER_CLAIMS.csv), [X1312 audit](continuation/C1305_C1312/X1312/NOTE.md).
+- ROOT1311 proves normal/safe source suffix-dependence, fresh Lean exact old clock suffix 0^k11, and external actual native delay with fixed blank trace suffix; for restricted safe-history, bounded-output fixed learner class, finite verdict branch menu defeats old Q without HALF-GAP. No arbitrary PV1 proof normalization.
+- A1306 exact prospective NO online check for two rounds/contiguous NO-blocks; G1307 actual one-hot record probes yield bounded verified candidate menu; Z1310 oblivious physical schedule and typed observation syntax, real 240-run native fixture; L1305 conditional failure-aware dummy prefix can be made indispensable per disjunct, so simple pruning not enough; R1309 actual common-prefix transcript SAT-bit barrier.
+- E1308 verified native 5-live-state strip-tag candidate gate, genuine first terminal 2|a|+5, empty reject. 53 fresh Lean source declarations, 10 native gate controls, 3,050 one-hot controls and 3,100 virtual sweep controls, 240 physical fixture runs. No general P≠NP-only proof.
+- Cloud workspace was reset at start; exact 9659830 checkpoint restored, Lean reinstalled. Current research local only, no remote push. User confirmed go ahead; next focus proof-derived source normalization respecting genuine records.
+
+---
+
 # Cycle 1304 — replacement premise calibration and projected affine witness recovery
 
 - [Loop 1297–1304 synthesis](continuation/C1297_C1304/SYNTHESIS.md), [35 claim records](continuation/C1297_C1304/MASTER_CLAIMS.csv), [X1304 audit](continuation/C1297_C1304/X1304/NOTE.md).

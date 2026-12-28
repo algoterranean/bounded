@@ -1,0 +1,6 @@
+'G1307.encoded_work_head_at_most_one' depends on axioms: [propext, Quot.sound]
+'G1307.decoded_clock_row_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1307.oneHot_true_coordinate' depends on axioms: [propext]
+'G1307.actual_group_at_most_one' depends on axioms: [propext]
+'G1307.encoded_state_at_most_one' depends on axioms: [propext]
+'G1307.encoded_input_head_at_most_one' depends on axioms: [propext]
