@@ -1,3 +1,12 @@
+# Cycle 1696 — Primary novelty audit and true-universal protected coNP model
+
+- [Loop 1689–1696 synthesis](continuation/C1689_C1696/SYNTHESIS.md), [8 claims](continuation/C1689_C1696/MASTER_CLAIMS.csv), [independent X1696 audit](continuation/C1689_C1696/X1696/AUDIT.md).
+- R1689/A1690/L1694 original KP89 pp.204–205 explicitly anticipates variable-exponent nonmaterialization and standard-degree caveat; unprotected NCO classical corollary, modest novelty. Krajicek 1998 fixed-standard-degree model definition distinct even with nonstandard codes.
+- ROOT1695/A1690 stronger joint model: under P≠NP, full true universal U_FP model satisfies generic existential-code/internal-degree NCO and same exact banked anchor has no assignment/refutation under EVERY fixed sound FP checker. Finite Γ augmented proof templates, relative cofinal saturation and compactness; calibrated iff P≠NP. NP≠coNP yields independence in U_FP. Exact protected combination promising, no global novelty claim. Not U_b/T₂ or fixed-standard-degree equality.
+- D1692/Z1691/G1693/L1694 ordinary-predicate conventional NTM accepting computation transfer via fixed EF/ER checker and PV proof schema; no macro necessary. Full literal table/kernel proof not assembled; arbitrary checker standard truth equivalence insufficient. Standard-degree and deterministic D remain open. No remote push.
+
+---
+
 # Cycle 1688 — Existential-code NP=coNP conditional independence
 
 - [Loop 1681–1688 synthesis](continuation/C1681_C1688/SYNTHESIS.md), [8 claims](continuation/C1681_C1688/MASTER_CLAIMS.csv), [independent X1688 audit](continuation/C1681_C1688/X1688/AUDIT.md).

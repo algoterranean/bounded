@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1689_C1696 synthesis](C1689_C1696/SYNTHESIS.md) — primary novelty audit, stronger U_FP protected coNP model; standard machine proof schemas.
+
 - [C1681_C1688 synthesis](C1681_C1688/SYNTHESIS.md) — existential-code NP=coNP independence under NP≠coNP and direct deterministic barriers.
 
 - [C1673_C1680 synthesis](C1673_C1680/SYNTHESIS.md) — relative certificate independence with conventional separation adjoined; direct NP≠coNP source paths.

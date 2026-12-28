@@ -1,0 +1,4 @@
+'ATG.NCO1692.accepting_bridge' does not depend on any axioms
+'ATG.NCO1692.bounded_accepting' does not depend on any axioms
+'ATG.NCO1692.suffix_mismatch' does not depend on any axioms
+'ATG.NCO1692.clock_degree_bound' depends on axioms: [propext, Quot.sound]
