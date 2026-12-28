@@ -1,0 +1,3 @@
+'ATG.PaperII.CursorLive1397.counted_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CursorLive1397.cursor_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CursorLive1397.live' depends on axioms: [propext, Classical.choice, Quot.sound]

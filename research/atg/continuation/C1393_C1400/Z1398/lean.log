@@ -1,0 +1,6 @@
+'wrapper_old_no_preserved' does not depend on any axioms
+'wrapper_old_witness_yes' does not depend on any axioms
+'wrapper_no_safe' does not depend on any axioms
+'alias_mark_safe' does not depend on any axioms
+'terminal_prefix_contradiction' does not depend on any axioms
+'finite_injury_prefix' depends on axioms: [propext, Quot.sound]

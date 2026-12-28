@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1393_C1400 synthesis](C1393_C1400/SYNTHESIS.md) — proof-local negative certificate, finite injury, reversible round elimination.
+
 - [C1385_C1392 synthesis](C1385_C1392/SYNTHESIS.md) — canonical component repair, terminal-image proof certificate, PH noncollapse.
 
 - [C1377_C1384 synthesis](C1377_C1384/SYNTHESIS.md) — extension-stable dual decision, nonuniform joint repair, irreducible finite joint obstruction.

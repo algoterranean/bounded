@@ -1,3 +1,13 @@
+# Cycle 1400 — Proof-local witness extension, finite injury and round elimination
+
+- [Loop 1393–1400 synthesis](continuation/C1393_C1400/SYNTHESIS.md), [17 claims](continuation/C1393_C1400/MASTER_CLAIMS.csv), [X1400 audit](continuation/C1393_C1400/X1400/NOTE.md).
+- ROOT1399 hypothetical W plus bare P≠NP extension-stable Good base: ≤r−1 previous witness adjunctions, fresh blocking YES, exact guard parameters FP of initial p plus earlier witness words, not arbitrary e.c. parameters. No decoder/recognizer general theorem.
+- Z1398 actual frozen-code negative wrapper finite injury ≤r if prefix-local canonical congruence; L1394 reversible actual round-elimination if prefix decoders available. G1395 absolute terminal-YES cert and exact syntactic proof-product; A1393 source proof-tree rank-safe closure.
+- R1396 PH infinite/Yap hard UNSAT distributions resist polynomial nondeterministic cert circuits; full terminal coverage would collapse PH but unproved. User's active #1–4 unchanged.
+- E1397 fixed 29-state actual header/cyclic/dispatcher/readable-width native code elapsed≤16q+24; 52 newly checked Lean declarations. Next proof-specific decoder/congruence or stable source guard class; no full D or push.
+
+---
+
 # Cycle 1392 — stable canonical negative repair and source terminal certificates
 
 - [Loop 1385–1392 synthesis](continuation/C1385_C1392/SYNTHESIS.md), [18 claims](continuation/C1385_C1392/MASTER_CLAIMS.csv), [X1392 audit](continuation/C1385_C1392/X1392/NOTE.md).
