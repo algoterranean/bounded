@@ -1,0 +1,2 @@
+notation scan cases 2000 bit invariant checks 100377 prefix decomposition checks 4000 exact length clocks 2400
+packed first-row mismatch controls 500 represented rows 4878

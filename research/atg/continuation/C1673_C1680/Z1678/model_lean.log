@@ -1,0 +1,4 @@
+'CycleZ1678.inv_base' does not depend on any axioms
+'CycleZ1678.inv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.first_difference_in_any_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.first_difference_open_result' depends on axioms: [propext, Classical.choice, Quot.sound]

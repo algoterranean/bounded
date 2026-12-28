@@ -1,3 +1,11 @@
+# Cycle 1680 — Relative certificate independence with the conventional statement adjoined
+
+- [Loop 1673–1680 synthesis](continuation/C1673_C1680/SYNTHESIS.md), [8 claim records](continuation/C1673_C1680/MASTER_CLAIMS.csv), [independent X1680 audit](continuation/C1673_C1680/X1680/AUDIT.md).
+- ROOT1679 NP≠coNP + nonuniform OWF (or suitable almost-everywhere NP circuit hardness): common U_b/full T₂ model satisfies literal ¬D and omits banked completeness for every fixed sound complete checker. Thus certificate completeness independent even over T₂+¬D; simple implication ¬D→C_j false. PH noncollapse suffices for relative Resolution case; P=NP alternative gives T₂+D relative Resolution independence. A1676 FC criterion permits D and missing Resolution proofs in a common full cut; EF scale alignment unproved.
+- D1673 backward conditional symbolic proof via frozen-key witness; raw augmentation can alter native signs. G1674 proof-local mixed CNF substitutions/pure arithmetic projections. R1675 exact terminal Reflection Resolution proof existence does not imply uniform generation under P≠NP or OWF. L1677 computationally sound short argument depth on calibrated actual paths, no full CRT transfer or cheap recovery. Z1678 open PIND arithmetic/scan primitive proof schema. Main D still open; per Patrick NP≠coNP highest additional premise and bare-P≠NP parallel elimination track. No remote push.
+
+---
+
 # Cycle 1672 — Full bounded-hierarchy certificate independence and exact conventional bridge
 
 - [Loop 1665–1672 synthesis](continuation/C1665_C1672/SYNTHESIS.md), [8 claims](continuation/C1665_C1672/MASTER_CLAIMS.csv), [independent X1672 audit](continuation/C1665_C1672/X1672/AUDIT.md).

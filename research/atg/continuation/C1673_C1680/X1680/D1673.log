@@ -1,0 +1,7 @@
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+{'code_bits': 1496937, 'actual_native_runs': 11, 'raw_witness_controls': 256, 'actual_nonvacuous_lifts': 4, 'negative_candidate_rejections': 128, 'missing_pins_counterexamples': 4, 'barrier_code_bits': 3907576, 'barrier_native_runs': 2, 'protected_NO_safe': True}
