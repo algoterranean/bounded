@@ -1,0 +1,4 @@
+'ATG.PaperII.CursorCycle1389.neutral' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.step_map' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.iter_map' depends on axioms: [propext, Classical.choice, Quot.sound]

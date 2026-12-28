@@ -1,3 +1,14 @@
+# Cycle 1392 — stable canonical negative repair and source terminal certificates
+
+- [Loop 1385–1392 synthesis](continuation/C1385_C1392/SYNTHESIS.md), [18 claims](continuation/C1385_C1392/MASTER_CLAIMS.csv), [X1392 audit](continuation/C1385_C1392/X1392/NOTE.md).
+- User 09:05 ET added PH noncollapse; [shortlist](STANDARD_ASSUMPTION_SHORTLIST.md) active NP≠coNP, OWF, NP⊄P/poly, PH infinite; fifth deferred.
+- A1385 residual false-YES coNP-complete standard one-sided solver; frozen old-context safe repair. G1387 ATG genuine equal-descriptor witness transport for stable recompile, Z1390 compositional disjoint canonical region and hard-core pivot under NP⊄P/poly. Not arbitrary code-inspecting cores.
+- ROOT1391 exact terminal-image NP certificate conditional winning old-Q proof, circular if same e rejects own terminal image without independent safety. R1388 broad tagged monotone native learner domain defeated under P≠NP, prior-art audit. PH noncollapse all fixed levels oracle collection independence, not ordinary D bridge.
+- L1386 all finite reflection levels certified, extension-stable actual Phys and no false NO, uniform soundness/resource/negative YES recognition remaining. E1389 actual suffix-reader width work register, dispatcher missing. 50 fresh Lean declarations, no push.
+- Next find stable negative source normalization, actual code class/core invariant, joint YES extension arbitrary inputs; prioritize four accepted assumptions only, bare P≠NP ideal.
+
+---
+
 # Cycle 1384 — Extension-stable physical decision and standard-assumption shortlist
 
 - [Loop 1377–1384 synthesis](continuation/C1377_C1384/SYNTHESIS.md), [17 claims](continuation/C1377_C1384/MASTER_CLAIMS.csv), [X1384 audit](continuation/C1377_C1384/X1384/NOTE.md).

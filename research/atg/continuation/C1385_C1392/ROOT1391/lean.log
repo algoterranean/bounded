@@ -1,0 +1,4 @@
+'ROOT1391.terminal_after_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1391.successful_final_panels' does not depend on any axioms
+'ROOT1391.terminal_language_sound' does not depend on any axioms
+'ROOT1391.no_self_inference' does not depend on any axioms

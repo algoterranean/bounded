@@ -1,0 +1,5 @@
+'ATG.PaperII.SuffixReader1389.raw_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SuffixReader1389.ready_from_cursor' depends on axioms: [propext]
+'ATG.PaperII.SuffixReader1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SuffixReader1389.orient_apply' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SuffixReader1389.run' depends on axioms: [propext, Classical.choice, Quot.sound]

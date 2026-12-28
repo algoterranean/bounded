@@ -1,8 +1,10 @@
 # ATG continuation research record
 
+- [C1385_C1392 synthesis](C1385_C1392/SYNTHESIS.md) — canonical component repair, terminal-image proof certificate, PH noncollapse.
+
 - [C1377_C1384 synthesis](C1377_C1384/SYNTHESIS.md) — extension-stable dual decision, nonuniform joint repair, irreducible finite joint obstruction.
 
-- [Patrick's standard-assumption shortlist](../STANDARD_ASSUMPTION_SHORTLIST.md) — active NP≠coNP, OWF, NP⊄P/poly; two deferred conjectures retained.
+- [Patrick's standard-assumption shortlist](../STANDARD_ASSUMPTION_SHORTLIST.md) — active NP≠coNP, OWF, NP⊄P/poly, PH noncollapse; fifth conjecture retained.
 
 - [C1369_C1376 synthesis](C1369_C1376/SYNTHESIS.md) — dual physical totality and cryptographic joint positive extension.
 

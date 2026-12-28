@@ -1,0 +1,8 @@
+CanonCore.lean:33:5: warning: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'component_no_transport' does not depend on any axioms
+'component_all_yes_append' depends on axioms: [propext]
+'duplicated_component_reuse' does not depend on any axioms
+'stable_core_rejects_alias' does not depend on any axioms
+'tag_distinct' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PaperII.HeaderCursorLink1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.elapsed_linear' depends on axioms: [propext, Quot.sound]
