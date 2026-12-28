@@ -1,0 +1,64 @@
+# A1282 — A code-visible unconditional dream-breaker for all finite native DFA classifiers
+
+**Status.** A sharp negative result for extending ROOT1279's finite-menu obstruction to arbitrary code-sensitive learners by fixed-point closure: a single ordinary FP one-query refuter defeats *every* DFA compiled into the exact original native model, even if its language is not finite or is unsound. Its queries are explicit, very short legal CNFs with trivial witnesses on the positive side. No P≠NP hypothesis is needed. This does not provide a winning learner against arbitrary native machines, or imply the existence of a PV1 proof. Four finite-combinatorial and five exact raw-parser Lean lemmas freshly replayed. No push.
+
+## A1282.1 — Exact raw SAT fooling set of size q+1 and short words
+
+Take a q-state DFA (q≥1) on raw binary bodies; use ROOT1279's genuine degree-one compiler and original marked code. Let b=ceil(log₂(q+1)); choose q+1 different b-bit assignments a_i, i=0,…,q. For a bit vector a define U(a) as the ordered list of b singleton clauses, one for each variable index j=0,…,b−1, whose required Boolean value is precisely a_j. Let P(a) be the concatenation of the original raw encodeClause strings for U(a), **without** the final true marker. For i,j define the raw native body
+
+    F_{i,j} = P(a_i) ++ P(a_j).
+
+The literal old marked formula is mark(F_{i,j})=F_{i,j}++[true], exactly encodeCNF(U(a_i)++U(a_j)) under pinned ATG.PaperII grammar (three-bit tokens, unary variable strokes). All words are legal. Unit clauses and duplicate clauses are allowed by exact parser. Diagonal (i,i) is satisfied by the actual marked assignment a_i++[true], and indeed has width b. Off-diagonal (i,j), i≠j, has two opposite unit clauses at a differing variable, so **no** marked witness satisfies it, including malformed/wrong-length candidates. The body length is O(b²), because a unary variable name j has j+1 strokes plus constant tokens and delimiters. All b-bit assignments can be generated in polynomial time in q. Thus we use O(log²(q+1))-length raw queries and O(log(q+1))-length positive assignments. This is substantially sharper than simply picking a sufficiently long formula not in a finite language.
+
+RawPairs.lean proves on the actual pinned PaperII parser that concatenating bodies and adding marker is exact encoding, formulaWidth of the diagonal is a.length, semanticVerify and original RawParser.verify succeed on the actual marked diagonal witness, and any equal-position differing bit gives RawParser.verify≠true for every alleged witness to the crossed body. This is not a generic SAT-encoding approximation.
+
+## A1282.2 — The one-query refuter
+
+Let δ be the DFA transition function, acc its accepting Boolean predicate, start state s₀=0. Define s_i=fold δ over P(a_i); these are q+1 states each <q. There are i≠j with s_i=s_j. ROOT1279 proves on actual native compilation that the first terminal on any raw body F is at |F|+2 and returns YES exactly when its folded DFA state is accepting; native work tapes blank throughout. For the common suffix P(a_j) we therefore have
+
+    ActualVerdict(F_{i,j}) = acc(fold_δ(s_i,P(a_j)))
+                         = acc(fold_δ(s_j,P(a_j)))
+                         = ActualVerdict(F_{j,j}).
+
+On a given actual serialized native DFA compiler code e, its explicit state count/table can be parsed in ordinary polynomial time in |e|. A fixed external deterministic FP function B(e,u) does:
+1. If malformed/non-DFA input, use arbitrary dummy output. Cap all table decoding by explicit |e| (legal DFA code contains all q·972 rows, hence q≤poly(|e|)); actual comparison/recognition of the DFA compiler shape is polynomial too. Decode delta and acc from blank-work rows.
+2. Compute the q+1 prefix states and test the q+1 diagonal verdicts by deterministic table lookup. If any diagonal is NO, return challenge pair (mark(F_{i,i}), mark(a_i)).
+3. Otherwise every diagonal is YES. Find colliding indices i≠j (quadratic search on explicit q+1 states or sort), return challenge pair (mark(F_{i,j}), a fixed dummy candidate).
+
+The cases concern the literal old Q. Case 2: actual native NO, actual valid supplied marked witness, hence the NO conjunct fails for every alleged record z. Case 3: actual native YES on genuinely unsatisfiable marked formula. A legal first-terminal YES cannot be replaced by a NO record, and no genuine verifying witness exists, hence the YES conjunct fails for every alleged record z. No need to produce an invalid teacher trace or infer false UNSAT certificates; cross contradiction is explicit. For any positive supplied degree d, actual elapsed |F|+2≤(|F|+2)^d and real first-terminal/clock records exist. If degree=0 old legality fails separately; restricted theorem uses positive degree.
+
+Therefore a **single ordinary FP challenge term**, selecting a single raw key before any teacher records, defeats every native DFA compiler machine at every positive literal degree, regardless of code size and of whether it decides a sound or finite language. If the DFA is sound (accepts only satisfiable legal raw keys), cross case impossible, so it always yields a genuine new witnessed SAT key rejected by that DFA. In particular this works for all finite witnessed menus of ROOT1279 and all sound regular SAT sublanguages. No P≠NP or accepted complexity hardness required. No claim the function term is automatically an internal PV theorem about arbitrary e or its outputs.
+
+Quantitative significance. Myhill–Nerode distinguishes q+1 prefixes by exact suffix witnesses in this small legal SAT fragment: any deterministic q-state one-pass read-only DFA misclassifies at least one of these q+1 diagonal and crossed keys. The refuter doesn't enumerate exponentially many strings in the explicit code size; q+1 prefix/diagonal calculations plus collision and a polynomial-size code parser give uniform polynomial time. The finite raw key menu depends on e through q, as it must. This yields a sharp constructive explanation of exactly why ROOT1279 demands a **common** finite menu across different machines rather than a finite menu on each input code.
+
+## A1282.3 — Why the finite-menu recursion/fixed-point tactic cannot close universally
+
+The natural idea: start with finite witnessed menu S, build DFA recognizing S, run hypothetical proof learner and add newly witnessed missed key, then iterate until a fixed point. ROOT1279 already gives a new SAT key from any hypothetical winning learner. Here the concrete B gives this escape even *without* hypothetical proof. Let C(S) be exact trie compiler for a finite witnessed sound language S. B(C(S),1) is necessarily a positive diagonal witness at a raw key outside S. Hence no finite S is closed under that particular code-visible witnessed escape. This is an unconditional explicit counterexample to any general fixed-point theorem for finite witnessed languages and their polynomially code-computable escapes. It uses the same raw key that the genuine machine actually rejects, not a transported unrelated CNF, and no false claim that old state transitions cost the universal interpreter one step.
+
+A recursion theorem for arbitrary partial program numbers does not preserve "is a finite DFA recognizing only its listed witnessed language" under a self-referential code transformation; nor does it force equality of serialized codes visible to B. Extensional equivalence under some computation model is insufficient to stop a code-dependent challenge. The explicit refuter proves the desired universal finite-DFA closure statement false, independently of any invocation of recursion/diagonal machinery.
+
+The lesson is stronger than the trivial escape by producing longer tautologies. All positive refuter examples consist only of unit clauses with written assignments, and both positive and negative key lengths are polylogarithmic in state count. In particular even a trie accepting all satisfiable raw keys up to a large prechosen length cannot defeat this refuter if its actual code still has q states and all these key lengths were claimed covered: the constructed family forces a contradiction. Its dependence on q cannot be replaced by a code-independent finite length bound.
+
+## A1282.4 — Relation to the genuine BTW dream-breaker and exact scope
+
+Bogdanov–Talwar–Wan (ICS 2010), Thm.1 https://conference.iiis.tsinghua.edu.cn/ICS2010/content/paper/Paper_23.pdf, provides under P≠NP a polynomial unary witnessed hard-pair sampler against any fixed polynomial-time search algorithm. Our result has weaker adversary class (deterministic DFA classifier) and easy, not search-hard keys, but strengthens quantification in that class: a uniform code-dependent refuter with no assumption succeeds for **every** DFA, not only infinitely many unary sizes; it also works one-round on unsound classifiers by explicit crossed contradiction. This is an exact automata-theoretic obstruction for ROOT1279, not novelty over classical fooling-set lower-bound method or a new general SAT lower bound.
+
+The result cannot be turned into a genuine universal winning KPT learner: arbitrary five-work-tape native machines can store the prefix assignment, so q live control states are not a bound on their actual configurations. A polynomial verifier/solver can recognize and solve all these unit-clause CNFs easily; no witness-search difficulty is shown. One-way read-only streaming machines with an explicit polynomially bounded finite internal configuration set have an analogous fooling argument after bounding/enumerating those configurations, but arbitrary work tapes, left moves and input-dependent workspace invalidate the simple DFA-state collision. No claim arbitrary PV1 native degree-one solvers have only q states of information or that their SAT behavior is DFA-like.
+
+Thus the remaining proof-sensitive question must exploit actual working memory/trace and a fast method for **any** witness at exact offending earlier key. Enlarging a finite trie menu, iterating fresh witnessed escapes, or applying a generic program fixed point cannot by itself remove HALF-GAP. This negative theorem does not conflict with ROOT1279 restricted nonproof, because its hypotheses (one common finite menu across all candidate machines) explicitly exclude B. It does not prove absence of all-proof bounded menus or standard independence of D_old under P≠NP.
+
+## Verification
+
+FoolingSet.lean: four supporting theorems (bounded distinct list length, actual q+1-state collision, diagonal-reject or crossed-accept disjunction, chronological suffix equality) fresh Lean4.26.0, only standard axioms. RawPairs.lean: five exact pinned source theorems above; PaperII.lean freshly compiled to temporary olean, RawPairs replay only standard axioms and no sorryAx. Logs saved. Native first terminal, physical blank work rows and packed original clock are reused from ROOT1279's fresh verified theorem, not rebuilt here. Uniform external FP refuter construction is the mathematical composition of these components; no full object-PV proof or general KPT extraction formalization is claimed.
+
+## A1282.5 — ATG/rank interpretation and quantitative sound-menu miss bound
+
+Let the assignment family now have arbitrary N≤2^b distinct vectors, and form the N×N raw SAT truth tensor flattening for the same separated prefixes and suffixes. It is exactly the identity matrix I_N over every field, by the pinned unit-clause argument. A q-state compiled DFA's acceptance matrix A factors through its finite state space:
+
+    U_{i,s}=1 iff fold_δ(0,P(a_i))=s,
+    V_{s,j}=1 iff acc(fold_δ(s,P(a_j)))=YES,
+    A=UV.
+
+Each row of U has exactly one 1, so this is an exact arithmetic factorization over **every** field, including characteristic two. Rank(A)≤q. If DFA is sound on the legal family, A is diagonal with some 1s and remaining 0s; number of correctly accepted witnessed diagonal keys is exactly rank(A)≤q. Thus among N explicit satisfiable diagonals, at least N−q are missed, and uniformly choosing witnessed diagonal index succeeds in finding a rejected SAT key with probability ≥1−q/N. For N=2^b this can be arbitrarily close to 1 for b large relative to log q, with known simple witnesses. For arbitrary unsound DFA, rank(I_N−A)≥N−q by rank subadditivity. Each erroneous entry contributes a rank-one coordinate matrix, so at least N−q classification errors among the N² legally encoded raw pairs.
+
+This is a concrete SAT-specific tensor flattening manifestation of the finite-state information bottleneck; the algorithm above deterministically locates an error in the N=q+1 case without computing matrix rank or needing all N² entries. It adds a quantitative calibration to the finite-menu theorem, not a lower bound for general work-tape solvers, and the rank method itself is classical finite automata/communication complexity. The verification is mathematical, separate from the nine Lean component declarations.

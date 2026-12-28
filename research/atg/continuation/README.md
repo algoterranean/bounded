@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1281_C1288 synthesis](C1281_C1288/SYNTHESIS.md) — total-at-scale proof-induced dream-breaker, exact same-key lift, native deadline adapter.
+
 - [C1273_C1280 synthesis](C1273_C1280/SYNTHESIS.md) — finite-branch HALF-GAP, dream-breaker correction, exact native DFA, and speedup barriers.
 
 - [C1265_C1272 synthesis](C1265_C1272/SYNTHESIS.md) — weaker conditional premise, exact decomposition, relative barriers, compiler progress.

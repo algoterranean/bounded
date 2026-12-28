@@ -1,3 +1,13 @@
+# Cycle 1288 — proof-induced total dream-breaker and same-key downward lift
+
+- [Loop 1281–1288 synthesis](continuation/C1281_C1288/SYNTHESIS.md), [30 claim records](continuation/C1281_C1288/MASTER_CLAIMS.csv), [X1288 audit](continuation/C1281_C1288/X1288/NOTE.md).
+- ROOT1287 hypothetical old negation proof implies total-at-every-large-scale witnessed counterexample sampler against each fixed FP or fixed T_iter finder, using same actual self-code, exact original clock and finite record recursion. Variable-length output >log d, not all prescribed exact lengths. Uniform clock-independent honest generator impossible by self-feedback; neither BTW nor B_A meets impossible bounds. Alternate conditional premise no such total generator for some A.
+- L1281/G1283/Z1286 precise finite seed, earlier actual failure, checked downward edge and witness lift to SAME original raw query yields early FP/T_iter recovery on all reachable masked targets, replacing HALF-GAP at those stages. Actual general KPT edge remains unproved. R1285 generalized BTW moving-window dream-breaker to fixed-level T_iter; P≠NP fast SAT branch independence already, hard branch i.o. hard-pair sampler, not same-key lift.
+- A1282 exact code-visible single-query refuter for all finite native DFA classifiers, q+1 short unit-CNF fooling-set, rank N truth matrix vs q acceptance factor. E1284 genuine original three-way native deadline adapter separates valid time-zero trace from real YES/NO Term.
+- Fresh 38 source theorem declarations, eight concrete native verdict controls, 20,363 inverse-window arithmetic controls. No full independence formalization. No GitHub push.
+
+---
+
 # Cycle 1280 — proof-specific finite-menu escape and wider HALF-GAP independence
 
 - [Loop 1273–1280 synthesis](continuation/C1273_C1280/SYNTHESIS.md), [30 claim records](continuation/C1273_C1280/MASTER_CLAIMS.csv), [X1280 audit](continuation/C1273_C1280/X1280/NOTE.md).
