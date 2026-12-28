@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1601_C1608 synthesis](C1601_C1608/SYNTHESIS.md) — ordinary cofinal protected saturation and proof-source normalization.
+
 - [C1593_C1600 synthesis](C1593_C1600/SYNTHESIS.md) — causal anticipation, actual prime-power witness density and signed source minorants.
 
 - [C1585_C1592 synthesis](C1585_C1592/SYNTHESIS.md) — universal arithmetic witness menus, symbolic prefix replay and delayed-upgrade density.

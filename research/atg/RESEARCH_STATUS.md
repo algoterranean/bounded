@@ -1,3 +1,12 @@
+# Cycle 1608 — Ordinary cofinal protected saturation and proof-source normalization
+
+- [Loop 1601–1608 synthesis](continuation/C1601_C1608/SYNTHESIS.md), [8 claims](continuation/C1601_C1608/MASTER_CLAIMS.csv), [independent X1608 audit](continuation/C1601_C1608/X1608/AUDIT.md).
+- R1604 NP≠coNP ordinary cofinal protected-family saturation: all negative keys have ordinary guarded proof-certified transport to nested omitted B_c=A OR bounded EF-proof search; no represented EF proof of A and ordinary PV extension witnesses it. No single seed/code or standard embedding inferred.
+- D1601 actual guarded proof-term witness erasure and coNP-hard semantic invariance check; G1602 mechanical speculative affine output chart extraction; ROOT1607 saturated symbolic polarity decoder gives reversible shortening and ordinary proof-level version if object saturation/compiler facts proved. A1605 and Z1603 actual padded proof barriers to robust all-prefix absence or blanket recovery density; not minimum-proof barrier.
+- L1606 stronger actual loglog causal cutoff excludes quasiP finders, studied stretched E-hardness handles inverse-quasiP randomized success, and unconditional promised branching program case. Parallel local route remains. No remote push/no conventional independence.
+
+---
+
 # Cycle 1600 — Actual causal anticipation and prime-power density
 
 - [Loop 1593–1600 synthesis](continuation/C1593_C1600/SYNTHESIS.md), [8 claims](continuation/C1593_C1600/MASTER_CLAIMS.csv), [independent X1600 audit](continuation/C1593_C1600/X1600/AUDIT.md).
