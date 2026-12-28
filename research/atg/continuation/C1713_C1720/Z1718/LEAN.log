@@ -1,0 +1,4 @@
+'Z1718.local_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1718.descend_sound' does not depend on any axioms
+'Z1718.omitted_target' does not depend on any axioms
+'Z1718.old_negative_lock' does not depend on any axioms

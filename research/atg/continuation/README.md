@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1713_C1720 synthesis](C1713_C1720/SYNTHESIS.md) — external standard-degree target, fixed-verifier obstacles, guarded DAG.
+
 - [C1705_C1712 synthesis](C1705_C1712/SYNTHESIS.md) — paired protected coNP models under OWF or nonuniform SAT hardness; stronger theory partial extensions.
 
 - [C1697_C1704 synthesis](C1697_C1704/SYNTHESIS.md) — all-model existential-elementary coNP verifier extension and Π₂-open conservation; standard-degree boundaries.

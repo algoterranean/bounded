@@ -1,3 +1,12 @@
+# Cycle 1720 — External standard-degree clarification and guarded verifier obstacles
+
+- [Loop 1713–1720 synthesis](continuation/C1713_C1720/SYNTHESIS.md), [8 claims](continuation/C1713_C1720/MASTER_CLAIMS.csv), [independent X1720 audit](continuation/C1713_C1720/X1720/AUDIT.md).
+- Patrick explicitly prioritizes positive model with externally fixed standard polynomial degree. ROOT1719 exact fixed-degree safe sentence; negative model refutes every k; positive under standard NP≠coNP remains open. New code/data necessarily required in ∃-elementary positive extension of strong negative model. Under P=NP U_FP proves fixed k, constant-nondeterminism verifier independence iff P≠NP, not original D. U_b^1 proves NCO_safe iff actual NP=coNP.
+- A1713 fixed-degree relative-safety proof already implies original uniform relative cert bound; succinct format not a shortcut. D1714 OWF mask requires extensively missing ambient records in restricted model extensions. L1715/Z1718 genuine guarded DAG verifier with root safety; uniform guard coverage unproved. G1716 table may miss new negative at every entry; effective saturated cover criterion. R1717 AIOWF/i.o. OWF alternate sufficient premises; standard P≠NP alone open.
+- Future loop focus standard-degree positive model, not alternate internal-degree variants. No push.
+
+---
+
 # Cycle 1712 — Protected coNP pair under OWF or NP⊄P/poly
 
 - [Loop 1705–1712 synthesis](continuation/C1705_C1712/SYNTHESIS.md), [8 claims](continuation/C1705_C1712/MASTER_CLAIMS.csv), [independent X1712 audit](continuation/C1705_C1712/X1712/AUDIT.md).
