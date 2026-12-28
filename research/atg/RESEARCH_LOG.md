@@ -1,3 +1,12 @@
+# Cycle 1488 — Independent signed normalizations and stable arithmetic operation maps
+
+- [Loop 1481–1488 synthesis](continuation/C1481_C1488/SYNTHESIS.md), [13 claims](continuation/C1481_C1488/MASTER_CLAIMS.csv), [independent X1488 audit](continuation/C1481_C1488/X1488/NOTE.md).
+- G1481 actual source forest endpoint involutions, A1482 signed actual terminal repair flow, E1486 actual nested affine local characters: source-derived small anchor and strict multi-prime A1 on restricted positive classes without finding successful assignment. Elementary matching/repair/conditional counts also prove these calibrations. ROOT1487 robust boundary moment count and genuine fixed-code source #SAT hardness; arbitrary standard finite diagram mass not cheap.
+- L1484 global p-integral oblique Eq projection residual maps ≤4 (two input differences ≤8), arbitrary singular changes, bounded-word operations. Z1485 robust companion decoding with constant p-unit residual map cost. Need strict initial residuals from arbitrary ordinary E proof diagrams.
+- R1483 adaptive packed hard banks under OWF or NP⊄P/poly and same-code indexed repair; new keys and recompilation fixed point remain. Next prioritize actual ATA ordinary-proof source normalization and approximate nonstandard models, not more only-known-feasible toy variants. No independence or push.
+
+---
+
 # Cycle 1480 — Genuine ATA source calibration and signed failure type comparison
 
 - [Loop 1473–1480 synthesis](continuation/C1473_C1480/SYNTHESIS.md), [13 claims](continuation/C1473_C1480/MASTER_CLAIMS.csv), [independent X1480 audit](continuation/C1473_C1480/X1480/NOTE.md).

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1481_C1488 synthesis](C1481_C1488/SYNTHESIS.md) — independent signed source normalizations, stable arithmetic maps and nested source hardness.
+
 - [C1473_C1480 synthesis](C1473_C1480/SYNTHESIS.md) — genuine ATA source calibration, signed failure types, arithmetic operation barriers.
 
 - [C1465_C1472 synthesis](C1465_C1472/SYNTHESIS.md) — ordinary equational noncollapse, coherent protected prime ideals, actual positive feasibility.

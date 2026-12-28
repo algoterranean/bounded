@@ -1,0 +1,2 @@
+'conserveTransfer' depends on axioms: [propext, Quot.sound]
+'cancelPair' depends on axioms: [propext, Quot.sound]

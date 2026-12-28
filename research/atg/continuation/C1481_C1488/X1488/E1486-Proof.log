@@ -1,0 +1,8 @@
+'ATG.PaperII.SignedParity1486.flat_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SignedParity1486.signature_inverse' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.unsignature_inverse' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.lookup_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SignedParity1486.flip_first' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.flip_second' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.flip_third' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.closing_parity' does not depend on any axioms

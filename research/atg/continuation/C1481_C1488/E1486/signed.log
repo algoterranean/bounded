@@ -1,0 +1,13 @@
+N=1: ranks {2: 4, 3: 4, 5: 4} of 6, b=12
+N=2: ranks {2: 16, 3: 16, 5: 16} of 36, b=12
+N=3: ranks {2: 64, 3: 64, 5: 64} of 216, b=12
+N=4: ranks {2: 256, 3: 256, 5: 256} of 1296, b=12
+N=5: ranks {2: 1024, 3: 1024, 5: 1024} of 7776, b=12
+N=6: ranks {2: 4096, 3: 4096, 5: 4096} of 46656, b=12
+N=7: ranks {2: 73728, 3: 73728, 5: 73728} of 279936, b=24
+N=8: ranks {2: 327680, 3: 327680, 5: 327680} of 1679616, b=24
+N=9: ranks {2: 1441792, 3: 1441792, 5: 1441792} of 10077696, b=24
+boundary controls=384; actual first failure sizes=[8, 4, 2]; passing source mass=2/16
+anchor diag (16, 16, 16, 16, 16, 16) norm 96
+failure block diag [(32768, 32768, 0, 0, 0, 0), (0, 0, 2125764, 2125764, 0, 0), (0, 0, 0, 0, 488281250, 488281250)]
+incompatible closure fourth block (-32752, -32752, -2125748, -2125748, -488281234, -488281234) valuations [1, 0, 0] rank6: type-discard strictness fails
