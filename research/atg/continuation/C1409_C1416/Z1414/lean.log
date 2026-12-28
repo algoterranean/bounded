@@ -1,0 +1,5 @@
+'Z1414.forced_first_pass' depends on axioms: [propext]
+'Z1414.forced_yes_lifts' depends on axioms: [propext]
+'Z1414.forced_no_lifts' depends on axioms: [propext]
+'Z1414.only_upgrade_failure' depends on axioms: [propext]
+'Z1414.old_pass_on_upgrade_is_yes' depends on axioms: [propext]

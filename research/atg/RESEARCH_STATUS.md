@@ -1,3 +1,13 @@
+# Cycle 1416 — High-degree tensor-catalog refutation recognition and exact PH prefix scope
+
+- [Loop 1409–1416 synthesis](continuation/C1409_C1416/SYNTHESIS.md), [17 claims](continuation/C1409_C1416/MASTER_CLAIMS.csv), [X1416 audit](continuation/C1409_C1416/X1416/NOTE.md).
+- ROOT1415.5 [actual FP tensor catalog algorithm](continuation/C1409_C1416/ROOT1415/TENSOR_CATALOG.md): implicit coefficient row-span DP and exact Boolean local multiplication, sound polynomial-size linearized catalog saturation even high terminal degree. Requires source-generated explicit catalog; no arbitrary EF degree/rank inference. G1411 dynamic PC splitting and weighted extension bound.
+- ROOT1415/R1412 supplied prefix coNP, guessed varying-key negative history Σ₂, certified terminal NP; conditional actual winning graft demonstrates generic intermediate negative cert completeness collapses PH. Earlier two-query sufficient premise incompatible PH noncollapse, bare windows separate.
+- A1409 ordinary-PV symbolic source proof checker and reflection boundary, R1412 actual uniform bounded EF product/interpolation condition, Z1414 first-force-pass round elimination unless later valid same-key upgrade. L1410 balanced marker oracle variant still EXP=NP collapse.
+- E1413 actual 18-state native mode driver, q+3 pulse width mode detection after raw cursor rewind; cleanup/full integration remains. 61 Lean declarations fresh and replayed. Focus #1–4, no push.
+
+---
+
 # Cycle 1408 — OWF relativization barrier and source normalization limits
 
 - [Loop 1401–1408 synthesis](continuation/C1401_C1408/SYNTHESIS.md), [18 claims](continuation/C1401_C1408/MASTER_CLAIMS.csv), [X1408 audit](continuation/C1401_C1408/X1408/NOTE.md).

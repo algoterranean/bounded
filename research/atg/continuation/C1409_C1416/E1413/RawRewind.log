@@ -1,0 +1,4 @@
+'ATG.PaperII.RawRewind1413.joined_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawRewind1413.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawRewind1413.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawRewind1413.joined_run' depends on axioms: [propext, Classical.choice, Quot.sound]

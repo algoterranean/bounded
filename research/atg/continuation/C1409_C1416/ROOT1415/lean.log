@@ -1,0 +1,3 @@
+'ROOT1415.guessed_prefix_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1415.supplied_prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1415.graft_preserves_win' depends on axioms: [propext, Classical.choice, Quot.sound]
