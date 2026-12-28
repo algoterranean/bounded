@@ -1,0 +1,25 @@
+==== A1417/TerminalFrontier.lean
+'boolean_local_product_gf3' does not depend on any axioms
+'modus_ponens_violation_gf3' depends on axioms: [propext]
+'terminal_state_factor' does not depend on any axioms
+'saturated_vanishing_refutes' does not depend on any axioms
+==== ROOT1423/WidthBarrier.lean
+'ROOT1423.phase3_inverse' depends on axioms: [propext]
+'ROOT1423.phase4_inverse' does not depend on any axioms
+'ROOT1423.phase4_primitive' does not depend on any axioms
+'ROOT1423.phase_selector4' depends on axioms: [propext]
+'ROOT1423.selector_rank_bound' depends on axioms: [propext, Quot.sound]
+'ROOT1423.selector_rank_bound2' depends on axioms: [propext, Quot.sound]
+'ROOT1423.centroid_component' depends on axioms: [propext, Quot.sound]
+==== ROOT1423/ExtensionCatalog.lean
+'ROOT1423Ext.mp_gate_identity' depends on axioms: [propext]
+'ROOT1423Ext.mp_gate_identity2' depends on axioms: [propext]
+'ROOT1423Ext.restrict_coherence' does not depend on any axioms
+'ROOT1423Ext.sound_extension_transport' does not depend on any axioms
+==== Z1420/Repair.lean
+'Z1420.freshness' depends on axioms: [propext]
+'Z1420.forced_first' depends on axioms: [propext]
+'Z1420.cached_no_upgrade' depends on axioms: [propext]
+'Z1420.safe_negative' depends on axioms: [propext]
+'Z1420.reuse' depends on axioms: [propext]
+'Z1420.append_class' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PaperII.ModeCleanLink1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+35c88b8e12a1c45194052200cb3434388c62ee6e3791cf23fb4b66ec9ead81aa  E1422/ModeCleanLink.lean
+c794c8553c861a6e9dd3e7b09db61919e5cadfc69a028f02a89dc29478c3ce37  E1422/ModeCleanup.lean
+f66339083dec36dae842bb17c105bb14c43628b2893acb511e5792ec86a70910  E1422/ModeLive.lean
+42af9730260efbe29b4d5b5fde8b715a304e3b85e488e3b10c0fcb83ddf94e99  E1422/ResourceBudget.lean
+==== ModeCleanup
+'ATG.PaperII.ModeCleanup1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== ModeLive
+'ATG.PaperII.ModeLive1422.joined_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.scan_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.extra_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.mode_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== ResourceBudget
+'ATG.PaperII.ResourceBudget1422.stage_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ResourceBudget1422.final_width' depends on axioms: [propext]
+==== ModeCleanLink
+'ATG.PaperII.ModeCleanLink1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

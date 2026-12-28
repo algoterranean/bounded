@@ -1,0 +1,2 @@
+'ATG.PaperII.ResourceBudget1422.stage_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ResourceBudget1422.final_width' depends on axioms: [propext]

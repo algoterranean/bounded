@@ -1,0 +1,6 @@
+'Z1420.freshness' depends on axioms: [propext]
+'Z1420.forced_first' depends on axioms: [propext]
+'Z1420.cached_no_upgrade' depends on axioms: [propext]
+'Z1420.safe_negative' depends on axioms: [propext]
+'Z1420.reuse' depends on axioms: [propext]
+'Z1420.append_class' depends on axioms: [propext, Quot.sound]

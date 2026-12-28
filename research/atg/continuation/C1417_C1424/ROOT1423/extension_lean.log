@@ -1,0 +1,4 @@
+'ROOT1423Ext.mp_gate_identity' depends on axioms: [propext]
+'ROOT1423Ext.mp_gate_identity2' depends on axioms: [propext]
+'ROOT1423Ext.restrict_coherence' does not depend on any axioms
+'ROOT1423Ext.sound_extension_transport' does not depend on any axioms

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1417_C1424 synthesis](C1417_C1424/SYNTHESIS.md) — constructive tensor specialization and PH output-refinement barriers.
+
 - [C1409_C1416 synthesis](C1409_C1416/SYNTHESIS.md) — high-degree ATG tensor-catalog recognition, exact PH prefix barrier.
 
 - [C1401_C1408 synthesis](C1401_C1408/SYNTHESIS.md) — uniform OWF-compatible oracle refuter, generic prefix-normalization obstacles.

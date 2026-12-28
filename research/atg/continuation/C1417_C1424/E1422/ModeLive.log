@@ -1,0 +1,4 @@
+'ATG.PaperII.ModeLive1422.joined_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.scan_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.extra_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.mode_live' depends on axioms: [propext, Classical.choice, Quot.sound]

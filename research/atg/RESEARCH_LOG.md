@@ -1,3 +1,12 @@
+# Cycle 1424 — Source-specific geometry and PH refinement scope
+
+- [Loop 1417–1424 synthesis](continuation/C1417_C1424/SYNTHESIS.md), [14 claims](continuation/C1417_C1424/MASTER_CLAIMS.csv), [independent X1424 audit](continuation/C1417_C1424/X1424/NOTE.md).
+- Exact TT catalog recognition; G1418 constructive restriction basis or explicit overflow minor (arbitrary interleaving), resolution pools and high-degree parity catalog. ROOT1423 all adaptive single-layout TT/tree width obstruction, finite-characteristic residue selector, and public coherent extension-gate specialization dictionary bypasses expansion when proof-source prefix supports logarithmic.
+- R1419 PH barrier even for nondeterministic bounded-output terminal normalization and nonuniform unique selector; Z1420 two-round finite-injury repair for bounded canonical-key drift. No generic minimum-W normal form; no conventional independence under the four active hypotheses yet.
+- E1422 actual 26-state mode/controller cleanup plus flag and resource bound; true-origin linkage remains. 63 fresh Lean checks independently replayed, no sorryAx, not full object-theory proof. Prioritize #1 and #4 as direct proof-to-collapse objectives; keep all four active; no push.
+
+---
+
 # Cycle 1416 — High-degree tensor-catalog refutation recognition and exact PH prefix scope
 
 - [Loop 1409–1416 synthesis](continuation/C1409_C1416/SYNTHESIS.md), [17 claims](continuation/C1409_C1416/MASTER_CLAIMS.csv), [X1416 audit](continuation/C1409_C1416/X1416/NOTE.md).

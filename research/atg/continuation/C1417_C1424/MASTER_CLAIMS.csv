@@ -1,0 +1,15 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1417.1,1,A,X,Source-specific terminal frontier,"ROOT1415,G1411",common-order log live terminal frontier EF source,Polynomial TT state-indicator catalog spans every hidden prefix restriction,A1417/NOTE.md
+G1418.1,1,G,X,Output-sensitive catalog extraction,"ROOT1415,L1421",explicit common-order ROABP and cap,Exact restriction-span basis or verified larger evaluation minor in FP,G1418/NOTE.md
+G1418.2,1,G,X,Bounded alternation source,"G1418.1",constant number prefix runs and polynomial bond width,Public polynomial restriction-span generator,G1418/NOTE.md
+G1418.3,1,G,X,Resolution catalog,"ROOT1415",public polynomial clause pool with projected resolution,Sound FP rank-one negative recognizer,G1418/NOTE.md
+G1418.4,1,G,X,High-degree parity contradiction,"ROOT1415",recognized bounded-width odd-charge parity CNF,Explicit polynomial rank-two proof catalog bypasses ordinary fixed-degree PC,G1418/NOTE.md
+L1421.1,1,L,X,Implicit TT negative recognition,"ROOT1415",common-order explicit TT catalogs,FP exact quotient-product and coefficient span closure,L1421/NOTE.md
+L1421.2,1,L,X,Hidden prefix extraction,"L1421.1",bounded prefix-interface dimension,Public catalog spans hidden prefix substitutions; interleaved equality barrier,L1421/NOTE.md
+R1419.1,1,R,X,Terminal output multiplicity barrier,"ROOT1391,G1403",hypothetical winning W and arbitrary NP transducer,Sound complete generic NP bounded-output refinement collapses PH,R1419/NOTE.md
+R1419.2,1,R,X,Nonuniform selector PH barrier,"R1419.1",generic polynomial nonuniform nondet unique selector,Positive tournament advice yields coNP subset NP/poly and PH collapse,R1419/NOTE.md
+Z1420.1,1,Z,X,First-upgrade finite injury,"Z1414,L1394,ROOT1415",hypothetical two-round winner and bounded class drift plus resource envelope,Public witness-table updates yield shorter winner; absolute guard compatible,Z1420/NOTE.md
+E1422.1,1,E,X,Actual native mode cleanup,"E1413,E1397",oriented body-cursor source and legal q,26 live states 936 rows restore unary width and store mode flag,E1422/NOTE.md
+ROOT1423.1,1,ROOT,X,All-order graph residue selector width barrier,"ROOT1415,G1418",bounded-degree edge expander and any finite field,Exponential single-layout TT and subcubic tree bond dimension for linear-sized Boolean circuit,ROOT1423/NOTE.md
+ROOT1423.2,1,ROOT,X,Extension-variable specialization catalog,"R1412,A1417,G1418",actual uniformly generated EF source with log boundary support,FP fixed-degree PC in public conservative extension coordinates certifies terminal negative F without hidden prefix,ROOT1423/EXTENSION_CATALOG.md
+X1424.1,1,X,X,Independent audit,,stated checked scopes,Source-specific partial results verified; no general source coverage,X1424/NOTE.md
