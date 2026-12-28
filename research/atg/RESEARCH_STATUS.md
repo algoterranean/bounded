@@ -1,3 +1,12 @@
+# Cycle 1472 — Ordinary equational noncollapse and positive model preparation
+
+- [Loop 1465–1472 synthesis](continuation/C1465_C1472/SYNTHESIS.md), [13 claims](continuation/C1465_C1472/MASTER_CLAIMS.csv), [independent X1472 audit](continuation/C1465_C1472/X1472/NOTE.md).
+- L1469 exact ordinary PV₁+D consistency iff finite E diagrams never force 0=1 (characteristic equations, fresh Skolem mixing, pure selector quotient). R1466 coherent protected maximal-prime-ideal U-hull under P≠NP; solver on all old keys by compactness, new keys unresolved.
+- ROOT1471 rank/p-adic approximate ordinary diagrams and genuine A1 mapped residual compression sufficient criterion; actual positive sparse-code mass from joint query entropy even with full code reads. A1467 lazy real DFA field budget. G1465 actual bounded-frontier modular solver, Z1468 affine-residual solver. E1470 actual nested pair-specific witness experiment; formula-only cache can lose fixed-code realizability.
+- 27 Lean independently replayed, no sorryAx. Next prioritize actual ordinary finite E approximate matrix/adelic models, shared code-generated keys, exact pair coherence. No conventional independence claim or push. Patrick asked to keep going.
+
+---
+
 # Cycle 1464 — Strategic pivot to direct positive finite model consistency
 
 - [Loop 1457–1464 synthesis](continuation/C1457_C1464/SYNTHESIS.md), [13 claims](continuation/C1457_C1464/MASTER_CLAIMS.csv), [independent X1464 audit](continuation/C1457_C1464/X1464/NOTE.md).

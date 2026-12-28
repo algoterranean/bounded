@@ -1,0 +1,13 @@
+==== G1465
+raw exact counts, prime residues, witness searches, connected paths: 480 1489 480 5
+actual native fixture distinct replies, serialized rows, repeated consistency: 3 46656 1
+==== R1466
+0 (2, 1, 9)
+1 (3, 2, 27)
+2 (6, 4, 729)
+==== A1467
+500 lazy constructions; 2000 preserved trajectories; 24000 preserved field read values
+==== Z1468
+1050 exact residual-vs-bruteforce controls; 50 affine-inflation controls; 2 prime-rank checks; 1 false-local-consistency check
+==== L1469
+4368 selector identities; 6 maximal quotient tests; one omitted-mixing countermodel; 115261 congruence controls; 4500 modular path/dual controls

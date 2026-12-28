@@ -1,0 +1,26 @@
+bounded-repro/research/atg/continuation/C1465_C1472/E1470/Diagram.lean:67:48: warning: This simp argument is unused:
+  hN
+
+Hint: Omit it from the simp argument list.
+  simp [hN̵,̵h̵v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+bounded-repro/research/atg/continuation/C1465_C1472/E1470/Diagram.lean:67:51: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  simp [hN,̵h̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+(7, 6, true)
+(872, 935, 22, 22)
+(true, true)
+true
+false
+false
+true
+(true, true)
+false
+true
+'ATG.PaperII.FiniteDiagram1470.Q_factor' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FiniteDiagram1470.next_congruence' depends on axioms: [propext, Quot.sound]

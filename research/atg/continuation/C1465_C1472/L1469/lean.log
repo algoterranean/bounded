@@ -1,0 +1,6 @@
+'Selector1469.thetaOne_equiv' does not depend on any axioms
+'Selector1469.thetaZero_equiv' does not depend on any axioms
+'Selector1469.intersection_diagonal' does not depend on any axioms
+'Selector1469.binary_compat_one' does not depend on any axioms
+'Selector1469.binary_compat_zero' does not depend on any axioms
+'Selector1469.purity_of_max_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]

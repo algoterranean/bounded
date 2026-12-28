@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1465_C1472 synthesis](C1465_C1472/SYNTHESIS.md) — ordinary equational noncollapse, coherent protected prime ideals, actual positive feasibility.
+
 - [C1457_C1464 synthesis](C1457_C1464/SYNTHESIS.md) — strategic pivot to positive finite model consistency and adelic tensor amplification.
 
 - [C1449_C1456 synthesis](C1449_C1456/SYNTHESIS.md) — graded hard minimum paths, actual transformed neutral obstruction.
