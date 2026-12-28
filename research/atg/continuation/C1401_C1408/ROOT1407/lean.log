@@ -1,0 +1,4 @@
+'ROOT1407.two_round_refuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1407.marker_assignment_preserves_old' depends on axioms: [propext]
+'ROOT1407.pointer_strict_length' does not depend on any axioms
+'ROOT1407.no_short_pointer' does not depend on any axioms

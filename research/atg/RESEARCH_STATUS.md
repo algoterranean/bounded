@@ -1,3 +1,13 @@
+# Cycle 1408 — OWF relativization barrier and source normalization limits
+
+- [Loop 1401–1408 synthesis](continuation/C1401_C1408/SYNTHESIS.md), [18 claims](continuation/C1401_C1408/MASTER_CLAIMS.csv), [X1408 audit](continuation/C1401_C1408/X1408/NOTE.md).
+- ROOT1407 oracle-gate variant: persistent marker + padded actual trace pointer oracle, ordinary uniform OWF^O yet U_FP^O proves ¬D^O via fixed two rounds (standard P^O≠NP^O). This blocks generic relativizing stronger-theory OWF proof, not unrelativized ordinary PV1; NP^O=EXP^O collapses PH, no NP≠coNP calibration, nonuniform hardness not established.
+- R/L/Z genuine short terminal-prefix graft can be NP-search-hard under standard premises if hypothetical W exists; prefix-minimal by truncation, not globally minimum learner. G weaker canonical-class and reachable-pair source decoders; generic selector would decide SAT. L/Z actual negative recognizer/decoder combination one-round reduction, residual coverage open.
+- A length-stratified proof cert, near-threshold minimum L+1; R extends Yap PH-collapse criterion to total polynomial repair DAG coverage, unproved. E actual binary ripple pulse mode arithmetic, controller pending. 50 new Lean declarations.
+- Next nonrelativizing source normalization/PH or NP≠coNP direct proof, or different oracle construction avoiding single verdict leak; active 1–4, no push.
+
+---
+
 # Cycle 1400 — Proof-local witness extension, finite injury and round elimination
 
 - [Loop 1393–1400 synthesis](continuation/C1393_C1400/SYNTHESIS.md), [17 claims](continuation/C1393_C1400/MASTER_CLAIMS.csv), [X1400 audit](continuation/C1393_C1400/X1400/NOTE.md).

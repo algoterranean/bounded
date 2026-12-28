@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1401_C1408 synthesis](C1401_C1408/SYNTHESIS.md) — uniform OWF-compatible oracle refuter, generic prefix-normalization obstacles.
+
 - [C1393_C1400 synthesis](C1393_C1400/SYNTHESIS.md) — proof-local negative certificate, finite injury, reversible round elimination.
 
 - [C1385_C1392 synthesis](C1385_C1392/SYNTHESIS.md) — canonical component repair, terminal-image proof certificate, PH noncollapse.
