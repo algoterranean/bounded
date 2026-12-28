@@ -15,7 +15,7 @@ theorem missing_cell {I C W : Type}
     exact Classical.byContradiction (fun hn => h ⟨i, hn⟩)
   exact no (complete w valid hAll)
 
-theorem positive_only_sound {I B W : Type} 
+theorem positive_only_sound {I B W : Type}
     (T : I → B → Bool) (Val : I → B → W → Prop) (get : I → B → W)
     (sound : ∀ i b, T i b = true → Val i b (get i b))
     (b : B) (rows : ∀ i, T i b = true) :
