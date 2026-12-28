@@ -1,0 +1,6 @@
+'rank_no_self' does not depend on any axioms
+'rank_no_two_cycle' does not depend on any axioms
+'rank_path_bound' depends on axioms: [propext, Quot.sound]
+'canonical_transfer' does not depend on any axioms
+'rank_candidate_transfer' does not depend on any axioms
+'ranked_failure_hard_only' does not depend on any axioms

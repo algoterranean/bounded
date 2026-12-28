@@ -1,3 +1,13 @@
+# Cycle 1360 — relative hard-anchor certificates and safe resource threshold
+
+- [Loop 1353–1360 synthesis](continuation/C1353_C1360/SYNTHESIS.md), [24 claim records](continuation/C1353_C1360/MASTER_CLAIMS.csv), [X1360 audit](continuation/C1353_C1360/X1360/NOTE.md).
+- ROOT1359 any internally UNSAT key in existentially closed hard-anchor-tail model admits exact finite open diagram witness transport to future hard g; relative-negative parameter menu mixed solver adds genuine bounded NO records. Same shared computational hull e.c. relative to anchor would give full D_out→D, but not shown. L1354 relative negatives beyond hard family ranges, true future witness attribution avoids code-dependent patch labels.
+- A1353 any safe unary b with d≤fixed power log b yields unrestricted actual record closure in maximal Safe hull; no threshold attainment proved. R1356 actual finite-test scheduler preserves positive/hard-family coverage under below-fallback safe resource enlargement, τ first universal Bad-discovery stage characterizes B. G1355 short-tag outside-hard ambient-positive negative key and actual unsafe fixture (not full mixed); Z1358 actual lower-rank and explicit bounded cyclic/self record-oracle mixed closure.
+- E1357 true raw q header to q+1 registers and linked first half pass genuine 4q+9 endpoint, 21 checked source declarations; 37 checks overall across six files, reset restored exact prior checkpoint.
+- User 08:03 ET: one additional widely accepted/minimal theoretical assumption acceptable. Next prioritize standard assumption (NP≠coNP, OWF or other independently motivated plausible weaker variants) and derive actual conventional independence, compare existing sufficient routes; HALF-GAP not consensus. No push.
+
+---
+
 # Cycle 1352 — exact safe unary record-fuel boundary and actual negative obstructions
 
 - [Loop 1345–1352 synthesis](continuation/C1345_C1352/SYNTHESIS.md), [29 claim records](continuation/C1345_C1352/MASTER_CLAIMS.csv), [X1352 audit](continuation/C1345_C1352/X1352/NOTE.md).

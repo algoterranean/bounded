@@ -1,0 +1,32 @@
+import csv,pathlib
+p=pathlib.Path(__file__).resolve().parent
+headers=['id','version','owner','reviewers','classification','dependencies','hypotheses','conclusion','record']
+rows=[]
+def add(i,o,cl,de,h,c): rows.append([i,'1',o,'X(self)' if o=='L' else 'X',cl,de,h,c,i.split('.')[0]+'/NOTE.md'])
+add('A1353.2','A','Sufficient safe-resource threshold','ROOT1351','Safe unary b with d≤fixed power of log b','Every literal clock/actual record bounded QP in explicit data; full D_out')
+add('A1353.3','A','Exact necessary safe-cut confinement','A1353.2','Hypothetical winning unrestricted proof','No safe fuel above fixed exponential powers of d; inverse iterated bounds')
+add('A1353.4','A','Resource-repackaging limitation','A1353.2','Unsafe decoder on same resource index','Repackaged family admits finder itself, not automatically hard')
+add('L1354.1','L','Relative-negative witness transport','ROOT1343,R1332','Open guard and true universal future hard-witness lift','Internal negative under omitted hard tail, not absolute UNSAT')
+add('L1354.2','L','Mixed relative-negative same-code closure','L1354.1,ROOT1343','Finite recognizers; actual valid failures transport future g','Bounded true R for relative negatives, direct no-small-patch attribution')
+add('L1354.3','L','Outside-hard-range guarded domain','L1354.2','Guarded conjunction/padding/geometric projection','Exact relative NO records may cover keys not hard-family images')
+add('G1355.1','G','Safe short hard witness tags','G1347','λ min witness Kt, tag length floor sqrt λ','No fixed Titer consumer in m+tag produces witness')
+add('G1355.2','G','Full Titer-hull hard-range avoidance','G1355.1','Tagged witness-equivalent actual raw keys, countable hard families','Choose safe tag; ambient positive/internal negative outside all hard ranges')
+add('G1355.3','G','Actual outside-range unsafe-record fixture','R1348,G1355.2','Short G NO, tagged interior G witness before other NO','Specific missing genuine R unsafe to adjoin; not full mixed ambient C_g')
+add('G1355.4','G','Protected-domain transport obstruction','G1355.2,ROOT1343','Two-way old-parameter valid witness maps','Remaining ambient-positive negative cannot be equivalent to protected key')
+add('R1356.1','R','Exact unary safe-cut scalar','ROOT1351','Actual generated ultrapower and first Bad discovery stage τ','Safe iff every fixed Titer(p+b) clock < τ')
+add('R1356.2','R','Concrete mixed scheduler ultrapower','R1340,ROOT1343','Finite early tests, genuine long fallback, universal fair resource search','Actual finite repair constructs mixed H with q clocks below fallback')
+add('R1356.3','R','Safe below-fallback enlargement preserves mixed closure','R1356.2,ROOT1351','Safe b all fixed Titer(q+b) below S','Positive/hard-family records survive enlarged H, negative fallback remains')
+add('E1357.1','E','Lean actual raw state-count loader','E1349,E1341','Raw original 1^q0 descriptor','Physical q+1 unary register, exact first terminal 2q+3')
+add('E1357.2','E','Lean native original header-plus-halve link','E1357.1,E1349','Legal old raw header from true origin','Actual first half pass no preload, exact endpoint 4q+9')
+add('Z1358.1','Z','Actual ranked record-oracle commitment','ROOT1343','Fixed common raw key rank, finite lower-rank adaptive actual records','Source certificate using genuine records')
+add('Z1358.2','Z','Native recursion with literal clock','Z1358.1','Strict rank depth and physical resource cap','Uniform finite actual replay within fixed Titer')
+add('Z1358.3','Z','Mixed ranked closure consistency','Z1358.2,ROOT1335','Only hard witnessed failures patched','Compactness simultaneous actual long lower-rank record coverage')
+add('Z1358.6','Z','Hybrid bounded physical self/cyclic query closure','Z1358.2','Independent explicit unary fuel for same-key or cyclic steps','Actual bounded simulation allowed; unbounded same-key gap remains')
+add('ROOT1359.1','ROOT','Existentially closed hard-anchor theory','R1332','Universal T and future tail omission O_g','Model exists, e.c. extensions under universal theory')
+add('ROOT1359.2','ROOT','Exact parameterized negative certificate characterization','ROOT1359.1,L1354','Negative F in e.c. U_anchor model, finite qf diagram','Herbrand gives fixed Titer relative transport to future hard witness; converse')
+add('ROOT1359.3','ROOT','Enumerable parameter menu relative-negative solver','L1354,ROOT1359.2','Standard universal transport, explicit bounded candidate count','Actual direct future failure attribution and bounded NO in mixed hull')
+add('ROOT1359.4','ROOT','Conditional model-theoretic closure bridge','ROOT1359.2,ROOT1359.3','Same mixed solver term hull e.c. relative anchor (unproved)','Then all negative terms have certificates, all records, unrestricted D')
+add('X1360.1','X','Independent audit','A1353,G1355,R1356,E1357,Z1358,ROOT1359','Named theory/actual native scopes; L1354 self-audit','Threshold and mixed extensions valid; e.c. same-hull bridge not proved')
+with (p/'MASTER_CLAIMS.csv').open('w',newline='') as f:
+ w=csv.writer(f,lineterminator='\n');w.writerow(headers);w.writerows(rows)
+print(len(rows),'claim rows')

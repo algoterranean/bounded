@@ -1,0 +1,31 @@
+REPLAY A1353/Threshold.lean
+'safe_total_records_answer_all' does not depend on any axioms
+'bounded_reconstruction_closes' does not depend on any axioms
+'no_closure_implies_no_threshold' does not depend on any axioms
+'packaged_decoder_is_finder' does not depend on any axioms
+REPLAY L1354/RelativeNo.lean
+'relative_negative_in_omitted_tail' does not depend on any axioms
+'relative_failure_is_future' does not depend on any axioms
+'only_uncovered_bad' does not depend on any axioms
+REPLAY ROOT1359/AnchorCertificate.lean
+'ROOT1359.relative_negative' does not depend on any axioms
+'ROOT1359.menu_relative_negative' does not depend on any axioms
+'ROOT1359.menu_failure_future' does not depend on any axioms
+REPLAY Z1358/RankedOracle.lean
+'rank_no_self' does not depend on any axioms
+'rank_no_two_cycle' does not depend on any axioms
+'rank_path_bound' depends on axioms: [propext, Quot.sound]
+'canonical_transfer' does not depend on any axioms
+'rank_candidate_transfer' does not depend on any axioms
+'ranked_failure_hard_only' does not depend on any axioms
+REPLAY E1357/OriginalHeader.lean against freshly rebuilt physical dependency closure
+'ATG.PaperII.OriginalHeader1357.loader_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.raw_descriptor_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.code_legal' depends on axioms: [propext, Quot.sound]
+REPLAY E1357/HeaderHalveLink.lean
+'ATG.PaperII.HeaderHalveLink1357.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderHalveLink1357.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderHalveLink1357.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+All six new checked source files passed.

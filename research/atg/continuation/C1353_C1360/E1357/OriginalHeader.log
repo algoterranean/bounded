@@ -1,0 +1,5 @@
+'ATG.PaperII.OriginalHeader1357.loader_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.raw_descriptor_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.code_legal' depends on axioms: [propext, Quot.sound]
