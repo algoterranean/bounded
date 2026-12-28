@@ -1,3 +1,12 @@
+# Cycle 1528 — Relative atom constructions, actual split barriers, finite proof-relative closure
+
+- [Loop 1521–1528 synthesis](continuation/C1521_C1528/SYNTHESIS.md), [9 claims](continuation/C1521_C1528/MASTER_CLAIMS.csv), [independent X1528 audit](continuation/C1521_C1528/X1528/AUDIT.md).
+- R1521 genuine oracle atom under P^O≠NP^O via hidden-point counterfactual search, not ordinary raw SAT. A1526 GD gives actual unrelativized conditional atom, not derived from mainstream assumptions; NP≠coNP gives particular non-top degree.
+- G1523 fixed finite basis dynamic nonstandard monotone raw circuit closure without witness collection, D1524 proof-relative sandwich + compatible finite quotient, freeze solver before adding positive witnesses. Both bring proof-specific routes avoiding full U atom, but actual arbitrary generated leaves remain.
+- Z1525 free finite PRG modal witness lattice, ROOT1527 exact represented masks and compressed linear spans, quadratic split below full span; L1522 CG+DH conservative extension splits every old nonzero degree. No universal no-atom conclusion; 21 Lean verified. Next actual proof-derived finite closure or substantive unrelativized atom mechanism, no unrelated variants. No conventional independence or push.
+
+---
+
 # Cycle 1520 — Actual relative-guard phase solver and atom target
 
 - [Loop 1513–1520 synthesis](continuation/C1513_C1520/SYNTHESIS.md), [9 claims](continuation/C1513_C1520/MASTER_CLAIMS.csv), [independent X1520 audit](continuation/C1513_C1520/X1520/AUDIT.md).

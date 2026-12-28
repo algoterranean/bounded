@@ -1,0 +1,3 @@
+mask pairs 16384 strict split controls 448 dependent-mask samples 81
+dependent-mask planted event mass 14 noncontainment count 33
+quadratic linear perturbations 16 uniform xor marginals 16 span masks 16384

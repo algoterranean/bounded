@@ -1,0 +1,5 @@
+'Z1525.holdsIff' depends on axioms: [propext]
+'Z1525.evalAgree' depends on axioms: [propext]
+'Z1525.freshSplit' depends on axioms: [propext]
+'Z1525.freshSplitMissing' depends on axioms: [propext]
+'Z1525.counterAssignmentBlocks' depends on axioms: [propext]
