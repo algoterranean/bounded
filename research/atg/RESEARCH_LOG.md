@@ -1,3 +1,12 @@
+# Cycle 1296 — finite good-length chains and proof-certified exact witness recovery
+
+- [Loop 1289–1296 synthesis](continuation/C1289_C1296/SYNTHESIS.md), [30 claim records](continuation/C1289_C1296/MASTER_CLAIMS.csv), [X1296 audit](continuation/C1289_C1296/X1296/NOTE.md).
+- A1290 CGL: finite sufficiently spaced good SAT lengths with bounded log span, for every chain count, suffice under P≠NP for ordinary literal PV1/TPV (and finite oracle alternatives) independence without HALF-GAP. Prior C1125 Sparse implies CGL; numerical strictness via abstract sets only. No P≠NP-only/full T2 claim.
+- L1289/Z1294 actual same-key early causal open guards or uniformly provable predecessor witness implication yield FP lifts via ordinary witnessing; local unmodified-Q generic interpolation would solve SAT; conditional dummy-prefix barrier to arbitrary query-preserving normalization. G1291 separate NP bit certificates with polylog-degree PC joint refutations give exact QP early recovery without proof producer, but unique/rank-one natural selector pairs may require linear degree. ROOT1295 actual full trace certificate totality length obstruction and concrete variable-code delay sentence (not D_FP). R1293 total hard-pair criterion under a.e./dense hardness already follows by log-sized brute enumeration; no promising P≠NP-only contradiction there.
+- E1292 actual native cap/optional accepted source provenance adapter. Fresh 26 source theorem declarations, ten concrete native controls. No complete formalization of conditional independence; next investigate actual early bit certificate construction/short consistent trace or proof-derived guard. Local only; no GitHub push.
+
+---
+
 # Cycle 1288 — proof-induced total dream-breaker and same-key downward lift
 
 - [Loop 1281–1288 synthesis](continuation/C1281_C1288/SYNTHESIS.md), [30 claim records](continuation/C1281_C1288/MASTER_CLAIMS.csv), [X1288 audit](continuation/C1281_C1288/X1288/NOTE.md).

@@ -1,0 +1,3 @@
+'A1290.exact_padding_tokens' depends on axioms: [propext, Quot.sound]
+'A1290.exact_padding_bits' depends on axioms: [propext, Quot.sound]
+'A1290.stage_square_budget' depends on axioms: [propext]
