@@ -1,0 +1,17 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+G1433.1,1,G,X,Actual terminal multiplicity geometry,"R1427,Eto ADL",actual bounded successful prefix counts with unique polarity,Exact ADL local-global and entropy bound on three-site tensor,G1433/NOTE.md
+G1433.2,1,G,X,Actual multiprime power savings,"G1433.1",positive mean p-valuation,Exponential geometric cost decrease via congruence truncation paid by exact multiplicity budget,G1433/NOTE.md
+G1433.3,1,G,X,Genuine native padding limitation,"R1427,G1433.1",total recognized two-state branch and one-hot earlier witness,Same terminal polarities but prescribed prime-power multiplicities,G1433/NOTE.md
+L1434.1,1,L,X,Actual Q fibre and scalar budget,"R1427,Eto ADL",fixed genuine native key and actual verdict,Rank-one unit split and count-weight local deficits bounded by scalar height,L1434/NOTE.md
+A1435.1,1,A,X,Joint true incidence unit split,"R1427,L1434",actual terminal relation and source valid witness,All nonzero Smith factors units; prime-power rank savings impossible on that cut,A1435/NOTE.md
+A1435.2,1,A,X,Primitive integral lifting obstruction,"ROOT1431",fixed integer A and primitive t,Exact modular tensor membership at each precision iff base; rational denominators amplify,A1435/NOTE.md
+R1436.1,1,R,X,Actual canonical transcript counting,"R1427",fixed minimum safe-class source and disjunction pullback,Canonical complete passing transcripts parsimonious with #SAT(A),R1436/NOTE.md
+R1436.2,1,R,X,Prime-power weighted passing-depth count,"R1436.1",uniform polynomial framing of prefixes,Positively weighted H has high p valuation iff UNSAT; power amplification,R1436/NOTE.md
+Z1437.1,1,Z,X,Binary source force-pass,"A1425,L1429",compact binary degree full unchanged original physical record,No one or two-round global binary winner and precise 3-round upgrade escape,Z1437/NOTE.md
+Z1437.2,1,Z,X,Reply-padded checker equivalence,"Z1437.1",canonical unary checker pairing and length identities,Binary D† logically equivalent; old arbitrary-bit degree invariance separate,Z1437/NOTE.md
+E1438.1,1,E,X,Actual widened header native output,"E1430",legal raw descriptor q and work space,90-state original source emits exact widened header and restores registers,E1438/NOTE.md
+ROOT1439.1,1,ROOT,X,SAT integral asymptotic gap,"ROOT1431,Sheshadri 2.21",succinct integer diagonal actual raw CNF verifier,Cost1 UNSAT vs at least7/6 SAT per copy despite all field costs1,ROOT1439/NOTE.md
+ROOT1439.2,1,ROOT,X,Counting arithmetic comparison,"ROOT1439.1,Sheshadri 2.21",external exact weighted-diagonal formula,Constant absolute-additive relative cost approximation #P-hard on succinct family,ROOT1439/NOTE.md
+ROOT1439.3,1,ROOT,X,Actual proof transcript amplification,"ROOT1439.1,R1436",hypothetical source and canonical actual disjunction passing transcript section,Native history tensor amplifies true SAT witness/count separation; no coverage theorem,ROOT1439/NOTE.md
+ROOT1439.4,1,ROOT,X,Hidden witness trace elimination,"G1418,ROOT1431,R1427",public compact disjoint integer proof identity and compatible TT trace,Actual FP negative guard via nonzero prefix trace and prime product height; coverage missing,ROOT1439/TRACE_ELIMINATION.md
+X1440.1,1,X,X,Independent audit,,stated scoped results,57 Lean checks and 8 native controls pass; no independence conclusion,X1440/NOTE.md

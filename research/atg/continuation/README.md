@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1433_C1440 synthesis](C1433_C1440/SYNTHESIS.md) — constant-gap SAT arithmetic comparison, native transcript and finite witness trace.
+
 - [C1425_C1432 synthesis](C1425_C1432/SYNTHESIS.md) — intrinsic terminal polarity, arithmetic tensor geometry and explicit amplification priorities.
 
 - [C1417_C1424 synthesis](C1417_C1424/SYNTHESIS.md) — constructive tensor specialization and PH output-refinement barriers.

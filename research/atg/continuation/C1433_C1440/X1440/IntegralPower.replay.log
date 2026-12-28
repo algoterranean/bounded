@@ -1,0 +1,5 @@
+'unit_incidence_pivot' depends on axioms: [propext]
+'primitive_power_bad_tuple' depends on axioms: [propext, Quot.sound]
+'primitive_zero_coordinate_cost' depends on axioms: [propext]
+'scalar_power_precision_bound' does not depend on any axioms
+'denominator_tuple_upper' depends on axioms: [propext, Quot.sound]

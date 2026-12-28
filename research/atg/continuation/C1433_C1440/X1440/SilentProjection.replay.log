@@ -1,0 +1,5 @@
+'ATG.PaperII.SilentProjection1438.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SilentProjection1438.step_map' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SilentProjection1438.true_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SilentProjection1438.prep_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SilentProjection1438.prep_first' depends on axioms: [propext, Classical.choice, Quot.sound]

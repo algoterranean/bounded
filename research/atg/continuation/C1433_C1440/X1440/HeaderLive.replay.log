@@ -1,0 +1,2 @@
+'ATG.PaperII.HeaderLive1438.emitter_live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderLive1438.first' depends on axioms: [propext, Classical.choice, Quot.sound]

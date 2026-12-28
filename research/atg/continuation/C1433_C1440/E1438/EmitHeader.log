@@ -1,0 +1,2 @@
+'ATG.PaperII.EmitHeader1438.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.EmitHeader1438.run' depends on axioms: [propext, Quot.sound]

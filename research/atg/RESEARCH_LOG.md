@@ -1,3 +1,12 @@
+# Cycle 1440 — Actual arithmetic SAT gap, witness trace, and binary-degree learners
+
+- [Loop 1433–1440 synthesis](continuation/C1433_C1440/SYNTHESIS.md), [16 claims](continuation/C1433_C1440/MASTER_CLAIMS.csv), [independent X1440 audit](continuation/C1433_C1440/X1440/NOTE.md).
+- ROOT1439 actual succinct SAT verifier integral diagonal: all fraction/residue field costs1, exact integral relative cost1 (UNSAT) vs ≥7/6 (SAT), (7/6)^N power amplification. External Sheshadri formula constant-additive #P-hard relative cost; R1436 canonical actual W history section yields joint native proof tensor. Genuine two-site ADL local gap, not infer relative global height by subtraction.
+- ROOT1439 witness trace: disjoint actual integer source cert × prefix indicator, sum over witness variables, positive #prefix nonzero at some small prime; compatible TT public contraction gives sound guard without decoding prefix. A/G/L actual incidence/calibrated height: multiplicity savings consume scalar height and depend on encoding, primitive fixed integral matrix cannot improve precision by powers. No general source coverage.
+- Z1437 reply-padded binary checker equivalence conditional old degree identities; no binary 1/2-round learner, 3-round forced large repeat upgrade. E1438 actual 90-state widened descriptor header emitted. 57 new Lean checks independently replayed. Main #4/#1 and full arithmetic amplification continue; nothing pushed.
+
+---
+
 # Cycle 1432 — Actual terminal polarity and arithmetic tensor amplification
 
 - [Loop 1425–1432 synthesis](continuation/C1425_C1432/SYNTHESIS.md), [14 claims](continuation/C1425_C1432/MASTER_CLAIMS.csv), [independent X1432 audit](continuation/C1425_C1432/X1432/NOTE.md).
