@@ -3596,3 +3596,24 @@ ROOT1359.2,1,ROOT,X,Exact parameterized negative certificate characterization,"R
 ROOT1359.3,1,ROOT,X,Enumerable parameter menu relative-negative solver,"L1354,ROOT1359.2","Standard universal transport, explicit bounded candidate count",Actual direct future failure attribution and bounded NO in mixed hull,continuation/C1353_C1360/ROOT1359/NOTE.md
 ROOT1359.4,1,ROOT,X,Conditional model-theoretic closure bridge,"ROOT1359.2,ROOT1359.3",Same mixed solver term hull e.c. relative anchor (unproved),"Then all negative terms have certificates, all records, unrestricted D",continuation/C1353_C1360/ROOT1359/NOTE.md
 X1360.1,1,X,X,Independent audit,"A1353,G1355,R1356,E1357,Z1358,ROOT1359",Named theory/actual native scopes; L1354 self-audit,Threshold and mixed extensions valid; e.c. same-hull bridge not proved,continuation/C1353_C1360/X1360/NOTE.md
+A1361.1,1,A,X,Conditional model extension,,NP≠coNP,FP negative certificate hard UNSAT sequence; U_FP extension makes old key SAT,continuation/C1361_C1368/A1361/NOTE.md
+A1361.2,1,A,X,Relativized search calibration,,independent oracle hard marker blocks,NP^O≠coNP^O compatible with negated HALF search analogue,continuation/C1361_C1368/A1361/NOTE.md
+L1362.1,1,L,X,Conditional actual mixed FP model,,ordinary PPT OWF,Random-image hard anchor and actual positive/relative-negative records; no unary hard generator,continuation/C1361_C1368/L1362/NOTE.md
+L1362.2,1,L,X,Missing closure criterion,,same-code anchor-e.c. hull not proved,Would complete unrestricted D; arbitrary negative records unresolved,continuation/C1361_C1368/L1362/NOTE.md
+G1363.1,1,G,X,Geometric hardness,,uniform PPT OWF,Normalized rank-one affine slice search is average-case hard under actual witness projection,continuation/C1361_C1368/G1363/NOTE.md
+G1363.2,1,G,X,Geometry decoder obstruction,,NP⊄P/poly,Universal logarithmic-deficit polynomial geometric decoder would give small SAT circuits,continuation/C1361_C1368/G1363/NOTE.md
+G1363.3,1,G,X,Relative certificate pseudorandom tradeoff,,PRG and suitable sampler hardness,Coverage of actual negative keys implies comparable hard-witness sampling success,continuation/C1361_C1368/G1363/NOTE.md
+R1364.1,1,R,X,Primary literature scope,,fixed-degree upper bounds and actual variable-degree D,Cook–Krajicek etc do not transfer opposite direction,continuation/C1361_C1368/R1364/NOTE.md
+R1364.2,1,R,X,Search hardness distribution,,NP⊄P/poly,Hard positive raw SAT distribution for each polynomial size and fixed δ,continuation/C1361_C1368/R1364/NOTE.md
+R1364.3,1,R,X,Conditional SAT collection independence,,NP⊄P/poly or uniform PPT OWF,Exact COL_SAT and BB_SAT independent of U_FP/PV1; prior art noted,continuation/C1361_C1368/R1364/NOTE.md
+R1364.4,1,R,X,Relativized circuit calibration,,oracle-gate SAT and random hidden rows,NP^O⊄P^O/poly compatible with CGL^O and its negation,continuation/C1361_C1368/R1364/NOTE.md
+E1365.1,1,E,X,Lean actual physical threshold,,marked unary register invariant,"Four-tick orientation-aware native test, preserves registers",continuation/C1361_C1368/E1365/NOTE.md
+E1365.2,1,E,X,Lean joined actual physical pass,,n≥2 or n<2,Genuine 2n+8 halving or four-tick NO unchanged,continuation/C1361_C1368/E1365/NOTE.md
+Z1366.1,1,Z,X,Proof polarity and hardness implications,,standard named hypotheses,No proven full ¬D nonproof from examined generic proof-system arguments,continuation/C1361_C1368/Z1366/NOTE.md
+Z1366.2,1,Z,X,Primary literature correction,,EXP=NEXP decision equality,Does not justify exponential witness search; oracle search separation,continuation/C1361_C1368/Z1366/NOTE.md
+Z1366.3,1,Z,X,Conditional nonconsensus sufficiency,,P≠NP and NEXP=AM or NEXP⊆P/poly,IO-QP-US via published NEXP search theorem; old staged criterion applies,continuation/C1361_C1368/Z1366/NOTE.md
+ROOT1367.1,1,ROOT,X,Bare P≠NP actual relative mixed FP hull,"ROOT1359,ROOT1343",P≠NP,Arbitrary satisfiable hard anchor; all internally positive and relative-certified negative records in same FP hull,continuation/C1361_C1368/ROOT1367/NOTE.md
+ROOT1367.2,1,ROOT,X,Exact relative certificate criterion,"ROOT1359,ROOT1343","U_FP+O(Y), anchor-e.c. or extension-preserved negative",Finite open diagram+Herbrand yields FP transport into anchor witness,continuation/C1361_C1368/ROOT1367/NOTE.md
+ROOT1367.3,1,ROOT,X,PRG relative certificate obstruction,"ROOT1359,ROOT1343",ordinary uniform PPT OWF (HILL PRG consequence),Independent uniform PRG seed CNF negative but no old-term relative certificate; non-e.c. hull,continuation/C1361_C1368/ROOT1367/NOTE.md
+ROOT1367.4,1,ROOT,X,Actual same-code PRG obstruction,"ROOT1359,ROOT1343",ordinary uniform PPT OWF,Mixed hull with explicit negative F_r and no relative guard; actual R absence not proved,continuation/C1361_C1368/ROOT1367/NOTE.md
+X1368.1,1,X,X,Independent audit,,named theory and native scopes,Pass external proofs at stated scope; D remains open,continuation/C1361_C1368/X1368/NOTE.md

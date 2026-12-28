@@ -1,3 +1,14 @@
+# Cycle 1368 — Accepted assumptions and bare-P≠NP parameterized anchor
+
+- [Loop 1361–1368 synthesis](continuation/C1361_C1368/SYNTHESIS.md), [21 claims](continuation/C1361_C1368/MASTER_CLAIMS.csv), [X1368 audit](continuation/C1361_C1368/X1368/NOTE.md).
+- ROOT1367: P≠NP alone suffices for actual same-code FP mixed hull with arbitrary ambient-positive hard SAT anchor, all internally positive and relative-certified negative records represented. No unary hard family/HALF-GAP necessary for this stage. Full negative records still missing.
+- Standard OWF yields random-image variant (L1362); HILL PRG supplies concrete non-e.c. mixed FP hull with internally negative seed-CNF and no old-parameter relative witness transport certificate (ROOT1367/G1363). Not all mixed models, not necessarily missing record at that key.
+- R1364: either NP⊄P/poly or ordinary OWF gives exact raw SAT list and bounded collection independent in U_FP/PV1; prior generic replacement/cryptographic witnessing overlap noted; ¬D→collection unproved. A1361 NP≠coNP negative-certificate/extension and oracle boundary. No accepted hypothesis yet proved sufficient for full D.
+- Z1366 correction: EXP=NEXP decision equality alone does not yield exponential search. Published NEXP=AM or NEXP⊆P/poly yields the prior IO-QP-US sufficient route but not a commonly accepted premise. Generic efficient refuters compatible with P≠NP. E1365 actual threshold/halver joint component; 32 new Lean declarations replayed.
+- Next use genuine hidden-coordinate/cryptographic proof transformation or special safe same-code model construction, no unproved standard assumption label. No push.
+
+---
+
 # Cycle 1360 — relative hard-anchor certificates and safe resource threshold
 
 - [Loop 1353–1360 synthesis](continuation/C1353_C1360/SYNTHESIS.md), [24 claim records](continuation/C1353_C1360/MASTER_CLAIMS.csv), [X1360 audit](continuation/C1353_C1360/X1360/NOTE.md).

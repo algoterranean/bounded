@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1361_C1368 synthesis](C1361_C1368/SYNTHESIS.md) — accepted assumptions, P≠NP parameter anchor, SAT collection independence, cryptographic closure limits.
+
 - [C1353_C1360 synthesis](C1353_C1360/SYNTHESIS.md) — relative hard-anchor certificates and mixed safe enlargement.
 - [C1345_C1352 synthesis](C1345_C1352/SYNTHESIS.md) — safe unary record-fuel boundary and concrete negative-key obstructions.
 - [C1337_C1344 synthesis](C1337_C1344/SYNTHESIS.md) — shared term-hull actual positive and hard-family records.
