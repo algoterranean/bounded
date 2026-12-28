@@ -1,3 +1,12 @@
+# Cycle 1536 — Actual T₂ conditional independence and proof-source constructive witness sections
+
+- [Loop 1529–1536 synthesis](continuation/C1529_C1536/SYNTHESIS.md), [9 claims](continuation/C1529_C1536/MASTER_CLAIMS.csv), [independent X1536 audit](continuation/C1529_C1536/X1536/AUDIT.md).
+- R1531 E^{Sigma_i}=E unary output collapse gives actual T₂ⁱ+D and, with P≠NP, ordinary conventional independence; ROOT1535.3 weaker unbounded-ratio exponential oracle-bit windows give same fixed-i model via direct native matched-generator solver and no global atom. Strong additional easiness premises, no consensus/compatibility claim.
+- D1529 finite exposed bit interface; ROOT1535 finite simultaneous relational types and palette copies; G1530 actual modular boundary/private sections; Z1533 paired modular contraction finds genuine witness from nonzero base signed success tensor under actual transfer certificate; A1534 static source envelopes and L1532 exact residual degree coverage.
+- Next try deriving robust/finite source conditions from credible accepted assumptions or ordinary proof syntax, not more unrelated examples. 21 Lean independently checked; no unconditional conventional independence or push.
+
+---
+
 # Cycle 1528 — Relative atom constructions, actual split barriers, finite proof-relative closure
 
 - [Loop 1521–1528 synthesis](continuation/C1521_C1528/SYNTHESIS.md), [9 claims](continuation/C1521_C1528/MASTER_CLAIMS.csv), [independent X1528 audit](continuation/C1521_C1528/X1528/AUDIT.md).

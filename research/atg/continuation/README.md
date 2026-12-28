@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1529_C1536 synthesis](C1529_C1536/SYNTHESIS.md) — stronger theory conditional independence and constructive relational/ATA sections.
+
 - [C1521_C1528 synthesis](C1521_C1528/SYNTHESIS.md) — atom mechanisms, actual conservative splitting and finite proof-relative closure.
 
 - [C1513_C1520 synthesis](C1513_C1520/SYNTHESIS.md) — actual proof cofactor/summary and relative-guard phase solver; atom target.

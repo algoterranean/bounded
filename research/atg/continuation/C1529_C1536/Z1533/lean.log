@@ -1,0 +1,6 @@
+'Z1533.nonzeroSplit' depends on axioms: [propext]
+'Z1533.nonzeroProduct' depends on axioms: [propext]
+'Z1533.pairedFactor' depends on axioms: [propext, Quot.sound]
+'Z1533.pairedSum' depends on axioms: [propext, Quot.sound]
+'Z1533.positiveSquare' does not depend on any axioms
+'Z1533.nonzeroLowResidue' depends on axioms: [propext]
