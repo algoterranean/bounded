@@ -1,3 +1,12 @@
+# Cycle 1448 — Two-prime arithmetic resource exclusivity and global integer lattice split
+
+- [Loop 1441–1448 synthesis](continuation/C1441_C1448/SYNTHESIS.md), [13 claims](continuation/C1441_C1448/MASTER_CLAIMS.csv), [independent X1448 audit](continuation/C1441_C1448/X1448/NOTE.md).
+- ROOT1447 constant-coefficient actual source matrix, field comparisons equal, same-scale 2/3-adic active slot gains log(6/5) and power amplification; exact determinant budget; prime filters native witnesses. Neutral exclusion on arbitrary negative F is missing. G1441 unweighted mixed canonical source cut, L1443 exact reversible source transport.
+- R1444 trace-free signed prefix functional at any prime precision; ROOT1447 global integer lattice of actual prefix labels via HNF + saturation index; A1442 conjunction sum-module torsion criterion and lawful product projection. Source-wide compact charts not automatic. Z1445 same-degree compact ancestor repair and exact label drift.
+- E1446 actual width extension and body writer preserves occupied aux, runtime dispatcher/flag linking remain. 57 Lean and 4 actual controls independently replayed. Full arithmetic technique, #1/#4 primary, no conventional independence or push.
+
+---
+
 # Cycle 1440 — Actual arithmetic SAT gap, witness trace, and binary-degree learners
 
 - [Loop 1433–1440 synthesis](continuation/C1433_C1440/SYNTHESIS.md), [16 claims](continuation/C1433_C1440/MASTER_CLAIMS.csv), [independent X1440 audit](continuation/C1433_C1440/X1440/NOTE.md).

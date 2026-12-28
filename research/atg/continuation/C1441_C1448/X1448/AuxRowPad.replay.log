@@ -1,0 +1,4 @@
+'ATG.PaperII.AuxRowPad1446.native_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AuxRowPad1446.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AuxRowPad1446.rows_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AuxRowPad1446.body_run' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'Z1445.known_or_claim_pass' depends on axioms: [propext]
+'Z1445.real_upgrade_fresh' depends on axioms: [propext]
+'Z1445.archive_recipe_iff_match' does not depend on any axioms
+'Z1445.prefix_fresh_archive' depends on axioms: [propext]
+'Z1445.positive_transport_excludes_negative' does not depend on any axioms

@@ -1,0 +1,4 @@
+'ATG.PaperII.ExtendWidth1446.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExtendWidth1446.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ExtendWidth1446.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExtendWidth1446.run_native' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'sumThreshold' depends on axioms: [propext, Quot.sound]
+'sumScale' depends on axioms: [propext, Quot.sound]
