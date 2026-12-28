@@ -1,0 +1,3 @@
+'ATG.PaperII.DestinationEmit1462.native_beBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DestinationEmit1462.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DestinationEmit1462.run_word' depends on axioms: [propext, Classical.choice, Quot.sound]

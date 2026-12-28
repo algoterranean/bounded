@@ -1,0 +1,14 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+ROOT1463.1,1,ROOT,X,Exact finite standard diagram criterion,,U true universal L-theory and exact Q,U+D consistent iff every finite ground Skolem diagram standard jointly feasible,ROOT1463/NOTE.md
+ROOT1463.2,1,ROOT,X,Bounded positive joint diagram representation,ROOT1463.1,fixed diagram and explicit bit cap B,"Actual poly(B) Boolean verifier including Skolem coherence, Q and clocks",ROOT1463/NOTE.md
+L1461.1,1,L,X,Integral rank-one Boolean feasibility,ROOT1463.2,anchored order-three tensor equations,SAT witness bijection over Z and all prime powers; exact bounded diagram transport,L1461/NOTE.md
+L1461.2,1,L,X,Bidirectional integral arithmetic proof transfer,L1461.1,explicit Boolean and tensor local equations,Polynomial circuit-size IPS/NS proof transports with controlled degree and no division,L1461/NOTE.md
+L1461.3,1,L,X,Conditional named-solver independence,L1461.1,P=NP and EF not polynomially bounded plus ordinary PV local bridge,"True fixed geometric search correctness independent of ordinary PV, not literal D",L1461/NOTE.md
+G1457.1,1,G,X,Arithmetic full-cut query recovery,"C1121,C1126",shared finite-power accessible two-error approximation or sufficient modular count precision,Direct model sufficient condition under P≠NP; availability not established,G1457/NOTE.md
+G1457.2,1,G,X,Actual dyadic-grid low-rank obstruction,C1126,two-site bounded denominator and sufficiently small real error,Error vanishes; local rank forces exponential copy ratio,G1457/NOTE.md
+R1458.1,1,R,X,Exact arbitrary actual full-cut model criterion,"C1121,C1131",P≠NP and actual full length cut or FC,"Equivalence with finite variable-code H-runtime closure, coarse VC criterion",R1458/NOTE.md
+R1458.2,1,R,X,Necessary robust subexponential shared-code windows,R1458.1,actual full FP-closed cut with D,"Robustly-often nonuniform SAT subexp circuits, strong a.e. exponential hardness rules out full cuts",R1458/NOTE.md
+R1458.3,1,R,ROOT,Ambient hull omission and valuation quotient obstruction,"R1458.2,ROOT1463.1",U_FP ambient embedding and P≠NP; stronger a.e. bound for poly-scale,"Some omitted raw formula or positive witness, poly-scale conditionally; LPV no nontrivial congruence",R1458/NOTE.md
+A1459.1,1,A,X,Finite state-budget actual code leakage criterion,ROOT1279,"factoring learner, virtual path caps",Joint padded DFA repairs feasible below state budget; Ω(log S) required leakage for small keys,A1459/NOTE.md
+Z1460.1,1,Z,X,Actual early Levin witness-resource gap,"Z1437,Z1453",hypothetical global three-round binary learner and prior exact compiler,True SAT key with all valid witnesses Kt>Ω(d log d) early; later O(S) not contradiction,Z1460/NOTE.md
+E1462.1,1,E,X,Actual destination emitter and exact tail algebra,E1454,actual marked physical bits both orientations,"Exact 2w+3 native destination, 72 flag-tail factoring, no complete serializer",E1462/NOTE.md

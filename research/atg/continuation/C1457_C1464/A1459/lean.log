@@ -1,0 +1,2 @@
+'stateBudget' depends on axioms: [propext, Quot.sound]
+'replicatedBudget' does not depend on any axioms
