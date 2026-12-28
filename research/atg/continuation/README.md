@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1681_C1688 synthesis](C1681_C1688/SYNTHESIS.md) — existential-code NP=coNP independence under NP≠coNP and direct deterministic barriers.
+
 - [C1673_C1680 synthesis](C1673_C1680/SYNTHESIS.md) — relative certificate independence with conventional separation adjoined; direct NP≠coNP source paths.
 
 - [C1665_C1672 synthesis](C1665_C1672/SYNTHESIS.md) — genuine full bounded-hierarchy certificate-completeness independence; exact conventional native bridge and direct proof gap.

@@ -1,3 +1,11 @@
+# Cycle 1688 — Existential-code NP=coNP conditional independence
+
+- [Loop 1681–1688 synthesis](continuation/C1681_C1688/SYNTHESIS.md), [8 claims](continuation/C1681_C1688/MASTER_CLAIMS.csv), [independent X1688 audit](continuation/C1681_C1688/X1688/AUDIT.md).
+- ROOT1687 under NP≠coNP alone, literal uniform variable-code/degree verifier NCO_V (standard truth NP=coNP) independent of ordinary PV₁. Classical KP89 cofinal EF-complete model supplies represented cert and explicit FP fuel; one nonstandard degree bounds all via capped comparison. A1684 protected ordinary model same verifier completeness with banked EF incomplete. Variable-degree EF p-boundedness independent under bare P≠NP; not fixed-polynomial LB nor parameter-free scheme. No deterministic D theorem or automatic native-only transfer.
+- D1681 early proof-size-hard negative actual source graft; G1682 nonnegligible terminal extraction violates injective OWF hardcore security; R1683 bounded whole-tail EF refutation and no short verified hard-A witness lifts. L1685 sparse normalization obstacle; Z1686 restricted decision prefix independence via bounded ambiguity. NP≠coNP primary and bare P≠NP parallel. No remote push.
+
+---
+
 # Cycle 1680 — Relative certificate independence with the conventional statement adjoined
 
 - [Loop 1673–1680 synthesis](continuation/C1673_C1680/SYNTHESIS.md), [8 claim records](continuation/C1673_C1680/MASTER_CLAIMS.csv), [independent X1680 audit](continuation/C1673_C1680/X1680/AUDIT.md).
