@@ -1,0 +1,37 @@
+REPLAY A1337/MixedRepair.lean
+'mixed_old_key_failure' does not depend on any axioms
+'mixed_patch_pair_fresh' does not depend on any axioms
+'mixed_success_partition' does not depend on any axioms
+REPLAY L1338/JointHull.lean
+'all_pairs_ambient' depends on axioms: [Quot.sound]
+'positive_pairs_in_hull' does not depend on any axioms
+'no_negative_decoder_when_record_long' does not depend on any axioms
+REPLAY ROOT1343/MixedRecord.lean
+'ROOT1343.easy_failure_is_hard_patch' does not depend on any axioms
+'ROOT1343.bounded_record_transport' does not depend on any axioms
+'ROOT1343.positive_short_record' does not depend on any axioms
+'ROOT1343.remaining_uncovered_negative' does not depend on any axioms
+REPLAY Z1342/MixedPatch.lean
+'failure_is_hard' does not depend on any axioms
+'fresh_small_pair' does not depend on any axioms
+'patch_preserves' depends on axioms: [propext]
+'status_transport' does not depend on any axioms
+'negative_outside_procedural_cover' does not depend on any axioms
+REPLAY E1341/WidthRegister.lean against E1333 clean 29-module Std-only build
+'ATG.PaperII.WidthRegister1341.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthRegister1341.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthRegister1341.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY E1341/WidthBodyLink.lean against same build and fresh WidthRegister
+'ATG.PaperII.WidthBodyLink1341.linked_elapsed_linear' depends on axioms: [propext, Quot.sound]
+true
+true
+true
+true
+true
+true
+'ATG.PaperII.WidthBodyLink1341.linked_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.suffix_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+All six new checked source modules passed.

@@ -1,0 +1,12 @@
+'ATG.PaperII.WidthBodyLink1341.linked_elapsed_linear' depends on axioms: [propext, Quot.sound]
+true
+true
+true
+true
+true
+true
+'ATG.PaperII.WidthBodyLink1341.linked_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.suffix_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_body' depends on axioms: [propext, Classical.choice, Quot.sound]

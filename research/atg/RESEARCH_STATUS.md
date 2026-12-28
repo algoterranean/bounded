@@ -1,3 +1,13 @@
+# Cycle 1344 — mixed same-code term hull covers all positives and hard-family keys
+
+- [Loop 1337–1344 synthesis](continuation/C1337_C1344/SYNTHESIS.md), [28 claim records](continuation/C1337_C1344/MASTER_CLAIMS.csv), [X1344 audit](continuation/C1337_C1344/X1344/NOTE.md).
+- ROOT1343: real fair mixed table machine with hard indexed recognition+early NO and bounded easy YES. Failures of easy clause while recognized hard key attributed to genuine g index and patch; kM patch bound; compactness one shared e,u in own Titer term hull. Bounded hard and positive R permit actual canonical reconstruction in same hull: all internally positive keys and every named witness-immune-family query have real records and correct answers. Ambient has global genuine R. Remaining obstruction precisely internally negative keys outside hard families without represented R.
+- A1337 old hull extension preserves full universal diagram (existential-open elementary), shared solver new outside old H. R1340 exact mixed solver+tail omission consistency iff no eventual joint sampler, explicit actual table-code ultrapower. L1338/G1339/Z1342 genuine positive/ambient R/menu coverage, fixed-rate replay resource escape and mandatory slow NO decoder barrier.
+- E1341 actual physical unary-width register loader and linked old-row body from true origin, linear physical runtime; exact original q→w/mode and tail framing separate. 51 new named Lean declarations, six-source root replay using prior clean dependency build; no push.
+- Focus next: represented negative-record availability for same shared code, conditional negative bounds or negative-preserving extension/recognition of actual proof keys. No P≠NP-only unrestricted theorem.
+
+---
+
 # Cycle 1336 — opposite hard branch gives restricted variable-degree SAT-search independence
 
 - [Loop 1329–1336 synthesis](continuation/C1329_C1336/SYNTHESIS.md), [26 claim records](continuation/C1329_C1336/MASTER_CLAIMS.csv), [X1336 audit](continuation/C1329_C1336/X1336/NOTE.md).

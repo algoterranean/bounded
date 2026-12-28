@@ -1,0 +1,5 @@
+'failure_is_hard' does not depend on any axioms
+'fresh_small_pair' does not depend on any axioms
+'patch_preserves' depends on axioms: [propext]
+'status_transport' does not depend on any axioms
+'negative_outside_procedural_cover' does not depend on any axioms
