@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1625_C1632 synthesis](C1625_C1632/SYNTHESIS.md) — certificate-absence types, joint EF proof cores and synchronization barrier.
+
 - [C1617_C1624 synthesis](C1617_C1624/SYNTHESIS.md) — frozen record invariance, causal certificates and online source tensor refinement.
 
 - [C1609_C1616 synthesis](C1609_C1616/SYNTHESIS.md) — P≠NP-only protected ordinary model, uniform certificates and tensor closure.

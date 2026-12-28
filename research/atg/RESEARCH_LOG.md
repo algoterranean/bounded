@@ -1,3 +1,12 @@
+# Cycle 1632 — Omit certificate-absence types, joint all-pass proof cores and synchronization barrier
+
+- [Loop 1625–1632 synthesis](continuation/C1625_C1632/SYNTHESIS.md), [8 claims](continuation/C1625_C1632/MASTER_CLAIMS.csv), [independent X1632 audit](continuation/C1625_C1632/X1632/NOTE.md).
+- ROOT1631 consistent P≠NP protected certificate theory; non-isolation of countable source-certificate absence types or one-seed hull type would yield actual standard-phase native decision, hence conditional conventional independence. Explicit growing marker variant isolates global hull type; no general non-isolation theorem yet.
+- Z1627 effective minimal Q proof core and ordinary actual joint EF refutation; an anchor-to-joint all-pass witness section would refute protected A. D1625 uniform suffix first-failure funnel via joint refutation; no automatic early negative absolute certificate. R1628 exact finite causal guard after selective YES extension; A1629 fair causal recipe retrieval conditional on represented positives/extension-incompatible negatives. G1626 genuine signed canonical online profile and actual clause-incidence tree contraction.
+- L1630 polynomial forward-cofinal checked coverage scales suffice for prior certificate collapse argument, but robust windows need not be reachable. Relativized PH noncollapse coexists with robust polynomial NP witness search ease. No automatic ordinary synchronization. Conventional independence still open; no remote push.
+
+---
+
 # Cycle 1624 — Frozen record invariance, causal certificate extraction and online source tensors
 
 - [Loop 1617–1624 synthesis](continuation/C1617_C1624/SYNTHESIS.md), [8 claims](continuation/C1617_C1624/MASTER_CLAIMS.csv), [independent X1624 audit](continuation/C1617_C1624/X1624/NOTE.md).

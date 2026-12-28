@@ -1,0 +1,4 @@
+'causal_two_sided_success' does not depend on any axioms
+'fair_stage_includes' depends on axioms: [propext]
+'early_within_cap' does not depend on any axioms
+'remaining_case' does not depend on any axioms
