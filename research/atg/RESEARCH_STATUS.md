@@ -1,3 +1,12 @@
+# Cycle 1560 — Negative-only replay certificate existence and dense arithmetic charts
+
+- [Loop 1553–1560 synthesis](continuation/C1553_C1560/SYNTHESIS.md), [8 claims](continuation/C1553_C1560/MASTER_CLAIMS.csv), [independent X1560 audit](continuation/C1553_C1560/X1560/AUDIT.md).
+- A1558 and R1556 turn merely short conditional certificates existing on structured all-UNSAT queries into UNSAT∈NP under actual collapse. NP≠coNP eliminates such collapse without an FP extractor, positive tuple coverage, or probability density; PH noncollapse excludes polynomial advice-assisted coverage. Source certificate existence is still unproved for arbitrary ordinary PV₁.
+- ROOT1559 affine projected low-codimension truth chart and elementary finite-field small bias provide polynomial-width pruning for polynomially many truth bits, with scale-stable bounds. NP⊄P/poly product hardness also permits inverse-polynomial chart density. D1553 actual syntax pruning, G1554/Z1555 free truth control joint rank/quotient and conditional raw transports give concrete source criteria, not all-proof coverage.
+- L1557 FS⇒i.o.E for fixed total NE searches (NE∩coNE result); robust SAT⇒FS, strong index-free tracker iff robust SAT, original per-index clock FS converse unknown. Keep both routes. No remote push.
+
+---
+
 # Cycle 1552 — Conditional source replay hardness and actual affine/residue transfer
 
 - [Loop 1545–1552 synthesis](continuation/C1545_C1552/SYNTHESIS.md), [8 claims](continuation/C1545_C1552/MASTER_CLAIMS.csv), [independent X1552 audit](continuation/C1545_C1552/X1552/AUDIT.md).

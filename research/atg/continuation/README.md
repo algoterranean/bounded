@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1553_C1560 synthesis](C1553_C1560/SYNTHESIS.md) — negative-only conditional replay, dense affine charts and search-condition clock audit.
+
 - [C1545_C1552 synthesis](C1545_C1552/SYNTHESIS.md) — conditional replay hardness, affine modular extraction and search compatibility.
 
 - [C1537_C1544 synthesis](C1537_C1544/SYNTHESIS.md) — sparse/advised conditional models and constructive source/feedback criteria.

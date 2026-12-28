@@ -1,0 +1,20 @@
+==== A1558/NegativePrune.lean
+'collapse_excludes_mask' does not depend on any axioms
+'prune_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exclude_zero_has_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'negative_total_nonzero' does not depend on any axioms
+==== D1553/Factory.lean
+'ATG.PaperII.Factory1553.branch_prune' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Factory1553.conditional_yes' does not depend on any axioms
+'ATG.PaperII.Factory1553.conditional_no' does not depend on any axioms
+'ATG.PaperII.Factory1553.forbidden_mask' does not depend on any axioms
+==== ROOT1559/Charts.lean
+'Root1559.chart_excluded' does not depend on any axioms
+'Root1559.deletion_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1559.detect_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1555.forbiddenGuess' does not depend on any axioms
+'Z1555.controllableResidual' does not depend on any axioms
+'Z1555.affineControl' depends on axioms: [propext]
+'Z1555.selectedPositive' does not depend on any axioms
+'Z1555.negativeProjection' does not depend on any axioms
+'Z1555.controlledFixture' does not depend on any axioms

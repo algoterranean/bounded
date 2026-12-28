@@ -1,0 +1,4 @@
+'ATG.PaperII.Factory1553.branch_prune' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Factory1553.conditional_yes' does not depend on any axioms
+'ATG.PaperII.Factory1553.conditional_no' does not depend on any axioms
+'ATG.PaperII.Factory1553.forbidden_mask' does not depend on any axioms
