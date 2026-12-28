@@ -1,0 +1,5 @@
+'G1634.coherent_reply' does not depend on any axioms
+'G1634.missing_signed_cell' does not depend on any axioms
+'G1634.strict_count_lower' depends on axioms: [propext, Quot.sound]
+'G1634.not_all_fail' depends on axioms: [propext, Quot.sound]
+'G1634.section_refuted' does not depend on any axioms

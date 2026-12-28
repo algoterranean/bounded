@@ -1,3 +1,13 @@
+# Cycle 1640 — Hard-support forcing, certificate-type isolation and constructive joint tensor section
+
+- [Loop 1633–1640 synthesis](continuation/C1633_C1640/SYNTHESIS.md), [8 claims](continuation/C1633_C1640/MASTER_CLAIMS.csv), [independent X1640 audit](continuation/C1633_C1640/X1640/NOTE.md).
+- ROOT1639 actual checked-answer hard-seed ideal: fixed W either has successive hardness-preserving C-success and all-pass replay or reaches actual query where each fixed C program's successful seeds are J-easy. Negative valid challenges explicitly decode to J. Model subclass refinement distinguished from ordinary T.
+- R1636/Z1635 pinned type density exact; complete extension consistent Δ always isolated, incomplete non-isolation is genuine density. Z actual unmarked isolation with QP-secure permutation; A1637 PH noncollapse protected witness extensions genuinely nonamalgamable, ROOT marked type isolation corollary. No generic non-isolation or model fusion.
+- G1634 explicit whole-core signed online section with variable literal code (one code per genuine iteration) and EF unrolled progress; D1633 fixed-source protected-or-recovery funnel removes compatible-unrepresented witness on checked roster fragment. Actual source coverage and ordinary replay interfaces remain.
+- L1638 PH noncollapse implies minimax hard negative distribution/test list for checked certificate sound-advice architecture; high actual raw padding entropy insufficient. Parallel weak local-search route continues. Conventional independence open; no remote push.
+
+---
+
 # Cycle 1632 — Omit certificate-absence types, joint all-pass proof cores and synchronization barrier
 
 - [Loop 1625–1632 synthesis](continuation/C1625_C1632/SYNTHESIS.md), [8 claims](continuation/C1625_C1632/MASTER_CLAIMS.csv), [independent X1632 audit](continuation/C1625_C1632/X1632/NOTE.md).

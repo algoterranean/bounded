@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1633_C1640 synthesis](C1633_C1640/SYNTHESIS.md) — hard-support forcing, type isolation and joint tensor section.
+
 - [C1625_C1632 synthesis](C1625_C1632/SYNTHESIS.md) — certificate-absence types, joint EF proof cores and synchronization barrier.
 
 - [C1617_C1624 synthesis](C1617_C1624/SYNTHESIS.md) — frozen record invariance, causal certificates and online source tensor refinement.
