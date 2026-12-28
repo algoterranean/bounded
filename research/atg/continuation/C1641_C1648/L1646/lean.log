@@ -1,0 +1,4 @@
+'L1646.short_success_cover' does not depend on any axioms
+'L1646.tail_bound_counts' depends on axioms: [propext, Quot.sound]
+'L1646.forced_long_count' depends on axioms: [propext, Quot.sound]
+'L1646.fold_checked_tier' does not depend on any axioms

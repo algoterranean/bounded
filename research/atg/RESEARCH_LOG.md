@@ -1,3 +1,13 @@
+# Cycle 1648 — Exact protected compatibility complexes, canonical fuel and affine source sections
+
+- [Loop 1641–1648 synthesis](continuation/C1641_C1648/SYNTHESIS.md), [8 claims](continuation/C1641_C1648/MASTER_CLAIMS.csv), [independent X1648 audit](continuation/C1641_C1648/X1648/NOTE.md).
+- ROOT1647 under PH noncollapse (NP not in P/poly suffices) realizes every finite simplicial compatibility complex of individual protected witness extensions over one ordinary banked anchor; any proper subset of m can coexist while full m cannot. Actual bounded residual disclosure criterion for finite W; no general source locality.
+- R1644 chosen common numeric cap with canonical unary fuel compatible separately with all old consistent existential requirements; NP≠coNP actual two-scale proof-hard negative window. A1645 under stronger explicit subexponential one-wayness proves fixed named unary fuel or giant actual timer record can force missing independent witness, destroy compatibility. Distinct existential chosen vs preassigned cap; no generic model fusion.
+- D1641 mechanical actual affine output-cone polynomial causal roster despite arbitrary reads; G1642 coherent actual repeated-call joint affine section using matching observations and slack; Z1643 indispensable hard positive local Q branch deliberately unsafe NO, minimality alone insufficient. All require real ordinary source proofs.
+- L1646 PH noncollapse gives trusted source advice information/communication lower bound even with arbitrary verified per-instance proofs, selected hard distributions. Source chart metadata must be charged; no blanket source rank claim. Conventional independence open; no remote push.
+
+---
+
 # Cycle 1640 — Hard-support forcing, certificate-type isolation and constructive joint tensor section
 
 - [Loop 1633–1640 synthesis](continuation/C1633_C1640/SYNTHESIS.md), [8 claims](continuation/C1633_C1640/MASTER_CLAIMS.csv), [independent X1640 audit](continuation/C1633_C1640/X1640/NOTE.md).

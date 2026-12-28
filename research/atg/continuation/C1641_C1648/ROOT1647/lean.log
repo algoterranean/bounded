@@ -1,0 +1,5 @@
+'ROOT1647.face_downward' does not depend on any axioms
+'ROOT1647.forbidden_lift_conflict' does not depend on any axioms
+'ROOT1647.proper_face_boundary' does not depend on any axioms
+'ROOT1647.round_budget' depends on axioms: [propext, Quot.sound]
+'ROOT1647.no_full_if_bounded' depends on axioms: [propext, Quot.sound]

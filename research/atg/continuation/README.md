@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1641_C1648 synthesis](C1641_C1648/SYNTHESIS.md) — arbitrary compatibility complexes, canonical fuel and affine source sections.
+
 - [C1633_C1640 synthesis](C1633_C1640/SYNTHESIS.md) — hard-support forcing, type isolation and joint tensor section.
 
 - [C1625_C1632 synthesis](C1625_C1632/SYNTHESIS.md) — certificate-absence types, joint EF proof cores and synchronization barrier.

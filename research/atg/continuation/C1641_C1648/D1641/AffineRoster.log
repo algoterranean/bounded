@@ -1,0 +1,3 @@
+'ATG.PaperII.AffineRoster1641.certified_range_funnel' does not depend on any axioms
+'ATG.PaperII.AffineRoster1641.parity_range' depends on axioms: [propext]
+'ATG.PaperII.AffineRoster1641.empty_range_relative' does not depend on any axioms

@@ -1,0 +1,24 @@
+=== D1641/affine_roster.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+{'actual_code_bits': 11902537, 'fixed_native_runs': 4, 'source_controls': 1024, 'recovery_routes': 128, 'protected_routes': 192, 'essential_core_deletions': 4, 'actual_read_bits': 8, 'affine_image_rank': 1, 'roster_size': 2, 'relative_ER_steps': 11}
+{'unguarded_copy_rank': 8, 'guarded_copy_rank': 1, 'guard_assignments': 2}
+joint actual specialization ER steps 1
+joint actual specialization ER steps 1
+=== G1642/check.py
+exact extracted observation controls 5328; simultaneous affine solves 160; genuine raw anchor+slack witnesses 320; merged repeated argument controls 160; joint cancellation 80; no-slack obstruction 1
+=== L1646/check.py
+actual negative taut padding 128 exact short-transcript union checks 9000 KL binary tests 1798 entropy coding checks 1800
+=== R1644/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+common cap controls 324 actual conjunction lifts 4 two-scale exponent comparisons 36 security-scale comparisons 5
+=== ROOT1647/check.py
+80 actual banked forbidden-family circuits; 133 selected-edge witness lifts; 311 zero-switch raw projections; 748 face/nonface controls; 400 genuine near-bank controls.
+=== Z1643/check.py
+actual F/K native fixtures 4 literal code bits 6876183 physical runs 8 marked/opaque cases 16 satisfiable one-leaf deletions 8 reduced shared-gate checked proofs 4
