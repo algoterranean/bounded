@@ -1,0 +1,6 @@
+'CycleZ1611.or_guard_reflect' does not depend on any axioms
+'CycleZ1611.or_guard_lift' does not depend on any axioms
+'CycleZ1611.index_iff' does not depend on any axioms
+'CycleZ1611.cap_forces_standard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1611.exclusive_checker' does not depend on any axioms
+'CycleZ1611.min_least' depends on axioms: [propext, Quot.sound]

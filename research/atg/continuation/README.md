@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1609_C1616 synthesis](C1609_C1616/SYNTHESIS.md) — P≠NP-only protected ordinary model, uniform certificates and tensor closure.
+
 - [C1601_C1608 synthesis](C1601_C1608/SYNTHESIS.md) — ordinary cofinal protected saturation and proof-source normalization.
 
 - [C1593_C1600 synthesis](C1593_C1600/SYNTHESIS.md) — causal anticipation, actual prime-power witness density and signed source minorants.

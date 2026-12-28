@@ -1,0 +1,33 @@
+==== A1613/Packed.lean
+'projected_old_subset' does not depend on any axioms
+'literal_table_too_short' does not depend on any axioms
+'relative_guard_sound' does not depend on any axioms
+'truthful_table_positive' does not depend on any axioms
+==== D1609/Relative.lean
+'ATG.PaperII.Relative1609.protection' does not depend on any axioms
+'ATG.PaperII.Relative1609.relative_sound' does not depend on any axioms
+'ATG.PaperII.Relative1609.fuel_barrier' does not depend on any axioms
+'ATG.PaperII.Relative1609.local_replay' does not depend on any axioms
+==== G1610/ProtectedSelector.lean
+'G1610.selector_eq' does not depend on any axioms
+'G1610.saturated_nonconstant_refutes' does not depend on any axioms
+'G1610.canonical_selector' does not depend on any axioms
+'G1610.branch_A_iff' does not depend on any axioms
+'G1610.branch_C_iff' does not depend on any axioms
+==== L1614/Classifier.lean
+'checked_answer_exclusive' does not depend on any axioms
+'checked_total_decision' does not depend on any axioms
+'proof_key_omitted' does not depend on any axioms
+'bank_completeness_failure' does not depend on any axioms
+==== ROOT1615/Modules.lean
+'ROOT1615.tensorProductExact' does not depend on any axioms
+'ROOT1615.joinedSupportExact' depends on axioms: [Classical.choice]
+'ROOT1615.witnessedTableJoin' does not depend on any axioms
+'ROOT1615.zeroProductNoWitness' depends on axioms: [propext]
+==== Z1611/Selector.lean
+'CycleZ1611.or_guard_reflect' does not depend on any axioms
+'CycleZ1611.or_guard_lift' does not depend on any axioms
+'CycleZ1611.index_iff' does not depend on any axioms
+'CycleZ1611.cap_forces_standard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1611.exclusive_checker' does not depend on any axioms
+'CycleZ1611.min_least' depends on axioms: [propext, Quot.sound]

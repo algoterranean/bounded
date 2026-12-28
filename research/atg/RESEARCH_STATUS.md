@@ -1,3 +1,12 @@
+# Cycle 1616 — Protected ordinary model under P≠NP alone and uniform certificate closure
+
+- [Loop 1609–1616 synthesis](continuation/C1609_C1616/SYNTHESIS.md), [8 claims](continuation/C1609_C1616/MASTER_CLAIMS.csv), [independent X1616 audit](continuation/C1609_C1616/X1616/NOTE.md).
+- L1614 removes NP≠coNP from the protected hard-anchor starting construction: P≠NP alone yields an actual banked FP hull lacking both assignment and represented EF proof, not necessarily ambient UNSAT. R1612 single protected J_A verifier yields ordinary cofinal saturation and a genuine ordinary extension witnessing A. Separate banked assignment-or-refutation completeness sentence conditionally independent of ordinary PV and true universal FP.
+- D1609/Z1611 uniform checked EF relative transport; G1610 verified saturated selector quotient and strict branch obstruction. A1613 packs all old keys and parameters into one elementary extension and transfers two-sided certificate existence to arbitrary new L keys, with exact semantic soundness from no represented proof of A. ROOT1615 actual support-tensor composition covers new module keys when shared interface is logarithmic. Fuel ceiling excludes unrestricted brute-force search preserving anchor.
+- Remaining conventional D gap: actual single generated code covers all relevant new queries or finite ordinary proof noncollapse. Actual compiler interfaces and certificate retrieval not discharged. Local-search branch continues; no remote push.
+
+---
+
 # Cycle 1608 — Ordinary cofinal protected saturation and proof-source normalization
 
 - [Loop 1601–1608 synthesis](continuation/C1601_C1608/SYNTHESIS.md), [8 claims](continuation/C1601_C1608/MASTER_CLAIMS.csv), [independent X1608 audit](continuation/C1601_C1608/X1608/AUDIT.md).
