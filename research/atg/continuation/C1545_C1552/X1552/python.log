@@ -1,0 +1,23 @@
+ROOT1551/check.py
+product hybrid controls 400 one-bit predictor controls 512
+D1545/feedback.py
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+Boolean controls {(False, True): 63, (True, True): 112, (True, False): 81} +500 three-bit networks
+negative feedback physical runs 8 signed raw-pair edges {(0, 1, -1): ((0, 0), (1, 0)), (1, 0, 1): ((0, 0), (0, 1))} negative cycle [(0, 1, -1), (1, 0, 1)]
+balanced two negative edges physical runs 8 signed raw-pair edges {(0, 1, -1): ((0, 0), (1, 0)), (1, 0, -1): ((0, 0), (0, 1))} negative cycle None
+G1546/check.py
+weighted coefficient divisibility 1859; exact Newton transfer values 1859; product filtration 1859; moving quotient 1536; binary character pullback 1536
+L1549/check.py
+task dependency comparisons 192 canonical address frame controls 490
+exhaustive small permutation completion bounds 57 history arithmetic controls 282
+Z1547/check.py
+PASS 420 actual source weighted linear solves/parity counts; 325 reduced-residual equivalence controls (57 zero syndrome); 420876 legal native rows; 7 genuine physical first terminals
+A1550/check.py
+monotone truth tables 29 nonmonotone restrictions 247 raw CNF cases 4554
+ROOT1551/contraction.py
+nonzero signed tables 119 successful conditional decodes 2751
+R1548/check.py
+hidden-label exact counting controls 3279
+test-set avoidance union-bound controls 818
+bounded decision rectangle controls 1554

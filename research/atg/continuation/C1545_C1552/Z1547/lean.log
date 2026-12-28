@@ -1,0 +1,6 @@
+'Z1547.weightedEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.nonlinearSmaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.balancedNoConstant' depends on axioms: [propext, Quot.sound]
+'Z1547.syndromeLift' depends on axioms: [propext, Quot.sound]
+'Z1547.zeroSyndrome' depends on axioms: [propext]
+'Z1547.actualWeightedFixture' does not depend on any axioms

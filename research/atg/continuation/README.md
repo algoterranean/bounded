@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1545_C1552 synthesis](C1545_C1552/SYNTHESIS.md) — conditional replay hardness, affine modular extraction and search compatibility.
+
 - [C1537_C1544 synthesis](C1537_C1544/SYNTHESIS.md) — sparse/advised conditional models and constructive source/feedback criteria.
 
 - [C1529_C1536 synthesis](C1529_C1536/SYNTHESIS.md) — stronger theory conditional independence and constructive relational/ATA sections.

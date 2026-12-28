@@ -1,0 +1,4 @@
+'decreasing_lift_complements' does not depend on any axioms
+'no_complement_forces_positive' does not depend on any axioms
+'opposite_lifts_force_equal' depends on axioms: [propext]
+'ambient_negative_preserves' does not depend on any axioms

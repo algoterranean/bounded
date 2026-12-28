@@ -1,3 +1,12 @@
+# Cycle 1552 — Conditional source replay hardness and actual affine/residue transfer
+
+- [Loop 1545–1552 synthesis](continuation/C1545_C1552/SYNTHESIS.md), [8 claims](continuation/C1545_C1552/MASTER_CLAIMS.csv), [independent X1552 audit](continuation/C1545_C1552/X1552/AUDIT.md).
+- ROOT1551 conditional replay factory forbids actual SAT truth vector if ordinary E collapses; constant comparability under P≠NP, randomized partial success under NP⊄P/poly via product hard distribution. Actual factory not yet derived. Randomized residue scalar prefix contractions from independently genuine strict A1 budget enable FP conditional certificate extraction.
+- D1545 necessary negative actual feedback cycle or recognition/degree inconsistency, A1550 NP≠coNP semantic extensional SAT lifts monotone, Z1547 weighted parity/syndrome feedback criteria, G1546 actual p-adic Newton affine and character transfer. No arbitrary source theorem.
+- User explicitly wants weakened search premise investigated in parallel. L1549 genuine oracle secure OWP and even full weak exponential collapse coexist relatively, not unrelativized compatibility. R1548 actual OWF mixed-label hull excludes bounded record/global standard degree D; fuel rectangle. 19 Lean audited. Keep both main source/hardness and search-condition route; no remote push.
+
+---
+
 # Cycle 1544 — Weaker conditional simulations and constructive arithmetic source feedback
 
 - [Loop 1537–1544 synthesis](continuation/C1537_C1544/SYNTHESIS.md), [8 claims](continuation/C1537_C1544/MASTER_CLAIMS.csv), [independent X1544 audit](continuation/C1537_C1544/X1544/AUDIT.md).
