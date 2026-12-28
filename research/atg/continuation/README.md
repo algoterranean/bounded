@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1585_C1592 synthesis](C1585_C1592/SYNTHESIS.md) — universal arithmetic witness menus, symbolic prefix replay and delayed-upgrade density.
+
 - [C1577_C1584 synthesis](C1577_C1584/SYNTHESIS.md) — self-guard prefix repair, joint terminal covers and resource-bounded search obstruction.
 
 - [C1569_C1576 synthesis](C1569_C1576/SYNTHESIS.md) — actual semantic escape, banked hardness and fullcut extension.

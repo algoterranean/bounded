@@ -1,0 +1,2 @@
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'fresh_modes': 6, 'recursive_calls': 10, 'physical_comparisons': 10, 'passing_Q_guard_cases': 11, 'delayed_upgrade_stops': 1, 'exact_pair_reuses': 1}

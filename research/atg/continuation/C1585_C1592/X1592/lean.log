@@ -1,0 +1,21 @@
+==== D1585/MenuFold.lean
+'ATG.PaperII.MenuFold1585.eligible_verdict' does not depend on any axioms
+'ATG.PaperII.MenuFold1585.covered_terminal' does not depend on any axioms
+'ATG.PaperII.MenuFold1585.guard_collision' does not depend on any axioms
+==== Z1587/SummaryReplay.lean
+'Z1587.observedReplay' does not depend on any axioms
+'Z1587.commonWitnessSummary' does not depend on any axioms
+'Z1587.freshFinal' does not depend on any axioms
+'Z1587.affineMask' depends on axioms: [propext, Quot.sound]
+'Z1587.repeatedNo' does not depend on any axioms
+==== A1589/PositiveFold.lean
+'fresh_pass' does not depend on any axioms
+'repeat_failure_exact' depends on axioms: [propext]
+'upgrade_guard_pass' depends on axioms: [propext]
+'positive_provider_no_trust' does not depend on any axioms
+==== ROOT1591/Lazy.lean
+'Root1591.pinned_agreement' does not depend on any axioms
+'Root1591.same_tick' does not depend on any axioms
+'Root1591.merged_pins' does not depend on any axioms
+'Root1591.conditional_pass' does not depend on any axioms
+'ATG.PaperII.MenuFold1585.branching_bound' does not depend on any axioms

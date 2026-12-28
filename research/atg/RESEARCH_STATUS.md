@@ -1,3 +1,12 @@
+# Cycle 1592 — Algebraic universal menus and delayed-positive witness replay
+
+- [Loop 1585–1592 synthesis](continuation/C1585_C1592/SYNTHESIS.md), [8 claims](continuation/C1585_C1592/MASTER_CLAIMS.csv), [independent X1592 audit](continuation/C1585_C1592/X1592/AUDIT.md).
+- G1586 actual universal degree-limited witness menu, handles dynamic affine and prime-power projected coefficients without fixed observer; D1585 earliest eligible actual same-code BFS recovers any supported prefix; A1589 challenge-aware first-match restricts ordinary failure to delayed valid challenge at prior NO, positive-only provider suffices given source coverage.
+- Z1587 conditional projected summary replay and ROOT1591 adaptive branch-specific witness bit pins avoid explicit full provider under sound symbolic existence/alias/time proof. R1588 genuine minimal 2-round physically-total (not absolutely NO-safe) class has unrestricted early witness demand, proof-level safety extractor after actual NO doesn't solve anticipation.
+- L1590 local EHARD derandomization witness density sufficient for refuting a fixed source on L1249 causal-conflict prefixes, but density not derived; not global WTS nor cryptographic OWF. Main open obligation actual source prefix/upgrade coverage or genuine local mass. No remote push.
+
+---
+
 # Cycle 1584 — Actual self-guard prefix repair and resource-bounded search obstruction
 
 - [Loop 1577–1584 synthesis](continuation/C1577_C1584/SYNTHESIS.md), [8 claims](continuation/C1577_C1584/MASTER_CLAIMS.csv), [independent X1584 audit](continuation/C1577_C1584/X1584/AUDIT.md).
