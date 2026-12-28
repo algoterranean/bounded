@@ -1,3 +1,13 @@
+# Cycle 1712 — Protected coNP pair under OWF or NP⊄P/poly
+
+- [Loop 1705–1712 synthesis](continuation/C1705_C1712/SYNTHESIS.md), [8 claims](continuation/C1705_C1712/MASTER_CLAIMS.csv), [independent X1712 audit](continuation/C1705_C1712/X1712/AUDIT.md).
+- ROOT1711: standard uniform cryptographic OWF OR NP⊄P/poly (PH noncollapse suffices) gives independently hard SAT witness hulls and one negative U_FP model refuting EVERY parameterized existential-open UNSAT classifier. ROOT1703 supplies existential-elementary positive NCO_safe extension retaining same all-checker omitted anchor. NCO_op/safe independent over U_FP under either hypothesis, even if standard NP=coNP; exact constant-nondeterminism P=NP variant likewise, not deterministic D.
+- R1709 manuscript and literature: nonuniform negative model is close adaptation of KP98 Claims 1–4 plus coherent finite counterexample lists; uniform OWF construction and paired completion/conservation combination separate. No priority claim.
+- L1707/G1708 fixed-verifier chain with cofinal S₂¹ interpolants but moving induction boundary; Z1710 full S₂¹ model with directed safe-verifier family, single code not yet. G1708 variable-degree full-cut barrier. D1706 cofinal hard-window standard-degree impossibility; A1705 one shared paid relative proof gives real fixed-degree restricted domain only.
+- Continue protected result and genuine fixed degree or stronger theory. No remote push.
+
+---
+
 # Cycle 1704 — All-model verifier extension and open-search conservation
 
 - [Loop 1697–1704 synthesis](continuation/C1697_C1704/SYNTHESIS.md), [8 claims](continuation/C1697_C1704/MASTER_CLAIMS.csv), [independent X1704 audit](continuation/C1697_C1704/X1704/AUDIT.md).
