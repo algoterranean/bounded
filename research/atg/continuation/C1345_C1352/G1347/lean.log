@@ -1,0 +1,6 @@
+'G1347.tagP_satisfied' depends on axioms: [propext, Quot.sound]
+'G1347.tagQ_satisfied' depends on axioms: [propext, Quot.sound]
+'G1347.distinct_tags' does not depend on any axioms
+'G1347.tag_raw_lengths' does not depend on any axioms
+'G1347.two_parameter_inverse' depends on axioms: [propext, Quot.sound]
+'G1347.square_envelope' does not depend on any axioms

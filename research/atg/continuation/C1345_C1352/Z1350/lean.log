@@ -1,0 +1,5 @@
+'negative_record_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'represented_alternative' does not depend on any axioms
+'certified_no_safe' does not depend on any axioms
+'constant_procedure_equivalence' does not depend on any axioms
+'changed_term_label_counterexample' depends on axioms: [propext, Quot.sound]

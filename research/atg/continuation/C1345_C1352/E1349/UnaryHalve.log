@@ -1,0 +1,26 @@
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+some 18
+'ATG.PaperII.UnaryHalve1349.halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.rounds_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halvingWork_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.widthFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.modeFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mode_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.actual_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.process_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]

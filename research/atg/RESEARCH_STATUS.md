@@ -1,3 +1,14 @@
+# Cycle 1352 — exact safe unary record-fuel boundary and actual negative obstructions
+
+- [Loop 1345–1352 synthesis](continuation/C1345_C1352/SYNTHESIS.md), [29 claim records](continuation/C1345_C1352/MASTER_CLAIMS.csv), [X1352 audit](continuation/C1345_C1352/X1352/NOTE.md).
+- ROOT1351 same-code Safe unary initial cut B: finite combinations via bounded unary scan; canonical actual record adjunction equivalent to unary length adjunction over old parameters. In maximal safe unary hull record represented iff its length in B. Unsafe record can already yield concrete witnessed bad NO from unary length and old params. Genuine safe super-Titer extensions and no countable cofinal B subset in actual countable-index ultrapower. No domination of all record lengths or full D.
+- A1345 actual ROOT1343-compatible model has ambient-UNSAT outside-hard key with no represented record; R1348 e.c. unsafe-extension finite Herbrand certificate, genuine hard-branch record leak counterexample for weaker positive+ambient totality (not full mixed). Z1350 adds bounded genuine NO records for all fixed certified negatives; ambient-positive internally negatives cannot be certified this way.
+- G1347 critical Kt scale b, exact witness-preserving tagged padded key outside all standard hard Titer generator ranges, ambient positive/internal negative; new shared FP term-hull extension covers all old keys preserving universal diagram, new positives/hard families, but new e-dependent gaps remain. L1346 finite-depth same-code record closure escape and old-negative preservation dichotomy.
+- E1349 matched mirrored actual unary halving passes, exact first-terminal 2n+4, verified arithmetic width/q+2 mode and ≤8n primitive-work bound; driver/header/tail remain. 63 fresh named Lean declarations, six-source root replay, no full unrestricted independence. No push.
+- Next: actual proof-induced negative record safe-length domination or contradiction to finite unsafe-extension certificate; maintain exact same-code context. No more generic sufficient variations.
+
+---
+
 # Cycle 1344 — mixed same-code term hull covers all positives and hard-family keys
 
 - [Loop 1337–1344 synthesis](continuation/C1337_C1344/SYNTHESIS.md), [28 claim records](continuation/C1337_C1344/MASTER_CLAIMS.csv), [X1344 audit](continuation/C1337_C1344/X1344/NOTE.md).

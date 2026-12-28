@@ -1,0 +1,4 @@
+'ROOT1351.bounded_pair_menu' depends on axioms: [propext, Quot.sound]
+'ROOT1351.violation_upward' depends on axioms: [propext, Quot.sound]
+'ROOT1351.finite_safe_family' does not depend on any axioms
+'ROOT1351.same_closure_same_safety' does not depend on any axioms
