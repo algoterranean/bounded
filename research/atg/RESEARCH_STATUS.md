@@ -1,3 +1,12 @@
+# Cycle 1512 — Multileg ATA beyond all cut invariant data and actual runtime cut
+
+- [Loop 1505–1512 synthesis](continuation/C1505_C1512/SYNTHESIS.md), [11 claims](continuation/C1505_C1512/MASTER_CLAIMS.csv), [independent X1512 audit](continuation/C1505_C1512/X1512/AUDIT.md).
+- ROOT1511 exact equal all-cut Smith/height yet different full-flat value, moving GL(Z) orbit and simultaneous arithmetic; G1505 different nonlinear wire rectangle templates, pure full-flat sum also suffices. Z1509 twelve-site actual moving wire source: exact modular minimum rank strictly below supplied type upper bound at every cut and each prime, full placed A1 still excludes all failure. Restricted sources with independent parity feasibility, not general noncollapse.
+- D1506 exact actual proof DAG violation router and affine signed reachable transfer lattice; source calibration shows path constraints can prevent raw first-failure cancellation. A1510 nonlinear guarded 2CNF transport and exact vertex-cover disclosure. R1507/L1508 actual finite-support code and standard-cut conjunctions; ROOT1511.2 whole interval around standard cut times out under every cap, excludes monotone/shorter-prefix resource domination for the specific H∞.
+- Next prioritize actual source extraction and new-key closure, not more known-feasible geometric variants. 21 Lean declarations audited without sorryAx. No conventional independence or push.
+
+---
+
 # Cycle 1504 — Nonlinear ATA beyond additive lattice and actual bank/collection interfaces
 
 - [Loop 1497–1504 synthesis](continuation/C1497_C1504/SYNTHESIS.md), [13 claims](continuation/C1497_C1504/MASTER_CLAIMS.csv), [independent X1504 audit](continuation/C1497_C1504/X1504/NOTE.md).

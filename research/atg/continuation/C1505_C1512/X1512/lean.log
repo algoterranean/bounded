@@ -1,0 +1,41 @@
+=== ROOT1511/Arithmetic.lean
+b1f9017053278b1a3121200ba00c4cc90e56f74d34965a633eff46877b3838da  ROOT1511/Arithmetic.lean
+'Root1511.entropy_gap' does not depend on any axioms
+'Root1511.no_sum_only_gap' does not depend on any axioms
+'Root1511.total_precision' does not depend on any axioms
+'Root1511.one_prime_insufficient' does not depend on any axioms
+'Root1511.bezout_units' does not depend on any axioms
+'Root1511.both_unit_at_two_three' does not depend on any axioms
+=== A1510/Conflict.lean
+e5887b5bc654d44a65ac670af5a18f9b1761aae660668e3a68c3f753a1cfd208  A1510/Conflict.lean
+'conflictPin' depends on axioms: [propext]
+'disclosureCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unitPathConflict' does not depend on any axioms
+'conflictPin' depends on axioms: [propext]
+'protectedChoice' depends on axioms: [propext]
+'disclosureCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== D1506/ProofRouter.lean
+404e424756d1b68bbbd9858810861b7093a5f185c730e5345c362690ae8d4ffd  D1506/ProofRouter.lean
+'ATG.PaperII.ProofRouter1506.trans_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.congr_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_violated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_default_last' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProofRouter1506.trans_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.congr_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_violated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_default_last' depends on axioms: [propext, Quot.sound]
+dd3a12b78f6445fe6f8b156d9659c722a702c8a96d4d44e16422b4e8ca1808c9  ROOT1511/Arithmetic.lean
+'Root1511.entropy_gap' does not depend on any axioms
+'Root1511.no_sum_only_gap' does not depend on any axioms
+'Root1511.total_precision' does not depend on any axioms
+'Root1511.one_prime_insufficient' does not depend on any axioms
+'Root1511.bezout_units' does not depend on any axioms
+'Root1511.both_unit_at_two_three' does not depend on any axioms
+'Root1511.scaled_total_precision' does not depend on any axioms
+'Root1511.scaled_each_below_l2' does not depend on any axioms
+3523813df12b5096d48c4edd32a2e140d02548c0bf287c238d816c4292af5914  Z1509/MultiSite.lean
+'Z1509.adjacentAdjust' depends on axioms: [propext, Quot.sound]
+'Z1509.adjacentAdjustOther' depends on axioms: [propext, Quot.sound]
+'Z1509.oddPathAdjust' depends on axioms: [propext, Quot.sound]
+'Z1509.dualPrimeSpan' depends on axioms: [propext]
+'Z1509.twoCutBlockCounts' depends on axioms: [propext, Quot.sound]

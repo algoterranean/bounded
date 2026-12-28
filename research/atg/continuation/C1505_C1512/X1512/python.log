@@ -1,0 +1,55 @@
+ROOT1511/check.py
+B/X: 48 entries each, all 3 B cuts 33 disjoint primitive pivots
+strict exact entropy/precision thresholds: OK
+8 orbit mixed difference: exact basis tensor (1, 1, 1)
+Bezout selected-prime unit factors: 14439697 -49463
+odd path normalization: OK
+A1510/closure2sat.py
+1120 2SAT solves; 501 actual lifts; 4538 actual projections; 556 NO dual omitted controls; 2000 universal disclosure equivalence controls
+1032 native states; 1003104 fixed scan-replicated rows (factorized); 3 actual trajectories
+R1507/support.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+solves 500 actual marked lifts 280 actual raw projections 2461 NO-anchor projections 36 bad decodes 500
+D1506/router.py
+cut 0: [(7, (4, 9), 4, 0, 0)]
+cut 1: [(6, (16383, 0), 2, 0, 1), (2, (-16379, 9), 4, 0, 0)]
+cut 2: [(5, (16383, 0), 2, 0, 1), (2, (-16379, 9), 4, 0, 0)]
+cut 3: [(4, (16383, 0), 2, 0, 1), (3, (0, 0), 0, inf, inf), (2, (-16379, 9), 4, 0, 0)]
+cut 4: [(0, (16383, 0), 2, 0, 1), (1, (0, 0), 0, inf, inf), (3, (0, 0), 0, inf, inf), (2, (-16379, 9), 4, 0, 0)]
+router degree bound 3 depth 4 frontier widths [1, 2, 2, 3, 4]
+reachable failed literal sets {(0, 0): {2}, (0, 1): {2}, (1, 0): {2}, (1, 1): {0, 1}}
+raw first-failure A block (16384, 0) proof-route invariant AB=1 block (-16379, 9)
+signed transfer lattice single generator (0, 1, (16383, 0)) ; 101 split controls
+126 generic balanced syntactic derivation route controls
+L1508/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+actual marked conjunction cases 1860 checked projections 3870 distinct prefix masks 600
+ROOT1511/check.py-final
+B/X: 48 entries each, all 3 B cuts 33 disjoint primitive pivots
+strict exact entropy/precision thresholds: OK
+8 orbit mixed difference: exact basis tensor (1, 1, 1)
+Bezout selected-prime unit factors: 14439697 -49463
+odd path normalization: OK
+R1507/cut_checks.py
+opposite-endpoint bisection controls 2047
+finite support stage controls 21844
+Z1509/check.py
+PASS exact full-flat geometry and simultaneous height inequalities
+2 False 0.382053231
+2 True 0.018020535
+4 False 0.430939944
+4 True 0.207813562
+6 False 0.449545873
+6 True 0.286502889
+8 False 0.459312061
+8 True 0.335422847
+10 False 0.46530924
+10 True 0.367316336
+12 True 0.388501612
+PASS 11 exact rate comparisons; 4094 cycle cuts; 3584 path matching controls; 160 diagonal type controls
+G1505/check.py
+unit cut minors, Bezout entries, prime controls, normalizations, rectangle aggregates, inequalities: 9 729 4 2 400 4

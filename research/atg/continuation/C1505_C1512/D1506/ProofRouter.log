@@ -1,0 +1,4 @@
+'ATG.PaperII.ProofRouter1506.trans_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.congr_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_violated' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ProofRouter1506.route_default_last' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+cut 0: [(7, (4, 9), 4, 0, 0)]
+cut 1: [(6, (16383, 0), 2, 0, 1), (2, (-16379, 9), 4, 0, 0)]
+cut 2: [(5, (16383, 0), 2, 0, 1), (2, (-16379, 9), 4, 0, 0)]
+cut 3: [(4, (16383, 0), 2, 0, 1), (3, (0, 0), 0, inf, inf), (2, (-16379, 9), 4, 0, 0)]
+cut 4: [(0, (16383, 0), 2, 0, 1), (1, (0, 0), 0, inf, inf), (3, (0, 0), 0, inf, inf), (2, (-16379, 9), 4, 0, 0)]
+80 formal ABP cut flattening rank controls
+router degree bound 3 depth 4 frontier widths [1, 2, 2, 3, 4]
+reachable failed literal sets {(0, 0): {2}, (0, 1): {2}, (1, 0): {2}, (1, 1): {0, 1}}
+raw first-failure A block (16384, 0) proof-route invariant AB=1 block (-16379, 9)
+signed transfer lattice single generator (0, 1, (16383, 0)) ; 101 split controls
+126 generic balanced syntactic derivation route controls

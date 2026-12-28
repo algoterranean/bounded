@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1505_C1512 synthesis](C1505_C1512/SYNTHESIS.md) — multileg ATA beyond cut Smith ranks, actual proof routing, nonlinear support and runtime cut.
+
 - [C1497_C1504 synthesis](C1497_C1504/SYNTHESIS.md) — nonlinear source comparison, primitive moment slice, affine and collection bank advances.
 
 - [C1489_C1496 synthesis](C1489_C1496/SYNTHESIS.md) — ordinary proof-conditioned residual routing and synchronized source constraints.
