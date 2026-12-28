@@ -1,0 +1,2 @@
+'A1274.missing_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1274.diagonal_choice' depends on axioms: [propext, Classical.choice, Quot.sound]

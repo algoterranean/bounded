@@ -1,3 +1,13 @@
+# Cycle 1280 — proof-specific finite-menu escape and wider HALF-GAP independence
+
+- [Loop 1273–1280 synthesis](continuation/C1273_C1280/SYNTHESIS.md), [30 claim records](continuation/C1273_C1280/MASTER_CLAIMS.csv), [X1280 audit](continuation/C1273_C1280/X1280/NOTE.md).
+- Z1278 uses finite whole-oracle-branch expansion to extend the narrower HALF-GAP conditional independence under P≠NP to true universal fixed bounded Boolean-query vocabularies, without computing true oracle bits; arbitrary polynomial adaptive query sequences and full T₂¹ remain open.
+- ROOT1279 actual native finite DFA compiler, exact n+2 steps and packed degree-one clock independent of code size. Unconditional restricted finite-menu obstruction and necessary witnessed escape outside every finite sound SAT menu for a winning learner. General code/history-dependent prompts unbounded.
+- R1277 dream-breaker theorem (BTW2010) corrects earlier calibration: P≠NP gives FP witnessed hard-pair generator against any fixed FP sound partial search solver. Its efficient recursive witness lift suggests next same-key proof-sensitive route. L1273 exact Kt spectrum and actual self-record output barrier; strong deterministic succinct certificate assumption would refute HALF-GAP, not standard SNARK,VDF result. A1274 exact rate diagonal and classical gap/speedup limits. G1275 rank-one actual unique SAT with hard PC selector and spurious low-degree real moments; not unrestricted search lower bound.
+- Six Lean files, 28 checked source theorem declarations, 12 native controls and 190,536 raw/toy moment controls. E1276 larger source composition draft not rebuilt; no full independence formalization. Next focus dream-breaker descent on actual delayed witness families. Local only, no GitHub push.
+
+---
+
 # Cycle 1272 — targeted recovery speedup replaces blanket witness-access hypothesis
 
 - [Loop 1265–1272 synthesis](continuation/C1265_C1272/SYNTHESIS.md), [33 claim records](continuation/C1265_C1272/MASTER_CLAIMS.csv), [X1272 audit](continuation/C1265_C1272/X1272/NOTE.md).

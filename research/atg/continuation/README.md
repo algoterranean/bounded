@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1273_C1280 synthesis](C1273_C1280/SYNTHESIS.md) — finite-branch HALF-GAP, dream-breaker correction, exact native DFA, and speedup barriers.
+
 - [C1265_C1272 synthesis](C1265_C1272/SYNTHESIS.md) — weaker conditional premise, exact decomposition, relative barriers, compiler progress.
 
 Public baseline is the verified published a43302e. The local branch contains ordinary Markdown notebooks, source and verification artifacts. A workspace reset on December 28, 2026 required recovery from earlier private files and retained research context; see [RECOVERY_STATUS.md](RECOVERY_STATUS.md). No remote push has occurred. Recent loop summaries:

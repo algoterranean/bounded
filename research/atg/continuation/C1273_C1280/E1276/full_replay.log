@@ -1,0 +1,6 @@
+bounded-repro/research/atg/continuation/C1273_C1280/E1276/PositiveNativeRecord.lean:1:0: error: unknown module prefix 'PaperIIControllerStageCompile1067'
+
+No directory 'PaperIIControllerStageCompile1067' or file 'PaperIIControllerStageCompile1067.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/recovered_recent/D/replay_build
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/formalization
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
