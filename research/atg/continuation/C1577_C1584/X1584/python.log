@@ -1,0 +1,27 @@
+==== D1577/self_fold.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+fresh {'calls': 3, 'maxdepth': 1, 'guard': 1, 'stops': []}
+repeat {'calls': 2, 'maxdepth': 0, 'guard': 0, 'stops': []}
+missing_provider {'calls': 3, 'maxdepth': 1, 'guard': 0, 'stops': [(0, 'provider')]}
+literal payload code bits 1224767 verified source first terminal and renewed exact-code fold paths
+==== G1578/check.py
+local affine clause hulls 500; clause transport guards 140; raw transported witnesses 68; auxiliary projection 1120; DAG edges 840; actual covers 503
+==== Z1579/check.py
+PASS 130 actual bounded native runs, 64 nested-interpreter fuel controls, 120 literal clock envelopes, 5 genuine compact witness recipes, 297 terminal polarity controls (159 negative), 548 earlier-failure controls, 1 symbolic guard logic
+==== R1580/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+genuine raw formulas 400 actual marked tautology witness branches 1528 premature failure controls 8
+==== A1581/check.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'fresh_native_runs': 26, 'terminal_collisions': 4, 'terminal_branch_runs': 12, 'terminal_witness_transports': 8}
+==== L1582/check.py
+exact dyadic martingale fairness controls 8190
+missing/all-correct account growth controls 16
+honest printing cutoff controls 59
+==== ROOT1583/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+fresh cover controls 300 genuine witness routes 2680 all-negative covers 54 incorrect leaf rejects 2680 proof-search escape cases 2 exact clock budgets 40

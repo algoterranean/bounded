@@ -1,0 +1,5 @@
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+fresh {'calls': 3, 'maxdepth': 1, 'guard': 1, 'stops': []}
+repeat {'calls': 2, 'maxdepth': 0, 'guard': 0, 'stops': []}
+missing_provider {'calls': 3, 'maxdepth': 1, 'guard': 0, 'stops': [(0, 'provider')]}
+literal payload code bits 1224767 verified source first terminal and renewed exact-code fold paths

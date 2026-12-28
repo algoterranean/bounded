@@ -1,3 +1,12 @@
+# Cycle 1584 — Actual self-guard prefix repair and resource-bounded search obstruction
+
+- [Loop 1577–1584 synthesis](continuation/C1577_C1584/SYNTHESIS.md), [8 claims](continuation/C1577_C1584/MASTER_CLAIMS.csv), [independent X1584 audit](continuation/C1577_C1584/X1584/AUDIT.md).
+- D1577 actual same-code self-guard fold and A1581 verdict-independent invalid-terminal witness/disjunctive replay reduce missing source coverage to earlier positive-provider recovery. Z1579 explicit bounded own-machine prefix/proof search totality before W, escapes on early or final failure. R1580 exact specified terminal retrieval NP-complete and final-only omniscience trap; arbitrary terminal retrieval alone insufficient.
+- G1578 actual counterfactual affine decision-DAG witness transport and hard A chart-cover barrier; ROOT1583 packed joint A→OR terminal-negative family excluded, symbolic prefixes and short sound first-failure proof escape. No arbitrary source restriction.
+- L1582 even weak cofinally-SAT tally search WTS implies resource-bounded p-measure NP zero. FS and ordinary IO-US imply WTS, so Lutz nonzero-measure conjecture excludes both (not implied by P≠NP or other accepted hardness). IO-US equivalent classical EASY universal IO=NP/P-printability condition. Keep parallel, prioritize direct source. No remote push.
+
+---
+
 # Cycle 1576 — Actual source escape, computable near-witness banks and fullcut extension
 
 - [Loop 1569–1576 synthesis](continuation/C1569_C1576/SYNTHESIS.md), [8 claims](continuation/C1569_C1576/MASTER_CLAIMS.csv), [independent X1576 audit](continuation/C1569_C1576/X1576/AUDIT.md).

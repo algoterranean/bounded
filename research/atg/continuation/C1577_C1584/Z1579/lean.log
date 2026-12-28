@@ -1,0 +1,5 @@
+'Z1579.soundConditionalGuard' does not depend on any axioms
+'Z1579.terminalInvalidNegative' depends on axioms: [propext]
+'Z1579.noSafeFirstFailure' depends on axioms: [propext]
+'Z1579.repairedInvalidPass' depends on axioms: [propext]
+'Z1579.compactClockFactor' does not depend on any axioms

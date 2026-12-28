@@ -1,0 +1,3 @@
+'ATG.PaperII.SelfFold1577.repeated_key' does not depend on any axioms
+'ATG.PaperII.SelfFold1577.terminal_pass' depends on axioms: [propext]
+'ATG.PaperII.SelfFold1577.provider_gap' does not depend on any axioms
