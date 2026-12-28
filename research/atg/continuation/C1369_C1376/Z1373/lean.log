@@ -1,0 +1,5 @@
+'false_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'joint_taut_if_sat' does not depend on any axioms
+'joint_taut_if_unsat' does not depend on any axioms
+'genuine_refutation_not_solution' does not depend on any axioms
+'no_aggregate_with_individual_witnesses' does not depend on any axioms

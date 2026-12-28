@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1369_C1376 synthesis](C1369_C1376/SYNTHESIS.md) — dual physical totality and cryptographic joint positive extension.
+
 - [C1361_C1368 synthesis](C1361_C1368/SYNTHESIS.md) — accepted assumptions, P≠NP parameter anchor, SAT collection independence, cryptographic closure limits.
 
 - [C1353_C1360 synthesis](C1353_C1360/SYNTHESIS.md) — relative hard-anchor certificates and mixed safe enlargement.

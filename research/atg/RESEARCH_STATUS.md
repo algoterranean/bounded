@@ -1,3 +1,14 @@
+# Cycle 1376 — Dual original-Q physical totality and joint positive extension
+
+- [Loop 1369–1376 synthesis](continuation/C1369_C1376/SYNTHESIS.md), [17 claims](continuation/C1369_C1376/MASTER_CLAIMS.csv), [X1376 audit](continuation/C1369_C1376/X1376/NOTE.md).
+- ROOT1375.5 under bare P≠NP gives actual dual FP hull K with all arbitrary physical records and no witnessed NO, all positive and actual NO keys satisfy old Q, only actual YES on internal-negative keys remains. Not Q_out or full D; old H guard coverage.
+- Exact finite joint extension obstruction and ordinary OWF/PRG matching open diagrams, whole list of true negative actual seed keys gains represented witness list in same-code NO-safe seed extension preserving separate omitted anchor. A1371 NP≠coNP single-anchor original-Q extension.
+- L1370 bare P≠NP nested mixed Q_out safe hull resource chain, not full closure. R1369/G1372 full actual records may leak all witnesses or simply supply computational fuel despite low rank/no secret bits. Z1373 disjoint NP nonseparability implies ST hardness, no literal transfer.
+- E1374 actual raw-header cyclic halver, fixed controller elapsed≤14q+19; 41 new Lean declarations replayed, full output counter still missing.
+- Next dual joint YES-region extension criterion and stable disjunctive NO repair, same native code and resource constraints; avoid generic hidden-coordinate counting. No push.
+
+---
+
 # Cycle 1368 — Accepted assumptions and bare-P≠NP parameterized anchor
 
 - [Loop 1361–1368 synthesis](continuation/C1361_C1368/SYNTHESIS.md), [21 claims](continuation/C1361_C1368/MASTER_CLAIMS.csv), [X1368 audit](continuation/C1361_C1368/X1368/NOTE.md).
