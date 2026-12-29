@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2113_C2120 synthesis](C2113_C2120/SYNTHESIS.md) — PH-only monomial signs, restricted history observations, exact affine certificates and direct lazy DAG proofs.
+
 - [C2105_C2112 synthesis](C2105_C2112/SYNTHESIS.md) — archived proof integration, noncausal palette, exact defect-syndrome solver and PH hardness barrier.
 
 - [C2097_C2104 synthesis](C2097_C2104/SYNTHESIS.md) — closed comparator, bidirectional structural receipts, generated affine decomposition and arbitrary-round residual polarity.

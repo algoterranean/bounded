@@ -1,0 +1,4 @@
+physical cases 42 source steps 74115 bidirectional receipts 84 old rows 2209 direct compact rows 1788 exact goals 392 calls 2040 expanded 1798 lookup comparisons 79578 hits 252
+shared tautology DAG 16 old rows 1 generated rows 31 calls 16 expansions 30 comparisons
+shared tautology DAG 64 old rows 1 generated rows 127 calls 64 expansions 126 comparisons
+shared tautology DAG 256 old rows 1 generated rows 511 calls 256 expansions 510 comparisons

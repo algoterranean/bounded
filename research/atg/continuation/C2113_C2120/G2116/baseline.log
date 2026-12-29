@@ -1,0 +1,492 @@
+G2116base.lean:247:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:247:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:250:29: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:252:11: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h2̵,̵h̵e, ̲capValue, ̲C0, ̲C1, ̲succT, ̲evalCode, ̲evalTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:252:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵h̵e̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲h̲e̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:259:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:259:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:260:56: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2036.bit0_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.zcheck_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.bit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.neg_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.xor_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.or_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.eqbit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_within' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flip_div' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_parity' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.dropped_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.res_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.choose_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_compare_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_code_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_term' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.drop_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.weak_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_code_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_term_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.B_bit' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_B' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.mul_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.cap_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flag_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_eq_of_bits' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_bit_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.slice_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryHalf' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryUpper' depends on axioms: [propext]
+'ATG.G2044.isolatedLaws' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.sat_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.flag_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.sat_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.sat_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.mul_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.add_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.len_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.succ_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.msp_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.zero_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.less_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.weak_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.res_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_one' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.row_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.proof_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.weak_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.res_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bInp_bound' depends on axioms: [propext]
+'ATG.G2052.bRes_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bWeak_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.local_flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.base_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.base_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.accepted_goals_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawParser.scan_strokes' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_literal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_literals' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_clause' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_clauses' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.scan_encoding' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.parse_sound' does not depend on any axioms
+'ATG.PaperII.RawParser.parse_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.parse_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.formula_encoding_injective' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawParser.stripMarker_iff' depends on axioms: [propext]
+'ATG.PaperII.RawParser.verify_iff' depends on axioms: [propext, Quot.sound]
+G2116base.lean:1505:11: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵p̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2060.literal_index_div' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.literal_index_mod' depends on axioms: [propext]
+'ATG.G2060.bit_test' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.bit_literal' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.mask_sat_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.bitsNat_test' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.bitWord_length' depends on axioms: [propext]
+'ATG.G2060.bitWord_at' depends on axioms: [propext]
+'ATG.G2060.pack_div' depends on axioms: [propext]
+'ATG.G2060.pack_mod' depends on axioms: [propext]
+'ATG.G2060.pack_slot_exact' depends on axioms: [propext]
+'ATG.G2060.litTrue_getD' depends on axioms: [propext]
+'ATG.G2060.foldMax_ge_init' depends on axioms: [propext]
+'ATG.G2060.foldMax_ge_mem' depends on axioms: [propext]
+'ATG.G2060.literal_lt_width' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.semantic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.raw_verifier_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.clause_word_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.eval_to_semantic' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.semantic_to_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.gate_assign_out' depends on axioms: [propext]
+'ATG.G2060.gate_assign_keep' depends on axioms: [propext]
+'ATG.G2060.gate_clauses_support' depends on axioms: [propext]
+'ATG.G2060.gate_clauses_sat' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.extend_keeps' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.extend_defs_sat' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.extend_base_sat' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.loaded_shift' depends on axioms: [propext]
+'ATG.G2060.shift_sat_iff' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.load_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.goal_fields_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.goal_field_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.base_pack_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.receipt_sat_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.raw_receipt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.legal_check_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.supported_check_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.prefix_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.ordered_gate_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2060.copyPlan_length' depends on axioms: [propext]
+'ATG.G2060.copyPlan_order' depends on axioms: [propext, Quot.sound]
+'ATG.G2060.copyPlan_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+G2116base.lean:2653:3: warning: This simp argument is unused:
+  Bool.or_false
+
+Hint: Omit it from the simp argument list.
+  simp only [resolveMask, ̲Nat.testBit_or, ̲erase_test, ̲flip_positive, ̲clauseMask, ̲Nat.testBit_or,
+     Nat.testBit_two_pow, ̲literalIndex, ̲neg, ̲pos, ̲Bool.false_eq_true, ̲if_false, ̲if_true, ̲Nat.add_zero,̵
+  ̵ ̵ ̵ ̵B̵o̵o̵l̵.̵o̵r̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2068.pack_lt' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.pack_trailing' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.row_fields_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.row_fields_get' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.row_pack_fields' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.base_pack_get' depends on axioms: [propext]
+'ATG.G2068.local_pack_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.packed_proof_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.erase_test' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.erase_bits' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.resolve_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.erase_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.resolve_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.resolve_code_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.getD_append_left' depends on axioms: [propext]
+'ATG.G2068.getD_append_last' depends on axioms: [propext]
+'ATG.G2068.rowValid_append_old' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.validRows_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.compileOne_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.compileOps_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.compile_script_proof_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.goal_field_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.packed_goal_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.size_pow' depends on axioms: [propext]
+'ATG.G2068.carrier_size' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.carrier_nonzero' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.payWidth_pos' depends on axioms: [propext]
+'ATG.G2068.paid_fields' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.generated_script_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.markClause_length' depends on axioms: [propext]
+'ATG.G2068.flags_length' depends on axioms: [propext]
+'ATG.G2068.auxPlan_length' depends on axioms: [propext]
+'ATG.G2068.auxPlan_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.forwardPlan_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.firstIndex_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.firstIndex_name' depends on axioms: [propext]
+'ATG.G2068.backLive_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.backPlan_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.targetLive_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.backwardPlan_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.flip_positive' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.mask_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.edge_left_pivot' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.edge_right_pivot' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.edge_result_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.edge_script_succeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.edge_receipt_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.erase_clause_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.clauseMask_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.resolution_masks_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.weakening_masks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2068.firstIndex_least' depends on axioms: [propext, Quot.sound]
+'ATG.G2068.firstIndex_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+G2116base.lean:2950:22: warning: This simp argument is unused:
+  getD_append_last
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵o̵w̵.̵r̵e̵s̵u̵l̵t̵A̵t̵,̵g̵e̵t̵D̵_̵a̵p̵p̵e̵n̵d̵_̵l̵a̵s̵t̵,̵r̵]̵[̲R̲o̲w̲.̲r̲e̲s̲u̲l̲t̲A̲t̲,̲ ̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:2974:24: warning: This simp argument is unused:
+  getD_append_last
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵o̵w̵.̵r̵e̵s̵u̵l̵t̵A̵t̵,̵g̵e̵t̵D̵_̵a̵p̵p̵e̵n̵d̵_̵l̵a̵s̵t̵,̵r̵e̵s̵r̵o̵w̵]̵[̲R̲o̲w̲.̲r̲e̲s̲u̲l̲t̲A̲t̲,̲ ̲r̲e̲s̲r̲o̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:2988:24: warning: This simp argument is unused:
+  getD_append_last
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵o̵w̵.̵r̵e̵s̵u̵l̵t̵A̵t̵,̵g̵e̵t̵D̵_̵a̵p̵p̵e̵n̵d̵_̵l̵a̵s̵t̵,̵r̵]̵[̲R̲o̲w̲.̲r̲e̲s̲u̲l̲t̲A̲t̲,̲ ̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:3143:17: warning: This simp argument is unused:
+  List.filter_append
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵h̵n̵,̵i̵h̵ ̵h̵l̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵a̵p̵p̵e̵n̵d̵]̵s̲i̲m̲p̲ ̲[̲h̲n̲,̲ ̲i̲h̲ ̲h̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+G2116base.lean:3292:48: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵l̵d̵'̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵f̵i̵l̵t̵e̵r̵,̵b̵n̵e̵_̵i̵f̵f̵_̵n̵e̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵c̵o̵v̵e̵r̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵]̵[̲o̲l̲d̲'̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲f̲i̲l̲t̲e̲r̲,̲ ̲b̲n̲e̲_̲i̲f̲f̲_̲n̲e̲,̲ ̲h̲c̲o̲v̲e̲r̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲c̲o̲n̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2076.Tree.code_pos' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.Tree.cap_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compileOps_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compileOps_shape' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compileOps_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compileOps_preserve' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compile_premise_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.compile_res_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.compile_weak_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.Tree.emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.Forest.refs_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.Forest.emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.Forest.actual_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.idxMask_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.idxMask_ext' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.idxMask_clause' depends on axioms: [propext]
+'ATG.G2076.idxMask_erase' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.idxMask_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.idxMask_res' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.idxMask_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.derive_base' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.derive_reorder' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.derive_res' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.derive_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.flip_involutive' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.flip_neq' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.filter_append_end' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.chain_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.chain_end' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.chain_fold' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.finalAux_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.backward_chain_receipt' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.implication_compose' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.pathLast_mem' depends on axioms: [propext]
+'ATG.G2076.implication_path' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.substitute_all' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.substitute_from_empty' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.terminal_unit' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.prefix_falsity_path' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.forward_clause_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.backward_clause_original' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.forest_from_derivable' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.actual_packets_from_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2076.bit_zero_outside' depends on axioms: [propext, Quot.sound]
+'ATG.G2076.resolution_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.pathLast_append' does not depend on any axioms
+'ATG.G2084.pathEdges_append' depends on axioms: [propext]
+'ATG.G2084.pathLast_single' does not depend on any axioms
+'ATG.G2084.split_member' depends on axioms: [propext]
+'ATG.G2084.cycle_paths' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.representative_substitution' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.occurrence_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.occurrence_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.occurrence_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.occurrence_head_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.next_split' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.copyPositive_flip' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.roster_disjoint' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.occurrence_roster_match' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.getD_append_prefix' depends on axioms: [propext]
+'ATG.G2084.getD_append_head' depends on axioms: [propext]
+'ATG.G2084.compile_shared_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.compile_shared_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.compile_shared_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.packed_proof_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.shared_actual_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.next_split_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.actual_next_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.actual_next_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.actual_representative_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.cycle_pairs_map' depends on axioms: [propext]
+'ATG.G2084.cycle_edges_pairs' depends on axioms: [propext]
+'ATG.G2084.cycle_pair_split' depends on axioms: [propext]
+'ATG.G2084.cycle_pair_actual_next' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.roster_edge_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.actual_representative_from_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexedPairs_length' depends on axioms: [propext]
+'ATG.G2084.indexedPairs_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2084.indexedPair_copy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexedPair_aux_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexedPairs_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexedPairs_aux_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.actual_backward_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.clauseRoster_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.global_backward_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexedPairs_get' depends on axioms: [propext]
+'ATG.G2084.clauseRoster_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.actual_occurrence_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2084.indexed_copy_nodup' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.target_chain_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.target_edge_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.back_input_derivable' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.defs_contains' depends on axioms: [propext]
+'ATG.G2092.back_def_derivable' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.backPlan_copy_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.global_backward_copy_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backRules_fst' depends on axioms: [propext]
+'ATG.G2092.backRules_snd' depends on axioms: [propext]
+'ATG.G2092.backRules_member' depends on axioms: [propext]
+'ATG.G2092.clauseRoster_covers' depends on axioms: [propext]
+'ATG.G2092.backward_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backward_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.flip_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.indexed_pairs_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.chainSuffix_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.indexedChain_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.nextOccurrence_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.target_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.shift_raw_index' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.structural_shift_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backward_base_raw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.idxMask_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backPlan_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.defs_member_gate' depends on axioms: [propext]
+'ATG.G2092.backward_base_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backward_packets_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.cap_literal' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.target_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.backbase_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.raw_backward_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2092.selectFresh_subset' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.selectFresh_cover' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.selectFresh_nodup' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.forwardRules_domain' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.forwardRules_distinct' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.forwardRules_real' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.copyPlan_mem_at' depends on axioms: [propext]
+'ATG.G2092.forward_def_derivable' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.forward_copy_rule' depends on axioms: [propext, Quot.sound]
+'ATG.G2092.global_forward_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+G2116base.lean:5524:52: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵d̵g̵e̵S̵t̵r̵e̵a̵m̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵m̵a̵p̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵N̵a̵t̵.̵a̵d̵d̵_̵z̵e̵r̵o̵,̵i̵h̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵[̲e̲d̲g̲e̲S̲t̲r̲e̲a̲m̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲m̲a̲p̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲z̲e̲r̲o̲,̲ ̲i̲h̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲ 1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2100.markClause_get' depends on axioms: [propext]
+'ATG.G2100.clauseFlags_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.auxPlan_get' depends on axioms: [propext]
+'ATG.G2100.actual_aux_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.flip_literal' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.firstDefs_gate' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.nextDefs_gate' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.suffixDefs_membership' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.pairDefs_membership' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.forward_pairDefs_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.chainSuffix_derivable' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.prefix_falsity_fold' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.singleton_terminal' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.global_forward_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.forward_cycle_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.clauseRoster_mem' depends on axioms: [propext]
+'ATG.G2100.forward_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.source_literal_support' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.forwardPlan_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.forward_base_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.forward_base_raw_exact' depends on axioms: [propext]
+'ATG.G2100.forward_packets_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.forward_base_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.target_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.shift_zero' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.raw_forward_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.structuralNormalizeRaw_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.structuralNormalizeRaw_parse' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.structural_raw_sat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.structural_no_challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2100.chainStream_roster' depends on axioms: [propext]
+'ATG.G2100.chainStream_append' depends on axioms: [propext]
+'ATG.G2100.chain_cursor_invariant' depends on axioms: [propext]
+'ATG.G2100.edgeStream_range' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.edgeStream_append' depends on axioms: [propext]
+'ATG.G2100.edge_cursor_invariant' depends on axioms: [propext, Quot.sound]
+'ATG.G2100.structural_passes_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.findRow_some' depends on axioms: [propext]
+'ATG.G2108.findRow_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.memoAdd_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.joinMemo_ok' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.MemoOK.length_mono' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.MemoOK.preserve' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.Tree.memo_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.Forest.memo_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.Forest.memo_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.memoAdd_mask' depends on axioms: [propext]
+'ATG.G2108.Tree.memo_masks' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.Forest.memo_masks' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.Forest.memo_catalog_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.Tree.memo_hit' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.structural_backward_memo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.structural_forward_memo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.Tree.cast_masks' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.dag_row_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.dag_goal_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.accepted_goal_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.memo_compact_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2108.maskCatalog_cover' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.maskCatalog_nodup' depends on axioms: [propext, Quot.sound]
+'ATG.G2108.compact_from_valid_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,3 +1,11 @@
+# Cycle 2120 — PH-only monomial pivot signs, exact affine certificates and actual receipt semantics
+
+- [Loop 2113–2120 synthesis](continuation/C2113_C2120/SYNTHESIS.md), [eight claims](continuation/C2113_C2120/MASTER_CLAIMS.csv), [X2120 audit](continuation/C2113_C2120/X2120/AUDIT.md), [next focus](continuation/C2113_C2120/NEXT_LOOP.md).
+- ROOT2119 PH noncollapse alone excludes finite-round source with verified bounded-key-length compact sign forecast without global palette; monomial row interpolation/pivot and one-rate NP hybrid; polynomial block-local physical observation menu extension by replica pivot avoidance. L2118 replicated sparse coordinate leakage with hybrid. R2113 exact archived evaluator support analysis advances source-local forecast synthesis; no arbitrary source coverage.
+- A2117 shared cofactor syndrome GF2 ideal cert, Z2115 actual affine extended-resolution blockers and lifted negative specialization, D2114 actual archived equality reflection and row semantics, G2116 direct lazy packed DAG traversal and exact generated accepted receipt/visit bounds. Unrestricted conventional independence remains open. No push.
+
+---
+
 # Cycle 2112 — Exact archived proof transfer, noncausal palette, and defect syndrome solver
 
 - [Loop 2105–2112 synthesis](continuation/C2105_C2112/SYNTHESIS.md), [eight claims](continuation/C2105_C2112/MASTER_CLAIMS.csv), [X2112 audit](continuation/C2105_C2112/X2112/AUDIT.md), [next focus](continuation/C2105_C2112/NEXT_LOOP.md).

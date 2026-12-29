@@ -1,0 +1,32 @@
+/tmp/R2113-codec.lean:152:23: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵d̵a̵c̵t̵F̵i̵e̵l̵d̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵z̵i̵p̵I̵d̵x̵,̵h̵b̵,̵h̵i̵]̵[̲r̲e̲d̲a̲c̲t̲F̲i̲e̲l̲d̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲z̲i̲p̲I̲d̲x̲,̲ ̲h̲b̲,̲ ̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2113-codec.lean:152:41: warning: This simp argument is unused:
+  List.getElem?_zipIdx
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵d̵a̵c̵t̵F̵i̵e̵l̵d̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵z̵i̵p̵I̵d̵x̵,̵h̵b̵,̵h̵i̵]̵[̲r̲e̲d̲a̲c̲t̲F̲i̲e̲l̲d̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲m̲a̲p̲,̲ ̲h̲b̲,̲ ̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2113-codec.lean:153:23: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵d̵a̵c̵t̵F̵i̵e̵l̵d̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵z̵i̵p̵I̵d̵x̵,̵h̵b̵]̵[̲r̲e̲d̲a̲c̲t̲F̲i̲e̲l̲d̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲z̲i̲p̲I̲d̲x̲,̲ ̲h̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2113-codec.lean:153:41: warning: This simp argument is unused:
+  List.getElem?_zipIdx
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵d̵a̵c̵t̵F̵i̵e̵l̵d̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵z̵i̵p̵I̵d̵x̵,̵h̵b̵]̵[̲r̲e̲d̲a̲c̲t̲F̲i̲e̲l̲d̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲m̲a̲p̲,̲ ̲h̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2113Codec.decode_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2113Codec.slotPacked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2113Codec.keptSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2113Codec.redactionLength' depends on axioms: [propext]

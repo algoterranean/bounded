@@ -1,0 +1,21 @@
+dense XOR exact relations 2 14 local proof blocks 6 rows 11 fresh defs 4
+dense XOR exact relations 4 52 local proof blocks 60 rows 1305 fresh defs 44
+dense XOR exact relations 8 162 local proof blocks 448 rows 13429 fresh defs 500
+actual affine shell contradiction 2 raw vars 4 rows 22 {'h': 0, 'defect': 1, 'width': 1, 'local': 8, 'relations': 4, 'extra_defs': 0}
+actual affine shell SAT 2 raw vars 4 genuine raw Val PASS
+actual affine shell contradiction 5 raw vars 13 rows 418 {'h': 0, 'defect': 1, 'width': 1, 'local': 20, 'relations': 7, 'extra_defs': 0}
+actual affine shell SAT 5 raw vars 13 genuine raw Val PASS
+70 exhaustive affine-raw ER/witness controls {'yes': 26, 'no': 44, 'unknown': 0, 'rows': 4027, 'local': 314}
+dense chain 6 delta,h,width,opt,cuts,global (0, 2, 2, 2, 64, 7)
+dense chain 16 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 17)
+dense chain 64 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 65)
+dense star (0, 5, 5, 5, 64, 10)
+defect triangle (1, 0, 1, 1, 16, 3)
+random exact arbitrary cuts 2928 zero defect 62 positive defect 18 max additive gap 1
+canonical zero-cut partitions 4124
+disjoint defect triangles components 12 global defect 12 max local defect 1
+actual lifted defect-only SAT, original UNSAT: no refutation transport
+actual relaxed UNSAT specialized original ER added coordinates 1 lift rows 14 original rows 14 goal 13
+35 lifted exact proof specialization controls 18 transported negative 17 relaxed SAT 591 original ER rows
+actual affine-shell physical normalized UNSAT 4296 bits 18763 steps 32 width; checked backward ER empty 154 rows
+actual affine-shell physical normalized SAT 4296 bits 18763 steps 32 width; actual forward Val PASS
