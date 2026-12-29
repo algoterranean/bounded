@@ -1,0 +1,6 @@
+Feature.lean:20:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'feature_transfer' does not depend on any axioms
+'pad_preserves' depends on axioms: [propext]
+'exact_counts' depends on axioms: [propext, Quot.sound]

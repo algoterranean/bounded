@@ -1,0 +1,5 @@
+'ATGRoot1767.padded_width' depends on axioms: [propext, Quot.sound]
+'ATGRoot1767.lift_safety' does not depend on any axioms
+'ATGRoot1767.reverse_coverage' does not depend on any axioms
+'ATGRoot1767.materialize_bound' depends on axioms: [propext, Quot.sound]
+'ATGRoot1767.descending_length' depends on axioms: [propext, Quot.sound]

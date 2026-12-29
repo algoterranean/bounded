@@ -1,0 +1,1 @@
+{'fresh_exact_feature_pairs': 12, 'actual_toy_Cook_truth_checks': 96, 'max_raw_bits': 30721, 'fields': 'raw length, clause count, dense variable width', 'cryptographic_security_test': False}

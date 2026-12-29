@@ -1,0 +1,2 @@
+PASS 45 forbidden/padding syntax cases; 216 actual Ed25519 tag authorizations; 216 signature grade mutation rejects; 1024 simultaneous eligibility cases; 1 empty filters
+PASS 6000 two-layer authority runs; 16135 strict source descents; 1537 graded-to-base switches; 8061 increasing arbitrary numeric tags

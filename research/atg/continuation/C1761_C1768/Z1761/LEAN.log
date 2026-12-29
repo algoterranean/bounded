@@ -1,0 +1,5 @@
+'Z1761.hidden_grade_descent' depends on axioms: [propext, Quot.sound]
+'Z1761.cap_conflict' does not depend on any axioms
+'Z1761.same_grade_no_lower' depends on axioms: [propext, Quot.sound]
+'Z1761.escaped_ceiling' depends on axioms: [propext, Quot.sound]
+'Z1761.same_label_comparison' depends on axioms: [propext]

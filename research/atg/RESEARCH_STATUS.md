@@ -1,3 +1,12 @@
+# Cycle 1768 — Full global Safe authorization and compact-tag collection criterion
+
+- [Loop 1761–1768 synthesis](continuation/C1761_C1768/SYNTHESIS.md), [8 claims](continuation/C1761_C1768/MASTER_CLAIMS.csv), [independent X1768 audit](continuation/C1761_C1768/X1768/AUDIT.md).
+- A1764: actual visible resource-tag length strictly dominates every potentially failed global Safe instance + issuer args; polynomial descent even across increasing external syntax ranks. Consistent global Safe∞ and e.c. pointwise unrestricted full-tag completeness. It is NOT fixed external degree or automatically an internal uniform degree. ROOT1767 compact numeric-tag endpoint via local response collection + elementary extension; alternative local negative reflection over K_F with individual poly source bounds + long W yields same. Neither collection nor local reflection proved.
+- ROOT1767 actual repeated raw tautology virtual Merkle padding: short binary repeat count + signed exact length/root; actual collision/forgery split and bounded-output safety. Conditional guarded padded source promotion; no general length realization. L1762 first-active alternate witness transports. G1763 countable fixed templates and base arbitrary-tag authorizers, specific readouts repaired but no full e.c. safety.
+- Z1761 opaque labels remove grade-width cap but same-label readout obstruction. D1765 matching raw length/count/width features still vulnerable using actual hash/padding. R1766 absolute proof-promotion and generic succinct binary-clock barrier, restricted grade slices. 28 local Lean verified; continue compact collection/source-local reflection. No push.
+
+---
+
 # Cycle 1760 — Grade-readout diagonal and universally safe geometric descent
 
 - [Loop 1753–1760 synthesis](continuation/C1753_C1760/SYNTHESIS.md), [8 claims](continuation/C1753_C1760/MASTER_CLAIMS.csv), [independent X1760 audit](continuation/C1753_C1760/X1760/AUDIT.md).
