@@ -1,0 +1,5 @@
+'D2370.unionBudget' does not depend on any axioms
+'D2370.budgetNecessary' does not depend on any axioms
+'D2370.unitIdentity' does not depend on any axioms
+'D2370.absentKeyFails' does not depend on any axioms
+'D2370.twoBucket' depends on axioms: [propext, Quot.sound]

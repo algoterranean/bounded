@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2369_C2376 synthesis](C2369_C2376/SYNTHESIS.md) — unconditional old-key catalogue and stronger conditional TFNP independence.
+
 - [C2361_C2368 synthesis](C2361_C2368/SYNTHESIS.md) — dense random parameters, conservative extensions and effective count limits.
 
 - [C2353_C2360 synthesis](C2353_C2360/SYNTHESIS.md) — delayed membership, fiberwise PCM and actual evidence resource limits.

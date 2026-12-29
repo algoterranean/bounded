@@ -1,0 +1,7 @@
+'Z2371.atMostOnePerOldKey' does not depend on any axioms
+'Z2371.prefixDensity' depends on axioms: [propext, Quot.sound]
+'Z2371.jointPrefixDensity' depends on axioms: [propext, Quot.sound]
+'Z2371.earlierSamePolarity' does not depend on any axioms
+'Z2371.genuineNoAccept' does not depend on any axioms
+'Z2371.wrongNegativeRejects' does not depend on any axioms
+'Z2371.fixedPrefixCharge' depends on axioms: [propext]

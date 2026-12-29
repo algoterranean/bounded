@@ -1,3 +1,12 @@
+# Cycle 2376 — Unconditional partial old-key catalogue and stronger conditional TFNP independence
+
+- [Loop 2369–2376 synthesis](continuation/C2369_C2376/SYNTHESIS.md), [eight claims](continuation/C2369_C2376/MASTER_CLAIMS.csv), [X2376 audit](continuation/C2369_C2376/X2376/AUDIT.md), [next focus](continuation/C2369_C2376/NEXT_LOOP.md).
+- L2374 exact relative TFNP search reduction closure under all true universal-open FP axioms via Parikh. Under no TFNP-complete conjecture, some genuine true search totality independent of full T₂+U_FP; strict countably infinite successive independent search extensions. Genuine standard adjacent result, not conventional P vs NP; prior Pudlák base theory result acknowledged.
+- ROOT2375/A2373/Z2371 unconditional finite-realizer conservative extension with one native code deciding all old raw keys. R2369/D2370 unconditional polynomial-filler new-key escape; fixed record per raw is essential beyond finite probe lists. G2372 actual modular stability and scoped finite source H bridge.
+- Next: potential link from hypothetical conventional P≠NP proof to recognized search completeness; in parallel GLN fixed-record source coverage. No familiar-only conventional independence or public push.
+
+---
+
 # Cycle 2368 — Dense random parameters and conservative extensions
 
 - [Loop 2361–2368 synthesis](continuation/C2361_C2368/SYNTHESIS.md), [eight claims](continuation/C2361_C2368/MASTER_CLAIMS.csv), [X2368 audit](continuation/C2361_C2368/X2368/AUDIT.md), [next focus](continuation/C2361_C2368/NEXT_LOOP.md).

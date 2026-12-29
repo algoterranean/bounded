@@ -1,0 +1,6 @@
+'ATG.G2372.higher_digit' depends on axioms: [propext]
+'ATG.G2372.sound_filter' does not depend on any axioms
+'ATG.G2372.influence_budget' depends on axioms: [propext, Quot.sound]
+'ATG.G2372.same_prefix_escape' depends on axioms: [propext, Quot.sound]
+'ATG.G2372.prescribed_sound' does not depend on any axioms
+'ATG.G2372.joint_density' does not depend on any axioms

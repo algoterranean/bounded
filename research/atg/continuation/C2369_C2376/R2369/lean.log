@@ -1,0 +1,6 @@
+'R2369.no_repeat_pass' does not depend on any axioms
+'R2369.outsider' does not depend on any axioms
+'R2369.missing_count' depends on axioms: [propext, Quot.sound]
+'R2369.trim_catalogue' depends on axioms: [propext, Quot.sound]
+'R2369.no_two_hits' does not depend on any axioms
+'R2369.stable_no_conflict' does not depend on any axioms

@@ -1,0 +1,50 @@
+=== R2369 ===
+'R2369.no_repeat_pass' does not depend on any axioms
+'R2369.outsider' does not depend on any axioms
+'R2369.missing_count' depends on axioms: [propext, Quot.sound]
+'R2369.trim_catalogue' depends on axioms: [propext, Quot.sound]
+'R2369.no_two_hits' does not depend on any axioms
+'R2369.stable_no_conflict' does not depend on any axioms
+=== D2370 ===
+'D2370.unionBudget' does not depend on any axioms
+'D2370.budgetNecessary' does not depend on any axioms
+'D2370.unitIdentity' does not depend on any axioms
+'D2370.absentKeyFails' does not depend on any axioms
+'D2370.twoBucket' depends on axioms: [propext, Quot.sound]
+=== Z2371 ===
+'Z2371.atMostOnePerOldKey' does not depend on any axioms
+'Z2371.prefixDensity' depends on axioms: [propext, Quot.sound]
+'Z2371.jointPrefixDensity' depends on axioms: [propext, Quot.sound]
+'Z2371.earlierSamePolarity' does not depend on any axioms
+'Z2371.genuineNoAccept' does not depend on any axioms
+'Z2371.wrongNegativeRejects' does not depend on any axioms
+'Z2371.fixedPrefixCharge' depends on axioms: [propext]
+=== G2372 ===
+'ATG.G2372.higher_digit' depends on axioms: [propext]
+'ATG.G2372.sound_filter' does not depend on any axioms
+'ATG.G2372.influence_budget' depends on axioms: [propext, Quot.sound]
+'ATG.G2372.same_prefix_escape' depends on axioms: [propext, Quot.sound]
+'ATG.G2372.prescribed_sound' does not depend on any axioms
+'ATG.G2372.joint_density' does not depend on any axioms
+=== A2373 ===
+'A2373.slot_old_hit' does not depend on any axioms
+'A2373.old_negative_safe' does not depend on any axioms
+'A2373.live_slot_disjoint' does not depend on any axioms
+'A2373.count_escape' depends on axioms: [propext, Quot.sound]
+'A2373.cap_prefix' does not depend on any axioms
+'A2373.covered_record' does not depend on any axioms
+=== L2374 ===
+'L2374.true_axiom_eliminate' does not depend on any axioms
+'L2374.witness_projection' does not depend on any axioms
+'L2374.apply_reduction' does not depend on any axioms
+'L2374.compose_projection' does not depend on any axioms
+'L2374.guard_sound' does not depend on any axioms
+'L2374.false_branch_absent' does not depend on any axioms
+=== ROOT2375 ===
+'Root2375.finiteSubstitute' does not depend on any axioms
+'Root2375.subsetLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2375.finiteListAvoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2375.probesAllFail' depends on axioms: [propext, Quot.sound]
+'Root2375.probesYesSound' depends on axioms: [propext]
+'Root2375.sharedRawWitness' does not depend on any axioms
+'Root2375.matrixFromFixedRecord' does not depend on any axioms
