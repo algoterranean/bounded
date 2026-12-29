@@ -1,0 +1,7 @@
+'ATG.PaperII.BatchPhysical2451.linked_malformed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.guarded_prefix_stable' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2451.guarded_success' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2451.verdict_run' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2451.runBudget_prefix_stable' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2451.physical_loop' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.linked_run' depends on axioms: [propext, Quot.sound]

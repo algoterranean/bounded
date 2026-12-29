@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2451.solver_names_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.bounded_trace_WRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.bounded_clock_WRep' depends on axioms: [propext, Classical.choice, Quot.sound]

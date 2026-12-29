@@ -1,8 +1,0 @@
-'ATG.PaperII.FormedStrictCook2454.U3_of_formed_cook' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ATG.PaperII.FormedStrictCook2454.I4_of_formed_cook' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ATG.PaperII.FormedStrictCook2454.marked_numeric_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ATG.PaperII.FormedStrictCook2454.formed_query_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ATG.PaperII.FormedStrictCook2454.sourceCook_of_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ATG.PaperII.FormedStrictCook2454.generalStrictCompiler_of_formed' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
