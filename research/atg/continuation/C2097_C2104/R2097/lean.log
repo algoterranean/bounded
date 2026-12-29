@@ -1,0 +1,7 @@
+'R2097.compactEquiv' does not depend on any axioms
+'R2097.observedLift' does not depend on any axioms
+'R2097.localDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2097.localAntecedent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2097.fullLeaf' does not depend on any axioms
+'R2097.transportRefutes' does not depend on any axioms
+'R2097.xorCancel' does not depend on any axioms

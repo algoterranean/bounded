@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2097_C2104 synthesis](C2097_C2104/SYNTHESIS.md) — closed comparator, bidirectional structural receipts, generated affine decomposition and arbitrary-round residual polarity.
+
 - [C2089_C2096 synthesis](C2089_C2096/SYNTHESIS.md) — genuine physical clock first-width floor, sign-independent certificates, affine separators and branching replay.
 
 - [C2081_C2088 synthesis](C2081_C2088/SYNTHESIS.md) — SV circuit hardness, proof-specific projected certificates and exact overlap search.

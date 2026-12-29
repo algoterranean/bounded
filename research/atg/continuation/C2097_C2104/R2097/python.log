@@ -1,0 +1,3 @@
+actual raw affine fixtures 100 full assignment checks 9464 compact projection checks 4012 actual lifts 730
+local affine clause checks 1200 direct 209 single-antecedent 87 not certified 904 actual transport leaf witnesses 730
+padding (F2,F3,compact J) bit sizes [(472, 937, 34), (6448, 8353, 34), (99472, 107137, 34), (395536, 410881, 34)]

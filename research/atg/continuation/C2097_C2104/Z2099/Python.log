@@ -1,0 +1,11 @@
+exact original CNF controls {'cases': 300, 'yes': 90, 'no': 210, 'unknown': 0}
+high total rank independently recovered {'scc_merges': 0, 'dp_steps': 0, 'residual_vars': 24, 'affine_rank': 24, 'row_rank': 24, 'components': 6, 'max_component': 4, 'methods': ['exact-union', 'exact-union', 'exact-union', 'exact-union', 'exact-union', 'exact-union']}
+independent dead component exact UNSAT PASS
+noncoordinate intrinsic direct-sum decomposition PASS
+strict cap miss stays unknown PASS
+100 dense affine independent-component exact checks PASS
+actual D2010 raw case 0 original width 2 emitted width 16 physical steps 5201 raw bits 1284 status no preprocessing stats {'scc_merges': 7, 'dp_steps': 9}
+actual D2010 raw case 1 original width 3 emitted width 16 physical steps 5670 raw bits 1284 status yes preprocessing stats {'scc_merges': 5, 'dp_steps': 11, 'residual_vars': 0, 'affine_rank': 0, 'row_rank': 0, 'components': 0, 'max_component': 0, 'methods': []}
+actual D2010 raw case 2 original width 3 emitted width 24 physical steps 10598 raw bits 2562 status yes preprocessing stats {'scc_merges': 9, 'dp_steps': 12, 'residual_vars': 3, 'affine_rank': 2, 'row_rank': 2, 'components': 1, 'max_component': 2, 'methods': ['exact-union']}
+actual D2010 raw case 3 original width 4 emitted width 64 physical steps 61703 raw bits 15456 status yes preprocessing stats {'scc_merges': 28, 'dp_steps': 32, 'residual_vars': 4, 'affine_rank': 4, 'row_rank': 4, 'components': 1, 'max_component': 4, 'methods': ['exact-union']}
+actual D2010 raw case 4 original width 12 emitted width 192 physical steps 615391 raw bits 129312 status yes preprocessing stats {'scc_merges': 84, 'dp_steps': 96, 'residual_vars': 12, 'affine_rank': 12, 'row_rank': 12, 'components': 3, 'max_component': 4, 'methods': ['exact-union', 'exact-union', 'exact-union']}

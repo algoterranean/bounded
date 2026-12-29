@@ -1,0 +1,1 @@
+{'contexts': 1500, 'known_complete': 120, 'truth_first': 673, 'arrival_prefixes': 1512, 'match_second': 231, 'complete_after': 333, 'opposite_yes': 82, 'opposite_no': 6, 'known_prefix_packets': 913, 'all_actual_checks': 4776, 'distinct_residual': 88, 'mask_tables': 4845}

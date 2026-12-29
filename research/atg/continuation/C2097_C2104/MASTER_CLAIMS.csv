@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2097,1,R,X,Compact actual continuation and local affine transport,R2089 A2085,verified source forecast and affine observation/leaf witness maps,exact compact J and source-specific actual residual UNSAT certificate under winning W,R2097/NOTE.md
+D2098,1,D,X,Closed actual paid comparator and scans,D2090 D2082 PrintedAx1072,distinct faithful primitive-L source ordinary IND,actual lessCorrect lessSucc and all-paid proof/goal descent without comparator premise,D2098/NOTE.md
+Z2099,1,Z,X,Actual raw structural exact preprocessing solver,Z2091 A2093 G2092,checked quotient/DP/affine component and capped solve,automatic exact marked witness or negative certificate for eligible raw; native fixtures,Z2099/NOTE.md
+G2100,1,G,X,Bidirectional standard structural SAT receipts,G2092 G2084 G2076,actual structural target raw; physical emitter correspondence separate,complete forward/back formed packets and exact marked witness transport structural SAT equivalence,G2100/NOTE.md
+A2101,1,A,X,Generated affine decomposition exact relation cut kernel,A2093,explicit clause spans and relation kernel,maximum-tree defect additive width bound optimal at zero defect and direct-sum refinement,A2101/NOTE.md
+L2102,1,L,X,Actual structural first-query rank-width floor,L2094 ROOT2087,exponential SV hardness and computed deterministic signed rank menu,winning 3-round source evades exact width and signed cut-rank solver almost surely,L2102/NOTE.md
+ROOT2103,1,ROOT,X,Arbitrary finite round residual opposite polarity obstruction,L2094 ROOT2087 R2073,exponential SV hardness and installed exact paid classifier,winning source must produce two truthful and a third opposite distinct unresolved raw on constant mass,ROOT2103/NOTE.md
+X2104,1,X,ROOT,Independent loop audit,R2097 D2098 Z2099 G2100 A2101 L2102 ROOT2103,exact checked artifacts and explicit scopes,independent replay and limitations,X2104/AUDIT.md

@@ -1,0 +1,1 @@
+{'formulas': 600, 'order_runs': 7200, 'greedy_runs': 600, 'cut_checks': 7226, 'transition_checks': 30150, 'merged_witnesses': 10118, 'dominance_drops': 738, 'brute_assignments': 15571, 'wide_examples': 5, 'tight_profiles': 464, 'component_runs': 604}
