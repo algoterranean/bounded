@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2241,1,R,G,Prime-power subspace overlap Möbius factorization,G2236 ROOT2215,actual rank selection chart with fixed local vector spaces,modular width profile via valuation cutoff and conditional source obstruction,R2241/NOTE.md
+D2242,1,D,L,Actual chronological affine syndrome and residual clause trellis,D2234 L2238,paid public syndrome and bounded combined cut overlap,deterministic genuine witness repair with large global kernel,D2242/NOTE.md
+Z2243,1,Z,L,Affine Rado and literal prefix negative receipt leaves,G2236 Z2235,exact paid binary rank source and literal suffix,verified absolute and relative receipt closure retaining cap6,Z2243/NOTE.md
+G2244,1,G,R,Nonlinear coefficient span and shared symbolic Rado receipt,G2236 ROOT2199,actual bounded private ANF degree and pointwise symbolic span identities,loss-free sparse actual evaluations and compact joint negative cert,G2244/NOTE.md
+A2245,1,A,Z,Sparse universal translate and pinned matching,A2237 A2229,normalized negligible easy set with independent block tags,expanded restricted real legal prefixes and intrinsic middle gap,A2245/NOTE.md
+L2246,1,L,D,Conditional affine syndrome residual-rank witness mass,L2238 D2234,actual syndrome fiber and hidden low-rank residual accepting plan,polynomial advice sampling with robust peel under coverage,L2246/NOTE.md
+ROOT2247,1,ROOT,Z,Orbit-conditioned actual legal bag gluing,ROOT2239 A2237,local orbit entropy and conditional-law-preserving exact transport,one-map conditional finite avoidance without full separator entropy bound,ROOT2247/NOTE.md
+X2248,1,X,ROOT,Independent audit,R2241 D2242 Z2243 G2244 A2245 L2246 ROOT2247,scoped source and check artifacts,independent verification and remaining native/general gaps,X2248/AUDIT.md

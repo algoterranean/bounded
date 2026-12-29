@@ -1,0 +1,8 @@
+'ROOT2247.xor_involution' does not depend on any axioms
+'ROOT2247.align_orientation' does not depend on any axioms
+'ROOT2247.paired_index' depends on axioms: [Quot.sound]
+'ROOT2247.pad_identity' does not depend on any axioms
+'ROOT2247.actual_response' does not depend on any axioms
+'ROOT2247.actual_separator' does not depend on any axioms
+'ROOT2247.equal_fiber_mass' does not depend on any axioms
+'ROOT2247.depth_error' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+'R2241.line_remainder' depends on axioms: [propext]
+'R2241.line_geometric' depends on axioms: [propext, Quot.sound]
+'R2241.line_disjoint_field' depends on axioms: [propext, Quot.sound]
+'R2241.sum_padd' depends on axioms: [propext, Quot.sound]
+'R2241.sum_scale' depends on axioms: [propext]
+'R2241.qsum_step' depends on axioms: [propext, Quot.sound]
+'R2241.qsum_zero' depends on axioms: [propext, Quot.sound]
+'R2241.submodule_weight_cut' depends on axioms: [propext, Quot.sound]
+'R2241.binary_overlap_injective' does not depend on any axioms

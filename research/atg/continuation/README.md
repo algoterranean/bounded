@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2241_C2248 synthesis](C2241_C2248/SYNTHESIS.md) — sparse translate sampler, orbit matching and prime-power overlap rank.
+
 - [C2233_C2240 synthesis](C2233_C2240/SYNTHESIS.md) — low-information puzzle witness gluing, modular repair and exact geometric certificates.
 
 - [C2225_C2232 synthesis](C2225_C2232/SYNTHESIS.md) — ae puzzle sampler anchor, local bag inversion, algebraic negative receipts and actual source normalization.

@@ -1,0 +1,9 @@
+'Z2243.prefix_transport' does not depend on any axioms
+'Z2243.relative_prefix' does not depend on any axioms
+'Z2243.absolute_rank_leaf' does not depend on any axioms
+'Z2243.charged_prefix_nodes' depends on axioms: [propext, Quot.sound]
+'Z2243.rado_record_bound' depends on axioms: [propext, Quot.sound]
+'Z2243.old_cap_bound' depends on axioms: [propext, Quot.sound]
+random actual affine systems 12 negative receipts 7 historical raw rows 30
+actual Rado negatives 3 positive witnesses 2 raw checks 2 mutation guards 11 largest raw/cert 2864284 412
+literal prefix and CASE structural raw/cert 64132 195 69739 557 genuine anchor projections 3

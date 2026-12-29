@@ -1,0 +1,5 @@
+'A2245.block_zero' does not depend on any axioms
+'A2245.shifted_equal' does not depend on any axioms
+'A2245.matching_easy' depends on axioms: [propext]
+'A2245.matching_pin' depends on axioms: [propext]
+'A2245.cover_bound' depends on axioms: [propext]

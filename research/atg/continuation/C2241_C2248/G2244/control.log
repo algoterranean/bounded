@@ -1,0 +1,13 @@
+nonlinear choice systems 100 negative 41 coeff recovery 1198 integer Moebius checks 1240
+moving subspace n 3 shared h 3 families 4 basis size 3 symbolic identities 12 independent marginals rank 4
+moving subspace n 4 shared h 6 families 7 basis size 6 symbolic identities 42 independent marginals rank 7
+moving subspace n 6 shared h 15 families 16 basis size 15 symbolic identities 240 independent marginals rank 16
+moving subspace n 8 shared h 28 families 29 basis size 28 symbolic identities 812 independent marginals rank 29
+moving subspace n 12 shared h 66 families 67 basis size 66 symbolic identities 4422 independent marginals rank 67
+nonconstant shared multiplier identity PASS
+actual raw shared True positive False mixed False raw bits 4362300
+actual raw shared False positive False mixed False raw bits 4533183
+actual raw shared True positive True mixed False raw bits 4415373
+actual raw shared True positive False mixed True raw bits 4902363
+actual raw shared True positive True mixed True raw bits 4960440
+actual raw rank/mixed checks 95 full Q 4 same-record substitutions 20 max raw bits 4960440

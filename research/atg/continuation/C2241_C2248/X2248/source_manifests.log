@@ -1,0 +1,51 @@
+===R2241
+NOTE.md: OK
+Mobius.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+===D2242
+NOTE.md: OK
+Trellis.lean: OK
+trellis.py: OK
+check.py: OK
+replay.sh: OK
+lean.log: OK
+python.log: OK
+===Z2243
+NOTE.md: OK
+RankPrefix.lean: OK
+Lean.log: OK
+rado_core.py: OK
+rado.py: OK
+closure_r.py: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+Replay.log: OK
+===G2244
+NOTE.md: OK
+SparseBasis.lean: OK
+check.py: OK
+prefix.py: OK
+lean.log: OK
+control.log: OK
+prefix.log: OK
+===A2245
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+===L2246
+NOTE.md: OK
+Syndrome.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+===ROOT2247
+NOTE.md: OK
+Checks.lean: OK
+lean.log: OK
+control.py: OK
+control.log: OK

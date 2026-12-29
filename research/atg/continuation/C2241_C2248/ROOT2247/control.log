@@ -1,0 +1,4 @@
+actual paired-pad family 1 separator support 4 quotient 2 exact transport cases 16 raw bits 4340
+actual paired-pad family 2 separator support 8 quotient 2 exact transport cases 64 raw bits 14840
+actual paired-pad family 3 separator support 16 quotient 2 exact transport cases 256 raw bits 33224
+actual historical Val checks 756 exact witness tuple transports 336 bias TV 1/2
