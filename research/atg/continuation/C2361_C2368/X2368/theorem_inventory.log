@@ -1,0 +1,53 @@
+=== R2361 ===
+'R2361.heavy_pass' depends on axioms: [propext, Quot.sound]
+'R2361.certificate_sound' depends on axioms: [propext, Quot.sound]
+'R2361.density_trim' depends on axioms: [propext, Quot.sound]
+'R2361.two_trim' depends on axioms: [propext, Quot.sound]
+'R2361.split_mass' depends on axioms: [propext, Quot.sound]
+'R2361.common_mask_pass' does not depend on any axioms
+'R2361.heavy_count_transfer' does not depend on any axioms
+'R2361.decoded_hit' does not depend on any axioms
+=== D2362 ===
+'D2362.denseAccept' depends on axioms: [propext, Quot.sound]
+'D2362.acceptDense' depends on axioms: [propext, Quot.sound]
+'D2362.belowReject' depends on axioms: [propext, Quot.sound]
+'D2362.monotoneHeavy' depends on axioms: [propext, Quot.sound]
+'D2362.recordReject' depends on axioms: [propext, Quot.sound]
+'D2362.currentFalse' depends on axioms: [propext]
+=== Z2363 ===
+'Z2363.denseHasSamples' depends on axioms: [propext, Quot.sound]
+'Z2363.samplesSoundDense' depends on axioms: [propext, Quot.sound]
+'Z2363.boundHeavySound' does not depend on any axioms
+'Z2363.sameParameterJoint' depends on axioms: [propext]
+'Z2363.delayedPositiveBlocks' does not depend on any axioms
+'Z2363.denseTrim' depends on axioms: [propext, Quot.sound]
+'Z2363.firstFixedPrefix' does not depend on any axioms
+=== G2364 ===
+'ATG.G2364.hit_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.G2364.paid_projection_sound' does not depend on any axioms
+'ATG.G2364.distinct_tag' does not depend on any axioms
+'ATG.G2364.pair_bound' does not depend on any axioms
+'ATG.G2364.same_param_transport' does not depend on any axioms
+'ATG.G2364.threshold_count' does not depend on any axioms
+=== A2365 ===
+'A2365.heavy_hit_old' does not depend on any axioms
+'A2365.retained_nonempty' depends on axioms: [propext, Quot.sound]
+'A2365.union_bound_survival' depends on axioms: [propext, Quot.sound]
+'A2365.dominated' does not depend on any axioms
+'A2365.heavy_count_bounds_time' depends on axioms: [propext, Quot.sound]
+'A2365.correlated_bad' does not depend on any axioms
+=== L2366 ===
+'L2366.rare_subsupport' does not depend on any axioms
+'L2366.rare_threshold' does not depend on any axioms
+'L2366.diagonal_exceeds' does not depend on any axioms
+'L2366.false_first_nonempty' does not depend on any axioms
+'L2366.paid_horizon' does not depend on any axioms
+'L2366.transfer_count' does not depend on any axioms
+=== ROOT2367 ===
+'Root2367.lossRetention' depends on axioms: [propext, Quot.sound]
+'Root2367.finiteTwoLoss' depends on axioms: [propext, Quot.sound]
+'Root2367.nestedMem' depends on axioms: [propext, Quot.sound]
+'Root2367.hitCofinal' does not depend on any axioms
+'Root2367.listSelectedSound' depends on axioms: [propext]
+'Root2367.listHitSound' depends on axioms: [propext, Quot.sound]
+'Root2367.supportGap' depends on axioms: [propext, Quot.sound]

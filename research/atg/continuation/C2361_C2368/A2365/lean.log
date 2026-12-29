@@ -1,0 +1,6 @@
+'A2365.heavy_hit_old' does not depend on any axioms
+'A2365.retained_nonempty' depends on axioms: [propext, Quot.sound]
+'A2365.union_bound_survival' depends on axioms: [propext, Quot.sound]
+'A2365.dominated' does not depend on any axioms
+'A2365.heavy_count_bounds_time' depends on axioms: [propext, Quot.sound]
+'A2365.correlated_bad' does not depend on any axioms

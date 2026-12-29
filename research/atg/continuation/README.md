@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2361_C2368 synthesis](C2361_C2368/SYNTHESIS.md) — dense random parameters, conservative extensions and effective count limits.
+
 - [C2353_C2360 synthesis](C2353_C2360/SYNTHESIS.md) — delayed membership, fiberwise PCM and actual evidence resource limits.
 
 - [C2345_C2352 synthesis](C2345_C2352/SYNTHESIS.md) — exact PCM low-information profiles and mask resource boundary.

@@ -1,0 +1,8 @@
+'R2361.heavy_pass' depends on axioms: [propext, Quot.sound]
+'R2361.certificate_sound' depends on axioms: [propext, Quot.sound]
+'R2361.density_trim' depends on axioms: [propext, Quot.sound]
+'R2361.two_trim' depends on axioms: [propext, Quot.sound]
+'R2361.split_mass' depends on axioms: [propext, Quot.sound]
+'R2361.common_mask_pass' does not depend on any axioms
+'R2361.heavy_count_transfer' does not depend on any axioms
+'R2361.decoded_hit' does not depend on any axioms

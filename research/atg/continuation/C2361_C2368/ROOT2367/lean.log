@@ -1,0 +1,7 @@
+'Root2367.lossRetention' depends on axioms: [propext, Quot.sound]
+'Root2367.finiteTwoLoss' depends on axioms: [propext, Quot.sound]
+'Root2367.nestedMem' depends on axioms: [propext, Quot.sound]
+'Root2367.hitCofinal' does not depend on any axioms
+'Root2367.listSelectedSound' depends on axioms: [propext]
+'Root2367.listHitSound' depends on axioms: [propext, Quot.sound]
+'Root2367.supportGap' depends on axioms: [propext, Quot.sound]

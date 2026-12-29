@@ -1,3 +1,12 @@
+# Cycle 2368 — Dense random parameters and conservative extensions
+
+- [Loop 2361–2368 synthesis](continuation/C2361_C2368/SYNTHESIS.md), [eight claims](continuation/C2361_C2368/MASTER_CLAIMS.csv), [X2368 audit](continuation/C2361_C2368/X2368/AUDIT.md), [next focus](continuation/C2361_C2368/NEXT_LOOP.md).
+- D2362/Z2363/R2361/ROOT2367 actual dense permit and conditional original LCC/finite W theorem; H+DPCM implies ordinary PCM, no global weakening. Fixed-tier ordinary PCM+H Cook circuit positive/negative transfer but all-tier source closure remains.
+- A2365 direct selected dense random conservative extension under H preserves old existential-open facts without effective conflict counts; cannot repair old fixed-e missing Q. This is the new direct focus: one new actual code covering old keys, then self-generated key closure.
+- G2364 H and hard witness transport yield effective count even arbitrary polynomial a, same-parameter collision/support; L2366 rare-image example and security-to-count barrier distinguish cryptographic soundness from effective modulus. No conventional independence under familiar assumption alone. No public push.
+
+---
+
 # Cycle 2360 — Fiberwise PCM and actual delayed membership
 
 - [Loop 2353–2360 synthesis](continuation/C2353_C2360/SYNTHESIS.md), [eight claims](continuation/C2353_C2360/MASTER_CLAIMS.csv), [X2360 audit](continuation/C2353_C2360/X2360/AUDIT.md), [next focus](continuation/C2353_C2360/NEXT_LOOP.md).
