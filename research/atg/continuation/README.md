@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1993_C2000 synthesis](C1993_C2000/SYNTHESIS.md) — original D conditional model, finite local certificate generation, and actual native/proof transport progress.
+
 - [C1985_C1992 synthesis](C1985_C1992/SYNTHESIS.md) — true internal nonimplication and conditional literal deterministic transfer via Early roots.
 
 - [C1977_C1984 synthesis](C1977_C1984/SYNTHESIS.md) — superpolynomial compression reservoir, dense inversion constraint, and exact arithmetic/relative proof generators.

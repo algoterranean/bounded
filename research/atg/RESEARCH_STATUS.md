@@ -1,3 +1,11 @@
+# Cycle 2000 — Original deterministic conditional model via local certificate generation
+
+- [Loop 1993–2000 synthesis](continuation/C1993_C2000/SYNTHESIS.md), [eight claims](continuation/C1993_C2000/MASTER_CLAIMS.csv), [independent X2000 audit](continuation/C1993_C2000/X2000/AUDIT.md), [next focus](continuation/C1993_C2000/NEXT_LOOP.md).
+- L1998 fixed standard signed unary infinitely-often retrieval (SUR) on every infinite FP mask yields actual ONE unary-seed safe-complete verifier hull and original literal D-positive U_FP model via program dovetail; conditional original independence under P≠NP+SUR. Relativized Early feasible separately, not ordinary explicit-circuit. ROOT1999 local finite seed+F certificate term access suffices D without principal growth/Early/replacement, gives finitely generated positive subhull; R1985 every finite seed fails local generation. IO-US + separate i.o. U proof size, or IO-US + existence optimal proof system, sufficient SUR. Premises open, no bare P≠NP/credible consensus claim.
+- R1993 concrete early answer-pack finite feasibility and exact signature obstacles; D1994 physical packed native 5→5 backend actual literal replay, full K/rectangular Q/PV proof remains; Z1995 ordered disjoint root least-prefix search; G1996 real lex comparator proof receipts; A1997 automatic projected PV notation-recursion invariant proofs. No push.
+
+---
+
 # Cycle 1992 — Genuine internal separation and exact deterministic transfer premise
 
 - [Loop 1985–1992 synthesis](continuation/C1985_C1992/SYNTHESIS.md), [eight claims](continuation/C1985_C1992/MASTER_CLAIMS.csv), [independent X1992 audit](continuation/C1985_C1992/X1992/AUDIT.md), [next focus](continuation/C1985_C1992/NEXT_LOOP.md).
