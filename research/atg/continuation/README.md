@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2193_C2200 synthesis](C2193_C2200/SYNTHESIS.md) — GLN priority: modular rank, loss-free tensor interpolation, conservative witness models.
+
 - [C2185_C2192 synthesis](C2185_C2192/SYNTHESIS.md) — exact original clock component, actual formed Val and selected relative model.
 
 - [C2177_C2184 synthesis](C2177_C2184/SYNTHESIS.md) — safe native wrapper and complete historical inner row, fixed-degree positive-wrapper boundary.

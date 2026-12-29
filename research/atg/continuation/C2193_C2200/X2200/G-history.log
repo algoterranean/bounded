@@ -1,0 +1,4 @@
+n 1 N 2 literal code bits 121507 long elapsed 9 short elapsed 3 long tracebits 3224 short tracebits 596 rank,height,max explicit num/den bits long (1, 5, 7) short block 1 (2, 0, 2)
+n 2 N 4 literal code bits 145808 long elapsed 18 short elapsed 4 long tracebits 22520 short tracebits 1800 rank,height,max explicit num/den bits long (1, 18, 20) short block 2 (2, 6, 8)
+n 3 N 8 literal code bits 176913 long elapsed 35 short elapsed 5 long tracebits 158984 short tracebits 5144 rank,height,max explicit num/den bits long (1, 49, 51) short block 3 (3, 14, 16)
+n 4 N 16 literal code bits 202186 long elapsed 68 short elapsed 6 long tracebits 1156544 short tracebits 13760 rank,height,max explicit num/den bits long (1, 120, 122) short block 4 (4, 24, 26)

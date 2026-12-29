@@ -1,0 +1,49 @@
+# D2194 — GLN modular rank: genuine bounded physical source section removes height premise, with quotient and cross-communication obstructions
+
+**Target:** conventional D nonproof via actual KPT/refutation source and arithmetic tensor geometry. Priority PH noncollapse. This role provides a new source-sensitive height bound, not unrestricted independence.
+
+## 1. Source-specific polynomial entry-height: the short physical section
+
+Use actual prior R1436.1, conditional on a hypothetical winning source W_s over safe-total native candidates. Arbitrary genuine replies can be exponentially long (G2196 and L2182). But R1436 fixes the real early-YES machine p_yes, uses literal disjunction pullback B_A(G)=G∨A, and constructs an ordinary FP canonical section Sec(A,a) of **full genuine passing source transcripts** for each valid canonical A witness a. Its actual Ret replays the source, identifies explicit A branch and recovers a, with Ret(A,Sec(A,a))=a. Since the source has a fixed finite number of rounds, its actual terms, transformed keys, actual always-YES/wrapper computations, packed physical histories and separate marked witnesses are all polynomial in explicit A,a length. This is not an assumption of arbitrary short genuine traces or an external fixed degree for original D. It is the established property of R1436's *translated* source L_A on a specific genuine short-history candidate. W_s is hypothetical, not constructed here.
+
+Use L2198's actual tag family F_s for satisfiable canonical core G, fixed witness α, m fresh tag bits s, extra guard variable fixed 0. Actual marked witness a_t=(α,t,0) verifies F_s iff s=t. Actual raw unary identifier grammar and canonical fixed points are L2198's. For each tag t construct Z_t=Sec(F_t,a_t). The cross relation
+
+    Val(F_s, Ret(F_t,Z_t)) = [s=t]
+
+is exact, with each column an actual full genuine section record. A row can additionally require that the section's recovered witness verifies its own F_t. This is NOT an assertion that every translated source query itself equals F_s, or that untransformed W has a direct terminal query at every tagged F_s. It is a source-specific relation on the R1436 full transcript section. L2198's PH residual block supplies infinitely many lengths with a satisfiable G having exponential set I of tags outside a fixed actual FP-solved B(e,F) region with polynomial-size advice e, under its stated coverage conditions. Choose m≥|G| growing polynomially, so tagged raw/witness lengths are polynomial in m. For |I|=N≥2^(m−1), index rows and columns by this same I. No FP enumeration of residual block asserted.
+
+Suppose an actual **fixed FP modular-lift evaluator** takes those explicit records and tags, explicitly paid W/instance parameters, and outputs each entry A_st as an explicit signed rational (binary numerator, positive binary denominator). Suppose its modular error is ≤1/(16N) against the cross relation divided by two. Numerator bit length is at most one fixed polynomial H(m), because each input, including genuine full physical section transcript, is polynomial in m; so |A_st|≤2^H(m). This is a derived bound on GLN's entry-height h, not another independent premise. It does not hold for arbitrary long histories, hidden enormous extra parameters, uncharged advice, or a succinct expression instead of an explicit rational output. R1436's section is crucial. A succinct rational can alternatively be height-certified by propagating expression weights: constant weight h for magnitude≤2^h, addition weight 1+max(h1,h2), multiplication h1+h2. Sound, but repeated squaring can make weight exponential; arbitrary such expressions are not automatically bounded.
+
+At pinned GLN commit 9924a353b78b2920c20fdf585ae0e302d6206451, theorem rank_of_odd in [ExpansionStep.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/ExpansionStep.lean) invokes card_le_rank_mul in [ExpansionStep/RankBounds.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/DiagonalArgument/ExpansionStep/RankBounds.lean), proving
+
+    N ≤ rank_Q(A) (H(m) + floor(log₂ N) + 8).
+
+Read exact source at fixed commit, not imported or built in our incompatible Lean 4.26. Thus ANY such actual FP explicit modular lift on this genuine section has rank at least 2^(m−O(log m)). Height ambiguity in G2196's long-history rank-one construction is removed **for this specific source-derived test**. Rank is still a serious obstacle. A_st=Val(F_s,Ret(F_t,Z_t))/2 is itself already computable by fixed FP on these genuine section records, but rank exactly N. FP computability and fixed proof-source syntax alone cannot imply a low-rank lift. We have not shown W_s supplies a *different* low-rank lift.
+
+## 2. Concrete proof-sensitive source certificate: communication transcripts
+
+A verified factorization is possible if an actual lift term on the source section is proved to factor through a deterministic binary communication protocol between row data (F_s, row source inputs) and column data (F_t,Z_t,Ret data), with total cross communication ≤c(m). A deterministic protocol of at most c bits has ≤2^c leaves. Each leaf's legal pair set is a rectangle X_l×Y_l: fix its transcript; each message constrains only sender's own input and previous messages. If leaf output is a product a_l(row)b_l(col), including a constant or either party's own function, then A=Σ_l (1_X_l a_l)⊗(1_Y_l b_l), hence rank≤2^c. Same applies to actual arithmetic source graphs with one-sided primitive leaves, addition and Hadamard multiplication (factor ranks add/multiply), and side-local conditional selectors (sum of restricted factor ranks). A checker of such explicitly supplied factor graph proves rank upper bound; arbitrary PV bit/equality on jointly dependent inputs is not certified as one-sided.
+
+Combining derived height and actual cross separation:
+
+    c(m) ≥ log₂ N − log₂(H(m)+floor(log₂ N)+8)
+         ≥ m−O(log m).
+
+More generally, if GLN Laurent extraction uses certified width w≤2^c, exponent support in its actual final i-dimensional degree box radius d, exact rank_keptValueOn_le gives rank≤w(2d+1)^i, hence c+i log₂(2d+1)+log₂(H+m+8)≥m−1. Only applies when actual derived lift satisfies modular condition and explicit height budget, not every symbolic exponent program. No generic c=o(m). Comparing tags directly is an actual fixed FP term in ordinary bounded arithmetic whose communication must be linear in m on this block. Direct counterexample to deriving low width merely from fixed syntax length or fixed KPT rounds. A useful normalization theorem must prove one-sided factor structure of some different source-defined lift, not simply evaluate original Val. Criterion is a verified-source target for future proof-sensitive attack, not credible new axiom independent of desired theorem.
+
+## 3. Strong quotient obstruction, without height estimates
+
+For approximate modular lift A choose integer K_st from GLN congruence witnesses, so D=A−K=(1/2)I+E with max |E_st|≤1/(16N). Then D is invertible: if Dv=0 nonzero, choose i with |v_i|=max |v_j|=M>0. Equation gives (1/2)M≤Σ_j |E_ij v_j|≤M/16, contradiction. Rational entries: clear common denominator and use checked integer row bound. Therefore
+
+    N = rank(D) ≤ rank(A)+rank(K),
+    rank(K) ≥ N−rank(A).
+
+If source-derived low-rank r lift uses enormous hidden integer quotients, quotients themselves have rank≥N−r. If verified source partition independently bounds quotient rank by s, get stronger height-free r+s≥N. Entrywise representative normalization is safe for modular distance but generally destroys rank; small quotient numeral bit length says nothing about quotient rank. Actual G2196 dyadic block configurations instantiate obstruction. A proposed quotient-stripping proof must explicitly pay rank cost; congruence alone cannot justify normalization.
+
+For **exact** zero-error half congruence, stronger rank(A)=N regardless height: 2A=2K+I integer matrix with odd determinant, since modulo 2 identity. Equivalently every nonzero primitive integer kernel vector has odd component and corresponding row cannot vanish. Hence exact mod-one half-identity cannot pair with low rank. Approximate congruences with actual nonzero error and independent width control are necessary for GLN quantitative route.
+
+## 4. Verification and remaining goal
+
+Lean 4.26.0 checks canonical section/retraction cross identity, signed integer absolute row-sum bound, scaled strict diagonal dominance contradiction, exact parity row obstruction, numerator-height arithmetic, and certified finite unique transcript-leaf factorization. Eleven named declarations, no sorryAx. Full rational rank/subadditivity, standard complexity bounds for R1436 and external GLN theorem are mathematical arguments, not re-formalized in Lean. Python uses actual old Q/Python G2012 framing and a single fixed legal immediate-YES machine on tagged raw CNFs. 84 genuine full old packets, 1008 crossed actual Q acceptance/Val entries, 132760 packed bits; every direct one-query section has exact diagonal/rank. Actual physical short section diagnostic, **not** full hypothetical winning W_s section test. 57 exact rational parity/approximate quotient rank cases and five explicit protocol leaf factorizations pass. No commit/push. Draft native payload append stopped before verification on user reprioritization and excluded from this GLN role.
+
+Missing decisive theorem narrower on R1436 source setting: derive proof-sensitive compact modular lift with genuinely subexponential width/communication, or a different source contradiction from linear cross-communication requirement. Height controlled for explicit fixed-FP outputs on the actual short section. General ordinary PV₁ nonproof under PH noncollapse and conventional P vs NP independence remain open.

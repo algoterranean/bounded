@@ -1,0 +1,8 @@
+'L2198.tagPair_exact' does not depend on any axioms
+'L2198.tagOK_exact' depends on axioms: [propext, Quot.sound]
+'L2198.tagged_witness' depends on axioms: [propext, Quot.sound]
+'L2198.advice_cover' does not depend on any axioms
+'L2198.centered_residue_inj' depends on axioms: [propext, Quot.sound]
+'L2198.width_budget' does not depend on any axioms
+'L2198.clean_block_budget' does not depend on any axioms
+'L2198.confusion_budget' does not depend on any axioms

@@ -1,0 +1,4 @@
+joint n 1 canonical raw bits 54 N 2 long elapsed 9 short elapsed 3 long (rank,h,full pair Q,verified trace reuse) (1, 5, 4, 0) short block 1 (rank,h,full pair Q,verified trace reuse) (2, 0, 4, 0)
+joint n 2 canonical raw bits 114 N 4 long elapsed 18 short elapsed 4 long (rank,h,full pair Q,verified trace reuse) (1, 18, 16, 0) short block 2 (rank,h,full pair Q,verified trace reuse) (2, 6, 16, 0)
+joint n 3 canonical raw bits 180 N 8 long elapsed 35 short elapsed 5 long (rank,h,full pair Q,verified trace reuse) (1, 49, 0, 64) short block 3 (rank,h,full pair Q,verified trace reuse) (3, 14, 0, 64)
+joint n 4 canonical raw bits 252 N 16 long elapsed 68 short elapsed 6 long (rank,h,full pair Q,verified trace reuse) (1, 120, 0, 256) short block 4 (rank,h,full pair Q,verified trace reuse) (4, 24, 0, 256)

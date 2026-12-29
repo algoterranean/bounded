@@ -1,0 +1,16 @@
+'R2193Interpolation.fall_zero' depends on axioms: [propext]
+'R2193Interpolation.delta_fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.factorial_dvd_fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.weighted_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.every_integer_node_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.delta_scale' depends on axioms: [propext, Quot.sound]
+'R2193Interpolation.delta_top_fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.delta_constant' depends on axioms: [propext, Quot.sound]
+'R2193Interpolation.denominator_after_weight_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.exact_denominator_with_common_weight_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R2193Interpolation.delta_add' depends on axioms: [propext, Quot.sound]
+'R2193Interpolation.delta_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.delta_poly_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2193Interpolation.exact_leading_fall_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
