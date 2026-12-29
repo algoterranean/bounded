@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2185_C2192 synthesis](C2185_C2192/SYNTHESIS.md) — exact original clock component, actual formed Val and selected relative model.
+
 - [C2177_C2184 synthesis](C2177_C2184/SYNTHESIS.md) — safe native wrapper and complete historical inner row, fixed-degree positive-wrapper boundary.
 
 - [C2169_C2176 synthesis](C2169_C2176/SYNTHESIS.md) — actual marked internal degree, historical comparator, canonical proof source, and literal branch-record proof.

@@ -1,0 +1,18 @@
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+/tmp/ROOT2191Export.lean:703:39: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ROOT2191.max_width_bound' depends on axioms: [propext]
+'ROOT2191.completed_token_width' depends on axioms: [propext, Quot.sound]
+'ROOT2191.marker_width_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2191.exact_encode7_bound' depends on axioms: [propext, Quot.sound]
+actual parser AST bytes 84977

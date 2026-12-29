@@ -1,0 +1,24 @@
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+(637, true)
+(999, 999)
+(112, 0)
+true
+(69, 1441)
+'L2174.subst_weaken_extend' depends on axioms: [propext, Quot.sound]
+'L2174.stage_subst' depends on axioms: [propext, Quot.sound]
+'L2174.transport_instance' depends on axioms: [propext, Quot.sound]
+'L2174.chain_member' depends on axioms: [propext]
+'L2174.chain_build' depends on axioms: [propext]
+'L2174.chain_subst' depends on axioms: [propext]
+'L2174.proof_transport' depends on axioms: [propext, Quot.sound]
+'L2174.member_transport' depends on axioms: [propext]
+'L2174.full_source_transport' depends on axioms: [propext, Quot.sound]

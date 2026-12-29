@@ -1,0 +1,31 @@
+Maps.lean:26:48: warning: This simp argument is unused:
+  substTerm
+
+Hint: Omit it from the simp argument list.
+  simp o̵n̵l̵y̵[̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵]̵o̲n̲l̲y̲ ̲[̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲s̲u̲c̲c̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G2188Maps.project_expand' depends on axioms: [propext, Quot.sound]
+'G2188Maps.lift_expand' depends on axioms: [propext, Quot.sound]
+'G2188Maps.append_marked_facts' depends on axioms: [propext, Quot.sound]
+'G2188Maps.project_stepGood' depends on axioms: [propext, Quot.sound]
+'G2188Maps.lift_stepGood' depends on axioms: [propext, Quot.sound]
+'G2188Maps.fit_paid' depends on axioms: [propext, Quot.sound]
+'G2188Maps.fit_at' depends on axioms: [propext, Quot.sound]
+'G2188Maps.walk_paid_half' depends on axioms: [propext, Quot.sound]
+'G2188Maps.capFit' depends on axioms: [propext, Quot.sound]
+'G2188Maps.projectActual_expand' depends on axioms: [propext, Quot.sound]
+'G2188Maps.liftActual_expand' depends on axioms: [propext, Quot.sound]
+'G2188Maps.projectActual_fit' depends on axioms: [propext, Quot.sound]
+'G2188Maps.liftActual_fit' depends on axioms: [propext, Quot.sound]
+'G2188Maps.project_half_keep' depends on axioms: [propext, Quot.sound]
+'G2188Maps.project_half_take' depends on axioms: [propext, Quot.sound]
+'G2188Maps.lift_half' depends on axioms: [propext, Quot.sound]
+'G2188Maps.parent_fit' depends on axioms: [propext, Quot.sound]
+'G2188Maps.lift_half_bits' depends on axioms: [propext, Quot.sound]
+'G2188Maps.rankLen_half' depends on axioms: [propext, Quot.sound]
+'G2188Maps.rankLen_at' depends on axioms: [propext, Quot.sound]
+'G2188Maps.rank_independent' depends on axioms: [propext, Quot.sound]
+'G2188Maps.liftLen_half' depends on axioms: [propext, Quot.sound]
+'G2188Maps.liftLen_at' depends on axioms: [propext, Quot.sound]
+'G2188Maps.liftActual_len' depends on axioms: [propext, Quot.sound]

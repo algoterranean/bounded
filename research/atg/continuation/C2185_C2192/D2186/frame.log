@@ -1,0 +1,6 @@
+'D2186.frameClockCode_eq' depends on axioms: [propext, Quot.sound]
+'D2186.oldFrameCode_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2186.rectangle_width_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2186.frameClock_correct' depends on axioms: [propext, Quot.sound]
+'D2186.frameClock_self' depends on axioms: [propext, Quot.sound]
+'D2186.oldFrame_source' depends on axioms: [propext, Classical.choice, Quot.sound]
