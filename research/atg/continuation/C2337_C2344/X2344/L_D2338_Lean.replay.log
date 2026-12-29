@@ -1,0 +1,6 @@
+'D2338.projected_subset' does not depend on any axioms
+'D2338.inverse_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2338.finite_fiber_bound' depends on axioms: [propext, Quot.sound]
+'D2338.genuine_success_decoded' does not depend on any axioms
+'D2338.capped_retrieval_sound' does not depend on any axioms
+'D2338.clock_product' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'ATG.G2340.mode_paid' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.heavy_detected' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.monotone_gain' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.bounded_steps' does not depend on any axioms
+'ATG.G2340.exact_atom_bound' does not depend on any axioms
+'ATG.G2340.first_witness_stable' does not depend on any axioms

@@ -1,0 +1,6 @@
+promotion 0 actual word (1, 1, 0) collision 1/2 gain 12 sample paths 4
+promotion 1 actual word (0, 1, 0) collision 1/2 gain 3 sample paths 4
+final exact full-cube safe 64 potential 15
+native full Q 4 bits 485670 promotions 2 lex gain checks 128 two-path equality checks 8192
+actual distinct unit-label collisions, raw comparisons 1364
+exact adaptive frequency error/threshold tests 300

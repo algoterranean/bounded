@@ -1,0 +1,5 @@
+actual private synchronous frozen-public terminals 30
+actual signed high projection True exact elapsed 165 prefix rows 34 Q bits 847372
+actual signed high projection False exact elapsed 165 prefix rows 34 Q bits 847370
+actual dual sign ordered products 6 grammar multiplies 20388 direct bits 5084226
+actual private copied-input boundary/clamp and clear controls 6

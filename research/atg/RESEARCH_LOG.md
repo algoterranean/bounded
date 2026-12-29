@@ -1,3 +1,12 @@
+# Cycle 2344 — Credible conditional total-search independence and conservative omission
+
+- [Loop 2337–2344 synthesis](continuation/C2337_C2344/SYNTHESIS.md), [eight claims](continuation/C2337_C2344/MASTER_CLAIMS.csv), [X2344 audit](continuation/C2337_C2344/X2344/AUDIT.md), [next focus](continuation/C2337_C2344/NEXT_LOOP.md).
+- ROOT2343/L2342: NP-machine hypothesis + EXP⊄P/poly (e.g. PH noncollapse) gives an ordinary total NP-search statement independent of APC₁+U_FP and S₂¹+dWPHP(PV)+U_FP; original measure-based Θ_q also independent there with nonzero measure plus same weaker circuit premise. Verified relative randomized witnessing and i.o. Umans hitting with paid search. Not conventional D.
+- D2338 nonzero p-measure(NP) rules out HALF-GAP-US, local hard-positive generator admits effective PCM conflict counts; no global PCM. A2341 and ROOT2343 bounded independent advice omission under bare P≠NP, nonzero measure, or NP-machine.
+- R2337 actual paid owner-activation cover, G2340 adaptive collision-PRG monotone repair, Z2339 exact high native dual-sign public projection and same-code clock. Next focus credible PCM/conservative finite diagram bridge, verify adjacent stronger theorem. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2336 — GLN observation complexity and paid global repair
 
 - [Loop 2329–2336 synthesis](continuation/C2329_C2336/SYNTHESIS.md), [eight claims](continuation/C2329_C2336/MASTER_CLAIMS.csv), [X2336 audit](continuation/C2329_C2336/X2336/AUDIT.md), [next focus](continuation/C2329_C2336/NEXT_LOOP.md).

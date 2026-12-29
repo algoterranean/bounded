@@ -1,0 +1,6 @@
+'A2341.fair_bet' depends on axioms: [propext]
+'A2341.success_gain' depends on axioms: [propext]
+'A2341.exponent_margin' depends on axioms: [propext, Quot.sound]
+'A2341.packed_joint_budget' depends on axioms: [propext, Quot.sound]
+'A2341.omitted_under_lift' does not depend on any axioms
+'A2341.negative_reply_local' does not depend on any axioms

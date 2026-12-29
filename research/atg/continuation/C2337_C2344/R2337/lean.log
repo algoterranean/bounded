@@ -1,0 +1,7 @@
+'R2337.actual_owner_obstruction' does not depend on any axioms
+'R2337.no_paid_cover' does not depend on any axioms
+'R2337.bounded_charge' depends on axioms: [propext, Quot.sound]
+'R2337.rank_capacity' depends on axioms: [propext, Quot.sound]
+'R2337.sound_support' does not depend on any axioms
+'R2337.complete_reduction' does not depend on any axioms
+'R2337.weighted_rank_increment' depends on axioms: [propext, Quot.sound]

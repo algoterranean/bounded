@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2337_C2344 synthesis](C2337_C2344/SYNTHESIS.md) — stronger conditional total-search independence and conservative omission.
+
 - [C2329_C2336 synthesis](C2329_C2336/SYNTHESIS.md) — computational observation barriers and paid global repair.
 
 - [C2321_C2328 synthesis](C2321_C2328/SYNTHESIS.md) — exact early recovery and global projected repair of essential repeat upgrades.

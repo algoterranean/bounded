@@ -1,0 +1,5 @@
+'L2342.failure_in_image' does not depend on any axioms
+'L2342.failure_card' depends on axioms: [propext, Quot.sound]
+'L2342.success_half' depends on axioms: [propext, Quot.sound]
+'L2342.hitting_finder' does not depend on any axioms
+'L2342.distinct_extra_seed' does not depend on any axioms

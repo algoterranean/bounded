@@ -1,0 +1,4 @@
+exact HSG length/exponent schedules 270
+exact sparse good-length inverse checks 145
+adversarial gap-grid verified search trials 150 actual raw Val checks 3126
+exact NP-machine hypothesis padding/rate controls 36

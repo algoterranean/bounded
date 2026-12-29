@@ -1,0 +1,8 @@
+'Root2343.inverseHardLength' depends on axioms: [propext, Quot.sound]
+'Root2343.paidExponent' depends on axioms: [propext, Quot.sound]
+'Root2343.largerChild' depends on axioms: [propext, Quot.sound]
+'Root2343.approximateChoice' depends on axioms: [propext, Quot.sound]
+'Root2343.greedyStep' depends on axioms: [propext, Quot.sound]
+'Root2343.cumulativePositive' depends on axioms: [propext]
+'Root2343.verifiedOutput' does not depend on any axioms
+'Root2343.hardFamilyContradiction' does not depend on any axioms
