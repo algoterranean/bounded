@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchRegion2460.actualDataCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.actualFixedPairCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.actual_manuscript_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

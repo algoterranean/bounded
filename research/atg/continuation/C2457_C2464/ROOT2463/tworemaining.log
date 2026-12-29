@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2451.U2_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.I3_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

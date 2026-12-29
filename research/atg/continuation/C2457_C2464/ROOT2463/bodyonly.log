@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2451.actualNativeData_body_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.U2_body_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.I3_body_only' depends on axioms: [propext, Classical.choice, Quot.sound]

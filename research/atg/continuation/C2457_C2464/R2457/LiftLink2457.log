@@ -1,0 +1,2 @@
+'ATG.PaperII.FixedPack2457.fixed_stage_negative_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.actual_lift_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

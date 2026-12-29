@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2451.rawOf_mark' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.fixed_guarded_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.fixed_guarded_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2451.not_sat_of_malformed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.linkedSound_of_stages' depends on axioms: [propext, Classical.choice, Quot.sound]

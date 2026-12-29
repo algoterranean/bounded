@@ -1,0 +1,3 @@
+'ATG.PaperII.FixedPack2457.negativeWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.negativeWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.negativeFrame_end' depends on axioms: [propext, Classical.choice, Quot.sound]

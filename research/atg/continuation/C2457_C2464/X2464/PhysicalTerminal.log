@@ -1,0 +1,8 @@
+PhysicalTerminal.lean:49:2: warning: 'change
+  (step (eraseToAnswer b) ⟨.running 0, scanTape (List.replicate R.length .blank) []⟩).state = _ ∧ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.BatchPhysical2459.scan_run' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2459.erase_answer_run' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2459.erase_init_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.erase_workspace_run' depends on axioms: [propext, Quot.sound]

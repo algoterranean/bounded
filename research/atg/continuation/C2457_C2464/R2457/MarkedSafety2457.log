@@ -1,0 +1,4 @@
+'ATG.PaperII.MarkedSafety2457.firstWitness_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.MarkedSafety2457.native_conflict_found' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.MarkedSafety2457.marked_roster_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.MarkedSafety2457.marked_actual_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

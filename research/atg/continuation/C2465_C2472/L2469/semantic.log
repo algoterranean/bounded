@@ -1,0 +1,18 @@
+LiftSemantic2469.lean:40:11: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵h̵,̵s̵h̵o̵w̵ ̵f̵s̵.̵l̵e̵n̵g̵t̵h̵-̵1̵-̵j̵≠̵s̵e̵l̵[̲s̲h̲o̲w̲ ̲f̲s̲.̲l̲e̲n̲g̲t̲h̲ ̲-̲ ̲1̲ ̲-̲ ̲j̲ ̲≠̲ ̲s̲e̲l̲ from hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LiftSemantic2469.lean:37:49: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LiftSemantic2469.lean:40:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LiftSemantic2469.lean:37:49: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.RawGuard2461.liftSuffix_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawGuard2461.liftSuffix_length' depends on axioms: [propext, Classical.choice, Quot.sound]

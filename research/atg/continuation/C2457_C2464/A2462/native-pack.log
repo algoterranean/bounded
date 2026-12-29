@@ -1,0 +1,29 @@
+research/atg/continuation/C2457_C2464/A2462/NativePack2462.lean:23:103: warning: This simp argument is unused:
+  List.replicate_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵C̵M̵R̵e̵c̵o̵r̵d̵S̵l̵i̵c̵e̵s̵.̵d̵r̵o̵p̵B̵y̵,̵P̵C̵M̵R̵e̵c̵o̵r̵d̵S̵l̵i̵c̵e̵s̵.̵s̵p̵l̵i̵t̵R̵a̵w̵,̵h̵n̵i̵l̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵o̵n̵e̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵n̵i̵l̵]̵[̲P̲C̲M̲R̲e̲c̲o̲r̲d̲S̲l̲i̲c̲e̲s̲.̲d̲r̲o̲p̲B̲y̲,̲ ̲P̲C̲M̲R̲e̲c̲o̲r̲d̲S̲l̲i̲c̲e̲s̲.̲s̲p̲l̲i̲t̲R̲a̲w̲,̲ ̲h̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲n̲i̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2457_C2464/A2462/NativePack2462.lean:23:122: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵C̵M̵R̵e̵c̵o̵r̵d̵S̵l̵i̵c̵e̵s̵.̵d̵r̵o̵p̵B̵y̵,̵P̵C̵M̵R̵e̵c̵o̵r̵d̵S̵l̵i̵c̵e̵s̵.̵s̵p̵l̵i̵t̵R̵a̵w̵,̵h̵n̵i̵l̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵o̵n̵e̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵n̵i̵l̵]̵[̲P̲C̲M̲R̲e̲c̲o̲r̲d̲S̲l̲i̲c̲e̲s̲.̲d̲r̲o̲p̲B̲y̲,̲ ̲P̲C̲M̲R̲e̲c̲o̲r̲d̲S̲l̲i̲c̲e̲s̲.̲s̲p̲l̲i̲t̲R̲a̲w̲,̲ ̲h̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲c̲o̲n̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲r̲e̲p̲l̲i̲c̲a̲t̲e̲_̲o̲n̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲n̲i̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2457_C2464/A2462/NativePack2462.lean:128:198: warning: This simp argument is unused:
+  List.length_replicate
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵e̵c̵u̵r̵r̵e̵n̵c̵e̵,̵i̵n̵i̵t̵,̵e̵n̵c̵o̵d̵e̵_̵e̵x̵a̵c̵t̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵s̵u̵m̵_̵n̵i̵l̵,̵P̵C̵M̵L̵i̵s̵t̵C̵o̵u̵n̵t̵F̵u̵l̵l̵.̵l̵i̵s̵t̵L̵e̵n̵g̵t̵h̵,̵h̵,̵O̵p̵t̵i̵o̵n̵.̵g̵e̵t̵D̵_̵n̵o̵n̵e̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵z̵e̵r̵o̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵]̵[̲r̲e̲c̲u̲r̲r̲e̲n̲c̲e̲,̲ ̲i̲n̲i̲t̲,̲ ̲e̲n̲c̲o̲d̲e̲_̲e̲x̲a̲c̲t̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲n̲i̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲s̲u̲m̲_̲n̲i̲l̲,̲ ̲P̲C̲M̲L̲i̲s̲t̲C̲o̲u̲n̲t̲F̲u̲l̲l̲.̲l̲i̲s̲t̲L̲e̲n̲g̲t̲h̲,̲ ̲h̲,̲ ̲O̲p̲t̲i̲o̲n̲.̲g̲e̲t̲D̲_̲n̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲r̲e̲p̲l̲i̲c̲a̲t̲e̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.NativePack2462.legal_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePack2462.selectMap_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePack2462.legalFilter_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePack2462.legalFilter_exact' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PaperII.BatchRegion2460.fixedSuccess_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchRegion2460.finiteRegion_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.feasible_unaryP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.manuscript_to_guarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.manuscript_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

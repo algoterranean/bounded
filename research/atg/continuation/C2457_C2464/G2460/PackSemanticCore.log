@@ -1,0 +1,9 @@
+PackSemanticCore.lean:71:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PackSemanticCore.lean:72:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.BatchRegion2460.packValid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rowValid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.parseRowsSome' depends on axioms: [propext, Classical.choice, Quot.sound]

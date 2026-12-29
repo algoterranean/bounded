@@ -1,0 +1,8 @@
+'ATG.PaperII.BatchRegion2460.dataRows_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataRows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataNegative_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataNegative_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataEmpty_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataEmpty_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataReceipt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataReceipt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

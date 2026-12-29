@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchPhysical2459.impossible_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.impossible_old_malformed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.linked_equiv' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.linked_equiv_malformed' depends on axioms: [propext, Quot.sound]

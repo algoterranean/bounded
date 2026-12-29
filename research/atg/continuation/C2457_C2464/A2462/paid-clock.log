@@ -1,0 +1,3 @@
+'ATG.PaperII.NativePaidClock2462.paid_input_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePaidClock2462.paid_input_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePaidClock2462.exact_paid_clock_test' depends on axioms: [propext, Classical.choice, Quot.sound]

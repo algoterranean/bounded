@@ -1,0 +1,7 @@
+research/atg/continuation/C2457_C2464/ROOT2463/SearchShadowStep2463.lean:97:6: warning: 'change _ = shadowRow (C.rows.getD _ _)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.SearchShadow2463.out_set' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadow_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadow_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadow_step' depends on axioms: [propext, Classical.choice, Quot.sound]

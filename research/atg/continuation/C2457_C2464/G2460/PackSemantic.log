@@ -1,0 +1,19 @@
+PackSemantic.lean:36:13: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h0,h̵,̵ ̲defaultPack, ̲encode]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PackSemantic.lean:52:13: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h0,h̵,̵ ̲defaultPack]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.BatchRegion2460.actual_packValid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rowsDefault_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.receiptDefault_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rowsDefault_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.receiptDefault_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

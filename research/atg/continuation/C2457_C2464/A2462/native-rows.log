@@ -1,0 +1,11 @@
+research/atg/continuation/C2457_C2464/A2462/NativeRows2462.lean:53:85: warning: This simp argument is unused:
+  U
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵o̵c̵a̵l̵O̵K̵,̵r̵o̵w̵A̵t̵,̵l̵e̵f̵t̵_̵p̵a̵i̵r̵,̵r̵i̵g̵h̵t̵_̵p̵a̵i̵r̵,̵r̵o̵w̵s̵W̵o̵r̵d̵,̵h̵0̵,̵l̵o̵o̵k̵u̵p̵,̵d̵e̵c̵o̵d̵e̵_̵c̵o̵m̵p̵l̵e̵t̵e̵,̵U̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵[̲l̲o̲c̲a̲l̲O̲K̲,̲ ̲r̲o̲w̲A̲t̲,̲ ̲l̲e̲f̲t̲_̲p̲a̲i̲r̲,̲ ̲r̲i̲g̲h̲t̲_̲p̲a̲i̲r̲,̲ ̲r̲o̲w̲s̲W̲o̲r̲d̲,̲ ̲h̲0̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲d̲e̲c̲o̲d̲e̲_̲c̲o̲m̲p̲l̲e̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲r̲e̲p̲l̲i̲c̲a̲t̲e̲,̲ List.getElem?_eq_getElem h̵i̵,̵O̵p̵t̵i̵o̵n̵.̵g̵e̵t̵D̵_̵s̵o̵m̵e̵,̵h̵e̵]̵h̲i̲,̲ ̲O̲p̲t̲i̲o̲n̲.̲g̲e̲t̲D̲_̲s̲o̲m̲e̲,̲ ̲h̲e̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.NativePack2462.rowsAll_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePack2462.rowsAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativePack2462.packValid_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

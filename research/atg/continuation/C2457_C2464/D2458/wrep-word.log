@@ -1,0 +1,15 @@
+WRepWord2458.lean:95:13: warning: This simp argument is unused:
+  List.getElem?_eq_none hlen
+
+Hint: Omit it from the simp argument list.
+  simp [hj,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵n̵o̵n̵e̵ ̵h̵l̵e̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.WRepWord2458.tailFrame_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.queryFrame_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.presentTest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.bitTest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.wordPresent_inP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.wordBit_inP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.nativeWord_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepWord2458.wrep_tuple_formed' depends on axioms: [propext, Classical.choice, Quot.sound]

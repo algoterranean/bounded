@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchRegion2460.guardedArg_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.guardedArg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.guardedCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.guardedCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.guardedDataCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rowCheck_negativeLegal' depends on axioms: [propext, Quot.sound]

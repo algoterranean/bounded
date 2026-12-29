@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchRegion2460.rosterOf_legal' depends on axioms: [propext]
+'ATG.PaperII.BatchRegion2460.rowCheck_roster' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchRegion2460.residual_empty_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchRegion2460.checkerArg_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.cone_mark_strip' depends on axioms: [propext]
+'ATG.PaperII.BatchRegion2460.checkerArg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataCheck_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.dataCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]

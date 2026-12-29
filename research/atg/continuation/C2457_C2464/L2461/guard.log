@@ -1,0 +1,6 @@
+'ATG.PaperII.RawGuard2461.guard_tokens' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawGuard2461.three_chunk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.tokTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.tokWord_chunk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.guardRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.guardTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

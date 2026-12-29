@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchPhysical2451.code_rank_represented2458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.code_marked_represented2458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.raw_marked_represented2458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.trace_represented2458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.clock_represented2458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.actual_names2458' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PaperII.FixedPack2457.stage_truth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.signed_truth_of_residual_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PaperII.FixedPack2457.signed_truth_of_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.fixed_stage_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.fixed_stage_negative_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

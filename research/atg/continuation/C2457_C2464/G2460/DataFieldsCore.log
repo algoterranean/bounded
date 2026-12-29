@@ -1,0 +1,12 @@
+DataFieldsCore.lean:28:13: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h0,̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.BatchRegion2460.packDefault_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rawsWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.rawsWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.negativesWord_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.negativesWord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

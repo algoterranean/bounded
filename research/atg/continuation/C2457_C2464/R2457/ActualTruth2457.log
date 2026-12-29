@@ -1,0 +1,2 @@
+'ATG.PaperII.FixedPack2457.actual_lift_compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.actual_fixed_stage_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
