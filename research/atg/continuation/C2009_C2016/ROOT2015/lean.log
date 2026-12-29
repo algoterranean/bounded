@@ -1,0 +1,7 @@
+'Measure2015.fair_bet' depends on axioms: [propext, Quot.sound]
+'Measure2015.fair_sum' depends on axioms: [propext, Quot.sound]
+'Measure2015.cutoff_acceptance' does not depend on any axioms
+'Measure2015.no_false_bet' does not depend on any axioms
+'Measure2015.honest_projection' does not depend on any axioms
+'Measure2015.distinct_output_length' does not depend on any axioms
+'Measure2015.successful_account_dominates' depends on axioms: [propext, Quot.sound]

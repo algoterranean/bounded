@@ -1,0 +1,6 @@
+symbolic states 713
+actual full wrapper 713 states 22177867 literal bits 197 physical rows 274 target packet bits 1469766 old packet bits YES witness widths 1 0
+native source chain 15 45 source steps 131 old/new witness widths 1 2 target Q bits 360
+native source chain 60 288 source steps 758 old/new witness widths 4 8 target Q bits 1344
+native source chain 36 162 source steps 424 old/new witness widths 2 5 target Q bits 834
+native chain 129 states, actual target Q cases 3 forward 20 backward 56 invalid old challenges mapped dummy 2

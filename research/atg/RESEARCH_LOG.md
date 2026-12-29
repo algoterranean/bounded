@@ -1,3 +1,11 @@
+# Cycle 2016 — Global IO-A credibility obstruction and full sparse native Q composition
+
+- [Loop 2009–2016 synthesis](continuation/C2009_C2016/SYNTHESIS.md), [eight claims](continuation/C2009_C2016/MASTER_CLAIMS.csv), [independent X2016 audit](continuation/C2009_C2016/X2016/AUDIT.md), [next focus](continuation/C2009_C2016/NEXT_LOOP.md).
+- ROOT2015: nonzero global p-measure(NP) supplies one cofinally occupied NP language with no infinite subexponential decidable subset, hence for each fixed q a cofinally SAT unary raw generator defeats all deterministic 2^{O(n^q)} finders eventually. Even enlarged IO-A entails p-null NP. R2009/L2014 joint oracle hardness barriers; exact NE search and variable-description equivalence; restricted PRG sampler retrieval. No inference from bare P≠NP or claimed consensus.
+- D2010 actual two-tape native width≤3 and occurrence≤3 normalizer and literal full 1,018-state composed original Q run; G2012 complete chosen ordinary FP outer five-argument characteristic and guards. Z2011 modular parity tensor moments and bounded canonical ambiguity give actual witness retrieval; A2013 proof-bearing masks and limited checked path retrieval. Original D independence under P≠NP+IO-A remains conditional; next focus proof-local and credible hard-family route, no push.
+
+---
+
 # Cycle 2008 — Sign-free original D model at weaker slow-diagonal retrieval rate
 
 - [Loop 2001–2008 synthesis](continuation/C2001_C2008/SYNTHESIS.md), [eight claims](continuation/C2001_C2008/MASTER_CLAIMS.csv), [independent X2008 audit](continuation/C2001_C2008/X2008/AUDIT.md), [next focus](continuation/C2001_C2008/NEXT_LOOP.md).

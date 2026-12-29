@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2009_C2016 synthesis](C2009_C2016/SYNTHESIS.md) — global IO-A plausibility obstruction, exact sparse native Q normalization, arithmetic modular witness retrieval.
+
 - [C2001_C2008 synthesis](C2001_C2008/SYNTHESIS.md) — sign-free direct D model at weaker retrieval allowance and actual integrated Q transport.
 
 - [C1993_C2000 synthesis](C1993_C2000/SYNTHESIS.md) — original D conditional model, finite local certificate generation, and actual native/proof transport progress.

@@ -1,0 +1,6 @@
+'R2009.outputRowCount' depends on axioms: [propext, Quot.sound]
+'R2009.markerCount' does not depend on any axioms
+'R2009.samplerHit' does not depend on any axioms
+'R2009.paddedCircuit' depends on axioms: [propext, Quot.sound]
+'R2009.untouchedRows' depends on axioms: [propext, Quot.sound]
+'R2009.futureSparse' depends on axioms: [propext, Quot.sound]

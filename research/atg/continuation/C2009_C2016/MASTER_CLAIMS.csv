@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2009,1,R,X,Relative total unary search barrier and sampler route,ROOT2007 G1267,random oracle or E exponential circuit hardness,relative IO-A may fail independent of standard hardness; restricted deterministic retrieval,R2009/NOTE.md
+D2010,1,D,X,Physical sparse width and occurrence normalization,D1962 D2002 G2004,actual legal raw CNF and actual witness maps,real two-work-tape native source with width≤3 occurrence≤3,D2010/NOTE.md
+Z2011,1,Z,X,Arithmetic tensor modular count and moment isolation,ROOT2007 Z1987,canonical bounded ambiguity and affordable symbolic contractions,actual verified positive witness retrieval for specified subclass,Z2011/NOTE.md
+G2012,1,G,ROOT X,Full ordinary FP historical Q characteristic and physical witness width transport,G2004 D2002 D2010,actual native histories and genuine witness projections,exact five argument checker with real original passing record,G2012/NOTE.md
+A2013,1,A,X,Hard-witness calibration and proof-local positive search,ROOT2007 A1997,easy witness or verified bounded projected state,conditional source retrieval and hardness consequences,A2013/NOTE.md
+L2014,1,L,X,NE characterization and joint relative hardness obstruction,ROOT2007 G1267,random oracle or E exponential hardness,exact NE and description equivalence; sampler class retrieval,L2014/NOTE.md
+ROOT2015,1,ROOT,X,Unrelativized NP p-measure obstruction to IO-A,L1582 ROOT2007,nonzero global p-measure of NP,total unary g_q defeats each deterministic 2^{O(n^q)} finder; IO-A forces p-null NP,ROOT2015/NOTE.md
+X2016,1,X,ROOT,Independent proof and component audit,R2009 D2010 Z2011 G2012 A2013 L2014 ROOT2015,stated premises only,scope and fresh verification,X2016/AUDIT.md

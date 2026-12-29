@@ -1,0 +1,6 @@
+2 rows, 1 bits: 4 exact tables, existence 3/4, adaptive success 3/4
+3 rows, 2 bits: 64 exact tables, existence 37/64, adaptive success 37/64
+4 rows, 2 bits: 256 exact tables, existence 175/256, adaptive success 37/64
+4 rows, 3 bits: 4096 exact tables, existence 1695/4096, adaptive success 169/512
+4420 total tables, 50 padded sampler checks, 7 sparse fresh-block rounds
+Finite controls; probability-one, PRG, PH and sparse forcing arguments paper-level.
