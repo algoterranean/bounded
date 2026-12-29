@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1953_C1960 synthesis](C1953_C1960/SYNTHESIS.md) — deterministic resource-theory cryptographic ceiling, MIN calibration, and source padding normalization.
+
 - [C1945_C1952 synthesis](C1945_C1952/SYNTHESIS.md) — total two-sided annotated P=NP-equivalent result, full-cut crypto obstruction, exact projected counting.
 
 - [C1937_C1944 synthesis](C1937_C1944/SYNTHESIS.md) — exact deterministic resource bridge, local carrier failure and actual source constraints.

@@ -1,0 +1,5 @@
+'R1953.projectedMin' does not depend on any axioms
+'R1953.leastGivesMin' does not depend on any axioms
+'R1953.freshFromCount' does not depend on any axioms
+'R1953.recordBoundFails' does not depend on any axioms
+'R1953.prefixFeasible' depends on axioms: [propext]

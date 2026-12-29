@@ -1,0 +1,3 @@
+50 raw branch-cover fixtures, 50 verified direct receipts without signatures, 3200 assignments, 450 actual sealed projections, 100 invalid receipts rejected
+100 actual strict-selector comparator witness transports; 256 real long-message signatures, 8 proof-only output candidates, 8 exact nonce matches of 256
+Toy exhaustive fixtures and signature support counting, not OWF hardness or full native verifier history.

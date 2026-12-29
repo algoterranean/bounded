@@ -1,0 +1,3 @@
+'A1957.branchSafety' does not depend on any axioms
+'A1957.supportBound' does not depend on any axioms
+'A1957.nonceCases' depends on axioms: [propext, Classical.choice, Quot.sound]

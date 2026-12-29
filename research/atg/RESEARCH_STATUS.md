@@ -1,3 +1,11 @@
+# Cycle 1960 — Uniform cryptographic ceiling and exact MIN calibration
+
+- [Loop 1953–1960 synthesis](continuation/C1953_C1960/SYNTHESIS.md), [eight claims](continuation/C1953_C1960/MASTER_CLAIMS.csv), [independent X1960 audit](continuation/C1953_C1960/X1960/AUDIT.md), [next focus](continuation/C1953_C1960/NEXT_LOOP.md).
+- ROOT1959 U_FP+WLEN implies bounded-elementary embedding into true standard ambient, eliminating all bounded witness omissions. D-positive such model iff simultaneous elementary-tower finite Q feasibility, hence uniform iterated-log-time OWF inversion at arbitrarily large good scales: under uniform OWF secure against m^(log^(k)m) for fixed k, U_FP+WLEN refutes original D (not ordinary OWF, not independence, not EFA alone). L1958 quantitative nonuniform inversion security excludes D-positive full length-initial ambient cut or arbitrary U_b with one adequate local fuel/common terminal-record carrier.
+- R1953 same internal NCO + full certified NEG/MIN iff T₂¹ over S₂¹, prefix-local carrier suffices and fails for same checker even fixed F_n; no actual minimum failure inferred. D1954 arbitrary standard winning Herbrand source permits actual wrapper padding pullback inflating raw seed/event structure, so need normalized winning-source existence. Z1955 actual affine-form dual cut DP and Z/p^e valuation-sensitive extensions, G1956 authentic free-order/bounded-repeated-interface decision DAG min, A1957 fixed sealed-root relative no-query-nonce verifier and proof-only succinct-extraction barrier. 34 Lean/7 controls. Prior ROOT1951 standard-truth P=NP total annotated conditional independence PV under P≠NP, S₂¹ under OWF; original deterministic annotation-free independence remains open. No push.
+
+---
+
 # Cycle 1952 — Total two-sided annotated machine and full-cut architecture limits
 
 - [Loop 1945–1952 synthesis](continuation/C1945_C1952/SYNTHESIS.md), [eight claims](continuation/C1945_C1952/MASTER_CLAIMS.csv), [independent X1952 audit](continuation/C1945_C1952/X1952/AUDIT.md), [next focus](continuation/C1945_C1952/NEXT_LOOP.md).

@@ -1,0 +1,3 @@
+254 genuine positive prefixes; 254 genuinely false zero-child restrictions; 254 distinct literal branch keys
+84 fresh-prefix selections against explicit old rosters; 1539 actual Ed25519 signature verifications
+Toy nonce thresholds and literal signatures validate structure only; actual nonstandard absence and fresh-source result use R1929/ROOT1943 proof.
