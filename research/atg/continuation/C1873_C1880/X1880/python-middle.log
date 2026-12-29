@@ -1,0 +1,6 @@
+=== R1873 ===
+500 genuine small raw CNFs, 6200 strict-comparator encodings, 20981 checked projected smaller assignments
+362 checked minimum records, 138 genuinely negative inputs, 1173 actual checked greedy prefix steps
+Finite toy checking exhaustively enumerates at most 10 Boolean variables; not a general feasible certificate of UNSAT or proposed actual model construction.
+=== L1878 ===
+{'fixtures': 6, 'rawbits': 319014, 'projected_rows': 2016, 'signature_checks': 383, 'discoveries': 54, 'atoms': 17, 'lifts': 6, 'replay_checks': 219, 'rank_checks': 20, 'overflow_exclusions': 239, 'max_d': 8, 'max_s': 2}

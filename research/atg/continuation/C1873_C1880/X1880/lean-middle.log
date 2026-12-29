@@ -1,0 +1,13 @@
+=== R1873 ===
+'R1873.certifiedMin' does not depend on any axioms
+'R1873.projectedMin' does not depend on any axioms
+'R1873.noFall' does not depend on any axioms
+'R1873.greedyMin' does not depend on any axioms
+'R1873.persistDemand' does not depend on any axioms
+=== L1878 ===
+'L1878.normalize_field' does not depend on any axioms
+'L1878.normalize_residual' does not depend on any axioms
+'L1878.normalize_syndrome' does not depend on any axioms
+'L1878.overflow_profiles' does not depend on any axioms
+'L1878.wanted_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1878.quotient_fuel' depends on axioms: [propext, Quot.sound]

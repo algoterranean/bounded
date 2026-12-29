@@ -1,0 +1,3 @@
+raw marked CNF: 108 coordinates, 192 clauses; local nonlinear+affine rank<=2, joined rank=24
+96 local rows frozen vs 16777216 joint projected rows; 82 real signed token issues; 4320 replay checks
+Invalid verified gate and oversized adaptive cone rejected; all frozen keys precede parent and survive later memo growth.

@@ -1,0 +1,4 @@
+'SignVector.edge_exists' depends on axioms: [propext]
+'SignVector.edge_sound' depends on axioms: [propext, Quot.sound]
+'SignVector.no_hidden_induction_transition' depends on axioms: [propext, Quot.sound]
+'SignVector.maximal_witnessed_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

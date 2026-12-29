@@ -1,0 +1,42 @@
+=== R1873 ===
+NOTE.md: OK
+MinimumDemand.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1874 ===
+NOTE.md: OK
+Spans.lean: OK
+spans.py: OK
+lean.log: OK
+control.log: OK
+=== Z1875 ===
+NOTE.md: OK
+Atlas.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+=== G1876 ===
+NOTE.md: OK
+Observation.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== A1877 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1878 ===
+Quotient.lean: OK
+Lean.log: OK
+NOTE.md: OK
+check.py: OK
+Python.log: OK
+=== ROOT1879 ===
+NOTE.md: OK
+SignVector.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

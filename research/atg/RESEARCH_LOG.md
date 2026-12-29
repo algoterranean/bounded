@@ -1,3 +1,11 @@
+# Cycle 1880 — Persistent certified-minimum demand and exact collection boundary
+
+- [Loop 1873–1880 synthesis](continuation/C1873_C1880/SYNTHESIS.md), [8 claims](continuation/C1873_C1880/MASTER_CLAIMS.csv), [X1880 audit](continuation/C1873_C1880/X1880/AUDIT.md), [next research focus](continuation/C1873_C1880/NEXT_LOOP.md).
+- R1873: actual fixed q,K global safe NEG/MIN demand, one persistent record per F, equivalent to complete E_K(q)+full T₂; no intermediate induction needed, but same-q existential-elementary extension cannot add an absent old demand and local compatibility remains open. Any fixed paid internal ordinary FP SAT decision already entails T₂, not original internal-variable clock D. ROOT1879: exact seven-way S₂¹/T₂/true mask/signed pack/special prefix-query mask/maximal positive subset/all-positive disjoint conjunction equivalence for complete E_K. Positive model not established.
+- A1877 compiles checked local adaptive Auth supports from actual affine and nonlinear raw clauses, polynomial sum of local profile sizes, separate inherited nonce h still needed. Z1875 actual signed-table operator closure and boundary profile pins preserve shared dynamic fuel and cut width; opposite signs on distinct profiles require extra safety. G1876 exact old physical cap observation DP, L1878 syndrome/guard quotient, D1874 actual prime-mixed raw clause-span portfolio forces genuine out-of-budget positive failure for winning extracted original learner. No credible new unconditional/conditional independence theorem from standard premises alone. No push.
+
+---
+
 # Cycle 1872 — Fixed-degree coNP hierarchy calibration and actual adaptive authorization freezing
 
 - [Loop 1865–1872 synthesis](continuation/C1865_C1872/SYNTHESIS.md), [8 claims](continuation/C1865_C1872/MASTER_CLAIMS.csv), [independent X1872 audit](continuation/C1865_C1872/X1872/NOTE.md).

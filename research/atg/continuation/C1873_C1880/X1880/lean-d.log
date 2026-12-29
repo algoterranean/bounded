@@ -1,0 +1,5 @@
+'D1874.zero_coordinates' depends on axioms: [propext]
+'D1874.support_exact' does not depend on any axioms
+'D1874.same_state_future' does not depend on any axioms
+'D1874.shared_choice_preserves_tuple' does not depend on any axioms
+'D1874.outside_if_winning' does not depend on any axioms

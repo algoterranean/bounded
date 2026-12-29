@@ -1,0 +1,15 @@
+=== A1877 ===
+'A1877.projectedRows' depends on axioms: [propext, Quot.sound]
+=== G1876 ===
+'G1876.observed_check' does not depend on any axioms
+'G1876.joint_check' does not depend on any axioms
+'G1876.cap_two' depends on axioms: [propext, Quot.sound]
+'G1876.sat_cost_eq' depends on axioms: [propext, Quot.sound]
+'G1876.sat_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1876.duplicated_physical_lower' depends on axioms: [propext, Quot.sound]
+'G1876.alias_obstruction' does not depend on any axioms
+=== ROOT1879 ===
+'SignVector.edge_exists' depends on axioms: [propext]
+'SignVector.edge_sound' depends on axioms: [propext, Quot.sound]
+'SignVector.no_hidden_induction_transition' depends on axioms: [propext, Quot.sound]
+'SignVector.maximal_witnessed_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
