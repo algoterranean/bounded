@@ -1,0 +1,5 @@
+'L1802.restorePass' does not depend on any axioms
+'L1802.margin' depends on axioms: [propext, Quot.sound]
+'L1802.twoErasedMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1802.protectedPrefix' does not depend on any axioms
+'L1802.winningContradiction' does not depend on any axioms

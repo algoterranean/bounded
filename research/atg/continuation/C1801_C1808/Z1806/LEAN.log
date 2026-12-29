@@ -1,0 +1,7 @@
+bounded-repro/research/atg/continuation/C1801_C1808/Z1806/Capacity.lean:36:37: warning: unused variable `orig`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z1806.index_cost' depends on axioms: [propext, Quot.sound]
+'Z1806.triangle_twice' depends on axioms: [propext, Quot.sound]
+'Z1806.active_preserved' does not depend on any axioms
+'Z1806.support_capacity' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+D1801,1,D,X,Three-round crossed two-branch cleanup,ROOT1799 D1778,actual two-cross unsafe transitions and own-witness entropy,genuine partial 3-round repair; stale new shrinking context unresolved,D1801/NOTE.md
+L1802,1,L,X,Historical token one-rescue backtracking,ROOT1799 D1778,new C erased or enough entropy/pre-C genuine recovery,actual restricted three-round defeat; live smaller C remains,L1802/NOTE.md
+G1803,1,G,X,Paid inert padding and actual compact witness core,ROOT1799 G1795,actual compact sensor and core bound independent pad exponent,all finite rounds conditional without growing K; arbitrary source not normalized,G1803/NOTE.md
+R1804,1,R,X,Compact NW exact-checker bounded-window dichotomy,R1796 ROOT1727,"actual exact local checker, seed length and fixed cap",mismatch finder or actual robust subpoly advice ease; no existence,R1804/NOTE.md
+A1805,1,A,X,Affine gauge elimination of final-list dependence,Z1798 A1797,"checked composed affine cut, pad adjustable; bounded residual rank",actual finite safe-list closure via Gaussian solution; general nonlinear unresolved,A1805/NOTE.md
+Z1806,1,Z,X,Unary-index active support entropy bound,D1778 ROOT1799,actual raw unary grammar and verified witness normalization,support capacity sqrt(N); arbitrary-round width exponent threshold improved,Z1806/NOTE.md
+ROOT1807,1,ROOT,X,Dynamic raw-rank and coarse-bucket rollback,D1778 ROOT1799,external finite or polynomial discovery bound with nonce slack; ordinary EUF,"actual conditional arbitrary rounds, polynomial bucket update; full source bound open",ROOT1807/NOTE.md
+X1808,1,X,ROOT,Independent scope/replay audit,D1801 L1802 G1803 R1804 A1805 Z1806 ROOT1807,stated actual interfaces,local control and mathematical audit; no unrestricted independence,X1808/AUDIT.md

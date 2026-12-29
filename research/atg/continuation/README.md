@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1801_C1808 synthesis](C1801_C1808/SYNTHESIS.md) — dynamic coarse-bucket rollback and three-round shrinking-token repair.
+
 - [C1793_C1800 synthesis](C1793_C1800/SYNTHESIS.md) — two-round cryptographic obstruction, variable-input hardness interfaces and finite observation closure.
 
 - [C1785_C1792 synthesis](C1785_C1792/SYNTHESIS.md) — fixed EF cross-degree equivalence, local EF code, unary search and geometric quotient boundaries.

@@ -1,3 +1,12 @@
+# Cycle 1808 — Dynamic coarse-bucket rollback and actual affine gauge compensation
+
+- [Loop 1801–1808 synthesis](continuation/C1801_C1808/SYNTHESIS.md), [8 claims](continuation/C1801_C1808/MASTER_CLAIMS.csv), [independent X1808 audit](continuation/C1801_C1808/X1808/AUDIT.md).
+- ROOT1807 new on-the-fly raw-rank dictionary restarts causal learner, insertion of smaller key and genuine promotion erase higher suffix. Bounded externally finite distinct discovery suffices via ternary potential. Coarse length buckets and grouped entropy extend to polynomial Q=n^c distinct keys, b>c+2w, arbitrary fixed max width exponent A, polynomial base (2Q+1) potential. Ordinary OWF/EUF conditional arbitrary-round defeat; discovery condition not proved for unrestricted terms.
+- D1801/L1802 concrete 3-round cross-nonce backtracking and entropy repair, remaining new shorter token/stale contexts. G1803 fixed paid padding with checked compact core/sensor width; Z1806 actual unary CNF active support sqrt(N) entropy normalization. A1805 final-list affine gauge/residual quotient closure with genuine records, no collection. R1804 compact NW actual exact checker dichotomy: mismatch search or robust subpoly-advice ease, not derived compact existence.
+- Independent replay: 28 Lean (9 axiom-free) and all seven final component manifests and finite tests passed. Next prioritize actual distinct discovery bound and dynamic coarse-bucket padding path; no general three-round or arbitrary-round claim. No push.
+
+---
+
 # Cycle 1800 — Direct two-round cryptographic obstruction and variable-input hardness interfaces
 
 - [Loop 1793–1800 synthesis](continuation/C1793_C1800/SYNTHESIS.md), [8 claims](continuation/C1793_C1800/MASTER_CLAIMS.csv), [independent X1800 audit](continuation/C1793_C1800/X1800/AUDIT.md).

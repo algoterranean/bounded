@@ -1,0 +1,1 @@
+{'actual_signature_issues': 3, 'actual_unsafe_claims': 4, 'raw_lengths': (98323, 6163, 403), 'nonce_widths': (131072, 8192, 512), 'witness_widths': (16384, 1024, 64), 'cross_recoveries': 2, 'preemption_replay_clean': True, 'crypto_security_test': False}
