@@ -1,0 +1,12 @@
+==== L2038
+4 finite delayed stages; 10 exact sign classifications; 10 separately retrieved valid witnesses; 40 field dependency checks
+==== ROOT2039
+finite adaptive path populations [(4, 2), (16, 6), (64, 16), (256, 56), (1024, 186), (4096, 612)] positive survival bias bounds 42
+finite observation-tree nodes 90 actual branch checks 90
+==== Z2035
+{'fixtures': 75, 'period_groups': 431, 'orbit_action': 3252, 'quotient_profiles': 113, 'quotient_exhaust': 73, 'compat_lifts': 237, 'canonical_lifts': 115, 'guard_no': 175, 'orbit_repairs': 1, 'exact_repairs': 5, 'arithmetic_no_repair': 1, 'guarded_shell_checks': 27, 'nonlinear_guard': 1, 'guard_reduces_orbits': 1, 'large_private': 1, 'actual_forward': 182, 'raw_chart_infer': 8}
+==== A2037
+native 1 False steps 655 rows 722 vars 230 clauses 458 rawbits 308521 width 1 3 tests 1495 sat True
+native 0 True steps 655 rows 720 vars 226 clauses 452 rawbits 298429 width 1 3 tests 810 sat True
+native 1 True steps 655 rows 720 vars 226 clauses 452 rawbits 298429 width 1 3 tests 732 sat False
+skeleton variants 277 physical steps 1101989 max 5112

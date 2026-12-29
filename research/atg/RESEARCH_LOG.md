@@ -1,3 +1,11 @@
+# Cycle 2040 — Complementary information-access reducts and delayed-sign relative model
+
+- [Loop 2033–2040 synthesis](continuation/C2033_C2040/SYNTHESIS.md), [eight claims](continuation/C2033_C2040/MASTER_CLAIMS.csv), [X2040 audit](continuation/C2033_C2040/X2040/AUDIT.md), [next focus](continuation/C2033_C2040/NEXT_LOOP.md).
+- R2033 finite arbitrary private Boolean observations (incl Q) and bounded-variation row-module/Smith summaries preserve dynamic nonproof in richer semantic-observation reduct. ROOT2039 under strong E average-case hardness against SAT-oracle circuits, actual delayed sign bits fool finite source with unrestricted code/physical core but only finitely many separate witness-bit observations; genuine conditional D independence in complementary U_corebit reduct under P≠NP. Neither ordinary PV.
+- L2038 one length-delayed programmed oracle supports relative D-positive CA model with relative PH infinite, nonuniform OWF and global IO-A failure. Oracle-only, not ordinary D. Z2035 arithmetic compatible-orbit repair; A2037 actual 655-step native trace retrieval rank1/category3 and polarity schedule invariance. D2034 actual formed degree and recurrence, G2036 intrinsic Code proof receipt scan with 930 exact exported-AST evaluator checks. Uniform ordinary PV arithmetic/physical proof remains open. No push.
+
+---
+
 # Cycle 2032 — Semantic-observation reduct and intermediate hard witness gaps
 
 - [Loop 2025–2032 synthesis](continuation/C2025_C2032/SYNTHESIS.md), [eight claims](continuation/C2025_C2032/MASTER_CLAIMS.csv), [X2032 audit](continuation/C2025_C2032/X2032/AUDIT.md), [next focus](continuation/C2025_C2032/NEXT_LOOP.md).

@@ -1,0 +1,8 @@
+Sign.lean:12:39: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root2039.step_count' depends on axioms: [propext, Quot.sound]
+'Root2039.repeat_keeps_good' does not depend on any axioms
+'Root2039.separate_yes' does not depend on any axioms
+'Root2039.nonzero_survivors' depends on axioms: [propext, Quot.sound]
+'Root2039.first_key_determines' does not depend on any axioms

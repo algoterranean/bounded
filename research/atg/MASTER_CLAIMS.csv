@@ -4402,3 +4402,11 @@ A2029,1,A,X,High affine rank easy positive source and categorical repair,A2021,e
 L2030,1,L,X,Unrelativized intermediate unary witness gaps,ROOT2015 ROOT2007,nonzero global NP p-measure,hard at A^r but represented in larger CA; defeats effective checked-positive default-NO schedules,L2030/NOTE.md
 ROOT2031,1,ROOT,X,Hard family cofinality in H∞ without code size bound,ROOT2023 L2022,nonzero global NP p-measure and hypothetical D-positive H∞,degree superpolynomial and elapsed cofinal across entire hull on separate polynomial-base families,ROOT2031/NOTE.md
 X2032,1,X,ROOT,Independent proof and component audit,R2025 D2026 Z2027 G2028 A2029 L2030 ROOT2031,stated assumptions only,scope review and replay checks; ordinary D independence not established,X2032/AUDIT.md
+R2033,1,R,ROOT X,Finite private bit and bounded variation module observations,R2025 Z2027,finite source observation budget and immutable table,conditional independence in U_bool/module reduct under P≠NP; not PV,R2033/NOTE.md
+D2034,1,D,X,Historical formed paid clock and degree code,D2026 G2028,actual Code and supplied object hypotheses,formed d→28d+40 and actual syntax derivations,D2034/NOTE.md
+Z2035,1,Z,X,Canonical terminal orbit and affine guard sections,Z2027 Z2011,checked translation group and genuine affine guards,orbit-key repair and actual compatible representative retrieval,Z2035/NOTE.md
+G2036,1,G,X,Actual historical formed receipt scan,G2028 G2020,actual Code and proof fixture,formed proof-line verification component; no full PV soundness,G2036/NOTE.md
+A2037,1,A,X,Actual native affine categorical chart,A2021 A2029 D2010,real fixed skeleton and exact affine sign constraints,full native chart and polarity schedule invariance,A2037/NOTE.md
+L2038,1,L,X,Relative delayed sign positive model,L2030 R2009 ROOT2007,random R and length delayed programmed S,same relative positive D model and PH infinite OWF and failure IO-A; not ordinary D,L2038/NOTE.md
+ROOT2039,1,ROOT,X,Hard delayed sign source and complementary universal reduct,R2025 L1249 G2012,AC-SAT average hardness and finite separate witness observations,conditional D independence in U_corebit with P≠NP; not ordinary PV,ROOT2039/NOTE.md
+X2040,1,X,ROOT,Independent mathematical and finite control audit,R2033 D2034 Z2035 G2036 A2037 L2038 ROOT2039,stated assumptions,scope and component verification only,X2040/AUDIT.md

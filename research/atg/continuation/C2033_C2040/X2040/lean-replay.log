@@ -1,0 +1,48 @@
+==== A2037/Checks.lean
+'A2037.replay_exact' does not depend on any axioms
+'A2037.live_cell' depends on axioms: [propext]
+'A2037.compatible_merge' depends on axioms: [propext]
+'A2037.local_or_product' does not depend on any axioms
+==== L2038/Delayed.lean
+'delayedDependency' does not depend on any axioms
+'cannotReadFuture' does not depend on any axioms
+'priorUnchanged' does not depend on any axioms
+'separateYES' does not depend on any axioms
+'clockDom' does not depend on any axioms
+==== ROOT2039/Sign.lean
+ROOT2039/Sign.lean:12:39: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root2039.step_count' depends on axioms: [propext, Quot.sound]
+'Root2039.repeat_keeps_good' does not depend on any axioms
+'Root2039.separate_yes' does not depend on any axioms
+'Root2039.nonzero_survivors' depends on axioms: [propext, Quot.sound]
+'Root2039.first_key_determines' does not depend on any axioms
+==== Z2035/Orbit.lean
+'Z2035.residual_bit' does not depend on any axioms
+'Z2035.annihilator_necessity' does not depend on any axioms
+'Z2035.guarded_lift' does not depend on any axioms
+'Z2035.stored_orbit_fresh' does not depend on any axioms
+'Z2035.quotient_retrieval' does not depend on any axioms
+'Z2035.unique_core_preserved' does not depend on any axioms
+'Z2035.nonlinear_guard_boundary' does not depend on any axioms
+==== D2034 actual extraction
+actual Code/Term, actual comparison syntax, exact base+notation+PIND Ax and Derives extracted
+/tmp/D2034-Object.lean
+/tmp/D2034vec.lean
+==== D2034 replay
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+(637, true)
+(999, 999)
+(112, 0)
+true
+(69, 1441)

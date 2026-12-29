@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2033_C2040 synthesis](C2033_C2040/SYNTHESIS.md) — complementary information-access reducts, delayed sign model, guarded orbit and actual formed proof receipt code.
+
 - [C2025_C2032 synthesis](C2025_C2032/SYNTHESIS.md) — conditional semantic-observation reduct independence, intermediate hard witness gaps and actual proof syntax.
 
 - [C2017_C2024 synthesis](C2017_C2024/SYNTHESIS.md) — conditional total-search independence in S₂¹, exact proof-local witness retrieval and physical Q transport.
