@@ -1,3 +1,12 @@
+# Cycle 2360 — Fiberwise PCM and actual delayed membership
+
+- [Loop 2353–2360 synthesis](continuation/C2353_C2360/SYNTHESIS.md), [eight claims](continuation/C2353_C2360/MASTER_CLAIMS.csv), [X2360 audit](continuation/C2353_C2360/X2360/AUDIT.md), [next focus](continuation/C2353_C2360/NEXT_LOOP.md).
+- Z2355 delayed positive membership: no full past negative membership histories needed for valid infinite permits and invalid bounded-progress finite. ROOT2359 common-parameter fiberwise PCM with actual count compatibility and conditional W defeat; polynomially enumerable advice equals old PCM interface.
+- R2353/D2354 density-one near-P masks immune to P and actual two-round late witness recovery can exploit superpoly physical Q length. A2357 polynomially enumerable existential-open conservative extensions versus larger advice flipping an old actual NO despite distant hard-anchor omission.
+- G2356 cheap one-sided failure-first criterion and precise self-index diagonal barrier; L2358 adaptive relative cryptographic soundness with advice budget, not all-fiber truth or honest certificate availability. Next quantitative dense-fiber PCM with paid density tests and GLN support methods. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2352 — PCM profiles, actual local coverage, and thinning resource boundary
 
 - [Loop 2345–2352 synthesis](continuation/C2345_C2352/SYNTHESIS.md), [eight claims](continuation/C2345_C2352/MASTER_CLAIMS.csv), [X2352 audit](continuation/C2345_C2352/X2352/AUDIT.md), [next focus](continuation/C2345_C2352/NEXT_LOOP.md).

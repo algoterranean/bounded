@@ -1,0 +1,6 @@
+actual unary degree 8 toy width 3 real T 35 record bits 48878 low cap misses [1, 2, 3, 4] late trials 8
+actual unary degree 16 toy width 4 real T 68 record bits 169620 low cap misses [1, 2, 3, 4] late trials 16
+actual unary degree 32 toy width 5 real T 133 record bits 608942 low cap misses [1, 2, 3] late trials 32
+actual long-record native Q 3 bits 827440 late literal Val trials 56 exact cap lower gate 11
+exact log-power Kt horizon inequalities 192
+finite singleton row priority mask controls 156 toy activated rows 3 excluded length count 3 mask density numerator 19997 denominator 20000

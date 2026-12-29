@@ -1,0 +1,11 @@
+actual private delay m 1 T 10 marker syndrome 1 literal Val False
+actual private delay m 1 T 10 marker syndrome 0 literal Val True
+actual private delay m 2 T 19 marker syndrome 1 literal Val False
+actual private delay m 2 T 19 marker syndrome 0 literal Val True
+actual private delay m 3 T 36 marker syndrome 1 literal Val False
+actual private delay m 3 T 36 marker syndrome 0 literal Val True
+actual private delay m 4 T 69 marker syndrome 1 literal Val False
+actual private delay m 4 T 69 marker syndrome 0 literal Val True
+actual delayed Q packets 8 bits 433024 certified failures 4
+actual raw clause-vector 24 exact finite-field hash checks 2864
+finite P checksum mask selected [5, 7, 10, 14, 31, 62, 127, 254] actual sound certificate checks 3513 distinct count rows 12

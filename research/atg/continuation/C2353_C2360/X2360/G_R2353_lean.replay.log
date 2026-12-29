@@ -1,0 +1,8 @@
+'R2353.active_first_outside' does not depend on any axioms
+'R2353.no_subset_from_excluded_accept' does not depend on any axioms
+'R2353.unique_row' depends on axioms: [propext, Quot.sound]
+'R2353.packet_cap_exclusion' depends on axioms: [propext, Quot.sound]
+'R2353.large_trace_not_poly' does not depend on any axioms
+'R2353.late_upgrade' does not depend on any axioms
+'R2353.last_index_count' depends on axioms: [propext, Quot.sound]
+'R2353.log_power_threshold' depends on axioms: [propext, Quot.sound]

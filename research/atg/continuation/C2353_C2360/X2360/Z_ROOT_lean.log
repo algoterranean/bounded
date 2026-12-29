@@ -1,0 +1,6 @@
+'Root2359.trueRecordPasses' does not depend on any axioms
+'Root2359.knownEarlierBlocks' depends on axioms: [propext, Quot.sound]
+'Root2359.boundedLevelsStop' depends on axioms: [propext, Quot.sound]
+'Root2359.conflictProjects' does not depend on any axioms
+'Root2359.guardForcesEarlierSpec' does not depend on any axioms
+'Root2359.finiteEnumerationHit' depends on axioms: [propext, Quot.sound]

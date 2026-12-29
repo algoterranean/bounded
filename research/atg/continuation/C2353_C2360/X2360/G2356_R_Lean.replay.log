@@ -1,0 +1,6 @@
+'ATG.G2356.sound_selected' does not depend on any axioms
+'ATG.G2356.conflict_before_stage' depends on axioms: [propext, Quot.sound]
+'ATG.G2356.upper_envelope_last' depends on axioms: [propext, Quot.sound]
+'ATG.G2356.diagonal_no_cert' does not depend on any axioms
+'ATG.G2356.diagonal_completeness_impossible' does not depend on any axioms
+'ATG.G2356.syndrome_sound' does not depend on any axioms

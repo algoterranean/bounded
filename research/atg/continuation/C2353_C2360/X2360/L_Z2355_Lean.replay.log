@@ -1,0 +1,6 @@
+'Z2355.discoveredBlocks' does not depend on any axioms
+'Z2355.trueRecordPermits' does not depend on any axioms
+'Z2355.stableFirstHit' does not depend on any axioms
+'Z2355.fixedNoStop' does not depend on any axioms
+'Z2355.candidateAdviceCharge' depends on axioms: [propext, Quot.sound]
+'Z2355.validNoConflict' does not depend on any axioms

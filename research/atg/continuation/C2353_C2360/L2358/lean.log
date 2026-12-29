@@ -1,0 +1,6 @@
+'L2358.union_budget' does not depend on any axioms
+'L2358.safe_key' depends on axioms: [propext, Quot.sound]
+'L2358.represented_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2358.independent_test' does not depend on any axioms
+'L2358.advice_all_pairs' does not depend on any axioms
+'L2358.verifier_composition' does not depend on any axioms

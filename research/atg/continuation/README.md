@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2353_C2360 synthesis](C2353_C2360/SYNTHESIS.md) — delayed membership, fiberwise PCM and actual evidence resource limits.
+
 - [C2345_C2352 synthesis](C2345_C2352/SYNTHESIS.md) — exact PCM low-information profiles and mask resource boundary.
 
 - [C2337_C2344 synthesis](C2337_C2344/SYNTHESIS.md) — stronger conditional total-search independence and conservative omission.
