@@ -1,0 +1,1 @@
+{'raw_repair_failures': 5, 'leaf_repair_failures': 1, 'successful_rounds': 6, 'leaf_insertions': 1, 'raw_distinct': 5, 'leaf_distinct': 1, 'arithmetic_no_insert': 1, 'actual_chart_checks': 8, 'actual_lifts': 8, 'slot_shape_checks': 13, 'leaf_escape': 5, 'forward_only_failure': 1, 'history_chart_mismatch': 1}

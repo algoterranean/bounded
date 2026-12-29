@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2025_C2032 synthesis](C2025_C2032/SYNTHESIS.md) — conditional semantic-observation reduct independence, intermediate hard witness gaps and actual proof syntax.
+
 - [C2017_C2024 synthesis](C2017_C2024/SYNTHESIS.md) — conditional total-search independence in S₂¹, exact proof-local witness retrieval and physical Q transport.
 
 - [C2009_C2016 synthesis](C2009_C2016/SYNTHESIS.md) — global IO-A plausibility obstruction, exact sparse native Q normalization, arithmetic modular witness retrieval.

@@ -1,3 +1,12 @@
+# Cycle 2032 — Semantic-observation reduct and intermediate hard witness gaps
+
+- [Loop 2025–2032 synthesis](continuation/C2025_C2032/SYNTHESIS.md), [eight claims](continuation/C2025_C2032/MASTER_CLAIMS.csv), [X2032 audit](continuation/C2025_C2032/X2032/AUDIT.md), [next focus](continuation/C2025_C2032/NEXT_LOOP.md).
+- R2025 typed semantic-observation universal reduct retaining exact relational native Q, with all public FP functions but restricted private code/history projections; semantic-prefix finite repair at most 2^r−1 upgrades, conditional D independence in this reduct under P≠NP, NOT ordinary PV. Z2027 terminal leaf key chart improves raw restart; A2029 affine rank obstruction with categorical repair.
+- L2030 under nonzero NP p-measure actual intermediate gaps f_r=g₁(log A^r(n)), no A^r finder i.o. but represented slow witness in full CA; defeats effective checked-positive/default-NO schedules, not general D. ROOT2031 same H∞ positive model would force superpolynomial internal degree and cofinal genuine elapsed on polynomial-base prefix families even with huge code.
+- D2026 explicit paid clock transfer 28d+40 and actual complete Q; G2028 actual historical syntactic proof composition (95 exact fragment declarations, no Ax use; full Mathlib import missing). Uniform object-PV arithmetic physical proof still open. Original D independence in ordinary PV remains conditional on unresolved premises. No push.
+
+---
+
 # Cycle 2024 — Conditional S₂¹ total-search independence and proof-local original D work
 
 - [Loop 2017–2024 synthesis](continuation/C2017_C2024/SYNTHESIS.md), [eight claims](continuation/C2017_C2024/MASTER_CLAIMS.csv), [independent X2024 audit](continuation/C2017_C2024/X2024/AUDIT.md), [next focus](continuation/C2017_C2024/NEXT_LOOP.md).
