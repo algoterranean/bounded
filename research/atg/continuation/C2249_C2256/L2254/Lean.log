@@ -1,0 +1,7 @@
+'L2254.affine_sum_one' depends on axioms: [propext, Quot.sound]
+'L2254.weight_step' does not depend on any axioms
+'L2254.defining_congruence' depends on axioms: [propext, Quot.sound]
+'L2254.weight_prefix' depends on axioms: [propext, Quot.sound]
+'L2254.opposite_factor' depends on axioms: [propext, Quot.sound]
+'L2254.actual_repair' does not depend on any axioms
+'L2254.nonempty_factor_condition' does not depend on any axioms

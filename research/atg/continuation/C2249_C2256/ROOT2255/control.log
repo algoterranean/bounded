@@ -1,0 +1,9 @@
+actual active puzzle 4 prefix 1 (Fraction(1, 2), 1.0, Fraction(5, 16), Fraction(7, 8), 24, 14)
+actual active puzzle 8 prefix 3 (Fraction(1, 8), 3.0, Fraction(17, 64), Fraction(13, 16), 288, 26)
+actual active puzzle 8 prefix 4 (Fraction(1, 16), 4.0, Fraction(9, 32), Fraction(47, 64), 272, 20)
+actual active puzzle 8 parity 0 (Fraction(1, 2), 1.0, Fraction(15, 128), Fraction(1, 1), 384, 32)
+whole-vector versus fresh-coordinate TV checks 9
+disjoint activity/inversion lengths checked 100
+actual Cartesian active pool 2 1 prefix (Fraction(1, 2), 1.0, Fraction(3, 8), 24)
+actual Cartesian active pool 4 3 prefix (Fraction(1, 8), 3.0, Fraction(109, 256), 288)
+actual Cartesian active pool 4 0 parity (Fraction(1, 2), 1.0, Fraction(35, 256), 384)

@@ -1,0 +1,7 @@
+'ROOT2255.good_implies_active' does not depend on any axioms
+'ROOT2255.activity_equality' does not depend on any axioms
+'ROOT2255.verified_preimage' does not depend on any axioms
+'ROOT2255.failure_scale' depends on axioms: [propext]
+'ROOT2255.tv_paid_bound' depends on axioms: [propext, Quot.sound]
+'ROOT2255.length_alignment_counter' depends on axioms: [propext, Quot.sound]
+'ROOT2255.accepted_first' does not depend on any axioms

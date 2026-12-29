@@ -1,0 +1,18 @@
+'ATG.G2236.sums_length' depends on axioms: [propext]
+'ATG.G2236.zero_in_sums' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.affine_in_span' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.sum_closed' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.sums_subset_closed' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.nodup_subset_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2236.rank_receipt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2236.affine_choice_receipt' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.rank_receipt_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2252.sums_transform' depends on axioms: [propext, Quot.sound]
+'ATG.G2252.nodup_map_injective' depends on axioms: [propext, Quot.sound]
+'ATG.G2252.common_gauge_independence' depends on axioms: [propext, Quot.sound]
+'ATG.G2252.joint_parameter_elim' depends on axioms: [propext, Quot.sound]
+'ATG.G2252.shear_inverse' depends on axioms: [propext, Quot.sound]
+'ATG.G2252.common_shear_det' depends on axioms: [propext]
+'ATG.G2252.asymmetric_shear_det' depends on axioms: [propext]
+'ATG.G2252.asymmetric_truth' does not depend on any axioms
+'ATG.G2252.common_truth' does not depend on any axioms

@@ -1,0 +1,7 @@
+'D2250.pair_replace' does not depend on any axioms
+'D2250.pair_bool_replace' does not depend on any axioms
+'D2250.middle_mass_equal' depends on axioms: [Quot.sound]
+'D2250.xor_middle_target' does not depend on any axioms
+'D2250.middle_rank_budget' depends on axioms: [propext]
+'D2250.pair_tape_cover' does not depend on any axioms
+'D2250.fixed_tape_advice' does not depend on any axioms

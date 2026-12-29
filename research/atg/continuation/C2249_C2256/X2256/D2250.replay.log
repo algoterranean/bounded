@@ -1,0 +1,10 @@
+'D2250.pair_replace' does not depend on any axioms
+'D2250.pair_bool_replace' does not depend on any axioms
+'D2250.middle_mass_equal' depends on axioms: [Quot.sound]
+'D2250.xor_middle_target' does not depend on any axioms
+'D2250.middle_rank_budget' depends on axioms: [propext]
+'D2250.pair_tape_cover' does not depend on any axioms
+'D2250.fixed_tape_advice' does not depend on any axioms
+random actual valid assignments 275 paired state comparisons 825 all-middle truth substitutions 13986 decoder checks 1260
+hybrid actual forced-end family 73 variables, full trellis width 36 outside width 0, middle plan rank1, full uniform mass <=2^-36 {'a': 18, 'e': 55, 'pairs': 1, 'forward_cuts': 19, 'backward_cuts': 19}
+actual genuine original+changed repaired Q packets 2 bits 234980

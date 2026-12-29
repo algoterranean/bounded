@@ -1,3 +1,12 @@
+# Cycle 2256 — Cartesian hard-puzzle response splicing, sparse active entropy and arithmetic source charts
+
+- [Loop 2249–2256 synthesis](continuation/C2249_C2256/SYNTHESIS.md), [eight claims](continuation/C2249_C2256/MASTER_CLAIMS.csv), [X2256 audit](continuation/C2249_C2256/X2256/AUDIT.md), [next focus](continuation/C2249_C2256/NEXT_LOOP.md).
+- A2253 ordinary response splicing covers the full Cartesian anchor from compressed genuine ambient-SAT diagonal sources with paid product palettes; ROOT2255 sparse legal activity and biased balanced-pool entropy preserve one-map conditional finite avoidance. No generic arbitrary source coverage or OWF assertion.
+- R2249 multiway exact dependency-kernel filter with optimal scalar degree at prime-power precision; L2254 affine nonempty intersection full defining-prime rank but opposite-prime low-width profile. D2250 exact outside trellis + residual middle syndrome repair.
+- G2252 common invertible shared gauge versus one-sided true Val shear; Z2251 actual symbolic coefficient identity receipt tag15 preserves native shared structure and cap6. No unrestricted independence or public push.
+
+---
+
 # Cycle 2248 — Sparse universal translates, quotient gluing and arithmetic subspace rank
 
 - [Loop 2241–2248 synthesis](continuation/C2241_C2248/SYNTHESIS.md), [eight claims](continuation/C2241_C2248/MASTER_CLAIMS.csv), [X2248 audit](continuation/C2241_C2248/X2248/AUDIT.md), [next focus](continuation/C2241_C2248/NEXT_LOOP.md).

@@ -1,0 +1,7 @@
+'Z2251.shared_negative' does not depend on any axioms
+'Z2251.absolute_symbolic_leaf' does not depend on any axioms
+'Z2251.shared_coeff_covered' does not depend on any axioms
+'Z2251.descriptor_budget' depends on axioms: [propext, Quot.sound]
+'Z2251.common_paid_cap' depends on axioms: [propext, Quot.sound]
+actual shared symbolic negatives 3 native positive comparison Q 2 raw negative checks 8 mutations 9 moving raw/cert 4362301 3582
+literal prefix and mixed relative CASE raw/cert 89842 879 96085 893 actual anchor projections 2

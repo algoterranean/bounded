@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2249_C2256 synthesis](C2249_C2256/SYNTHESIS.md) — Cartesian response splicing, sparse active entropy and multiway arithmetic rank.
+
 - [C2241_C2248 synthesis](C2241_C2248/SYNTHESIS.md) — sparse translate sampler, orbit matching and prime-power overlap rank.
 
 - [C2233_C2240 synthesis](C2233_C2240/SYNTHESIS.md) — low-information puzzle witness gluing, modular repair and exact geometric certificates.

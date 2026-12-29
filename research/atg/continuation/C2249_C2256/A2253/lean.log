@@ -1,0 +1,5 @@
+'A2253.xor_shift' does not depend on any axioms
+'A2253.word_shift' depends on axioms: [Quot.sound]
+'A2253.splice_verifier' depends on axioms: [Quot.sound]
+'A2253.template_index' does not depend on any axioms
+'A2253.paid_mul' depends on axioms: [propext]
