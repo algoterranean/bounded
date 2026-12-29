@@ -1,0 +1,5 @@
+'Z2403.connInitial' depends on axioms: [propext, Quot.sound]
+'Z2403.connRecurrence' depends on axioms: [propext, Quot.sound]
+'Z2403.boundedWitness' does not depend on any axioms
+'Z2403.finiteAvoidanceContrapositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2403.appointmentContradiction' depends on axioms: [propext, Quot.sound]

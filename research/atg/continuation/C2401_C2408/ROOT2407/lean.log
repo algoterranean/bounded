@@ -1,0 +1,7 @@
+'ATG.C2407.exact_provability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2407.exact_independence' does not depend on any axioms
+'ATG.C2407.bare_inclusion' does not depend on any axioms
+'ATG.C2407.equality_world' depends on axioms: [propext]
+'ATG.C2407.witness_terms_supply_totality' does not depend on any axioms
+'ATG.C2407.pcm_only_would_separate' does not depend on any axioms
+'ATG.C2407.old_graph_totality_supplies_decision' does not depend on any axioms
