@@ -1,3 +1,11 @@
+# Cycle 2136 — Certified relational forecasts, rank reserves and actual resolution soundness
+
+- [Loop 2129–2136 synthesis](continuation/C2129_C2136/SYNTHESIS.md), [eight claims](continuation/C2129_C2136/MASTER_CLAIMS.csv), [X2136 audit](continuation/C2129_C2136/X2136/AUDIT.md), [next focus](continuation/C2129_C2136/NEXT_LOOP.md).
+- ROOT2135 extends PH-only hidden fingerprint exclusion to partial NP-certified source contracts; L2134 fingerprint-only reserves plus untouched coefficient pivots remove global touched-count and replica circularity for verified sources. R2129 exact earlier Q guard provenance and conditional rewriting. Arbitrary proof-source certificate coverage remains open.
+- D2130 proves actual archived resolution assignment soundness, actual input/weakening/resolution row assignment step and paid prior flag scan extraction. G2132 verifies literal bit-mask packed DAG traversal and exact charged comparisons; Z2131 actual degree-two moment ER refutation and A2133 exact original coefficient DAG. No unrestricted independence, no push.
+
+---
+
 # Cycle 2128 — PH-only hidden fingerprint, actual Q adapter, and original weakening soundness
 
 - [Loop 2121–2128 synthesis](continuation/C2121_C2128/SYNTHESIS.md), [eight claims](continuation/C2121_C2128/MASTER_CLAIMS.csv), [X2128 audit](continuation/C2121_C2128/X2128/AUDIT.md), [next focus](continuation/C2121_C2128/NEXT_LOOP.md).

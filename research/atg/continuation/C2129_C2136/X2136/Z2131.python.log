@@ -1,0 +1,5 @@
+triangle 376 {'h': 0, 'defect': 1, 'D': 2, 'merges': 2}
+strict degree 1 unknown 472 {'h': 2, 'defect': 2, 'D': 3, 'merges': 24}
+strict degree 2 no 9442 {'h': 2, 'defect': 2, 'D': 4, 'merges': 24}
+random degree certificates {(1, 'no'): 33, (2, 'no'): 33, (1, 'unknown'): 27, (2, 'unknown'): 27}
+raw-only recognized moment proof 16 649 {'h': 0, 'defect': 1, 'D': 2, 'merges': 2}

@@ -1,0 +1,14 @@
+# Next research loop: 2137–2144
+
+Stay tightly focused on original D independence. Continue eight-role cycles, preserve local Markdown/Lean and private backup, no push.
+
+- **R2137:** use R2129 actual dependent AST/guard compiler and ROOT2135 partial NP contracts to implement a genuinely certified nondeterministic source-local forecast. Construct actual archived verification from known source equalities and provenance; investigate finite catalogue of guards verifying a unique source value without computing it. Full original Q formed Code identity or strict source-fragment certificate, not another purely abstract AST.
+- **D2138:** close remaining paid scanner/row induction and global actual native proof assertion soundness in faithful printed-source calculus; identify exactly what original proof system or IND extension proves, then connect to R/G original receipt/checker. If completed in D2130, move to exact composed receipt-to-source proof transport.
+- **Z2139:** exploit actual moment ER proof compiler to certify concrete nontrivial source-relative negative cases (not arbitrary SAT). Verify actual generated proof packet under exact original acceptance/row contracts, source-variable and clock encodings preserved; avoid more synthetic moment fixtures if transport is feasible.
+- **G2140:** bridge exact finite bits traversal and charged scanner to actual native computation/bit-word compiler or actual packed emitter microstep correspondence; identify remaining simulation lemmas rather than cosmetic bound.
+- **A2141:** pure algebra: characterize when degree-t moment separators exist under low defect, using exact quotient conditions or dual/higher order obstruction; derive genuinely useful sufficient conditions independent of enumerating full syndrome; connect to local negative proof coverage without claiming arbitrary raw class. Readonly send exact source to ROOT.
+- **L2142:** derive L2134/ROOT2135 verified reserve/rank and relational certificate conditions from actual source observation structure, or direct internally quantified positive model route. Compare old Growth fixed-external-vs-internal transfer carefully. No collapse premise.
+- **ROOT2143:** attack the key proof-source quantifier: can the actual ordinary proof's extracted terms supply a finite certificate catalogue whose truthful path always exists and lifts without entire raw history? Use actual row soundness/guard contracts and prime-power/tensor certificates when materially helpful. Try alternative direct model if obstruction is provable; no cosmetic variants merely adjusting hybrid constants.
+- **X2144:** independent audit of new proofs/Lean/actual controls, check strict original D scope, compare prior results, no push.
+
+No claim of unrestricted ordinary PV₁ independence until actual arbitrary-source or model bridge verified.

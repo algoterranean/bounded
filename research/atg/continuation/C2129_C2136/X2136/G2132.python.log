@@ -1,0 +1,4 @@
+physical cases 40 receipts 80 steps,old,new,calls,expanded,row probes,charged bit comparisons+probes [71417, 1931, 1687, 1902, 1693, 71025, 2411153]
+huge cap shared rows 16 new,calls,expanded,probes,charge (1, 31, 16, 30, 4860)
+huge cap shared rows 64 new,calls,expanded,probes,charge (1, 127, 64, 126, 20412)
+huge cap shared rows 256 new,calls,expanded,probes,charge (1, 511, 256, 510, 82620)
