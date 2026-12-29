@@ -1,0 +1,8 @@
+toy same-level chart 2 2 (256, 16, 64)
+toy same-level chart 2 3 (4096, 64, 1024)
+toy same-level chart 3 2 (4096, 64, 512)
+stale choices 1 conditional survival 1/2
+stale choices 2 conditional survival 1/4
+stale choices 4 conditional survival 1/16
+stale choices 8 conditional survival 1/256
+12 all-node survival bounds; toy signs not actual hardness or historical native core execution

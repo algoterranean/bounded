@@ -1,0 +1,8 @@
+Child independent execution of actual full emitted native branch.py (both original Q checks passed):
+compiled 3299 109028653
+original polarity 0 Ksign 1 source 357 prefix 665 target 7 virtual head 1 wrapper 1223
+outer bits 53315918
+passing original Q 0
+original polarity 1 Ksign 0 source 357 prefix 665 target 7 virtual head 0 wrapper 1211
+outer bits 52357670
+passing original Q 1

@@ -1,3 +1,11 @@
+# Cycle 2048 — Unrestricted two-round interaction lower bound
+
+- [Loop 2041–2048 synthesis](continuation/C2041_C2048/SYNTHESIS.md), [eight claims](continuation/C2041_C2048/MASTER_CLAIMS.csv), [X2048 audit](continuation/C2041_C2048/X2048/AUDIT.md), [next focus](continuation/C2041_C2048/NEXT_LOOP.md).
+- ROOT2047 under exponential worst-case E SAT-oracle circuit hardness (explicit coding and hard-core amplification): no unrestricted ordinary FP one- or two-round KPT refuter of exact original D; e returns h(s1) on actual first key and h(s2) on all other legal keys; external predictor computes full canonical first YES witness with paid SAT gates. Thus any hypothetical ordinary PV proof of ¬D needs ≥3 rounds. Generalizes unrestricted last fallback after controlled prefix and ≤2 distinct legal key dialogue. Not a full nonproof; no round collapse.
+- R2041 hard-core/XOR amplification of constant average hardness, same-round seed scales up to β log d separate witness observations, polynomial branches with checked stale-match guard/fixed stale frontier. L2046 actual first-hit challenge repair handles arbitrary whole access but repeated positive upgrades necessary. Z2043 coherent joint guarded orbit and hard-image projection. A2045 actual full wrapper same YES/virtual runtime but distinct horizons, adaptive action chart. D2042 actual object bounds and scan-zero proof, G2044 uniform formed evaluator semantics; full ordinary object proof open. No push.
+
+---
+
 # Cycle 2040 — Complementary information-access reducts and delayed-sign relative model
 
 - [Loop 2033–2040 synthesis](continuation/C2033_C2040/SYNTHESIS.md), [eight claims](continuation/C2033_C2040/MASTER_CLAIMS.csv), [X2040 audit](continuation/C2033_C2040/X2040/AUDIT.md), [next focus](continuation/C2033_C2040/NEXT_LOOP.md).

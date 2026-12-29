@@ -1,0 +1,100 @@
+/tmp/G2044.lean:247:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:247:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:250:29: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:252:11: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h2̵,̵h̵e, ̲capValue, ̲C0, ̲C1, ̲succT, ̲evalCode, ̲evalTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:252:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵h̵e̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲h̲e̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:259:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:259:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2044.lean:260:56: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2036.bit0_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.zcheck_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.bit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.neg_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.xor_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.or_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.eqbit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_within' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flip_div' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_parity' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.dropped_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.res_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.choose_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_compare_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_code_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_term' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.drop_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.weak_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_code_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_term_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.B_bit' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_B' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.mul_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.cap_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flag_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_eq_of_bits' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_bit_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.slice_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryHalf' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryUpper' depends on axioms: [propext]
+'ATG.G2044.isolatedLaws' depends on axioms: [propext, Quot.sound]

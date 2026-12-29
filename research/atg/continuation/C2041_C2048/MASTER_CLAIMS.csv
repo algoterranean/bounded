@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2041,1,R,ROOT X,Amplified delayed signs and polynomial observation branching,ROOT2039,constant average-case E SAT-circuit hardness plus bounded observations or stale guard,restricted nonwinning for log bit budgets and specified frontier,R2041/NOTE.md
+D2042,1,D,X,Actual formed object scan initialization and bounds,D2034 G2036,actual nonempty historical Ax and explicit arithmetic hypotheses,object scan zero/Boolean bounds and recurrence schemas,D2042/NOTE.md
+Z2043,1,Z,X,Joint guarded orbit coherence and hard projection,Z2035 Z2027,actual shared literal phase and checked affine constraints,genuine compatible orbit and low-rank hard-image obstruction,Z2043/NOTE.md
+G2044,1,G,X,Uniform actual formed standard evaluation,G2036 D2042,actual historical formed Code and numeric adapters,exact standard local rule and paid scan support; object uniform proof remains,G2044/NOTE.md
+A2045,1,A,X,Actual wrapper affine prefix and adaptive action chart,A2037 D2018,legal skeleton affine constraints and genuine target rows,physical counterexample and verified action-sensitive chart,A2045/NOTE.md
+L2046,1,L,X,Unrestricted first-hit challenge repair,R2025 L1249,fresh keys or no late positive upgrade,unconditional restricted nonwinning and exact repeated-key obstruction,L2046/NOTE.md
+ROOT2047,1,ROOT,X,Unrestricted two-round proof-source lower bound,ROOT2039 R2041,worst-case exponential E SAT-oracle hardness,no ordinary two-round KPT refuter; unrestricted last fallback after controlled prefix,ROOT2047/NOTE.md
+X2048,1,X,ROOT,Independent proof/component audit,R2041 D2042 Z2043 G2044 A2045 L2046 ROOT2047,stated assumptions only,scope and replay; ordinary unrestricted independence unresolved,X2048/AUDIT.md

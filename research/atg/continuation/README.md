@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2041_C2048 synthesis](C2041_C2048/SYNTHESIS.md) — unrestricted two-round interaction lower bound, actual guarded quotient and native proof components.
+
 - [C2033_C2040 synthesis](C2033_C2040/SYNTHESIS.md) — complementary information-access reducts, delayed sign model, guarded orbit and actual formed proof receipt code.
 
 - [C2025_C2032 synthesis](C2025_C2032/SYNTHESIS.md) — conditional semantic-observation reduct independence, intermediate hard witness gaps and actual proof syntax.
