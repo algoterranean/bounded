@@ -1,0 +1,4 @@
+'PaperI.Seven.ArchivedWeakFamily2441.archived_family_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.ArchivedWeakFamily2441.archived_family_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

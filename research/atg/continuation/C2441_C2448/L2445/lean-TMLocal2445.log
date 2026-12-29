@@ -1,0 +1,37 @@
+research/atg/continuation/C2441_C2448/L2445/TMLocal2445.lean:39:31: warning: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2441_C2448/L2445/TMLocal2445.lean:348:13: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp only [f̵,̵hi, ̲hs, ̲hf, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2441_C2448/L2445/TMLocal2445.lean:390:13: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp only [f̵,̵hi, ̲hs, ̲hf, ̲Bool.false_eq_true, ̲if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.TMLocal2445.localStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localAction_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localAction_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localAction_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localAction_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.realRow_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.realRow_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.leftAddr_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.rightAddr_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.stateQuery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.headQuery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localBit_running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localBit_halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.frontLeft_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.frontRight_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.popPort_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.pushPort_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.localAddress_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.chartOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TMLocal2445.lowPort_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

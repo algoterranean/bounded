@@ -1,0 +1,7 @@
+'ATG.PaperII.FormedLiteral2445.constWord_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FormedLiteral2445.constant_stream' depends on axioms: [propext]
+'ATG.PaperII.FormedLiteral2445.strokeTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedLiteral2445.signTerm_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FormedLiteral2445.literalTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedLiteral2445.clauseInterior_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedLiteral2445.clauseTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchRuntime2443.valid_member_produced' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2443.large_some' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchRuntime2443.fixed_runtime_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2443.actual_br_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

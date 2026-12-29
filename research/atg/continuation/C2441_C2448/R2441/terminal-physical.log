@@ -1,0 +1,7 @@
+'PaperI.Seven.NativePhysicalTerminal2441.clocked_record_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativePhysicalTerminal2441.nRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativePhysicalTerminal2441.terminal_of_physical_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

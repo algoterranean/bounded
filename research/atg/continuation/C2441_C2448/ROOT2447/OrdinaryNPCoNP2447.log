@@ -1,0 +1,1 @@
+'ATG.C2430.conventional_NPCoNP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

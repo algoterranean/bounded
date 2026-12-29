@@ -1,0 +1,2 @@
+'ATG.PaperII.IOUSStrictCook2421.ordinary_bound_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSStrictCook2421.strict_coord_of_cook' depends on axioms: [propext, Classical.choice, Quot.sound]

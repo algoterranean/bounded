@@ -1,0 +1,3 @@
+'ATG.PaperII.NativeT2Assembly2446.I4_conventional_from_NPcoNP_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

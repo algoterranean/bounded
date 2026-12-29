@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/ROOT2447/SevenCommonTheory2447.lean:87:42: warning: unused variable `q`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.SevenAcceptance2447.sharpB_sound' does not depend on any axioms
+'ATG.SevenAcceptance2447.sharpB_complete' does not depend on any axioms
+'ATG.SevenAcceptance2447.pv_extra_iff' depends on axioms: [propext, Quot.sound]
+'ATG.SevenAcceptance2447.pv_proof_iff' depends on axioms: [propext, Quot.sound]
+'ATG.SevenAcceptance2447.negative_PV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2447.negative_S2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2447.negative_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2447.barePV_in_plus' depends on axioms: [propext, Quot.sound]
+'ATG.SevenAcceptance2447.barePVExtra_in_plus' depends on axioms: [propext, Quot.sound]
+'ATG.SevenAcceptance2447.bareS2Extra_in_plus' depends on axioms: [propext, Quot.sound]
+'ATG.SevenAcceptance2447.bareT2Extra_in_plus' depends on axioms: [propext, Quot.sound]

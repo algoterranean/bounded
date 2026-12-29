@@ -1,0 +1,5 @@
+RowQuery.lean:27:5: warning: 'change (sym a + 4 * stack r) % 4 = sym a' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'G2444.stack_digit' depends on axioms: [propext]
+'G2444.rowBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

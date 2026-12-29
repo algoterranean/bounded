@@ -1,0 +1,5 @@
+'G2444.decode_take' depends on axioms: [propext, Quot.sound]
+'G2444.decode_drop_one' depends on axioms: [propext]
+'G2444.projectTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.project_marked_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.project_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

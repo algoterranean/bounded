@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchRuntime2443.generatorClock_poly' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2443.checkInputCap_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2443.stageTicks_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2443.prefixTicks_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2443.paidTicks_stable' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2443.fixed_pair_clock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

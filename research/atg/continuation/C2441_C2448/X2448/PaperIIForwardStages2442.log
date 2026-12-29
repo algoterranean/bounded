@@ -1,0 +1,4 @@
+'ATG.PaperII.ForwardStages2442.native_test_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ForwardStages2442.bool_rep_inP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ForwardStages2442.actual_check_inP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ForwardStages2442.formed_to_ordinary_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

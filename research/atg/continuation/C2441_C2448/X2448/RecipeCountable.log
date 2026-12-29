@@ -1,0 +1,4 @@
+'ATG.AdviceNative2431.codeTree_inj' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.termTree_inj' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.recipeTreeCode_inj' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.recipe_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]

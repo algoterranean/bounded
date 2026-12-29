@@ -1,0 +1,16 @@
+'ATG.PaperII.NativeT2Assembly2446.conventional_verifier_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.U3_conventional_NPcoNP_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.I4_conventional_NPcoNP_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.actual_tuple_compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.actual_verifier_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.actual_T2_model_from_NPcoNP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.U3_actual_NPcoNP_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.I4_actual_NPcoNP_source' depends on axioms: [propext, Classical.choice, Quot.sound]

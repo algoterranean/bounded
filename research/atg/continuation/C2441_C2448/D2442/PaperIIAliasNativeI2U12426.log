@@ -1,0 +1,7 @@
+'ATG.PaperII.AliasNativeI2U12426.old_alias_derivation_in_native' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.U1_alias_pcm_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.U1_alias_ious_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.I2_alias_pcm_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.I2_alias_ious_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.U1_all_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.AliasNativeI2U12426.I2_all_realized' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'PaperI.Seven.ArchivedWeakNames2441.anchored_union_eq_archived' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.ArchivedWeakNames2441.bare_union_eq_archived' does not depend on any axioms
+'PaperI.Seven.ArchivedWeakNames2441.mod_anchor_eq_archived' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.ArchivedWeakNames2441.mod_lower_eq_archived' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.ArchivedWeakNames2441.mod_upper_eq_archived' depends on axioms: [propext, Quot.sound]

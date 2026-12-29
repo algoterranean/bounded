@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/L2445/LocalTruthTable2445.lean:30:26: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.LocalTruthTable2445.masks_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTruthTable2445.masks_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTruthTable2445.ruleClause_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTruthTable2445.ruleCNF_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTruthTable2445.ruleCNF_size' depends on axioms: [propext, Quot.sound]

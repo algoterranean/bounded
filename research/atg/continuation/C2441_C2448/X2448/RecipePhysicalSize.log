@@ -1,0 +1,5 @@
+'ATG.AdviceNative2431.roster_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.rawRoster_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.rawRoster_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.rawRoster_total_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.enumerated_raw_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'G2444.fixedInput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuationClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuationBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuationTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

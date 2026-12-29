@@ -1,0 +1,2 @@
+'PaperI.Seven.NativePhysicalStatic2441.static_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativePhysicalStatic2441.old_valid_of_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
