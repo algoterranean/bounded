@@ -20,6 +20,15 @@ The principal exact native I2/U1 results are now kernel checked. All actual PCM,
 
 Nine newly written files had successful CLI replay (normal propext/Quot.sound/Classical.choice only, no sorryAx): TupleNativeStages (5 named theorems), ForwardStages (4), ActualTrim (3), ExactNegative (2), ExactStandard (1), ForwardKernels (1), ForwardActual (3), ExactPCM (5), ExactHistoricalBridge (8).
 
-32 new theorem declarations checked in D2442, plus all 17 previously pending original D2418 primary declarations verified. No sorryAx in any successful log. Remaining alias corollary replay is a separate optional scope extension, not required for the principal exact I2/U1 result.
+32 new theorem declarations checked in D2442, plus 32 previously pending declarations verified: all 17 original D2418 primary declarations, 8 D2418 alias-transport declarations, and 7 D2426 final genuine alias-calculus declarations. No sorryAx in any successful log. The optional duplicate slim-source assembly was not rerun in this final pass; the principal original assembly and exact historical bridge have already passed.
 
 No old source updated, no duplicate global replay, no commit/push.
+
+
+## Final alias scope and historical build receipt
+
+Both PaperIISevenAliasTransport2418 and PaperIIAliasNativeI2U12426 replayed successfully. The latter connects the genuine alias natural-deduction calculus (including logical rules, quantified formulas and true universal-open axiom transport) all the way through to the actual native I2/U1 result. Its U1_all_realized and I2_all_realized concern all extensional names of functions realized by the intrinsic formed code grammar. No semantic-FP machine-to-code Cobham characterization for arbitrary externally supplied function names is asserted as kernel-proved; the exact claim is the literal historical formed calculus, its original sharp-induction extension and true universal-open axioms, and all aliases possessing actual formed representatives.
+
+The complete historical local dependency replay reached 1951/1951, including the actual conventional machine bridges, timed PCM controller, PCM-only mathematical construction, actual source model, old literal terminal transfer, original binary sharp predicate and final native SAT theorem. The original immutable primary D2418 source replays against these actual objects; no archive source was changed.
+
+Original principal declarations were audited in the saved primary-D2418.log; actual thin PCM and historical bare-system lemmas in exact-pcm.log and exact-historical-bridge.log. The exact original positive source quotient is available under ATG.PaperII.SevenTrueOpen2418.pcm_true_sharp_positive_model. The headline results are ATG.PaperII.SevenTrueOpen2418.U1_pcm, U1_ious, I2_pcm, I2_ious and their bare variants. No newly assumed axioms or sorry declarations occur in these verified modules.
