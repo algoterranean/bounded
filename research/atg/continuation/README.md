@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1945_C1952 synthesis](C1945_C1952/SYNTHESIS.md) — total two-sided annotated P=NP-equivalent result, full-cut crypto obstruction, exact projected counting.
+
 - [C1937_C1944 synthesis](C1937_C1944/SYNTHESIS.md) — exact deterministic resource bridge, local carrier failure and actual source constraints.
 
 - [C1929_C1936 synthesis](C1929_C1936/SYNTHESIS.md) — conditional S₂¹ internal coNP and P=NP-equivalent bounded-nondeterminism model, uniform diagnostic floor.

@@ -1,0 +1,4 @@
+'R1945.omittedSearch' does not depend on any axioms
+'R1945.finiteUnionFailure' does not depend on any axioms
+'R1945.injectionFailure' does not depend on any axioms
+'R1945.uniformFailureThreshold' depends on axioms: [propext, Quot.sound]

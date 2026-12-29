@@ -1,3 +1,11 @@
+# Cycle 1952 — Total two-sided annotated machine and full-cut architecture limits
+
+- [Loop 1945–1952 synthesis](continuation/C1945_C1952/SYNTHESIS.md), [eight claims](continuation/C1945_C1952/MASTER_CLAIMS.csv), [independent X1952 audit](continuation/C1945_C1952/X1952/AUDIT.md), [next focus](continuation/C1945_C1952/NEXT_LOOP.md).
+- ROOT1951 adds full two-sided literal deterministic annotation machine TV_Bsafe: every represented allowed z has genuine capped complete history; decisive YES contains actual SAT witness, NO globally safe, wrong z may UNKNOWN; every F some decisive annotation. Standard finite B gives exactly P=NP, R1929 H positive, so OWF-alone conditional independence S₂¹+U_FP (still not conventional D). Direct L1918 finite-fragment transfer gives unconditional all-model extension and Π₂-open conservation over universal-open T, hence P≠NP-alone independence of the same TV_Bsafe over PV and U_FP. No common represented explicit menu nor fixed ordinary FP list generator with arbitrary represented parameters can cover every raw F using same checker, by ROOT1943 local L=n nonce floor. L1950 exact simultaneous full-cut native D finite feasibility ⇒ polynomial prefix SAT circuits on arbitrarily large standard scales, conflicts with nonuniform OWF (uniform OWF if good codes in uniform polynomial rosters), not arbitrary D models. R1945 conditional stronger induction limitation in sampled positive construction.
+- D1946 bounded-support exact nonlinear projection before actual fixed-width counting; Z1947 integer inclusion-exclusion over actual seed bad-event canonical profiles with affine row-span compression and short original representative constraints. G1948 actual ordered decision DAG prefix-min with protected sink projectors. A1949 genuine pre-reservation short band exact unpadded receipts and literal signature reservation bound. No additional unrestricted conventional D or fixed exterior original cap; no push.
+
+---
+
 # Cycle 1944 — Internal deterministic bridge and precise same-checker resource obstruction
 
 - [Loop 1937–1944 synthesis](continuation/C1937_C1944/SYNTHESIS.md), [eight claims](continuation/C1937_C1944/MASTER_CLAIMS.csv), [independent X1944 audit](continuation/C1937_C1944/X1944/AUDIT.md), [next focus](continuation/C1937_C1944/NEXT_LOOP.md).

@@ -1,0 +1,4 @@
+'worstBound' does not depend on any axioms
+'terminalCorrect' depends on axioms: [propext]
+'choosePrefix' does not depend on any axioms
+'shellPadding' does not depend on any axioms
