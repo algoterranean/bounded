@@ -1,0 +1,5 @@
+'A2277.unary_clock' depends on axioms: [propext, Quot.sound]
+'A2277.clock_rectangle' depends on axioms: [propext, Quot.sound]
+'A2277.orbit_closed' does not depend on any axioms
+'A2277.degree_in_cut' depends on axioms: [propext]
+'A2277.iterated_exp_comparison' depends on axioms: [propext, Quot.sound]

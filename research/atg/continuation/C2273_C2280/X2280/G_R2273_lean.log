@@ -1,0 +1,8 @@
+'R2273.cut_dimension' depends on axioms: [propext, Quot.sound]
+'R2273.eval_glue' depends on axioms: [propext, Quot.sound]
+'R2273.boundary_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2273.dot_scale' depends on axioms: [propext]
+'R2273.dot_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2273.coherent_mode_count' depends on axioms: [propext]
+'R2273.parity_square' does not depend on any axioms
+'R2273.full_count_support' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+'L2278.nominated_failure_rejected' depends on axioms: [propext]
+'L2278.actual_sign_sound' does not depend on any axioms
+'L2278.actual_no_sound' does not depend on any axioms
+'L2278.timeout_rejected' does not depend on any axioms
+'L2278.no_uniform_finder' does not depend on any axioms
+'L2278.no_absolute_bad_yes' does not depend on any axioms
+'L2278.standard_totality_or_solver' depends on axioms: [propext, Classical.choice, Quot.sound]

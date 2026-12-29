@@ -1,3 +1,12 @@
+# Cycle 2280 — Certified diagonal failure independence and standard-input extraction
+
+- [Loop 2273–2280 synthesis](continuation/C2273_C2280/SYNTHESIS.md), [eight claims](continuation/C2273_C2280/MASTER_CLAIMS.csv), [X2280 audit](continuation/C2273_C2280/X2280/AUDIT.md), [next focus](continuation/C2273_C2280/NEXT_LOOP.md).
+- L2278: assuming P≠NP alone, explicit proof-certified machine-failure totality Δ_C is independent of S₂¹(PV)+U_FP. Standard-equivalent to P≠NP; Δ_C→¬D over U_FP, not known reverse. One-shot native self-specialization precludes any FP certificate finder; Parikh/Buss give nonproof. A2277 direct ordinary D conditional full-cut route with fixed iterated-log time envelope (ETH-incompatible, not consensus).
+- ROOT2279: fixed exterior degree D-positive model requires superpolynomial live-state diversity on standard inputs under PH noncollapse; nonstandard full trace length under P≠NP. Finite standard-input trie compactness is not full D consistency.
+- R2273 shared linear-view dual overlap, D2274 column-free local projected fibers, Z2275 joint-source bank witnesses, G2276 charged joint-edge rank boundary. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2272 — Proof-completeness classification, common S₂¹ missing-refutation model, and mixed-bank source receipts
 
 - [Loop 2265–2272 synthesis](continuation/C2265_C2272/SYNTHESIS.md), [eight claims](continuation/C2265_C2272/MASTER_CLAIMS.csv), [X2272 audit](continuation/C2265_C2272/X2272/AUDIT.md), [next focus](continuation/C2265_C2272/NEXT_LOOP.md).

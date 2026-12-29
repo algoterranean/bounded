@@ -1,0 +1,9 @@
+'Z2275.pair_shift_xor' does not depend on any axioms
+'Z2275.two_translates_zero' does not depend on any axioms
+'Z2275.coordinate_transport' depends on axioms: [Quot.sound]
+'Z2275.joint_relative' does not depend on any axioms
+'Z2275.record_bound' depends on axioms: [propext, Quot.sound]
+'Z2275.common_cap' depends on axioms: [propext, Quot.sound]
+actual joint bank transforms 8 old single-slot strategies rejected 112 mutations 18 native Q 1
+mixed OR/PREFIX projections 4 indexed anchor and old projection compatible raw/cert 260428 1401 packed bank 767737
+three-source noninitial offset projection PASS raw/cert 141544 434

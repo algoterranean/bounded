@@ -1,0 +1,7 @@
+'Root2279.relabel_deterministic' does not depend on any axioms
+'Root2279.replay_commutes' does not depend on any axioms
+'Root2279.terminal_preservation' does not depend on any axioms
+'Root2279.no_negative_on_true' does not depend on any axioms
+'Root2279.no_positive_on_false' does not depend on any axioms
+'Root2279.packed_trace_state_bound' depends on axioms: [propext, Quot.sound]
+'Root2279.relabeled_terminal_distinct' does not depend on any axioms

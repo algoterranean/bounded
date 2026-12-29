@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2273_C2280 synthesis](C2273_C2280/SYNTHESIS.md) — proof-certified diagonal failure, standard-state extraction and actual column-free geometric witness repair.
+
 - [C2265_C2272 synthesis](C2265_C2272/SYNTHESIS.md) — natural proof-completeness classification and actual mixed-bank arithmetic receipts.
 
 - [C2257_C2264 synthesis](C2257_C2264/SYNTHESIS.md) — conditional bank-choice totality independence and point-refined tree repair.
