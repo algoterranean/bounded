@@ -1,3 +1,11 @@
+# Cycle 1928 — Fixed standard coNP verifier, actual internal-degree transport, stronger-theory boundary
+
+- [Loop 1921–1928 synthesis](continuation/C1921_C1928/SYNTHESIS.md), [8 claims](continuation/C1921_C1928/MASTER_CLAIMS.csv), [independent X1928 audit](continuation/C1921_C1928/X1928/AUDIT.md), [next focus](continuation/C1921_C1928/NEXT_LOOP.md).
+- ROOT1927 gives one fixed standard ordinary verifier code U (or fixed relative EF generator checker) for every universal-open model positive extension; standard NP≠coNP alone implies precise internal-degree conditional independence PV and U_FP. Actual U wrapper checks old explicit EvalAccept + old cap, packs old code/parameter/internal degree into new parameter q; internal-to-internal d'=K(d+|q|+3)+C controls full new history, global uncapped safety. L1926 literal nondeterministic machine/total Cook–Reckhow transfer and S₂¹ covering tower (no single represented parameter). R1921 actual rank-free variable cap signing model, persistent maximal witness packs for S₂¹, exterior all-model induction lift barriers under PLS hardness or PH noncollapse at corresponding preservation levels.
+- D1922 genuine finite raw semantic menus and earliest-global actual replay; Z1923 actual mixed-prime seed criterion on arbitrary failed repeated raw F in compact decoder (no source visibility assumptions). G1924 finite witness support rank, actual sparse raw MIN/NEG arbitrary order; A1925 same-public-state hidden/exposed diagram incompatibility even with fresh root promotion. No original D, fixed exterior K, or single-verifier S₂¹ theorem. Results locally recorded; no push.
+
+---
+
 # Cycle 1920 — Variable-degree coNP re-audit and true Π₂ upper-theory boundary
 
 - [Loop 1913–1920 synthesis](continuation/C1913_C1920/SYNTHESIS.md), [8 claims](continuation/C1913_C1920/MASTER_CLAIMS.csv), [independent X1920 audit](continuation/C1913_C1920/X1920/AUDIT.md), [next focus](continuation/C1913_C1920/NEXT_LOOP.md).

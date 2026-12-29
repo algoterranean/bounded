@@ -1,0 +1,5 @@
+'G1924.support_bound' depends on axioms: [propext]
+'G1924.projected_range' depends on axioms: [propext, Quot.sound]
+'G1924.low_rank_guard' depends on axioms: [propext, Quot.sound]
+'G1924.exemption_safe' does not depend on any axioms
+'G1924.min_forbids_comparator' does not depend on any axioms

@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1921_C1928 synthesis](C1921_C1928/SYNTHESIS.md) — fixed-standard coNP verifier, actual internal degree transport and induction boundary.
+
 - [C1913_C1920 synthesis](C1913_C1920/SYNTHESIS.md) — variable-degree coNP independent audit and true Π₂ boundary.
 
 - [C1905_C1912 synthesis](C1905_C1912/SYNTHESIS.md) — adaptive collective debt and recursive safe reification.

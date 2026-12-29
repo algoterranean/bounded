@@ -1,0 +1,3 @@
+'A1925.noAmalgam' does not depend on any axioms
+'A1925.sharedNEGUnsafe' does not depend on any axioms
+'A1925.coverageBound' depends on axioms: [propext, Quot.sound]

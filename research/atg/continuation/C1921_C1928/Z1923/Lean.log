@@ -1,0 +1,5 @@
+'Z1923.closure_step' does not depend on any axioms
+'Z1923.complete_agreement' depends on axioms: [Quot.sound]
+'Z1923.binary_residue_injective' depends on axioms: [propext, Quot.sound]
+'Z1923.saturation_trap' depends on axioms: [propext, Quot.sound]
+'Z1923.actual_decoder_candidate' does not depend on any axioms

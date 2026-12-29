@@ -1,0 +1,3 @@
+360 actual fixed-point packs, 872 passes, 512 checked positive extensions, 10266 candidate attempts
+189 fixed exponent/internal degree checks
+Toy finite raw CNFs; outer ultrapower and transfer are paper-level proofs, not finite model simulations.
