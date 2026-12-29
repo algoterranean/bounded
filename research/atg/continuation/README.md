@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1929_C1936 synthesis](C1929_C1936/SYNTHESIS.md) — conditional S₂¹ internal coNP and P=NP-equivalent bounded-nondeterminism model, uniform diagnostic floor.
+
 - [C1921_C1928 synthesis](C1921_C1928/SYNTHESIS.md) — fixed-standard coNP verifier, actual internal degree transport and induction boundary.
 
 - [C1913_C1920 synthesis](C1913_C1920/SYNTHESIS.md) — variable-degree coNP independent audit and true Π₂ boundary.

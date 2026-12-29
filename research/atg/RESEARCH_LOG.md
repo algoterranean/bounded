@@ -1,3 +1,11 @@
+# Cycle 1936 — Conditional stronger S₂¹ independence via sampled signed packs
+
+- [Loop 1929–1936 synthesis](continuation/C1929_C1936/SYNTHESIS.md), [eight claims](continuation/C1929_C1936/MASTER_CLAIMS.csv), [independent X1936 audit](continuation/C1929_C1936/X1936/AUDIT.md), [next focus](continuation/C1929_C1936/NEXT_LOOP.md).
+- R1929 builds same-q actual internal-degree NCO safe complete model satisfying S₂¹+U_FP under ordinary EUF (OWF suffices). Sampled explicit signed optimizer, aggregate pack stripping, dominance precision filter, uniform-c substantial event extension, exact persistent roster and sharply bounded PIND. NP≠coNP + OWF ⇒ conditional independence of exact internal coNP there. Moreover numeric B=n#n bounds genuine guesses / actual native nondeterministic choice steps in H; standard B fixed yields deterministic enumeration in P, standard truth P=NP. OWF alone ⇒ independence of precise ROOT1703 bounded-nondeterminism operational and L1926 literal NTM_Bsafe sentences in S₂¹+U_FP, NOT conventional deterministic D (B nonstandard, full enumeration not represented). Paper-level mathematical proof, component Lean checks only. L1934 independent full principal cut criterion and NP≠coNP + W_EF robust prefix-proof upper windows conditional internal coNP/EF result U_b+T₂; W_EF extra speculative.
+- ROOT1935 every fixed FP absolutely sound explicit miss/unsafe refutation verifier has an exponential certificate floor on actual self-parameter coNP candidate family (not just brute traces); no short absolute-verified total NP diagnostic. D1930 NEXP≠EXP compact late witness QP decoder obstruction; Z1931 actual raw implicant/primal VC/expensive seed and superquadratic key length necessity. G1932 actual dense direct-sum nonce retention bound and trusted roster repair; A1933 actual diagram provenance bits and all-positive forced-minimum pivots. Original deterministic P vs NP and fixed exterior K still open. No push.
+
+---
+
 # Cycle 1928 — Fixed standard coNP verifier, actual internal-degree transport, stronger-theory boundary
 
 - [Loop 1921–1928 synthesis](continuation/C1921_C1928/SYNTHESIS.md), [8 claims](continuation/C1921_C1928/MASTER_CLAIMS.csv), [independent X1928 audit](continuation/C1921_C1928/X1928/AUDIT.md), [next focus](continuation/C1921_C1928/NEXT_LOOP.md).

@@ -1,0 +1,4 @@
+'A1933.forcedNeg' does not depend on any axioms
+'A1933.forcedPivot' depends on axioms: [propext, Quot.sound]
+'A1933.transcriptBound' does not depend on any axioms
+'A1933.conflictCode' does not depend on any axioms

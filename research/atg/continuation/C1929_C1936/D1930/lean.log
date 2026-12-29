@@ -1,0 +1,4 @@
+'D1930.exhaustion_no_witness' does not depend on any axioms
+'D1930.recovery_decides' does not depend on any axioms
+'D1930.late_compact_upgrade' does not depend on any axioms
+'D1930.finite_exception_patch' depends on axioms: [propext]

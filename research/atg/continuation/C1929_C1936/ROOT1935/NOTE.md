@@ -1,0 +1,52 @@
+# ROOT1935 — Exponential certificate floor for every absolutely sound uniform refuter of internal-degree coNP verifiers
+
+## Main result
+
+This strengthens ROOT1919's lower bound for the *particular exhaustive* NCO refuter to a diagonal applicable to **any fixed ordinary FP diagnostic relation**, even nondeterministically selected and computationally unbounded to find. It uses the exact operational coNP statement of L1918/ROOT1927, with candidate program e, literal parameter p, unary degree u and actual full checked record c. No cryptographic assumption or complexity separation is used in the diagonal itself. Standard NP≠coNP makes such exhaustive sound diagnostic relations total, not short.
+
+Define A(e,p,u,F,c) = EvalAccept(e,p,F,c) and PowLE(|c|,|F|,u). Write S(F) = exists w Val(F,w), with legal marked raw keys. Let R(e,p,u,F,z,t) be ANY one fixed ordinary FP predicate on the whole explicit tuple, with t a tag in {miss, unsafe}. Assume absolute standard soundness on every legal candidate/degree and every accepted diagnostic:
+- miss implies legal F, not S(F), and no c with A(e,p,u,F,c);
+- unsafe implies legal F, S(F), and existence of c with A(e,p,u,F,c). For the separate global-safe statement the last condition can instead be any genuine accepted record uncapped.
+
+The predicate need not find a diagnostic, supply the positive/negative witnesses for its semantic certificate, or decide SAT. Soundness applies to **every** passing diagnostic, not only outputs of a trusted selector, and not merely on candidates already safe. A diagnostic may contain an explicit verified arithmetic proof of these exact statements or the actual complete exhaustive refuter trace, for example. Totality means for every legal (e,p,u), some F,z,t pass R.
+
+**Theorem.** For each such R there is one fixed standard ordinary program E_R and a uniformly explicit family of parameters p_d, with |p_d|=O(d), and |u_d|=d, such that:
+1. E_R is globally uncapped safe on p_d.
+2. Every R diagnostic for (E_R,p_d,u_d) must be tagged miss.
+3. There is a fixed external K≥1, depending on R and the precise ordinary compiler/encoding, such that for every sufficiently large standard d, every passing miss diagnostic for this family has
+```
+        |z| > (|F|+2)^floor(d/(2K)).
+```
+In particular no polynomially bounded uniform NP-checkable total refuter of this type exists; even a bound 2^{o(d)} on the diagnostic length on this self-family is impossible. The lower bound charges the whole explicit proof string z, not time to find it, and is exponential in unary d even for short F. For an exhaustive proof relation the floor is consistent with totality; under NP≠coNP some diagnostic exists but it must be expensive. This is not a lower bound for arbitrary EF proofs of an abstract existential separation statement nor a proof of the original deterministic D independence.
+
+## 1. Exact self-family, no recursion oracle
+
+The ordinary fixed program E_R takes its explicit parameter p, legal F, guessed word z (all ordinary finite words). It parses p as a pair (e',u') with u' marked unary, then checks R(e',p,u',F,z,miss); rejects malformed p or F; outputs 1 exactly on a passing miss tag. This is ONE ordinary FP program since R itself is ordinary FP in explicit inputs and all framing/projections are fixed FP. It does not search over z, do universal program execution, run itself or test the semantic absence of an accepted record. No recursion theorem or circular code-availability step is needed. Take p_d equal to the genuine framed pair (literal standard code E_R,u_d). The full literal self-code is a data field, not a fake copy of the code of an earlier revision. The model's existing existential parameter convention permits exactly this; ordinary unary u_d has bitlength d and p_d is O(d) under standard framing (any fixed polynomial framing overhead can instead be charged as O(d^k); the proof below unchanged). For a literal native machine version, the same p can be loaded by the genuine actual loader of L1926; fixed ordinary execution history generator and first terminal projection are required. We prove the already defined evaluation-record version.
+
+When E_R actually accepts on p_d, fixed-program local evaluation-record soundness implies that the guessed z passes R on the very same e=E_R,p=p_d,u=u_d,F and miss. By R's absolute soundness F is genuinely UNSAT. Consequently E_R is uncapped safe on p_d, for EVERY accepted record, even an overly long one. No valid unsafe diagnostic can occur on this pair, whether the unsafe test is capped or uncapped. This avoids self-soundness circularity: R's miss-tag consequence includes UNSAT unconditionally, before any assumption this particular E_R is safe. A merely relative soundness assumption given candidate safety would not justify the argument.
+
+## 2. Actual cap floor
+
+Let a=|F|+2≥2 and b=|z|. The fixed ordinary E_R program, on explicit p_d,F,z with R pass, has a genuine complete accepting evaluation record c with guess, all nodes/arguments/references and actual framing. There are fixed constants C,K≥1 (enlarge K to absorb framing) such that for all positive d and all accepted guesses
+```
+        |c| <= C (d+a+b+C)^K .
+```
+This is the actual fixed-program evaluator construction of L1918: the source is fixed, R is an ordinary fixed polynomial-time function, whole evaluation record has fixed polynomial length in paid explicit inputs. It is not a general claim about reconstructing arbitrary code histories. If the actual record construction for a different encoding charges a fixed power of d instead of d, replace d by that power and choose sufficiently large d; all following inequalities still hold.
+
+Suppose a pass R(e,p_d,u_d,F,z,miss) has b ≤ a^floor(d/(2K)). Let m=floor(d/(2K)). For sufficiently large d (uniform over a≥2), d+C ≤ 2^m ≤ a^m and a≤a^m. Hence d+a+b+C ≤ 3 a^m, and
+```
+     |c| <= C 3^K a^(K m) <= C 3^K a^(d/2) <= a^d.
+```
+The last inequality holds uniformly for large d because a≥2 and C,K fixed. Integral proof: K m≤floor(d/2), and choose d with C3^K≤2^ceil(d/2). The actual PowLE test must pass on the genuine c. This contradicts the VERY SAME miss diagnostic's soundness assertion that no capped c exists. Thus every passing diagnostic must have b>a^m. No need to simulate or evaluate R on exponentially many guesses: the one actual z itself is the guessed certificate of E_R. This makes the floor far stronger than deterministic enumeration diagonals (which ordinarily exclude only short advice around d or d log d).
+
+The result holds whether or not R is total, for every passing diagnostic of its actual family. If standard NP≠coNP, no candidate is correct in standard truth. The brute exhaustive search from ROOT1919 is total and its whole actual history is one valid sound diagnostic; the lower bound now applies no matter how the diagnostic is verified, including if one replaces brute exhaustive enumeration by clever proof search. Any one fixed sound polynomial-time proof checker with ground explicit formulas proving that the same actual e,p,u,F fails must fall under this obstruction if parsing delivers the literal F and a correct tag; the missing-both proof may not be replaced by a proof of UNSAT alone. A proof of an existential failure WITHOUT an exhibited F is not a diagnostic in this theorem. Relational nondeterministic refuters, arbitrary unbounded search for z, and multiple independent candidates do not bypass the floor by themselves because the actual short z is enough for the self-verifier.
+
+## 3. Implication for the stronger-theory route (and limit)
+
+Under NP≠coNP, the fixed-code NCO sentence is false in the standard model yet independent of PV/U_FP by L1918/ROOT1927. ROOT1919 showed that adding one true open Π₂ totality axiom for an exhaustive actual refuter excludes its positive models. The theorem here shows why **one cannot replace that particular refuter by a provably total polynomially bounded NP search for absolutely verified failures**. Such an ordinary standard total relation would contradict the self-family above even if no witnessing algorithm were known. This is stronger than showing the particular brute algorithm takes exponential time. In fact every sound refuter relation with explicit missing/unsafe tag and raw F needs exponentially long witnesses on these inputs. It rules out this diagnostic-type route to refutation using the standard bounded-total relation/conservation argument, not all ways a stronger bounded theory might prove negation. A PV proof of negation would generally yield an interactive Herbrand/KPT learner for a quantified matrix, not these independently sound explicit certificates. No theorem converts arbitrary such learners into a short absolute diagnostic. This quantifier distinction is the missing source bridge, rather than a result proved by the diagonal.
+
+For original D one would need an actual deterministic native solver that acts on the supplied diagnostic without guessed z. Enumerating all z may take time exponential in the diagnostic length, so the present NONDETERMINISTIC acceptance transformation does not yield the same bound for D, and it does not replace D1882's compact deterministic replay argument. A1425 absolute certified residual portfolios and recovered C1180 first-order proof-certified D diagonal are adjacent earlier results with deterministic proof search, not this arbitrary nondeterministically supplied refuter record. Classical self-reference and constructive-separation ideas are antecedents; see [Chen–Jin–Santhanam–Williams, Constructive Separations and Their Consequences, TheoretiCS 2024](https://theoretics.episciences.org/12881) and [Krajíček–Pudlák, Propositional Provability and Models of Weak Arithmetic, CSL 1989](https://www.karlin.mff.cuni.cz/~krajicek/scan19.pdf). We assert a specific quantitative extension of our exact operational interface, no broad proof-complexity priority.
+
+## 4. Verification scope
+
+Lean checks the tag safety/no-unsafe logic, exclusion of capped short missing diagnostics by the actual record projection, and power-budget combination. Python finite toy relations exhaustively exercise self-family misses vs unsafe tags and exact integer exponential floors. No full operational source/compiler/semantic soundness mechanization: the fixed FP checker construction and genuine fixed-program record soundness are L1918/ROOT1927 ordinary external interfaces. All records are local; no push.

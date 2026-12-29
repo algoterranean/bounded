@@ -1,0 +1,4 @@
+'L1934.bounded_exists_agree' does not depend on any axioms
+'L1934.maximum_minimum' does not depend on any axioms
+'L1934.cut_safe' does not depend on any axioms
+'L1934.window_bound' depends on axioms: [propext]
