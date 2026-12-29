@@ -1,0 +1,11 @@
+actual parser gates 52 raw bits 209367 rank checks so far 6
+actual parser gates 80 raw bits 347655 rank checks so far 18
+actual raw controls 18 full physical Q 18 packet bits 21718848 exact borders 18 forged actual output-changing coefficient cases 12 max abs inverse entry 1
+side-local switch charts 106 exact integer cells 1696 max switches 4 max paths 20
+actual raw equality path chain 1 rank 2 parallel paths 2 max switches 0
+actual raw equality path chain 2 rank 4 parallel paths 4 max switches 1
+actual raw equality path chain 3 rank 8 parallel paths 8 max switches 2
+actual raw equality path chain 4 rank 16 parallel paths 16 max switches 3
+actual raw equality path chain 5 rank 32 parallel paths 32 max switches 4
+actual raw equality path chain 6 rank 64 parallel paths 64 max switches 5
+actual raw equality historical Val checks 5460

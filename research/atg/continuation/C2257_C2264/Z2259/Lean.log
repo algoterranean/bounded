@@ -1,0 +1,5 @@
+'Z2259.component_copy' does not depend on any axioms
+'Z2259.palette_exists' does not depend on any axioms
+'Z2259.relative_cart_leaf' does not depend on any axioms
+'Z2259.record_bound' depends on axioms: [propext, Quot.sound]
+'Z2259.common_paid_cap' depends on axioms: [propext, Quot.sound]

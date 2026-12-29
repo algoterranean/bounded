@@ -1,3 +1,12 @@
+# Cycle 2264 — Conditional bank-choice total-search independence, actual component receipts and geometric source charts
+
+- [Loop 2257–2264 synthesis](continuation/C2257_C2264/SYNTHESIS.md), [eight claims](continuation/C2257_C2264/MASTER_CLAIMS.csv), [X2264 audit](continuation/C2257_C2264/X2264/AUDIT.md), [next focus](continuation/C2257_C2264/NEXT_LOOP.md).
+- ROOT2263 conditional new explicit total NP search Θ_bank independent of S₂¹(PV)+U_FP and included PV₁ under aeHOA NP + noOWF by selected-index entropy, no extra all-task sampler (empty prefix suffices), common all represented-index omitted bank hull. Standard truth plus Buss witnessing; not conventional P vs NP. A2261 actual ordinary component-to-bank witness projection and mixed-target OR receipts.
+- R2257 exact opposite-prime unit support of affine kernel count, precision-independent tree bond; D2258 real tree syndrome/clause boundary repair; L2262 public point refinement removes modular rank/bad-column requirements under stable affordable actual repair.
+- G2260 exact actual checker gate linearization path-switch bound and genuine equality-chain obstruction; Z2259 checked generic paid Boolean Cartesian relative recipe retaining cap6. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2256 — Cartesian hard-puzzle response splicing, sparse active entropy and arithmetic source charts
 
 - [Loop 2249–2256 synthesis](continuation/C2249_C2256/SYNTHESIS.md), [eight claims](continuation/C2249_C2256/MASTER_CLAIMS.csv), [X2256 audit](continuation/C2249_C2256/X2256/AUDIT.md), [next focus](continuation/C2249_C2256/NEXT_LOOP.md).

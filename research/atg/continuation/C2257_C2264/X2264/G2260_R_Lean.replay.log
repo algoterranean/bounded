@@ -1,0 +1,10 @@
+'ATG.G2260.dot_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2260.dot_add' depends on axioms: [propext]
+'ATG.G2260.dot_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2260.triangular_row_elim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2260.border_scalar_elim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2260.run_unique' does not depend on any axioms
+'ATG.G2260.color_factor' depends on axioms: [propext]
+'ATG.G2260.sum_mul_left' depends on axioms: [propext]
+'ATG.G2260.cart_sum' depends on axioms: [propext]
+'ATG.G2260.eqFlag_correct' depends on axioms: [propext]

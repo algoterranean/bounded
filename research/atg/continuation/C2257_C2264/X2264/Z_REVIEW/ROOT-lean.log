@@ -1,0 +1,7 @@
+'ROOT2263.valid_pair_selection' does not depend on any axioms
+'ROOT2263.omitted_all_indices' does not depend on any axioms
+'ROOT2263.transport_omission' does not depend on any axioms
+'ROOT2263.actual_solution_from_seed' does not depend on any axioms
+'ROOT2263.selected_mass' depends on axioms: [propext]
+'ROOT2263.conditional_nonproof' does not depend on any axioms
+'ROOT2263.no_certificate_for_both' does not depend on any axioms
