@@ -1,0 +1,6 @@
+'A1861.margin_count' depends on axioms: [propext]
+'A1861.deterministic_output_count' depends on axioms: [propext]
+'A1861.issued_earlier' does not depend on any axioms
+'A1861.chronology_nodup' does not depend on any axioms
+'A1861.reflected_failure' does not depend on any axioms
+'A1861.checked_replacement' does not depend on any axioms

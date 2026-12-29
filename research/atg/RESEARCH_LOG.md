@@ -1,3 +1,12 @@
+# Cycle 1864 — Genuine signed-status cut obstruction and master safety fixed point
+
+- [Loop 1857–1864 synthesis](continuation/C1857_C1864/SYNTHESIS.md), [8 claims](continuation/C1857_C1864/MASTER_CLAIMS.csv), [independent X1864 audit](continuation/C1857_C1864/X1864/AUDIT.md).
+- ROOT1863 OWF/EUF actual nonstandard raw preimage list with adjacent signed status equalities and opposite endpoints; no represented sign vector/pack, external standard cut; hence no fixed-paid D in this particular H, not S₂¹ (bounded sign PIND fails). R1857 aggregate single negative token bypasses negative signature pack, but actual positive-pack and uniform physical fuel obstructions remain. D1858 joint oracle PH infinite+OWP+failure of HALF-GAP oracle analogue, not final unrelativized independence counterexample.
+- A1861 actual limited q-specific safety fixed point: both global master and child SafeList in frozen source proof, normalized witness range and fresh child nonce margin exclude same/future child issuance, strictly earlier descent, fixed paid cap; witness-dependent new child Auth calls unresolved. Checked old-key substitution alternative for real guard and witness maps.
+- Z1859 exact actual lazy overflow refinement eliminates precomputed boundary catalogue, fixed global projected sparsity bounds total fuel/leak; L1862 directed actual cheap consequence closure blocks expensive rows, G1860 stratified lazy dual-rail menus avoid total sign evidence on real checked source. Arbitrary extraction coverage not established. Independent replay 34 Lean (17 axiom-free), all final manifests and Python controls passed. No push.
+
+---
+
 # Cycle 1856 — Canonical model threshold, contextual modular inference, and new protected authority coverage
 
 - [Loop 1849–1856 synthesis](continuation/C1849_C1856/SYNTHESIS.md), [8 claims](continuation/C1849_C1856/MASTER_CLAIMS.csv), [independent X1856 audit](continuation/C1849_C1856/X1856/AUDIT.md).

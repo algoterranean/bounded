@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1857_C1864 synthesis](C1857_C1864/SYNTHESIS.md) — genuine status-cut obstruction and limited master safety fixed point.
+
 - [C1849_C1856 synthesis](C1849_C1856/SYNTHESIS.md) — canonical-model threshold, contextual modular inference, and new authority coverage.
 
 - [C1841_C1848 synthesis](C1841_C1848/SYNTHESIS.md) — original-D proof simulation, modular branching witness search, local-refinement separation.

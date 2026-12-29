@@ -1,0 +1,5 @@
+'Z1859.overflow_lift' does not depend on any axioms
+'Z1859.missing_project' does not depend on any axioms
+'Z1859.progress_discover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1859.progress_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1859.row_factor' does not depend on any axioms

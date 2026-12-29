@@ -1,0 +1,3 @@
+'query_plus_guess' depends on axioms: [propext, Quot.sound]
+'bad_event_union' depends on axioms: [propext, Quot.sound]
+'decision_tree_dnf' depends on axioms: [propext, Quot.sound]
