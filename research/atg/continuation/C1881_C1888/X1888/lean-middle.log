@@ -1,0 +1,12 @@
+=== L1886 ===
+'L1886.min_below_old' does not depend on any axioms
+'L1886.no_old_min' does not depend on any axioms
+'L1886.requires_new' does not depend on any axioms
+'L1886.fallback_min' does not depend on any axioms
+'L1886.comparator_negative' does not depend on any axioms
+=== Z1883 ===
+'Z1883.first_difference_owner' does not depend on any axioms
+'Z1883.no_global_improvement' does not depend on any axioms
+'Z1883.same_continuation' depends on axioms: [propext]
+'Z1883.syndrome_replacement' depends on axioms: [propext]
+'Z1883.less_projection' does not depend on any axioms

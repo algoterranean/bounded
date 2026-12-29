@@ -1,0 +1,5 @@
+'A1885.prefixPartition' does not depend on any axioms
+'A1885.fallbackUnique' does not depend on any axioms
+'A1885.fallbackTransport' depends on axioms: [propext]
+'A1885.earlierTarget' does not depend on any axioms
+'A1885.noNegTag' does not depend on any axioms

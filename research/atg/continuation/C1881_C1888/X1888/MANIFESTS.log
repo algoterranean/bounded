@@ -1,0 +1,45 @@
+=== R1881 ===
+NOTE.md: OK
+LocalMinimum.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1882 ===
+NOTE.md: OK
+Source.lean: OK
+controls.py: OK
+lean.log: OK
+control.log: OK
+=== Z1883 ===
+NOTE.md: OK
+MinimumGeometry.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+=== G1884 ===
+NOTE.md: OK
+Challenge.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== A1885 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1886 ===
+MinimumCut.lean: OK
+Lean.log: OK
+NOTE.md: OK
+check.py: OK
+Python.log: OK
+NONINITIAL.md: OK
+Noninitial.lean: OK
+NoninitialLean.log: OK
+=== ROOT1887 ===
+NOTE.md: OK
+Canonical.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

@@ -1,0 +1,5 @@
+'L1886.Noninitial.lower_index' does not depend on any axioms
+'L1886.Noninitial.finite_support_avoided' depends on axioms: [propext, Quot.sound]
+'L1886.Noninitial.safe_split' does not depend on any axioms
+'L1886.Noninitial.actual_min' does not depend on any axioms
+'L1886.Noninitial.packed_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

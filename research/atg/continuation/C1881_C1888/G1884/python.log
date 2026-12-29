@@ -1,0 +1,3 @@
+actual capped NEG records 55, MIN records 45; 200 adaptive demand responses; 4566 actual safe-challenge checks
+36 deliberately unsafe MIN records; 186 exact smaller assignment lifts; 186 genuine rejected-zero branch transports; oversized uncapped safety violation and malformed dummy checked
+Ed25519 issuer uses exhaustive tiny raw fixtures only; no general negative proof or model existence asserted

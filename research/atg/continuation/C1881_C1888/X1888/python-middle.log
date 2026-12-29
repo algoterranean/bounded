@@ -1,0 +1,4 @@
+=== L1886 ===
+{'fixtures': 20, 'preimage_lifts': 194, 'raw_projections': 918, 'selector_rejects': 1110, 'comparators': 97, 'comparator_lifts': 209, 'protected_projections': 55, 'signature_checks': 152, 'finite_cut_minima': 77}
+=== Z1883 ===
+{'fixtures': 6, 'rawbits': 199599, 'quotient_classes': 84, 'affine_lex_checks': 84, 'atom_keys': 84, 'actual_min': 5, 'actual_neg': 1, 'dp_nodes': 524, 'less_raw': 956948, 'less_project': 98, 'false_child_neg': 36, 'false_child_min': 36, 'wrong_rep_improvement': 14}

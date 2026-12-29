@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1881_C1888 synthesis](C1881_C1888/SYNTHESIS.md) — genuine noninitial safe model repair and canonical refuter criterion.
+
 - [C1873_C1880 synthesis](C1873_C1880/SYNTHESIS.md) — persistent minimum demand and exact model collection criteria.
 
 - [C1865_C1872 synthesis](C1865_C1872/SYNTHESIS.md) — fixed-degree higher theory calibration and witness-dependent authorization freezing.

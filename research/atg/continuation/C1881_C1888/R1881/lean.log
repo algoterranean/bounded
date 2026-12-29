@@ -1,0 +1,4 @@
+'R1881.uniqueFallback' does not depend on any axioms
+'R1881.extendSafe' does not depend on any axioms
+'R1881.demandAbsent' does not depend on any axioms
+'R1881.finiteAvoidance' depends on axioms: [propext, Quot.sound]
