@@ -1,0 +1,26 @@
+=== R1897 ===
+'R1897.weakTokenForbidden' does not depend on any axioms
+'R1897.demandObstruction' does not depend on any axioms
+'R1897.transformObstruction' does not depend on any axioms
+'R1897.freshNonceSafe' does not depend on any axioms
+=== A1901 ===
+'A1901.clauseTransport' does not depend on any axioms
+'A1901.monotoneMax' does not depend on any axioms
+'A1901.uniqueCompletion' does not depend on any axioms
+=== G1900 ===
+'G1900.forced_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1900.less_forbidden' does not depend on any axioms
+'G1900.forbidden_unissued' does not depend on any axioms
+'G1900.not_ambient_min' does not depend on any axioms
+=== L1902 ===
+'L1902.reified_demand_block' does not depend on any axioms
+'L1902.contradiction_cannot_settle' does not depend on any axioms
+'L1902.settled_reification' does not depend on any axioms
+'L1902.indirect_debt' does not depend on any axioms
+'L1902.no_min' does not depend on any axioms
+=== ROOT1903 ===
+'Advice.exists_plan_count' depends on axioms: [propext]
+'Advice.covered_attack' does not depend on any axioms
+'Advice.counting_bound' does not depend on any axioms
+'Advice.decode_complete' does not depend on any axioms
+'Advice.winning_repeat_excludes' does not depend on any axioms

@@ -1,0 +1,3 @@
+120 raw permuted fixtures, 536 greedy branches, 189 directly signed rejected restrictions, 67 MIN, 53 NEG
+305 exact backward witness/ordinal controls, 240 checked literal maps, 120 false map rejects, 505 real signed child/master pairs
+Toy raw compounds and reflection framing check structure only, not full production K or cryptographic hardness.

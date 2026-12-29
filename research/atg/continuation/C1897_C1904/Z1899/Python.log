@@ -1,0 +1,1 @@
+{'fixtures': 12, 'rawbits': 7044, 'actual_raw_witnesses': 74, 'guard_projections': 114, 'signature_checks': 114, 'module_joins': 196, 'actual_selected_generators': 336, 'module_membership_checks': 7680, 'dense_obstructions': 4, 'sparse_separations': 6, 'extracted_unit_certs': 6, 'zero_mask_rejections': 2, 'nonunit_separator_trap': 1, 'diagonal_obstructions': 54}

@@ -1,0 +1,3 @@
+128 actual weak special signatures, 128 strong signatures, 128 direct positive-signature projections, 384 forbidden-format/cross-message rejects
+150 frozen bounded-witness maps, 59520 exhaustive nonce choices, 1824 exact same-nonce possibilities
+Finite wrapper and range controls are actual structural tests; ordinary EUF and nonstandard model steps are paper-level arguments.

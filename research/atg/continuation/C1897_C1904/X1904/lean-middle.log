@@ -1,0 +1,11 @@
+=== D1898 ===
+'D1898.lex_flip' depends on axioms: [propext, Quot.sound]
+'D1898.rank_growth' depends on axioms: [propext, Quot.sound]
+'D1898.finite_budget' depends on axioms: [propext, Quot.sound]
+'D1898.stale_recipe_safe' depends on axioms: [propext]
+=== Z1899 ===
+'Z1899.guarded_nonzero' does not depend on any axioms
+'Z1899.origin_span_obstruction' does not depend on any axioms
+'Z1899.paired_cancellation' depends on axioms: [propext, Quot.sound]
+'Z1899.intersect_line_obstruction' does not depend on any axioms
+'Z1899.nonunit_trap' does not depend on any axioms

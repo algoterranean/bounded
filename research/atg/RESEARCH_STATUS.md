@@ -1,3 +1,10 @@
+# Cycle 1904 — Future-demand compatibility obstruction and actual witness-advice threshold
+
+- [Loop 1897–1904 synthesis](continuation/C1897_C1904/SYNTHESIS.md), [8 claims](continuation/C1897_C1904/MASTER_CLAIMS.csv), [independent X1904 audit](continuation/C1897_C1904/X1904/AUDIT.md), [next focus](continuation/C1897_C1904/NEXT_LOOP.md).
+- L1902 actual negative signature on raw demand existence permanently blocks F, even noninitial, and can turn previously repairable selector into genuine same-key dead end. R1897 guarded one-step arbitrary F issuance under thick feasibility and independent old transports; exact Herbrand dichotomy includes unsafe q triple; rare-mode ordinary EUF countermodel blocks arbitrary safe extension. G1900 actual two-round fallback forces nonambient minimum and positive never-sign registry offers fresh-forgery terminal. A1901 prefix-greedy child authorization, arbitrary exact transport implies P=NP; Z1899 guarded prime-power moment transport with sharp dense obstruction below degree r.
+- ROOT1903: independent guessed short existential policy advice gives quantitative attack loss; direct compact same-family enumeration and growing universal decoder force late witness beyond substantial actual early information budget. D1898 causal slot visibility compact genuine replay patches, not arbitrary proof invisibility. No direct unrestricted D or fixed K positive model. No push.
+---
+
 # Cycle 1896 — Dynamic signed-roster demand coverage and actual finite W strategy
 
 - [Loop 1889–1896 synthesis](continuation/C1889_C1896/SYNTHESIS.md), [8 claims](continuation/C1889_C1896/MASTER_CLAIMS.csv), [independent X1896 audit](continuation/C1889_C1896/X1896/AUDIT.md), [next focus](continuation/C1889_C1896/NEXT_LOOP.md).

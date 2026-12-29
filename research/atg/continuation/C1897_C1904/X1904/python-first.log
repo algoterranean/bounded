@@ -1,0 +1,16 @@
+=== R1897 ===
+128 actual weak special signatures, 128 strong signatures, 128 direct positive-signature projections, 384 forbidden-format/cross-message rejects
+150 frozen bounded-witness maps, 59520 exhaustive nonce choices, 1824 exact same-nonce possibilities
+Finite wrapper and range controls are actual structural tests; ordinary EUF and nonstandard model steps are paper-level arguments.
+=== A1901 ===
+120 raw permuted fixtures, 536 greedy branches, 189 directly signed rejected restrictions, 67 MIN, 53 NEG
+305 exact backward witness/ordinal controls, 240 checked literal maps, 120 false map rejects, 505 real signed child/master pairs
+Toy raw compounds and reflection framing check structure only, not full production K or cryptographic hardness.
+=== G1900 ===
+60 feasible literal fallback responses, 60 earlier ambient MIN conflict paths, 120 exact conflict projections (NEG or earlier MIN)
+60 raw Less-to-signature-pair extractions, 60 fresh literal classifications, 60 dynamic never-sign registry denials
+Finite candidate table, actual Ed25519 signatures with ambient test secret; not production full verifier Cook circuit or real security attack.
+=== L1902 ===
+{'fixtures': 18, 'actual_reifications': 36, 'checked_records': 1344, 'demand_lifts': 43, 'negative_rail_lifts': 18, 'minimum_rail_lifts': 25, 'protected_rejects': 43, 'signature_checks': 36, 'indirect_lifts': 43}
+=== ROOT1903 ===
+PASS 306900 plan classifications; 1764 nonempty events; 2598 covered attack slots; 750 literal tuple-CNF decoder menus; 231 early successes; 25 uncovered positives
