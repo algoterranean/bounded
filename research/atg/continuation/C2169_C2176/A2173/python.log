@@ -1,0 +1,23 @@
+dense chain 6 delta,h,width,opt,cuts,global (0, 2, 2, 2, 64, 7)
+dense chain 16 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 17)
+dense chain 64 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 65)
+dense star (0, 5, 5, 5, 64, 10)
+defect triangle (1, 0, 1, 1, 16, 3)
+random exact arbitrary cuts 2928 zero defect 62 positive defect 18 max additive gap 1
+canonical zero-cut partitions 4124
+disjoint defect triangles components 12 global defect 12 max local defect 1
+defect-only contradiction 0 1 relaxed lift SAT True
+cheap lifted UNSAT 1 original clauses 4
+dense parity defect 16 SAT False h,delta,convolutions 0 1 16
+dense parity defect 16 SAT True h,delta,convolutions 0 1 16
+dense parity defect 64 SAT False h,delta,convolutions 0 1 64
+dense parity defect 64 SAT True h,delta,convolutions 0 1 64
+random syndrome controls 80 SAT 31 FWHT calls 327 max defect 3 lift verified all
+expanded DAG replay 0 0 65 49 54 578f3fd72895c81fb40d2c2fbcb2aae9827937bbfcfc633f48417fb944f34271
+expanded DAG replay 0 1 92 51 54 8c84245b12e6f6c259ca230abf5d09305fb35b56c1e1012ba3131ab11ae96e19
+expanded DAG replay 1 0 92 126 140 f7aa86839a9fa3e286da279a643049dfb770b717fc80ae3f1219778de8dafc0c
+expanded DAG replay 1 1 118 128 140 bf263584c86fc3d36c8d1f97493391eb1096d005c72ceaa62f04cb8ed85f7256
+expanded DAG replay 2 0 118 227 256 1658c07f99bfea171d6ebb227984045a084258b810d47ab9319389605dfb9aae
+expanded DAG replay 2 1 144 229 256 194be61f18c013a18a8275845d86cc70590a878cc8b6655483af2acb207a77d6
+structural DAG replay 8 (True, 10, 2, [538, 26, 75, 29]) 300 1339 1582 99cb287de9af6320e6ae5dec1c9e70df184b70f0268b810c7941a44b86cd29ef
+structural DAG replay 32 (True, 34, 2, [6706, 98, 291, 101]) 924 14419 17686 a9f5b05a97677472b2f19915eea61766a4a47305ce5f76eeafea59a7b01bbb98

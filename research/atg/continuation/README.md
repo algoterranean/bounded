@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2169_C2176 synthesis](C2169_C2176/SYNTHESIS.md) — actual marked internal degree, historical comparator, canonical proof source, and literal branch-record proof.
+
 - [C2161_C2168 synthesis](C2161_C2168/SYNTHESIS.md) — actual certified retraction, object increased-degree transfer, full clock serializer and fresh-key pruning.
 
 - [C2153_C2160 synthesis](C2153_C2160/SYNTHESIS.md) — actual object quantifier transfer, guarded prenex, formed cap and chronology, and conservative shell key.

@@ -1,0 +1,9 @@
+NOTE.md: OK
+DegreeObject.lean: OK
+Controls.lean: OK
+extract.py: OK
+replay_two_stage.sh: OK
+extract.log: OK
+baseline2154.log: OK
+baseline2162.log: OK
+lean.log: OK

@@ -1,0 +1,10 @@
+'L2174.subst_weaken_extend' depends on axioms: [propext, Quot.sound]
+'L2174.stage_subst' depends on axioms: [propext, Quot.sound]
+'L2174.transport_instance' depends on axioms: [propext, Quot.sound]
+'L2174.chain_member' depends on axioms: [propext]
+'L2174.chain_build' depends on axioms: [propext]
+'L2174.chain_subst' depends on axioms: [propext]
+'L2174.proof_transport' depends on axioms: [propext, Quot.sound]
+'L2174.member_transport' depends on axioms: [propext]
+'L2174.full_source_transport' depends on axioms: [propext, Quot.sound]
+{'canonical_packets': 9, 'wrapper_packets': 25, 'physical_steps': 917, 'packed_bits': 1476410, 'sources': 320, 'canonical_fresh': 659, 'semantic_reuses': 160, 'distinct_raw_reuses': 108, 'upgrades': 19, 'fresh_failures': 250, 'complete': 51, 'exact_source_histories': 320, 'validity_reflections': 226}

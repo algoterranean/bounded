@@ -1,0 +1,6 @@
+canonical native states 387 serialized bits 11661473
+static output contract rows 376164
+literal wrapper 3000 99147002 d3153da96183e4069b229ebce170990383b6fdd46e62ad8c3cdc97b929228e1a
+actual F/K 0 0 cut 64 exact complete state chronology [57, 81, 104, 117] literal scan/mv rows checked 259
+actual F/K 15 15 cut 1302 exact complete state chronology [57, 81, 104, 117] literal scan/mv rows checked 259
+actual F/K 24 0 cut 851 exact complete state chronology [57, 81, 104, 117] literal scan/mv rows checked 259

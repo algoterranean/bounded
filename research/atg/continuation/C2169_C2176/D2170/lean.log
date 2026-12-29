@@ -1,0 +1,61 @@
+D2170-Module.lean:97:60: warning: This simp argument is unused:
+  predV
+
+Hint: Omit it from the simp argument list.
+  simp only [embedOpen, ̲appStep1_exact, ̲appY_unary, ̲← ̲mulT_eq,̵p̵r̵e̵d̵V̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2170-Module.lean:125:60: warning: This simp argument is unused:
+  predV
+
+Hint: Omit it from the simp argument list.
+  simp only [embedOpen, ̲appStep1_exact, ̲appY_unary, ̲← ̲mulT_eq,̵p̵r̵e̵d̵V̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2170.pred_zero' depends on axioms: [propext, Quot.sound]
+'D2170.predEven_guarded' depends on axioms: [propext, Quot.sound]
+'D2170.pred_odd' depends on axioms: [propext, Quot.sound]
+'D2170.predGood_half' depends on axioms: [propext, Quot.sound]
+'D2170.predGood_paid' depends on axioms: [propext, Quot.sound]
+'D2170.archived_predGood' depends on axioms: [propext, Quot.sound]
+'D2170.ones_succ' depends on axioms: [propext, Quot.sound]
+'D2170.ones_half' depends on axioms: [propext, Quot.sound]
+'D2170.onesShape_paid' depends on axioms: [propext, Quot.sound]
+'D2170.archived_onesShape' depends on axioms: [propext, Quot.sound]
+'D2170.onesSelf_shape' depends on axioms: [propext, Quot.sound]
+'D2170.onesCap_paid' depends on axioms: [propext, Quot.sound]
+'D2170.archived_onesCap' depends on axioms: [propext, Quot.sound]
+'D2170.marked_half' depends on axioms: [propext, Quot.sound]
+'D2170.marked_len' depends on axioms: [propext, Quot.sound]
+'D2170.marked_shape' depends on axioms: [propext, Quot.sound]
+'D2170.marked_cap' depends on axioms: [propext, Quot.sound]
+'D2170.cappedPositive' depends on axioms: [propext, Quot.sound]
+'D2170.joinDominates' depends on axioms: [propext, Quot.sound]
+'D2170.capHost' depends on axioms: [propext, Quot.sound]
+'D2170.commonBound_source' depends on axioms: [propext, Quot.sound]
+'D2170.fixedOnes_len' depends on axioms: [propext, Quot.sound]
+'D2170.fixedFactor' depends on axioms: [propext, Quot.sound]
+'D2170.wrapEndpoint_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2170.coreLen_source' depends on axioms: [propext, Quot.sound]
+'D2170.fixedLenMul_congr' depends on axioms: [propext, Quot.sound]
+'D2170.wrapperLen_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2170.addSuccLeft_closed' depends on axioms: [propext, Quot.sound]
+'D2170.addComm_closed' depends on axioms: [propext, Quot.sound]
+'D2170.mulSuccLeft_closed' depends on axioms: [propext, Quot.sound]
+'D2170.mulComm_closed' depends on axioms: [propext, Quot.sound]
+'D2170.wrapEndpointLeft_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2170.fixedLenMul_exact' depends on axioms: [propext, Quot.sound]
+'D2170.wrapperLenExact' depends on axioms: [propext, Quot.sound]
+'D2170.markedConventionalLen_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2170.archived_wrapEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2170.archived_markedConventionalLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+(1, 1)
+(1, 1)
+true
+[(1, 1, 1), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+0
+(true, 64)
+(true, 32)
+(true, 120)
+(true, 24)
+(524287, 19, 262143, 365, 365)
