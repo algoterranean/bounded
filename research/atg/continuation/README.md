@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1721_C1728 synthesis](C1721_C1728/SYNTHESIS.md) — conditional external-standard-degree positive full model and protected non-full criteria.
+
 - [C1713_C1720 synthesis](C1713_C1720/SYNTHESIS.md) — external standard-degree target, fixed-verifier obstacles, guarded DAG.
 
 - [C1705_C1712 synthesis](C1705_C1712/SYNTHESIS.md) — paired protected coNP models under OWF or nonuniform SAT hardness; stronger theory partial extensions.

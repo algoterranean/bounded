@@ -1,0 +1,4 @@
+'ROOT1727.adjacent_padding_bound' depends on axioms: [propext, Quot.sound]
+'ROOT1727.code_exp_cutoff' depends on axioms: [propext, Quot.sound]
+'ROOT1727.high_window_advice' depends on axioms: [propext]
+'ROOT1727.padding_transfer' does not depend on any axioms

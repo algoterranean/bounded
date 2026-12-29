@@ -1,0 +1,4 @@
+'A1723.negative_classifier' does not depend on any axioms
+'A1723.hard_neg_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1723.selected_answer_closure' does not depend on any axioms
+'A1723.roster_none' does not depend on any axioms

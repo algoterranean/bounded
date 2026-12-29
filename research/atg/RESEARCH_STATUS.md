@@ -1,3 +1,13 @@
+# Cycle 1728 — Fixed-standard-degree positive full-cut model, conditional on robust advice
+
+- [Loop 1721–1728 synthesis](continuation/C1721_C1728/SYNTHESIS.md), [8 claims](continuation/C1721_C1728/MASTER_CLAIMS.csv), [independent X1728 audit](continuation/C1721_C1728/X1728/AUDIT.md).
+- ROOT1727 exact full principal-cut fixed-standard coNP model iff padded UNSAT ∈ r.o.(NP/n^{o(1)}), fixed verifier/degrees. Sparse geometric advice packing, high subwindows converse. NP≠coNP + this unestablished robust premise gives actual fixed-standard-degree independence over U_b/T₂. No protected all-checker alignment automatically; non-full models not ruled out. This delivers conditional positive endpoint, not bare NP≠coNP.
+- D1721 actual fixed D400 nondet branch timer and NQBPoly_k criterion, dense Resolution anchor; R1725 robust finite-advice removal; Z1726 robust no-advice special case and term-cap diagonal. L1722 L771 internal normalization, finite-window exponents need uniform linear slope.
+- G1724 OWF/EUF-CMA actual globally safe fixed-degree partial protected signature verifier, full coverage and fresh response game open. A1723 non-full FP^NP/adaptive Answer finite immunity criteria and ambient-UNSAT protected start under P≠NP. All positive assumptions explicitly scoped.
+- Continue fixed-standard positive model with weaker credible premises and protected alignment. No remote push.
+
+---
+
 # Cycle 1720 — External standard-degree clarification and guarded verifier obstacles
 
 - [Loop 1713–1720 synthesis](continuation/C1713_C1720/SYNTHESIS.md), [8 claims](continuation/C1713_C1720/MASTER_CLAIMS.csv), [independent X1720 audit](continuation/C1713_C1720/X1720/AUDIT.md).
