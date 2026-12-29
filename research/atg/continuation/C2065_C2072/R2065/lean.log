@@ -1,0 +1,6 @@
+'R2065.sameMask' depends on axioms: [propext, Quot.sound]
+'R2065.constantMass' depends on axioms: [propext, Quot.sound]
+'R2065.safeOrTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2065.transportWitness' does not depend on any axioms
+'R2065.realizedObservation' does not depend on any axioms
+'R2065.failedRosterContradiction' does not depend on any axioms

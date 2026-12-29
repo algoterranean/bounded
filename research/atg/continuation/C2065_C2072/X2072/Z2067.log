@@ -1,0 +1,16 @@
+NOTE.md: OK
+Cover.lean: OK
+check.py: OK
+receipt.py: OK
+replay_receipt.sh: OK
+Lean.log: OK
+Python.log: OK
+Receipt.log: OK
+'Z2067.stop_image_cover' does not depend on any axioms
+'Z2067.proof_consequence' does not depend on any axioms
+'Z2067.split_preserves' does not depend on any axioms
+'Z2067.descriptor_total' does not depend on any axioms
+'Z2067.literal_or_semantic_truth' does not depend on any axioms
+'Z2067.all_descriptors_cover' does not depend on any axioms
+'Z2067.positive_event' does not depend on any axioms
+{'cases': 80, 'cover_checks': 80, 'labels': 233, 'pops': 236, 'partial_cells': 25, 'affine_shrinks': 242, 'dead': 10, 'splits': 79, 'unknown': 2, 'proof_gain': 1, 'actual_chart': 32, 'source_coverage': 32, 'opposite_sign': 1, 'high_image_escape': 1}

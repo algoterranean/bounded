@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2065,1,R,X,Same-code hidden first and unavoidable auxiliary all-witness transport,R2057 L2062,paid delayed SAT-oracle hardness,winning three-round source forces constant-mass direct or all-witness reduction,R2065/NOTE.md
+D2066,1,D,X,Actual less/goal PIND and whole acceptance decomposition,D2058 G2036,actual nonempty object Ax,unconditional Boolean scans local descent and remaining exact index arithmetic,D2066/NOTE.md
+Z2067,1,Z,X,Proof-conditioned affine descriptor cover,Z2059 G2060,globally sound descriptor and affordable cover plus delayed-sign hardness,rare good-first cheap cover for winning source; actual nonlinear receipt fixture,Z2067/NOTE.md
+G2068,1,G,X,Uniform generated accepted proof and goal packets,G2060 G2052,actual valid numeric script and legal plans,formed packet acceptance and forward/back gate plan legality,G2068/NOTE.md
+A2069,1,A,X,Causal first-return witness menu,A2061 L2062,first-return coverage of checked preterminal candidate menu and hard signs,three-round nonwinning under narrower coverage and actual prefix replay,A2069/NOTE.md
+L2070,1,L,X,Finite-support guarded model carrier obstruction,ROOT2063 D624,actual finite-source compiler with represented support bound,unconditional impossibility of preserving guarded finite replay on carrier extension,L2070/NOTE.md
+ROOT2071,1,ROOT,X,Cryptographic general fixed-C carrier obstruction and D degree floor,ROOT2063 C1170 C1178,exponentially secure nonuniform OWF or stated fixed-C alternative,no guarded fixed-C carrier in any such model and exact original D scale exclusion,ROOT2071/NOTE.md
+X2072,1,X,ROOT,Independent audit,R2065 D2066 Z2067 G2068 A2069 L2070 ROOT2071,stated hypotheses only,replay and scope; full ordinary independence open,X2072/AUDIT.md

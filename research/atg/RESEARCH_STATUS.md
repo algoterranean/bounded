@@ -1,3 +1,11 @@
+# Cycle 2072 — Same-code witness transport and carrier-route obstruction
+
+- [Loop 2065–2072 synthesis](continuation/C2065_C2072/SYNTHESIS.md), [eight claims](continuation/C2065_C2072/MASTER_CLAIMS.csv), [X2072 audit](continuation/C2065_C2072/X2072/AUDIT.md), [next focus](continuation/C2065_C2072/NEXT_LOOP.md).
+- R2065 under delayed sign hardness, SAME literal solver distribution forces hidden first SAT witness and constant-mass direct recovery or all-witness transport from auxiliary second raw. Z2067 actual proof-conditioned affine descriptor palette without preassumed affine W2 template; winning source forces cheap-cover mass tiny. A2069 first-return witness menu narrower than global SAT finder, actual pretarget chronology and complete Q evidence.
+- L2070 particular finite-support guarded positive model cannot admit carrier preserving its solver/search. ROOT2071 under exponential nonuniform OWF any fixed-input-degree S_safe model lacks single R(d) carrier; actual original D degree floor in U_FP; C1170/1178 prior reduction, no transfer to ordinary PV nonproof. D2066 actual less/goal PIND and whole proof/goal accepted components; G2068 uniform generated packet acceptance and gate plans. Full D independence still open. 159 new Lean checks final no sorryAx. No push.
+
+---
+
 # Cycle 2064 — First hidden witness obstruction and one-carrier guarded search bridge
 
 - [Loop 2057–2064 synthesis](continuation/C2057_C2064/SYNTHESIS.md), [eight claims](continuation/C2057_C2064/MASTER_CLAIMS.csv), [X2064 audit](continuation/C2057_C2064/X2064/AUDIT.md), [next focus](continuation/C2057_C2064/NEXT_LOOP.md).

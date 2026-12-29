@@ -1,0 +1,5 @@
+'L2070.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2070.support_excludes_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2070.individual_not_aggregate' does not depend on any axioms
+'L2070.carrier_conflict' does not depend on any axioms
+'L2070.first_bad_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
