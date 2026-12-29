@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/G2428/NativeBisectionCode2428.lean:120:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.NativeBisectionCode2428.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeBisectionCode2428.stage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeBisectionCode2428.witness_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeBisectionCode2428.stage_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeBisectionCode2428.witness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

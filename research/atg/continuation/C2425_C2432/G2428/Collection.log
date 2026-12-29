@@ -1,0 +1,6 @@
+'G2420.append_bound' depends on axioms: [propext, Quot.sound]
+'G2420.append_digit_old' depends on axioms: [propext, Quot.sound]
+'G2420.append_digit_last' depends on axioms: [propext]
+'G2420.pack_extend' depends on axioms: [propext, Quot.sound]
+'G2420.sharply_bounded_collection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2420.pack_rows_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

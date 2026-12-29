@@ -1,0 +1,6 @@
+'G2428.size_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.zero_quot' depends on axioms: [propext, Quot.sound]
+'G2428.Bridge.succ_quot' depends on axioms: [propext, Quot.sound]
+'G2428.Bridge.half_quot' depends on axioms: [propext, Quot.sound]
+'G2428.Bridge.open_coord' depends on axioms: [propext, Quot.sound]
+'G2428.Bridge.true_open' depends on axioms: [propext, Classical.choice, Quot.sound]

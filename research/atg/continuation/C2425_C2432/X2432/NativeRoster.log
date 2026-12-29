@@ -1,0 +1,7 @@
+'ATG.PaperII.BatchModel.NativeRoster.row_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.initial_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.actual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.act_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.start_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.NativeRoster.match_step' depends on axioms: [propext, Classical.choice, Quot.sound]

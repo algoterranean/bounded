@@ -1,0 +1,3 @@
+'G2428.fullS2Models_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.sharp_coord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.full_native_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

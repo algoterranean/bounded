@@ -1,0 +1,11 @@
+'ATG.C2430.lowCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2430.upperTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2430.certUpper_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2430.packCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2430.packed_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+NativeVerifier2430.lean:331:6: warning: 'change (∃ a ≤ evalTerm t x, StdTruth p (push a x)) ↔ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.C2430.fixed_bounded_truth_NP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2430.literal_packed_verifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+C2430.literal_packed_verifier' depends on axioms: [propext, Classical.choice, Quot.sound]

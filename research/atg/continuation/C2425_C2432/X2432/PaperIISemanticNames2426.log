@@ -1,0 +1,7 @@
+'ATG.PaperII.SemanticNames2426.chosenCode_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SemanticNames2426.code_roundtrip_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SemanticNames2426.name_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SemanticNames2426.name_eq_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SemanticNames2426.translate_holds_form' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SemanticNames2426.codes_extensional' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SemanticNames2426.chosen_code_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

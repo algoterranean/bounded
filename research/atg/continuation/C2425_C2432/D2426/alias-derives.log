@@ -1,0 +1,3 @@
+'ATG.PaperII.AliasDerives2426.context_up_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasDerives2426.context_sub_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasDerives2426.derives_translate' depends on axioms: [propext, Quot.sound]

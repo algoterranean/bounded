@@ -1,0 +1,15 @@
+research/atg/continuation/C2425_C2432/ROOT2431/AdviceNativeQuotient.lean:30:16: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2425_C2432/ROOT2431/AdviceNativeQuotient.lean:85:13: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.AdviceNative2431.Hull.pick_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.mk_eq' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.Hull.func_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.le_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.term_rep' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.Hull.value_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.open_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.universal_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.Hull.base_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]

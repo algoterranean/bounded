@@ -1,0 +1,6 @@
+StandardBridge2430.lean:11:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.C2430.tuple_roundtrip' depends on axioms: [propext, Quot.sound]
+'ATG.C2430.formed_complement_of_actual' depends on axioms: [propext, Quot.sound]
+'ATG.C2430.actual_bounded_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
