@@ -1,3 +1,12 @@
+# Cycle 1792 — Exact fixed-checker EF boundary, operational transfer, variable-input priority
+
+- [Loop 1785–1792 synthesis](continuation/C1785_C1792/SYNTHESIS.md), [8 claims](continuation/C1785_C1792/MASTER_CLAIMS.csv), [independent X1792 audit](continuation/C1785_C1792/X1792/AUDIT.md).
+- D1785 genuine fixed ordinary local EF code, explicit prefix all-record projection, extension-variable evaluation soundness and paid padding. Paper-level ordinary PV interface closed (not unchanged historical machine-table compiler). ROOT1791 cross-degree paid EF completeness iff nonproof of some fixed Ψ_k; bare P≠NP negative E_K model via L1614, general N_K needs separate negative side. Cook simulation of any PV-provably feasible safety guard even with variable e,p,a forces EF endpoint, eliminating any shortcut by nonstandard code alone.
+- R1787 uniform unary FP^NP hard-taut generation necessary for provable Ψ_k; nonuniform unary advice trivial given bounded outputs, dense exponential hardness can yield generator, no mainstream premise derived. L1786 checked closed menu/conjunction defeats early KPT escape only with genuine closure and projection bound. Z1790 global readout cap issue; prioritize original variable-checker inputs and known variable-input hardness.
+- G1788 checked reversible-coordinate mixing, OWF near-exponential orbit-count obstruction on product inversion family. Z1790 affine quotient bridge row-basis DP with exact marked witness gluing. A1789 conditional restricted circuit-name product, full bounded product no-go, selector and counterexample premises remain. Independent audit 25 Lean (22 axiom-free); all manifests and finite streams passed. No remote push.
+
+---
+
 # Cycle 1784 — Direct fixed-degree coNP via EF and constructive rollback
 
 - [Loop 1777–1784 synthesis](continuation/C1777_C1784/SYNTHESIS.md), [8 claims](continuation/C1777_C1784/MASTER_CLAIMS.csv), [independent X1784 audit](continuation/C1777_C1784/X1784/AUDIT.md).

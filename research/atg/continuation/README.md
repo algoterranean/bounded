@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1785_C1792 synthesis](C1785_C1792/SYNTHESIS.md) — fixed EF cross-degree equivalence, local EF code, unary search and geometric quotient boundaries.
+
 - [C1777_C1784 synthesis](C1777_C1784/SYNTHESIS.md) — EF lower-bound nonproof reduction, affine-orbit causal rollback, short authority layers.
 
 - [C1769_C1776 synthesis](C1769_C1776/SYNTHESIS.md) — strict collection obstruction and safe extra-readout repair.
