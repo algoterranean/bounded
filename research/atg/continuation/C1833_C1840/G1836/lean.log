@@ -1,0 +1,4 @@
+'G1836.mandatory' depends on axioms: [propext]
+'G1836.chain' depends on axioms: [propext, Quot.sound]
+'G1836.endpoint_contradiction' depends on axioms: [propext, Quot.sound]
+'G1836.exterior_monotone' does not depend on any axioms

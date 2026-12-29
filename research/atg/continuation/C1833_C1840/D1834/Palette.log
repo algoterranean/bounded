@@ -1,0 +1,3 @@
+'finite_palette_merge' does not depend on any axioms
+'rank_bound' depends on axioms: [propext]
+'yes_branch' does not depend on any axioms

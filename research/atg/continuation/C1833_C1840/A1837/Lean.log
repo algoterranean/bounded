@@ -1,0 +1,4 @@
+'A1837.different_bound' depends on axioms: [propext, Quot.sound]
+'A1837.different_kind' does not depend on any axioms
+'A1837.no_short' depends on axioms: [propext, Quot.sound]
+'A1837.global_guard' does not depend on any axioms

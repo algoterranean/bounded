@@ -1,0 +1,4 @@
+'MixingLeakage.unique_recovery' does not depend on any axioms
+'MixingLeakage.dominated_sum' depends on axioms: [propext]
+'MixingLeakage.decoder_budget' depends on axioms: [propext]
+'MixingLeakage.independent_budget' does not depend on any axioms

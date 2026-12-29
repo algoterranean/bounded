@@ -1,0 +1,4 @@
+'L1838.intervalTrue' does not depend on any axioms
+'L1838.boundedSelection' depends on axioms: [propext]
+'L1838.normalization' does not depend on any axioms
+'L1838.exclChoice' does not depend on any axioms

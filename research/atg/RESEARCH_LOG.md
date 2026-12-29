@@ -1,3 +1,12 @@
+# Cycle 1840 — Witness resampling leakage, tensor-cut tradeoff, and fixed-code deterministic independence
+
+- [Loop 1833–1840 synthesis](continuation/C1833_C1840/SYNTHESIS.md), [8 claims](continuation/C1833_C1840/MASTER_CLAIMS.csv), [independent X1840 audit](continuation/C1833_C1840/X1840/AUDIT.md).
+- ROOT1839 replaces witness capacity by worst-start likelihood leakage of an actual resampler, with exact erasure bound; ordinary OWF forbids unrestricted small-leakage sampler on subset-preimage SAT family even with arbitrary common reference law. Z1835 low-recipe-entropy refinement instead of retaining huge unsafe witness, explicit fuel for polynomial progress; actual strong backdoor normalizers. L1838 affine reserve-face genuine token mask normalization despite exponential supports; general exact target NP-complete.
+- R1833 actual model-relative joint-streaming tensor-cut barrier m≤s+h log₂d (shared information s, crossings h, bond d), unrestricted whole-input preprocessing unaffected. G1836 mixed positive/negative interval routing with optimal active pivots; A1837 actual long-bound compact label defeats implication of global master safety from all paid-window guards. No unrestricted proof-source coverage.
+- D1834 conditional independence under alternative actual P=NP + EF non-pbounded for some fixed external-degree input-only full-record deterministic SAT statement, via finite standard code bound at tiny input and named verified portfolio; not original variable/internal degree D. Robust subpoly-advice original D transfer conditional, logarithmic advice removable. Independent replay: 27 Lean (14 axiom-free), seven final manifests and all Python streams passed. No push.
+
+---
+
 # Cycle 1832 — Slot-local bottleneck nonce margins and deterministic matrix transfer
 
 - [Loop 1825–1832 synthesis](continuation/C1825_C1832/SYNTHESIS.md), [8 claims](continuation/C1825_C1832/MASTER_CLAIMS.csv), [independent X1832 audit](continuation/C1825_C1832/X1832/AUDIT.md).
