@@ -1,3 +1,12 @@
+# Cycle 2296 — Anchor-relative fallback and genuine lazy source delay
+
+- [Loop 2289–2296 synthesis](continuation/C2289_C2296/SYNTHESIS.md), [eight claims](continuation/C2289_C2296/MASTER_CLAIMS.csv), [X2296 audit](continuation/C2289_C2296/X2296/AUDIT.md), [next focus](continuation/C2289_C2296/NEXT_LOOP.md).
+- ROOT2295: arbitrary current-code/history observations plus easy/hard-anchor-relative regions and bounded residual positives give a finite actual closure-or-recovery procedure. P≠NP alone permits choosing a hard A and all listed Q obligations pass; budget applies only residual. A2293 automatic protected nonmonotone guarded copies and logarithmic 2SAT deletion backdoor.
+- Z2291 actual arbitrary-width homogeneous fallback and residual pumping escape; R2289 adaptive literal code-bit observation with commitment and protected sign restriction. G2292 conditional OWF/PRF seed-blind fresh-index catalogue obstruction, not arbitrary anchor-aware solver.
+- L2294 lazy actual validated wrapper certified independence, no forced prelude or absolute UNSAT certificates, same represented F genuine superpolynomial source delay necessary if noBad and ordinary ¬D. D2290 actual binary fuel finite schedule interface. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2288 — Causal partial native models, full-code canonical closure, witness-validating failure bridge
 
 - [Loop 2281–2288 synthesis](continuation/C2281_C2288/SYNTHESIS.md), [eight claims](continuation/C2281_C2288/MASTER_CLAIMS.csv), [X2288 audit](continuation/C2281_C2288/X2288/AUDIT.md), [next focus](continuation/C2281_C2288/NEXT_LOOP.md).

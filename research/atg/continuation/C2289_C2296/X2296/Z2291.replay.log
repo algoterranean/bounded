@@ -1,0 +1,9 @@
+'Z2291.const_conj' depends on axioms: [propext, Quot.sound]
+'Z2291.both_sign_taut' does not depend on any axioms
+'Z2291.fallback_union' does not depend on any axioms
+'Z2291.promoted_outside' does not depend on any axioms
+'Z2291.residual_rank' depends on axioms: [propext, Quot.sound]
+'Z2291.append_residual' depends on axioms: [propext, Quot.sound]
+literal parser and both constant-witness checks 2340
+hostile exact source passes [(80, (True, False, False), 2), (114, (True, False, False), 2), (140, (True, True, False), 0)] promotions 2 Q challenge checks 36 packed bits 394618
+exact residual escape and former tautological escape blocked 2

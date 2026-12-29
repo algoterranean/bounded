@@ -1,0 +1,7 @@
+'D2290.dec_correct' depends on axioms: [propext, Quot.sound]
+'D2290.dec_length' depends on axioms: [propext]
+'D2290.exhausted' depends on axioms: [propext]
+'D2290.counted_step' depends on axioms: [propext, Quot.sound]
+'D2290.exact_limit' depends on axioms: [propext, Quot.sound]
+'D2290.validated_yes' does not depend on any axioms
+'D2290.inclusive_source_terminal' does not depend on any axioms

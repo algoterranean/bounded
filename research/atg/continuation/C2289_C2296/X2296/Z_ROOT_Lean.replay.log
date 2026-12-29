@@ -1,0 +1,8 @@
+'Root2295.recover_anchor' does not depend on any axioms
+'Root2295.hard_omission' does not depend on any axioms
+'Root2295.checked_easy' does not depend on any axioms
+'Root2295.residual_progress' depends on axioms: [propext]
+'Root2295.strict_budget' depends on axioms: [propext, Quot.sound]
+'Root2295.prefix_conj' does not depend on any axioms
+'Root2295.classification' does not depend on any axioms
+'Root2295.no_recovery_forces_complete' does not depend on any axioms
