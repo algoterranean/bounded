@@ -1,0 +1,7 @@
+'L2094.eligible_legal_large' depends on axioms: [propext]
+'L2094.ineligible_width' depends on axioms: [propext]
+'L2094.one_feasible' depends on axioms: [propext, Quot.sound]
+'L2094.known_correct' depends on axioms: [propext]
+'L2094.correct_mass' depends on axioms: [propext, Quot.sound]
+'L2094.mass_exclusion' depends on axioms: [propext, Quot.sound]
+'L2094.clock_budget' depends on axioms: [propext]

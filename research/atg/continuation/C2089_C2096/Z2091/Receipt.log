@@ -1,0 +1,8 @@
+historical Args/Code/Term/capValue/recValue/evalCode blocks verbatim, standard Nat.size and right-shift adapter
+actual intrinsic Code trees exported: [673, 1531, 1833, 1227, 8549, 295, 195533, 7879]
+actual marked F1/F2 lengths 3913 2242 actual source rank 24
+single-clause optimal forest mass 20185088 bag mass 15728640 capacity 16777216 peak dictionary 60 actual Val PASS
+120 actual positive/dead pairs; each pair of dead preimage clauses compatible, triple exactly covers entire affine image, raw dead key 61 bits
+actual nonempty-separator mass 16515072 without separator 25952256 capacity 16777216 peak 48 PASS
+source F2 projection actual formed receipt 19 base clauses 6 proof rows 2 exact goals width 54 PASS; two malformed rejected
+dead triple to empty actual formed receipt 3 base clauses 5 proof rows 1 exact goals width 4 PASS; two malformed rejected

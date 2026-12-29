@@ -1,3 +1,11 @@
+# Cycle 2096 — Genuine clock first-width floor, shallow algebraic certificates, and multi-candidate replay
+
+- [Loop 2089–2096 synthesis](continuation/C2089_C2096/SYNTHESIS.md), [eight claims](continuation/C2089_C2096/MASTER_CLAIMS.csv), [X2096 audit](continuation/C2089_C2096/X2096/AUDIT.md), [next focus](continuation/C2089_C2096/NEXT_LOOP.md).
+- L2094 exponential SV hardness and exact physical clock: winning unrestricted three-round source must nearly always generate first width above δ d log d on the new literal family. A2093 separator-rank exact decision and shallow algebraic refutation; Z2091 exact affine overlap lattice and bag forest, rank24 valid return without full enumeration. No general arbitrary-source low-width assumption.
+- R2089 sign-independent continuation CNF and conditional proof-specific UNSAT certificate; exact raw transfer and self-size gap. ROOT2095 multi-candidate predecessor cones with actual replay and growing degree cap. D2090 actual order/carry/lex and original lessStep proof components; G2092 complete structural backward receipts and raw witness transfer conditional on emitter equality. General conventional PV₁ independence remains open. No push.
+
+---
+
 # Cycle 2088 — SV hardness calibration, projected certificates and overlap search
 
 - [Loop 2081–2088 synthesis](continuation/C2081_C2088/SYNTHESIS.md), [eight claims](continuation/C2081_C2088/MASTER_CLAIMS.csv), [X2088 audit](continuation/C2081_C2088/X2088/AUDIT.md), [next focus](continuation/C2081_C2088/NEXT_LOOP.md).

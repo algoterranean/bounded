@@ -1,0 +1,6 @@
+'Z2091.union_step' does not depend on any axioms
+'Z2091.union_zero_iff' does not depend on any axioms
+'Z2091.active_lower' depends on axioms: [propext, Quot.sound]
+'Z2091.exact_union_dead' depends on axioms: [propext, Quot.sound]
+'Z2091.overlap_descent' depends on axioms: [propext, Quot.sound]
+'Z2091.source_cover' does not depend on any axioms
