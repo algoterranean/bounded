@@ -1,0 +1,9 @@
+'R2385.and_gate' does not depend on any axioms
+'R2385.or_gate' does not depend on any axioms
+'R2385.guarded_copy' does not depend on any axioms
+'R2385.guarded_outside_write' does not depend on any axioms
+'R2385.split_clause' does not depend on any axioms
+'R2385.onehot_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2385.prefix_or' depends on axioms: [propext, Quot.sound]
+'R2385.pad_arithmetic' depends on axioms: [propext, Quot.sound]
+'R2385.block_budget' depends on axioms: [propext, Quot.sound]

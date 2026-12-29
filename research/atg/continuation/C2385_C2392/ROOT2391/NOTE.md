@@ -1,0 +1,51 @@
+# ROOT2391 — Case-neutral weak-hierarchy representation-invariant independence
+
+## Main strengthening
+
+The previous report presented two separate branches: under external P=NP, the original Paper I positive nonproof and standard soundness give two-sided independence in the specified proper weak hierarchy; under external P≠NP plus PCM or IO-US, Paper II gives both nonproofs at the polynomial-time endpoint. Combining these results **eliminates the assumption P≠NP entirely for the weak hierarchy, conditional on the auxiliary retrieval/count premise**. The same case-neutral logic extends to the whole representation family where ROOT2383 and A2382 both apply.
+
+Let D be exactly `PaperI.OrdinaryVerifier.OrdinaryTDecFormula`, also the sentence in the conclusion of `ATG.PaperII.OrdinaryTV0Independence1070.old_tv0_nonproof_neg_from_PCM`. Let W be V⁰, any of the proper rational bare trace stages or their deductive union, or a single fixed-prime modular lower/anchor/proper upper stage in the precise old language whose theorem set is included in TV⁰. Use the optional true-universal extensions only where a separate positive-model preservation result verifies them.
+
+Then **PCM ⇒ (W ⊬ D and W ⊬ ¬D).**
+
+Similarly with IO-US instead of PCM. **The proof requires neither P=NP nor P≠NP.** This is not a claim that PCM itself is true or follows from P≠NP. P=NP would imply IO-US in standard complexity theory by the usual uniform decision-to-search witness extraction, so the premise is compatible with the equality world too.
+
+### Direct exact old-language proof
+
+1. Paper I `ordinary_actual_full_subpower_nonproof` supplies unconditionally the positive nonproof. For the bare proper union use `hard_bare_union_joint_nonproof`, component 2.1. For each proper stage use `bare_stage_subset` and proof monotonicity; for V⁰ use its axiom inclusion. For every fixed prime p use `ordinary_TDec_anchored_union_nonproof p q`, choosing a different prime q, and the actual lower/anchor/upper inclusion maps. No proof that all primes' union is proper.
+2. Paper II `actual_pcm_tv0_model` and `old_tv0_nonproof_neg_from_PCM` require only PCM, **not PneqNP**. They produce an actual TV⁰ model satisfying the SAME old formula D, including both genuine terminal polarities. This alone precludes a TV⁰ proof of ¬D. `actual_ious_implies_pcm` supplies the alternate sufficient premise.
+3. Every bare proper stage and its union is included in TV⁰: each V0 axiom is an axiom of TV⁰, and each `BGrant a d` is true in every TV⁰ model by `TV0_BGrant`; invoke `proofIncl_iff_models`. For modUpper p a d with a<d use `upper_proof_mono p a d 1 1` and `B_one_upper_endpoint` for positive p. For modLower use anchor inclusion; modAnchor included in upper. Therefore if W proved ¬D, TV⁰ would prove ¬D, contradiction. Combine with step 1. No standard truth premise appears.
+
+The exact source references and integration candidate are in NativeConsequence.lean.draft. Its imports are frozen-source Mathlib-dependent files; this new integration source was not kernel-replayed here. The already checked original theorem statements are named and the new mathematical inference is explicit. Checks.lean independently kernel-verifies the generic nonproof inclusion and case-neutral combination logic.
+
+### Case-neutral representation transfer theorem
+
+For a family of presentations (D_i) satisfying ROOT2383 conditions in a fixed weak hull W, assume standard truth of each (D_i) exactly P=NP. For some stronger theory (T_i) and same-language proof transfer (W\subseteq T_i), suppose a sufficient premise B gives independence of (D_i) in (T_i) conditional on P≠NP (or gives the positive model directly). Then B **alone** gives independence of every (D_i) in W:
+
+- Positive nonproof is unconditional by ROOT2383, with a single D_i-negative model for all countably many covered presentations in that W.
+- If standard P=NP, standard soundness excludes proof of ¬D_i.
+- If standard P≠NP, B and the stronger conditional theorem exclude a proof of ¬D_i in T_i, hence also in W.
+
+This does not even require establishing the stronger theorem's positive model branch without P≠NP; the external two-case argument uses the previous theorem exactly as stated. If under B there is directly a common (U_{FP}) positive model (as Z2387/G2388 are checking for PCM) and the A2382 paid transfers apply to all presentations with verified corresponding old-language interpretations, the same positive model satisfies every (D_i) in the family, while ROOT2383 supplies one common opposite weak model. In either proof direction, multiple representations require explicit proof/language interfaces: standard truth equivalence alone does not move a proof between weak languages.
+
+**Immediate corollaries within their stated model scopes:** PCM alone (and IO-US alone); IO-A-US alone for compatible old/binary weak theory translations admitting the prior U_FP model and A2382 proof interfaces; a specified deterministic SAT finite iterated-log runtime envelope alone for formulations covered by the former full-cut model and actual lower-language translation. The last two premises are still strong non-consensus hypotheses; the weak-theory transfer is conditional on the verified language interfaces, not automatic for every SAT formulation.
+
+**Conditional-to-unconditional reduction:** if a future proof establishes D_i independence in W from P≠NP alone for a ROOT2383-covered standard-equivalent D_i, unconditional independence of D_i in W follows by splitting the two standard truth possibilities. This observation is exact, but the P≠NP branch remains missing. This reduction doesn't make the open branch easier or assert either complexity case.
+
+## Significance and novelty
+
+The weakness of the previous claims was that the report stated extra PCM/IO-US together with P≠NP even for W, although the unconditional weak negative model already supplies the missing polarity. We can now strengthen specifically the weak hierarchy: independence conditional on a **single retrieval/count premise that makes no assumption whatsoever about the truth of P versus NP**. Across the covered representation family the proof is case-neutral and not a single code artifact. The result is a clean synthesis of prior theorems and the new invariance, not a newly discovered lower-bound proof. At full TV⁰/PV₁, where the unconditional negative model is absent, we do not remove the original P≠NP hypothesis; no unconditional conventional independence is obtained.
+
+## Verification
+
+Existing imported source statements were inspected in the local archive. Kernel-checked generic proof transport in Checks.lean uses only ordinary theorem predicates, not extensional standard-equivalence. NativeConsequence.lean.draft is a source integration candidate based on exact old-language theorem names; it has not been compiled because the large project .olean/Mathlib dependency build is not available in the current loop. Separate exact source and compiler audits are in Z2387, G2388, D2386. No publish/push.
+
+Portable replay source inventory freshly verifies all 2226 audited ATG and 516 exact PNP modules; the requested existing source replay closure contains 1716 modules. This verifies sources and graph only, not a fresh kernel build. The new source-integration candidate remains explicitly a draft.
+
+## Cross-result strengthening after G2388/Z2387
+
+G2388 identifies the archival exact coordinate lemma for *all old pure bounded-number matrices* evaluated with represented arbitrary number/string environments, and establishes their true universal closures in the same positive PCM TV⁰ model. This supplies the previously optional U_old^b interface of the original anchored proper unions: the model has V⁰, every BGrant (TV0_BGrant), each separately fixed prime-power nativeOnly (TV0_satisfies_nativeOnly, using p^e>0) and every true universal old bounded matrix (all_old_bounded_env plus listModel/stdCanonical correspondence). Thus the complete single-prime **anchoredProperUnion p** from PaperIOrdinaryInterpreterTransfer, not merely its bare subtheory, satisfies D in that same PCM model. Paper I supplies the ¬D model unconditionally for this exact anchored union (p fixed prime, distinct q). Therefore PCM alone or IO-US alone gives independence there, including the optional true pure bounded-number axioms. Neither proof claims independence for multiple-prime union or every theory below PV₁. No all-true bounded *binary string quantifiers* or arbitrary first-order true bounded extension is inferred from old unary boundedness.
+
+The binary source audit Z2387 uses previously checked universal_open and coordinate equality, plus ordinary Cobham completeness of the formed polynomial-time basis, to expand the same canonical PCM model to every fixed true universal-open FP identity. Its exact standard-code-to-Qnum bridge is an external codec argument with finite controls, not a new object proof. Consequently under the originally specified PCM (or IO-US) and P≠NP, actual literal D is independent even in U_FP **and any included bare PV₁ presentation on the verified interface**, when the model/codec bridge is used. Under A2382's paid reduction/transport hypotheses, the same positive model satisfies all D_i in the covered family; only a map from new representation to original is needed for positive-model transfer. In standard arithmetic every such standard-equivalent D_i is false under P≠NP, so conditional independence also holds across the covered family. In the covered weak theories where ROOT2383 has independently supplied negative models and the old-language positive-model interpretations are explicit, the PCM-only case-neutral independence applies to each such D_i. This is not an unrestricted formula-invariance claim.
+
+Source verifier fixes from R2385: the old archive's prefix_totalI, pad_totalI, MRecordAt, native_prefix_raw_compilerI and hardCompiler_correct supply explicit represented historical prefix CNF construction and its correctness. Thus the audit's earlier concern about relying only on polynomial size does not establish a gap in the inherited proof interface; R2385 independently corroborates it in a fixed-block subclass. The old full dependency graph was verified but not rebuilt during this loop.

@@ -1,0 +1,5 @@
+'A2390.capped_graph_step' depends on axioms: [propext, Quot.sound]
+'A2390.gain_linear' depends on axioms: [propext, Quot.sound]
+'A2390.compare_old' depends on axioms: [propext, Quot.sound]
+'A2390.overhead' depends on axioms: [propext, Quot.sound]
+'A2390.degree_before_inputs' does not depend on any axioms

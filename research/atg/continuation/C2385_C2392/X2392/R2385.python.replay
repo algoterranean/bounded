@@ -1,0 +1,7 @@
+actual prefix T 0 packed trace bits 27 variables 46 fixed raw bits 54433 clauses 81
+actual prefix T 1 packed trace bits 77 variables 305 fixed raw bits 2849848 clauses 949
+actual prefix T 2 packed trace bits 157 variables 784 fixed raw bits 19031029 clauses 2602
+actual fixed-block prefix lifts 3 raw bits 21935310 all packed one-bit mutations 261
+actual search prefix T 1 packed trace bits 51 variables 204 fixed raw bits 1392511
+actual search prefix T 2 packed trace bits 97 variables 507 fixed raw bits 8745295
+actual search prefix lifts 2 raw bits 10137806 packed bit mutations 148

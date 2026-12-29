@@ -1,0 +1,54 @@
+/- Source-integration candidate, NOT replayed in the present loop.
+   The archived project dependency build was unavailable; this draft may
+   also need ordinary elaboration adjustments. No added mathematical PCM
+   or PneqNP premise is required for its stated proof. -/
+import PaperIHardProperUnion
+import PaperIOrdinaryPrimeStages
+import PaperIIOrdinaryTV0Independence1070
+
+namespace PaperI.CaseNeutralNative2391
+open ATG.TwoSorted ATG.TwoSorted.FullFormula ATG.MonotoneTV0
+open PaperI.OrdinaryVerifier PaperI.HardNative PaperI.OrdinaryInterpreterTransfer
+open ATGPaperIIIInterpreterSchedule ATGPaperIIIInterpreterGrant
+open ATGPaperIIIInterpreterSyntacticChain ATGPaperIIIInterpreterModularStages
+open ATG.PaperII ATG.PaperII.OrdinaryTV0Independence1070
+open PCMClosure PCMFinite PCMFiniteModel PCMClockedChecker
+noncomputable section
+
+theorem bare_union_in_TV0 : ProofIncl bareProperUnion TV0Axiom := by
+  apply (proofIncl_iff_models _ _).mpr
+  intro M hM z hz n s
+  rcases hz with hv | ⟨a,d,ha,had,rfl⟩
+  · exact hM _ (Or.inl hv) n s
+  · exact TV0_BGrant M hM a d n s
+
+theorem pcm_weak_independence (W : Theory)
+    (hweak : ¬Provable W OrdinaryTDecFormula)
+    (hinc : ProofIncl W TV0Axiom)
+    (pcm : PCM V FP PS H PC) :
+    ¬Provable W OrdinaryTDecFormula ∧
+      ¬Provable W (.not OrdinaryTDecFormula) :=
+  ⟨hweak,fun hn => old_tv0_nonproof_neg_from_PCM pcm (hinc _ hn)⟩
+
+theorem bare_union_independent_PCM_only (pcm:PCM V FP PS H PC) :
+    ¬Provable bareProperUnion OrdinaryTDecFormula ∧
+      ¬Provable bareProperUnion (.not OrdinaryTDecFormula) :=
+  pcm_weak_independence _ hard_bare_union_joint_nonproof.2.1 bare_union_in_TV0 pcm
+
+theorem proper_stage_independent_PCM_only (pcm:PCM V FP PS H PC)
+    (a d : Nat) (ha:0<a) (had:a<d) :
+    ¬Provable (interpreterStage a d) OrdinaryTDecFormula ∧
+      ¬Provable (interpreterStage a d) (.not OrdinaryTDecFormula) := by
+  have h:=bare_union_independent_PCM_only pcm
+  exact ⟨fun hd=>h.1 (derives_mono (bare_stage_subset a d ha had) hd),
+    fun hd=>h.2 (derives_mono (bare_stage_subset a d ha had) hd)⟩
+
+theorem V0_independent_PCM_only (pcm:PCM V FP PS H PC) :
+    ¬Provable V0.Axiom OrdinaryTDecFormula ∧
+      ¬Provable V0.Axiom (.not OrdinaryTDecFormula) := by
+  have h:=bare_union_independent_PCM_only pcm
+  exact ⟨fun hd=>h.1 (derives_mono (fun _ hv=>Or.inl hv) hd),
+    fun hd=>h.2 (derives_mono (fun _ hv=>Or.inl hv) hd)⟩
+
+end
+end PaperI.CaseNeutralNative2391

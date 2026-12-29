@@ -1,0 +1,8 @@
+'D2386.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2386.slot_inj' depends on axioms: [propext, Quot.sound]
+'D2386.combine_bounded' depends on axioms: [propext, Quot.sound]
+'D2386.reserved_named' depends on axioms: [propext, Quot.sound]
+'D2386.stage_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2386.countable_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2386.selected_pullback' depends on axioms: [propext, Quot.sound]
+'D2386.family_refute' does not depend on any axioms
