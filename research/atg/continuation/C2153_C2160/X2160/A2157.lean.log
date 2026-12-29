@@ -1,0 +1,5 @@
+'A2157.quotient_sum_label' does not depend on any axioms
+'A2157.normalized_zero' depends on axioms: [propext]
+'A2157.union_shift' does not depend on any axioms
+'A2157.affine_hull_sum' does not depend on any axioms
+'A2157.guard_or_split' does not depend on any axioms

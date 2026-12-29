@@ -1,0 +1,64 @@
+StepMap.lean:90:15: warning: This simp argument is unused:
+  pairs_append
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵l̵e̵f̵t̵P̵a̵i̵r̵,̵p̵a̵i̵r̵s̵_̵a̵p̵p̵e̵n̵d̵,̵p̵a̵i̵r̵s̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵s̲i̲m̲p̲ ̲[̲l̲e̲f̲t̲P̲a̲i̲r̲,̲ ̲p̲a̲i̲r̲s̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StepMap.lean:90:34: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵l̵e̵f̵t̵P̵a̵i̵r̵,̵p̵a̵i̵r̵s̵_̵a̵p̵p̵e̵n̵d̵,̵p̵a̵i̵r̵s̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵s̲i̲m̲p̲ ̲[̲l̲e̲f̲t̲P̲a̲i̲r̲,̲ ̲p̲a̲i̲r̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲p̲a̲i̲r̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StepMap.lean:96:25: warning: This simp argument is unused:
+  List.set
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵i̵h̵,̵L̵i̵s̵t̵.̵s̵e̵t̵]̵s̲i̲m̲p̲ ̲[̲i̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StepMap.lean:102:22: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp[̵i̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StepMap.lean:255:20: warning: unused variable `hv1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StepMap.lean:255:39: warning: unused variable `hv2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2156.preCost_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.phase_budget' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.qShape_poly' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.clockShape_poly' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.wireBody_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.body_pair' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.paired_read_actual' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.init5_exact' does not depend on any axioms
+'ATG.G2156.seekSentinel_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.eraseLeft_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.clearPaid_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.clearPaid_linear' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.step_live_actual' depends on axioms: [propext]
+'ATG.G2156.input_lt4' does not depend on any axioms
+'ATG.G2156.source_rule_eq' depends on axioms: [propext]
+'ATG.G2156.wrapper_rule_eq' depends on axioms: [propext]
+'ATG.G2156.wrapper_rule_mid' depends on axioms: [propext]
+'ATG.G2156.native_stay_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.native_emit_step' depends on axioms: [propext]
+'ATG.G2156.source_apply' does not depend on any axioms
+'ATG.G2156.mapped_first_apply' does not depend on any axioms
+'ATG.G2156.set_self_getD' depends on axioms: [propext]
+'ATG.G2156.mapped_second_apply' depends on axioms: [propext]
+'ATG.G2156.pairs_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2156.leftPair_append' depends on axioms: [propext]
+'ATG.G2156.set_at_prefix' depends on axioms: [propext]
+'ATG.G2156.source_scan' depends on axioms: [propext]
+'ATG.G2156.wrapper_scan' depends on axioms: [propext]
+'ATG.G2156.pre_stay' depends on axioms: [propext]
+'ATG.G2156.pre_emit' depends on axioms: [propext]

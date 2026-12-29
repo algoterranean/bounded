@@ -1,0 +1,41 @@
+'D2154.cap_small' depends on axioms: [propext, Quot.sound]
+'D2154.cap_large' depends on axioms: [propext, Quot.sound]
+'D2154.cap_bound' depends on axioms: [propext, Quot.sound]
+'D2154.cap_lower' depends on axioms: [propext, Quot.sound]
+'D2154.cap_mono' depends on axioms: [propext, Quot.sound]
+'D2154.cap_nested' depends on axioms: [propext, Quot.sound]
+'D2154.capStep_exact' depends on axioms: [propext, Quot.sound]
+'D2154.capped_bound' depends on axioms: [propext, Quot.sound]
+'D2154.capped_zero' depends on axioms: [propext, Quot.sound]
+'D2154.capped_even' depends on axioms: [propext, Quot.sound]
+'D2154.capped_odd' depends on axioms: [propext, Quot.sound]
+'D2154.capped_half' depends on axioms: [propext, Quot.sound]
+'D2154.addR_closed' depends on axioms: [propext, Quot.sound]
+'D2154.addL_closed' depends on axioms: [propext, Quot.sound]
+'D2154.add_mono' depends on axioms: [propext, Quot.sound]
+'D2154.mulR_closed' depends on axioms: [propext, Quot.sound]
+'D2154.mulL_closed' depends on axioms: [propext, Quot.sound]
+'D2154.mul_mono' depends on axioms: [propext, Quot.sound]
+'D2154.capValue_congr' depends on axioms: [propext, Quot.sound]
+'D2154.cap_mul_inside' depends on axioms: [propext, Quot.sound]
+'D2154.cappedMono_half' depends on axioms: [propext, Quot.sound]
+'D2154.cappedMono_paid' depends on axioms: [propext, Quot.sound]
+'D2154.cappedMono_at' depends on axioms: [propext, Quot.sound]
+'D2154.cappedNested_half' depends on axioms: [propext, Quot.sound]
+'D2154.cappedNested_paid' depends on axioms: [propext, Quot.sound]
+'D2154.cappedNested_at' depends on axioms: [propext, Quot.sound]
+'D2154.capAttainedLower_source' depends on axioms: [propext, Quot.sound]
+'D2154.capAttainedTransfer_source' depends on axioms: [propext, Quot.sound]
+'D2154.archived_capMono' depends on axioms: [propext, Quot.sound]
+'D2154.archived_capNested' depends on axioms: [propext, Quot.sound]
+'D2154.archived_capAttainedTransfer' depends on axioms: [propext, Quot.sound]
+(1, 1)
+(1, 1)
+true
+[(1, 1, 1), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+0
+(true, 350)
+(true, 2880)
+(true, 980)
+(true, 2880)
+(365, 365)

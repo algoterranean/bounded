@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2153_C2160 synthesis](C2153_C2160/SYNTHESIS.md) — actual object quantifier transfer, guarded prenex, formed cap and chronology, and conservative shell key.
+
 - [C2145_C2152 synthesis](C2145_C2152/SYNTHESIS.md) — actual native canonical wrapper, internal paid clock, exact formed witness maps, and empty-receipt semantics.
 
 - [C2137_C2144 synthesis](C2137_C2144/SYNTHESIS.md) — key-only proof-source quotients, complete receipt soundness, actual moment packets and exact period reduction.

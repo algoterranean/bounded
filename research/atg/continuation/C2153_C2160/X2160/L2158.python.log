@@ -1,0 +1,1 @@
+{'formulas': 482, 'assignment_projects': 1707, 'canonical_assignments': 1027, 'actual_lifts': 245, 'eliminated_vertices': 336, 'nonfunctional_vertices': 37, 'pure_vertices': 171, 'idempotence': 482, 'shell_cases': 8, 'shell_gates': 162, 'raw_bits': 76664, 'key_bits': 512, 'genuine_Q1': 8, 'genuine_Q2': 8, 'physical_steps': 68, 'packed_bits': 870446}

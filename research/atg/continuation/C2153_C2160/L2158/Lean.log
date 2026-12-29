@@ -1,0 +1,6 @@
+'L2158.project_solution' does not depend on any axioms
+'L2158.lift_total' does not depend on any axioms
+'L2158.weakened_total' does not depend on any axioms
+'L2158.two_lifts' does not depend on any axioms
+'L2158.chooseValue_ok' depends on axioms: [propext]
+'L2158.subsumption_sat' does not depend on any axioms
