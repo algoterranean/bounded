@@ -1,0 +1,4 @@
+'ROOT1735.nonce_cap' depends on axioms: [propext]
+'ROOT1735.retained_component_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1735.rank_promotion_lex' depends on axioms: [propext, Quot.sound]
+'ROOT1735.conflict_scan_safety' does not depend on any axioms

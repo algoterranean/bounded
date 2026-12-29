@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1729_C1736 synthesis](C1729_C1736/SYNTHESIS.md) — robust protection alignment and rank-selective signing rollback.
+
 - [C1721_C1728 synthesis](C1721_C1728/SYNTHESIS.md) — conditional external-standard-degree positive full model and protected non-full criteria.
 
 - [C1713_C1720 synthesis](C1713_C1720/SYNTHESIS.md) — external standard-degree target, fixed-verifier obstacles, guarded DAG.

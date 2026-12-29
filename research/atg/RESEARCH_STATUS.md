@@ -1,3 +1,12 @@
+# Cycle 1736 — Aligned protection and static-corpus fixed-degree signature model
+
+- [Loop 1729–1736 synthesis](continuation/C1729_C1736/SYNTHESIS.md), [8 claims](continuation/C1729_C1736/MASTER_CLAIMS.csv), [independent X1736 audit](continuation/C1729_C1736/X1736/AUDIT.md).
+- L1733: existing robust safe-verifier windows imply robust absolute proof easiness OR aligned common protected bank in fixed-standard-degree positive full U_b model. Conditional on unproved robust premise and ¬RP for protected branch, not bare NP≠coNP.
+- ROOT1735 static rank rollback under OWF and short EUF signatures covers EVERY legal F in public base FP hull with one model-safe fixed-degree verifier, common ambient-SAT protected anchor. New signature/witness-derived raw F not globally covered. G1729 full adaptive variable-degree rollback; fixed degree requires nonce leakage/naming repair, no succinct extraction shortcut.
+- A1730 arbitrary-depth dual DAG, Z1734 common-target checked relative proof closure, D1732 real append-stable native teacher for restricted refuter, R1731 CLO24 intuitionistic witness/classical gap. No unrestricted standard-degree positive model under common hardness premises yet. Continue external degree priority. No push.
+
+---
+
 # Cycle 1728 — Fixed-standard-degree positive full-cut model, conditional on robust advice
 
 - [Loop 1721–1728 synthesis](continuation/C1721_C1728/SYNTHESIS.md), [8 claims](continuation/C1721_C1728/MASTER_CLAIMS.csv), [independent X1728 audit](continuation/C1721_C1728/X1728/AUDIT.md).
