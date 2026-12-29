@@ -1,0 +1,7 @@
+'Z2395.andExact' does not depend on any axioms
+'Z2395.notExact' does not depend on any axioms
+'Z2395.forbidExact' does not depend on any axioms
+'Z2395.prefixProjection' depends on axioms: [propext]
+'Z2395.validChallenge' does not depend on any axioms
+'Z2395.boundExpansion' depends on axioms: [propext, Quot.sound]
+'Z2395.standardPositive' does not depend on any axioms

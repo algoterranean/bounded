@@ -1,0 +1,9 @@
+'D2394.gate_or' does not depend on any axioms
+'D2394.or_to_nae_forward' does not depend on any axioms
+'D2394.or_to_nae_reverse' does not depend on any axioms
+'D2394.triangle_forward' does not depend on any axioms
+'D2394.triangle_reverse' does not depend on any axioms
+'D2394.pair_colors' does not depend on any axioms
+'D2394.prefix_or' depends on axioms: [propext, Quot.sound]
+'D2394.clause_prefix_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2394.witness_transfer' does not depend on any axioms

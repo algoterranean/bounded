@@ -1,0 +1,11 @@
+Checks.lean:30:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2393.monotone_gap' depends on axioms: [propext, Quot.sound]
+'R2393.sorted_all_groups' depends on axioms: [propext, Quot.sound]
+'R2393.group_strict' depends on axioms: [propext, Quot.sound]
+'R2393.conflict_free_extract' depends on axioms: [propext]
+'R2393.or_gate' does not depend on any axioms
+'R2393.prefix_or' depends on axioms: [propext, Quot.sound]
+'R2393.pad_arithmetic' depends on axioms: [propext, Quot.sound]
+'R2393.conditional_case_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]

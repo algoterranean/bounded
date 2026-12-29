@@ -1,0 +1,12 @@
+historical tokens 0 clique k 1 vertices 1 actual graph bits 6 clique hits 1
+historical tokens 2 clique k 3 vertices 9 actual graph bits 96 clique hits 0
+historical tokens 5 clique k 6 vertices 36 actual graph bits 1341 clique hits 1
+historical tokens 10 clique k 11 vertices 121 actual graph bits 14776 clique hits 0
+historical tokens 9 clique k 10 vertices 100 actual graph bits 10113 clique hits 2
+historical tokens 15 clique k 16 vertices 256 actual graph bits 65811 clique hits 1
+historical tokens 12 clique k 13 vertices 169 actual graph bits 28746 clique hits 1
+historical tokens 13 clique k 14 vertices 196 actual graph bits 38629 clique hits 1
+historical→clique valid lifts 9 reverse genuine cliques 7 marked graph bits 159518
+clique→historical actual witness cases 337 genuine lifts and padding variants 55 marked historical bits 451715
+malformed controls 8
+non-onehot actual reverse witness cases 32
