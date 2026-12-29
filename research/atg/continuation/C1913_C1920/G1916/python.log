@@ -1,0 +1,3 @@
+10 actual signed NEG contrary witnesses; 2036 actual exact signed MIN predecessor/comparator contrary witnesses; 2046 total candidate replacements.
+10 actual terminal MIN-zero controls; 10 discarded exact signed literal/pair real-log freshness controls.
+Actual marked parser and Less syntax, deterministic Ed25519 literal signatures; no arbitrary-native checker, full security, or independence assertion from tests.

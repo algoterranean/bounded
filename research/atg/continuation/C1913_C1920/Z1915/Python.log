@@ -1,0 +1,1 @@
+{'raw_aliases': 12, 'raw_witness_maps': 48, 'raw_length_equal': 12, 'pad_cases': 296, 'pad_rank_checks': 200, 'patch_cases': 2000, 'patch_repairs': 99, 'raw_changes_before_patch': 77, 'earlier_core_stability': 77, 'alias_repeat_repairs': 2, 'native_alias_runs': 24, 'native_core_matches': 18, 'native_steps': 1320, 'strict_switch_obstruction': 1}

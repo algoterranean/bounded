@@ -1,0 +1,2 @@
+verified generic evaluation fixtures 768 nodes 4869 rejected false/forward-reference mutations 8330
+{'pow_checks': 40960, 'early_checks': 12353, 'cofinal_length_checks': 196, 'total_record_checks': 45}

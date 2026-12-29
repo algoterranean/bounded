@@ -1,0 +1,5 @@
+'Z1915.switch_literal' does not depend on any axioms
+'Z1915.relative_sign' does not depend on any axioms
+'Z1915.inverse_switch' does not depend on any axioms
+'Z1915.neutral_pad' depends on axioms: [propext, Quot.sound]
+'Z1915.core_alias_lift' does not depend on any axioms

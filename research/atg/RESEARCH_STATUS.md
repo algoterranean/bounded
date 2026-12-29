@@ -1,3 +1,11 @@
+# Cycle 1920 — Variable-degree coNP re-audit and true Π₂ upper-theory boundary
+
+- [Loop 1913–1920 synthesis](continuation/C1913_C1920/SYNTHESIS.md), [8 claims](continuation/C1913_C1920/MASTER_CLAIMS.csv), [independent X1920 audit](continuation/C1913_C1920/X1920/AUDIT.md), [next focus](continuation/C1913_C1920/NEXT_LOOP.md).
+- L1918 re-audits ROOT1703 exact operational internal unary-degree NCO_op/safe standard iff NP=coNP. Unconditional all-model existential-open extension and Π₂-open conservation for T universal-open LPV⊇PV, hence conditional independence PV and U_FP under solely NP≠coNP. Classical KP/Oliveira/Alam–Moniri antecedents closely related; modest precise formulation, not fixed-standard-degree or original D. ROOT1919 unprotected e.c. U_FP recursively closed/bounded-elementary/true Π₂ via actual trace reflection; one true Π₂-open recursive refuter totality axiom under separation rules out original D or NCO; explicit brute-trace totality unprovable variable cases (not D independence).
+- D1914 actual neutral tautological padding native alias, Z1915 literal switch quotient and affine pad compensation; original exact records and clock, conditional canonical-key visibility only. A1917 ordinary uniform OWF/EUF fresh-image arbitrary policy coverage obstacle and independent protected slot promotion. G1916 exponential counterexample-driven MIN repair despite 2 rounds and no freshness erasure. R1913 conditional virtual signing, witness stripping and ranked polarity extension. No new unrestricted D/fixed K independence. No push.
+
+---
+
 # Cycle 1912 — Adaptive and collective debt, recursive reification MIN, raw-key-only replay
 
 - [Loop 1905–1912 synthesis](continuation/C1905_C1912/SYNTHESIS.md), [8 claims](continuation/C1905_C1912/MASTER_CLAIMS.csv), [independent X1912 audit](continuation/C1905_C1912/X1912/AUDIT.md), [next focus](continuation/C1905_C1912/NEXT_LOOP.md).

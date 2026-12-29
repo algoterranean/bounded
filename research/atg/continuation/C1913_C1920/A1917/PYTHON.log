@@ -1,0 +1,3 @@
+70 fixed-root NEG reduction fixtures, 70 positive reduction fixtures, 1120 actual preimage assignment checks
+280 adaptive fresh-root promotions, 280 strictly earlier target projections, 770 genuine signed child/master records
+Toy permutation is invertible by known table; these checks validate reductions and role bookkeeping, not OWF hardness.

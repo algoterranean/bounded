@@ -1,0 +1,3 @@
+32 frozen short-witness continuation maps, 7680 hidden nonce choices, 236 worst-case recovery values
+7680 actual virtual Ed25519 signature verifications, 720 actual later dependent signature verifications across three stages
+Finite range test freezes later randomness, discards private virtual token and conditions only through retained short witness; no cryptographic hardness/model claims from toy controls.

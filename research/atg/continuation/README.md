@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1913_C1920 synthesis](C1913_C1920/SYNTHESIS.md) — variable-degree coNP independent audit and true Π₂ boundary.
+
 - [C1905_C1912 synthesis](C1905_C1912/SYNTHESIS.md) — adaptive collective debt and recursive safe reification.
 
 - [C1897_C1904 synthesis](C1897_C1904/SYNTHESIS.md) — future-demand compatibility obstruction and actual witness-advice threshold.
