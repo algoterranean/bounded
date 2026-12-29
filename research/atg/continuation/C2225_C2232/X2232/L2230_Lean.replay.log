@@ -1,0 +1,7 @@
+'L2230.transcript_rectangle' depends on axioms: [propext]
+'L2230.count_fixed' depends on axioms: [propext]
+'L2230.private_product' depends on axioms: [propext]
+'L2230.representative_valid' does not depend on any axioms
+'L2230.advice_union' does not depend on any axioms
+'L2230.short_mass' depends on axioms: [propext, Quot.sound]
+'L2230.truncated_mismatch' does not depend on any axioms

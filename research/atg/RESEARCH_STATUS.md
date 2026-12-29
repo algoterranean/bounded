@@ -1,3 +1,12 @@
+# Cycle 2232 — Puzzle-derived sampler anchors, distributional local-bag gluing, algebraic negative receipts
+
+- [Loop 2225–2232 synthesis](continuation/C2225_C2232/SYNTHESIS.md), [eight claims](continuation/C2225_C2232/MASTER_CLAIMS.csv), [X2232 audit](continuation/C2225_C2232/X2232/AUDIT.md), [next focus](continuation/C2225_C2232/NEXT_LOOP.md).
+- A2229 removes separate eventual sample-only hardness premise via aeHOA NP perfect-complete puzzle anchors and single no-OWF inversion, conditional on actual joint legal-prefix generators. ROOT2231 separately uses local legal bag generators and distributional inversion under no-OWF with an explicit eventually hard anchor marginal.
+- R2225 sparse nonlinear exact-weight ideal receipts and G2228 fixed-degree cancellation-kernel polynomial calculus closure; Z2227 actual NLG receipt interpreter preserves cap6.
+- D2226 canonical section copy-template and one copied mixed gate bit obstruction; L2230 per-positive short accepting transcript criterion. Arbitrary W coverage, general prefix generators and conventional independence open. No public push.
+
+---
+
 # Cycle 2224 — Distributional no-OWF sampler alternative and genuine nonlinear certificate advances
 
 - [Loop 2217–2224 synthesis](continuation/C2217_C2224/SYNTHESIS.md), [eight claims](continuation/C2217_C2224/MASTER_CLAIMS.csv), [X2224 audit](continuation/C2217_C2224/X2224/AUDIT.md), [next focus](continuation/C2217_C2224/NEXT_LOOP.md).

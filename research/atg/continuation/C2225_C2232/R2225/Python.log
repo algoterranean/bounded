@@ -1,0 +1,16 @@
+actual near-permutation cycle 3 root bits 10 statuses 3 static h 6 target monomials 3 total multiplier monomials 3 max degree 0
+actual near-permutation cycle 4 root bits 13 statuses 4 static h 8 target monomials 4 total multiplier monomials 4 max degree 0
+actual near-permutation cycle 8 root bits 25 statuses 8 static h 16 target monomials 8 total multiplier monomials 8 max degree 0
+actual near-permutation cycle 16 root bits 49 statuses 16 static h 32 target monomials 16 total multiplier monomials 16 max degree 0
+actual near-permutation cycle 32 root bits 97 statuses 32 static h 64 target monomials 32 total multiplier monomials 32 max degree 0
+actual near-permutation cycle 64 root bits 193 statuses 64 static h 128 target monomials 64 total multiplier monomials 64 max degree 0
+actual near-permutation simplex 1 root bits 14 statuses 7 static h 6 target monomials 56 total multiplier monomials 87 max degree 4
+actual near-permutation simplex 2 root bits 27 statuses 14 static h 12 target monomials 455 total multiplier monomials 573 max degree 4
+actual near-permutation simplex 4 root bits 53 statuses 28 static h 24 target monomials 3654 total multiplier monomials 4114 max degree 4
+actual near-permutation simplex 8 root bits 105 statuses 56 static h 48 target monomials 29260 total multiplier monomials 31076 max degree 4
+actual near-permutation simplex 12 root bits 157 statuses 84 static h 72 target monomials 98770 total multiplier monomials 102838 max degree 4
+actual status target cycle 1 valid diagnostic roots 0 raw bits 98310
+actual status target cycle 2 valid diagnostic roots 36 raw bits 98310
+actual status target simplex 2 valid diagnostic roots 0 raw bits 592419
+actual status target simplex 4 valid diagnostic roots 37 raw bits 592419
+actual raw nonlinear status tests {'rawtests': 512, 'qs': 2, 'negative': 2, 'maxraw': 592419}

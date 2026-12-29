@@ -1,0 +1,7 @@
+actual raw puzzle anchor 2 0 (Fraction(1, 4), Fraction(3, 4), 8, 8)
+actual raw puzzle anchor 2 1 (Fraction(1, 4), Fraction(7, 8), 8, 8)
+actual raw puzzle anchor 4 0 (Fraction(1, 8), Fraction(7, 8), 64, 64)
+actual raw puzzle anchor 4 1 (Fraction(3, 16), Fraction(1, 1), 64, 64)
+actual raw puzzle anchor 8 0 (Fraction(1, 16), Fraction(15, 16), 2048, 2048)
+actual raw puzzle anchor 8 1 (Fraction(35, 256), Fraction(1, 1), 2048, 2048)
+padding buckets checked 27

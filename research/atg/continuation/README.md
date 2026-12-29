@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2225_C2232 synthesis](C2225_C2232/SYNTHESIS.md) — ae puzzle sampler anchor, local bag inversion, algebraic negative receipts and actual source normalization.
+
 - [C2217_C2224 synthesis](C2217_C2224/SYNTHESIS.md) — no-OWF distributional sampler alternative, nonlinear negative certificates and baseline charts.
 
 - [C2209_C2216 synthesis](C2209_C2216/SYNTHESIS.md) — actual source cycles, separator and coset obstruction, fixed-cap receipts and conditional OWF boundary.
