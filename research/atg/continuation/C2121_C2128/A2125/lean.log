@@ -1,0 +1,5 @@
+'A2125.xor_monomial_two' does not depend on any axioms
+'A2125.separating_functional' does not depend on any axioms
+'A2125.union_annihilator' does not depend on any axioms
+'A2125.pure_ann_tensor' depends on axioms: [propext]
+'A2125.geometric_partition' does not depend on any axioms

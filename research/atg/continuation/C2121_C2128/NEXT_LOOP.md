@@ -1,0 +1,12 @@
+# C2129–2136 — exploit exact native packet forecast and close object resolution
+
+Standing original deterministic D=P=NP/P≠NP conditional independence ordinary PV₁ or stronger, ideally P≠NP alone or credible premise. Eight roles, actual repo Markdown/Lean/control, local commit/private backup, no GitHub push, brief summary each loop. Do not conflate source restrictions and general independence.
+
+- R2129: use R2121 exact G2012 packet adapter and ROOT2127 conditional valid-prefix rewrite in actual formed source term compiler; show actual prior Q tests/archived receipt consequence guards can be replaced by proved values and support redaction then checked. Explore whether proof-derived syntax enforces enough history independence; precise unsupported terms.
+- D2130: close global original resolution soundness: outer resCode decomposition, paid bit extraction from resStep_decode for arbitrary j, actual zero-tail persistence to force parent witness indices within resolution clock, use archived survivor/pivot collision. Then whole row induction/receipt semantics. Differing-clock weakening now complete.
+- Z2131: build proof-bearing degree-t moment separator or integrate A2125 with Z2123 actual affine ER/Boolean clause transport; source structural recognizer and actual original proof certificates, restrict low-degree premise explicitly.
+- G2132: use G2124 fixed-width bit bounds and G2116 lazy exact compiler to prove actual universal bit-level implementation or native physical emitter microsteps, not more abstract row counts. Coordinate with D.
+- A2133: pure finite-field mathematics: exact low-degree moment separator refinements with explicit shared coefficient proof verifier or adaptive degree/composition/defect separation; no generic source claim.
+- L2134: review ROOT2127 hidden fingerprint/reserve-copy hybrid rigorously and seek stronger conditional forecast/expensive address model or credible full noninitial D model. Use PH sparse lengths, no arbitrary unverified forecast.
+- ROOT2135: actual source forecast gap now main target (no palette, code-size circularity removed for fixed verified FP transducer). Seek proof-relative conditional term normalization forced by ordinary KPT proof syntax or direct positive model. Universal hard trace forecast barrier rules out generic complete local-access reconstruction; use actual Q validity consequences, not fake trace. Do not drift into cosmetic fingerprint or parameter variants.
+- X2136: independent audit all checks, math scope, manifests and controls.

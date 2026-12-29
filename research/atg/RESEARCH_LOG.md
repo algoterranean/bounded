@@ -1,3 +1,11 @@
+# Cycle 2128 — PH-only hidden fingerprint, actual Q adapter, and original weakening soundness
+
+- [Loop 2121–2128 synthesis](continuation/C2121_C2128/SYNTHESIS.md), [eight claims](continuation/C2121_C2128/MASTER_CLAIMS.csv), [X2128 audit](continuation/C2121_C2128/X2128/AUDIT.md), [next focus](continuation/C2121_C2128/NEXT_LOOP.md).
+- ROOT2127 PH-only hidden fingerprint removes raw-key/code-size circularity for fixed verified FP compact forecast; reserve-copy hybrid handles explicit expensive menu dependency bounds. Exact valid-prefix Q→true rewrite preservation and universal complete succinct trace forecast rarity. R2121 exact G2012 five-frame sign/witness formed adapter, source template redaction; L2126 per-pivot restricted address images and untouched rank. Unrestricted source forecast still missing.
+- D2122 original differing-clock weakening actual archive closure and local resStep/pivot semantics; G2124 fixed-width compact packets under original cap, Z2123 actual syndrome ER bound poly(N)2^(h+2Δ), A2125 fixed-degree exact moment span ideal certificate. Full conventional independence remains open. No push.
+
+---
+
 # Cycle 2120 — PH-only monomial pivot signs, exact affine certificates and actual receipt semantics
 
 - [Loop 2113–2120 synthesis](continuation/C2113_C2120/SYNTHESIS.md), [eight claims](continuation/C2113_C2120/MASTER_CLAIMS.csv), [X2120 audit](continuation/C2113_C2120/X2120/AUDIT.md), [next focus](continuation/C2113_C2120/NEXT_LOOP.md).

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2121,1,R,X,Exact native outer Q packet field adapter and compact template,R2113 G2012 ROOT2127,actual chosen five-field packet and supported template,exact field numeric sign/witness projection and compact forecast,R2121/NOTE.md
+D2122,1,D,X,Archived different-clock weakening and local resolution,D2114 D2106,actual printed-source proof,complete weakCode assignment soundness and local surviving resolution semantics,D2122/NOTE.md
+Z2123,1,Z,X,Actual raw ER syndrome DP certificates,A2117 Z2115,canonical affine shell and checked gate definitions,poly N times 2^(h+2Delta) actual proof/witness,Z2123/NOTE.md
+G2124,1,G,X,Actual compact packet output bit bounds,G2116 G2108,accepted original packed receipts,fixed-width output independent of numeric cap and charged bit scans,G2124/NOTE.md
+A2125,1,A,X,Low-degree moment syndrome proof certificate,A2109 A2117,explicit affine system with low-degree separator,poly input times 2^h Delta^O(t) ideal refutation or unknown,A2125/NOTE.md
+L2126,1,L,X,Restricted address images and untouched rank for PH-only pivot,ROOT2119 L2118,verified per-pivot address-image and dependency tags plus untouched rank,source exclusion with adaptive expensive restricted observations,L2126/NOTE.md
+ROOT2127,1,ROOT,X,Valid-prefix rewrite trace barrier and hidden fingerprint source exclusion,ROOT2119 R2121 L2118,PH noncollapse and exact compact forecast,remove circular key bound for fixed FP forecast and reserve-copy menu extension; complete trace rarity barrier,ROOT2127/NOTE.md
+X2128,1,X,ROOT,Independent loop audit,R2121 D2122 Z2123 G2124 A2125 L2126 ROOT2127,scoped exact artifacts,independent replay and limitations,X2128/AUDIT.md

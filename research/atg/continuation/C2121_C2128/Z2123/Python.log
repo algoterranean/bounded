@@ -1,0 +1,7 @@
+defect fixture 2 False 23 {'h': 0, 'defect': 1, 'pair_cases': 4, 'union_cases': 3}
+defect fixture 2 True 18 {'h': 0, 'defect': 1, 'pair_cases': 2, 'union_cases': 2}
+defect fixture 8 False 107 {'h': 0, 'defect': 1, 'pair_cases': 16, 'union_cases': 9}
+defect fixture 8 True 102 {'h': 0, 'defect': 1, 'pair_cases': 14, 'union_cases': 8}
+random exact syndrome ER/raw witness {'yes': 35, 'no': 62, 'unknown': 3} rows 10963
+raw-only recognized syndrome shell 3 7 no 155 {'h': 0, 'defect': 1, 'pair_cases': 4, 'union_cases': 3}
+raw-only recognized syndrome shell 5 13 yes 31 {'h': 1, 'defect': 0, 'pair_cases': 1, 'union_cases': 1}

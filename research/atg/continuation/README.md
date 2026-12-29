@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2121_C2128 synthesis](C2121_C2128/SYNTHESIS.md) — PH-only hidden fingerprint, native packet adapter, original weakening and syndrome ER.
+
 - [C2113_C2120 synthesis](C2113_C2120/SYNTHESIS.md) — PH-only monomial signs, restricted history observations, exact affine certificates and direct lazy DAG proofs.
 
 - [C2105_C2112 synthesis](C2105_C2112/SYNTHESIS.md) — archived proof integration, noncausal palette, exact defect-syndrome solver and PH hardness barrier.

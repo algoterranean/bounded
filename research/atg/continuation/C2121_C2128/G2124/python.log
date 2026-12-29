@@ -1,0 +1,4 @@
+physical cases 33 bidirectional receipts 66 steps,old rows,new rows,calls,expanded,comparisons,charged bit scans [50534, 1577, 1297, 1461, 1301, 48859, 1347341708]
+huge binary cap, shared rows 16 new 1 calls 31 expanded 16 cmp 30 bit scans 1652984 paid width 141
+huge binary cap, shared rows 64 new 1 calls 127 expanded 64 cmp 126 bit scans 18330776 paid width 189
+huge binary cap, shared rows 128 new 1 calls 255 expanded 128 cmp 254 bit scans 68573208 paid width 253
