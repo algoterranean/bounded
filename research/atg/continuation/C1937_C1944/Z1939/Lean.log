@@ -1,0 +1,5 @@
+'Z1939.functional_force' does not depend on any axioms
+'Z1939.closure_union' does not depend on any axioms
+'Z1939.deterministic_trace' does not depend on any axioms
+'Z1939.actual_trace_candidate' does not depend on any axioms
+'Z1939.whole_word' depends on axioms: [Quot.sound]

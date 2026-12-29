@@ -1,3 +1,11 @@
+# Cycle 1944 — Internal deterministic bridge and precise same-checker resource obstruction
+
+- [Loop 1937–1944 synthesis](continuation/C1937_C1944/SYNTHESIS.md), [eight claims](continuation/C1937_C1944/MASTER_CLAIMS.csv), [independent X1944 audit](continuation/C1937_C1944/X1944/AUDIT.md), [next focus](continuation/C1937_C1944/NEXT_LOOP.md).
+- R1937 U_FP+WLEN literal NTM_Bsafe⇒original D under actual fuel/history/witness and capped-clock interfaces, reverse B=0. L1942 fixed standard FP verifier one represented exponential guess carrier, arbitrary NTM additional per-input horizon carriers; authentic P0 ambient signature exposes same-q safety if exhaustive fuel adjoined. R1937 S₂¹+internal NCO+local uniform carrier LRC ⇒ full T₂. ROOT1943 actual R1929 H same verifier: no B' with unary carrier, one fresh contradictory F whose actual physical record exceeds every fixed exterior raw degree, even no local uniform negative-record carrier L=n. R1929 OWF-alone precise standard-truth-P=NP-equivalent bounded nondeterminism independence S₂¹+U_FP remains valid; not original deterministic D.
+- A1941 fixed degree for own padded raw certificate literal, actual forced short cap reification debt on exact unpadded raw key. D1938 released fixed-width counting branch strengthens real raw query failure bound; Z1939 actual functional trace dependencies reduce genuine exogenous input seed, not arbitrary proof-source grammar; G1940 dense prefix minimum with authenticated projections and sampling, global half-density OWF obstruction. No new conventional deterministic D independence, full T₂ positivity or fixed exterior original cap. No push.
+
+---
+
 # Cycle 1936 — Conditional stronger S₂¹ independence via sampled signed packs
 
 - [Loop 1929–1936 synthesis](continuation/C1929_C1936/SYNTHESIS.md), [eight claims](continuation/C1929_C1936/MASTER_CLAIMS.csv), [independent X1936 audit](continuation/C1929_C1936/X1936/AUDIT.md), [next focus](continuation/C1929_C1936/NEXT_LOOP.md).

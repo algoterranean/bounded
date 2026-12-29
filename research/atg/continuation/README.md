@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1937_C1944 synthesis](C1937_C1944/SYNTHESIS.md) — exact deterministic resource bridge, local carrier failure and actual source constraints.
+
 - [C1929_C1936 synthesis](C1929_C1936/SYNTHESIS.md) — conditional S₂¹ internal coNP and P=NP-equivalent bounded-nondeterminism model, uniform diagnostic floor.
 
 - [C1921_C1928 synthesis](C1921_C1928/SYNTHESIS.md) — fixed-standard coNP verifier, actual internal degree transport and induction boundary.
