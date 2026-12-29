@@ -1,0 +1,3 @@
+'G2436.dummyNormal' depends on axioms: [propext, Quot.sound]
+'G2436.partialClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.partial_pack_formed' depends on axioms: [propext, Classical.choice, Quot.sound]

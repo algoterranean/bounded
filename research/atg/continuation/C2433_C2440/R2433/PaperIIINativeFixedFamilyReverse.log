@@ -1,0 +1,5 @@
+'ATGPaperIIINativeFixedFamilyReverse.block_time_guard_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeFixedFamilyReverse.fixed_grant_implies_block_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeFixedFamilyReverse.fixed_family_implies_B' depends on axioms: [propext, Classical.choice, Quot.sound]

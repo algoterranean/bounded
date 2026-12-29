@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchPrefixRuntime.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.actual_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.apply_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.step_sim' depends on axioms: [propext, Classical.choice, Quot.sound]

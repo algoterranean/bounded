@@ -1,0 +1,7 @@
+'ATG.PaperII.SourceFiniteEnv1070.packed_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.packed_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.packed_numEnv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.packed_strEnv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.all_old_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.all_old_bounded_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceFiniteEnv1070.old_basic' depends on axioms: [propext, Classical.choice, Quot.sound]

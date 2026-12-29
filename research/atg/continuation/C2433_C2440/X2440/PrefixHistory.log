@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchPrefixRuntime.embed_initial' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.chain_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.first_terminal_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.code_size' depends on axioms: [propext, Classical.choice, Quot.sound]

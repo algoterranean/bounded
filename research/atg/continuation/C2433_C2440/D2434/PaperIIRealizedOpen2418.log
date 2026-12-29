@@ -1,0 +1,5 @@
+'ATG.PaperII.RealizedOpen2418.translate_numerical' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RealizedOpen2418.translate_value' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RealizedOpen2418.translate_standard_open' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RealizedOpen2418.translate_holds_open' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RealizedOpen2418.all_true_alias_open' depends on axioms: [propext, Classical.choice, Quot.sound]

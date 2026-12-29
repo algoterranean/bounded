@@ -1,0 +1,2 @@
+'G2436.actualCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.fullS2Cook' depends on axioms: [propext, Classical.choice, Quot.sound]

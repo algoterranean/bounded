@@ -1,0 +1,11 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/G2436/Majorants.lean:46:13: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/G2436/Majorants.lean:46:15: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G2436.code_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.term_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.powTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.normal_bound_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.native_majorants' depends on axioms: [propext, Classical.choice, Quot.sound]

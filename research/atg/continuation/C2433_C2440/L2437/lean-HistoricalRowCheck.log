@@ -1,0 +1,10 @@
+research/atg/continuation/C2433_C2440/L2437/HistoricalRowCheck.lean:30:46: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵w̵e̵r̵C̵N̵F̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵,̵[̲l̲o̲w̲e̲r̲C̲N̲F̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲,̲ List.length_ofFn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.HistoricalRowCheck2437.rowAt_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalRowCheck2437.unmarkedRows_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalRowCheck2437.rawRows_verification' depends on axioms: [propext, Classical.choice, Quot.sound]

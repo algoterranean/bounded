@@ -1,0 +1,10 @@
+'PaperI.Seven.NativeBUnion2433.fixed_union_models_anchored_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeBUnion2433.actual_B_union_negative_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeBUnion2433.actual_B_union_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeBUnion2433.actual_bare_union_truth_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeBUnion2433.actual_bare_stage_truth_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeBUnion2433.old_source_B_union' depends on axioms: [propext, Classical.choice, Quot.sound]

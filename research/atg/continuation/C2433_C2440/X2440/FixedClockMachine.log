@@ -1,0 +1,4 @@
+'ATG.PaperII.FixedClockMachine2437.frozen' does not depend on any axioms
+'ATG.PaperII.FixedClockMachine2437.isAccept_iff' depends on axioms: [propext]
+'ATG.PaperII.FixedClockMachine2437.accepted_at_total_clock' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedClockMachine2437.ofP_fixed_clock' depends on axioms: [propext, Quot.sound]

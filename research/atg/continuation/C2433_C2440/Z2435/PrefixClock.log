@@ -1,0 +1,7 @@
+'ATG.PaperII.BatchPrefixRuntime.common_degree_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.common_term_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.additive_base_power' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.clock_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.terminal_state_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.term_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.packed_sim' depends on axioms: [propext, Classical.choice, Quot.sound]

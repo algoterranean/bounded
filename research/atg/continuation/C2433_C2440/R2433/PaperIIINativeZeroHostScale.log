@@ -1,0 +1,3 @@
+'ATGPaperIIINativeZeroHostScale.unit_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeZeroHostScale.B_zero_short_host_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeZeroHostScale.B_short_host_history_all' depends on axioms: [propext, Classical.choice, Quot.sound]

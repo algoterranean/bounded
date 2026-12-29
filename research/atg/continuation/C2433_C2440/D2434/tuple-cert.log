@@ -1,0 +1,6 @@
+'ATG.PaperII.TupleCert2434.parse_sound' depends on axioms: [propext]
+'ATG.PaperII.TupleCert2434.parse_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleCert2434.tupleDecode_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleCert2434.cert_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleCert2434.checkLang_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.TupleCert2434.formed_np_from_actual_checker' depends on axioms: [propext, Classical.choice, Quot.sound]

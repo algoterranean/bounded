@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/G2436/MarkedList.lean:16:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'G2436.bitPayload_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.markedWord_bits' depends on axioms: [propext, Quot.sound]
+'G2436.marked_word_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.marked_output_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

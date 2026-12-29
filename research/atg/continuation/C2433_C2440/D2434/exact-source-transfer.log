@@ -1,0 +1,11 @@
+'ATG.PaperII.ExactSourceTransfer2434.exact_standard_extra' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_standard_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_independence_from_old_terminal_and_standard_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_source_ax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_source_true_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_source_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactSourceTransfer2434.exact_source_nonproof_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
