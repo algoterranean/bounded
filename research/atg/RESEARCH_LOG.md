@@ -1,3 +1,12 @@
+# Cycle 1752 — Ranked safety cutoff and one bounded minimization gap
+
+- [Loop 1745–1752 synthesis](continuation/C1745_C1752/SYNTHESIS.md), [8 claims](continuation/C1745_C1752/MASTER_CLAIMS.csv), [independent X1752 audit](continuation/C1745_C1752/X1752/AUDIT.md).
+- L1748: actual ranked proof-source signing uses lower-grade universal safety via descending proof provenance. Original-class e.c. model completeness at standard grades; one nonstandard safe cutoff suffices. Alternatively full polynomial cut below long W, with ONE bounded least-unsafe-grade instance. ROOT stagewise ordinary EUF supplies long W=n^{m+c} at outer stage m; no subexp security needed. Only existence of original-class bounded minimization remains. Add protected universal NoR(p) axioms to preserve all-checker omissions; ambient SAT only proved in initial standard-derived hull.
+- Z1747 separate proof-sort universally safe expansion with authenticated Decode, actual length carrier and guarded Apply; e.c. safety preserved but source compiler unbounded witness-dependent decoder majorant missing. G1745 actual affine fiber/Grassmann low-rank representative compression and D1749 actual native compact clause-core teacher extend restricted-domain coverage.
+- ROOT1751 universal all-standard-input semantic menu coverage implies coNP⊆NP/poly and PH collapse (Yap); no contradiction with selected-model relative coverage. R1750 demi-bit security excludes robust NP/poly UNSAT/full cuts and particular paid complete reservoirs. A1746 fresh independent locks/XS restricted recovery, digest and self-anchor obstructions. 26 local Lean verified; full standard-degree positive under credible premises unresolved. No push.
+
+---
+
 # Cycle 1744 — Adaptive geometric menus and oracle-proof closure; canonicalizer impossibility
 
 - [Loop 1737–1744 synthesis](continuation/C1737_C1744/SYNTHESIS.md), [8 claims](continuation/C1737_C1744/MASTER_CLAIMS.csv), [independent X1744 audit](continuation/C1737_C1744/X1744/AUDIT.md).

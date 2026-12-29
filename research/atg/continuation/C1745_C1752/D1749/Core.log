@@ -1,0 +1,3 @@
+'core_sound' does not depend on any axioms
+'stable_selected_row' depends on axioms: [propext, Quot.sound]
+'chain_unsat' depends on axioms: [propext, Quot.sound]

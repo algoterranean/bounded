@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1745_C1752 synthesis](C1745_C1752/SYNTHESIS.md) — ranked safety cutoff, proof-sort provenance and affine semantic menus.
+
 - [C1737_C1744 synthesis](C1737_C1744/SYNTHESIS.md) — adaptive geometric menus, oracle authorization and canonicalizer impossibility.
 
 - [C1729_C1736 synthesis](C1729_C1736/SYNTHESIS.md) — robust protection alignment and rank-selective signing rollback.
