@@ -1,0 +1,6 @@
+'D2346.nested_success' does not depend on any axioms
+'D2346.nonempty_tail' does not depend on any axioms
+'D2346.local_negative_safe' does not depend on any axioms
+'D2346.early_fixed_prefix' does not depend on any axioms
+'D2346.count_majorant' depends on axioms: [propext]
+'D2346.finite_mask_step' does not depend on any axioms

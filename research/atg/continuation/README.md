@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2345_C2352 synthesis](C2345_C2352/SYNTHESIS.md) — exact PCM low-information profiles and mask resource boundary.
+
 - [C2337_C2344 synthesis](C2337_C2344/SYNTHESIS.md) — stronger conditional total-search independence and conservative omission.
 
 - [C2329_C2336 synthesis](C2329_C2336/SYNTHESIS.md) — computational observation barriers and paid global repair.

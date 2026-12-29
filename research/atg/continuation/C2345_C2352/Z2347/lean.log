@@ -1,0 +1,6 @@
+'Z2347.resetDuration' depends on axioms: [propext, Quot.sound]
+'Z2347.stageStop' depends on axioms: [propext, Quot.sound]
+'Z2347.fixedIndexElapse' does not depend on any axioms
+'Z2347.positiveStop' depends on axioms: [propext]
+'Z2347.negativeNoConflict' does not depend on any axioms
+'Z2347.fixedWitnessProjection' does not depend on any axioms

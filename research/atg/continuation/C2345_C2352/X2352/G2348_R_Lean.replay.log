@@ -1,0 +1,6 @@
+'ATG.G2348.heavy_subset' does not depend on any axioms
+'ATG.G2348.partial_converges' does not depend on any axioms
+'ATG.G2348.filtered_scan' does not depend on any axioms
+'ATG.G2348.seed_independent' depends on axioms: [propext]
+'ATG.G2348.effective_superset' does not depend on any axioms
+'ATG.G2348.finite_suite_bound' does not depend on any axioms

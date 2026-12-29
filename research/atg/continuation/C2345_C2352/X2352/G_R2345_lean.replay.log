@@ -1,0 +1,9 @@
+'R2345.projected_lengths_injective' does not depend on any axioms
+'R2345.capital_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2345.cold_bound' depends on axioms: [propext, Quot.sound]
+'R2345.owner_conflict' does not depend on any axioms
+'R2345.fixed_finder_excludes_negative' does not depend on any axioms
+'R2345.distinct_owner_hit' does not depend on any axioms
+'R2345.count_rank' depends on axioms: [propext, Quot.sound]
+'R2345.bounded_capacity' depends on axioms: [propext, Quot.sound]
+'R2345.finite_capacity_rank' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+actual Q_owner n 1 witness width 1 port () q 1
+actual Q_owner n 1 witness width 1 port ((0,),) q 120
+actual Q_owner n 1 witness width 1 port ((1,),) q 120
+actual Q_owner n 2 witness width 4 port () q 1
+actual Q_owner n 2 witness width 4 port ((0, 0, 0, 0),) q 323
+actual Q_owner n 2 witness width 4 port ((1, 0, 0, 0),) q 323
+genuine native owner certificate replays 6 reject repaired 1 native full Q 14 bits 579404
+actual literal owner-conflict crossed Val 672 distinct length count 8 max context duplicates 24 max distinct conflicts 8 toy finite accounts 14
+finite actual literal count-weighted basis p 2 rank 14 capacity 68 distinct n 8
+finite actual literal count-weighted basis p 3 rank 13 capacity 60 distinct n 8
+finite actual literal count-weighted basis p 5 rank 14 capacity 68 distinct n 8
+grouped distinct-length capacity checks 270 counterexamples to naive context-count capacity 28

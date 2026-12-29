@@ -1,3 +1,13 @@
+# Cycle 2352 — PCM profiles, actual local coverage, and thinning resource boundary
+
+- [Loop 2345–2352 synthesis](continuation/C2345_C2352/SYNTHESIS.md), [eight claims](continuation/C2345_C2352/MASTER_CLAIMS.csv), [X2352 audit](continuation/C2345_C2352/X2352/AUDIT.md), [next focus](continuation/C2345_C2352/NEXT_LOOP.md).
+- L2350 exact global PCM low-Kt profile/total computable count equivalence (nonuniform modulus), NP-machine alone contradicts HALF-GAP but local last-index modulus viable. ROOT2351 automatic barely-superpoly thinning for ordinary FP finite rows; not original P masks or represented closure.
+- ROOT2351 tagged actual slow-hard family simultaneous count modulus robust even arbitrary short advice, R2345 paid owner distinct-length count/rank and fixed FP selected failure cannot belong to effective negative spec infinitely. A2349 conflict-only short transport with exceptions local modulus.
+- D2346 direct W-local PCM sufficient theorem using actual fixed code and capped challenge routines, Z2347 real stage private-clock keeps fixed-prefix histories FP-represented. G2348 collision-count PCM equivalent under E-hardness, fixed FP repair omission.
+- Next bridge affordable actual mask/permit certification and conservative witness extension; no unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2344 — Credible conditional total-search independence and conservative omission
 
 - [Loop 2337–2344 synthesis](continuation/C2337_C2344/SYNTHESIS.md), [eight claims](continuation/C2337_C2344/MASTER_CLAIMS.csv), [X2344 audit](continuation/C2337_C2344/X2344/AUDIT.md), [next focus](continuation/C2337_C2344/NEXT_LOOP.md).
