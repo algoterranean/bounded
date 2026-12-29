@@ -1,0 +1,6 @@
+'R2049.inheritsPolarity' does not depend on any axioms
+'R2049.normalizedPolarity' does not depend on any axioms
+'R2049.newColorAbove' depends on axioms: [propext, Quot.sound]
+'R2049.filtrationSurvival' depends on axioms: [propext, Quot.sound]
+'R2049.threePhaseBound' depends on axioms: [propext, Quot.sound]
+'R2049.noOppositeColor' does not depend on any axioms

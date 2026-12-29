@@ -1,0 +1,5 @@
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected

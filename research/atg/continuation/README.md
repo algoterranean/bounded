@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2049_C2056 synthesis](C2049_C2056/SYNTHESIS.md) — public phase-ranked unrestricted source interaction, weaker hardness rate, and full standard formed receipt soundness.
+
 - [C2041_C2048 synthesis](C2041_C2048/SYNTHESIS.md) — unrestricted two-round interaction lower bound, actual guarded quotient and native proof components.
 
 - [C2033_C2040 synthesis](C2033_C2040/SYNTHESIS.md) — complementary information-access reducts, delayed sign model, guarded orbit and actual formed proof receipt code.

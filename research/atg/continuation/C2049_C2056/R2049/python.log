@@ -1,0 +1,3 @@
+actual raw normalization controls 48
+ideal four-phase complete runs 384 passing 30 exact predecessor-mask flip checks 1536 survival recurrences 96
+opposite-polarity same-color barrier 1 skipped-phase schedules 6

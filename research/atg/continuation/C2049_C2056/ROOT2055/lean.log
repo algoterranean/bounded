@@ -1,0 +1,6 @@
+'Root2055.root_exact' depends on axioms: [propext]
+'Root2055.exp_next' depends on axioms: [propext, Quot.sound]
+'Root2055.L_next' depends on axioms: [propext]
+'Root2055.square_gap' depends on axioms: [propext, Quot.sound]
+'Root2055.two_stage' depends on axioms: [propext, Quot.sound]
+'Root2055.positive_two_stage' depends on axioms: [propext, Quot.sound]

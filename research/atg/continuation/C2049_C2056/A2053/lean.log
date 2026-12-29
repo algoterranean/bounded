@@ -1,0 +1,4 @@
+'A2053.propagate_true' depends on axioms: [propext, Quot.sound]
+'A2053.copy_cycle_equal' depends on axioms: [propext, Quot.sound]
+'A2053.prefix_fail_contradiction' depends on axioms: [propext, Quot.sound]
+'A2053.positive_section_transport' does not depend on any axioms

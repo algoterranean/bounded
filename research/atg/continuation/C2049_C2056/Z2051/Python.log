@@ -1,0 +1,1 @@
+{'chart_keys': 16, 'chart_infer': 576, 'semantic_pairs': 96, 'actual_lifts': 320, 'distinct_raw_same_color': 128, 'strict_colors': 192, 'good_populations': 16, 'ideal_dialogues': 256, 'passing_dialogues': 16, 'full_witness_queries': 352, 'fallback_truths': 2, 'non_nested_stale': 1, 'scale_checks': 4}

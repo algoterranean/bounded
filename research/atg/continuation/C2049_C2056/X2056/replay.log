@@ -1,0 +1,293 @@
+===== ROOT2055 =====
+NOTE.md: OK
+Rate.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'Root2055.root_exact' depends on axioms: [propext]
+'Root2055.exp_next' depends on axioms: [propext, Quot.sound]
+'Root2055.L_next' depends on axioms: [propext]
+'Root2055.square_gap' depends on axioms: [propext, Quot.sound]
+'Root2055.two_stage' depends on axioms: [propext, Quot.sound]
+'Root2055.positive_two_stage' depends on axioms: [propext, Quot.sound]
+exact exponent and perfect-root stage checks 2196
+two-stage positive survival budgets 676
+===== R2049 =====
+NOTE.md: OK
+Phase.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'R2049.inheritsPolarity' does not depend on any axioms
+'R2049.normalizedPolarity' does not depend on any axioms
+'R2049.newColorAbove' depends on axioms: [propext, Quot.sound]
+'R2049.filtrationSurvival' depends on axioms: [propext, Quot.sound]
+'R2049.threePhaseBound' depends on axioms: [propext, Quot.sound]
+'R2049.noOppositeColor' does not depend on any axioms
+actual raw normalization controls 48
+ideal four-phase complete runs 384 passing 30 exact predecessor-mask flip checks 1536 survival recurrences 96
+opposite-polarity same-color barrier 1 skipped-phase schedules 6
+===== L2054 =====
+NOTE.md: OK
+Rank.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+'L2054.survival' depends on axioms: [propext, Quot.sound]
+'L2054.priorSign' does not depend on any axioms
+'L2054.stopOrContinue' depends on axioms: [propext]
+'L2054.positiveAfterTwo' depends on axioms: [propext, Quot.sound]
+'L2054.mixedTruth' does not depend on any axioms
+32768 adaptive sources; 262144 dialogues; {'ok': 13160, 'mixed': 34872, 'out_of_order': 56464, 'badsign': 157648}
+===== Z2051 =====
+'Z2051.equal_rank_nested' does not depend on any axioms
+'Z2051.same_envelope_truth' does not depend on any axioms
+'Z2051.semantic_repeat_correct' does not depend on any axioms
+'Z2051.actual_fresh_rank' does not depend on any axioms
+'Z2051.chart_empty_no' does not depend on any axioms
+'Z2051.fallback_or_repeat' does not depend on any axioms
+'Z2051.geometric_step' depends on axioms: [propext]
+{'chart_keys': 16, 'chart_infer': 576, 'semantic_pairs': 96, 'actual_lifts': 320, 'distinct_raw_same_color': 128, 'strict_colors': 192, 'good_populations': 16, 'ideal_dialogues': 256, 'passing_dialogues': 16, 'full_witness_queries': 352, 'fallback_truths': 2, 'non_nested_stale': 1, 'scale_checks': 4}
+===== A2053 =====
+'A2053.propagate_true' depends on axioms: [propext, Quot.sound]
+'A2053.copy_cycle_equal' depends on axioms: [propext, Quot.sound]
+'A2053.prefix_fail_contradiction' depends on axioms: [propext, Quot.sound]
+'A2053.positive_section_transport' does not depend on any axioms
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected
+===== D2050 =====
+actual Code/Term, actual comparison syntax, exact base+notation+PIND Ax and Derives extracted
+actual G2036 formed Code + D2034 historical nonempty Ax combined
+actual historical nonempty Ax + D2042 object proof bodies combined
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+'D2042.one_le_one_any' depends on axioms: [propext, Quot.sound]
+'D2042.one_base_term' depends on axioms: [propext, Quot.sound]
+'D2042.scan_zero_rec' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.zero_le_term' depends on axioms: [propext, Quot.sound]
+'D2042.numeral_order_10' depends on axioms: [propext]
+'D2042.numeral_order_11' depends on axioms: [propext, Quot.sound]
+'D2042.zero_ne_one_object' depends on axioms: [propext, Quot.sound]
+'D2042.one_le_one_object' depends on axioms: [propext, Quot.sound]
+'D2042.proof_prefix_induction' depends on axioms: [propext]
+'D2042.goal_prefix_induction' depends on axioms: [propext]
+'D2042.proof_prefix_instantiate' depends on axioms: [propext]
+'D2042.goal_prefix_instantiate' depends on axioms: [propext]
+'D2042.one_bound_term' depends on axioms: [propext, Quot.sound]
+'D2042.scan_guard_at' depends on axioms: [propext, Quot.sound]
+'D2042.scan_even_rec' depends on axioms: [propext, Quot.sound]
+'D2042.scan_odd_rec' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.mul_bound_from' depends on axioms: [propext, Quot.sound]
+'D2042.proof_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.goal_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.base_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.eq_symm_object' depends on axioms: [propext, Quot.sound]
+'D2042.replace_le_left' depends on axioms: [propext, Quot.sound]
+'D2042.compose_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_code_bound' depends on axioms: [propext, Quot.sound]
+'D2042.less_code_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_bound' depends on axioms: [propext, Quot.sound]
+'D2042.less_bound' depends on axioms: [propext, Quot.sound]
+'D2042.exact_proof_step' depends on axioms: [propext]
+'D2042.proof_factor1_bound' depends on axioms: [propext, Quot.sound]
+'D2042.proof_factor2_bound' depends on axioms: [propext, Quot.sound]
+'D2042.exact_goal_step' depends on axioms: [propext]
+'D2042.goal_factor1_bound' depends on axioms: [propext, Quot.sound]
+'D2042.goal_factor2_bound' depends on axioms: [propext, Quot.sound]
+'D2042.subst_weaken_term' depends on axioms: [propext, Quot.sound]
+'D2042.replace_le_right' depends on axioms: [propext, Quot.sound]
+'D2042.const_one_bound' depends on axioms: [propext, Quot.sound]
+'D2042.const_one_bound_apply' depends on axioms: [propext, Quot.sound]
+'D2042.bit_bound' depends on axioms: [propext, Quot.sound]
+'D2042.zero_bound' depends on axioms: [propext, Quot.sound]
+'D2042.neg_bound' depends on axioms: [propext, Quot.sound]
+'D2042.xor_bound' depends on axioms: [propext, Quot.sound]
+'D2042.or_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_bit_bound' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_bound' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_bound' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_bound' depends on axioms: [propext, Quot.sound]
+'D2050.compose_const_obj' depends on axioms: [propext, Quot.sound]
+'D2050.cv_le_one' depends on axioms: [propext, Quot.sound]
+'D2050.const_digit_even' depends on axioms: [propext, Quot.sound]
+'D2050.const_digit_odd' depends on axioms: [propext, Quot.sound]
+'D2050.bit_even_obj' depends on axioms: [propext, Quot.sound]
+'D2050.bit_odd_obj' depends on axioms: [propext, Quot.sound]
+'D2050.zero_even_obj' depends on axioms: [propext, Quot.sound]
+'D2050.zero_odd_obj' depends on axioms: [propext, Quot.sound]
+'D2050.succ_order_obj' depends on axioms: [propext]
+'D2050.trans_apply' depends on axioms: [propext, Quot.sound]
+'D2050.bounded_to_bool' depends on axioms: [propext, Quot.sound]
+'D2050.mulClosure_from_trans' depends on axioms: [propext, Quot.sound]
+'D2050.binary_congr_left' depends on axioms: [propext, Quot.sound]
+'D2050.binary_congr_right' depends on axioms: [propext, Quot.sound]
+'D2050.mul_succ_obj' depends on axioms: [propext, Quot.sound]
+'D2050.mul_01_obj' depends on axioms: [propext, Quot.sound]
+'D2050.mul_11_obj' depends on axioms: [propext, Quot.sound]
+'D2050.ground_mul_bits' depends on axioms: [propext, Quot.sound]
+'D2050.bool_mul_branch' depends on axioms: [propext, Quot.sound]
+'D2050.bool_mul_obj' depends on axioms: [propext, Quot.sound]
+'D2050.bool_to_bound' depends on axioms: [propext, Quot.sound]
+'D2050.eq_trans_obj' depends on axioms: [propext, Quot.sound]
+'D2050.mul_zero_obj' depends on axioms: [propext, Quot.sound]
+'D2050.add_zero_obj' depends on axioms: [propext, Quot.sound]
+'D2050.add_01_obj' depends on axioms: [propext, Quot.sound]
+===== G2052 =====
+Complete.lean: OK
+NOTE.md: OK
+replay.sh: OK
+lean.log: OK
+/tmp/G2052.gtVrg0.lean:247:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:247:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:250:29: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:252:11: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h2̵,̵h̵e, ̲capValue, ̲C0, ̲C1, ̲succT, ̲evalCode, ̲evalTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:252:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵h̵e̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲h̲e̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:259:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:259:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2052.gtVrg0.lean:260:56: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2036.bit0_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.zcheck_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.bit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.neg_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.xor_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.or_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.eqbit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_within' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flip_div' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_parity' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.dropped_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.res_preserves_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.choose_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_compare_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.less_code_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.flip_term' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.drop_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.res_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.weak_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.weak_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_code_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_term_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.B_bit' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.bit_B' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.mul_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.cap_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.flag_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.eq_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_eq_of_bits' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.eq_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2044.low_bit_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.low_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.slice_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryHalf' depends on axioms: [propext, Quot.sound]
+'ATG.G2044.binaryUpper' depends on axioms: [propext]
+'ATG.G2044.isolatedLaws' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.sat_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.flag_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.sat_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.sat_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.mul_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.add_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.len_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.succ_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.msp_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.zero_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.less_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.weak_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.res_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bor_one' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.row_value' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.proof_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.weak_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.res_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bInp_bound' depends on axioms: [propext]
+'ATG.G2052.bRes_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.bWeak_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.local_flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.base_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2052.base_scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.goal_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.proof_scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2052.accepted_goals_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

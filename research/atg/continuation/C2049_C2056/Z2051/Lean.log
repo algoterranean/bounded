@@ -1,0 +1,7 @@
+'Z2051.equal_rank_nested' does not depend on any axioms
+'Z2051.same_envelope_truth' does not depend on any axioms
+'Z2051.semantic_repeat_correct' does not depend on any axioms
+'Z2051.actual_fresh_rank' does not depend on any axioms
+'Z2051.chart_empty_no' does not depend on any axioms
+'Z2051.fallback_or_repeat' does not depend on any axioms
+'Z2051.geometric_step' depends on axioms: [propext]
