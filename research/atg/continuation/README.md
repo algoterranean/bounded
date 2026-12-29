@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1889_C1896 synthesis](C1889_C1896/SYNTHESIS.md) — dynamic signed-roster demand coverage and actual finite W strategy.
+
 - [C1881_C1888 synthesis](C1881_C1888/SYNTHESIS.md) — genuine noninitial safe model repair and canonical refuter criterion.
 
 - [C1873_C1880 synthesis](C1873_C1880/SYNTHESIS.md) — persistent minimum demand and exact model collection criteria.

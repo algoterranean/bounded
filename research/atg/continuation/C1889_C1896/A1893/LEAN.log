@@ -1,0 +1,3 @@
+'A1893.uniquePivot' depends on axioms: [propext, Quot.sound]
+'A1893.comparatorNegative' does not depend on any axioms
+'A1893.allowedSafety' does not depend on any axioms

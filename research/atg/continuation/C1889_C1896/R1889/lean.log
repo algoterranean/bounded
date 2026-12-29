@@ -1,0 +1,4 @@
+'R1889.negativeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1889.minimumProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1889.anyHiddenTarget' does not depend on any axioms
+'R1889.greedyZeroExclusion' does not depend on any axioms

@@ -1,0 +1,3 @@
+35 actual raw injective-selector fixtures, 105 exactly unique per-index witnesses; 210 comparator projection/lift controls
+105 cut choices, 210 real signature checks, 110 toy support noncollision controls, 98 pivot finite approximants
+Toy permutations are not OWFs; finite controls do not prove all-cut cryptographic hardness or nonstandard compactness.

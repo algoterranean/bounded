@@ -1,0 +1,5 @@
+'Adaptive.sign_unique' depends on axioms: [propext]
+'Adaptive.transition_unique' does not depend on any axioms
+'Adaptive.same_sign_step' depends on axioms: [propext]
+'Adaptive.min_from_unique' does not depend on any axioms
+'Adaptive.finite_play_step' does not depend on any axioms
