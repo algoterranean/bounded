@@ -1,3 +1,11 @@
+# Cycle 2008 — Sign-free original D model at weaker slow-diagonal retrieval rate
+
+- [Loop 2001–2008 synthesis](continuation/C2001_C2008/SYNTHESIS.md), [eight claims](continuation/C2001_C2008/MASTER_CLAIMS.csv), [independent X2008 audit](continuation/C2001_C2008/X2008/AUDIT.md), [next focus](continuation/C2001_C2008/NEXT_LOOP.md).
+- ROOT2007 explicit A growth (floor log-star/4) dominates every fixed T_iter level, finite iterates subexp; injective unary padding lifts IO-T_iter-US to larger generated hull, fixed e_n enumerates actual generator outputs/positive finder programs with predetermined tier budgets; nested masks correctness; real full histories and internal d=n. No negative proof-size or optimal system assumption. Larger B scale (log-star/2) absorbs A iterates, gives same model under weaker IO-A-US positive-only allowance. P≠NP+IO-A-US ⇒ original D independence U_FP/PV, additional hypothesis open.
+- D2002 actual two-stage native stream and five-tape target, G2004 exact historic packed Q Z/W/Lean crosscheck integrated physical case; full normalization/native object-PV lemma still open. R2001 T_iter signed model; L2006 QP-SUR + polarity decomposition; A2005 restricted masked bounded reflection; Z2003 genuine affine ER negative proof receipts. No bare P≠NP result, no push.
+
+---
+
 # Cycle 2000 — Original deterministic conditional model via local certificate generation
 
 - [Loop 1993–2000 synthesis](continuation/C1993_C2000/SYNTHESIS.md), [eight claims](continuation/C1993_C2000/MASTER_CLAIMS.csv), [independent X2000 audit](continuation/C1993_C2000/X2000/AUDIT.md), [next focus](continuation/C1993_C2000/NEXT_LOOP.md).

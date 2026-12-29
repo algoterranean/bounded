@@ -1,0 +1,3 @@
+'A2005.reflectSafe' does not depend on any axioms
+'A2005.maskNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2005.clockCap' depends on axioms: [propext]

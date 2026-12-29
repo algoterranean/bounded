@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2001_C2008 synthesis](C2001_C2008/SYNTHESIS.md) — sign-free direct D model at weaker retrieval allowance and actual integrated Q transport.
+
 - [C1993_C2000 synthesis](C1993_C2000/SYNTHESIS.md) — original D conditional model, finite local certificate generation, and actual native/proof transport progress.
 
 - [C1985_C1992 synthesis](C1985_C1992/SYNTHESIS.md) — true internal nonimplication and conditional literal deterministic transfer via Early roots.

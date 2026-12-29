@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2001,1,R,X,Signed iterated-growth actual D hull,L1998 ROOT1999,IO-T_iter-US and i.o. T_iter negative proof lengths,same-model signed safe complete hull and actual deterministic history,R2001/NOTE.md
+D2002,1,D,X,Native two-stage physical preprocessing and Q integration,D1994 G2004,literal preprocessing stream and target native run,actual composed full history and original Q verified; full K missing,D2002/NOTE.md
+Z2003,1,Z,X,Standard-sound affine refutation receipt,Z1987 Z1971,checked actual local affine/profile trace and residual proof,"polynomial ER/EF transport, source-specific IO-U-size",Z2003/NOTE.md
+G2004,1,G,ROOT X,Original packed Z/W actual native physical validator,D1994 PaperI,actual genuine full physical rows and unary degree,"exact historical Lean crosscheck, genuine packed wrapper Q fields",G2004/NOTE.md
+A2005,1,A,X,Masked i.o. bounded reflection sufficient,ROOT1999 L1998,MIRF(U) and IO-US,"standard-sound wrapper and conditional original D, no full optimal system needed",A2005/NOTE.md
+L2006,1,L,X,Weaker QP signed retrieval model,L1998 ROOT1999,QP-SUR on FP generators/masks,"QP generated positive original D, effective polarity thinning decomposition",L2006/NOTE.md
+ROOT2007,1,ROOT,X,Sign-free fixed-code diagonal growth model,ROOT1256 ROOT1264 L1998,IO-T_iter-US or weaker IO-A-US plus P≠NP for independence,"one CA positive original D model, no negative proof/optimality or uniform exponent",ROOT2007/NOTE.md
+X2008,1,X,ROOT,Independent proof and component audit,R2001 D2002 Z2003 G2004 A2005 L2006 ROOT2007,stated exact premises,scope review and fresh checks; weaker hypothesis not established standard,X2008/AUDIT.md

@@ -1,0 +1,3 @@
+300 exact padding roundtrips; 15 adjacent nonimage rejections
+99 actual positive witnesses; 51 actual negative truth-table proofs; 5828 exhaustive finite assignments; 300 bounded candidate checks
+4 mask persistence checks; toy finite controls only, not asymptotic proof-size or IO retrieval.
