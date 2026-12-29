@@ -1,0 +1,11 @@
+research/atg/continuation/C2201_C2208/D2202/HalfRing.lean:133:18: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2202Half.dyadic_square_zero' depends on axioms: [propext, Quot.sound]
+'D2202Half.dyadic_half_nonzero' depends on axioms: [propext, Quot.sound]
+'D2202Half.cannot_approx_half_and' depends on axioms: [propext, Quot.sound]
+'D2202Half.first_mul' depends on axioms: [propext, Quot.sound]
+'D2202Half.second_mul' depends on axioms: [propext, Quot.sound]
+'D2202Half.ring_jet' depends on axioms: [propext, Quot.sound]
+'D2202Half.half_ring_mixed_zero' depends on axioms: [propext, Quot.sound]
+'D2202Half.cannot_half_and' depends on axioms: [propext, Quot.sound]

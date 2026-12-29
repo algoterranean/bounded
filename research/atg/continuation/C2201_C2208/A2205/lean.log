@@ -1,0 +1,5 @@
+'A2205.postprocess_domination' depends on axioms: [propext]
+'A2205.positive_sampling_reflects' does not depend on any axioms
+'A2205.relative_receipt_safe' does not depend on any axioms
+'A2205.witnessed_or_receipt_complete' does not depend on any axioms
+'A2205.wrapper_positive_transfer' does not depend on any axioms

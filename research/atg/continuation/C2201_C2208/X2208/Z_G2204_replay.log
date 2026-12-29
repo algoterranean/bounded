@@ -1,0 +1,17 @@
+NOTE.md: OK
+Mixed.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+'ATG.G2204.count0_eq' does not depend on any axioms
+'ATG.G2204.coeff_eq' depends on axioms: [propext]
+'ATG.G2204.coeff_div2_parity' depends on axioms: [propext]
+'ATG.G2204.coeff_baseline' does not depend on any axioms
+'ATG.G2204.sum_const' depends on axioms: [propext]
+'ATG.G2204.half_identity_kernel' depends on axioms: [propext, Quot.sound]
+'ATG.G2204.flag_parity' depends on axioms: [propext]
+'ATG.G2204.productFlagParity' depends on axioms: [propext]
+common block and counts PASS
+n 1 N 2 raw bits 27162 raw tests 64 full Q 12 same-trace genuine YES reuse 0 rank 2 actual first terminal 1
+n 2 N 4 raw bits 35730 raw tests 256 full Q 1 same-trace genuine YES reuse 55 rank 4 actual first terminal 1
+n 3 N 8 raw bits 44634 raw tests 1024 full Q 1 same-trace genuine YES reuse 239 rank 8 actual first terminal 1

@@ -1,0 +1,13 @@
+'Z2203.xor_block_exact' does not depend on any axioms
+'Z2203.trail_length' depends on axioms: [propext]
+'Z2203.trail_valid' does not depend on any axioms
+'Z2203.chain_unique' does not depend on any axioms
+'Z2203.relative_safety' does not depend on any axioms
+'Z2203.ambient_positive' does not depend on any axioms
+'Z2203.certificate_postprocess' does not depend on any axioms
+'Z2203.finite_postprocess_cover' depends on axioms: [propext, Quot.sound]
+'Z2203.first_left_extractor' does not depend on any axioms
+'Z2203.three_not_power_two' depends on axioms: [propext, Quot.sound]
+actual raw affine first-left formulas 65 all input projections 504 positive 243 Gaussian ambient lifts 152 mutation rejects 292 fresh gate wrong-bit rejects 1886
+independent three-solution guard example: original anchor count 1, first-left count 3, bare full-rank affine pullback impossible
+adaptive actual anchors 12 checked public first-left certificate tasks 3840 rank-fiber identities 6840 external ambient lifts 108 authorized exact J(A) witness paths 360 legal mass 1 low-leak mass 3/4

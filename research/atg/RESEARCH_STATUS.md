@@ -1,3 +1,12 @@
+# Cycle 2208 — Actual GLN triangle gain, invariant rank obstruction and selective witness extension
+
+- [Loop 2201–2208 synthesis](continuation/C2201_C2208/SYNTHESIS.md), [eight claims](continuation/C2201_C2208/MASTER_CLAIMS.csv), [X2208 audit](continuation/C2201_C2208/X2208/AUDIT.md), [next focus](continuation/C2201_C2208/NEXT_LOOP.md).
+- L2206 arbitrary FP SAT-preserving canonical quotient retains superpolynomial witness rank i.o. under NP⊄P/poly, with generalized nonsingular-prime GLN lift. ROOT2207 exact-support chain-ring width yields actual advice-witness cover and automatic rational rank/height lift; D2202 establishes actual cut-view obstruction and square-zero half-lift rule barrier.
+- R2201 actual SAT/Q-history diagonal has exact asymptotic triangle wire-product advantage versus all two-edge trees using loss-free fixed-prime degeneration. G2204 genuine mixed witness count has intrinsic all-copy exponential modular width.
+- Z2203 actual affine first-left relative certificates with legal mass1 and A2205 nonlinear public sampling saturation; precise additional unproved randomized receipt-or-witness criterion would yield parameter-paid fixed exterior coNP positive model. Unrestricted conventional independence and fundamental proof-source factorization/coverage remain open. No public push.
+
+---
+
 # Cycle 2200 — Three priority GLN research tracks: rank, loss-free modular tensor interpolation, witness models
 
 - [Loop 2193–2200 synthesis](continuation/C2193_C2200/SYNTHESIS.md), [eight claims](continuation/C2193_C2200/MASTER_CLAIMS.csv), [X2200 audit](continuation/C2193_C2200/X2200/AUDIT.md), [next focus](continuation/C2193_C2200/NEXT_LOOP.md).

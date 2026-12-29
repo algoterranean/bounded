@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2201_C2208 synthesis](C2201_C2208/SYNTHESIS.md) — actual GLN triangle gain, canonical-invariant rank and selective witness-model extension.
+
 - [C2193_C2200 synthesis](C2193_C2200/SYNTHESIS.md) — GLN priority: modular rank, loss-free tensor interpolation, conservative witness models.
 
 - [C2185_C2192 synthesis](C2185_C2192/SYNTHESIS.md) — exact original clock component, actual formed Val and selected relative model.
