@@ -1,0 +1,6 @@
+'D2322.prehit_catches_upgrade' does not depend on any axioms
+'D2322.decoder_list_catches_upgrade' does not depend on any axioms
+'D2322.product_channel_membership' depends on axioms: [propext, Quot.sound]
+'D2322.local_residue_zero' depends on axioms: [propext]
+'D2322.coordinate_budget' does not depend on any axioms
+'D2322.fixed_slots_paid' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'Root2327.paidSlack' depends on axioms: [propext, Quot.sound]
+'Root2327.budgetDecompose' depends on axioms: [propext, Quot.sound]
+'Root2327.increasingStage' does not depend on any axioms
+'Root2327.literalSearchExcludes' does not depend on any axioms
+'Root2327.firstOwnerNoCannotContainGood' does not depend on any axioms
+'Root2327.lowBranchExcludesRepeat' does not depend on any axioms
+'Root2327.capProduct' depends on axioms: [propext]
+'Root2327.costRelative' does not depend on any axioms

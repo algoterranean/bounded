@@ -1,0 +1,5 @@
+actual NO→same-raw upgrade m 4 grade 1 actual observation (1, 0, 1, 0) selective calls 2 full forced low-grade misses 15
+actual NO→same-raw upgrade m 6 grade 2 actual observation (1, 1, 0, 1, 0, 1) selective calls 8 full forced low-grade misses 63
+actual NO→same-raw upgrade m 8 grade 3 actual observation (1, 1, 1, 0, 1, 0, 1, 0) selective calls 38 full forced low-grade misses 255
+actual packed Q packets 9 bits 33078 raw cube verification 336 candidate calls 717
+multiblock exact Möbius coefficient checks 3520 nonzero hitting tests 80 support-mass controls 80 support-set size 44

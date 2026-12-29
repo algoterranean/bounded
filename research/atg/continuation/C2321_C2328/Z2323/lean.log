@@ -1,0 +1,7 @@
+'Z2323.recovered_no_impossible' depends on axioms: [propext]
+'Z2323.actual_prefix_recovery' depends on axioms: [propext]
+'Z2323.same_no_projection' does not depend on any axioms
+'Z2323.packed_trace_stride' depends on axioms: [propext, Quot.sound]
+'Z2323.prefix_row_address' depends on axioms: [propext, Quot.sound]
+'Z2323.bit_frame_length' depends on axioms: [propext, Quot.sound]
+'Z2323.no_future_row' depends on axioms: [propext, Quot.sound]

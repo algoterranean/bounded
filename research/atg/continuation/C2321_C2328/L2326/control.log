@@ -1,0 +1,4 @@
+bounded opaque actual Val repair paths 16 promotions 4 portfolio ((0, 0), (1, 0), (0, 1), (1, 1)) all replay rounds checked before repair 320
+actual first replay sign/sig/pass [(0, 1, True), (0, 1, True), (0, 1, False), (0, 1, False)] packet bits 1280
+actual repaired sign/sig/pass [(1, 1, True), (1, 1, True), (1, 1, True), (1, 1, True)] packet bits 3077844
+80 actual raw Val abstract source families, checked replay rounds 11944 promotions 234

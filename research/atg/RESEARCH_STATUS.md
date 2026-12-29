@@ -1,3 +1,12 @@
+# Cycle 2328 — GLN early recovery at actual essential repeat upgrades
+
+- [Loop 2321–2328 synthesis](continuation/C2321_C2328/SYNTHESIS.md), [eight claims](continuation/C2321_C2328/MASTER_CLAIMS.csv), [X2328 audit](continuation/C2321_C2328/X2328/AUDIT.md), [next focus](continuation/C2321_C2328/NEXT_LOOP.md).
+- R2321/G2324 finite-ring selective sparse hit retrieval on sound early observation decoder; D2322 exact Smith/CRT image capacity; A2325 iterated signed affine envelope closure. Genuine Val checks without inventing future Q.
+- L2326 global monotone promotion eliminates all repeat upgrades under affordable bounded projected replies, including intervening actual YES witnesses. Z2323 exact semantic live-prefix read and known-elapsed trace/clock random-access forecast, uniform elapsed predictor barrier.
+- ROOT2327 adaptive universal program-time budget with low-width gate, actual charged degree-scale recovery; exact arithmetic alphabet and sparse interpolation costs fit if within actual pre-hit cap. Missing arbitrary ordinary-proof observation projection and affordable decoder; no conventional independence or public push.
+
+---
+
 # Cycle 2320 — GLN proof-structure barriers, signed modular filters, and precision bounds
 
 - [Loop 2313–2320 synthesis](continuation/C2313_C2320/SYNTHESIS.md), [eight claims](continuation/C2313_C2320/MASTER_CLAIMS.csv), [X2320 audit](continuation/C2313_C2320/X2320/AUDIT.md), [next focus](continuation/C2313_C2320/NEXT_LOOP.md).

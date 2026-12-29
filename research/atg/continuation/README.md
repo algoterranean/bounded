@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2321_C2328 synthesis](C2321_C2328/SYNTHESIS.md) — exact early recovery and global projected repair of essential repeat upgrades.
+
 - [C2313_C2320 synthesis](C2313_C2320/SYNTHESIS.md) — exact proof-structure barriers, signed and adelic filters, and sparse precision.
 
 - [C2305_C2312 synthesis](C2305_C2312/SYNTHESIS.md) — actual additive proof-source rank and graded filter costs.

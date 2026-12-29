@@ -1,0 +1,3 @@
+actual same-code semantic prefix, distinct NO elapsed [(10, 2944, 1552, 4496), (9, 2545, 1253, 3798)] packet bits 8294
+actual prefix-recovery toy False first/repeat same raw 49 Q bits 1016 steps 3 later passes False
+actual prefix-recovery toy True first/repeat same raw 25 Q bits 36040 steps 28 later passes True
