@@ -1,0 +1,38 @@
+PhysicalSelectorFamily2454.lean:120:19: warning: unused variable `B`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:120:21: warning: unused variable `f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:120:31: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:121:18: warning: unused variable `B`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:121:20: warning: unused variable `f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:121:30: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:123:13: warning: unused variable `hB'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:123:34: warning: unused variable `hf'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:126:5: warning: unused variable `hB'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PhysicalSelectorFamily2454.lean:126:26: warning: unused variable `hf'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.PhysicalSelectorFamily2454.physicalQueryTerm_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.PhysicalSelectorFamily2454.dClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSelectorFamily2454.fClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSelectorFamily2454.initPortForm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSelectorFamily2454.initBitForm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSelectorFamily2454.actual_query_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchPhysical2451.prefixTick_member' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.totalStageBudget_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.totalStageBudget_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.fixed_covered_run' depends on axioms: [propext, Classical.choice, Quot.sound]

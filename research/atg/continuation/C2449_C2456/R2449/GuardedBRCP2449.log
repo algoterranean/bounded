@@ -1,0 +1,12 @@
+research/atg/continuation/C2449_C2456/R2449/GuardedBRCP2449.lean:85:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PaperII.BatchRuntime2449.malformed_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2449.malformed_no_pack' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchRuntime2449.unguarded_brcp_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRuntime2449.legalGenerator_legal' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2449.legalGenerator_preserves' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2449.legalGenerator_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchRuntime2449.finiteRegion_cons' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2449.finiteSuccessClosure' depends on axioms: [propext]
+'ATG.PaperII.BatchRuntime2449.guarded_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.AdviceNative2431.U2_of_native_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.I3_of_native_solver' depends on axioms: [propext, Classical.choice, Quot.sound]

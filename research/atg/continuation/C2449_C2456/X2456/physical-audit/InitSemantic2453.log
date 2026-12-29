@@ -1,0 +1,8 @@
+InitSemantic2453.lean:59:35: warning: This simp argument is unused:
+  c
+
+Hint: Omit it from the simp argument list.
+  simp [c̵,̵syntheticCert, ̲hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.InitSelector2453.initial_exact_real' depends on axioms: [propext, Classical.choice, Quot.sound]

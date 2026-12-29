@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2451.physical_guarded_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.coordinate_packet_of_term' depends on axioms: [propext, Classical.choice, Quot.sound]

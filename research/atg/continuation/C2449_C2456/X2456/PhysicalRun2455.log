@@ -1,0 +1,2 @@
+'ATG.PhysicalRun2455.run_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PhysicalRun2455.accept_bit' depends on axioms: [propext, Classical.choice, Quot.sound]

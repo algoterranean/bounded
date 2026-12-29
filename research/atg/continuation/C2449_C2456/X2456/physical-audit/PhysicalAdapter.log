@@ -1,0 +1,4 @@
+PhysicalAdapter.lean:13:33: warning: unused variable `W`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G2452.physicalCook_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

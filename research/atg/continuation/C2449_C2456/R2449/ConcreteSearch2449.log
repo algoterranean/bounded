@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchNativeConflict2449.rawRep_to_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.actual_flat_sat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.actual_flat_search_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.actual_flat_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

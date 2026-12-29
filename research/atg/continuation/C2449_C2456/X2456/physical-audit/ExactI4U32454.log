@@ -1,0 +1,8 @@
+'ATG.PaperII.FormedStrictCook2454.physicalBuilderMarked_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.exact_general_strict_compiler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.U3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.I4' depends on axioms: [propext, Classical.choice, Quot.sound]

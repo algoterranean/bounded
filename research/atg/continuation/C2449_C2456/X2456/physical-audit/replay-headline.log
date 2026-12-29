@@ -1,0 +1,4 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+REPLAY: A2454/ExactI4U32454.lean
+98b3b96a72260c1e88182c4286f45e4d7ffb6690fd7b88c0b689ca610221e6e8  /workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/X2456/../A2454/ExactI4U32454.lean
+PASS: ExactI4U32454

@@ -1,0 +1,13 @@
+'ATG.PaperII.BatchNativeConflict2449.native_represented_safety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.native_roster_eventual_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.native_bounded_advice_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.firstWitness_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.test_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.index_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.native_conflict_found' depends on axioms: [propext, Classical.choice, Quot.sound]
