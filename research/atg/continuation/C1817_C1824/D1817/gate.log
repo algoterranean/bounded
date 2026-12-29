@@ -1,0 +1,1 @@
+{'actual_gate_reply_cases': 24, 'genuine_unsafe_projections': 6, 'unsat_gate_instances': 2, 'dummy_second_false_instances': 6, 'toy_inputs_not_PA_proof_search': True}

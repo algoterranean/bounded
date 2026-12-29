@@ -1,3 +1,12 @@
+# Cycle 1824 — Persistent negative replies and positive-profile discovery
+
+- [Loop 1817–1824 synthesis](continuation/C1817_C1824/SYNTHESIS.md), [8 claims](continuation/C1817_C1824/MASTER_CLAIMS.csv), [independent X1824 audit](continuation/C1817_C1824/X1824/AUDIT.md).
+- ROOT1823 persistent per-key exact signed response on reactivation, last-erasure grouped count; if actual coverage labels factor only positive-reply bounded profiles (negative full bytes unrestricted and unsafe extraction unrestricted), possible literal discoveries ≤sum(B+2)^i. Genuine nonce drift fixture 161→1. Arbitrary profile factorization is unproved.
+- L1818 monotone checked receipt and dual signature-readout core closure; G1820 actual semantic affine-private elimination/gauge stabilizes only core, not raw. D1817 genuine deletion rules but provably subset-minimal given list can have unreachable final round (bounded PA contradiction gate). Z1819 joint nonce leakage mass and conditional ownership forest polynomial cleanup. A1821 master reflection covers every old standard child key, new keys gap; R1822 quantitative ordinary hard-pair boundary game, bounded-support source routing conditional. No unrestricted positive model or original P vs NP claim.
+- Independent replay: 25 Lean (12 axiom-free), seven final manifests and all Python streams passed. Next focus genuine positive profile or semantic proof cover bound, ownership/reflective child coverage if substantive. No push.
+
+---
+
 # Cycle 1816 — Semantic core cache and signed local separator covers
 
 - [Loop 1809–1816 synthesis](continuation/C1809_C1816/SYNTHESIS.md), [8 claims](continuation/C1809_C1816/MASTER_CLAIMS.csv), [independent X1816 audit](continuation/C1809_C1816/X1816/AUDIT.md).

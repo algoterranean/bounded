@@ -1,0 +1,5 @@
+'L1818.intersect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1818.dualAnd' does not depend on any axioms
+'L1818.dualOr' does not depend on any axioms
+'L1818.dualMask' depends on axioms: [propext]
+'L1818.receiptLift' does not depend on any axioms
