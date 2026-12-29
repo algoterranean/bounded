@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1865_C1872 synthesis](C1865_C1872/SYNTHESIS.md) — fixed-degree higher theory calibration and witness-dependent authorization freezing.
+
 - [C1857_C1864 synthesis](C1857_C1864/SYNTHESIS.md) — genuine status-cut obstruction and limited master safety fixed point.
 
 - [C1849_C1856 synthesis](C1849_C1856/SYNTHESIS.md) — canonical-model threshold, contextual modular inference, and new authority coverage.

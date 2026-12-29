@@ -1,0 +1,9 @@
+passed m=4 noise=2
+passed m=5 noise=3
+passed m=6 noise=4
+passed m=8 noise=3
+passed m=10 noise=2
+passed m=12 noise=2
+{'fixtures': 6, 'rawbits': 686763, 'signatures': 1864, 'discoveries': 81, 'solves': 71, 'joins': 4220, 'lifts': 6, 'largest_cut': 1, 'max_scope': 33, 'max_code': 1, 'arbitrary_mask_checks': 160}
+
+Replay command: python -u check.py

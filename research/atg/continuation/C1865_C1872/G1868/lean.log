@@ -1,0 +1,5 @@
+'G1868.local_coherent' depends on axioms: [propext]
+'G1868.local_complete' depends on axioms: [propext]
+'G1868.local_mono' depends on axioms: [propext]
+'G1868.table_below' depends on axioms: [propext]
+'G1868.opposite_tables_impossible' does not depend on any axioms

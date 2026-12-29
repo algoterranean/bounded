@@ -1,3 +1,11 @@
+# Cycle 1872 — Fixed-degree coNP hierarchy calibration and actual adaptive authorization freezing
+
+- [Loop 1865–1872 synthesis](continuation/C1865_C1872/SYNTHESIS.md), [8 claims](continuation/C1865_C1872/MASTER_CLAIMS.csv), [independent X1872 audit](continuation/C1865_C1872/X1872/NOTE.md).
+- ROOT1871 fixed-paid N_K(q) gives parameter-fixed bounded definability collapse and bounded elementary embeddings (actual Cook/record interfaces). Any positive S₂¹ model already satisfies full T₂ (classical observation applied to fixed literal verifier), so S₂¹ positive consistency yields full T₂ positive consistency. Same-q extension cannot repair old PIND failure. Parameterized strict model class external union of N_K; ordinary elementarity iff common K stabilization by compactness, no bounded-axiomatizability answer. R1865 actual Σ₁ᵇ-PIND collection for signed explicit rosters/adaptive transcripts; D compiler still missing.
+- A1869 genuine broader A1861 safety authorization: polynomial enumerable actual request profiles, recursive strictly lower-rank pre-execution before parent nonce freezes even witness-dependent adaptive Auth traces, restores earlier actual token descent; rank alone cannot prevent future memo hit. No arbitrary source profile bound. Z1867 computed affine projection rank/syndrome cut replaces fractional bag width; L1870 dynamic shared prerequisites cheap cuts for lazy global rows; G1868 compact canonical shared authorizer table actual compiler and exponential physical output-width obstruction for old nested records. D1866 OWP sparse-target planting with exact inversion equivalence blocks simplistic hard public generator inference. No unrestricted independence. 33 Lean and all controls independently pass. No push.
+
+---
+
 # Cycle 1864 — Genuine signed-status cut obstruction and master safety fixed point
 
 - [Loop 1857–1864 synthesis](continuation/C1857_C1864/SYNTHESIS.md), [8 claims](continuation/C1857_C1864/MASTER_CLAIMS.csv), [independent X1864 audit](continuation/C1857_C1864/X1864/AUDIT.md).

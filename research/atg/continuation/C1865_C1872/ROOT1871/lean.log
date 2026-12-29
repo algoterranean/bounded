@@ -1,0 +1,5 @@
+'SignedInduction.signed_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedInduction.and_positive' does not depend on any axioms
+'SignedInduction.cook_signed_absence' does not depend on any axioms
+'SignedInduction.interval_right' does not depend on any axioms
+'SignedInduction.final_min' does not depend on any axioms

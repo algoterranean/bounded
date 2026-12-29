@@ -1,0 +1,4 @@
+'R1865.prefixPack' depends on axioms: [propext, Quot.sound]
+'R1865.lengthStep' depends on axioms: [propext, Quot.sound]
+'R1865.onePindInstance' depends on axioms: [propext, Quot.sound]
+'R1865.signedPackBit' does not depend on any axioms
