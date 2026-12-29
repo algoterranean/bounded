@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2297_C2304 synthesis](C2297_C2304/SYNTHESIS.md) — GLN refocus, actual proof-generated rank necessity, one-sided phase and tensor precision.
+
 - [C2289_C2296 synthesis](C2289_C2296/SYNTHESIS.md) — anchor-relative fallback and genuine lazy execution delay.
 
 - [C2281_C2288 synthesis](C2281_C2288/SYNTHESIS.md) — causal positive partial models, full-code canonical closure, and exact wrapper carrier bridge.

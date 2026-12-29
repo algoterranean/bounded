@@ -1,0 +1,5 @@
+literal W source capacity 1 ports 3 queries 2 rank F2 2 fully covered actual ports 0
+literal W source capacity 2 ports 9 queries 2 rank F2 2 fully covered actual ports 2
+actual full packet controls 24 1113988 passing original challenges 8
+additional literal physical terminal vs historical raw Val checks 128
+actual witness graded modular minimum basis comparisons 150 toy active source minimum cost 8

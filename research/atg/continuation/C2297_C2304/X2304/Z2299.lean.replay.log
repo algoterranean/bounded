@@ -1,0 +1,11 @@
+'Z2299.lower_block_exp' depends on axioms: [propext, Quot.sound]
+'Z2299.diagonal_block_exp' depends on axioms: [propext, Quot.sound]
+'Z2299.power_zero_at_precision' depends on axioms: [propext, Quot.sound]
+'Z2299.replace_yes' does not depend on any axioms
+'Z2299.chosen_witness_fixes' does not depend on any axioms
+'Z2299.winning_pad' depends on axioms: [propext, Quot.sound]
+'Z2299.paired_units' depends on axioms: [Quot.sound]
+'Z2299.paired_units_exists' depends on axioms: [Quot.sound]
+'Z2299.half_identity_two_copy' depends on axioms: [propext]
+'Z2299.normalized_run_lifts' depends on axioms: [propext]
+'Z2299.winning_preserved_normalization' depends on axioms: [propext]

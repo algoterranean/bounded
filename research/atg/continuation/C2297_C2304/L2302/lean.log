@@ -1,0 +1,7 @@
+'L2302.activated_cover_no_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2302.valid_challenge_activates_on_own_port' does not depend on any axioms
+'L2302.all_covered_defeats_disjunction' does not depend on any axioms
+'L2302.port_hit_cover' does not depend on any axioms
+'L2302.longer_budget' depends on axioms: [propext, Quot.sound]
+'L2302.slot_cost' depends on axioms: [propext, Quot.sound]
+'L2302.winning_forces_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]

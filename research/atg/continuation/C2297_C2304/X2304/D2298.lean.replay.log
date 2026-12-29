@@ -1,0 +1,8 @@
+'D2298.sum_mod_zero' depends on axioms: [propext]
+'D2298.last_digit_separates' depends on axioms: [propext]
+'D2298.zero_residue_combo' depends on axioms: [propext, Quot.sound]
+'D2298.clear_paid_factor' depends on axioms: [propext, Quot.sound]
+'D2298.fresh_hit' does not depend on any axioms
+'D2298.catalogue_after_hit' depends on axioms: [propext]
+'D2298.denominator_budget' does not depend on any axioms
+'D2298.common_product_pow' depends on axioms: [propext]
