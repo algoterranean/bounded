@@ -1,0 +1,4 @@
+physical source cases 29 receipts 58 source steps,old,new,calls,expanded,lookups,probes,charge,actual pulses,return moves [26562, 850, 748, 830, 754, 1584, 21420, 544058, 8687714, 8147236]
+shared huge cap 16 new,calls,expanded,lookups,probes,charge,pulses,return (1, 31, 16, 47, 30, 4860, 4860, 9660)
+shared huge cap 64 new,calls,expanded,lookups,probes,charge,pulses,return (1, 127, 64, 191, 126, 20412, 20412, 40572)
+shared huge cap 128 new,calls,expanded,lookups,probes,charge,pulses,return (1, 255, 128, 383, 254, 41148, 41148, 81788)

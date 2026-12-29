@@ -1,0 +1,23 @@
+'D2138.flagAdvance4' depends on axioms: [propext, Quot.sound]
+'D2138.flagAdvance_at' depends on axioms: [propext, Quot.sound]
+'D2138.flagAll_at' depends on axioms: [propext, Quot.sound]
+'D2138.flagBase_at' depends on axioms: [propext, Quot.sound]
+'D2138.rowFlag_expand' depends on axioms: [propext, Quot.sound]
+'D2138.baseFlag_expand' depends on axioms: [propext, Quot.sound]
+'D2138.rowAt_source' depends on axioms: [propext, Quot.sound]
+'D2138.basePrior' depends on axioms: [propext, Quot.sound]
+'D2138.rowPrior' depends on axioms: [propext, Quot.sound]
+'D2138.global_half' depends on axioms: [propext, Quot.sound]
+'D2138.global_paid' depends on axioms: [propext, Quot.sound]
+'D2138.archived_global_paid' depends on axioms: [propext, Quot.sound]
+'D2138.global_at' depends on axioms: [propext, Quot.sound]
+'D2138.globalFull' depends on axioms: [propext, Quot.sound]
+'D2138.fullRowSound_source' depends on axioms: [propext, Quot.sound]
+'D2138.goalEq_at' depends on axioms: [propext, Quot.sound]
+'D2138.goalSound_source' depends on axioms: [propext, Quot.sound]
+'D2138.archived_fullRowSound' depends on axioms: [propext, Quot.sound]
+'D2138.archived_goalSound' depends on axioms: [propext, Quot.sound]
+(1, 1)
+true
+[(1, 1, 1), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+0

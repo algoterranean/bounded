@@ -1,0 +1,12 @@
+'Z2139.gateCNF_exact' depends on axioms: [propext, Quot.sound]
+'Z2139.sat_append' depends on axioms: [propext]
+'Z2139.gatesCNF_exact' depends on axioms: [propext, Quot.sound]
+'Z2139.sat_prefix_local' does not depend on any axioms
+'Z2139.gate_extension_sat' depends on axioms: [propext, Quot.sound]
+'Z2139.exactRawRow_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2139.mask_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2139.moment_packet_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2139.moment_packet_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2139.gateCNF_bound' depends on axioms: [propext, Quot.sound]
+'Z2139.gatesCNF_bound' depends on axioms: [propext, Quot.sound]
+'Z2139.original_moment_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,70 @@
+TapeLookup.lean:78:87: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp[̵h̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TapeLookup.lean:150:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp only ̲[h̵e̵,̵Bool.false_eq_true, ̲if_false, ̲hwalk, ̲hrew]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TapeLookup.lean:161:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp o̵n̵l̵y̵[̵h̵e̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵t̵r̵u̵e̵]̵o̲n̲l̲y̲ ̲[̲i̲f̲_̲p̲o̲s̲ ̲r̲f̲l̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TapeLookup.lean:161:18: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp o̵n̵l̵y̵[̵h̵e̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵t̵r̵u̵e̵]̵o̲n̲l̲y̲ ̲[̲h̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TapeLookup.lean:341:33: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2140.addWith_fit' depends on axioms: [propext]
+'ATG.G2140.finishWith_fit' depends on axioms: [propext]
+'ATG.G2140.visitWith_fit' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.addWith_eq' does not depend on any axioms
+'ATG.G2140.finishWith_eq' does not depend on any axioms
+'ATG.G2140.visitWith_eq' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.visitWith_original' depends on axioms: [Quot.sound]
+'ATG.G2140.goalsWith_eq' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.goalsWith_original' depends on axioms: [Quot.sound]
+'ATG.G2140.whole_physical_search_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.physical_compiler_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.execSeek_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.dynamic_physical_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.tapeFind_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.enc_maskFit' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.actual_prefix_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.dispatches_append' depends on axioms: [propext]
+'ATG.G2140.no_dispatches' depends on axioms: [propext]
+'ATG.G2140.seek_dispatch_charge' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.seek_dispatch_answer' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.physical_lookup_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.run_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.run_cmp' does not depend on any axioms
+'ATG.G2140.run_srcR' does not depend on any axioms
+'ATG.G2140.run_targetL' does not depend on any axioms
+'ATG.G2140.seekScript_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.run_pre' does not depend on any axioms
+'ATG.G2140.seekScript_replay' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.rewind_from_prefix' depends on axioms: [propext]
+'ATG.G2140.walkR_exact' depends on axioms: [propext]
+'ATG.G2140.walkL_exact' depends on axioms: [propext]
+'ATG.G2140.compareTape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2140.tail_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.cache_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2140.seek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'Z2139.set_self' depends on axioms: [propext]
+'Z2139.set_other' depends on axioms: [propext]
+'Z2139.xor_gate_exact' does not depend on any axioms
+'Z2139.and_gate_exact' does not depend on any axioms
+'Z2139.gate_eq' depends on axioms: [propext]
+'Z2139.gate_val_low_eq' depends on axioms: [propext]
+'Z2139.extend_one' depends on axioms: [propext]
+'Z2139.extend_prefix' depends on axioms: [propext]
+'Z2139.gate_preservation' depends on axioms: [propext]
+'Z2139.extend_gates' depends on axioms: [propext]
+'Z2139.fresh_extension_sat_iff' depends on axioms: [propext]

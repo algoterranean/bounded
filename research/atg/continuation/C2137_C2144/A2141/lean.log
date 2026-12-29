@@ -1,0 +1,5 @@
+'A2141.quotient_zero_exact' does not depend on any axioms
+'A2141.minkowski_period' does not depend on any axioms
+'A2141.union_period' does not depend on any axioms
+'A2141.parallel_cosets' depends on axioms: [propext]
+'A2141.sliced_cardinality' depends on axioms: [propext, Quot.sound]

@@ -1,3 +1,11 @@
+# Cycle 2144 — Key-only source quotients, global original receipt soundness and period reduction
+
+- [Loop 2137–2144 synthesis](continuation/C2137_C2144/SYNTHESIS.md), [eight claims](continuation/C2137_C2144/MASTER_CLAIMS.csv), [X2144 audit](continuation/C2137_C2144/X2144/AUDIT.md), [next focus](continuation/C2137_C2144/NEXT_LOOP.md).
+- ROOT2143 semantic key contracts tolerate huge raw outputs with actual witness/negative-challenge transport; short literal hard-bit barrier and paid internal-degree clock calculation. R2137 actual unique-search certificate compiler; L2142 exact transition graph cocycles eliminate whole-history additive/matrix folds. Arbitrary proof-derived source normalization remains open.
+- D2138 complete archived global proof-row and goal assignment soundness; Z2139 exact packed actual moment ER with fresh gate semantics; G2140 physical bit cache microstep compiler substitution; A2141 exact period quotient and projected original moment certificate. No unrestricted independence; no push.
+
+---
+
 # Cycle 2136 — Certified relational forecasts, rank reserves and actual resolution soundness
 
 - [Loop 2129–2136 synthesis](continuation/C2129_C2136/SYNTHESIS.md), [eight claims](continuation/C2129_C2136/MASTER_CLAIMS.csv), [X2136 audit](continuation/C2129_C2136/X2136/AUDIT.md), [next focus](continuation/C2129_C2136/NEXT_LOOP.md).
