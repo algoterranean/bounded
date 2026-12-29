@@ -1,3 +1,12 @@
+# Cycle 1744 — Adaptive geometric menus and oracle-proof closure; canonicalizer impossibility
+
+- [Loop 1737–1744 synthesis](continuation/C1737_C1744/SYNTHESIS.md), [8 claims](continuation/C1737_C1744/MASTER_CLAIMS.csv), [independent X1744 audit](continuation/C1737_C1744/X1744/AUDIT.md).
+- G1737/ROOT1743: fixed-standard-degree signer covers genuinely adaptive rank-stratified polynomial-size candidate arrays, stable lookup. Geometric bins preserve the entropy margin; explicit logarithmic binary affine rank gives enumerated menus. Certified semantic transport to menu representatives also allows large literal-image variation. Full arbitrary LPV coverage remains open.
+- Z1738/L1739: actual checked witness-dependent oracle sign calls and polynomial descending proof guards; initial hull provenance and safety. Relative existential closure gives completeness in the naive theory but unauthorized provenance type is principal; cannot assume global safety after extension. A1740 intrinsically safe verified witness-encrypted capsules require hard-true secrecy; ordinary WE/XS permits direct plaintext leakage.
+- R1741 + ROOT: even weak inverse-polynomial actual-assignment common-map canonicalization for arbitrary SAT contradicts uniform OWF (product of n binary inversion disjunctions, 2^n branch-vector witnesses, polynomial formula). Canonicalizer-assisted fixed-degree rollback is not a credible feasible branch. D1742 full native packed-history stability has actual fixed-capacity barrier. Full positive fixed-standard degree under credible premises still unresolved; continue focused on semantic reduction/provenance, not canonicalization. No remote push.
+
+---
+
 # Cycle 1736 — Aligned protection and static-corpus fixed-degree signature model
 
 - [Loop 1729–1736 synthesis](continuation/C1729_C1736/SYNTHESIS.md), [8 claims](continuation/C1729_C1736/MASTER_CLAIMS.csv), [independent X1736 audit](continuation/C1729_C1736/X1736/AUDIT.md).
