@@ -1,0 +1,9 @@
+Independent root replay of G2412 final sealed artifacts
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+ae87082b5b49a26a8190257c0bf0879245f0ad218c0ae4fa299cc360b98c1acb  /tmp/g2412-root-lean.log
+a58870a1702299f95a2582613697e6a1b5e10f634600b14d0af4ef13ccf9d24c  /tmp/g2412-root-python.log
+Both fresh outputs byte-identical to sealed logs.

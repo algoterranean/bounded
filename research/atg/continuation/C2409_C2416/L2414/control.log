@@ -1,0 +1,9 @@
+n 2 k 0 first match/fallback 1 padding 2 actual elapsed 71 Q bits 194220
+n 2 k 1 first match/fallback 2 padding 6 actual elapsed 78 Q bits 229904
+n 2 k 2 first match/fallback 2 padding 6 actual elapsed 81 Q bits 246404
+n 3 k 0 first match/fallback 1 padding 3 actual elapsed 75 Q bits 215196
+n 3 k 1 first match/fallback 3 padding 39 actual elapsed 114 Q bits 459480
+n 3 k 2 first match/fallback 3 padding 39 actual elapsed 117 Q bits 482724
+n 3 k 3 first match/fallback 2 padding 12 actual elapsed 93 Q bits 317976
+literal fixed finite-calibration code bits 4811567 Q packets 7 bits 2145904
+bounded-index escape controls 400

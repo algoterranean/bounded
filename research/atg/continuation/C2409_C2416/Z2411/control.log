@@ -1,0 +1,8 @@
+actual threshold pack checks 4096 valid projections 192 max core threshold 3 duplicate selector rejected
+actual fixed code delayed 0 steps 4 full Q bits 1154
+actual fixed code delayed 1 steps 12 full Q bits 5950
+actual fixed code delayed 2 steps 25 full Q bits 21968
+actual fixed code delayed 3 steps 48 full Q bits 75198
+actual fixed code delayed 4 steps 91 full Q bits 259940
+actual fixed code delayed 5 steps 174 full Q bits 930434
+actual code bits 278005 six full Q bits 1294644 five additional exact actual elapsed controls

@@ -1,0 +1,6 @@
+'ATG.C2415.residual_safe' does not depend on any axioms
+'ATG.C2415.exact_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2415.advice_conflict' does not depend on any axioms
+'ATG.C2415.portfolio' does not depend on any axioms
+'ATG.C2415.boundary_contradiction' does not depend on any axioms
+'ATG.C2415.bounded_exists_transfer' does not depend on any axioms

@@ -1,0 +1,6 @@
+'L2414.max_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2414.first_drop' depends on axioms: [propext, Quot.sound]
+'L2414.boundary_max' depends on axioms: [propext, Quot.sound]
+'L2414.bounded_advice_find' does not depend on any axioms
+'L2414.stage_bound' does not depend on any axioms
+'L2414.late_stage_lower' does not depend on any axioms
