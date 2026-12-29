@@ -1,3 +1,12 @@
+# Cycle 2272 — Proof-completeness classification, common S₂¹ missing-refutation model, and mixed-bank source receipts
+
+- [Loop 2265–2272 synthesis](continuation/C2265_C2272/SYNTHESIS.md), [eight claims](continuation/C2265_C2272/MASTER_CLAIMS.csv), [X2272 audit](continuation/C2265_C2272/X2272/AUDIT.md), [next focus](continuation/C2265_C2272/NEXT_LOOP.md).
+- ROOT2271: exact unbounded completeness classification over S₂¹(PV)+U_FP (or U_FP): provable iff standard P=NP and fixed checker p-bounded. P≠NP alone gives simultaneous missing-refutation model; exact uniform proof-simulation equivalence, classical-style natural independence applications. A2269 proof-certified variable code variant, no unrestricted semantic verifier assertion.
+- L2270 under aeHOA+noOWF stronger S₂¹ omitted-bank ambient SAT model via standard universal diagram; actual relative NO vs absolute proof distinction. Z2267 typed bank and mixed-index literal receipt closure cap6.
+- R2265 nonlinear shared-mode point tree high-precision support, D2266 point-refinement exact local good slices, G2268 ordered-minor transfer rank truncation and hidden actual mixed coefficient. No conventional P-vs-NP independence or public push.
+
+---
+
 # Cycle 2264 — Conditional bank-choice total-search independence, actual component receipts and geometric source charts
 
 - [Loop 2257–2264 synthesis](continuation/C2257_C2264/SYNTHESIS.md), [eight claims](continuation/C2257_C2264/MASTER_CLAIMS.csv), [X2264 audit](continuation/C2257_C2264/X2264/AUDIT.md), [next focus](continuation/C2257_C2264/NEXT_LOOP.md).

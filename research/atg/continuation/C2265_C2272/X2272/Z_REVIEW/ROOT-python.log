@@ -1,0 +1,6 @@
+historical raw tagged controls 47 SAT 56 UNSAT 559 Val 808 proof rows 168 rejects
+literal contradiction width 1 raw bits 31 RW rows 3 TT entries 2
+literal contradiction width 2 raw bits 61 RW rows 3 TT entries 4
+literal contradiction width 4 raw bits 139 RW rows 3 TT entries 16
+literal contradiction width 8 raw bits 367 RW rows 3 TT entries 256
+literal contradiction width 12 raw bits 691 RW rows 3 TT entries 4096

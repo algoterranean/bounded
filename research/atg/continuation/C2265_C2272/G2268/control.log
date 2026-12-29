@@ -1,0 +1,11 @@
+random modular transfer systems 360 run terms 1772 nonzero 1626 zero-product aliases 146
+exact ring row-factor path terms 3569
+sharp opposite-unit threshold chains PASS
+actual raw bounded transfer chart n 4 rows 4 columns 16 rank 4
+actual raw bounded transfer chart n 6 rows 4 columns 64 rank 4
+actual raw bounded transfer chart n 8 rows 4 columns 256 rank 4
+actual raw Val controls 1344 full old Q 4 same-record substitutions 4
+actual unit-equality chain row transfer ranks 1..6
+actual affine witness multiplicity sharp chain raw checks 60 full old Q 4
+actual parser live linearized parallel terms 5 constant/row/column/mixed (0, 4, 0, 1) nonadditive actual cross terms 1 example (259, 268, (292,), 1, [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1], (0, 1, 0, 2, 1), 3)
+actual parser nonadditive coefficient baseline full old Q 1 raw bits 3213684 verified parser cells 16

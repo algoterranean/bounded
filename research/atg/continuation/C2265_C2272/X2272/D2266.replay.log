@@ -1,0 +1,14 @@
+'D2266.local_fiber_exact' does not depend on any axioms
+'D2266.leaf_good_exact' does not depend on any axioms
+'D2266.list_max_exists' depends on axioms: [propext, Quot.sound]
+'D2266.sum_bound' depends on axioms: [propext, Quot.sound]
+'D2266.local_slice_average' depends on axioms: [propext, Quot.sound]
+'D2266.choose_local_merge' depends on axioms: [Classical.choice]
+'D2266.tree_width_refine' depends on axioms: [propext, Quot.sound]
+'D2266.low_event_budget' depends on axioms: [propext, Quot.sound]
+'D2266.successful_gap' depends on axioms: [propext, Quot.sound]
+random actual point-refined tree rows 94 cut rank checks 350 exact leaf slice mass and set equalities 219 public only refined decodes 94
+old shared tape success to all-good path 50 exact cases 400 tapes
+small genuine bad-point vs locally chosen good-point leaf fibers 30
+actual sharp gating tree 8 leaves 216 variables old/new cap 3 4 bad point hard-leaf mass 2^-13 good point mass1/2 {'nodes': 15, 'leaves': 8, 'max_budget': 4, 'max_j': 2, 'max_k': 2, 'leaf_states': 112, 'leaf_successes': 16, 'pairs': 28, 'unknown': False}
+genuine old bad-point original and good-point repaired Q packets 2 bits 1746952

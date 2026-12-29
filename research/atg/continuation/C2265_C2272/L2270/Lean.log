@@ -1,0 +1,7 @@
+'L2270.finite_diagram_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2270.no_sound_refuter' does not depend on any axioms
+'L2270.no_bounded_initial_embedding' does not depend on any axioms
+'L2270.resolution_preserves' does not depend on any axioms
+'L2270.no_empty_clause' does not depend on any axioms
+'L2270.internal_completeness_fails' does not depend on any axioms
+'L2270.standard_and_countermodel' does not depend on any axioms

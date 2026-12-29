@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2265_C2272 synthesis](C2265_C2272/SYNTHESIS.md) — natural proof-completeness classification and actual mixed-bank arithmetic receipts.
+
 - [C2257_C2264 synthesis](C2257_C2264/SYNTHESIS.md) — conditional bank-choice totality independence and point-refined tree repair.
 
 - [C2249_C2256 synthesis](C2249_C2256/SYNTHESIS.md) — Cartesian response splicing, sparse active entropy and multiway arithmetic rank.

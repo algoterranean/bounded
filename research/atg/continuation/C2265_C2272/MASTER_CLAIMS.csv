@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2265,1,R,G,Nonlinear private and charged shared-mode exact tree counts,R2257 R2249,actual local support and running intersection mode labels,high-precision nonzero support without precision-width penalty,R2265/NOTE.md
+D2266,1,D,L,Point refined coordinated tree repair,D2258 L2262,public tree and common log overlap with old inverse-poly success,actual selected good local slices and point advice remove factor q,D2266/NOTE.md
+Z2267,1,Z,L,Typed mixed-index bank relative projected receipt,A2261 Z2259,actual explicit paid common verifier and exact component transport,validated target index/witness and compound closure cap6,Z2267/NOTE.md
+G2268,1,G,R,Transfer rank truncation for actual geometric path factor,G2260 ROOT2215,exact ordered side-local run transfers and low residue rank,prime-power cutoff with genuine mixed coefficient obstruction,G2268/NOTE.md
+A2269,1,A,Z,Absolute proof-certified checker completeness and variable codes,ROOT2263 ROOT2271,standard external soundness and optional certified verifier premise,natural recognized-code completeness independence with quantified scope,A2269/NOTE.md
+L2270,1,L,D,Same ambient S2^1 omitted bank countermodel,ROOT2263 A2261,aeHOA NP noOWF and true universal diagram,actual S2^1 model ambient SAT but no represented proof or witness,L2270/NOTE.md
+ROOT2271,1,ROOT,Z,Exact unbounded proof-system completeness and simulation characterization,L1694 ROOT1679 ROOT2263,standard fixed sound complete checkers and P≠NP for common gap,independent natural completeness under P≠NP alone and exact p-simulation criterion,ROOT2271/NOTE.md
+X2272,1,X,ROOT,Independent audit,R2265 D2266 Z2267 G2268 A2269 L2270 ROOT2271,scoped records and checks,independent verification without conventional independence overclaim,X2272/AUDIT.md
