@@ -1,3 +1,11 @@
+# Cycle 1976 — Exterior-degree full-cut reflection and genuine native history collection gap
+
+- [Loop 1969–1976 synthesis](continuation/C1969_C1976/SYNTHESIS.md), [eight claims](continuation/C1969_C1976/MASTER_CLAIMS.csv), [independent X1976 audit](continuation/C1969_C1976/X1976/AUDIT.md), [next focus](continuation/C1969_C1976/NEXT_LOOP.md).
+- ROOT1975 arbitrary U_b bounded-scale conditions imply full true principal cut by direct finite reflection, not bounded elementarity of arbitrary model. Fixed exterior D_K refuted under ordinary nonuniform OWF; exact arbitrary U_b fixed K negative-certificate positivity iff full-cut/standard finite safety and coverage feasibility; robustly-often Π3→Σ3 sublanguage simulation, not global PH collapse. Internal degree not automatically bounded. L1974 fixed genuine bounded raw domain with cofinal elapsed histories, Δ1 collection and explicit finite growth-path failure under stated quantitative or ordinary-with-principal-growth premises.
+- D1970 published iO/demi-bit Avoid hardness supplies U_FP surrogate surj/witness compression but excludes exhaustive root search carrier. Z1971 dynamic period-rank arithmetic core; G1972 affine pin-stable live DAG width; A1973 sparse ordinary-relative proof DAG compiler; R1969 additive Cartesian/meet separator MIN descent despite exponential global images. No unrestricted conventional deterministic D independence; no push.
+
+---
+
 # Cycle 1968 — Normalized winning sources and single-carrier deterministic ceiling
 
 - [Loop 1961–1968 synthesis](continuation/C1961_C1968/SYNTHESIS.md), [eight claims](continuation/C1961_C1968/MASTER_CLAIMS.csv), [independent X1968 audit](continuation/C1961_C1968/X1968/AUDIT.md), [next focus](continuation/C1961_C1968/NEXT_LOOP.md).

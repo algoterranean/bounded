@@ -1,0 +1,3 @@
+8 long ordinary resolution proofs, max width 96, largest polynomial support 3; 2 actual ER/Frege local templates; 16 invalid pivots/proof lines rejected
+28 checked local relative DAG proofs, 254 distinct potential composed paths, 1870 total explicit sparse PC lines verified
+Actual pinned ordered raw parser and sparse identities; finite templates/controls only, not arbitrary PV translation or full native history.

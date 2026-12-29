@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1969_C1976 synthesis](C1969_C1976/SYNTHESIS.md) — exterior degree full-cut transfer, cofinal native histories, arithmetic essential interfaces and compression-carrier limit.
+
 - [C1961_C1968 synthesis](C1961_C1968/SYNTHESIS.md) — normalized winning source, exact module core, dynamic MIN and single-carrier deterministic ceiling.
 
 - [C1953_C1960 synthesis](C1953_C1960/SYNTHESIS.md) — deterministic resource-theory cryptographic ceiling, MIN calibration, and source padding normalization.

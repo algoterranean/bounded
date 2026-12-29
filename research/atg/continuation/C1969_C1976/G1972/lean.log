@@ -1,0 +1,8 @@
+AffineFrontier.lean:10:35: warning: unused variable `K`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G1972.pastOverlap' does not depend on any axioms
+'G1972.localSplit' does not depend on any axioms
+'G1972.transitionCompatibility' does not depend on any axioms
+'G1972.pinTransport' does not depend on any axioms
+'G1972.earlierAuth' does not depend on any axioms

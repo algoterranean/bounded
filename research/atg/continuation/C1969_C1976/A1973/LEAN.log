@@ -1,0 +1,3 @@
+'A1973.resolveTruth' depends on axioms: [propext]
+'A1973.guardProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1973.capPreserve' does not depend on any axioms

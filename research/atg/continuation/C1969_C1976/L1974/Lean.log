@@ -1,0 +1,5 @@
+'clippedStrict' depends on axioms: [propext]
+'cofinalNoBound' does not depend on any axioms
+'graphComplement' does not depend on any axioms
+'growth' depends on axioms: [propext]
+'cappedPathImpossible' depends on axioms: [propext]
