@@ -1,0 +1,48 @@
+===R2281
+NOTE.md: OK
+Stable.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+===D2282
+NOTE.md: OK
+Hit.lean: OK
+hit.py: OK
+check.py: OK
+replay.sh: OK
+lean.log: OK
+python.log: OK
+===Z2283
+NOTE.md: OK
+Promotion.lean: OK
+Lean.log: OK
+trie_core.py: OK
+promotion.py: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+Replay.log: OK
+===G2284
+NOTE.md: OK
+Fit.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+===A2285
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+===L2286
+NOTE.md: OK
+Bridge.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+===ROOT2287
+NOTE.md: OK
+Checks.lean: OK
+lean.log: OK
+control.py: OK
+control.log: OK

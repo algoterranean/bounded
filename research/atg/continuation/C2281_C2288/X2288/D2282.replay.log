@@ -1,0 +1,10 @@
+'D2282.pair_cancel' does not depend on any axioms
+'D2282.bias_budget' does not depend on any axioms
+'D2282.positive_hit' depends on axioms: [propext, Quot.sound]
+'D2282.slice_plan_hit' does not depend on any axioms
+'D2282.reply_pass' does not depend on any axioms
+'D2282.genuine_no_failure' does not depend on any axioms
+'D2282.first_owner_repeat' does not depend on any axioms
+exact finite-field character checks 983 actual affine plan hitting checks 300
+actual deterministic column-free tree 35 variables, hit-only tape count 2289 {'nodes': 9, 'leaves': 5, 'max_tree_budget': 3, 'max_local_dim': 1, 'leaf_states': 32, 'slices_tried': 32, 'overbudget_local': 0, 'merge_pairs': 16}
+actual code/history-sensitive causal trie records 3 passes 4 repeated key equal record Fresh valid challenge packet bits 250600

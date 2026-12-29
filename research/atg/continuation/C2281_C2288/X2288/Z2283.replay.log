@@ -1,0 +1,9 @@
+'Z2283.lex_promotion' depends on axioms: [propext, Quot.sound]
+'Z2283.finite_rank_bound' depends on axioms: [propext, Quot.sound]
+'Z2283.same_owner_sound' does not depend on any axioms
+'Z2283.final_no_challenge' does not depend on any axioms
+'Z2283.promoted_retained' does not depend on any axioms
+'Z2283.causal_prefix' does not depend on any axioms
+adaptive exact historical promotion ranks (0, 6, 10, 14) owners (1, 0, 1, 3) final 15 native q 31 code bits 843729 record bits 60482
+duplicate owner and actual omitted-SAT NO challenge controls PASS actual records 4 code bits 944824
+actual code-header-derived witness promotion PASS q 17 record bits 11304

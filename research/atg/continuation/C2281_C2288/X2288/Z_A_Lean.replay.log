@@ -1,0 +1,6 @@
+'A2285.lex_promote' depends on axioms: [propext, Quot.sound]
+'A2285.finite_increase' depends on axioms: [propext, Quot.sound]
+'A2285.stable_walk' does not depend on any axioms
+'A2285.retained_witness' does not depend on any axioms
+'A2285.duplicate_promote' does not depend on any axioms
+'A2285.scheduled_no' does not depend on any axioms

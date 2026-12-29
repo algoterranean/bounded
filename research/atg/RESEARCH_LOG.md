@@ -1,3 +1,12 @@
+# Cycle 2288 — Causal partial native models, full-code canonical closure, witness-validating failure bridge
+
+- [Loop 2281–2288 synthesis](continuation/C2281_C2288/SYNTHESIS.md), [eight claims](continuation/C2281_C2288/MASTER_CLAIMS.csv), [X2288 audit](continuation/C2281_C2288/X2288/AUDIT.md), [next focus](continuation/C2281_C2288/NEXT_LOOP.md).
+- A2285/Z2283: lex repair arbitrary raw SAT queries with stable causal prior observations, arbitrary final full-code extractors; actual append-only trie and hard-anchor omission under P≠NP, countable named partial U_FP model. Exact trie escape prevents unrestricted D. R2281 compensates paid linear code views; G2284 exact physical q feedback and compact-time repair.
+- ROOT2287: full-code/current-pass history inspecting finite diagrams with monotone genuine-positive canonical dictionary and polynomial key cover; adaptive rank O(log a) sufficient for key count; actual periodic padding quotient and exact code escape. Global cover impossible under PH noncollapse.
+- D2282 deterministic affine good-leaf hitting sets for source-specific rank-certified public row tree; L2286 certified false-NO wrapper independence under P≠NP, no absolute proof system, candidate-specific physical carrier Cover_s bridge. Uniform Cover unprovable; fixed-s slices not omega rule. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2280 — Certified diagonal failure independence and standard-input extraction
 
 - [Loop 2273–2280 synthesis](continuation/C2273_C2280/SYNTHESIS.md), [eight claims](continuation/C2273_C2280/MASTER_CLAIMS.csv), [X2280 audit](continuation/C2273_C2280/X2280/AUDIT.md), [next focus](continuation/C2273_C2280/NEXT_LOOP.md).

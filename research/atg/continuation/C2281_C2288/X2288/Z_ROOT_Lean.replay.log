@@ -1,0 +1,8 @@
+'Root2287.promote_strict' depends on axioms: [propext]
+'Root2287.preserve_old' does not depend on any axioms
+'Root2287.progress_bound' depends on axioms: [propext, Quot.sound]
+'Root2287.no_further_hit' does not depend on any axioms
+'Root2287.transport_positive' does not depend on any axioms
+'Root2287.lift_accepted' does not depend on any axioms
+'Root2287.suffix_tautology' does not depend on any axioms
+'Root2287.final_advice_correct' does not depend on any axioms

@@ -1,0 +1,7 @@
+'D2282.pair_cancel' does not depend on any axioms
+'D2282.bias_budget' does not depend on any axioms
+'D2282.positive_hit' depends on axioms: [propext, Quot.sound]
+'D2282.slice_plan_hit' does not depend on any axioms
+'D2282.reply_pass' does not depend on any axioms
+'D2282.genuine_no_failure' does not depend on any axioms
+'D2282.first_owner_repeat' does not depend on any axioms
