@@ -1,3 +1,12 @@
+# Cycle 1800 — Direct two-round cryptographic obstruction and variable-input hardness interfaces
+
+- [Loop 1793–1800 synthesis](continuation/C1793_C1800/SYNTHESIS.md), [8 claims](continuation/C1793_C1800/MASTER_CLAIMS.csv), [independent X1800 audit](continuation/C1793_C1800/X1800/AUDIT.md).
+- ROOT1799: bare P≠NP rules out one-round KPT refuter of ¬N_K using genuine SAT-gated checker, ordinary OWF/EUF rules out ≤2 rounds by actual signed nonce first-response promotion/erasure, no cross-slot leakage before final reply. No arbitrary-round theorem.
+- D1793 actual constant-leaf checked restriction trees transfer variable code to Krajíček exact-width ST hardness; L1794 checked DD disjoint-merge certificates and scoped union-advice outside failure obstruction. R1796 concrete localized NW verifier, exact seed/index gap, generic SAT-preserving shrink would imply P=NP; no arbitrary source coverage.
+- G1795 checked adaptive bounded-observation replay and genuine dummy-round exponential menu. Z1798 composed constant affine/nonlinear observation tree with actual final-list histories gives finite safe ladder coverage. A1797 unrestricted saturation adds desired selectors AND bad lookup, restricted interpolation still needed. Independent replay: 27 Lean declarations (19 axiom-free), seven final component manifests and finite controls passed. Next prioritize extending two-round or proof-specific source bound, not unary EF equivalence. No push.
+
+---
+
 # Cycle 1792 — Exact fixed-checker EF boundary, operational transfer, variable-input priority
 
 - [Loop 1785–1792 synthesis](continuation/C1785_C1792/SYNTHESIS.md), [8 claims](continuation/C1785_C1792/MASTER_CLAIMS.csv), [independent X1792 audit](continuation/C1785_C1792/X1792/AUDIT.md).

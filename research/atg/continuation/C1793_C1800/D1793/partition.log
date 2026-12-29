@@ -1,0 +1,1 @@
+{'actual_raw_lengths': (2962, 2941), 'fixed_domain_bits': 128, 'leaves': 2, 'negative_coverage': True, 'positive_witness_lift': True, 'false_negative_error': True, 'false_positive_projection': True, 'actual_small_assignment_projections': 4}

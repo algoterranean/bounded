@@ -1,0 +1,4 @@
+'Z1798.virtual_branch' does not depend on any axioms
+'Z1798.adaptive_replay' does not depend on any axioms
+'Z1798.fixed_slot_record' does not depend on any axioms
+'Z1798.enumerate_bound' depends on axioms: [propext]

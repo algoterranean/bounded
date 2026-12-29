@@ -1,0 +1,8 @@
+DDUnion.lean:4:29: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'L1794.complementUnsat' does not depend on any axioms
+'L1794.teacherRoute' does not depend on any axioms
+'L1794.unionEscape' does not depend on any axioms
+'L1794.unionAll' does not depend on any axioms
+'L1794.recordBudget' does not depend on any axioms

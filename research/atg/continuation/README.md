@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1793_C1800 synthesis](C1793_C1800/SYNTHESIS.md) — two-round cryptographic obstruction, variable-input hardness interfaces and finite observation closure.
+
 - [C1785_C1792 synthesis](C1785_C1792/SYNTHESIS.md) — fixed EF cross-degree equivalence, local EF code, unary search and geometric quotient boundaries.
 
 - [C1777_C1784 synthesis](C1777_C1784/SYNTHESIS.md) — EF lower-bound nonproof reduction, affine-orbit causal rollback, short authority layers.
