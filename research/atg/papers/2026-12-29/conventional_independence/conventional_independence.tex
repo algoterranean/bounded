@@ -1,0 +1,553 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,array,enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{definition}{Definition}[section]
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{remark}{Remark}[section]
+\newtheorem{corollary}{Corollary}
+\newcommand{\Pcls}{\mathsf P}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\coNP}{\mathsf{coNP}}
+\newcommand{\FP}{\mathsf{FP}}
+\newcommand{\PV}{\mathsf{PV}_1}
+\newcommand{\TV}{\mathsf{TV}^0}
+\newcommand{\V}{\mathsf V^0}
+\newcommand{\SI}{\mathsf S^1_2}
+\newcommand{\TI}{\mathsf T_2}
+\newcommand{\U}{U_{\mathrm{FP}}}
+\newcommand{\UB}{U_{\mathrm b}}
+\newcommand{\Uold}{U_{\mathrm{old}}^{\mathrm b}}
+\newcommand{\Dold}{D_{\mathrm{old}}}
+\newcommand{\Dbin}{D_{\mathrm{bin}}}
+\newcommand{\TD}{D}
+\newcommand{\Val}{\operatorname{Val}}
+\newcommand{\SAT}{\operatorname{SAT}}
+\newcommand{\Term}{\operatorname{Term}}
+\newcommand{\Pow}{\operatorname{PowLE}}
+\newcommand{\BRCP}{\mathsf{BRCP}}
+\newcommand{\PCM}{\mathsf{PCM}}
+\newcommand{\IOUS}{\mathsf{IO\!\!\text{-}\!\!US}}
+\newcommand{\ESNL}{\mathsf{ESNL}}
+\newcommand{\ind}{\operatorname{Ind}}
+\newcommand{\NN}{\mathbb N}
+\definecolor{navy}{RGB}{28,63,100}
+\definecolor{teal}{RGB}{26,112,106}
+\definecolor{soft}{RGB}{238,245,249}
+\title{Conditional Independence and Unprovability of Conventional $\Pcls$ versus $\NP$ in Bounded Arithmetic}
+\author{Patrick Sullivan\\\small Working manuscript for independent review}
+\date{December 29, 2026}
+\hypersetup{pdfauthor={Patrick Sullivan},pdftitle={Conditional Independence and Unprovability of Conventional P versus NP in Bounded Arithmetic}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give four conditional independence statements and three one-sided unprovability corollaries for an explicit, unannotated deterministic SAT total-decision sentence whose standard meaning is $\Pcls=\NP$. The weak-hierarchy result needs only a unary search/certificate premise; the $\PV$ and $\SI$ results use, respectively, a partial conflict-count or infinitely-often search hypothesis and a batch residual-certificate hypothesis. Under infinitely-often unary search and $\NP=\coNP$, the same positive-model method extends to the full Buss hierarchy $\TI$ with all true universally closed bounded binary formulas. Standard $\Pcls\ne\NP$ supplies the negative model at the three stronger levels, but is unnecessary for the one-sided unprovability conclusions. We explain the native computation semantics, the two model constructions, the additional induction step, and a barrier to batching the original controller's histories. The hypotheses are explicit and unproved; in particular $\NP=\coNP$ is widely disbelieved. We distinguish the exact formalized endpoints and verified components from the new manuscript-level model arguments.
+\end{abstract}
+
+\section{Introduction}
+The question whether $\Pcls=\NP$ is independent of an axiomatic theory is distinct from whether the equality holds in standard mathematics. Independence requires models of both polarities of a specified sentence. Nonprovability of $\Pcls\ne\NP$ requires only a model of the theory satisfying a sentence expressing $\Pcls=\NP$. This distinction can remove a substantive external hypothesis from the latter claim.
+
+The object of this paper is a conventional deterministic polynomial-time SAT decision statement, with one machine and one degree chosen before all inputs, and an actual supplied first-terminal computation and elapsed clock on each represented input. There are no guessed annotations, nondeterministic negative proofs counted as deterministic executions, or substitution of a weaker sentence merely because it is equivalent in $\NN$. In a nonstandard model the degree may be nonstandard; this is an internal quantifier in the ordinary arithmetic formula, not a chosen external standard degree. The model's representation of a computation record is essential.
+
+Our contributions are the following.
+\begin{enumerate}[leftmargin=*]
+\item We isolate four model-theoretic independence results across the proper weak trace hierarchy, feasible arithmetic, polynomial induction, and bounded induction. The first does not assume either standard truth value of $\Pcls$ versus $\NP$.
+\item A common positive-model principle yields three explicit unprovability corollaries for $\Pcls\ne\NP$ without the extra hypothesis $\Pcls\ne\NP$ itself.
+\item We give two methods for passing to stronger induction: a roster-aware deterministic controller under a joint certificate hypothesis, and bounded elementarity under infinitely-often unary search and $\NP=\coNP$.
+\item We identify the exact source of a tempting false step: individual complete histories need not admit a uniformly feasible pack. We also state the representation transport that is justified and delimit the remaining formalization obligations.
+\end{enumerate}
+The paper consolidates earlier native machinery and recent mathematical arguments, rather than claiming seven unrelated model constructions. No assertion is made that the extra hypotheses follow from conventional $\Pcls\ne\NP$. In particular, none of the stronger results is an unconditional resolution of $\Pcls$ versus $\NP$ in arithmetic.
+
+\section{Prior research}
+Cook's theory of feasible reasoning and Buss's bounded arithmetic establish connections between provability and computational resources \cite{cook,buss,busshandbook}. Cook--Nguyen's two-sorted framework makes the theories associated with small complexity classes explicit, with trace-generating axioms for particular computational operators \cite{cn,nc}. The single-sorted theory $\PV$ and the two-sorted $\TV$ are not interchangeable simply by writing the same complexity-class label; their languages and the translations used below are specified separately.
+
+Kraj\'i\v cek and Pudl\'ak constructed models of weak arithmetic related to propositional provability \cite{kp}. That line of work and the study of bounded-arithmetic witnessing motivate our use of computational term hulls, feasible certificates, and carefully selected nonstandard parameters. Circuit restrictions and finite-field polynomial approximations give unconditional obstructions to certain bounded-complexity computations, notably the characteristic separation used in our weak negative model \cite{smolensky,bl}. We use their established circuit consequence, not a new circuit lower bound.
+
+Oliveira's survey \cite[Section 5.1.2]{oliveira} formulates Open Problem 5.3 using the family of universal correctness statements for each fixed polynomial-time function symbol that purports to find SAT witnesses. That is not syntactically the internal existential machine-and-degree sentence studied here. Standard truth equivalence alone does not identify their provability in weak arithmetic. The established conditional relation with Extended Frege lower bounds, and separate unprovability results for circuit bounds such as \cite{os}, do not by themselves prove either polarity of our full native sentence. Similarly, standard bounded-definability presentations of complexity-class equality must be distinguished from our internal-degree statement; compare \cite{am}. We do not assert a solution of an existing open problem in a different formalization without a corresponding internal translation.
+
+The direct native foundations are the earlier project manuscripts on trace independence, conditional SAT independence and trace-resource hierarchies \cite{p1,p2,p3}. Here we consolidate their exact positive and negative models with subsequent developments, including the true-universal expansion, representation transport, efficient safe-negative libraries and the stronger induction construction. The new contribution is this combination and the precise auxiliary hypotheses and scope of the stronger models, not a priority claim about all independence methods. Appendix~\ref{app:audit} identifies the supporting project sources and their verification status.
+
+\section{The conventional SAT sentence and the theories}
+\subsection{Actual input, machine and clock}
+A raw formula $F$ is a finite marked CNF word; unary literal-index strokes, clause delimiters, sign bits and a terminating marker are represented literally. The fixed native syntax check rejects malformed marked words, and $\Val(F,w)$ holds precisely if $w$ is a genuine marked dense satisfying assignment of the required width. Write
+\[
+ \SAT(F):=\exists w\,\Val(F,w).
+\]
+There is a fixed polynomial bound on the length of a valid assignment in terms of $|F|$. The actual raw encoding is polynomially intertranslatable with ordinary CNF using feasible witness maps. Malformed marked inputs have no satisfying witness. Unmarked inputs are treated by the particular outer guard, not silently regarded as legal CNFs.
+
+The native decision code $A$ is an explicit finite-state table: a read-only input tape, five ternary work tapes and unit head moves. For each live state there are $4\cdot3^5=972$ possible scanned-symbol combinations; a row gives a destination and fixed writes/moves. The two terminal states are YES and NO. Legal syntax, rank width, row padding and markers are checked. A chronological record $Z$ includes the initial state and each configuration up to elapsed time $\tau$. Static rank data and the one-hot positions are explicit. The checker verifies all local transitions, all strict-prefix live states and the final terminal state. In particular two genuinely accepted first-terminal histories for the same code and input cannot disagree on the sign. This is a statement about checking \emph{supplied} histories, not a theorem producing absent ones.
+
+For raw input length $n$, a positive degree $d$ in the old number sort and a given positive elapsed time $\tau$, the represented clock certificate $W$ consists of the one-hot rows of the capped recurrence
+\begin{equation}
+ v_0=1,\qquad v_{i+1}=\min\{\tau,(n+2)v_i\}\quad(0\le i<d),\qquad v_d=\tau .
+ \label{eq:clock}
+\end{equation}
+The actual bounds in the layout are polynomial in the supplied $n,d,\tau$; no full word of length $(n+2)^d$ is needed. Standardly the certificate exists if and only if $\tau\le(n+2)^d$. Let $\Term(A,d,F,\tau,Z,W)$ assert genuine first-terminal history, the clock, and correct code syntax. Define the old two-sorted formula
+\begin{equation}
+\begin{aligned}
+\Dold:=\exists A\exists d\ge1\;\bigl[ &\operatorname{ValidDecCode}(A)\;\land\\
+ &\forall F\bigl(\operatorname{Mark}(F)\to\exists\tau,Z,W\,[\Term(A,d,F,\tau,Z,W)\\
+ &\hspace{22mm}\land\bigl((\operatorname{YES}(Z)\land\SAT(F))\lor
+ (\operatorname{NO}(Z)\land\neg\SAT(F))\bigr)]\bigr)\bigr].
+\end{aligned}
+\label{eq:dold}
+\end{equation}
+For readability we use native predicates as abbreviations for their fixed relational definitions. The exact old-language sentence is the project object \path{PaperI.OrdinaryVerifier.OrdinaryTDecFormula}. The quantification is genuinely over the raw input, not over supplied witness challenges alone. In particular the sentence requires a represented terminal record even when the marked input is unsatisfiable or malformed. The numerical degree is chosen before $F$.
+
+In the binary presentation, the corresponding literal sentence $\Dbin$ translates the old numerical variables using lengths of represented words, and retains the actual relational checks. The separate native packed-checker version uses a marked unary degree word and supplies the elapsed, sign, trace, clock and YES witness fields. A NO record must be compatible with every represented challenge. These encodings are related by genuine field lifting/projection on represented complete records; the original binary closed-form object is \texttt{BinarySharpSAT1071.BinaryTDec}. We do not infer an internal equivalence merely from standard truth. Each claim below uses the literal sentence in its corresponding language. Write $D$ when the language is clear, and $\Theta=\neg D$.
+
+\begin{lemma}[Standard interpretation]\label{lem:std}
+In each stated native presentation, $\NN\models D$ if and only if $\Pcls=\NP$.
+\end{lemma}
+\begin{proof}
+A standard witness code and standard degree in \eqref{eq:dold} describe a fixed deterministic SAT decider with a fixed polynomial stopping bound. The native input grammar reduces ordinary SAT to this task in polynomial time. Conversely, a genuine polynomial-time SAT decider can be implemented on the indicated tapes with polynomial overhead, a fixed machine and one standard degree absorbing constants and the finitely many short input cases. Its chronological history and capped clock exist in standard arithmetic, and its verdict is correct. The old-to-binary translation preserves this ordinary interpretation by the explicit code, degree and record layouts. The proof does not identify arbitrary sentences that happen to have the same standard truth.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=navy,rounded corners,fill=soft,text width=29mm,minimum height=11mm,align=center,font=\small},arr/.style={-{Latex},thick,draw=navy},node distance=6mm]
+\node[box] (code) {One legal code $A$\\one degree $d$};
+\node[box,right=of code] (input) {Every marked raw input $F$};
+\node[box,right=of input] (hist) {Genuine first-terminal record $Z$};
+\node[box,right=of hist] (clock) {Capped clock $W$\\actual elapsed $\tau$};
+\draw[arr] (code)--(input);\draw[arr] (input)--(hist);\draw[arr] (hist)--(clock);
+\node[box,fill=teal!10,text width=42mm,below=12mm of hist,xshift=-24mm] (yes) {YES: a represented satisfying assignment};
+\node[box,fill=teal!10,text width=42mm,below=12mm of hist,xshift=24mm] (no) {NO: no represented satisfying assignment};
+\draw[arr] (hist.south)--++(0,-3mm)-|(yes.north);\draw[arr] (hist.south)--++(0,-3mm)-|(no.north);
+\end{tikzpicture}
+\caption{Quantifier order and actual decision evidence. The clock and verdict are verified from the supplied record; they do not postulate termination.}
+\label{fig:native}
+\end{figure}
+
+\subsection{Axiomatic systems and the proof ledger}
+The weak language has unary-budget numbers and finite sets (strings). Its base $\V$ supplies bounded-number comprehension. The endpoint $\TV$ adds monotone circuit value, corresponding to polynomial-time computation in the Cook--Nguyen sense. Let $\mathcal S_{<1}$ be the separate fixed-machine subpower prefix grants: for a fixed legal native table, a bounded guard and bounded time graph with standard requested time $u^{o(1)}$ in the input budget $u$, grant existence of the actual full prefix. The machine is individually fixed; this is not a universal variable-code trace axiom.
+
+For rational $0<\alpha=p/d<1$ the bare trace stage is $T_\alpha=\V+B_\alpha$ (and $T_0=\V$). Here the interpreter $B$ is the fixed two-work-tape monotone circuit command scanner of \cite{p1,p3}; $B_\alpha$ gives its complete prefix through $1+24r$ on its block inputs when
+\[
+ r\le x,\qquad b(r)^d\le b(x)^p,\qquad x\ge1 ,
+\]
+where $b$ is bit length. This is a separately subpower grant. The bare proper union is the deductive union of these rational stages, excluding the endpoint. For each fixed prime $p$ separately, the complete characteristic-$p$ anchor is
+\[
+ M_p=\V+\{\operatorname{MOD}_{p^e}\text{ full prefix arrays}:e\ge1\text{ standard}\}.
+\]
+The lower stages give all $p^e$ scans with the same subpower guard, and the upper stages give $M_p+B_\alpha$ for rational $\alpha<1$. Write $W$ for the bare proper stages and their union, $\V$, or the corresponding specified fixed-prime lower, anchor, proper upper stages or proper anchored union. The original inclusion into $\TV$ is by actual supplied polynomial-time trace realization. We include the optional $\Uold$ (true universal closures of old pure bounded-number matrices) only in the verified old-language intersections. This class of $W$ is not the whole lattice of theories weaker than $\PV$ and does not combine all primes in a single hull.
+
+For the stronger systems we work in $L_{\rm FP}$ with all fixed ordinary polynomial-time numerical functions, on binary numbers and canonical string encodings. Put
+\[
+ \U=\operatorname{Th}_{\forall\text{-open}}(\NN,L_{\rm FP}),
+ \qquad
+ \UB=\operatorname{Th}_{\forall\text{-bounded}}(\NN,L_{\rm FP}).
+\]
+The latter permits arbitrary bounded binary formulas inside the universal closure, not merely old pure bounded-number matrices. These truth extensions need not be effectively axiomatizable; provability here means ordinary finite first-order consequence from the indicated axiom set. $\PV$ denotes the verified standard feasible-function presentation, included in $\U$ as its axioms are true universal-open facts (or their verified proof-interface translations). $\SI$ is Buss's first-order polynomial induction for $\Sigma^b_1$ formulas, in the compatible feasible-function definitional language; $\TI=\bigcup_{i\ge1}T^i_2$ uses all finite levels of bounded successor induction. The external expansion of the same binary carrier and exact sentence is explained in Section~\ref{sec:scalar}.
+
+Define $\ind_X(D)$ to mean $X\nvdash D$ and $X\nvdash\neg D$, equivalently the two consistency directions for $X+D$ and $X+\neg D$ by classical completeness. The hypotheses in the following statements are metatheoretic hypotheses about standard computations, not extra axioms assumed in $X$. The definitions of $\PCM,\IOUS,\BRCP$ follow in Section~\ref{sec:premises}.
+
+\begin{theorem}[I1: case-neutral weak independence]\label{thm:i1}
+If $\PCM$ holds (in particular if $\IOUS$ holds), then $\ind_W(\Dold)$ for each specified proper weak theory $W$ above, including the indicated unions and verified $\Uold$ extensions. No assumption about the truth of $\Pcls=\NP$ or $\Pcls\ne\NP$ is needed.
+\end{theorem}
+\begin{theorem}[I2: feasible-arithmetic independence]\label{thm:i2}
+If $\Pcls\ne\NP$ and at least one of $\PCM$ and $\IOUS$ holds, then $\ind_{\PV+\U}(\Dbin)$, hence independence in the included verified bare $\PV$ presentation. The separate old-language analogue holds in $\TV$ and its verified $\Uold$ extension.
+\end{theorem}
+\begin{theorem}[I3: independence in $\SI$]\label{thm:i3}
+If $\Pcls\ne\NP$ and $\BRCP$ holds, then $\ind_{\SI+\U}(\Dbin)$, hence in the compatible bare $\SI$.
+\end{theorem}
+\begin{theorem}[I4: full bounded-induction independence]\label{thm:i4}
+If $\Pcls\ne\NP$, $\IOUS$ holds and $\NP=\coNP$, then $\ind_{\TI+\UB}(\Dbin)$, hence in the included compatible bounded-arithmetic theories.
+\end{theorem}
+
+The following are three explicit one-sided consequences of the positive constructions; they are stated separately to emphasize their weaker hypotheses.
+\begin{corollary}[U1: unprovability in $\PV$]\label{cor:u1}
+$\PCM$ or $\IOUS$ implies $\PV+\U\nvdash\neg\Dbin$, and therefore $\PV\nvdash\neg\Dbin$.
+\end{corollary}
+\begin{corollary}[U2: unprovability in $\SI$]\label{cor:u2}
+$\BRCP$ implies $\SI+\U\nvdash\neg\Dbin$, and therefore $\SI\nvdash\neg\Dbin$.
+\end{corollary}
+\begin{corollary}[U3: unprovability in $\TI$]\label{cor:u3}
+$\IOUS$ together with $\NP=\coNP$ implies $\TI+\UB\nvdash\neg\Dbin$, and therefore $\TI\nvdash\neg\Dbin$.
+\end{corollary}
+
+In ordinary terminology these are conditional unprovability statements for conventional $\Pcls\ne\NP$, with the exact native-formulation qualification. None of the three corollaries assumes $\Pcls\ne\NP$ as an external premise. The seven statements are not seven independent models: the following ledger locates the common positive constructions and the separate negative source.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}>{\raggedright\arraybackslash}p{.27\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Theory & Model satisfying $D$ & Model satisfying $\neg D$ & Consequences\\
+\midrule
+Specified weak $W$ & PCM (or IO-US) scalar hull, in old reduct & Unconditional weak trace-omitting model & I1; also one-sided by same hull\\
+$\PV+\U$ & PCM (or IO-US), binary FP expansion & Standard model under $\Pcls\ne\NP$ & I2, U1\\
+$\SI+\U$ & BRCP, batch controller and PIND & Standard model under $\Pcls\ne\NP$ & I3, U2\\
+$\TI+\UB$ & IO-US and $\NP=\coNP$, bounded elementarity & Standard model under $\Pcls\ne\NP$ & I4, U3\\
+\bottomrule
+\end{tabularx}
+\caption{Proof ledger. Only the second column is needed for unprovability of $\neg D$.}
+\label{tab:ledger}
+\end{table}
+
+\section{Search and certificate hypotheses}\label{sec:premises}
+Let $m$ vary over positive standard integers, represented as $1^m$. Enumerate the fixed ordinary clocked FP unary generators $g_i$ and witness routines $h_j$. The enumeration is effective, but there is no common polynomial runtime bound for evaluation of variable routine indices. A neighborhood $S$ is an infinite unary P-decidable set of lengths. Membership, exact raw output and assignment checking are actual computations.
+
+\begin{definition}[IO-US]
+For every fixed unary FP raw generator $g$, if
+\[
+ \{m:\exists w\;\Val(g(1^m),w)\}
+\]
+is infinite, then some fixed unary FP routine $h$ satisfies $\Val(g(1^m),h(1^m))$ for infinitely many $m$.
+\end{definition}
+Thus IO-US concerns infinitely-often witness retrieval on generated instances, not arbitrary per-length advice, and it does not assert a uniform polynomial SAT solver. The problem of whether it follows from any proposed standard hardness assumption is separate.
+
+\begin{definition}[Partial conflict-count dichotomy (PCM)]
+For every fixed unary FP generator $g$ and neighborhood $S$, at least one of the following holds:
+\begin{enumerate}[label=(\alph*)]
+\item some fixed $h_j$ verifies $g(1^m)$ infinitely often on $S$;
+\item there is an infinite P subset $S'\subseteq S$ and an ordinary partial computable $b$ on indices such that
+\[
+ A_j=\{m\in S':\Val(g(1^m),h_j(1^m))\}
+\]
+is finite, and whenever $A_j\ne\varnothing$, $b(j)$ halts with a nonnegative integer bounding its cardinality.
+\end{enumerate}
+No convergence is required on empty rows, no effective choice of $S'$ is assumed, and $b$ need not run in polynomial time or bound the last exception.
+\end{definition}
+Here the formal clocked routines are exactly those of the historical native source, with ordinary FP coverage. IO-US implies PCM: mask $g$ off $S$ to a fixed contradiction. If the masked generator is infinitely satisfiable, IO-US gives (a). Otherwise delete its finitely many positive lengths and take the zero bound in (b). Finite deletion preserves P-decidability without an effective procedure to identify the deleted finite set. In particular, ordinary $\Pcls=\NP$ implies IO-US by standard SAT self-reduction.
+
+\begin{definition}[Effective safe negative library (ESNL)]
+A single computably enumerable library of fixed unary FP generators $G_r$ and unary P masks $T_r$ is \emph{safe} if each conflict row
+\[
+ A_{rj}=\{m\in T_r:\Val(G_r(1^m),h_j(1^m))\}
+\]
+is finite. It covers the sources if for every fixed $g,S$ as above there is either a fixed successful positive witness infinitely often on $S$, or a fixed $r$ with
+\[
+ S\cap T_r\cap\{m:g(1^m)=G_r(1^m)\}
+\]
+infinite. The equality is literal raw equality. No effective count or last-exception bound is required.
+\end{definition}
+
+For this library there is one fixed feasible checker $R(1^m,F,c)$: verify the actual finite enumeration history identifying $r$, complete $T_r$ acceptance and $G_r$ output equal to $F$, and complete histories of all first-$r$ witness routines, each failing $\Val(F,\cdot)$. A variable routine is verified by its supplied explicit history rather than run at a common exterior exponent. Each fixed $r$ has ordinary FP producers of the corresponding history fields. The key uniformity is the following property:
+\begin{equation}
+ \forall j\;\exists N_j\;\forall m\ge N_j\;\forall F,c\quad
+ R(1^m,F,c)\Longrightarrow\neg\Val(F,h_j(1^m)).
+ \label{eq:safe}
+\end{equation}
+Indeed if a conflict occurs for $h_j$, the checker must have selected $r<j$. The finitely many $r<j$ each have finite conflict rows. Unlike an ordinary sound UNSAT proof system, \eqref{eq:safe} excludes conflict with every fixed represented witness eventually; it does not assert ambient unsatisfiability at all finite lengths.
+
+PCM implies the existence of such a safe effective library: use the fixed PCM checker constructed in Section~\ref{sec:scalar}; enumerate pairs $(g_i,T_{i\ell})$ where $T_{i\ell}$ checks that the actual fixed certificate routine $h_\ell$ supplies an accepted negative certificate on $g_i$. The global safety and source coverage of that checker imply the two requirements. ESNL is consequently a no-stronger sufficient alternative to PCM, not proved strictly weaker. The following batch premise retains one such checker.
+
+\begin{definition}[Batch residual certificate premise (BRCP)]
+A roster is an explicit finite list $L_m=(F_1,\ldots,F_{s(m)})$ of legal marked CNF raws generated by one fixed unary FP algorithm. A positive pack contains a mask $M$ of rows and an actual satisfying assignment for every marked row. For the unmarked rows form a genuine CNF $\operatorname{Res}(L,M)$ asserting that some unmarked row has a satisfying assignment, with an explicit polynomial-time witness lift from any unmarked row and a projection in the reverse direction. If there is exactly one unmarked row its literal word is used; an empty residual needs no negative certificate.
+
+BRCP requires one globally safe negative checker from an effective safe library and the following coverage: for every fixed roster generator and every infinite unary P neighborhood $S$, some fixed unary FP pack-and-certificate producer succeeds on infinitely many $m\in S$. Success checks all marked witnesses and, if the residual is nonempty, an accepted $R(1^m,\operatorname{Res}(L,M),c)$. All fields and checks refer to actual explicit data.
+\end{definition}
+The residual compiler can use disjoint variable blocks with a selector for one unmarked row and gated original clauses. Any satisfying assignment of a selected row extends to the residual; projection reads the chosen block. Its ordinary output is polynomial in total roster length. Singleton rosters give the original one-key coverage interface. BRCP is a concrete joint-resource strengthening; we have not derived it from PCM, ESNL, conventional $\Pcls\ne\NP$ or a widely accepted hardness conjecture. It is not the assertion that the desired model already satisfies induction.
+
+\section{Scalar positive models}\label{sec:scalar}
+\subsection{Canonical hull and coverage}
+Let $\mathcal A$ be the full elementary standard ultrapower of the appropriate structure on the unary parameter $1^m$, by a nonprincipal ultrafilter $\mathcal U$. The canonical FP hull consists of equivalence classes $[f(1^m)]$ of fixed ordinary feasible functions, with functions interpreted coordinatewise. In the old two-sorted version use polynomially bounded unary numeric outputs and string outputs; in the binary version use numerical binary-word outputs. Closure under each individually fixed feasible operation follows by composition. Equality is equality on a $\mathcal U$-large set. Open truth follows by restricted coordinate induction on terms and Boolean connectives. No unrestricted existential transfer from $\mathcal A$ into this hull is implicit.
+
+Suppose the fixed checker $R$ has safety \eqref{eq:safe} and each generator $g_i$ has indices of a fixed positive witness producer or negative certificate producer covering a $\mathcal U$-large set. In particular the disjunction
+\begin{equation}
+ \{m:\Val(g_i(1^m),h_{j_i}(1^m))\lor
+ R(1^m,g_i(1^m),h_{k_i}(1^m))\}\in\mathcal U
+ \label{eq:cover}
+\end{equation}
+holds for every $i$. The two represented certificate types cannot suggest opposite signs: any represented witness is some fixed $h_j$ up to equivalence, and \eqref{eq:safe} prevents any accepted represented negative certificate from conflicting with it. Coverage and the ultrafilter property ensure one viable polarity on each represented raw.
+
+A genuine literal controller is compiled before reading its input. At standard $m$ it has the represented seed and an increasing finite, fairly enumerated collection of pairs of fixed generators and certificate routines. On input $F$, compute each actual generator output, compare literal equality with $F$, and if it matches, test the relevant positive and negative certificates. Return at the first valid signed match; otherwise continue. It handles malformed marked words by ordinary rejection. The code contains the seed and finite descriptors, not an oracle for their outcomes. The existing native fair-prefix controller has polynomial-size code at each standard $m$, each fixed finite prefix appears eventually, and its separate fixed routines have polynomial running time for that prefix. A covered represented input therefore terminates in a fixed exterior polynomial in $m$ on a $\mathcal U$-large set, though the exterior degree can depend on its generator. Earlier accepted matches are safe by \eqref{eq:safe}. Ordinary simulation for that fixed prefix produces the entire actual first-terminal history and pays its record size. The single internal degree $d=m$ chosen before any input eventually dominates every fixed polynomial bound in $m$ because $(|F|+2)^m\ge2^m$. The explicit capped clock can be constructed from the actual elapsed and unary degree in polynomial time in their supplied sizes. Hence the model satisfies $D$, with ordinary deterministic verdicts, not nondeterministic certificates substituted for the terminal computation.
+
+\begin{lemma}[Scalar model criterion]\label{lem:scalar}
+With the exact native coverage and checker interfaces just described, \eqref{eq:safe}--\eqref{eq:cover} imply the existence of a canonical model of $D$ in the old $\TV$ presentation and corresponding binary feasible-function presentation. No standard $\Pcls\ne\NP$ hypothesis is used.
+\end{lemma}
+\begin{proof}
+The construction above gives the required represented code, degree and actual witnesses. In the old sorted reduct, fixed bounded comprehension and bounded least-number selection are feasible and preserve representation. A fixed circuit's complete monotone value array is an ordinary FP operation on explicit circuit data, hence represented; this supplies the actual $\TV$ axiom. The checked typed-to-binary maps retain the numerical length representation, code and clock. For all fixed binary FP symbols, the formed basis is closed under composition and bounded recursion on notation, using a bound-respecting Cobham definition of each ordinary FP function. Coordinate truth is independent of the chosen code computing the standard function. This expands the same carrier to $\U$ without adjoining a new raw key or new witnesses. The exact source lemmas for the original PCM instantiation and the new expansion are listed in Appendix~\ref{app:audit}. For the old sorted optional $\Uold$, bounded-number matrices are absolute via the named feasible least-witness operation. This proves those true universal closures as well, not arbitrary bounded string quantification.
+\end{proof}
+
+\subsection{Obtaining coverage from PCM or ESNL}
+For completeness we give the count-safety mechanism behind the scalar model. With PCM, enumerate finite specifications $(Q_r,S_r,b_r)$ where $Q_r$ is an actual fixed FP certificate relation, $S_r$ a unary P mask, and $b_r$ an ordinary partial computation. Do not assume an effective validity decision. Dovetail distinct conflict lengths for $(r,j)$: actual $m\in S_r$ and some $F,c$ for which $Q_r(1^m,F,c)$ and $\Val(F,h_j(1^m))$ both succeed. Start a persistent computation of $b_r(j)$ when the first conflict is seen, and permanently blacklist the spec if a numerical returned bound is ever exceeded. A valid spec has every nonempty-row obligation eventually settled without blacklisting.
+
+At learner step $s$, let $K_r(s)$ be the largest $k\le s$ with no discovered unresolved obligation among the first $k$ indices. Valid specs satisfy $K_r(s)\to\infty$; if an actual conflict obligation never returns a numeric value, progress is eventually bounded; a violated bound eventually blacklists the spec. Permit on the mask at strict all-time record highs of $K_r$ (not just increases over the previous time). Thus valid specs have infinitely many permits on an infinite mask, while blacklisted or persistently blocked specs have only finitely many. Every supplied permit is verified by actual bounded learner and membership histories; fixed-spec permit checking and history production are polynomial in unary $m$ plus explicitly supplied data. The checker also verifies $Q_r$ acceptance and failures of the actual first-$r$ witness routines.
+
+For a fixed challenge routine $h_j$, only $r<j$ can create a conflict with the final checker. Each such $r$ either has no conflict, eventually stops permitting, or has finitely many actual conflict lengths bounded by its converged $b_r(j)$. Thus \eqref{eq:safe} holds. PCM now yields nested infinite P neighborhoods $S_0\supseteq S_1\supseteq\cdots$: at step $i$, use a positive witness routine on an infinite refining P subset, or use the PCM negative branch, tailoring a specification to literal $g_i$ output and the selected mask. A valid spec has infinitely many permits there; remove the finitely many first-$r$ conflicts. The genuine certificate is constructible by a fixed FP routine for that fixed spec. The selected coverage sets contain later neighborhoods. Cofinite sets and this nested infinite family have the finite intersection property, so choose a nonprincipal ultrafilter containing them. It satisfies \eqref{eq:cover}. The exact archived learner uses a separate certified finite event schedule implementing these same obligation, record and safety conditions; we do not equate their execution logs.
+
+For ESNL itself the count learner is unnecessary. On a matching negative library row take the infinite P literal-match intersection and remove the finitely many first-$r$ conflict lengths. Its negative record is fixed FP constructible. Otherwise take a positive refinement. The same nested-mask and global-safety argument produces the scalar hull. This shows why the effective safe library is sufficient without claiming it follows from an ordinary class separation.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=navy,fill=soft,rounded corners,text width=34mm,minimum height=12mm,align=center,font=\small},arr/.style={-{Latex},thick,draw=navy},node distance=7mm]
+\node[box] (raw) {All fixed raw generators $g_i$};
+\node[box,right=of raw,yshift=12mm] (pos) {Witness success on infinite P subset};
+\node[box,right=of raw,yshift=-12mm] (neg) {Safe negative receipt on infinite P subset};
+\node[box,right=of pos,xshift=12mm,yshift=-12mm] (u) {Nested neighborhoods\\one ultrafilter};
+\node[box,below=of u,fill=teal!10] (m) {Actual controller\\$D$-positive hull};
+\draw[arr] (raw.east)--++(2mm,0)|-(pos.west);\draw[arr] (raw.east)--++(2mm,0)|-(neg.west);
+\draw[arr] (pos.east)--++(4mm,0)|-(u.west);\draw[arr] (neg.east)--++(4mm,0)|-(u.west);\draw[arr] (u)--(m);
+\end{tikzpicture}
+\caption{Scalar coverage and eventual compatibility. A single fixed checker prevents a later represented witness from contradicting an accepted negative receipt.}
+\label{fig:scalar}
+\end{figure}
+
+\section{A negative model below the polynomial-time endpoint}\label{sec:weak}
+The other polarity for the proper trace hierarchy is unconditional. We recall the model construction at the interface needed for Theorem~\ref{thm:i1}; details of the native prefix compiler and the exact hierarchy proof are in \cite{p1,p3}.
+
+\begin{lemma}[Proper weak negative models]\label{lem:weak}
+For each specified proper weak $W$ there is a model of $W+\neg\Dold$; the covered bare stages and their union have a common such model, and for each separately fixed prime the covered proper anchored stages have a common such model. The true universal old bounded-number matrices may be retained.
+\end{lemma}
+\begin{proof}
+In the standard two-sorted structure name a countable family of polynomial-output, polynomial-size constant-depth circuit functions with AND/OR/NOT and arbitrary additional gates of fan-in $u^{o(1)}$ for budget $u$. In the fixed prime $p$ case include MOD$_p$. Close the named family under fixed feasible shallow composition, bounded-number comprehension and least-number selection, not under arbitrary FP functions. All separate subpower grants are represented by genuine canonical local prefix operations: each dynamic output bit of a fixed-machine run through a subpower horizon depends on at most that many early input bits; static fields and addresses are bounded operations. The pure bounded-number matrices are absolute in the generated term hull by the named bounded-minimum operations. This gives $\V$ and the supplied grants. For fixed characteristic $p$, every fixed prime-power prefix array is also representable: the $j$th digit of a Boolean weight in base $p$ is the degree-$p^j$ elementary symmetric polynomial on the bits modulo $p$. For fixed $j$ this computation, and all prefixes in parallel, uses polynomial resources with MOD$_p$; it is not a mixed-prime gate assumption.
+
+Choose a different prime $q$ (use $q=3$ for $p=2$ and $q=2$ for $p$ odd). Encode independent input bits by ordering the literals of a fixed tautological native CNF block. A fixed finite-state scanner updates a modulo-$q$ residue on the designated data bit of each block. A complete genuine polynomial-horizon history of this actual scanner contains the residue flag; a bounded projection decides the opposite-characteristic modular predicate. Over $\mathbb F_p$, randomized linear-form approximants to large AND/OR have degree $O(\log u)$, MOD$_p$ has exact bounded degree, and an arbitrary subpower-fan-in Boolean gate has exact multilinear degree at most its fan-in. A fixed-depth polynomial-size composition, using a union bound for gate approximation and then averaging, yields a degree $u^{o(1)}$ polynomial agreeing with the output at arbitrarily high fixed probability. The classical opposite-characteristic approximation obstruction \cite{smolensky,bl} forbids such a polynomial for the selected residue indicator. The bare case can use the same characteristic-two obstruction because its gates form a subclass of that family.
+
+If a fixed finite list of proposed trace terms, with finitely many numerical parameters from a polynomial range, always supplied the missing genuine history on all sufficiently long inputs, evaluate every candidate and every numerical choice in parallel, test actual history validity and read the correct residue. This would compute the modular predicate in the forbidden class. Hence every finite list can be simultaneously defeated on arbitrarily large standard input while avoiding every value of its bounded numeric parameters. Call the actual last required prefix index $T$. The genuine prefix CNFs $C_t$, $0\le t\le T$, are built by a fixed bounded-comprehension compiler: all local trace constraints and fixed address/marker conditions are checked by bounded circuits, with an actual native CNF conversion and witness lift/projection. The initial prefix is represented, and one genuine next row can be appended by bounded comprehension whenever the preceding prefix is supplied. The full trace is the omitted object.
+
+For each syntactic candidate code-and-degree term $a$, let $Y_a(t)$ be the ambient first-order assertion that some genuine accepted YES terminal history exists on $C_t$. This is not a shallow computation and is not used as a comprehension function. By standard finite logic the Boolean sequence either starts at zero, ends at one, or has adjacent one-to-zero transition. Choose a numerical boundary appointment for each term, sequentially, including those involving earlier appointments. The avoidance property is uniform over their finitely many bounded numerical values. Compactness gives an ambient elementary extension and the generated shallow hull in which all appointments are represented and all full history terms omitted.
+
+If this hull satisfied $D$, its represented code-and-degree tuple must occur in the schedule. Genuine accepted record functionality and upward absoluteness identify its internal verdict on the appointed query with $Y_a$. Correctness then identifies that sign with represented satisfiability, hence represented prefix existence. Initial zero contradicts the represented initial history, final one contradicts omission of the full history, and a falling edge contradicts one-row extension. Thus the model falsifies $D$. Its axiom witnesses realize the proper stages and fixed-prime grants as stated, together with universal old bounded-number truths. This argument assumes neither standard $\Pcls=\NP$ nor standard $\Pcls\ne\NP$, and does not assert a mixed-prime common model or arbitrary intermediate-theory closure.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=navy,rounded corners,text width=39mm,fill=soft,minimum height=11mm,align=center,font=\small},arr/.style={-{Latex},thick},node distance=7mm]
+\node[box,text width=62mm] (top) {Ambient verdict sequence on actual prefix CNFs $C_0,\ldots,C_T$};
+\node[box,below=12mm of top,xshift=-46mm] (a) {Initial NO};
+\node[box,below=12mm of top] (b) {Final YES};
+\node[box,below=12mm of top,xshift=46mm] (c) {YES then NO};
+\node[box,fill=teal!10,below=of a] (ap) {Initial prefix exists};
+\node[box,fill=teal!10,below=of b] (bp) {Full prefix omitted};
+\node[box,fill=teal!10,below=of c] (cp) {Append one genuine row};
+\draw[arr] (top)--(a);\draw[arr] (top)--(b);\draw[arr] (top)--(c);
+\draw[arr] (a)--(ap);\draw[arr] (b)--(bp);\draw[arr] (c)--(cp);
+\end{tikzpicture}
+\caption{Ambient appointment argument. Each possible boundary contradicts a represented-correct uniform solver. No omitted full trace is manufactured by choosing a numerical index.}
+\label{fig:weak}
+\end{figure}
+
+\begin{proof}[Proofs of Theorems~\ref{thm:i1} and \ref{thm:i2}, and Corollary~\ref{cor:u1}]
+Under PCM or IO-US, Lemma~\ref{lem:scalar} supplies a $D$-positive model. The proper old-language weak stages have the needed fixed interpreter and modular-prefix trace witnesses in its $\TV$ reduct (each such witness is a fixed polynomial-time computation); the permitted $\Uold$ extension also holds. Lemma~\ref{lem:weak} independently gives a weak $D$-negative model even if $\Pcls=\NP$ standardly. This proves I1. In the binary $\PV+\U$ model, the same scalar construction excludes any proof of $\neg D$; hence U1. Under additionally $\Pcls\ne\NP$, the ordinary standard model satisfies all axioms and falsifies $D$ by Lemma~\ref{lem:std}. That yields the other nonproof and I2. The same argument applies to the separate $\TV$ counterpart.
+\end{proof}
+
+\section{From scalar coverage to polynomial induction}\label{sec:batch}
+The original scalar hull need not have $\Sigma_1^b$ polynomial induction. The difficulty is not just whether each individual deterministic run has a represented record. A family of polynomially many related raw keys can require a nonuniform sequence of exterior polynomial degrees. The following construction replaces singleton matches by roster matches under BRCP. It constructs a new actual deterministic code and a different hull; it does not claim that the original same-code hull can be repaired by adding parameters.
+
+\subsection{Safety under small numerical advice}
+In the full standard ultrapower, let $H^*$ be the substructure generated by $[1^m]$ and all numerical parameter sequences $a(m)$ whose numerical values are bounded by some fixed polynomial in $m$, under every fixed ordinary FP function. A represented word is the output of a fixed ordinary FP recipe on the seed and finitely many such numeric parameters. Its external length is bounded by some fixed polynomial in $m$; the exponent may depend on the recipe. This is a full polynomial \emph{numerical} cut, not all words of polynomial bit length. It contains arbitrary bounded index sequences even if there is no fixed ordinary FP algorithm selecting them.
+
+\begin{lemma}[Bounded-advice safety]\label{lem:advice}
+If $R$ satisfies \eqref{eq:safe}, no represented triple $F,c,w$ of $H^*$ can simultaneously satisfy $R([1^m],F,c)$ and $\Val(F,w)$.
+\end{lemma}
+\begin{proof}
+Fix the finite recipes for $F,c,w$. All their numeric parameters have fixed polynomial bounds. On standard $m$ the Cartesian product of all their allowed values contains polynomially many tuples, since the number of parameters and degree bounds are fixed. One ordinary unary FP routine enumerates them, computes the actual recipes, tests the two actual checkers, and outputs the witness of the first conflict (dummy otherwise). It has some fixed index $j$. On any standard length exhibiting a conflict between the recipes at any allowed advice values, this routine would contradict \eqref{eq:safe}. Such lengths are finite. Therefore there is no represented conflict in the ultrapower hull. Notice that compatibility is uniform over all new raw/certificate recipes, not only keys from the original parameter-free hull.
+\end{proof}
+
+\begin{lemma}[Correctness of a residual pack]\label{lem:pack}
+If an actual represented roster pack passes its marked-witness and residual-receipt checks in $H^*$, its mask agrees exactly with represented satisfiability of all its rows.
+\end{lemma}
+\begin{proof}
+Any marked row has a represented satisfying assignment by feasible projection of its checked witness field. If an unmarked row had a represented satisfying assignment, the fixed residual compiler's actual witness lift, with the given row and mask, produces a represented witness for $\operatorname{Res}(L,M)$. This contradicts Lemma~\ref{lem:advice} and the accepted receipt for that residual. The empty residual is vacuous. Duplicate literal raws cannot cause differing represented signs. No assertion of ambient UNSAT has been made.
+\end{proof}
+
+\subsection{One roster-aware ordinary controller}
+Enumerate all fixed clocked roster generators $G_i$ and pack producers $H_j$. At standard $m$, generate one literal deterministic machine $e_m$ with a finite seed-loader and fixed ordinary interpreter. Before scanning stages it performs the actual raw legality check, immediately returning NO on a malformed marked input. For legal inputs, the first $m$ pairs in an effective fair enumeration are treated as follows:
+\begin{enumerate}[leftmargin=*]
+\item Run $G_i(1^m)$ and $H_j(1^m)$ with their ordinary clocked computation semantics to obtain an explicit raw roster and pack. Check framing, all marked witnesses and the residual $R$ certificate if needed.
+\item If the check succeeds, compare the read-only raw input $F$ literally to each row. Return YES or NO according to the matching row's mask. If there is no match, or a check fails, go to the next pair.
+\item Use a default rejection at the end of the finite list. In the model we show that on every represented legal query a covered earlier stage succeeds, so this default does not justify any model-theoretic negative assertion.
+\end{enumerate}
+The code, including seed and interpreter, is constructed by ordinary FP independently of $F$. The exponent $d=m$ is also fixed before $F$. Effective enumeration of variable descriptors need not have a polynomial bound in their index: each fixed prefix occurs after a fixed finite time, and the ordinary programs instantiated in that prefix have fixed polynomial bounds. The ordinary multitape algorithms and seed loader compile into the actual finite-state native model with polynomial overhead on each fixed successfully reached prefix. This is an ordinary finite-table implementation argument using paid local histories, not a semantic SAT oracle or access to a hidden assignment. The new batch interpreter has not yet been kernel-compiled in full.
+
+By BRCP choose nested infinite unary P neighborhoods $S_i$ for every fixed roster $G_i$, selecting an actual fixed successful pack producer $H_{j_i}$. The success checks occur on an infinite P refinement because they are fixed feasible computations. Choose a nonprincipal ultrafilter containing these refinements and the cofinite sets. On this ultrafilter form $H^*$. All legal represented raw keys are covered: for $F=f(1^m,a(m))$ with arbitrary bounded numeric advice, the \emph{one fixed} ordinary generator enumerating $f(1^m,a)$ over the polynomial Cartesian range of $a$ is a legitimate polynomial roster generator. Filter malformed raws (handled by the immediate guard) or give them explicit dummy slots. Its selected pack succeeds on a $\mathcal U$-large set and the fixed stage containing that pair is eventually present. Thus $e_m$ terminates on $F$ at or before that fixed stage; earlier valid matches are internally correct by Lemma~\ref{lem:pack}. The work of every fixed earlier stage is polynomial in $m$ and explicit input size. The represented record can be produced by actual bounded native replay through a fixed sufficiently large polynomial in $m$, uniformly across the advice range for this roster. Its capped clock is also polynomial-output and accepted, with internal degree $m$. The same code and degree serve all represented inputs. For a YES the matched pack supplies a represented assignment; for a NO the single residual certificate precludes every represented challenge. Hence $H^*\models D+\U$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[box/.style={draw=navy,rounded corners,text width=36mm,minimum height=12mm,fill=soft,align=center,font=\small},arr/.style={-{Latex},thick},node distance=5mm]
+\node[box] (r) {Polynomial roster\\$F_1,\ldots,F_s$};
+\node[box,right=of r] (p) {Explicit positive\\witness pack};
+\node[box,right=of p] (n) {One negative receipt\\for residual OR};
+\node[box,below=10mm of p,text width=68mm,fill=teal!10] (check) {Actual deterministic check and literal scan\\for the supplied raw input $F$};
+\node[box,below=of check] (z) {One terminal sign\\and genuine history};
+\draw[arr] (r) -- (p);\draw[arr] (p)--(n);
+\draw[arr] (r.south)|-(check.west);\draw[arr] (n.south)|-(check.east);\draw[arr] (p)--(check);\draw[arr] (check)--(z);
+\end{tikzpicture}
+\caption{Batch-controller stage: one fixed roster covers all bounded index advice simultaneously. Positive witnesses and the single residual certificate are explicitly checked.}
+\label{fig:batch}
+\end{figure}
+
+\subsection{Polynomial induction through represented boundary indices}
+\begin{lemma}[Polynomial induction in the full advice hull]\label{lem:pind}
+A full polynomial numeric-advice hull satisfying the standard true universal-open FP axioms and actual $D$ satisfies strict $\Sigma^b_1$ polynomial induction, and hence $\SI$ in the ordinary feasible-function definitional language.
+\end{lemma}
+\begin{proof}
+Let $A(x,p)$ be a strict bounded existential formula: $\exists w\le s(x,p)\,\theta(x,w,p)$ with sharply bounded matrix. A fixed standard polynomial-time verifier evaluates that matrix by direct bounded search over sharply bounded indices; ordinary uniform Cook compilation yields actual native raw SAT queries with feasible represented witness lift and projection. Sharp-bounded truth transfers with actual fixed least-witness functions. These are individual fixed formula transformations, not a universal evaluation of internal formula codes.
+
+For represented endpoint $t$, form its halving chain in reverse order:
+\[
+ x_i=\left\lfloor t/2^{|t|-i}\right\rfloor,\qquad 0\le i\le |t|.
+\]
+This uses fixed ordinary feasible bit truncation. Every ambient numerical index in this range is represented in $H^*$: its magnitude is bounded by the length of the represented $t$, itself polynomial in seed length. For each $i$ let $F_i$ be the actual Cook query for $A(x_i,p)$. The fixed represented D-code has genuine uniform decision correctness on each of these represented queries. In the ambient elementary structure define $Y_i$ by existence of an actual accepted first-terminal YES record. The deterministic verdict uniqueness and existence of a represented accepted record for each $i$ identify $Y_i$ with the represented truth of $A(x_i,p)$; no equality with ambient SAT truth is required.
+
+If $A(0,p)$ holds and $A(t,p)$ fails, the ambient first-order finite boundary property gives an $i$ with $1\le i\le |t|$, $Y_{i-1}$ and $\neg Y_i$. That index lies in the full polynomial numeric cut, hence is represented. Therefore $A(x_{i-1},p)$ and $\neg A(x_i,p)$, although $x_{i-1}=\lfloor x_i/2\rfloor$. This contradicts the premise of polynomial induction. The zero endpoint case is immediate.
+
+To pass from strict forms to the usual $\Sigma^b_1$ formulas, use strictly existential polynomial induction to derive sharply bounded witness collection. If every row of a polynomial-length interval has a witness of a common syntactic bit bound, define the strict bounded existential property of a correctly packed witness list for the first $\min(|x|,\ell)$ rows. The pack length is fixed-polynomial in the represented sizes and can be bounded by smash terms; the matrix uses a fixed actual FP bit-checker for every represented row. A represented first-bad-row operation guarantees the packed check is equivalent to all its local checks. The zero list is available and the induction step appends one actual chosen witness to the supplied previous list with feasible padding. Polynomial induction yields the full pack. This establishes the sharply bounded quantifier-exchange/collection step needed to normalize each fixed $\Sigma^b_1$ formula to a strict existential with a sharply bounded matrix. Finite existential blocks combine by sequence encoding. Thus the usual first-order $\Sigma^b_1$ PIND axioms hold, including the feasible-function definitional presentations. This proves $\SI$, not arbitrary bounded successor induction.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:u2} and Theorem~\ref{thm:i3}]
+BRCP supplies the roster-aware $D$-positive model constructed above, which satisfies $\U$ and $\SI$ by Lemma~\ref{lem:pind}. Thus $\SI+\U$ has no proof of $\neg D$ under BRCP alone. If additionally $\Pcls\ne\NP$, Lemma~\ref{lem:std} gives the standard negative model, proving both nonproofs. No external separation hypothesis enters the positive construction.
+\end{proof}
+
+The full polynomial numeric-advice hull in the full ultrapower may be uncountable. This causes no model-existence difficulty; downward L\"owenheim--Skolem applied after constructing the $D$- and $\SI$-positive structure gives a countable model if desired. This does not turn the original countable unary-generator hull into a full numeric cut or prove its same-code totality after arbitrary extensions. A second proof of the BRCP consequence is possible without the new full-cut architecture: interleave roster-success refinements with the scalar singleton coverage, giving actual represented exact status packs in the original unary-seeded hull. Their feasible first-transition scans establish strict PIND; Lemma~\ref{lem:pind}'s normalization then applies. The stronger full-cut construction isolates what changes in the actual machine and avoids assuming collection at the start.
+
+\section{Bounded elementarity and the full Buss hierarchy}\label{sec:t2}
+We next use the original IO-US scalar model, without supplying BRCP. The price is a controversial additional standard complexity assumption.
+
+\begin{lemma}[IO-US and negative safety]\label{lem:ambient}
+Under IO-US, for any fixed unary FP raw and certificate generators $F(m),c(m)$, only finitely many standard $m$ can satisfy both $R(1^m,F(m),c(m))$ and $\SAT(F(m))$. This holds for the original PCM checker with \eqref{eq:safe}.
+\end{lemma}
+\begin{proof}
+If infinitely many such lengths existed, define an ordinary unary FP masked generator that outputs $F(m)$ when the actual checker accepts $c(m)$ and otherwise outputs a fixed contradiction. The acceptance test is a fixed feasible computation on the actual generated fields. This masked generator is infinitely satisfiable. IO-US supplies a fixed ordinary FP witness finder $h_j$ succeeding infinitely often on its outputs. Every such success has acceptance and a genuine satisfying assignment of $F(m)$, contradicting \eqref{eq:safe}. Hence the set of conflicting lengths is finite, not merely a set avoided by some chosen ultrafilter.
+\end{proof}
+
+\begin{lemma}[Strict existential agreement]\label{lem:npagree}
+Assume IO-US. In the original canonical scalar $D$-positive hull $H$ and its ambient elementary standard ultrapower $\mathcal A$, every fixed strict bounded existential binary formula with represented parameters has the same truth value.
+\end{lemma}
+\begin{proof}
+For each represented raw CNF, a represented satisfying assignment is also an ambient assignment by open absoluteness. If the raw has no represented assignment, actual all-key coverage supplies an accepted represented negative certificate. Choose fixed unary FP recipes producing its raw and certificate representatives. Lemma~\ref{lem:ambient} implies that on a $\mathcal U$-large set the raw is actually UNSAT in standard arithmetic. Full Łoś in $\mathcal A$ therefore gives ambient unsatisfiability. This proves agreement on actual raw SAT for represented inputs, including malformed marked inputs. For a fixed strict bounded existential formula, its ordinary uniform bounded Cook reduction is total FP, with actual witness maps. The corresponding standard verifier identities hold in the ambient structure; their open implications and the feasible maps restrict to $H$. Thus agreement transfers to strict bounded existential truth. The argument does not claim that the canonical hull is already bounded elementary for arbitrary alternating quantifiers.
+\end{proof}
+
+\begin{lemma}[Bounded elementarity under a class collapse]\label{lem:bounded}
+Assume IO-US and $\NP=\coNP$ in the standard complexity-theoretic sense. Then the same canonical scalar positive model $H$ is bounded elementary in $\mathcal A$ in the ordinary binary feasible-function language: every fixed bounded formula agrees on represented parameter tuples.
+\end{lemma}
+\begin{proof}
+Because $\NP=\coNP$ collapses the polynomial hierarchy to $\NP$, the ordinary standard truth predicate of each fixed bounded binary arithmetic formula belongs to NP and has one fixed ordinary polynomially balanced verifier. Indeed each bounded numerical quantified variable has a bit length polynomial in the lengths of its fixed surrounding parameters, because all terms are fixed FP functions, and formula alternation depth is fixed. This is a standard semantic verifier existence claim, not an object-language proof of a class collapse or a uniform verifier for internally coded formulas.
+
+Induct on syntax. Atoms and Boolean operations are absolute as before. Suppose $\psi(y,p)$ is absolute and consider $\exists y\le t(p)\,\psi(y,p)$. A represented witness transfers upward by the induction hypothesis. Conversely suppose an ambient witness exists. Form the actual fixed native Cook formula asserting existence of an explicit polynomial-length pair consisting of $y\le t(p)$ and the ordinary NP certificate for standard truth of $\psi(y,p)$. By elementarity of $\mathcal A$ and ordinary verifier correctness it is ambient satisfiable. Its raw input is a fixed FP function of the represented parameters. Lemma~\ref{lem:npagree} yields a represented satisfying assignment for this query, and fixed feasible projection yields a represented $y$ and verifying certificate. That certificate implies ambient $\psi(y,p)$ by the standard verifier implication in $\mathcal A$; then the induction hypothesis gives the small-model truth. Bounded universals follow by negation. This proves absoluteness at each fixed bounded formula, not unbounded quantification.
+\end{proof}
+
+By Lemma~\ref{lem:bounded}, every true universally closed bounded matrix in $L_{\rm FP}$ holds in $H$: it holds for every ambient parameter tuple and bounded truth descends. For any fixed bounded $\phi$, the standard true bounded-to-endpoint induction axiom is
+\[
+ \forall a\,\forall p\,
+ \Big(\phi(0,p)\land\forall x<a(\phi(x,p)\to\phi(x+1,p))\to\phi(a,p)\Big).
+\]
+Its matrix is bounded, so it holds in $H$. This supplies every finite bounded successor-induction level $T^i_2$ and hence their union $\TI$, with the corresponding true bounded axioms $\UB$; the original ordinary native $D$ is unchanged.
+
+\begin{proof}[Proof of Corollary~\ref{cor:u3} and Theorem~\ref{thm:i4}]
+The scalar IO-US model satisfies $D$. Lemmas~\ref{lem:ambient}--\ref{lem:bounded} show that under additionally $\NP=\coNP$ it is a model of $\TI+\UB$. Hence $\neg D$ is not provable in that theory without assuming standard $\Pcls\ne\NP$. Under additionally $\Pcls\ne\NP$, the standard structure falsifies $D$ and satisfies $\TI+\UB$, giving independence. All statements are in the compatible binary native presentation. No unrestricted elementary extension or unbounded induction is obtained.
+\end{proof}
+
+\begin{remark}[Interpretation of the collapse assumption]
+The premise $\NP=\coNP$ is standard and mathematically precise but widely conjectured false; it is incompatible with noncollapse of the polynomial hierarchy. The result reaches a stronger axiomatic theory than the BRCP theorem, but does not supply a more credible premise for conventional independence. It is not a conclusion that $\NP=\coNP$, and no implication from IO-US to the collapse has been shown.
+\end{remark}
+
+\section{Why the stronger induction step is necessary}
+\subsection{The obstruction to collecting the original controller's histories}
+Suppose in the original fair singleton controller each stage evaluates its fixed generator on $1^m$ before comparing its literal raw output to the input. Consider the genuine polynomial-size roster of $m$ distinct trivial satisfiable CNFs, obtained from a fixed valid formula by adjoining distinct tautological tag blocks. Fix an exterior polynomial time bound $m^c$. Choose a fixed ordinary unary generator in the complete enumeration whose actual output has more than $m^c$ bits (for instance a padded raw family of length at least $m^{c+1}$). A fixed fair prefix of the controller contains that generator. For sufficiently large $m$ the roster contains more distinct literal keys than the number of generators in that prefix. By fixed finite FP comparison select a roster key absent from every generator output in the prefix. Its literal match cannot occur before the long-output generator runs, so the input's actual genuine complete history exceeds the proposed polynomial cap. The same argument works for every fixed $c$. Thus the scalar controller supplies a history for each separately represented key, but cannot have an exterior uniform polynomial cap for all histories on that roster.
+
+It follows that a proposed explicit joint pack of all those actual histories, or a fixed feasible descriptor decompressing each full history, cannot be represented in the original unary FP hull. The roster itself is easy and may have a small direct pack of satisfying assignments. The obstruction concerns the old controller's physical chronology and not the truth of PIND. It therefore does not refute the resource hypothesis of BRCP or a different architecture. In particular, an all-keys uniform paid terminal cap cannot simply be imposed while retaining that unchanged controller.
+
+\subsection{Numerical advice and adjacent-boundary criteria}
+For any particular polynomial roster, all-fiber coverage under the full numeric cut is equivalent to some finite portfolio of fixed feasible certificate routines covering every row on a $\mathcal U$-large set. Additional small numeric advice for a particular routine can be eliminated by feasible enumeration of its polynomial menu. If no finite initial portfolio covers all rows, the sets of lengths possessing a row missed by the first $k$ routines are decreasing and $\mathcal U$-large. At length $m$ choose a row missed by the longest such prefix up to $m$ (externally, not by a feasible uniform algorithm). Its numerical index is bounded in magnitude by the roster size and represents an element of the full advice cut, but every fixed candidate fails $\mathcal U$-largely. Contradiction to all-fiber coverage. This clarifies why changing the numerical domain without changing scalar coverage is not justified.
+
+A narrower target than a whole pack is one actual adjacent positive-to-negative boundary for each strict bounded induction instance whose endpoints have known signs. A represented first predecessor witness and a genuine negative receipt for its successor suffice to refute a failed half-step. If such safe boundary evidence can be found by one fixed FP routine on a further infinite P neighborhood for every selected bracket, the scalar model can be arranged to satisfy $\SI$. This is a useful explicit alternative to BRCP, but not derived from PCM or ESNL. Similarly, a single represented genuine maximum elapsed record for a polynomial roster of queries can pay a simulation to obtain all verdict bits; individual record existence does not imply such a common maximum is represented.
+
+A different exact criterion uses threshold CNFs $K_j$ that assert the existence of $j$ distinct rows with jointly supplied valid witnesses. A represented boundary $K_j$ positive and $K_{j+1}$ negative yields a maximal pack: any omitted represented positive row would allow a genuine witness to be appended, giving a forbidden pack of size $j+1$. Here too the adjacent index and actual paid decision records must exist; choosing an external boundary index alone does not establish record supply.
+
+\subsection{Same-code repair barrier}
+Adding numerical advice of bounded polynomial magnitude preserves existential-open facts on the previous parameters: if a new witness produced by a fixed recipe with that advice satisfies the fixed open relation, feasible enumeration of the polynomial advice rectangle would find a witness from the earlier parameters. This fact does not guarantee the totality of the old deterministic code on newly generated raw keys. A witnessed actual negative verdict also cannot change to positive in a same-code genuinely D-positive extension, by upward history absoluteness and uniqueness. Thus two such nested D-positive structures agree on old strict existential SAT facts. If the smaller model fails strict PIND, an intermediate D-positive same-code structure inside an elementary extension of the smaller model cannot repair that failure: the elementary extension retains the failure, and same-code satisfaction transfers the strict existential statuses on represented parameters. A new joint construction must ensure the needed record supply rather than merely adding appointments to a finished model.
+
+These barriers distinguish the genuine new batch controller and positive-model theorem from an assertion of automatic $\SI$ in the old scalar hull. They also explain why eliminating the additional hypothesis is a substantive remaining task.
+
+\section{Representation robustness, implications and limitations}
+The common sentence here is not defined by an arbitrary formula equivalent to $\Pcls=\NP$ in standard mathematics. It includes the actual trace checker, elapsed clock, one machine and one degree chosen before inputs, and correctness on all represented inputs. Independence in a target theory transfers under an internal equivalence in that theory (or a sound proof-language interpretation). Standard equivalence is weaker.
+
+For the weak negative model, there is a useful semantic representation-invariance extension. Let a countable family of fixed native encodings have (i) actual accepted evidence with upward-absolute legality and acceptance, (ii) ambient deterministic verdict functionality for a fixed legal code and input, (iii) a genuine bounded-definable translation of actual prefix queries to that encoding with witness existence equivalent on represented data, and (iv) one code tuple fixed before all inputs in the positive sentence. The numerical appointment argument schedules every such code tuple in every encoding in the family. The same finite-avoidance model refutes each positive sentence. It does not require a weak-theory compiler from every native history to every other native history. The witness-preserving prefix translations and ambient terminal functionality do the work.
+
+For the stronger scalar positive model, a fixed FP witness-preserving conversion from another legal NP verifier to the historical raw SAT format, with paid ordinary native simulation and record lifting, provides a model of the corresponding ordinary terminal statement. Both witness directions are needed for correctness relative to represented satisfiability, and the machine and degree must be chosen before its new input. One reduction direction into the established SAT task suffices for positive-model transfer; a reverse problem reduction is needed if one claims a general internal equivalence without further proof. Since each fixed standard NP-complete verifier's conventional terminal sentence is standard equivalent to $\Pcls=\NP$, standard falsehood under $\Pcls\ne\NP$ then supplies its second nonproof. The stronger model's feasible-function language and actual history/clock transport, not standard equivalence alone, are the basis of the result. For a weak negative model on an NP-complete target, the independently required bounded prefix translation must also be shown. The explicit graph encodings of CLIQUE and 3-COLORABILITY in the project provide such examples. We do not claim every imaginable encoding or every standard-equivalent arithmetic sentence is covered. Nor do we infer the stronger bare-theory equivalence merely from equivalence in $\U$.
+
+A useful complementary result about named weak theories distinguishes their true-bounded augmentations from their bare axiom sets. For $C$ equal to a uniform class $\mathsf{TC}^0,\mathsf{NC}^1,\mathsf L,\mathsf{NL}$, write $V_C$ for the respective literal Cook--Nguyen theory. In $V_C+\Uold$ the same old $D$ has an exact external provability boundary:
+\[
+ (V_C+\Uold)\nvdash\Dold\quad\Longleftrightarrow\quad\NP\ne C,
+\]
+under the named encoding interfaces. The companion named-hull argument proves this as follows: if $\Pcls=\NP\ne C$ choose a fixed polynomial-time computation outside $C$ and perform finite numeric avoidance using uniform $C$ term evaluation; if $\Pcls\ne\NP$ the standard model suffices. Conversely if $\NP=C$, every feasible function is in the corresponding bit-graph function class. The Cook--Nguyen provably total graph characterization then supplies graphs for the standard polynomial solver's explicit record and witnesses, and the true bounded old matrices give all needed validity and challenge implications from these graphs. Hence the augmented theory proves $\Dold$. This last direction is not asserted for bare $V_C$; and no separation of the uniform classes from $\Pcls$ is established. Under PCM or IO-US the positive model provides the other nonproof if $\NP\ne C$, including in the bare named theories. This adjacent result is not counted among the seven headline statements, and is recorded to prevent an extrapolation of the proper weak trace-chain theorem to every unnamed intermediate theory.
+
+\paragraph{What the theorems establish.}
+The independent two-sided claims are precisely I1--I4. U1--U3 are separate one-sided corollaries with no external $\Pcls\ne\NP$ assumption. The weak result is case-neutral under its search premise because of a separate unconditional negative model. The three stronger independent claims use standard falsehood of $D$ to get the negative direction; their actual positive models use only the listed auxiliary premises. The proof ledger thereby exposes the hypotheses which must be removed to improve each claim.
+
+\paragraph{What is not established.}
+We have not proved unconditional independence or unconditional unprovability of conventional $\Pcls\ne\NP$ in $\PV$, $\SI$, $\TI$, PA or ZFC. We have not established either conclusion in $\PV$ from $\Pcls\ne\NP$ alone. The PCM, IO-US and BRCP assumptions are independent mathematical hypotheses not presently deduced from $\Pcls\ne\NP$ in this work. We have not claimed a consensus justification for them. The full $\TI$ result requires the widely disbelieved $\NP=\coNP$ assumption. The true axiom extensions are semantic axiom sets; no computable recognition procedure for their axioms is implied. The new full model proofs are manuscript-level mathematical arguments and remain to be fully kernel-formalized.
+
+\section{Conclusion}
+The results identify a precise distinction between a conditional independence claim and a conditional unprovability claim. A deterministic SAT-positive model already rules out a proof of the negated conventional sentence, whether its standard interpretation is true or false. The separate negative model is unconditional in the specified weak trace hierarchies, and comes from the standard structure under $\Pcls\ne\NP$ at the stronger levels. A batch residual-certificate premise suffices for ordinary polynomial induction; alternatively IO-US together with the class-collapse premise yields full bounded elementarity and induction. The next priorities are to weaken the auxiliary assumptions to plausible familiar complexity statements (particularly targeted adjacent-boundary evidence rather than entire status packs), formalize the new model and compiler interfaces completely, and obtain independent peer review of the resulting theorems.
+
+\appendix
+\section{Axiomatic systems and notation}
+\begin{tabularx}{\linewidth}{@{}p{.19\linewidth}X@{}}
+\toprule
+Symbol & Meaning in this manuscript\\
+\midrule
+$\V$ & Two-sorted bounded-number comprehension; uniform $\mathsf{AC}^0$ reasoning.\\
+$W$ & Specified proper native trace stages or their deductive union; bare or one fixed-prime anchored family, excluding $\TV$.\\
+$\TV$ & Two-sorted feasible computation via monotone circuit value; its FP expansion is separate from the binary sentence translation.\\
+$\PV$ & Single-sorted feasible-function arithmetic in the verified proof-language presentation.\\
+$\SI$ & Buss polynomial/length induction for $\Sigma_1^b$ formulas, with ordinary feasible-function definitions.\\
+$T_2^i$ & Buss successor induction for $\Sigma_i^b$ formulas.\\
+$\TI$ & Union of $T_2^i$ at all standard finite levels; arbitrary fixed bounded induction, not PA.\\
+$\U$ & All true universally closed binary quantifier-free formulas in fixed FP symbols.\\
+$\UB$ & All true universal closures of arbitrary binary bounded matrices over fixed FP symbols.\\
+$\Uold$ & Old-language true universal closures of pure bounded-number matrices, no arbitrary bounded string quantifiers.\\
+\bottomrule
+\end{tabularx}
+
+The associated standard complexity classes are not themselves logical theories and inclusions need not be strict. In particular the proper trace families are constructed chains, not a classification of all theories between $\V$ and $\TV$ or between $\V$ and $\PV$. The results use a separately justified language translation rather than an implicit identification of sorts or of their respective numerical size conventions.
+
+\section{Source and verification ledger}\label{app:audit}
+The public replication repository is \href{https://github.com/algoterranean/bounded}{algoterranean/bounded}. The manuscript is based on its public Paper I--III sources and subsequent private continuation snapshot \texttt{341c94224d9b} (local branch; not publicly pushed at the time of this draft). The following paths identify the exact supporting source units, not external literature or a claim that each recent integration has already been mechanically checked. Public source from the earlier replication snapshot provides the underlying native grammar, trace and proof-soundness interfaces.
+
+\subsection*{Archived source interfaces}
+{\small\raggedright
+\begin{itemize}[leftmargin=*]
+\item Standard interpretation and binary source map: \path{PaperIIConventionalFullEquivalence1069.lean}, \path{PaperIIOrdinaryTV0Standard1070.lean}, \path{PaperIIBinarySharpSAT1071.lean}, \path{PaperIIBinaryCarrier1071.lean}. Exact old formula \texttt{OrdinaryTDecFormula}; binary translation \texttt{BinaryTDec}.
+\item Scalar PCM and IO-US: \path{PaperIIPCMOnlyMathematical1068.lean}, \path{PaperIIPCMIOUSActual1068.lean} (\texttt{actual\_ious\_implies\_pcm}), \path{PaperIIActualPCMModel1070.lean} (\texttt{actual\_pcm\_model}), \path{PaperIIOrdinaryTV0Independence1070.lean} (\texttt{old\_tv0\_nonproof\_neg\_from\_PCM}). The historical source theorem implements the actual native construction from the stated external premises.
+\item Exact binary model: \path{PaperIIBinaryPCMSAT1071.lean}, \path{PaperIIBinarySATFinal1071.lean}, \path{PaperIIBinarySourceTerms1071.lean} (\texttt{universal\_open}). The expansion by every fixed standard FP function and its history-interface transport use these checked coordinate identities and the usual Cobham characterization.
+\item Weak native prefix argument: \path{PaperIOrdinaryVerifier.lean} (\texttt{ordinary\_actual\_full\_subpower\_nonproof}), \path{PaperIPrefixGeneric.lean}, \path{PaperIHardPrefixFamily.lean}, \path{PaperIOrdinaryUDecSubtheory.lean}, \path{PaperIOrdinaryPrimeStages.lean}, \path{PaperIHardProperUnion.lean}. These implement the actual old syntax, prefix realization, and theory inclusion. In particular the underlying model proof is not merely abstract SAT circuit equivalence.
+\end{itemize}
+}
+
+\subsection*{Recent continuation documents}
+The paths below are relative to \path{research/atg/continuation/}; each loop contains Markdown proof notes, local Lean sources, controls, logs and independent checksum audits.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{.20\linewidth}X p{.25\linewidth}@{}}
+\toprule
+Range & Role in this paper & Component audit\\
+\midrule
+C2385--2392 & ROOT2391 weak case-neutral result; Z2387 true-FP expansion; G2388 old true bounded-number expansion; D2386 generalized appointments. & 46 named local Lean declarations; cross-model integration manuscript-level.\\
+C2393--2400 & G2396 ESNL; Z2395 general fixed NP verifier; R2393 and D2394 actual weak graph transports. & 46 declarations; native controls.\\
+C2401--2408 & L2405 and ROOT2407 exact named augmented-theory boundary and uniform finite-avoidance; named theory axiom analysis. & 39 declarations, 20 axiom-free.\\
+C2409--2416 & ROOT2415 BRCP controller, G2412 IO-US collapse theorem, R2409/A2413/Z2411/L2414 induction and thresholds, D2410 history obstruction. & 42 declarations, 21 axiom-free; X2416 independently audited.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+In the last loop all 46 aggregate checksum entries verified; independent Lean/Python replays matched the sealed logs, with no \texttt{sorryAx} in the checked local proof declarations. Historical checker tests exercised actual packed histories and clocks, terminal verdict uniqueness, genuine CNF witness projections, residual queries and finite portfolio selection. These controls check local obligations and finite native fixtures, not external complexity hypotheses. Earlier full-project replay inventories are separate from a fresh clean rebuild, which we do not claim here.
+
+For the newest results the outstanding obligations include a full mechanized integration of the old-to-binary expanded-model interface, the new roster-aware finite-table compiler and its physical-history bounds, full same-model polynomial-induction construction, and the external class-collapse to bounded-elementarity argument. The claims are stated as mathematical conditional theorems for review, not as a report that every new proof has been checked by a Lean kernel. Independent literature analysis of novelty and scope is also necessary before submission.
+
+\begin{thebibliography}{99}
+\bibitem{cook} S. A. Cook. Feasibly constructive proofs and the propositional calculus. \emph{STOC}, 1975. \href{https://doi.org/10.1145/800116.803756}{DOI}.
+\bibitem{buss} S. R. Buss. \emph{Bounded Arithmetic}. Bibliopolis, 1986. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/BAthesis/Buss_Thesis_OCR.pdf}{Author's thesis/source text}.
+\bibitem{busshandbook} S. R. Buss. First-order proof theory of arithmetic. In \emph{Handbook of Proof Theory}, Elsevier, 1998. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/handbookII/ChapterII.pdf}{Author copy}.
+\bibitem{cn} S. Cook and P. Nguyen. \emph{Logical Foundations of Proof Complexity}. Cambridge University Press, 2010. \href{https://www.cambridge.org/core/books/logical-foundations-of-proof-complexity/301BBA4C413BA0F999167838279E699D}{Publisher}; \href{https://www.cs.toronto.edu/~sacook/homepage/book/}{author draft}.
+\bibitem{nc} P. Nguyen and S. Cook. Theories for TC$^0$ and other small complexity classes. \emph{Logical Methods in Computer Science} 2(1), 2006. \href{https://arxiv.org/abs/cs/0505013}{Preprint}.
+\bibitem{kp} J. Kraj\'i\v cek and P. Pudl\'ak. Propositional provability and models of weak arithmetic. CSL '89, LNCS 440, 193--210, 1990. \href{https://www.karlin.mff.cuni.cz/~krajicek/scan19.pdf}{Author scan}; \href{https://doi.org/10.1007/3-540-52753-2_40}{DOI}.
+\bibitem{smolensky} R. Smolensky. Algebraic methods in the theory of lower bounds for Boolean circuit complexity. \emph{STOC}, 77--82, 1987. \href{https://people.cs.umass.edu/~immerman/cs601/Smolensky.pdf}{Proceedings paper}.
+\bibitem{bl} A. Bhowmick and S. Lovett. Nonclassical polynomials as a barrier to polynomial lower bounds. \emph{CCC}, LIPIcs 33, 72--87, 2015. \href{https://doi.org/10.4230/LIPIcs.CCC.2015.72}{DOI}; \href{https://arxiv.org/abs/1412.4719}{Preprint}.
+\bibitem{oliveira} I. C. Oliveira. Meta-mathematics of computational complexity theory. 2025. \href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}.
+\bibitem{os} J. Kraj\'i\v cek and I. C. Oliveira. Unprovability of circuit upper bounds in Cook's theory PV. \href{https://arxiv.org/abs/1605.00263}{arXiv:1605.00263}.
+\bibitem{am} A. Alam and M. Moniri. Models of bounded arithmetic theories and some related complexity questions. \emph{Bulletin of the Section of Logic}, 2022. \href{https://doi.org/10.18778/0138-0680.2022.03}{DOI}.
+\bibitem{p1} P. Sullivan. Natural language lower bounds and trace independence in bounded arithmetic. Working manuscript, Rev.~1079. \href{https://github.com/algoterranean/bounded/tree/main/papers}{Project replication papers, Paper I}.
+\bibitem{p2} P. Sullivan. Conditional independence of conventional SAT decision. Working manuscript, Rev.~1079. \href{https://github.com/algoterranean/bounded/tree/main/papers}{Project replication papers, Paper II}.
+\bibitem{p3} P. Sullivan. Native trace-resource hierarchies in weak bounded arithmetic. Working manuscript, Rev.~1080. \href{https://github.com/algoterranean/bounded/tree/main/papers}{Project replication papers, Paper III}.
+\end{thebibliography}
+\end{document}
