@@ -1,3 +1,12 @@
+# Cycle 2240 — Low-information puzzle gluing, robust modular repair and exact geometric receipts
+
+- [Loop 2233–2240 synthesis](continuation/C2233_C2240/SYNTHESIS.md), [eight claims](continuation/C2233_C2240/MASTER_CLAIMS.csv), [X2240 audit](continuation/C2233_C2240/X2240/AUDIT.md), [next focus](continuation/C2233_C2240/NEXT_LOOP.md).
+- A2237 Furer shift-cover relative receipts including genuine joint transport with quantified uncovered middle cases; ROOT2239 single-map conditional puzzle avoidance with logarithmic conditional separator entropy and small marginal mismatch, no independent inversion alignment. General all-term generation remains open.
+- D2234 robust modular column peeling tolerates q row-local bad columns with advice width r(q+1); paid known-bit comparison repair. L2238 dynamic row-specific affine fiber mass criterion with actual clause rule commitments.
+- R2233 complete bag-local bounded-degree exact-status PC certificate, G2236 affine Rado rank-deficiency geometry, Z2235 authenticated actual degree-two PC leaf integrates into fixed cap 6. No unrestricted independence and no public push.
+
+---
+
 # Cycle 2232 — Puzzle-derived sampler anchors, distributional local-bag gluing, algebraic negative receipts
 
 - [Loop 2225–2232 synthesis](continuation/C2225_C2232/SYNTHESIS.md), [eight claims](continuation/C2225_C2232/MASTER_CLAIMS.csv), [X2232 audit](continuation/C2225_C2232/X2232/AUDIT.md), [next focus](continuation/C2225_C2232/NEXT_LOOP.md).

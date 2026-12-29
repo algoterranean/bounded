@@ -1,0 +1,9 @@
+'R2233.match_correct' depends on axioms: [propext]
+'R2233.bad_generator_indicator' depends on axioms: [propext]
+'R2233.match_concat' depends on axioms: [propext]
+'R2233.xor_append' depends on axioms: [propext]
+'R2233.xor_const_false' depends on axioms: [propext]
+'R2233.xor_map_gate' depends on axioms: [propext, Quot.sound]
+'R2233.all_extension_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2233.eliminate_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2233.combine_private' does not depend on any axioms

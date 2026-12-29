@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2233_C2240 synthesis](C2233_C2240/SYNTHESIS.md) — low-information puzzle witness gluing, modular repair and exact geometric certificates.
+
 - [C2225_C2232 synthesis](C2225_C2232/SYNTHESIS.md) — ae puzzle sampler anchor, local bag inversion, algebraic negative receipts and actual source normalization.
 
 - [C2217_C2224 synthesis](C2217_C2224/SYNTHESIS.md) — no-OWF distributional sampler alternative, nonlinear negative certificates and baseline charts.

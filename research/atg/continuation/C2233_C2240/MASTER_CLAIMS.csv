@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2233,1,R,Z,Local bag polynomial calculus completeness,R2225 G2228,actual paid nonlinear and exact counter constraints with checked tree decomposition,bag-width proof degree and output size exponential only in maximum bag width,R2233/NOTE.md
+D2234,1,D,L,Robust finite-chain-ring repairable witness coverage,ROOT2207 L2214,nonzero repairable positive hit and per-row q distinct irreparable columns,at most r(q+1) actual advice columns and known-bit repair,D2234/NOTE.md
+Z2235,1,Z,L,Actual bounded-PC receipt grammar,G2228 Z2227,authenticated explicit restricted degree-two nonlinear-chain proof DAG,verified PC contradictions in existing fixed-cap relative receipt grammar,Z2235/NOTE.md
+G2236,1,G,Z,Affine Rado deficiency rank evidence,GLN rank geometry and actual raw Q,explicit vector choice families and checked deficient subset,polynomial rank certificates for structured independence feasibility,G2236/NOTE.md
+A2237,1,A,L,Furer translated-pad joint relative transport,A2229 Z2211,actual shift cover budget and designated easy base pair,deterministic restricted task evidence with uncovered intermediate subset class,A2237/NOTE.md
+L2238,1,L,D,Dynamic row-local affine accepting fiber criterion,L2230 D2218,common column chart and verified row-local low-rank accepting fiber,polynomial sampled advice under logarithmic rank and positive coverage,L2238/NOTE.md
+ROOT2239,1,ROOT,Z D,Public conditional low-information local bag one-map gluing,A2229 ROOT2231,aeHOA NP noOWF and actual local samplers with paid entropy and TV control,conditional finite avoidance avoiding separate generator inversion and length alignment,ROOT2239/NOTE.md
+X2240,1,X,ROOT,Independent audit,R2233 D2234 Z2235 G2236 A2237 L2238 ROOT2239,scoped records checked,independent verification and residual gaps,X2240/AUDIT.md

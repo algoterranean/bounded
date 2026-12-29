@@ -1,0 +1,14 @@
+random affine transversal systems 240 negative 109
+Hall-Rado family 3 ambient 4 rows 4 deficient subset 3 rank 2 min choice exponent 1
+Hall-Rado family 4 ambient 5 rows 5 deficient subset 4 rank 3 min choice exponent 2
+Hall-Rado family 8 ambient 9 rows 9 deficient subset 8 rank 7 min choice exponent 6
+Hall-Rado family 16 ambient 17 rows 17 deficient subset 16 rank 15 min choice exponent 14
+Hall-Rado family 32 ambient 33 rows 33 deficient subset 32 rank 31 min choice exponent 30
+Hall-Rado family 48 ambient 49 rows 49 deficient subset 48 rank 47 min choice exponent 46
+Hall-Rado family 96 ambient 97 rows 97 deficient subset 96 rank 95 min choice exponent 94
+actual rank/transversal False mixed False gates 394 raw bits 2864283
+actual rank/transversal False mixed True gates 395 raw bits 3295470
+actual rank/transversal True mixed False gates 395 raw bits 2895423
+actual rank/transversal True mixed True gates 396 raw bits 3330630
+actual raw rank checks 48 mixed checks 152 full Q 3 same-record substitutions 71 max raw bits 3330630
+actual prefix receipt guards 12
