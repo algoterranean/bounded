@@ -1,3 +1,12 @@
+# Cycle 2216 — Actual cyclic tensor degeneration, source separator and fixed-cap relative receipt closure
+
+- [Loop 2209–2216 synthesis](continuation/C2209_C2216/SYNTHESIS.md), [eight claims](continuation/C2209_C2216/MASTER_CLAIMS.csv), [X2216 audit](continuation/C2209_C2216/X2216/AUDIT.md), [next focus](continuation/C2209_C2216/NEXT_LOOP.md).
+- L2214 partial representative and bad-phase matching quantitative cover; D2210 actual transcript-checker separator width with historical one-bit flag counterexample to naive proof-rule rank. ROOT2215 local row coset/ideal witness cover and universal actual 2+2Val count construction.
+- R2209 actual cyclic cross-status level triangle with loss-free p-adic gain; G2212 actual affine-permutation holonomy gives short joint negative certificate.
+- Z2211 genuine depth-independent fixed polynomial relative receipt grammar. A2213 conditional OWF obstruction to original all-anchor efficient sampler even for one fixed FP term. Patrick explicitly wants sampler exploration continued as alternate conditional route (OWF existence open). No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2208 — Actual GLN triangle gain, invariant rank obstruction and selective witness extension
 
 - [Loop 2201–2208 synthesis](continuation/C2201_C2208/SYNTHESIS.md), [eight claims](continuation/C2201_C2208/MASTER_CLAIMS.csv), [X2208 audit](continuation/C2201_C2208/X2208/AUDIT.md), [next focus](continuation/C2201_C2208/NEXT_LOOP.md).

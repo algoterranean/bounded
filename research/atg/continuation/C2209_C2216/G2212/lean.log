@@ -1,0 +1,13 @@
+'ATG.G2212.gauge_iff' does not depend on any axioms
+'ATG.G2212.edge_transport' does not depend on any axioms
+'ATG.G2212.joint_cons' depends on axioms: [propext, Quot.sound]
+'ATG.G2212.projector_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2212.shear_fixed' depends on axioms: [propext]
+'ATG.G2212.shifted_fixed' depends on axioms: [propext]
+'ATG.G2212.disjoint_holonomies' does not depend on any axioms
+'ATG.G2212.rowAdd_dot' depends on axioms: [propext]
+'ATG.G2212.addEq_sound' depends on axioms: [propext]
+'ATG.G2212.sumEq_sound' depends on axioms: [propext]
+'ATG.G2212.zero_dot' depends on axioms: [propext]
+'ATG.G2212.contradiction_sound' depends on axioms: [propext]
+'ATG.G2212.subset_certificate' depends on axioms: [propext]

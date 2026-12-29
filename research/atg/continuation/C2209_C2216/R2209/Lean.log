@@ -1,0 +1,11 @@
+'R2209.status_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2209.status_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2209.status_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2209.excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2209.four_counts' depends on axioms: [propext, Quot.sound]
+'R2209.recover_first' does not depend on any axioms
+'R2209.recover_second' does not depend on any axioms
+'R2209.recover_third' does not depend on any axioms
+'R2209.genuine_branch' does not depend on any axioms
+'R2209.branch_records_cross_val' does not depend on any axioms
+'R2209.coherent_branch' does not depend on any axioms

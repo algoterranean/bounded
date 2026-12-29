@@ -1,0 +1,5 @@
+actual minor p,size 2 8 majority total(s) [0, 1]
+actual minor p,size 3 8 majority total(s) [0, 1]
+actual minor p,size 5 8 majority total(s) [0, 1]
+actual source-owner disjunction status cycle {'minors': 3, 'owners': 24, 'receipts': 192, 'val_checks': 384, 'triples': 1536, 'degree_controls': 6144, 'flattening_rows': 1233, 'max_packet': 2834}
+p-integral lowest extraction exponents 1008 grouped descent 8064

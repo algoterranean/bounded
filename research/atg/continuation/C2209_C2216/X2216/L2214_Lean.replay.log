@@ -1,0 +1,7 @@
+'L2214.endpoint_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2214.endpoints_paid' depends on axioms: [propext, Quot.sound]
+'L2214.clean_rectangle' does not depend on any axioms
+'L2214.xor_zero' depends on axioms: [propext]
+'L2214.xor_basis_hit' depends on axioms: [propext]
+'L2214.repaired_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2214.owner_local_nonunique' does not depend on any axioms

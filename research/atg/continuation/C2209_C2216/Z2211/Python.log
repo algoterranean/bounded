@@ -1,0 +1,3 @@
+actual compositional receipt tasks: positive,negative,ambient-positive negative [51, 134, 56] malformed rejects 402 max raw bits 17179 max cert bits 7656
+actual 24-deep J certificate 21664 raw bits 226 receipt bits
+adaptive public sampled closure traces 96 joint good actual positive+negative receipt tasks 72 uniform per secret legal mass 0.75 bit leakage at most 1

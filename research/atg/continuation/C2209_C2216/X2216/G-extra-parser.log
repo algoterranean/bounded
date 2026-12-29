@@ -1,0 +1,2 @@
+all token words T=0..3, assignment width=0..3 8775
+random small legal/mutated raw pairs, all actual witness words 452 parser classes 20

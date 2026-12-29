@@ -1,0 +1,14 @@
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+header.py: OK
+lean.log: OK
+control.log: OK
+header.log: OK
+'A2213.success_split' depends on axioms: [propext, Quot.sound]
+'A2213.mixed_inverter' depends on axioms: [propext, Quot.sound]
+'A2213.receipt_inverts' does not depend on any axioms
+'A2213.witness_inverts' does not depend on any axioms
+'A2213.public_coupling_transfer' does not depend on any axioms
+actual raw two-challenge controls 256 witness/receipt 128 64 two inverter success 128 64 mixed probability 0.375 bad offsets rejected 64
+embedded independent challenge raw controls 64 [128, 64, 64, 256, 256] mixed inversion probability 0.375

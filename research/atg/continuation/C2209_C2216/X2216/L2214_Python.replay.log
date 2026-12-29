@@ -1,0 +1,5 @@
+actual residual canonical keys 175 positive 174 selected owner Q 16 duplicate-owner words 8 cross entries 2800 packed bits 11816 physical steps 16
+constant owner-local phase: exact bad crossed cells 1616 maximal matching 16 endpoint cover 32
+owner-local completion repaired advice/exception counts (0, 0, 16, 32)
+actual partial row/column phase repair 400 tests bad cells 31268 maximal matching paid edges 1684
+large bad star union 190 cells, explicit cover size 2; repair (0, 8, 1, 10)

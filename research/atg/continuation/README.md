@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2209_C2216 synthesis](C2209_C2216/SYNTHESIS.md) — actual source cycles, separator and coset obstruction, fixed-cap receipts and conditional OWF boundary.
+
 - [C2201_C2208 synthesis](C2201_C2208/SYNTHESIS.md) — actual GLN triangle gain, canonical-invariant rank and selective witness-model extension.
 
 - [C2193_C2200 synthesis](C2193_C2200/SYNTHESIS.md) — GLN priority: modular rank, loss-free tensor interpolation, conservative witness models.

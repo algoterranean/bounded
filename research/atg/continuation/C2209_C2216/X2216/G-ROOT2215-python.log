@@ -1,0 +1,8 @@
+actual universal fixed-length parser 0 0 gates 2 raw bits 20805
+actual universal fixed-length parser 0 1 gates 3 raw bits 24693
+actual universal fixed-length parser 5 1 gates 52 raw bits 209367
+actual universal fixed-length parser 6 2 gates 80 raw bits 347655
+actual universal fixed-length parser 8 1 gates 97 raw bits 481620
+actual universal Val count pairs 35 raw checks 280 wrong auxiliary gate rejects 90
+actual universal-count raw full packed Q validation 209367 packet bits 837792 elapsed 1
+row-specific affine ideal controls 1920 multi-prime union covers 960
