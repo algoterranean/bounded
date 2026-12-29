@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1777_C1784 synthesis](C1777_C1784/SYNTHESIS.md) — EF lower-bound nonproof reduction, affine-orbit causal rollback, short authority layers.
+
 - [C1769_C1776 synthesis](C1769_C1776/SYNTHESIS.md) — strict collection obstruction and safe extra-readout repair.
 
 - [C1761_C1768 synthesis](C1761_C1768/SYNTHESIS.md) — global Safe authorization, virtual padding, compact-tag collection.

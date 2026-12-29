@@ -1,0 +1,1 @@
+{'fresh_actual_signature_issues': 6, 'causal_rollbacks': 5, 'discarded_slots': 8, 'raw_key_drifts': 3, 'final_status': (1, 0, 1), 'exact_count': (4, 1024), 'cryptographic_security_test': False}

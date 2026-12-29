@@ -1,3 +1,12 @@
+# Cycle 1784 — Direct fixed-degree coNP via EF and constructive rollback
+
+- [Loop 1777–1784 synthesis](continuation/C1777_C1784/SYNTHESIS.md), [8 claims](continuation/C1777_C1784/MASTER_CLAIMS.csv), [independent X1784 audit](continuation/C1777_C1784/X1784/AUDIT.md).
+- R1781: for fixed k choose fixed K; with exact ordinary PV EF-mode interface and paid unary padding, PV₁ proves ¬N_K^safe → Ψ_EF,k. Nonproof of fixed-power EF lower bounds (Oliveira 5.14) implies positive N_K consistency; actual NP≠coNP supplies negative. Named open premise, not derived from ordinary hardness; no protected-diagram preservation asserted. Hsieh et al's NP-certification assumption excludes KPT witnesses with infinitely reachable final round, earlier hard terminal may escape.
+- D1778/L1777: restricted finite adaptive signature rollback, stable SCC dependency graph, genuine nonce-retention leakage budgets. ROOT1783 affine-orbit mixing reduces leakage to q/2^L despite huge witness space (pure affine q=1). G1779 checked logarithmic separator tables transport genuine positive witnesses into locally certified negative leaves; local represented coverage needed.
+- A1780 independent short-authority ladder with phase descent, finite layer coverage remains. Z1782 square-spaced resource tags compress cutoff descriptor to triple-log physical bound with exact ambient materialization, no automatic response collection. Independent audit: 27 Lean declarations (12 axiom-free), all seven manifests and finite controls passed. No new unconditional fixed-degree independence. Next prioritize R1781 EF link/terminal reachability and actual constructive coverage. No push.
+
+---
+
 # Cycle 1776 — Strong collection obstruction and original-class readout repair
 
 - [Loop 1769–1776 synthesis](continuation/C1769_C1776/SYNTHESIS.md), [8 claims](continuation/C1769_C1776/MASTER_CLAIMS.csv), [independent X1776 audit](continuation/C1769_C1776/X1776/AUDIT.md).

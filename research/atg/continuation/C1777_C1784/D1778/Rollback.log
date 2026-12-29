@@ -1,0 +1,3 @@
+'lex_promote' depends on axioms: [propext, Quot.sound]
+'retained_conflict' does not depend on any axioms
+'unique_value' does not depend on any axioms
