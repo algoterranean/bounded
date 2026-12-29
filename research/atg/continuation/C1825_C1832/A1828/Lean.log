@@ -1,0 +1,6 @@
+Checks.lean:8:5: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A1828.strict_width' depends on axioms: [propext, Quot.sound]
+'A1828.reflection_decrease' depends on axioms: [propext, Quot.sound]
+'A1828.chain_budget' depends on axioms: [propext, Quot.sound]

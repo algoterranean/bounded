@@ -1,0 +1,4 @@
+'Z1827.radix_bound' depends on axioms: [propext, Quot.sound]
+'Z1827.reset_progress' depends on axioms: [propext, Quot.sound]
+'Z1827.actual_local_projection' does not depend on any axioms
+'Z1827.row_leaf' does not depend on any axioms

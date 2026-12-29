@@ -1,0 +1,3 @@
+'failed_remove_persists' does not depend on any axioms
+'minimal_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exact_profile' does not depend on any axioms

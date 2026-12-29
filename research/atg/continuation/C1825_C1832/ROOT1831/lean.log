@@ -1,0 +1,4 @@
+'Root1831.low_cut_optimal' does not depend on any axioms
+'Root1831.threshold_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1831.positive_hits_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1831.margin' depends on axioms: [propext, Quot.sound]

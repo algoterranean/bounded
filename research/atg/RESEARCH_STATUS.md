@@ -1,3 +1,12 @@
+# Cycle 1832 — Slot-local bottleneck nonce margins and deterministic matrix transfer
+
+- [Loop 1825–1832 synthesis](continuation/C1825_C1832/SYNTHESIS.md), [8 claims](continuation/C1825_C1832/MASTER_CLAIMS.csv), [independent X1832 audit](continuation/C1825_C1832/X1832/AUDIT.md).
+- Z1827 actual local solved component state gives polynomial fixed-r lex progress without historical distinct key bound. ROOT1831 general monotone receipt: optimal maximum witness capacity threshold cut via polynomial evaluation; adaptive common nonce margin against earlier cut thresholds, conditional arbitrary-round defeat if fixed paid cap fits. No need all atoms small. No unrestricted source criterion.
+- D1825 exact active-only canonical readout witnesses and bounded minimal support profiles; L1826 checked private positive witness affine gauge with full composed actual records. G1829 nonadaptive active batch hard-pair product capacity, actual monotone support router. A1828 reflected master dependency descent on strict raw bound rather than key age.
+- R1830 concrete positive conventional D transfer if actual relative verifier has feasible read-once matrix certificate compiler (labelled Gaussian span extraction), not inferred from coNP model; general EF compiler automatizability barrier and no Herbrand ground roster shortcut. Independent replay: 24 Lean (12 axiom-free), all seven manifests and finite controls passed. Next pursue actual matrix compiler in protected model or bottleneck-fit source criterion. No push.
+
+---
+
 # Cycle 1824 — Persistent negative replies and positive-profile discovery
 
 - [Loop 1817–1824 synthesis](continuation/C1817_C1824/SYNTHESIS.md), [8 claims](continuation/C1817_C1824/MASTER_CLAIMS.csv), [independent X1824 audit](continuation/C1817_C1824/X1824/AUDIT.md).

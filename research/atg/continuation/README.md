@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1825_C1832 synthesis](C1825_C1832/SYNTHESIS.md) — slot-local capacity cuts and deterministic read-once matrix extraction.
+
 - [C1817_C1824 synthesis](C1817_C1824/SYNTHESIS.md) — persistent negative memos, monotone readout and positive profile discovery.
 
 - [C1809_C1816 synthesis](C1809_C1816/SYNTHESIS.md) — semantic core cache, signed separator cover and discovery barriers.
