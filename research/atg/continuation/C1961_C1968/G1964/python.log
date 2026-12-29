@@ -1,0 +1,6 @@
+{'small': 70, 'pins': 560, 'lex': 70, 'large': 4, 'large_width': 1, 'repeated': 208, 'rawbits': 64709, 'certs': 4}
+Actual raw parser, tested live-cut consistency and original-order lex minimum; signature fixtures are not full native history or hardness.
+overlap 12 live 1 repeated 11 raw 676
+overlap 24 live 1 repeated 23 raw 2224
+overlap 48 live 1 repeated 47 raw 7912
+overlap 96 live 1 repeated 95 raw 29656

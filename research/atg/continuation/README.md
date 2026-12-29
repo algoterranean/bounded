@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1961_C1968 synthesis](C1961_C1968/SYNTHESIS.md) — normalized winning source, exact module core, dynamic MIN and single-carrier deterministic ceiling.
+
 - [C1953_C1960 synthesis](C1953_C1960/SYNTHESIS.md) — deterministic resource-theory cryptographic ceiling, MIN calibration, and source padding normalization.
 
 - [C1945_C1952 synthesis](C1945_C1952/SYNTHESIS.md) — total two-sided annotated P=NP-equivalent result, full-cut crypto obstruction, exact projected counting.

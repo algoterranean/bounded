@@ -1,3 +1,11 @@
+# Cycle 1968 — Normalized winning sources and single-carrier deterministic ceiling
+
+- [Loop 1961–1968 synthesis](continuation/C1961_C1968/SYNTHESIS.md), [eight claims](continuation/C1961_C1968/MASTER_CLAIMS.csv), [independent X1968 audit](continuation/C1961_C1968/X1968/AUDIT.md), [next focus](continuation/C1961_C1968/NEXT_LOOP.md).
+- D1962 establishes same-round normalized winning-source existence (if any W), width≤3 and occurrence≤3 raw fixed points, actual two-way transports/physical replay, removing long-clause fallback but not genuine variable-growth barrier. Z1963 exact light-region module quotient and bidirectional core elimination, independent normalization. G1964 checked low live-coordinate width exact min despite many global repeats; A1965 nonlinear relative algebraic receipts to authenticated sealed roots.
+- L1966 ordinary OWF forces actual native elapsed >m^K for every fixed external K in U_b+D (nonuniform or uniform code roster), one actual superpoly history in elementary extension. ROOT1967 quantitative inversion hardness bans one sufficiently large explicit fuel word in arbitrary U_FP+D (no U_b/WLEN/initiality/common Q-bound), exact represented finite counterexample extraction. R1961 dynamic actual MIN settlement for polynomial canonical image families, not arbitrary T₂¹. Prior precise P=NP-equivalent annotated/nondeterministic independence remains; original deterministic D open. No push.
+
+---
+
 # Cycle 1960 — Uniform cryptographic ceiling and exact MIN calibration
 
 - [Loop 1953–1960 synthesis](continuation/C1953_C1960/SYNTHESIS.md), [eight claims](continuation/C1953_C1960/MASTER_CLAIMS.csv), [independent X1960 audit](continuation/C1953_C1960/X1960/AUDIT.md), [next focus](continuation/C1953_C1960/NEXT_LOOP.md).
