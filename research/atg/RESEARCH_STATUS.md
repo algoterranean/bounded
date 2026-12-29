@@ -1,3 +1,12 @@
+# Cycle 1816 — Semantic core cache and signed local separator covers
+
+- [Loop 1809–1816 synthesis](continuation/C1809_C1816/SYNTHESIS.md), [8 claims](continuation/C1809_C1816/MASTER_CLAIMS.csv), [independent X1816 audit](continuation/C1809_C1816/X1816/AUDIT.md).
+- D1809 component-only actual normalized signatures and marked lifting; R1814 proof-carrying checked ER semantic core transport. ROOT1815 signed separator-row cover with one negative local core per row, positive actual gluing, arbitrary combinations share restricted local repertoire. G1811 paid inert padding allows fixed b=2 (or b=1 with checked public menu) for bounded discovery independent of D.
+- L1810 lazy age-ranked cache and proof-preserving dummy grafts show finite KPT rounds do not imply polynomial literal discovery. Z1812 frozen actual snapshot pool cleanup finite with no new signing; root escalation may mint new tokens. A1813 cofinal fiber reservoirs and bounded exceptional affine slot freezing with actual final record recipes.
+- Independent replay: 25 Lean (16 axiom-free) and all seven final component manifests and finite tests passed. Actual positive full N_K still open; next target unrestricted semantic core discovery or genuine proof normalization, not literal alias variation. No push.
+
+---
+
 # Cycle 1808 — Dynamic coarse-bucket rollback and actual affine gauge compensation
 
 - [Loop 1801–1808 synthesis](continuation/C1801_C1808/SYNTHESIS.md), [8 claims](continuation/C1801_C1808/MASTER_CLAIMS.csv), [independent X1808 audit](continuation/C1801_C1808/X1808/AUDIT.md).

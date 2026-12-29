@@ -1,0 +1,2 @@
+{'actual_alias_cases': 20, 'single_core_signature_reused': 20, 'alias_lifts': 40, 'alias_projections': 40, 'random_raw_truth_cases': 120, 'random_forward': 309, 'random_backward': 49, 'unsat_propagation_and_duplicate_components': True}
+{'whole_core_variants': 8, 'component_cache_keys': 3, 'component_signature_memberships': 12, 'combined_positive_witness_lifts': 8, 'component_unsafe_projections': 12}

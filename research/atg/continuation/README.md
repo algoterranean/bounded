@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1809_C1816 synthesis](C1809_C1816/SYNTHESIS.md) — semantic core cache, signed separator cover and discovery barriers.
+
 - [C1801_C1808 synthesis](C1801_C1808/SYNTHESIS.md) — dynamic coarse-bucket rollback and three-round shrinking-token repair.
 
 - [C1793_C1800 synthesis](C1793_C1800/SYNTHESIS.md) — two-round cryptographic obstruction, variable-input hardness interfaces and finite observation closure.

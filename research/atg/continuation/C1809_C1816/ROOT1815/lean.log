@@ -1,0 +1,4 @@
+'Root1815.negative_cover_sound' does not depend on any axioms
+'Root1815.row_positive' does not depend on any axioms
+'Root1815.local_catalogue_count' depends on axioms: [propext]
+'Root1815.local_catalogue_member' depends on axioms: [propext, Quot.sound]
