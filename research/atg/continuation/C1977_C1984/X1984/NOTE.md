@@ -1,0 +1,3 @@
+# X1984 conclusion
+
+All seven exact-scope role notes and fresh controls passed audit. 39 Lean declarations, 32 axiom-free, no sorryAx. General stretch U_FP+surj+D under HIT (or exact weaker RV FP) forces cofinal physical inverse-query histories, excludes global polynomial inverse selectors, and fails history collection, not D incompatibility outright. D1978 binary case adds squared history path obstruction independent of internal d. L1982 constructs separate variable-stretch countable noninitial polynomial-growth reservoir under published-style avoidance premise, not D-positive or U_b. R/Z/G/A restricted actual source/optimizer progress remains conditional. No conventional D independence claim. No commit/push.

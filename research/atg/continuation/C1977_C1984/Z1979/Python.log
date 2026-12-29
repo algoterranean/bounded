@@ -1,0 +1,1 @@
+{'circuits': 100, 'chart_checks': 2476, 'root_fibers': 1555, 'raw_sat_checks': 100, 'raw_lifts': 67, 'avoids': 100, 'cap_abort': 1, 'period_cancel': 1, 'large_root_search': 4, 'large_raw_lift': 1}

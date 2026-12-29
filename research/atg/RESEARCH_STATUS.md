@@ -1,3 +1,11 @@
+# Cycle 1984 — Superpolynomial noninitial compression reservoir and exact inversion boundary
+
+- [Loop 1977–1984 synthesis](continuation/C1977_C1984/SYNTHESIS.md), [eight claims](continuation/C1977_C1984/MASTER_CLAIMS.csv), [independent X1984 audit](continuation/C1977_C1984/X1984/AUDIT.md), [next focus](continuation/C1977_C1984/NEXT_LOOP.md).
+- L1982 fixed polynomial stretch dWPHP nonproof yields ONE countable noninitial U_FP surj G:n→ℓ with ℓ>n^K for every standard K, every represented |X|^j<2^n, principal polynomial word growth at explicit circuit/output scale. Optional actual inverse replacement expands fixed-depth blocks. Not D positive; U_b refutes surj.
+- ROOT1983 standard dense deterministic hitting premise (E exponential circuit hardness suffices), or exact weaker retraction-violation search in FP, rules out represented right-inverse circuit/FP candidate list and forces cofinal native elapsed at one bounded query family if same U_FP surj model satisfies D. Applies arbitrary stretch incl L1982; D1978 normalized raw cofinal and logarithmic squared growth path impossibility independent of d. RV search equivalence with U_FP proof of no represented retraction. Z1979 exact affine root charts, >n full-rank projection affordable chart obstruction; G1980 genuine weighted min profile quotient and pin-stable interface; A1981 actual bounded-private-width proof generator; R1977 compositional witness DAG MIN. No unrestricted conventional D independence. No push.
+
+---
+
 # Cycle 1976 — Exterior-degree full-cut reflection and genuine native history collection gap
 
 - [Loop 1969–1976 synthesis](continuation/C1969_C1976/SYNTHESIS.md), [eight claims](continuation/C1969_C1976/MASTER_CLAIMS.csv), [independent X1976 audit](continuation/C1969_C1976/X1976/AUDIT.md), [next focus](continuation/C1969_C1976/NEXT_LOOP.md).

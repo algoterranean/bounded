@@ -1,0 +1,5 @@
+'Hit.no_global_right_inverse' does not depend on any axioms
+'Hit.first_list_choice' does not depend on any axioms
+'Hit.successful_inverse_injective' does not depend on any axioms
+'Hit.timeout_from_failure' does not depend on any axioms
+'Hit.clipped_cofinal' depends on axioms: [propext]

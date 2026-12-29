@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1977_C1984 synthesis](C1977_C1984/SYNTHESIS.md) — superpolynomial compression reservoir, dense inversion constraint, and exact arithmetic/relative proof generators.
+
 - [C1969_C1976 synthesis](C1969_C1976/SYNTHESIS.md) — exterior degree full-cut transfer, cofinal native histories, arithmetic essential interfaces and compression-carrier limit.
 
 - [C1961_C1968 synthesis](C1961_C1968/SYNTHESIS.md) — normalized winning source, exact module core, dynamic MIN and single-carrier deterministic ceiling.

@@ -1,0 +1,4 @@
+'A1981.resolveForward' depends on axioms: [propext]
+'A1981.residualForward' does not depend on any axioms
+'A1981.widthPairBound' does not depend on any axioms
+'A1981.sealedCoreSafe' does not depend on any axioms
