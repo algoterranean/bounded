@@ -1,3 +1,12 @@
+# Cycle 1848 — Original-D proof simulation, modular branching witness search, and local-refinement separation
+
+- [Loop 1841–1848 synthesis](continuation/C1841_C1848/SYNTHESIS.md), [8 claims](continuation/C1841_C1848/MASTER_CLAIMS.csv), [independent X1848 audit](continuation/C1841_C1848/X1848/AUDIT.md).
+- D1842 conditional original D independence in actual P=NP world + superpoly PV finite consistency proofs of fixed sequential finite S within T₂, subject to C1139/C1142 meta-bridge: fixed axiom portfolio polynomially simulates first-order S, Pudlák self finite-consistency bound. Restricted hypothesis stronger than noncollapse, not implied by generic CON^N or EF hardness.
+- R1841 actual affine SAT-status pinning from represented FP^NP-hull batch, forced root iff row-span incl affordable anchors, no expensive cert retrieval. ROOT1847 genuine labelled branching tensor-span search incl repeated guesses and composite residue modules (integer HNF, bounded strict generator additions, prime-power divisibility violation); both give conditional actual deterministic D transfer if uniform compiler realized; unrestricted compiler/model absent.
+- Z1843 same OWF subset-preimage family globally resampling-hard yet actual threshold DAG has n-bit local promotions and polynomial total refinement. L1846 nonlinear support gauge and product+mode leakage, G1844 checked side/jump conflict 2SAT routes, A1845 projected signed-core rank descents and independently endorsed old-core cuts. No arbitrary proof-source normalization. Independent replay: 33 Lean (16 axiom-free), every final manifest and all Python controls passed. No push.
+
+---
+
 # Cycle 1840 — Witness resampling leakage, tensor-cut tradeoff, and fixed-code deterministic independence
 
 - [Loop 1833–1840 synthesis](continuation/C1833_C1840/SYNTHESIS.md), [8 claims](continuation/C1833_C1840/MASTER_CLAIMS.csv), [independent X1840 audit](continuation/C1833_C1840/X1840/AUDIT.md).

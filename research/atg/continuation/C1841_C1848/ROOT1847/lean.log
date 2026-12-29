@@ -1,0 +1,5 @@
+'BranchSpan.module_join' does not depend on any axioms
+'BranchSpan.bilinear_join' does not depend on any axioms
+'BranchSpan.merge_left' depends on axioms: [propext]
+'BranchSpan.merge_right' depends on axioms: [propext]
+'BranchSpan.zero_span' does not depend on any axioms

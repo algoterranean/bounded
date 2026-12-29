@@ -1,0 +1,6 @@
+70 exact arbitrary branching decomposition optima, 20533 brute candidate comparisons
+246 nonlinear common support fixtures, 738 actual marked alias lifts, 4296 real active signature checks, 735861 raw mask bits
+16458 genuine local support rows, 1199 factors with varying supports, 1199 strict common-subtable factors, 10227 brute projected profiles
+largest chain 40 factors, all available alias has 2^40 minimal masks, no global mask enumeration for large chains
+equal output projection/empty common boundary support control passed
+7200 exact local-product / mode-mixture pushforward likelihood controls

@@ -1,0 +1,3 @@
+'palette_copy_bound' depends on axioms: [propext, Quot.sound]
+'transformed_length' depends on axioms: [propext, Quot.sound]
+'polynomial_composition' depends on axioms: [propext]

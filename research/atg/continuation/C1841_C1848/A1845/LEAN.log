@@ -1,0 +1,4 @@
+'A1845.low_cut_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1845.no_cut_abstract_mask' does not depend on any axioms
+'A1845.rank_chain_nodup' does not depend on any axioms
+'A1845.compressed_chain_bound' depends on axioms: [propext, Quot.sound]

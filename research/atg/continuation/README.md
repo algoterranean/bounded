@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1841_C1848 synthesis](C1841_C1848/SYNTHESIS.md) — original-D proof simulation, modular branching witness search, local-refinement separation.
+
 - [C1833_C1840 synthesis](C1833_C1840/SYNTHESIS.md) — witness resampling leakage, actual tensor-cut barrier, and fixed-code conditional deterministic independence.
 
 - [C1825_C1832 synthesis](C1825_C1832/SYNTHESIS.md) — slot-local capacity cuts and deterministic read-once matrix extraction.

@@ -1,0 +1,6 @@
+'R1841.dotXorLeft' does not depend on any axioms
+'R1841.dotXorRight' does not depend on any axioms
+'R1841.zeroDot' depends on axioms: [propext]
+'R1841.rowCombination' depends on axioms: [propext]
+'R1841.forcedCoordinate' depends on axioms: [propext]
+'R1841.ambiguity' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'L1846.separator_glue' depends on axioms: [propext]
+'L1846.stable_lift' does not depend on any axioms
+'L1846.actual_profile' does not depend on any axioms
+'L1846.project' does not depend on any axioms
+'L1846.product_bound' depends on axioms: [propext, Quot.sound]
