@@ -1,0 +1,8 @@
+'ROOT2111.mask_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2111.union_match' depends on axioms: [propext, Quot.sound]
+'ROOT2111.one_step' depends on axioms: [propext, Quot.sound]
+'ROOT2111.two_steps' depends on axioms: [propext, Quot.sound]
+'ROOT2111.iter_bound' depends on axioms: [propext, Quot.sound]
+'ROOT2111.normalized_sign' does not depend on any axioms
+'ROOT2111.local_response' depends on axioms: [propext]
+'ROOT2111.completion_or_escape' does not depend on any axioms

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2105,1,R,X,Four-branch sign-independent actual negative transport,R2097 ROOT2103,verified compact source forecasts and actual witness transport all sign pairs,conditional queried raw UNSAT without either hard sign authentication,R2105/NOTE.md
+D2106,1,D,X,Exact archived printed proof transfer and local receipt factors,D2098 PrintedAx1072,faithful source primitive-L open IND extension,derivation translation to literal archived PrintedProvable and actual receipt local factors,D2106/NOTE.md
+Z2107,1,Z,X,Proof-producing structural raw solver and recognizer,Z2099 G2100 A2101,actual raw structural image or checked coordinate decomposition,actual resolution blocker DAG and original ER transport with trusted definitions,Z2107/NOTE.md
+G2108,1,G,X,Generated shared clause-mask receipt compaction,G2100 G2084,accepted packed DAG or structural proof forest,actual accepted shared packets row count bounded by distinct original masks,G2108/NOTE.md
+A2109,1,A,X,Exact global defect syndrome and local tree optimization,A2101 A2093,explicit affine coefficient spans and relation kernel,integer convolution exact solver and sound zero-defect negative lift,A2109/NOTE.md
+L2110,1,L,X,Relativizing barrier to deriving eventual hardness from PH,ROOT2087 L2038,RST oracle gap construction,infinite PH with common robust polynomial oracle circuit windows for E and EXP,L2110/NOTE.md
+ROOT2111,1,ROOT,X,Same-rate global semantic palette source obstruction,ROOT2087 R2049 Z2067,subpower SV hardness or PH noncollapse on verified bounded/forecast palette subclass,unordered finite-round residual obstruction and PH-only logarithmic or forecast polynomial palette exclusion,ROOT2111/NOTE.md
+X2112,1,X,ROOT,Independent loop audit,R2105 D2106 Z2107 G2108 A2109 L2110 ROOT2111,exact checked artifacts and scoped claims,independent replay and limitations,X2112/AUDIT.md

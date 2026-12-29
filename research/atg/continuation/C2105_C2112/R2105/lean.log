@@ -1,0 +1,7 @@
+'R2105.fourBranchUnsat' does not depend on any axioms
+'R2105.bothLaterForcesMismatch' does not depend on any axioms
+'R2105.maskBound' depends on axioms: [propext, Quot.sound]
+'R2105.coherentLift' does not depend on any axioms
+'R2105.localClause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2105.falseClauseInvalid' does not depend on any axioms
+'R2105.sameReply' does not depend on any axioms

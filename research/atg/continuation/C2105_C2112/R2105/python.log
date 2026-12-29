@@ -1,0 +1,4 @@
+actual raw four-branch contexts 1200 passing contexts 537 distinct projected passing paths 1224
+coherent joint projection fixtures 80 inconsistent independent observation tuples rejected 268
+four-branch actual copy transport checks 112 target contexts 5 opposite all-infeasible bit pairs 4
+actual copy local affine clause receipts 56 NO format-invalid receipts 40

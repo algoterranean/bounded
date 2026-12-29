@@ -1,0 +1,7 @@
+historical Args/Code/Term/capValue/recValue/evalCode blocks verbatim, standard Nat.size and right-shift adapter
+actual intrinsic Code trees exported: [673, 1531, 1833, 1227, 8549, 295, 195533, 7879]
+actual native UNSAT width 48 steps 35128 bits 9012 target rows 167 original ER rows 326 exact empty 325 stats {'scc_merges': 21, 'dp_steps': 24, 'width': 3, 'h': 3, 'defect': 0}
+actual native SAT width 42 steps 27686 bits 7035 target receipt rows 128 backward receipt rows 223 stats {'scc_merges': 18, 'dp_steps': 21, 'width': 3, 'h': 3, 'defect': 0}
+actual native UNSAT width 16 steps 5201 bits 1284 target rows 44 original ER rows 91 exact empty 90 stats {'scc_merges': 7, 'dp_steps': 9}
+actual native UNSAT width 4 steps 715 bits 165 target rows 10 original ER rows 20 exact empty 19 stats {'scc_merges': 1, 'dp_steps': 3}
+actual historical formed original ER splice 2 original raw clauses 8 actual fresh definition clauses 20 rows empty goal 19 field width 10 PASS; two malformed rejected

@@ -1,0 +1,14 @@
+random exact raw proof/witness controls {'cases': 250, 'sat': 83, 'unsat': 167, 'rows': 1404, 'without_preprocess': 250, 'direct_rows': 2075}
+bounded separator contradiction 8 raw width {'width': 2, 'h': 2, 'defect': 0} source proof rows 31
+bounded separator contradiction 32 raw width {'width': 2, 'h': 2, 'defect': 0} source proof rows 127
+bounded separator contradiction 128 raw width {'width': 2, 'h': 2, 'defect': 0} source proof rows 511
+raw preprocessing UNSAT receipt 7 {'scc_merges': 0, 'dp_steps': 0}
+raw preprocessing UNSAT receipt 13 {'scc_merges': 1, 'dp_steps': 0}
+raw preprocessing UNSAT receipt 5 {'scc_merges': 0, 'dp_steps': 1}
+cap miss unknown, all residual receipt goals checked
+actual native UNSAT width 48 steps 35128 bits 9012 target rows 167 original ER rows 326 exact empty 325 stats {'scc_merges': 21, 'dp_steps': 24, 'width': 3, 'h': 3, 'defect': 0}
+actual native SAT width 42 steps 27686 bits 7035 target receipt rows 128 backward receipt rows 223 stats {'scc_merges': 18, 'dp_steps': 21, 'width': 3, 'h': 3, 'defect': 0}
+actual native UNSAT width 16 steps 5201 bits 1284 target rows 44 original ER rows 91 exact empty 90 stats {'scc_merges': 7, 'dp_steps': 9}
+metadata-free exact structural recognizer 150 source fixtures, 117 bad directed edges rejected, 120 alpha-invariant generated orders
+recognized actual physical UNSAT K 1284 bits, steps 10737 original-coordinate width 2 generated cut 2 backward ER splice rows 67
+recognized actual physical SAT K 801 bits, steps 7053 original-coordinate width 2 generated cut 2 forward real witness PASS

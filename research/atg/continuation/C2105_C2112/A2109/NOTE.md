@@ -1,0 +1,33 @@
+# A2109 — Exact global defect-syndrome solver, zero-defect lift and optimal local tree expansion
+
+## Main exact algorithm: one global syndrome rather than correction copying at every cut
+
+Use A2101's explicit coefficient spans U_i, formal direct sum V=⊕_i U_i, kernel N of the sum map, maximum-weight tree T, independent edge relation spaces R=⊕_e R_e⊆N, and a Gaussian complement basis r_1,...,r_Δ for N/R. A satisfying assignment induces local linear functionals χ_i on U_i with true clause literal. Conversely local functionals define one functional on V and descend to U=Σ_i U_i iff they kill N. Agreement on T edge interfaces kills R; the remaining complete condition is the **single global syndrome**
+
+    Σ_i (χ_i((r_k)_i))_{k=1..Δ}=0 in GF(2)^Δ.
+
+This is exact; not just a necessary condition. Once the local functionals glue on N, extend the resultant functional on U to the ambient GF(2) space and recover actual assignment by Gaussian linear solve.
+
+At vertex i let H_i be the sum of incident edge interface subspaces, h_i=dim H_i, h=max h_i. Root T. Enumerate α in the dual of H_i, not the full U_i. These values determine all incident edge interface characters. For each α and candidate local syndrome vector s∈GF(2)^Δ, Gaussian consistency of H_i equations, the local r_{k,i} value equations, and one chosen true literal of clause i decides local realizability. Test each literal in turn and retain one certified literal/backpointer. No global rank enumeration. Empty clauses simply have no surviving choices.
+
+Child table keyed by parent-edge character stores feasible accumulated subtree syndrome vectors. For fixed α at i, all child edge labels fixed. Combine feasible local syndrome set and child sets by exact **integer XOR convolution** of 0/1 support arrays of length 2^Δ (Walsh-Hadamard transform, pointwise multiplication, inverse, threshold strictly positive). Counts are nonnegative; over GF(2) parity cancellation would be unsound. Threshold after every merge, so counts ≤2^Δ and transformed values have O(Δ) bits. Use O((Δ+1)·2^Δ) arithmetic per child merge. Union over α into parent-edge output table. At root demand syndrome zero. This yields actual exact satisfiability/witness algorithm of total time poly(total explicit affine-literal input)·2^{h+Δ}, decision space poly·2^{max edge rank+Δ} with α streaming. To recover a single solution, store plans at poly·2^{h+Δ} space (as control) or recompute local table/prefix convolutions with polynomial overhead; scan ≤2^Δ candidate predecessor syndromes each merge backtracking. Collect actual chosen equations and satisfying literals, perform global Gaussian solve and verify literal clauses. This improves generic A2093 tree-DP exponential coefficient 3(h+Δ) for this given tree; no arbitrary high-defect tractability or general optimal-decomposition claim.
+
+## Zero-defect lift: sound negative shortcut, not full equivalence without fixing added bits
+
+Build a linear θ:V→GF(2)^Δ from explicit basis extension of R plus extra r_k to V, θ|_R=0 and θ(r_k)=k-th unit, other basis values zero. Lift each local coefficient row v owned by i to (v,θ_i(v)). On formal direct sum, lifted sum-map kernel is N∩ker θ=R. Thus the same tree's edge interfaces are unchanged: local common vector pair is in R, so their θ values agree; no new intersection since projection to original coefficient is injective within each local span. Lifted global rank increases exactly Δ; tree defect zero, h unchanged.
+
+An original assignment y extends to lifted assignment (y,0). Allowing arbitrary added coordinates can introduce satisfying assignments even if original UNSAT (explicit parity triangle control). Therefore solver of relaxed lift yields a sound negative result only when relaxed lift is UNSAT. In that case A2093 gives a shallow GF(2) coefficient ideal refutation based on zero-defect tree h, independent of large Δ in exponential part (poly input includes actual extra rows). Substitute extra coordinates=0 into the lifted coefficient identity: lifted false-literal and clause products become exact original expressions, added Boolean squares vanish and original squares remain. This is exact algebraic certificate transport, not general proof-system PIT; control verifies the lift and truth, not an expanded polynomial coefficient identity for every lifted case. No SAT conclusion from relaxed SAT; exact syndrome solver enforces full kernel agreement.
+
+## Optimally expanding the fixed spanning tree at bounded degree
+
+A2101's greedy binary expansion of T need not minimize true max cut rank. At vertex i, root local binary gadget at its central clause leaf. The incident neighbor component leaf sets are d_i terminals. For every subset S of terminals compute its actual cut rank λ(S) by the exact relation signature (or ordinary independent rank calculation). Set best(singleton)=λ(singleton); for larger S,
+
+    best(S)=min_{A∪B=S, A∩B=∅, nonempty} max(λ(S),best(A),best(B)).
+
+Reconstruct local binary gadget backpointers. Glue matching neighboring component ports, suppress degree-two stubs. Every binary expansion of the same T with each incident branch attached as a unit corresponds to these local gadgets; all cuts occur at one gadget or an original edge, so the optimum among such expansions is max local optimum. O(3^{max degree(T)}) times polynomial explicit size, no guarantee of globally optimal arbitrary branch decomposition, and at high local degree fall back to greedy. This independently improves actual width (not just bound).
+
+## Research application and verified scope
+
+Fixed exact early affine system with h+Δ small enough for L2094/ROOT2103 physical solver cap can be decided by the exact algorithm without paying the larger generic 2^{3w} enumeration; lifted negative relaxation can be cheaper if refutable. This never certifies original SAT from lifted SAT and no arbitrary proof source is claimed to have these parameters. Exact representation or checked original transport needed. Actual root independence is not established.
+
+Five Lean support lemmas, three axiom-free, no sorryAx; paper-level linear algebra and complexity proof. syndrome.py: defect-only contradiction h=0,Δ1 relaxed SAT, independent cheap lifted UNSAT; dense rank16/64 parity clauses with defect1/h0 SAT and UNSAT, exact verified witness and 16/64 FWHT calls; 80 randomized formulas31 SAT,327 FWHT, max defect3, all lifted zero-defect and never rejected actual SAT. local.py: 300 random families checked actual glued binary tree cut scan, 82 strict improvements, concrete Δ5 h3 greedy5 improved4=global tiny optimum4. No native or bounded-object claim. No push.

@@ -1,3 +1,11 @@
+# Cycle 2112 — Exact archived proof transfer, noncausal palette, and defect syndrome solver
+
+- [Loop 2105–2112 synthesis](continuation/C2105_C2112/SYNTHESIS.md), [eight claims](continuation/C2105_C2112/MASTER_CLAIMS.csv), [X2112 audit](continuation/C2105_C2112/X2112/AUDIT.md), [next focus](continuation/C2105_C2112/NEXT_LOOP.md).
+- ROOT2111 simultaneous noncausal palette signs at one subpower SV hardness rate, fixed-pattern NP mask bound 2^(-K)Pr(E)−8η for arbitrary finite-round source, global image coverage still missing. Same-rate sparse length proof under PH noncollapse alone excludes logarithmic palettes and polynomial palettes with verified total cheap counterfactual transducers; arbitrary source coverage still missing. R2105 actual four-sign-neutral compact conditional negative certificate under verified witness transport. L2110 relativizing infinite-PH oracle with common robust polynomial circuit windows for E/EXP rules out a simple relativizing implication to eventual hard-sign hardness.
+- D2106 exact source-to-archived PrintedProvable translation and actual local receipt factors; G2108 accepted shared unique-mask receipt generation and distinct-mask row compactness. Z2107 genuine structural raw refutations/recognizer; A2109 global defect syndrome exact solver and negative lift. Full conventional independence remains open. No push.
+
+---
+
 # Cycle 2104 — Closed comparator, bidirectional structural receipts, arbitrary-round residual polarity
 
 - [Loop 2097–2104 synthesis](continuation/C2097_C2104/SYNTHESIS.md), [eight claims](continuation/C2097_C2104/MASTER_CLAIMS.csv), [X2104 audit](continuation/C2097_C2104/X2104/AUDIT.md), [next focus](continuation/C2097_C2104/NEXT_LOOP.md).
