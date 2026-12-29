@@ -1,0 +1,12 @@
+symbolic affine charts/residue checks {'charts': 150, 'roots': 2124, 'affine_values': 11333, 'residue_indicators': 2100, 'zero_indicators': 1026, 'nonconstant_excluded': 691, 'ward': 450}
+actual status forms/target/root solutions 7 0 1 raw bits 66609
+actual status forms/target/root solutions 7 2 0 raw bits 66609
+actual status forms/target/root solutions 7 3 0 raw bits 66609
+actual status forms/target/root solutions 7 4 7 raw bits 66609
+actual status forms/target/root solutions 6 0 1 raw bits 51015
+actual status forms/target/root solutions 6 2 0 raw bits 51015
+actual status forms/target/root solutions 6 3 4 raw bits 51015
+actual status forms/target/root solutions 6 4 3 raw bits 51015
+actual marked raw tests 512 positive full Q 5 negative certified instances 2 all pair-status checks 36 max raw bits 66609
+counter wire level controls 4096
+actual count-wire polynomial powers 48 positive support scalar modular aliases 7

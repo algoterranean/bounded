@@ -1,0 +1,21 @@
+family 3 vertices 2 edges 4 D 5 distinct raw controls 2 quotient h 1 negative False cert sizes [None, 2]
+family 3 vertices 2 edges 4 D 5 distinct raw controls 2 quotient h 1 negative True cert sizes [2, 2]
+family 4 vertices 2 edges 6 D 7 distinct raw controls 3 quotient h 1 negative False cert sizes [None, 2]
+family 4 vertices 2 edges 6 D 7 distinct raw controls 3 quotient h 1 negative True cert sizes [2, 2]
+family 8 vertices 2 edges 14 D 15 distinct raw controls 7 quotient h 1 negative False cert sizes [None, 2]
+family 8 vertices 2 edges 14 D 15 distinct raw controls 7 quotient h 1 negative True cert sizes [2, 2]
+family 12 vertices 2 edges 22 D 23 distinct raw controls 11 quotient h 1 negative False cert sizes [None, 2]
+family 12 vertices 2 edges 22 D 23 distinct raw controls 11 quotient h 1 negative True cert sizes [2, 2]
+family 24 vertices 2 edges 46 D 47 distinct raw controls 23 quotient h 1 negative False cert sizes [None, 2]
+family 24 vertices 2 edges 46 D 47 distinct raw controls 23 quotient h 1 negative True cert sizes [2, 2]
+family 48 vertices 2 edges 94 D 95 distinct raw controls 47 quotient h 1 negative False cert sizes [None, 2]
+family 48 vertices 2 edges 94 D 95 distinct raw controls 47 quotient h 1 negative True cert sizes [2, 2]
+selected-guard family 4 full h 3 proof h 2 leaves 4 certificate rows [2, 2, 2, 2]
+selected-guard family 8 full h 7 proof h 2 leaves 4 certificate rows [2, 2, 2, 2]
+selected-guard family 24 full h 23 proof h 2 leaves 4 certificate rows [2, 2, 2, 2]
+selected-guard family 48 full h 47 proof h 2 leaves 4 certificate rows [2, 2, 2, 2]
+random nonlinear networks 100 all vertex-label tuples 28800 negative 96
+actual family negative False raw controls so far 128
+actual family negative True raw controls so far 256
+actual raw checks 256 full Q 3 same-record substitutions 35 max raw bits 83982
+actual prefix receipt mutation controls 16

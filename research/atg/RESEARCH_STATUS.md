@@ -1,3 +1,12 @@
+# Cycle 2224 — Distributional no-OWF sampler alternative and genuine nonlinear certificate advances
+
+- [Loop 2217–2224 synthesis](continuation/C2217_C2224/SYNTHESIS.md), [eight claims](continuation/C2217_C2224/MASTER_CLAIMS.csv), [X2224 audit](continuation/C2217_C2224/X2224/AUDIT.md), [next focus](continuation/C2217_C2224/NEXT_LOOP.md).
+- ROOT2223/A2221 conditional sample-only hard anchor marginal plus joint legal-prefix generator and public projection inversion i.o. yields finite avoidance; precise no-OWF/weak-hardness quantifier and marginal transfer. No-OWF alone insufficient; full prefix generator and hard distribution remain unproved.
+- Z2219 fixed polynomial receipt grammar integrates actual HOL and shared CASE. G2220 quotient nonlinear controls and R2217 exact fixed weight-residue exclusion expand actual negative certificates.
+- D2218 exact effective affine shared observation width and dynamic-map rank barrier; L2222 actual paired-baseline chart removes variable neutral counts and expected-width chart cost obstruction. No unrestricted conventional independence or public push.
+
+---
+
 # Cycle 2216 — Actual cyclic tensor degeneration, source separator and fixed-cap relative receipt closure
 
 - [Loop 2209–2216 synthesis](continuation/C2209_C2216/SYNTHESIS.md), [eight claims](continuation/C2209_C2216/MASTER_CLAIMS.csv), [X2216 audit](continuation/C2209_C2216/X2216/AUDIT.md), [next focus](continuation/C2209_C2216/NEXT_LOOP.md).

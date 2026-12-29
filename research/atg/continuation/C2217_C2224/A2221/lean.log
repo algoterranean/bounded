@@ -1,0 +1,6 @@
+'A2221.conditional_count_bound' does not depend on any axioms
+'A2221.overlap_good' depends on axioms: [propext, Quot.sound]
+'A2221.transferred_failure' depends on axioms: [propext, Quot.sound]
+'A2221.active_preimage_safe' does not depend on any axioms
+'A2221.loop_verifies_good_seed' does not depend on any axioms
+'A2221.decoder_anchor_safety' does not depend on any axioms

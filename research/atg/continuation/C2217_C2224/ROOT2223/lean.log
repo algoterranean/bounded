@@ -1,0 +1,7 @@
+'ROOT2223.legal_failure_overlap' depends on axioms: [propext, Quot.sound]
+'ROOT2223.verified_seed_legal' does not depend on any axioms
+'ROOT2223.inverted_prefix_extracts' does not depend on any axioms
+'ROOT2223.inversion_coverage_disjunction' does not depend on any axioms
+'ROOT2223.failure_of_cover_yields_avoidance' does not depend on any axioms
+'ROOT2223.member_le_sum' depends on axioms: [propext, Quot.sound]
+'ROOT2223.one_good_length' depends on axioms: [propext, Quot.sound]

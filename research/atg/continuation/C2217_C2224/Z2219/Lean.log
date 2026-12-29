@@ -1,0 +1,7 @@
+'Z2219.case_relative_negative' does not depend on any axioms
+'Z2219.case_positive_lift' does not depend on any axioms
+'Z2219.absolute_holonomy_leaf' does not depend on any axioms
+'Z2219.mixed_case_omission' does not depend on any axioms
+'Z2219.list_node_bound' depends on axioms: [propext, Quot.sound]
+'Z2219.variadic_paid' depends on axioms: [propext, Quot.sound]
+'Z2219.common_cap6' depends on axioms: [propext, Quot.sound]

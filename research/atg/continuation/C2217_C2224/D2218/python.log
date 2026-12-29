@@ -1,0 +1,4 @@
+exact affine fiber and private nonlinear count controls 175 total eliminated shared bits 805
+actual affine-normalized universal Val counts 4 actual raw checks 8 separator bits 6 shared 1 kernel 1 gates 70 raw bits 418065
+actual full old Q affine-normalized count packet 1672632 bits elapsed 1
+row-dependent affine one-bit overlap rank counterchecks 15 actual raw parity checks 84
