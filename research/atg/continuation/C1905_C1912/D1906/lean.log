@@ -1,0 +1,4 @@
+'D1906.candidate_coverage' depends on axioms: [propext]
+'D1906.same_projected_menu_same_answer' does not depend on any axioms
+'D1906.current_challenge_cannot_win' depends on axioms: [propext]
+'D1906.lex_patch' depends on axioms: [propext, Quot.sound]

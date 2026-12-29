@@ -1,0 +1,1 @@
+{'fixtures': 7, 'branch_raw_checks': 352, 'debt_literals': 32, 'rawbits': 188528, 'signature_checks': 625, 'debt_lifts': 121, 'old_hull_fresh': 60, 'old_hull_hidden': 61, 'feasible_repairs': 2, 'forbidden_repairs': 70, 'fresh_debt_projection': 24, 'hidden_debt_projection': 24, 'proper_subfamily_repairs': 29, 'affine_consistency_checks': 2, 'affine_rank': 7}

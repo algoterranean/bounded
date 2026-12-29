@@ -1,0 +1,5 @@
+'DebtPlay.adaptive_block' does not depend on any axioms
+'DebtPlay.no_complete_chain' does not depend on any axioms
+'DebtPlay.fresh_key_avoids' depends on axioms: [propext, Quot.sound]
+'DebtPlay.no_debt_of_allowed' does not depend on any axioms
+'DebtPlay.coherent_extend' depends on axioms: [propext, Classical.choice, Quot.sound]

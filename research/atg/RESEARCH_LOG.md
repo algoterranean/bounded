@@ -1,3 +1,11 @@
+# Cycle 1912 — Adaptive and collective debt, recursive reification MIN, raw-key-only replay
+
+- [Loop 1905–1912 synthesis](continuation/C1905_C1912/SYNTHESIS.md), [8 claims](continuation/C1905_C1912/MASTER_CLAIMS.csv), [independent X1912 audit](continuation/C1905_C1912/X1912/AUDIT.md), [next focus](continuation/C1905_C1912/NEXT_LOOP.md).
+- ROOT1911 genuine adaptive dead-end: all finite old indexed contradiction rosters repairable under ordinary EUF, even all old keys by compactness, but actual initial record determines a new permanently blocked contradiction; exact finite coherent DAG extension criterion. R1905 frozen width-ranked issuance and arbitrary static downset debt; Z1907 exact finite polarity-mask Boolean compatibility/affine consistency. G/A/L actual recursive MIN reification closure of any already-settled arbitrary F with canonical SUF memo and chronological exact comparator embargo; no arbitrary missing root. A1909 NP-complete simple indirect debt detection.
+- D1906 genuine compact causal patch + universal decoder: raw key alone needs stability across unread patches; challenged witness may depend on full actual patches. Exact actual earlier histories and old-revision recipe, polynomial catalog physical bounds; no general proof-source normalization. Positive coNP model and original D independence remain open. No push.
+
+---
+
 # Cycle 1904 — Future-demand compatibility obstruction and actual witness-advice threshold
 
 - [Loop 1897–1904 synthesis](continuation/C1897_C1904/SYNTHESIS.md), [8 claims](continuation/C1897_C1904/MASTER_CLAIMS.csv), [independent X1904 audit](continuation/C1897_C1904/X1904/AUDIT.md), [next focus](continuation/C1897_C1904/NEXT_LOOP.md).

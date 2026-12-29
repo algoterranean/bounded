@@ -1,0 +1,1 @@
+{'formulas': 48, 'parses': 360, 'memo_sigs': 154, 'memo_reuses': 41, 'prior_guards': 56, 'future_blocks': 271, 'old_conflict_lifts': 224, 'recursive_levels': 6, 'reified_witnesses': 6, 'ambient_competitors': 6}

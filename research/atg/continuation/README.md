@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1905_C1912 synthesis](C1905_C1912/SYNTHESIS.md) — adaptive collective debt and recursive safe reification.
+
 - [C1897_C1904 synthesis](C1897_C1904/SYNTHESIS.md) — future-demand compatibility obstruction and actual witness-advice threshold.
 
 - [C1889_C1896 synthesis](C1889_C1896/SYNTHESIS.md) — dynamic signed-roster demand coverage and actual finite W strategy.

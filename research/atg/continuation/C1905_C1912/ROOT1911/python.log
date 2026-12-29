@@ -1,0 +1,2 @@
+PASS 160 static branches; 1245 genuine old target signatures; 160 adaptive debt conflicts; 64 injective contradiction markers
+PASS 96 signature-indexed no-nonce branches; old verifying-word exclusion and actual adaptive target distinct
