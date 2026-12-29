@@ -1,0 +1,23 @@
+# D2082 — Exact paid comparator zero in the printed source IND extension
+
+**Scope:** original ordinary native D (not a changed exponent statement). This closes two concrete object arithmetic obligations in the source-faithful calculus, but does not close the entire native normalizer or prove independence.
+
+## Historical calculus versus printed source
+
+The historical `BinaryPVProof.Ax` used by D2042–D2074 has primitive base axioms, term composition, recursion on notation and open PIND. Jeřábek's [The strength of sharply bounded induction](https://users.math.cas.cz/~jerabek/papers/t02.pdf), Definitions 2.1–2.2, also includes primitive-language sharply bounded ordinary successor induction, independently of the formed-symbol open PIND. The appendix and Lemmas 3.1–3.2 describe the underlying elementary arithmetic. This is not a new omission in the published Paper II: `research/atg/formalization/PaperIIBinaryPrintedAxioms1072.lean` already gives `PrintedAx.ordinary` for `LSharp`, finite closed `PrintedProvable`, and `printed_to_sharp`; `PaperIIBinaryPrintedFinal1072.lean` already transfers conditional independence via the printed inclusion. `BinaryPVInheritedInduction.lean` establishes `bounded_ordinary_cut` and `ordinary_cut` using bounded Łoś and an initial retained cut: a coordinate first failure has predecessor bounded by the retained endpoint (`retained_down`), so the successor induction property follows. None of these arguments automatically apply to arbitrary noninitial hulls. For true universal FP, ordinary PV's universal axiomatization is a separate inclusion argument.
+
+The present extraction keeps the historical proof namespace separate and adds only primitive-L OPEN successor IND (a strict syntactic restriction of printed sharply bounded IND). `BaseTerm` excludes formed symbols and `BaseOpen` permits ordinary Boolean combinations. All prior D2074 source proof constructors remain unchanged, except the additional single source axiom constructor in the distinct namespace. No new truth oracle, semantic inference, arbitrary arithmetic assumption, or historical Ax mutation is used. The exact particular ordinary induction formula used below has its own syntactic membership check against the already archived printed scheme.
+
+## Actual derivations
+
+* `two_cancel_source : Derives [] twoCancel`: ordinary IND on 2a=0 ⇒ a=0. At zero reflexivity suffices. Actual multiplication and addition successor identities give 2(a+1)=S(S(2a)); the historical successor-nonzero proof yields the contradiction in the successor branch, independent of the induction hypothesis. The sole new IND instance is thus an ordinary base-language formula, not a formed-code assertion.
+* `actual_paid_msp_zero_source`: supplies the missing input to D2074's concrete open PIND for msp(0,len t)=0. Its instantiated theorem `paid_msp_zero_at_source` and `paid_bit_zero_source` give the zero bit at every paid prefix.
+* `less_guard_source`, `less_even_source`, `less_odd_source`: use the actual original G2036 lessScan formed Code guarded recursion and earlier D2066 Boolean bound. The second argument zero simplifies exact selector output in `less_step_zero_at` when the previous comparison output is zero. The low bit of the first argument may be either binary value.
+* `less0_pind_base`, `less0_pind_step`, `less0_scan_source`: actual open object PIND that every paid prefix scan for (a,0) remains zero, using exact half-parent substitution, parity branches and index length transport. In `lessZero_source` the actual historical term-composition axiom for lessCode, with index clock S(a+0), transports the scan-zero result to the original comparator, i.e. less(a,0)=0.
+* D2074's exact proofScan/goalScan all-paid-index descent now needs only the **one remaining object derivation** `lessSucc` asserting less(a,S b)=1 implies less(a,b)=1 or a=b. This is true in the standard evaluator but its actual object derivation is still open, even in the source extension used here. `proof_all_paid_source` and `goal_all_paid_source` state this accurately as conditional proof-producing lemmas. The smaller historical Ax-only twoCancel/lessZero obligations remain unproved.
+
+Finite controls test actual lessCode(a,0), lessSucc at small values, and paid less0Scan. They corroborate, but do not discharge, the remaining object proof premise.
+
+**Next:** derive actual successor-cut comparison using the original low-digit recurrence and primitive arithmetic in the printed ordinary source theory; no generic proof-source/evaluator substitution. This advances receipt-scan proof transport, not the conventional independence claim itself.
+
+Replay: 30 D2082 named declarations; 544 finite checks pass. No sorryAx and no Lean errors in the full extracted replay.

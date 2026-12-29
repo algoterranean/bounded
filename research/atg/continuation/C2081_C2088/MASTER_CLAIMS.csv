@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2081,1,R,X,Conditional signed-prefix certificates and returning-orbit solver,R2073 ROOT2079,winning W and actual prefix receipts or raw decoder bounded orbit,sound source cert system and local nonwinning if authenticated activated target,R2081/NOTE.md
+D2082,1,D,X,Actual comparator arithmetic in source IND extension,D2074 PrintedAx1072,actual source ordinary induction distinguished from historical Ax,source comparison derivation progress and precise remaining object gaps,D2082/NOTE.md
+Z2083,1,Z,X,Exact affine overlap-forest witness recovery,Z2075 A2077,checked pre-first affine chart and bounded overlap mass or negative receipt,polynomial recovery despite high rank plus certified dead charts,Z2083/NOTE.md
+G2084,1,G,X,Actual global occurrence/cycle indexing and shared DAG,G2076 G2068,actual parsed roster and canonical valid rows,uniform exact indexing and DAG retention progress,G2084/NOTE.md
+A2085,1,A,X,Finite-field projected witness-or-certificate,A2077,checked affine projected image and verified transport or exact residual factor,valid witness or explicit projected algebraic refutation,A2085/NOTE.md
+L2086,1,L,X,Low-degree public descriptor collision barrier,R2049 Z2067,shared-sign pure low-degree GF2 descriptor with limited exceptions,actual SAT/UNSAT same descriptor and restricted model obstruction,L2086/NOTE.md
+ROOT2087,1,ROOT,X,SV nondeterministic hardness suffices for source bounds,ROOT2079 ROOT2055 SU Theorem7.1,E hard for SV circuits at explicit rate,unrestricted <=2-round exclusion and same-code three-round branches under weaker class,ROOT2087/NOTE.md
+X2088,1,X,ROOT,Independent proof/component audit,R2081 D2082 Z2083 G2084 A2085 L2086 ROOT2087,stated hypotheses only,replay and scope; full ordinary independence open,X2088/AUDIT.md

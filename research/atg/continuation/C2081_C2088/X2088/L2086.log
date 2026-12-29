@@ -1,0 +1,12 @@
+NOTE.md: OK
+Algebra.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+'L2086.even_nonzero_two' depends on axioms: [propext, Quot.sound]
+'L2086.collision_blocks_sign' does not depend on any axioms
+'L2086.guarded_collision' does not depend on any axioms
+'L2086.padding_disjoint' does not depend on any axioms
+'L2086.count_avoid' depends on axioms: [propext, Quot.sound]
+'L2086.rank_threshold' depends on axioms: [propext, Quot.sound]
+{'layouts': 160, 'affine_embeddings': 4752, 'affine_kernels': 80, 'polynomial_fibers': 80, 'fiber_even_checks': 248, 'verified_sat': 160, 'verified_unsat_assignments': 5108, 'avoided_exceptions': 160, 'sign_cases': 320}

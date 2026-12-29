@@ -1,3 +1,11 @@
+# Cycle 2088 — SV hardness calibration, projected certificates and overlap search
+
+- [Loop 2081–2088 synthesis](continuation/C2081_C2088/SYNTHESIS.md), [eight claims](continuation/C2081_C2088/MASTER_CLAIMS.csv), [X2088 audit](continuation/C2081_C2088/X2088/AUDIT.md), [next focus](continuation/C2081_C2088/NEXT_LOOP.md).
+- ROOT2087 Shaltiel–Umans Thm7.1 plus fixed Boolean NP-mask correlation removes the SAT-oracle circuit hardness antecedent: worst-case SV nondeterministic circuit hardness suffices for unrestricted ordinary <=2-round exclusion and R2073 stronger three-round forks. No full original nonproof.
+- R2081 proof-specific conditional UNSAT certificate system from two actual YES packets, bounded self-install and returning predecessor graph; cheap sign-authentication barrier. Z2083 affine overlap forest rank33 valid witness without full enumeration and checked dead images; A2085 exact low-rank algebraic projected certificate. L2086 uniform low-degree raw descriptor collision barrier. D2082 source-ordinary-IND arithmetic vs historical Ax distinguished (published PrintedPV already includes it); G2084 exact occurrence linkage/shared DAG. No full ordinary independence; no push.
+
+---
+
 # Cycle 2080 — Parallel-oracle hardness and complementary three-round forks
 
 - [Loop 2073–2080 synthesis](continuation/C2073_C2080/SYNTHESIS.md), [eight claims](continuation/C2073_C2080/MASTER_CLAIMS.csv), [X2080 audit](continuation/C2073_C2080/X2080/AUDIT.md), [next focus](continuation/C2073_C2080/NEXT_LOOP.md).

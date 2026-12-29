@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2081_C2088 synthesis](C2081_C2088/SYNTHESIS.md) — SV circuit hardness, proof-specific projected certificates and exact overlap search.
+
 - [C2073_C2080 synthesis](C2073_C2080/SYNTHESIS.md) — parallel-oracle hardness, complementary polarity forks and projected returning witness menus.
 
 - [C2065_C2072 synthesis](C2065_C2072/SYNTHESIS.md) — same-code all-witness transport, proof-conditioned cover and guarded-carrier obstruction.

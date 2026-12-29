@@ -1,0 +1,1 @@
+{'layouts': 160, 'affine_embeddings': 4752, 'affine_kernels': 80, 'polynomial_fibers': 80, 'fiber_even_checks': 248, 'verified_sat': 160, 'verified_unsat_assignments': 5108, 'avoided_exceptions': 160, 'sign_cases': 320}
