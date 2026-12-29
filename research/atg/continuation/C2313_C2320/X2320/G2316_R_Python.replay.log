@@ -1,0 +1,3 @@
+actual normalized witness transports 4 literal historical Val cross 16 count [[0, 0, 0, 1], [1, 0, 0, 0], [2, 1, 0, 0], [3, 2, 1, 0]] actual proper core sizes [0, 1, 1, 1] core target [[1, 1, 1, 1], [0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 1]]
+coherent actual multi-channel determinant polynomials 72 unramified nodes 648 Taylor precision checks 5832 root multiplicities 496
+actual root-filter common monomial features 175 base capacity 15 tensor convolution 30 p-digit injective combinations 2907

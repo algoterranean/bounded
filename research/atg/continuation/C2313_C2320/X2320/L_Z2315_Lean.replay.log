@@ -1,0 +1,5 @@
+'Z2315.power_startup_bound' depends on axioms: [propext]
+'Z2315.native_clock_fit' depends on axioms: [propext, Quot.sound]
+'Z2315.earlier_invalid' does not depend on any axioms
+'Z2315.local_root_zero' depends on axioms: [propext]
+'Z2315.degree_budget' depends on axioms: [propext, Quot.sound]

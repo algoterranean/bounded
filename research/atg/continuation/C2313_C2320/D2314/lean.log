@@ -1,0 +1,7 @@
+'D2314.sum_zero_mod' depends on axioms: [propext]
+'D2314.row_coeff_transfer' depends on axioms: [propext, Quot.sound]
+'D2314.paired_transfer' depends on axioms: [propext]
+'D2314.basepoint_separates' depends on axioms: [propext]
+'D2314.zero_factor' depends on axioms: [propext]
+'D2314.denominator_charge' depends on axioms: [propext, Quot.sound]
+'D2314.zero_diag_requires_nonempty' does not depend on any axioms

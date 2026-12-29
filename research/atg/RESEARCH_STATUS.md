@@ -1,3 +1,13 @@
+# Cycle 2320 — GLN proof-structure barriers, signed modular filters, and precision bounds
+
+- [Loop 2313–2320 synthesis](continuation/C2313_C2320/SYNTHESIS.md), [eight claims](continuation/C2313_C2320/MASTER_CLAIMS.csv), [X2320 audit](continuation/C2313_C2320/X2320/AUDIT.md), [next focus](continuation/C2313_C2320/NEXT_LOOP.md).
+- R2313 explicit short width-three Resolution contradiction with every shared Craig interpolant cross rank exponential; L2318 ordinary proof-preserving irrelevant actual prefix produces exponential activated rank. Thus proof size or interpolation alone cannot force low GLN rank.
+- A2317 actual signed clause failure syndrome and graded rank/fitting; D2314 exact integer-valued binomial/CRT root filters with integral pairing defect and calibrated degree/denominator bound.
+- ROOT2319 sparse phase packing controls moderately precise rows without inverse-N uniform precision; actual forced-unit signed scores rule out fixed-error linear rank bound. G2316 strict Smith deficit multiplicity bound extends beyond Val weighting; capacity tensors already convolve. Z2315 paid source-specific regeneration and Boolean restart-index degree bound.
+- Next attack essential repeated-key witness upgrades (L2046) and actual native NO record information, not further raw rank pollution or simple fixed descriptor variants. No ordinary conventional independence or public push.
+
+---
+
 # Cycle 2312 — GLN actual normalized error rank, graded filter cost, and intrinsic adelic defect
 
 - [Loop 2305–2312 synthesis](continuation/C2305_C2312/SYNTHESIS.md), [eight claims](continuation/C2305_C2312/MASTER_CLAIMS.csv), [X2312 audit](continuation/C2305_C2312/X2312/AUDIT.md), [next focus](continuation/C2305_C2312/NEXT_LOOP.md).

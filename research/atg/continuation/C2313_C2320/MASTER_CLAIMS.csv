@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2313,1,R,G,Ordinary proof interpolation cross-rank barrier,ROOT2311 L2302,actual unit Val equality and selected mismatch resolution schema,polynomial proof and interpolant can have exponential cross rank; selector-core sufficient criterion,R2313/NOTE.md
+D2314,1,D,L,Integer-valued adelic count filtration,D2306 ROOT2311 A2301,actual count set and prime-digit constraints,exact minimum degree and CRT integral phase; calibrated degree-defect barrier,D2314/NOTE.md
+Z2315,1,Z,L,Self-generated native chronology and index degree,ROOT2303 ROOT2311 L2046,actual paid native regeneration under hypothetical W,short program index does not force low rank; graded Boolean-degree obstruction,Z2315/NOTE.md
+G2316,1,G,R,General coherent determinant multiplicity barrier,G2300 G2308 ROOT2311,Newton isolated square polynomial and truncated Smith profiles,strict node-deficit bound and root coefficient capacity convolution,G2316/NOTE.md
+A2317,1,A,Z,Actual clause failure syndrome and charged fitting,A2301 ROOT2311 L2302,row-specific linear syndrome separates actual failed checks,graded rank and exception fitting; odd dependence barrier,A2317/NOTE.md
+L2318,1,L,D,PV proof-preserving activation rank pollution,ROOT2303 L2302 Z2299,conditional ordinary winning proof and irrelevant native prefix,ordinary proof size and EF translation cannot bound unnormalized activation rank,L2318/NOTE.md
+ROOT2319,1,ROOT,Z,Sparse precision phase rank and actual local checks,ROOT2303 ROOT2311 R2305,one-sided approximate p phase and sparse digit supports,graded precision packing and fixed precision actual rank counterexample,ROOT2319/NOTE.md
+X2320,1,X,ROOT,Independent audit,R2313 D2314 Z2315 G2316 A2317 L2318 ROOT2319,source and reviewer manifests,scoped verification without conventional independence claim,X2320/AUDIT.md

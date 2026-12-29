@@ -1,0 +1,5 @@
+width-three actual proof replays 100 resolution steps 25250
+actual raw Val shared interpolation pairs 5460 unique singleton rejecting core checks 21
+actual native historical Q packets 4 packet bits 766126
+exact local tensor equality checks 5460
+actual one-coordinate clause selector pairs 5460 shared coin-list covered invalid pairs 5334

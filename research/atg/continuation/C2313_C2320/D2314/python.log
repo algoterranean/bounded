@@ -1,0 +1,8 @@
+exact minimum integer-valued modular degrees, Lucas digit filters, consecutive barriers 180
+random one-sided exact pivot/injection 27 vectors 2760
+sharp row-specific block bounds and common denominator places PASS
+actual canonical native query catalogue sequence 3 failed true NO challenges 3 passing promoted YES 3 Q bits 1684426 raw/canonical crossed Val 18 cross matrix [[1, 1, 1], [0, 1, 1], [0, 0, 1]]
+actual chronological rank-one two-prime denominator equality 36
+actual chronological normalized counts [[0, 0, 0], [1, 0, 0], [2, 1, 0]] common CRT integral lift [[1, 1, 1], [30, 1, 1], [60, 30, 1]] prime minimal degrees [[0, 0, 0], [1, 1, 1], [2, 2, 2]]
+genuine normalized sparse modular count rows 6 literal cross Val 36 distinct prior errors [0, 1, 2, 3, 4, 5] CRT degrees [[0, 0], [1, 1], [1, 1], [1, 1], [1, 1], [1, 1]] last counts [25, 19, 13, 7, 1, 0]
+actual rational calibrated degree-denominator checks 3620 sharp common integer denominator t, absent calibration cancellation

@@ -1,0 +1,6 @@
+'ATG.G2316.taylor_surplus' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.coarse_deficit' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.multiplicity_count' does not depend on any axioms
+'ATG.G2316.row_count_monotonic' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.shifted_capacity' does not depend on any axioms
+'ATG.G2316.replace_tensor_pair' does not depend on any axioms

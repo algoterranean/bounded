@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2313_C2320 synthesis](C2313_C2320/SYNTHESIS.md) — exact proof-structure barriers, signed and adelic filters, and sparse precision.
+
 - [C2305_C2312 synthesis](C2305_C2312/SYNTHESIS.md) — actual additive proof-source rank and graded filter costs.
 
 - [C2297_C2304 synthesis](C2297_C2304/SYNTHESIS.md) — GLN refocus, actual proof-generated rank necessity, one-sided phase and tensor precision.

@@ -1,0 +1,9 @@
+'Root2319.positive_scaled_gap' depends on axioms: [propext, Quot.sound]
+'Root2319.negative_scaled_gap' depends on axioms: [propext, Quot.sound]
+'Root2319.pDigit_nonzero_mod' depends on axioms: [propext, Quot.sound]
+'Root2319.sparse_count_budget' depends on axioms: [propext, Quot.sound]
+'Root2319.sparse_error_budget' depends on axioms: [propext]
+'Root2319.last_diff_cancellation' does not depend on any axioms
+'Root2319.graded_restrict' does not depend on any axioms
+'Root2319.different_unit_key' does not depend on any axioms
+'Root2319.zero_rank_gap' depends on axioms: [propext, Quot.sound]
