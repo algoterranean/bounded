@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2305_C2312 synthesis](C2305_C2312/SYNTHESIS.md) — actual additive proof-source rank and graded filter costs.
+
 - [C2297_C2304 synthesis](C2297_C2304/SYNTHESIS.md) — GLN refocus, actual proof-generated rank necessity, one-sided phase and tensor precision.
 
 - [C2289_C2296 synthesis](C2289_C2296/SYNTHESIS.md) — anchor-relative fallback and genuine lazy execution delay.

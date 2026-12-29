@@ -1,3 +1,12 @@
+# Cycle 2312 — GLN actual normalized error rank, graded filter cost, and intrinsic adelic defect
+
+- [Loop 2305–2312 synthesis](continuation/C2305_C2312/SYNTHESIS.md), [eight claims](continuation/C2305_C2312/MASTER_CLAIMS.csv), [X2312 audit](continuation/C2305_C2312/X2312/AUDIT.md), [next focus](continuation/C2305_C2312/NEXT_LOOP.md).
+- ROOT2311 actual uniform 3CNF normalization and shared integer additive count factor, graded distinct prior error roots and actual rejecting clause core rank constraints. Periodic/eventual descriptor width O(b⁴)/O(b⁵) independent of canonical raw widths. R2305 low-rank count and short-witness proof-source obstacles and margin-fitting criterion.
+- D2306 intrinsic paired-lattice denominator defect Δ, actual common-kernel template and full invalid support local basis; Z2307/A2309/L2310 actual paid descriptor source and rank compression, old unit escape repaired but new explicit fixed-family escapes.
+- G2308 Val-bit-only Newton polynomial weighting cannot supply strict G2300 Smith deficit; proof-derived extra interaction needed. Direct ordinary proof-to-fitting geometry remains open; no conventional independence or public push.
+
+---
+
 # Cycle 2304 — GLN refocus: actual proof-generated rank forcing and tensor precision
 
 - [Loop 2297–2304 synthesis](continuation/C2297_C2304/SYNTHESIS.md), [eight claims](continuation/C2297_C2304/MASTER_CLAIMS.csv), [X2304 audit](continuation/C2297_C2304/X2304/AUDIT.md), [next focus](continuation/C2297_C2304/NEXT_LOOP.md).

@@ -1,0 +1,8 @@
+'Root2311.projection_lower' does not depend on any axioms
+'Root2311.count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2311.root_zero' depends on axioms: [propext]
+'Root2311.annihilator_positive' depends on axioms: [propext]
+'Root2311.core_lower' does not depend on any axioms
+'Root2311.core_diagonal' does not depend on any axioms
+'Root2311.diff_spike' depends on axioms: [propext, Quot.sound]
+'Root2311.iterate_spike' depends on axioms: [propext, Quot.sound]

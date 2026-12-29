@@ -1,0 +1,3 @@
+actual winning-like limited learner portfolio restarts 5 promotions 4 Q packets 14 bits 4728450 literal matrix [[1, 1, 1, 0], [0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 1]]
+actual V [[1, 1, 1, 0], [0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 1]] sigma 2 weight polynomials 315 residue-node profiles 1575 coherent perturbations 1575 good nodes 1301 tensor survivor checks 2602
+low-factor baseline controls 432

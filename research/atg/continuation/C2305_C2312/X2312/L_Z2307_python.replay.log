@@ -1,0 +1,6 @@
+full actual descriptor Q packet bits 14574 width 1
+full actual descriptor Q packet bits 125890 width 3
+old uniform q-unit escape now passes 156 expanded width 157 descriptor cost 12 physical steps 1451
+opposite q-unit passes physical steps 485
+raw physical replay terminal controls 368
+actual descriptor rank 2 vs explicit literal width blocks rank >=16, max width 8

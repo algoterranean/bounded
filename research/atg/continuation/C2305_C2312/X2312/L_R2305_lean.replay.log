@@ -1,0 +1,9 @@
+'R2305.positive_literal_expand' depends on axioms: [propext]
+'R2305.negative_literal_expand' depends on axioms: [propext]
+'R2305.errBit_factor' does not depend on any axioms
+'R2305.errors_factor' depends on axioms: [propext, Quot.sound]
+'R2305.gap_near_zero' depends on axioms: [propext, Quot.sound]
+'R2305.close_rep_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2305.distinct_key_miss' does not depend on any axioms
+'R2305.triangular_sep' depends on axioms: [propext, Quot.sound]
+'R2305.finite_width_cost' does not depend on any axioms

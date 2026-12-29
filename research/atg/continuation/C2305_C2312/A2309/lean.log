@@ -1,0 +1,5 @@
+'A2309.seed_equal_at_period' depends on axioms: [propext]
+'A2309.no_marker_period' depends on axioms: [propext, Quot.sound]
+'A2309.constant_seed_pos' does not depend on any axioms
+'A2309.paid_fit' depends on axioms: [propext, Quot.sound]
+'A2309.actual_hit_reply' does not depend on any axioms

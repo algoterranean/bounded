@@ -1,0 +1,10 @@
+native descriptor charge 0 q 130 code_bits 3790932 degree 6
+old q-unit escape eliminated at width 131 steps 1485
+actual descriptor diagonal 1 witness bits 631812 packet bits 138 steps
+native descriptor charge 4 q 208 code_bits 6065490 degree 6
+old q-unit escape eliminated at width 209 steps 641
+actual descriptor diagonal 1 witness bits 1528032 packet bits 216 steps
+native descriptor charge 14 q 370 code_bits 11149212 degree 7
+old q-unit escape eliminated at width 371 steps 8625
+actual descriptor diagonal 2 witness bits 11258986 packet bits 596 steps
+historical full Q 18 packet bits 21253848 passing original YES challenges 9 additional raw terminal comparisons 2019

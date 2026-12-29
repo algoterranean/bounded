@@ -1,0 +1,46 @@
+R2305/lean.log:1:'R2305.positive_literal_expand' depends on axioms: [propext]
+R2305/lean.log:2:'R2305.negative_literal_expand' depends on axioms: [propext]
+R2305/lean.log:3:'R2305.errBit_factor' does not depend on any axioms
+R2305/lean.log:4:'R2305.errors_factor' depends on axioms: [propext, Quot.sound]
+R2305/lean.log:5:'R2305.gap_near_zero' depends on axioms: [propext, Quot.sound]
+R2305/lean.log:6:'R2305.close_rep_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+R2305/lean.log:7:'R2305.distinct_key_miss' does not depend on any axioms
+R2305/lean.log:8:'R2305.triangular_sep' depends on axioms: [propext, Quot.sound]
+R2305/lean.log:9:'R2305.finite_width_cost' does not depend on any axioms
+D2306/lean.log:1:'D2306.weighted_local_zero' depends on axioms: [propext]
+D2306/lean.log:2:'D2306.selected_generator_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+D2306/lean.log:3:'D2306.union_place_cover' does not depend on any axioms
+D2306/lean.log:4:'D2306.defect_charge' depends on axioms: [propext, Quot.sound]
+D2306/lean.log:5:'D2306.descriptor_cost_fit' does not depend on any axioms
+D2306/lean.log:6:'D2306.weighted_sum_bound' depends on axioms: [propext, Quot.sound]
+Z2307/lean.log:1:'ATG.Z2307.constant_pair_cost' does not depend on any axioms
+Z2307/lean.log:2:'ATG.Z2307.descriptor_cheaper_long' depends on axioms: [propext, Quot.sound]
+Z2307/lean.log:3:'ATG.Z2307.fixed_stream_escape' depends on axioms: [propext, Quot.sound]
+Z2307/lean.log:4:'ATG.Z2307.width_lift_sound' does not depend on any axioms
+Z2307/lean.log:5:'ATG.Z2307.activated_catalogue' does not depend on any axioms
+Z2307/lean.log:6:'ATG.Z2307.pay_transfer' does not depend on any axioms
+G2308/lean.log:1:'ATG.G2308.lower_precision' depends on axioms: [propext, Quot.sound]
+G2308/lean.log:2:'ATG.G2308.lower_baseline' depends on axioms: [propext, Quot.sound]
+G2308/lean.log:3:'ATG.G2308.binary_sum' depends on axioms: [propext, Quot.sound]
+G2308/lean.log:4:'ATG.G2308.binary_no_gap' depends on axioms: [propext, Quot.sound]
+G2308/lean.log:5:'ATG.G2308.width_subadditive_gap' depends on axioms: [propext, Quot.sound]
+G2308/lean.log:6:'ATG.G2308.profile_budget' depends on axioms: [propext, Quot.sound]
+A2309/lean.log:1:'A2309.seed_equal_at_period' depends on axioms: [propext]
+A2309/lean.log:2:'A2309.no_marker_period' depends on axioms: [propext, Quot.sound]
+A2309/lean.log:3:'A2309.constant_seed_pos' does not depend on any axioms
+A2309/lean.log:4:'A2309.paid_fit' depends on axioms: [propext, Quot.sound]
+A2309/lean.log:5:'A2309.actual_hit_reply' does not depend on any axioms
+L2310/lean.log:1:'L2310.residual_cover_defeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+L2310/lean.log:2:'L2310.unique_word_at_width' does not depend on any axioms
+L2310/lean.log:3:'L2310.period_reuses_prefix' depends on axioms: [propext]
+L2310/lean.log:4:'L2310.unequal_width_different_words' depends on axioms: [propext]
+L2310/lean.log:5:'L2310.forced_prefix_bad' does not depend on any axioms
+L2310/lean.log:6:'L2310.paid_descriptor_basis' depends on axioms: [propext, Quot.sound]
+ROOT2311/lean.log:1:'Root2311.projection_lower' does not depend on any axioms
+ROOT2311/lean.log:2:'Root2311.count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROOT2311/lean.log:3:'Root2311.root_zero' depends on axioms: [propext]
+ROOT2311/lean.log:4:'Root2311.annihilator_positive' depends on axioms: [propext]
+ROOT2311/lean.log:5:'Root2311.core_lower' does not depend on any axioms
+ROOT2311/lean.log:6:'Root2311.core_diagonal' does not depend on any axioms
+ROOT2311/lean.log:7:'Root2311.diff_spike' depends on axioms: [propext, Quot.sound]
+ROOT2311/lean.log:8:'Root2311.iterate_spike' depends on axioms: [propext, Quot.sound]
