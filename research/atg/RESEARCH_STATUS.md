@@ -1,3 +1,11 @@
+# Cycle 2064 — First hidden witness obstruction and one-carrier guarded search bridge
+
+- [Loop 2057–2064 synthesis](continuation/C2057_C2064/SYNTHESIS.md), [eight claims](continuation/C2057_C2064/MASTER_CLAIMS.csv), [X2064 audit](continuation/C2057_C2064/X2064/AUDIT.md), [next focus](continuation/C2057_C2064/NEXT_LOOP.md).
+- R2057 under delayed sign hardness unrestricted winning 3-round source must almost always produce hidden-positive first raw resistant to installed retrieval portfolio; L2062 complementary first-target upgrade-only obstruction on genuine passing prefix, other processed keys ambient-correct. Z2059 actual effective affine semantic palette covers opposite-sign second keys under template/coverage guard. A2061 prior genuine witness repair/normalization ancestry across actual full Q.
+- D2058 actual proof/base/eq Boolean object PIND and exact recurrence descent; G2060 uniform standard raw parser and accepted receipt/ordered-gate assignment transport. ROOT2063 old D624/PI218 guarded nonproof strengthened with universal resource bound R(d)(|F|+2)^C and actual YES safety; single represented unary R(d) carrier in same fixed-C positive model suffices for conventional D, not guaranteed. Not original full independence. 109 new named Lean checks final no sorryAx. No push.
+
+---
+
 # Cycle 2056 — Public phase-ranked interaction and weaker hardness calibration
 
 - [Loop 2049–2056 synthesis](continuation/C2049_C2056/SYNTHESIS.md), [eight claims](continuation/C2049_C2056/MASTER_CLAIMS.csv), [X2056 audit](continuation/C2049_C2056/X2056/AUDIT.md), [next focus](continuation/C2049_C2056/NEXT_LOOP.md).

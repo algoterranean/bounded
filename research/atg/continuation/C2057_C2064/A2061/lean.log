@@ -1,0 +1,5 @@
+'A2061.desired_truth' does not depend on any axioms
+'A2061.clause_preserve' depends on axioms: [propext, Quot.sound]
+'A2061.residual_sound' does not depend on any axioms
+'A2061.release_complete' does not depend on any axioms
+'A2061.ancestry_transport' does not depend on any axioms

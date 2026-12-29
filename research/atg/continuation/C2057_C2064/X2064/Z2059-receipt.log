@@ -1,0 +1,15 @@
+NOTE.md: OK
+Palette.lean: OK
+check.py: OK
+receipt.py: OK
+replay_receipt.sh: OK
+Lean.log: OK
+Python.log: OK
+Export.log: OK
+Receipt.log: OK
+historical Args/Code/Term/capValue/recValue/evalCode blocks verbatim, standard Nat.size and right-shift adapter
+actual intrinsic Code trees exported: [673, 1531, 1833, 1227, 8549, 295, 195533, 7879]
+actual F1 parity premise receipt: (2, 2, 12)
+actual guarded shell core packed receipt (0, 0, 0) (23, 7, 26)
+actual guarded shell core packed receipt (1, 1, 1) (23, 7, 26)
+actual exported formed proofCode/goalCode three accepted receipts and six malformed controls PASS

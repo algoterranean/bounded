@@ -1,0 +1,12 @@
+NOTE.md: OK
+Target.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+'L2062.firstKnownPass' does not depend on any axioms
+'L2062.repeatFailure' depends on axioms: [propext, Quot.sound]
+'L2062.otherCorrectPass' does not depend on any axioms
+'L2062.onlyFirstFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2062.survival' depends on axioms: [propext, Quot.sound]
+'L2062.twoStage' depends on axioms: [propext, Quot.sound]
+ideal adaptive sources 41472 dialogues 165888 {'pass_all': 77568, 'upgrade2': 4608, 'upgrade3': 2304, 'wrong2': 55296, 'wrong3': 26112}

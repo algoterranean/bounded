@@ -1,0 +1,4 @@
+actual F1 parity premise receipt: (2, 2, 12)
+actual guarded shell core packed receipt (0, 0, 0) (23, 7, 26)
+actual guarded shell core packed receipt (1, 1, 1) (23, 7, 26)
+actual exported formed proofCode/goalCode three accepted receipts and six malformed controls PASS
