@@ -1,0 +1,5 @@
+'ATGRoot1775.extras_above_child' does not depend on any axioms
+'ATGRoot1775.invariants_append' depends on axioms: [propext]
+'ATGRoot1775.no_bounded_response' does not depend on any axioms
+'ATGRoot1775.fixed_window_failure' does not depend on any axioms
+'ATGRoot1775.pointwise_does_not_fix_window' does not depend on any axioms

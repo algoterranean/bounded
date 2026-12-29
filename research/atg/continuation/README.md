@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1769_C1776 synthesis](C1769_C1776/SYNTHESIS.md) — strict collection obstruction and safe extra-readout repair.
+
 - [C1761_C1768 synthesis](C1761_C1768/SYNTHESIS.md) — global Safe authorization, virtual padding, compact-tag collection.
 
 - [C1753_C1760 synthesis](C1753_C1760/SYNTHESIS.md) — grade-readout obstruction, graded recovery, robust PH refinement.

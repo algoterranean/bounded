@@ -1,0 +1,9 @@
+Readout.lean:7:66: warning: unused variable `hnew`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'L1769.extraCannotContaminate' does not depend on any axioms
+'L1769.manyExtras' does not depend on any axioms
+'L1769.noCollectionAtReadout' does not depend on any axioms
+'L1769.eventualReadoutViolation' does not depend on any axioms
+'L1769.pendingDescent' does not depend on any axioms
+'L1769.injectiveCode' does not depend on any axioms

@@ -1,0 +1,9 @@
+bounded-repro/research/atg/continuation/C1769_C1776/Z1770/Collection.lean:3:33: warning: unused variable `J`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z1770.no_window_bound' does not depend on any axioms
+'Z1770.materialized_readout_negative' does not depend on any axioms
+'Z1770.extra_tags_excluded' depends on axioms: [propext, Quot.sound]
+'Z1770.extra_tags_persist' depends on axioms: [propext]
+'Z1770.partial_collection_impossible' does not depend on any axioms
+'Z1770.fixed_window_length_injection' depends on axioms: [propext, Quot.sound]

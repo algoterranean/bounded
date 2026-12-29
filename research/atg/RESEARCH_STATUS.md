@@ -1,3 +1,12 @@
+# Cycle 1776 — Strong collection obstruction and original-class readout repair
+
+- [Loop 1769–1776 synthesis](continuation/C1769_C1776/SYNTHESIS.md), [8 claims](continuation/C1769_C1776/MASTER_CLAIMS.csv), [independent X1776 audit](continuation/C1769_C1776/X1776/AUDIT.md).
+- ROOT1775/L1769/R1774: full explicit-tag readout NF_R can be added to variable-tag source theory with genuine strict width EUF descent (extra same-width positive signing query). Augmented e.c. globally safe and pointwise full-tag complete yet every W fails collection in one fixed raw polynomial window. Bare original e.c. class NOT ruled out. A1772 actual extra readout token at tag B=|W| with lex width/extra descent contradicts NF in original model, then e.c. retains it. Specific repair, not general collection.
+- G1771 bare-class paired actual OWF hulls yield a counterexample to automatic local reflection/amalgamation even in e.c. model; independent D1773 DLog target variant. G1771 cofinal least tags on initial small negative instances; not necessarily persisted after e.c.
+- L1769/Z1770/R1774: double-length codes inject full length order into fixed raw window, refuting cardinal cofinality separation and frozen-short elementary length growth. Full/partial definable collection not available generally; narrow total SAT-or-tag response collection unresolved. 31 local Lean checks passed. No full fixed standard-degree positive. Next focus deliberate extra authorities/selected closure or materially different architecture. No push.
+
+---
+
 # Cycle 1768 — Full global Safe authorization and compact-tag collection criterion
 
 - [Loop 1761–1768 synthesis](continuation/C1761_C1768/SYNTHESIS.md), [8 claims](continuation/C1761_C1768/MASTER_CLAIMS.csv), [independent X1768 audit](continuation/C1761_C1768/X1768/AUDIT.md).
