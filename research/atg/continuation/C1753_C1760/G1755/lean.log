@@ -1,0 +1,4 @@
+'G1755.priorExtraNotLower' depends on axioms: [propext, Quot.sound]
+'G1755.nextExtraInvariant' depends on axioms: [propext, Quot.sound]
+'G1755.firstRank' depends on axioms: [propext, Quot.sound]
+'G1755.cutoffDiagonal' does not depend on any axioms

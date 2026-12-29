@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1753_C1760 synthesis](C1753_C1760/SYNTHESIS.md) — grade-readout obstruction, graded recovery, robust PH refinement.
+
 - [C1745_C1752 synthesis](C1745_C1752/SYNTHESIS.md) — ranked safety cutoff, proof-sort provenance and affine semantic menus.
 
 - [C1737_C1744 synthesis](C1737_C1744/SYNTHESIS.md) — adaptive geometric menus, oracle authorization and canonicalizer impossibility.
