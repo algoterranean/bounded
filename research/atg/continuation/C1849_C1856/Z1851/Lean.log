@@ -1,0 +1,5 @@
+'Z1851.prefix_survives' does not depend on any axioms
+'Z1851.glue_two' depends on axioms: [propext]
+'Z1851.path_glue' does not depend on any axioms
+'Z1851.signed_intersect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1851.promotion_consumes' depends on axioms: [propext, Quot.sound]

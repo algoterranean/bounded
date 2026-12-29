@@ -1,0 +1,2 @@
+6495 paired exact readout interval identities; 6495 monotone greedy-cost comparisons; 6266 exact transition-cover exhaustives; 460 double-readout strict reductions; 3859 all-positive/1400 all-negative intervals; explicit U-or-V fixture passes
+380 genuine pinned raw interval-readout fixtures; 1469174 raw bits; 39528 actual one-hot/structural-flag payload assignments; 541 genuine positive projections; 92 marked positive lifts; 2496 malformed selector/metadata rejections

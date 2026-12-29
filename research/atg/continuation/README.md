@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1849_C1856 synthesis](C1849_C1856/SYNTHESIS.md) — canonical-model threshold, contextual modular inference, and new authority coverage.
+
 - [C1841_C1848 synthesis](C1841_C1848/SYNTHESIS.md) — original-D proof simulation, modular branching witness search, local-refinement separation.
 
 - [C1833_C1840 synthesis](C1833_C1840/SYNTHESIS.md) — witness resampling leakage, actual tensor-cut barrier, and fixed-code conditional deterministic independence.

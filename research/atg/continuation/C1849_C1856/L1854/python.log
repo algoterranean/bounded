@@ -1,0 +1,4 @@
+700 exact support path DP controls; 81 actual adaptive fixtures, 2904 real replies, 2602 normalized, 302 verified fallback, 302 distinct row deletions, 424 aggregate profile counts, max P=144, max failed rows=32
+83742 exact projected local entries, 435 identical-q/disjoint-hidden support confirmations; 37275 real selected active signature checks, 260712 marked raw bits
+2046 counterfactual mode histories; per-state one-row outcomes <= n+1 but final modes 2^n
+120 maximal-common-row reductions; 1360 genuine marked assignment-dependent availability controls

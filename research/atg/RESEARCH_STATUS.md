@@ -1,3 +1,12 @@
+# Cycle 1856 — Canonical model threshold, contextual modular inference, and new protected authority coverage
+
+- [Loop 1849–1856 synthesis](continuation/C1849_C1856/SYNTHESIS.md), [8 claims](continuation/C1849_C1856/MASTER_CLAIMS.csv), [independent X1856 audit](continuation/C1849_C1856/X1856/AUDIT.md).
+- ROOT1855 canonical FP^NP and ambient-truthful unary ADAPT hull fixed-paid D lift to full polynomial cut via existential-open witness closure/verified search; canonical Σ₂ hull fixed N_K lifts too, but coNP failure finder at level Σ₂ leaves NP-closed nonfull route open. Model-specific witness omission remains possible avenue, not merely noncanonical truthful Ans. R1849 actual modular projected-label affine learning with contextual filters, one-way genuine status coverage; conditional D compiler, now distinguish ambient-truthful limit.
+- D1850 standard named P≠NP-world premise (NP,U)⊆HeurBPP plus EHARD gives genuine IO-US→original D independence via prior exact bridge; excludes OWF, not consensus. D1842 FC_i implies EF non-pboundedness subject to explicit replay interfaces.
+- Z1851 sparse fractional cover genuine overlapping private-predicate receipt polynomial total refinement; L1854 adaptive latent-projected support learning and properly erased low-information row actions; G1852 canonical negative readout closure and exact twice-readout mixed interval pivot; A1853 genuinely new indexed master-endorsed keys and nonstandard uniformly guarded-negative list aggregate certificates, no collection. Unrestricted proof-source/model gap remains. Independent replay: 37 Lean (20 axiom-free), all checks passed. No push.
+
+---
+
 # Cycle 1848 — Original-D proof simulation, modular branching witness search, and local-refinement separation
 
 - [Loop 1841–1848 synthesis](continuation/C1841_C1848/SYNTHESIS.md), [8 claims](continuation/C1841_C1848/MASTER_CLAIMS.csv), [independent X1848 audit](continuation/C1841_C1848/X1848/AUDIT.md).

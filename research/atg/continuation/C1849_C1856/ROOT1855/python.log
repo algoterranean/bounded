@@ -1,0 +1,3 @@
+exhaustive 2-variable candidate maps: 65536 predicate checks: 1048576 NP witnessed counterexamples: 65535 false YES on empty filtered: 32768 fully correct searchers among those: 0
+signed answer fixture stages: 2000 safety violations with NP tuple: 1682 missing-answer Sigma2 choices: 751 both kinds: 673
+explicit cap open-witness controls: 1800

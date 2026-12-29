@@ -1,0 +1,5 @@
+'CanonicalCut.universal_from_retrieval' does not depend on any axioms
+'CanonicalCut.verified_search_correct' does not depend on any axioms
+'CanonicalCut.safety_transfer' does not depend on any axioms
+'CanonicalCut.completeness_transfer' does not depend on any axioms
+'CanonicalCut.no_missing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
