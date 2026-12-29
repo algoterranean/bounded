@@ -1,0 +1,6 @@
+'A2333.low_reply_stable' depends on axioms: [propext]
+'A2333.low_complete' depends on axioms: [propext]
+'A2333.offending_high' depends on axioms: [propext]
+'A2333.stable_full_observation' depends on axioms: [propext]
+'A2333.binary_gain' depends on axioms: [propext, Quot.sound]
+'A2333.paid_log_bound' depends on axioms: [propext, Quot.sound]

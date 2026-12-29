@@ -1,0 +1,7 @@
+'D2330.actual_index_exists' does not depend on any axioms
+'D2330.same_context_same_label' does not depend on any axioms
+'D2330.stable_low_branch' does not depend on any axioms
+'D2330.first_bit_improves' depends on axioms: [propext, Quot.sound]
+'D2330.exponent_slots' depends on axioms: [propext]
+'D2330.safe_actual_label' does not depend on any axioms
+'D2330.paid_sum_bound' does not depend on any axioms

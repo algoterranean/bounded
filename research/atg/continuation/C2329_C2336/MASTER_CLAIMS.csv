@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2329,1,R,G,Worst-case computational projection barrier,L2046 L2326,actual time-only native source and compact prehit context,FP early any-witness recovery iff P=NP; QP analogue,R2329/NOTE.md
+D2330,1,D,L,Context-adaptive arithmetic indexed promotion,D2322 L2326 ROOT2327,paid actual Smith CRT alphabet and compact decoder,global lex repair under d log d budget,D2330/NOTE.md
+Z2331,1,Z,L,Exact native known-elapsed complexity barrier,Z2323,variable unary degree and actual compact true-NO bit,EXPTIME complete final-bit and cheap structured clock setup,Z2331/NOTE.md
+G2332,1,G,R,Weighted interaction density and standard derandomization,R2321 G2324 ROOT2327,actual sound support filter and affordable decoder verifier plus E circuit hardness,paid hitting set via interaction weighted degree,G2332/NOTE.md
+A2333,1,A,Z,Low-width complete-history hybrid global repair,L2326 ROOT2327,actual low truth branch and projected high histories,full low records allowed and d log d startup,A2333/NOTE.md
+L2334,1,L,D,OWF compact-time witness retrieval barrier,L2046 L2326,ordinary OWF and actual delayed preimage source,no compact FP any-witness retrieval with nonnegligible probability,L2334/NOTE.md
+ROOT2335,1,ROOT,Z,Compressed sequential physical projection evaluation,Z2323 D2322 G2324,actual exact elapsed and frozen public fields plus paid matrix observer,exact noncommutative grammar eval before NO; no generic projection,ROOT2335/NOTE.md
+X2336,1,X,ROOT,Independent audit,R2329 D2330 Z2331 G2332 A2333 L2334 ROOT2335,source and reviewer manifests,scoped verification no unrestricted independence,X2336/AUDIT.md

@@ -1,0 +1,48 @@
+'R2329.inc_closed' depends on axioms: [propext, Quot.sound]
+'R2329.elapsed_closed' depends on axioms: [propext, Quot.sound]
+'R2329.pow_lower' depends on axioms: [propext, Quot.sound]
+'R2329.enough_time' depends on axioms: [propext, Quot.sound]
+'R2329.capped_clock' depends on axioms: [propext, Quot.sound]
+'R2329.guard_sound' depends on axioms: [propext]
+'R2329.forecast_decides' does not depend on any axioms
+'R2329.same_no_upgrade' does not depend on any axioms
+'R2329.packet_length_budget' depends on axioms: [propext, Quot.sound]
+'D2330.actual_index_exists' does not depend on any axioms
+'D2330.same_context_same_label' does not depend on any axioms
+'D2330.stable_low_branch' does not depend on any axioms
+'D2330.first_bit_improves' depends on axioms: [propext, Quot.sound]
+'D2330.exponent_slots' depends on axioms: [propext]
+'D2330.safe_actual_label' does not depend on any axioms
+'D2330.paid_sum_bound' does not depend on any axioms
+'Z2331.copyStage' depends on axioms: [propext, Quot.sound]
+'Z2331.clockLen_pow' depends on axioms: [propext]
+'Z2331.finalClockTime_eq' depends on axioms: [propext, Quot.sound]
+'Z2331.exactBit' does not depend on any axioms
+'Z2331.traceRowAddress' depends on axioms: [propext, Quot.sound]
+'Z2331.frameAddress' depends on axioms: [propext, Quot.sound]
+'ATG.G2332.slice_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2332.constant_cancel' depends on axioms: [propext, Quot.sound]
+'ATG.G2332.density_multiply' depends on axioms: [propext, Quot.sound]
+'ATG.G2332.weighted_domination' does not depend on any axioms
+'ATG.G2332.binary_budget' does not depend on any axioms
+'ATG.G2332.amplification_cover' does not depend on any axioms
+'A2333.low_reply_stable' depends on axioms: [propext]
+'A2333.low_complete' depends on axioms: [propext]
+'A2333.offending_high' depends on axioms: [propext]
+'A2333.stable_full_observation' depends on axioms: [propext]
+'A2333.binary_gain' depends on axioms: [propext, Quot.sound]
+'A2333.paid_log_bound' depends on axioms: [propext, Quot.sound]
+'L2334.genuine_cnf_witness_projects' does not depend on any axioms
+'L2334.compact_policy_inverts' does not depend on any axioms
+'L2334.alphabet_decoder_cover_inverts' does not depend on any axioms
+'L2334.delay_budget_enumerates' does not depend on any axioms
+'L2334.every_index_within_fuel' does not depend on any axioms
+'L2334.irrelevant_delayed_pair' does not depend on any axioms
+'L2334.old_no_valid_challenge_fails' does not depend on any axioms
+'Root2335.oneHotLength' depends on axioms: [propext, Quot.sound]
+'Root2335.tailLength' depends on axioms: [propext, Quot.sound]
+'Root2335.clockLength' depends on axioms: [propext]
+'Root2335.foldConcat' depends on axioms: [propext, Quot.sound]
+'Root2335.grammarRepeat' does not depend on any axioms
+'Root2335.noUpgrade' does not depend on any axioms
+'Root2335.frozenMask' does not depend on any axioms

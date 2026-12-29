@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2329_C2336 synthesis](C2329_C2336/SYNTHESIS.md) — computational observation barriers and paid global repair.
+
 - [C2321_C2328 synthesis](C2321_C2328/SYNTHESIS.md) — exact early recovery and global projected repair of essential repeat upgrades.
 
 - [C2313_C2320 synthesis](C2313_C2320/SYNTHESIS.md) — exact proof-structure barriers, signed and adelic filters, and sparse precision.

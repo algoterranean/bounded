@@ -1,0 +1,5 @@
+actual native delay width 1 elapsed 3 packet bitlength 1266 compact E/F/u bits 145808 73 8
+actual native delay width 2 elapsed 9 packet bitlength 9826 compact E/F/u bits 278005 310 11
+actual native delay width 3 elapsed 21 packet bitlength 44336 compact E/F/u bits 419922 640 14
+higher-width native terminal-only clock 4 45
+actual complete late-upgrade NO packets 14 packets bits 396524 exact raw toy preimage crossed Val 584

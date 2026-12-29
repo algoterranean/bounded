@@ -1,3 +1,12 @@
+# Cycle 2336 — GLN observation complexity and paid global repair
+
+- [Loop 2329–2336 synthesis](continuation/C2329_C2336/SYNTHESIS.md), [eight claims](continuation/C2329_C2336/MASTER_CLAIMS.csv), [X2336 audit](continuation/C2329_C2336/X2336/AUDIT.md), [next focus](continuation/C2329_C2336/NEXT_LOOP.md).
+- R2329 generic compact early witness recovery on actual time-only native family iff P=NP, QP analogue; L2334 OWF average-case compact any-witness barrier. Z2331 exact elapsed provided single true-NO final-bit problem EXPTIME-complete, compact clock setup possible.
+- D2330/A2333 context-adaptive Smith/CRT global promotion with capped decoder work and full genuine low-width history gate, Θ(d log d) paid budget; ROOT2335 structured actual public projected Q word grammar and exact ordered noncommutative product without expanded scan. G2332 weighted support density and classical E circuit-hardness hitting set.
+- Refocus on credible conditional independence bridge leveraging GLN over actual proof or conservative model, not generic compact projection or arbitrary easier variants. No conventional independence or public push.
+
+---
+
 # Cycle 2328 — GLN early recovery at actual essential repeat upgrades
 
 - [Loop 2321–2328 synthesis](continuation/C2321_C2328/SYNTHESIS.md), [eight claims](continuation/C2321_C2328/MASTER_CLAIMS.csv), [X2328 audit](continuation/C2321_C2328/X2328/AUDIT.md), [next focus](continuation/C2321_C2328/NEXT_LOOP.md).

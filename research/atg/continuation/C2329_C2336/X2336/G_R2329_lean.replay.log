@@ -1,0 +1,9 @@
+'R2329.inc_closed' depends on axioms: [propext, Quot.sound]
+'R2329.elapsed_closed' depends on axioms: [propext, Quot.sound]
+'R2329.pow_lower' depends on axioms: [propext, Quot.sound]
+'R2329.enough_time' depends on axioms: [propext, Quot.sound]
+'R2329.capped_clock' depends on axioms: [propext, Quot.sound]
+'R2329.guard_sound' depends on axioms: [propext]
+'R2329.forecast_decides' does not depend on any axioms
+'R2329.same_no_upgrade' does not depend on any axioms
+'R2329.packet_length_budget' depends on axioms: [propext, Quot.sound]

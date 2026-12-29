@@ -1,0 +1,6 @@
+context-dependent CRT lex global repair, padded paths 256 promotions 4 catalogue ((0, 0), (0, 1), (1, 0), (1, 1)) alphabet sizes [2, 3, 4] paid decoder steps 15040 padded slots 3136
+genuine actual same-raw old Q [True, True, False, False] packet bits 934734 context sizes [4, 2, 2, 2]
+genuine repaired Q [True, True, True, True] packet bits 6351094 context sizes [4, 3, 3, 3]
+actual alphabet and decoder hard cutoff controls PASS
+additional adaptive actual Val source family paths 7680 promotions 52
+exact synthetic high/low paid log-clock inequalities 144

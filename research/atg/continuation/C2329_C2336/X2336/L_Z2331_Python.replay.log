@@ -1,0 +1,4 @@
+actual synchronous exact time native terminals 42 complete Q 4 bits 176156
+actual same-clock legal raw final bit [(1, 128, 511854), (0, 128, 511854)] exact elapsed 128
+actual compact clock-setup row checks 876 exact tape-cell checks 59932
+compact enormous setup address exact elapsed bitlength 135 address bitlength 135 row state ('phase', 7, 'rewinput')
