@@ -1,0 +1,5 @@
+actual source 17 single-tape target 682 verdict ('Y',)
+actual source 47 single-tape target 4702 verdict ('Y',)
+actual source 61 single-tape target 7810 verdict ('N',)
+actual source 10 single-tape target 262 verdict ('N',)
+genuine source Q 4 bits 288624 moving-head explicit table controls 56 matched physical target transitions 17152 clock checks 3318 dense target bits 52975024 invalid record rejections 8

@@ -1,0 +1,43 @@
+A2382
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+D2378
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+G2380
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+L2381
+NOTE.md: OK
+Delta.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+R2377
+NOTE.md: OK
+Translate.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+ROOT2383
+NOTE.md: OK
+Checks.lean: OK
+control.py: OK
+python.log: OK
+lean.log: OK
+Z2379
+NOTE.md: OK
+Checks.lean: OK
+single.py: OK
+check.py: OK
+lean.log: OK
+control.log: OK

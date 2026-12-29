@@ -1,0 +1,7 @@
+'G2380.cap_step' depends on axioms: [propext, Quot.sound]
+'G2380.unsat_step' depends on axioms: [propext, Quot.sound]
+'G2380.block_step' depends on axioms: [propext, Quot.sound]
+'G2380.block_boundary' depends on axioms: [propext, Quot.sound]
+'G2380.cap_constant' depends on axioms: [propext]
+'G2380.stride' depends on axioms: [propext, Quot.sound]
+'G2380.same_degree_anchor' does not depend on any axioms

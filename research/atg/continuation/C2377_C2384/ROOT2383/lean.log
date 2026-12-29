@@ -1,0 +1,5 @@
+'RepresentationInvariant.boundary_exists' depends on axioms: [propext, Quot.sound]
+'RepresentationInvariant.ambient_yes_agreement' does not depend on any axioms
+'RepresentationInvariant.appointment_contradiction' does not depend on any axioms
+'RepresentationInvariant.clause_occurrence_iff_incidence' does not depend on any axioms
+'RepresentationInvariant.padded_row_iff_active_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+binary tokens 0 historical marked bits 481 used IDs 0
+binary tokens 2 historical marked bits 2017 used IDs 0
+binary tokens 5 historical marked bits 5761 used IDs 1
+binary tokens 10 historical marked bits 15841 used IDs 1
+binary tokens 279 historical marked bits 7633921 used IDs 3
+binary tokens 10 historical marked bits 15841 used IDs 1
+binary tokens 16 historical marked bits 34273 used IDs 2
+binary tokens 41 historical marked bits 185473 used IDs 3
+binary tokens 19 historical marked bits 46081 used IDs 3
+binary tokens 34 historical marked bits 131041 used IDs 2
+binary tokens 38 historical marked bits 160993 used IDs 3
+binary tokens 12 historical marked bits 21217 used IDs 1
+binary tokens 23 historical marked bits 64513 used IDs 2
+binary tokens 42 historical marked bits 194017 used IDs 3
+binary tokens 7 historical marked bits 9217 used IDs 1
+binary tokens 25 historical marked bits 74881 used IDs 2
+binary tokens 2 historical marked bits 2017 used IDs 0
+binary tokens 23 historical marked bits 64513 used IDs 2
+binary tokens 38 historical marked bits 160993 used IDs 3
+binary tokens 19 historical marked bits 46081 used IDs 3
+binary tokens 34 historical marked bits 131041 used IDs 3
+binary tokens 9 historical marked bits 13441 used IDs 2
+binary tokens 15 historical marked bits 30721 used IDs 2
+actual binary assignment controls 105 actual historical Val lifts 56 reverse padding variants 56 malformed 8 padding arithmetic 923
+actual token preserving inverse direction satisfying witness tests 703

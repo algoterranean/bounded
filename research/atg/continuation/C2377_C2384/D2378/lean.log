@@ -1,0 +1,8 @@
+'D2378.first_gate' does not depend on any axioms
+'D2378.or_gate' does not depend on any axioms
+'D2378.pad_first' does not depend on any axioms
+'D2378.pad_second' does not depend on any axioms
+'D2378.pad_arithmetic' depends on axioms: [propext, Quot.sound]
+'D2378.residual_budget' depends on axioms: [propext, Quot.sound]
+'D2378.rep_transport' does not depend on any axioms
+'D2378.equal_key_support' does not depend on any axioms

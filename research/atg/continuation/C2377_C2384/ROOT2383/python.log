@@ -1,0 +1,4 @@
+actual marked CNF formulas: 1893
+literal witness transports: 26350
+malformed guards: 7
+ambient finite boundary selectors: 4094

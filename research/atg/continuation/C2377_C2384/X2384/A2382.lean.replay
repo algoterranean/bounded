@@ -1,0 +1,6 @@
+'A2382.local_transport' depends on axioms: [propext]
+'A2382.represented_sat_iff' does not depend on any axioms
+'A2382.compose_witness_maps' does not depend on any axioms
+'A2382.common_code_transfer' does not depend on any axioms
+'A2382.negative_direction' does not depend on any axioms
+'A2382.polynomial_base_exp' depends on axioms: [propext]
