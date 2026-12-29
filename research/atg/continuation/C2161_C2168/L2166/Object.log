@@ -1,0 +1,7 @@
+'L2166Object.guard_skip' depends on axioms: [propext]
+'L2166Object.guard_skip_subst' depends on axioms: [propext]
+'L2166Object.canonical_active' depends on axioms: [propext]
+'L2166Object.proved_skip' depends on axioms: [propext]
+'L2166Object.proved_skip_subst' depends on axioms: [propext]
+'L2166Object.chain_skip' depends on axioms: [propext]
+'L2166Object.guard_cases' depends on axioms: [propext]

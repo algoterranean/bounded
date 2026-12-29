@@ -1,0 +1,24 @@
+# Cycles 2161–2168 — Certified idempotent canonical restriction, object degree growth, and fresh-query pruning
+
+Central objective: conventional P=NP/P≠NP independence of ordinary PV₁ or stronger under P≠NP alone or a credible minimal premise. **No unrestricted independence proved.** The exact guarded canonical-statement proof now has one explicit remaining open object transport premise for a deliberately certified normalization, rather than an additional idempotence premise.
+
+## Main mathematical progress
+
+- [ROOT2167](ROOT2167/NOTE.md): construct actual intrinsic guarded fallback Code S that checks p(x), candidate k(x), and relation r(x,k(x)); return x unless normalized candidate passes both checks. **Unconditional actual archived proof of S(S(x))=S(x)** for arbitrary formed p,k,r in the reconstructed printed calculus, not a proof of unmodified native κ idempotence. Exact synchronous adaptive forward/backward witness maps discharge fallback by identity; accepted branch needs verified relation-local Val soundness on legal raws. Recompile ROOT2159's exact full-quantifier derivation into WithIND and supply actual proved idempotence; archived D_fixed(S)⇒D and negative transfer now conditional solely on actual open Q transport theorem. Standard canonical meaning requires honest p,k,r and actual native S wrapper; malformed Q branch separate.
+- [D2162](D2162/NOTE.md): actual object growth, paid carrier concatenation (exact length), cap multiplication, and measured larger-elapsed clock transfer with internally increased degree. Fixed polynomial repetition of cap/degree proved subject to charged measured bound, no general exponentiation totality. Remaining exact original D2034/R2161 packed clock interface and full wrapper assembly.
+- [R2161](R2161/NOTE.md): complete actual intrinsic formed Code for original rectangular one-hot clock serialization, exact numeric marked output equals historical PaperI.packClock, acceptance and length proven under explicit paid carrier width. Standard Lean evaluator and actual historical checker, not full object theorem or five-frame Q.
+- [Z2163](Z2163/NOTE.md): actual source high-append cap, prior bit and top bit preservation, product-to-single-smash carrier exactness, and more of the actual formed fresh witness generator arithmetic. See role note for exact remaining birth-table/classification obligations.
+- [G2164](G2164/NOTE.md): actual native target macro input/head/packed-work virtualization and literal row equivalences, genuine multi-step supplied-record Q integration across nontrivial transitions. Whole uniform actual compiler record proof in original object theory still separate.
+- [L2166](L2166/NOTE.md): actual guarded canonical learner pruning with true/false canonical guard, certified known replies and exact cached physical replies; only fresh unresolved raw queries remain, or terminal repeat-upgrade (prior NO and new valid witness). Actual historical branch contraction proofs with exact substitutions and genuine full-history controls. Arbitrary fresh query essential dependence remains.
+- [A2165](A2165/NOTE.md): fixed-interface star subcase of local affine-hull quotient forbidden-label method now constructs and checks exact GF(2) coefficient proofs in original clause and Boolean ideal, with width two in all six SAT/UNSAT controls. General arbitrary-interface guard/DAG certificate not implemented.
+
+Final audit independently replayed 183 new Lean declarations (5 axiom-free; no sorryAx), original native and GF(2) controls and all artifacts. ROOT2167 additionally proves actual arbitrary printed archival proof modus ponens/negative transfer, conditional solely on the real open transport derivation for guarded S.
+
+See [X2168 audit](X2168/AUDIT.md) and [claim ledger](MASTER_CLAIMS.csv). All work recorded locally; no push.
+
+## Decisive next steps
+
+1. Use the proved guarded retraction to reduce actual Q transport to identity fallback or verified normalization relation. Need an actual polynomial parser/receipt relation r, its two-sided Val soundness on legal marked F, actual p,k,r semantics and native safe-wrapper composition; handle malformed marked raw by genuine direct NO and unmarked guard separately.
+2. Integrate D2162 actual increased-degree arithmetic with R2161 actual formed clock packing. Prove actual original packed clock recurrence/acceptance in the same archived ordinary calculus, not another standard bound.
+3. Complete source-generated fresh-gate birth/classification and actual witness cap/preservation transport to D2146/Z2155 object receipt theorem.
+4. For independence itself, the actual normalized KPT source now consists of fresh canonical unresolved queries and possible later witness upgrade on a previously rejected key. Prove a real obstruction for arbitrary such W, or a credible positive model route. Current syntactic and affine certificate classes are not universal.

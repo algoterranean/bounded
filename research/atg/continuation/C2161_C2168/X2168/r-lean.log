@@ -1,0 +1,6 @@
+'R2161.rowStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2161.rowLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2161.outerLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2161.packCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2161.packCode_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2161.packCode_word' depends on axioms: [propext, Classical.choice, Quot.sound]

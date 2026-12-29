@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2161_C2168 synthesis](C2161_C2168/SYNTHESIS.md) — actual certified retraction, object increased-degree transfer, full clock serializer and fresh-key pruning.
+
 - [C2153_C2160 synthesis](C2153_C2160/SYNTHESIS.md) — actual object quantifier transfer, guarded prenex, formed cap and chronology, and conservative shell key.
 
 - [C2145_C2152 synthesis](C2145_C2152/SYNTHESIS.md) — actual native canonical wrapper, internal paid clock, exact formed witness maps, and empty-receipt semantics.

@@ -1,0 +1,79 @@
+=== ROOT2167 ===
+NOTE.md: OK
+Idempotent.lean: OK
+Bridge.lean: OK
+Controls.lean: OK
+extract.py: OK
+compose_logic.py: OK
+replay.sh: OK
+extract.log: OK
+base.log: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D2162 ===
+NOTE.md: OK
+ClockGrowth.lean: OK
+Controls.lean: OK
+extract.py: OK
+replay_two_stage.sh: OK
+extract.log: OK
+baseline.log: OK
+proof.log: OK
+lean.log: OK
+=== Z2163 ===
+NOTE.md: OK
+Tail.lean: OK
+Append.lean: OK
+Product.lean: OK
+BuilderBridge.lean: OK
+extract.py: OK
+replay.sh: OK
+check.py: OK
+extract.log: OK
+baseline.log: OK
+Tail.log: OK
+Append.log: OK
+Product.log: OK
+integration_base.log: OK
+BuilderBridge.log: OK
+Python.log: OK
+=== G2164 ===
+Packed.lean: OK
+extract.sh: OK
+replay.sh: OK
+macro_control.py: OK
+NOTE.md: OK
+lean.log: OK
+baseline.log: OK
+control.log: OK
+=== R2161 ===
+NOTE.md: OK
+Pack.lean: OK
+Bridge.lean: OK
+extract.py: OK
+replay.sh: OK
+check.py: OK
+extract.log: OK
+base.log: OK
+lean.log: OK
+paperi.log: OK
+clock.log: OK
+bridge.log: OK
+python.log: OK
+=== A2165 ===
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+check.log: OK
+=== L2166 ===
+NOTE.md: OK
+ObjectPrune.lean: OK
+Replay.lean: OK
+check.py: OK
+extract.log: OK
+Base.log: OK
+Object.log: OK
+Replay.log: OK
+Python.log: OK

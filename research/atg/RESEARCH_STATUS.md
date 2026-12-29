@@ -1,3 +1,11 @@
+# Cycle 2168 — Actual certified idempotent normalizer and paid increased-degree object clock
+
+- [Loop 2161–2168 synthesis](continuation/C2161_C2168/SYNTHESIS.md), [eight claims](continuation/C2161_C2168/MASTER_CLAIMS.csv), [X2168 audit](continuation/C2161_C2168/X2168/AUDIT.md), [next focus](continuation/C2161_C2168/NEXT_LOOP.md).
+- ROOT2167 actual guarded formed retraction unconditionally idempotent in faithful printed calculus; adaptive witness maps conditional on the relation-success proof; fixed-point canonical statement proof now discharges idempotence and arbitrary archived negative transfer needs only actual open Q transport. Honest standard canonicality and full safe wrapper still required.
+- R2161 exact original formed one-hot clock serializer; D2162 actual cap growth/join/fixed overhead and increased-elapsed object transfer; Z2163 actual high-append fit/bit/weight laws; G2164 native target macro data/row invariants; L2166 canonical fresh query pruning; A2165 fixed-interface original local quotient coefficient proof. No unrestricted independence, no push.
+
+---
+
 # Cycle 2160 — Actual canonical statement proof and guarded prenex equivalence
 
 - [Loop 2153–2160 synthesis](continuation/C2153_C2160/SYNTHESIS.md), [eight claims](continuation/C2153_C2160/MASTER_CLAIMS.csv), [X2160 audit](continuation/C2153_C2160/X2160/AUDIT.md), [next focus](continuation/C2153_C2160/NEXT_LOOP.md).

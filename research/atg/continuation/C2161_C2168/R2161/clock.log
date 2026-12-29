@@ -1,0 +1,21 @@
+research/atg/continuation/C2145_C2152/ROOT2151/Clock.lean:144:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ROOT2151.cap_two_stage_sum' depends on axioms: [propext, Quot.sound]
+'ROOT2151.actual_two_stage_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2151.cap_le' depends on axioms: [propext]
+'ROOT2151.cap_pos' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_step_mono' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_degree_mono' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_base_mono' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_mul_compat' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_add_degree' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_nested' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_growth' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_compose' depends on axioms: [propext, Quot.sound]
+'ROOT2151.cap_host_sum' depends on axioms: [propext, Quot.sound]
+'ROOT2151.capped_wrapper_transfer' depends on axioms: [propext, Quot.sound]
+'ROOT2151.actual_packed_cap' depends on axioms: [propext, Quot.sound]
+'ROOT2151.makePaidClock_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2151.actual_packed_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2151.actual_new_packet_length' depends on axioms: [propext, Classical.choice, Quot.sound]
