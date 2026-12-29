@@ -1,0 +1,9 @@
+NOTE.md: OK
+RowObject.lean: OK
+RowBits.lean: OK
+Controls.lean: OK
+replay.sh: OK
+prior.log: OK
+lean.log: OK
+bits.log: OK
+controls.log: OK

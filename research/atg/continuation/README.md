@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2177_C2184 synthesis](C2177_C2184/SYNTHESIS.md) — safe native wrapper and complete historical inner row, fixed-degree positive-wrapper boundary.
+
 - [C2169_C2176 synthesis](C2169_C2176/SYNTHESIS.md) — actual marked internal degree, historical comparator, canonical proof source, and literal branch-record proof.
 
 - [C2161_C2168 synthesis](C2161_C2168/SYNTHESIS.md) — actual certified retraction, object increased-degree transfer, full clock serializer and fresh-key pruning.

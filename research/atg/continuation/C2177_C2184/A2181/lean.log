@@ -1,0 +1,5 @@
+'A2181.relative_anchor_safe' does not depend on any axioms
+'A2181.clausewise_transport' does not depend on any axioms
+'A2181.parity_implies_or' depends on axioms: [propext]
+'A2181.ambient_safety_obstruction' does not depend on any axioms
+'A2181.explicit_generator_complete' does not depend on any axioms

@@ -1,0 +1,34 @@
+'D2178.shapeCongr' depends on axioms: [propext, Quot.sound]
+'D2178.shapeOdd' depends on axioms: [propext, Quot.sound]
+'D2178.shapeHalf' depends on axioms: [propext, Quot.sound]
+'D2178.allOnesTail_closed' depends on axioms: [propext, Quot.sound]
+'D2178.allOnesTail_at' depends on axioms: [propext, Quot.sound]
+'D2178.shapeBit_at' depends on axioms: [propext, Quot.sound]
+'D2178.allOnesBits_at' depends on axioms: [propext, Quot.sound]
+'D2178.shapeBits_source' depends on axioms: [propext, Quot.sound]
+'D2178.markedBits_source' depends on axioms: [propext, Quot.sound]
+'D2178.payloadBits_source' depends on axioms: [propext, Quot.sound]
+'D2178.highMarker_source' depends on axioms: [propext, Quot.sound]
+'D2178.markerPayloadLen' depends on axioms: [propext, Quot.sound]
+'D2178.markerHighBit' depends on axioms: [propext, Quot.sound]
+'D2178.markerPayloadBitsEqual' depends on axioms: [propext, Quot.sound]
+'D2178.historicalMarkedCap' depends on axioms: [propext, Quot.sound]
+'D2178.oldCommon_to_current' depends on axioms: [propext, Quot.sound]
+'D2178.oldClockInterface_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2178.mulStrictRight' depends on axioms: [propext, Quot.sound]
+'D2178.mulCancelPositive' depends on axioms: [propext, Quot.sound]
+'D2178.smashRect_half' depends on axioms: [propext, Quot.sound]
+'D2178.smashRect_zero' depends on axioms: [propext, Quot.sound]
+'D2178.smashOneOne' depends on axioms: [propext, Quot.sound]
+'D2178.rectangle_half' depends on axioms: [propext, Quot.sound]
+'D2178.rectangle_paid' depends on axioms: [propext, Quot.sound]
+'D2178.rectangle_at' depends on axioms: [propext, Quot.sound]
+'D2178.rectangle_guard' depends on axioms: [propext, Quot.sound]
+(1, 1)
+(1, 1)
+true
+[(1, 1, 1), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+0
+true
+true
+(524287, 19, 262143, 18, 365, 1, 366, 6955, true)

@@ -1,0 +1,3 @@
+'L2182.prepend_refutation' depends on axioms: [propext]
+'L2182.shifted_prepend' depends on axioms: [propext]
+'L2182.forecast_both' does not depend on any axioms

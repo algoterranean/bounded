@@ -1,0 +1,3 @@
+# X2184 — independent verification and scope review
+
+150 named Lean checks, 10 axiom-free; 176 actual theorem declarations including unprinted helpers. All current role manifests checked; all fresh role theorem replays have ordinary axioms only, no sorryAx. See AUDIT.md for substantive scope, actual controls and model-argument review. The first-step positive-wrapper coverage criterion does not prove coverage, and conventional deterministic generation requires a single genuine fixed FP function in the same model. Physical and object arithmetic progress is meaningful but no new independence theorem. No push.

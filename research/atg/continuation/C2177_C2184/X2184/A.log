@@ -1,0 +1,18 @@
+NOTE.md: OK
+affine.py: OK
+raw.py: OK
+Checks.lean: OK
+affine.log: OK
+raw.log: OK
+lean.log: OK
+'A2181.relative_anchor_safe' does not depend on any axioms
+'A2181.clausewise_transport' does not depend on any axioms
+'A2181.parity_implies_or' depends on axioms: [propext]
+'A2181.ambient_safety_obstruction' does not depend on any axioms
+'A2181.explicit_generator_complete' does not depend on any axioms
+strict parity transport [[(1, 1), (2, 1)], [(1, 0), (4, 1)]] [[(15, 1)], [(51, 0)], [(1, 0), (1, 1)]] [0, 1]
+exact identity counts 4
+80 generated transports ambientSAT,valid states,exact identities,mutations rejected [68, 1664, 468, 80]
+large deterministic generator 128 128 128 6567 6571
+raw 12 26 [12, 25] (6, 4)
+raw valid ambient assignments 16

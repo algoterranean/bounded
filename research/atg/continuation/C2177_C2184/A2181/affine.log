@@ -1,0 +1,4 @@
+strict parity transport [[(1, 1), (2, 1)], [(1, 0), (4, 1)]] [[(15, 1)], [(51, 0)], [(1, 0), (1, 1)]] [0, 1]
+exact identity counts 4
+80 generated transports ambientSAT,valid states,exact identities,mutations rejected [68, 1664, 468, 80]
+large deterministic generator 128 128 128 6567 6571
