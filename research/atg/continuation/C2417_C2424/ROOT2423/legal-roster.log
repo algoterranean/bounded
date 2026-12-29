@@ -1,0 +1,8 @@
+'ATG.PaperII.BatchModel.legalRoster_iff' depends on axioms: [propext]
+'ATG.PaperII.BatchModel.legalRoster_length_le' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.legal_recipe_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.firstLiteral_sound' depends on axioms: [propext]
+'ATG.PaperII.BatchModel.firstLiteral_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.comparisons_le' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.pack_match' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.legal_pack_scan_bound' depends on axioms: [propext, Quot.sound]

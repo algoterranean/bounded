@@ -1,0 +1,5 @@
+'ATG.PaperII.BatchModel.parsed_val' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.lift_residual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.project_residual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.raw_residual_sat_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.residual_polynomial' depends on axioms: [propext, Quot.sound]

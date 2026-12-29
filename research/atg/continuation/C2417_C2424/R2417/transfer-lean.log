@@ -1,0 +1,8 @@
+'PaperI.Seven.LiteralTransfer.replace_axioms' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.LiteralTransfer.include_with_truth' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.LiteralTransfer.independent_of_actual_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.LiteralTransfer.unprovability_neg_of_positive_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.LiteralTransfer.weak_independent_same_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.LiteralTransfer.downward_independent' does not depend on any axioms

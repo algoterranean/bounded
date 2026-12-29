@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchModel.neg_mem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.rawIndex_correct' depends on axioms: [propext]
+'ATG.PaperII.BatchModel.negative_conflict' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.mask_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

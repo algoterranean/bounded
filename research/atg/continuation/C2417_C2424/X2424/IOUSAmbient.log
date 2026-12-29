@@ -1,0 +1,3 @@
+'ATG.C2417.L2421.strict_exists_projection' does not depend on any axioms
+'ATG.C2417.L2421.accepted_receipts_eventually_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2417.L2421.ambient_exists_iff_hull' does not depend on any axioms

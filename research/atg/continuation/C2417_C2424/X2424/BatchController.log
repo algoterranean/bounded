@@ -1,0 +1,5 @@
+'ATG.PaperII.BatchModel.checkPack_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.roster_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.guarded_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.acceptedMatch_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.scan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

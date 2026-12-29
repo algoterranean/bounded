@@ -1,0 +1,5 @@
+'ATG.PaperII.BatchModel.choosePack_infinite' depends on axioms: [Classical.choice]
+'ATG.PaperII.BatchModel.chain_desc' depends on axioms: [Classical.choice]
+'ATG.PaperII.BatchModel.chain_success' depends on axioms: [Classical.choice]
+'ATG.PaperII.BatchModel.selected_success_U' depends on axioms: [Classical.choice]
+'ATG.PaperII.BatchModel.whole_fiber_coverage' does not depend on any axioms

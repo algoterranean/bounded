@@ -1,0 +1,7 @@
+'ATG.PaperII.BatchModel.menu_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.menu_length_le' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchModel.triple_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.found_conflict' depends on axioms: [propext]
+'ATG.PaperII.BatchModel.bounded_advice_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.represented_safety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchModel.smallIndex_rep' depends on axioms: [propext]
