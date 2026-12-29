@@ -1,0 +1,285 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={Patrick Sullivan},pdftitle={True Universal Extensions, Total Search, and Proof-System Independence in Bounded Arithmetic}]{hyperref}
+\setlength{\emergencystretch}{2em}
+\usepackage{array}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\FP}{\mathrm{FP}}
+\newcommand{\TFNP}{\mathrm{TFNP}}
+\newcommand{\PV}{\mathrm{PV}}
+\newcommand{\UFP}{U_{\FP}}
+\newcommand{\NP}{\mathrm{NP}}
+\newcommand{\coNP}{\mathrm{coNP}}
+\newcommand{\EXP}{\mathrm{EXP}}
+\newcommand{\APC}{\mathrm{APC}_1}
+\title{True Universal Extensions, Total Search, and\\Proof-System Independence in Bounded Arithmetic}
+\author{Patrick Sullivan}
+\date{December 29, 2026\\\small Private working draft --- not submitted}
+\begin{document}
+\maketitle
+\begin{abstract}
+A total search problem asks for a verifiable object that is guaranteed to exist. We study when weak arithmetical theories can prove that guarantee, even after adding every true universal statement about polynomial-time computations. We give a sparse-length hardness criterion for independent total-search statements in randomized bounded arithmetic. Under the NP-machine hypothesis and noncollapse of the polynomial hierarchy, it applies to accepting computations of a fixed machine. We also derive independence of proof-system completeness and length-simulation statements over full Buss bounded arithmetic from standard proof-complexity bounds, and a conditional hierarchy of total-search theories under the conjecture that TFNP has no complete problem. These arguments combine classical witnessing, feasible bounds, and hardness versus randomness; they do not settle the independence of ordinary P versus NP.
+\end{abstract}
+\section{Introduction}
+Proofs of existence can encode computational resources. A proof that every instance of a search problem has an efficiently checkable solution, in a sufficiently restricted arithmetic, can yield an algorithm for finding such solutions. Hardness can therefore obstruct a proof even though the existence assertion is true. An obstruction that survives adding every true universal statement about polynomial-time computations cannot be attributed merely to missing algorithmic identities.
+
+We develop three results. First, a stretched-exponentially hard unary total search gives an independent bounded-totality statement in \(S_2^1(\PV)+\mathrm{dWPHP}(\PV)+\UFP\) under \(\EXP\not\subseteq\mathrm{P/poly}\). Infinitely many hard truth-table lengths suffice; almost-everywhere exponential circuit hardness is not required. The NP-machine hypothesis supplies the search, and polynomial-hierarchy noncollapse implies the circuit premise. Second, we give exact completeness and uniform-simulation characterizations at \(S_2^1(\PV)+\UFP\), and proof-length obstructions at full Buss arithmetic \(T_2(\PV)+\UFP\). Third, we give a relative closure lemma and derive a countable strict chain of total-search theories under the no-complete-TFNP conjecture.
+
+The second and third sets of results are mainly structural consequences of classical work. We isolate the sparse-length argument in the first, without claiming a new general witnessing or pseudorandom-generator theorem. In this paper independence means nonprovability of a specified sentence and its negation. All target theories are true in the standard natural numbers. None of our results is an independence theorem for the ordinary sentence expressing \(\mathrm P\ne\NP\).
+
+\section{Prior Research}
+Buss developed the witnessing framework for bounded arithmetic, and Buss and Kraj\'{\i}\v{c}ek characterized \(T_2^1\) search using polynomial local search \cite{buss,bk}. Parikh's theorem bounds resources in proofs, as discussed by Je\v{r}\'abek \cite{parikh}. Kraj\'{\i}\v{c}ek explicitly notes stability of witnessing under true universal extension \cite[Secs.~8.1, 9.5]{generators}; Thapen also uses true universal PV in formulation-insensitive total-search characterizations \cite{thapen}. Pudl\'ak's finite incompleteness work \cite[Sec.~4]{pudlak} relates provably total searches and reducibility to the conjecture that TFNP has no complete problem. These results substantially anticipate our main closure framework.
+
+Cook and Reckhow relate polynomially bounded proof systems to \(\NP=\coNP\) \cite{cookreckhow}. The nonprovability of propositional completeness in feasible arithmetic is classical \cite{kcourse,generators}. Our proof-system examples use Haken's resolution lower bound and Buss's polynomial-size Frege proofs of the pigeonhole principle \cite{haken,busspigeon}. They are not new proof-length lower bounds.
+
+Je\v{r}\'abek gives a strengthening of Wilkie's randomized witnessing theorem for \(S_2^1+\mathrm{dWPHP}(\PV)\), based on Thapen's results \cite[Props.~1.14, 1.16]{jerabek}. Fleming et al.\ explicitly discuss Lossy-Code and its relation to \(\APC\)-provably total search \cite{tfzpp}; Chen, Li, Oliveira and Williams also investigate the weaker probabilistic theory \(\mathrm{APX}_1\) \cite{apx}, which is distinct from the theory used here. Hardness versus randomness is classical \cite{bfnw,umans,su}; Hitchcock and Pavan study the NP-machine hypothesis and its relations to quantitative hardness \cite{hp}. Our contribution is the specific sparse-length verified-search argument and exact theory scope. A similar consequence may be implicit in earlier work; no claim of priority is made.
+
+\section{Preliminaries and Relative Witnessing}
+Work in \(L_{\PV}\), the language with symbols for ordinary deterministic polynomial-time functions on binary integers. Words and tuples are unambiguously encoded with polynomial overhead. For finite translations to the Buss language we use proper \(\Delta_1^b\) definitions. Write
+\[
+ \UFP=\{\forall\bar z\, A(\bar z): A\text{ open in }L_{\PV},
+             \ \mathbb N\models\forall\bar z\,A(\bar z)\}.
+\]
+These are true universally closed \emph{open} formulas, not all true universally closed bounded formulas \(U_b\). Indeed true bounded totality statements themselves belong to \(U_b\) and generally need not belong to \(\UFP\).
+
+Let \(T_2=\bigcup_{i\ge1} T_2^i\) be full Buss bounded arithmetic, not PA or ZFC. Introduce
+\[
+ B_1=S_2^1(\PV)+\UFP,\quad B_\infty=T_2(\PV)+\UFP,\quad
+ B_r=S_2^1(\PV)+\mathrm{dWPHP}(\PV)+\UFP.
+\]
+The customary approximate-counting theory \(\APC+\UFP\) is included in \(B_r\) \cite{jerabek,tfzpp}.
+
+A total NP search relation \(R(x,y)\) is polynomial-time decidable, polynomially balanced, and has a solution for every standard input. Malformed inputs in a structured domain have a designated default witness. Its bounded totality is
+\[
+ \Theta_R:=\forall x\exists y\le t(x)\,R(x,y),
+\]
+where the fixed term \(t\) bounds polynomial output length (e.g.\ an all-ones binary word of the required length). \(R\le_m Q\) means that fixed FP maps \(f,g\) satisfy \(Q(f(x),w)\Rightarrow R(x,g(x,w))\) for every valid solution.
+
+\begin{lemma}[Relative feasible bound]\label{lem:parikh}
+Let \(T\) be a sound bounded-axiom base extending \(S_2^1\), having Parikh bounds of polynomial bit length after finite proper PV-definition translation. If \(T(\PV)+\UFP\vdash\forall x\exists y\,A(x,y)\) with \(A\) open, there is an ordinary polynomially balanced FP relation \(Q\) with totality provable in \(T\), and a fixed FP projection from its valid witnesses to valid \(A\)-witnesses in the standard structure. In particular, there is a fixed polynomial witness-length bound for \(A\). If \(T=S_2^1\), a fixed FP witness finder exists.
+\end{lemma}
+\begin{proof}
+A finite proof uses only finitely many extra axioms \(\forall z_i B_i(z_i)\) of \(\UFP\). Deduction and classical quantifier manipulation give in the original base
+\[
+ \forall x\exists y,\bar z\,\bigl(A(x,y)\vee\bigvee_i\neg B_i(z_i)\bigr).
+\]
+Encode the output tuple, assigning zero to irrelevant fields. Translate the finitely many PV symbols using proper definitions. The matrix is bounded, so Parikh supplies fixed terms bounding the entire tuple with polynomial bit length \cite{parikh,buss}. Define \(Q\) to be its original FP matrix including these length bounds, with proper definitions in \(T\). Its bounded totality is provable in \(T\). In the standard structure no \(\neg B_i\) is true; the projection to \(y\) is a genuine witness. The \(S_2^1\) case follows by classical polynomial-time witnessing. For full \(T_2\), each finite proof and its definitions occur in a finite level and the same argument applies. It does not give FP witnessing for higher levels or presume a global uniform bound on all nonstandard terms.
+\end{proof}
+
+\begin{lemma}[Relative randomized witnessing]\label{lem:random}
+If \(B_r\vdash\Theta_R\) for an actual total NP search relation, a randomized polynomial-time algorithm using a fixed polynomial number of unbiased bits finds a valid witness with probability at least \(1/2\) on each standard input.
+\end{lemma}
+\begin{proof}
+Apply Lemma~\ref{lem:parikh} with \(T=S_2^1(\PV)+\mathrm{dWPHP}(\PV)\), whose axioms are universal closures of bounded formulas after the indicated finite definitions. Thus the auxiliary bounded FP tuple relation \(Q\) is provably total in this base. Now use ordinary Je\v{r}\'abek/Thapen--Wilkie witnessing on \(Q\), not a separate conjectured relativization. Proposition 1.14 of \cite{jerabek} gives fixed PV functions \(G,g,h\) and a polynomial-bit-length power of two \(b=b(x)\) such that \(g(x,r)<b\) for \(r<b^2\), and either \(G(x,g(x,r))=r\) or \(h(x,r)\) solves the bounded search \(Q\). At most \(b\) choices of \(r\) lie in the first alternative's image. A uniform \(r<b^2\) therefore succeeds with probability at least \(1-1/b\). The actual FP projection from \(Q\) to \(R\) preserves validity in the standard structure; patch finitely small inputs as needed. This proves randomized \emph{search}, not merely bounded-error decision.
+\end{proof}
+
+\section{Sparse Hardness and Independent Randomized Total Search}
+\begin{definition}
+\(R\) has \(q\)-hard unary search, for fixed \(q>0\), if every deterministic algorithm of time \(2^{O(n^q)}\) finds a valid \(R(1^n,y)\) witness only finitely often.
+\end{definition}
+We use the truth-table hardness-versus-randomness construction of Umans \cite{umans,su}. In the needed regime a Boolean function on \(m\) bits of circuit complexity at least \(s\) yields a generator with seed \(O(m)\), output/target circuit size \(s^\alpha\) for some absolute \(\alpha>0\), and constant error strictly below \(1/2\) for sufficiently large parameters. Evaluations are feasible in \(2^{O(m)}\) with oracle access to the hard function; explicit truth-table lookup, even by linear scan, retains this bound. We use \(s=m^k\) for a fixed \(k\); reduce \(\alpha\) to absorb constants and use a projection of the output to the desired tape length. Clock the construction/evaluations by their declared promised bound, discarding malformed or short outputs and timeouts. No guarantee of hitting is required at lengths where the guessed hardness fails.
+
+\begin{theorem}[Sparse-hardness criterion]\label{thm:main}
+If \(R\) is a total NP search relation with \(q\)-hard unary search for some fixed \(q>0\), and \(\EXP\not\subseteq\mathrm{P/poly}\), then \(\Theta_R\) is independent of \(B_r\), and hence of \(\APC+\UFP\).
+\end{theorem}
+\begin{proof}
+Suppose \(B_r\vdash\Theta_R\). Lemma~\ref{lem:random} supplies a randomized FP finder \(W\). At length \(n\), its exact verified success is a circuit \(C_n\) on the random tape (including evaluation of \(R\)), of size and input length at most \(n^C\) for some fixed \(C\). Its acceptance density is at least \(1/2\).
+
+Choose \(H\in\EXP\setminus\mathrm{P/poly}\) decidable within \(2^{O(m^a)}\) for a fixed \(a\ge1\). For every fixed integer \(k\), there are infinitely many lengths \(m\) for which \(\operatorname{CC}(H_m)>m^k\); otherwise an eventual polynomial bound plus finitely many hardwired exceptions puts \(H\) in P/poly. Fix integers \(j,k\) satisfying
+\[
+             a/j<q,\qquad \alpha k>j(C+2).
+\]
+On \(1^n\) take \(m=\lfloor n^{1/j}\rfloor\) by exact integer-root computation, construct \(H_m\)'s complete truth table, and use the declared hardness \(s=m^k\) (cap at the legitimate range for finitely small parameters). Enumerate all generator seeds, run \(W\) on each candidate tape and return the first actual verified witness. If no candidate passes, return failure. This is one deterministic algorithm, regardless of true hardness at the length. Its runtime, including the known-clock generator, table construction and verification, is
+\[
+              2^{O(m^a)}\mathrm{poly}(n)
+                     \le 2^{O(n^{a/j})}\mathrm{poly}(n)
+                     \le 2^{O(n^q)}.
+\]
+For every sufficiently large hard \(m\), take \(n=m^j\). The algorithm then uses exactly that \(m\), and the generator hits \(C_n\) since \(m^{\alpha k}>n^{C+2}\). If the generator requires equal output and test length, pad the test by ignored bits. Its error is less than the uniform success density, so some seed yields a genuine witness. Infinitely many hard \(m\) give infinitely many distinct successful \(n\), contradiction. The negation of \(\Theta_R\) is unprovable by standard truth.
+\end{proof}
+\begin{figure}[ht]
+\centering\fbox{\parbox{.83\linewidth}{\centering\small
+Hypothetical \(B_r\) proof \(\Longrightarrow\) randomized FP witness finder\\[5pt]
+\(\Downarrow\) actual verifier gives a dense success predicate\\[5pt]
+\(H\in\EXP\setminus\mathrm{P/poly}\) \(\Longrightarrow\) infinitely many hard lengths \(m\)\\[5pt]
+\(\Downarrow\) choose \(n=m^j\); enumerate seeds and verify each output\\[5pt]
+deterministic \(2^{O(n^q)}\) finder succeeds infinitely often\\[3pt]
+\(\Downarrow\) contradiction to hard unary search}}
+\caption{The sparse-length argument. The actual algorithm need not know which lengths are hard. It computes \(m=\lfloor n^{1/j}\rfloor\) at every \(n\) and recognizes only valid witnesses.}
+\end{figure}
+
+\begin{corollary}[NP-machine hypothesis]\label{cor:machine}
+Assume the standard NP-machine hypothesis and \(\EXP\not\subseteq\mathrm{P/poly}\).\linebreak For every fixed \(q>0\) there is a genuine total NP search whose bounded totality is independent of \(B_r\). The second premise may be replaced by noncollapse of PH.
+\end{corollary}
+\begin{proof}
+The NP-machine hypothesis \cite{hp} posits a fixed nondeterministic polynomial-time machine \(M\) accepting every \(0^m\), and \(\varepsilon>0\), such that no deterministic \(2^{m^\varepsilon}\)-time algorithm finds accepting computations at infinitely many \(m\). Choose a fixed integer \(d\) with \(d\varepsilon>q\); define \(R(x,w)\) to require an exact accepting computation of \(M\) on \(0^{n^d}\), \(n=|x|\), with its actual polynomial length bound and finite small-input conventions. It is total and verified in FP. A \(2^{O(n^q)}\) finder succeeding infinitely often would test on \(0^m\) whether \(m=n^d\), run the finder at \(1^n\), and verify its record. The cost \(2^{O(m^{q/d})}\) is eventually less than \(2^{m^\varepsilon}\). Thus \(R\) has the required hardness. Karp--Lipton \cite{karplipton} gives the PH consequence since PH noncollapse implies \(\NP\not\subseteq\mathrm{P/poly}\), and \(\NP\subseteq\EXP\).
+\end{proof}
+The decision language \(0^*\) is easy; search for an accepting computation is not assumed easy. The fixed exponent \(d\) is part of an ordinary verifier, not a nonstandard internal exponent. Hitchcock and Pavan show nonzero p-measure of NP implies the NP-machine hypothesis, so that stronger premise can substitute \cite{hp}. Neither premise is known from \(\mathrm P\ne\NP\) alone.
+
+\subsection{An alternative promise condition}
+A sufficient substitute for the circuit premise is the following explicitly padded promise problem. Given a circuit, an input prefix, rational threshold \(t\) and inverse-polynomial precision \(\eta\) (with unary precision encoding), distinguish conditional acceptance at least \(t+\eta\) from at most \(t-\eta\). Add an explicitly ignored padding field permitting any sufficiently large total length. Suppose for each fixed \(\delta>0\) a deterministic algorithm of time \(2^{O(N^\delta)}\) is correct on every promised input of length \(N\) for infinitely many whole lengths \(N\).
+
+Under this condition, use the randomized finder of Lemma~\ref{lem:random}, with \(b=\mathrm{poly}(n)\) random bits. Estimate conditional success for each candidate child prefix with a threshold grid of spacing \(\eta=1/(64(b+1))\); the largest reported high threshold (or zero) approximates true probability within \(2\eta\) when promised queries are answered correctly, regardless of answers in the gap. Choose the higher estimate; loss in true success from each prefix is at most \(4\eta\). After \(b\) bits the true success remains above \(1/4\), hence the resulting deterministic tape succeeds. Pad all adaptive queries to the same \(N\). Enumerate \(N\in[n^c,n^{c+1}]\), with \(c\) large enough to encode all queries; verify each proposed output. Every large good \(N\) contributes to some interval by \(n=\lceil N^{1/(c+1)}\rceil\). For \((c+1)\delta<q\) this contradicts hard unary search. This is an explicit infinitely-often promise-search condition, not an inference from ordinary \(\mathrm P=\mathrm{BPP}\) or from a decision-only simulation \cite{bfnw}.
+
+
+\section{Completeness and Simulation of Propositional Proof Systems}
+Fix a standard FP checker \(C(F,\pi)\) of finite refutations of ordinary legal propositional CNFs. Standard soundness means that acceptance entails no satisfying assignment; completeness means that every standard UNSAT formula has an accepted proof of some finite length. Write \(L(F)\) for legality and \(V(F,w)\) for the standard polynomial-length SAT witness verifier. The unbounded completeness sentence is
+\[
+ \Gamma_C:=\forall F\bigl(L(F)\wedge\neg\exists w\,V(F,w)
+                      \ \to\ \exists\pi\, C(F,\pi)\bigr).
+\]
+It is standard true for a complete checker whether or not SAT is in P. Standard soundness is available in \(\UFP\) as the universal-open incompatibility of \(C(F,\pi)\) and \(V(F,w)\).
+
+\begin{theorem}[Completeness classification]\label{thm:comp}
+For a fixed standard sound and complete checker \(C\),
+\[
+ B_1\vdash\Gamma_C\ \Longleftrightarrow\
+ \UFP\vdash\Gamma_C\ \Longleftrightarrow\
+ \bigl(\mathrm P=\NP\ \text{and \(C\) is polynomially bounded}\bigr).
+\]
+A proof in \(B_\infty\) implies polynomial boundedness of \(C\); no uniform FP finder is asserted at this stronger level.
+\end{theorem}
+\begin{proof}
+Classically \(\Gamma_C\) is equivalent to \(\forall F\exists o\,G_C(F,o)\) with open FP predicate \(G_C\): a designated dummy on malformed \(F\), otherwise a tagged valid SAT witness or tagged accepted proof. Lemma~\ref{lem:parikh} in \(B_1\) supplies an ordinary FP tagged finder. Its tag decides SAT by standard soundness; its proof output gives a polynomial bound on every UNSAT input. In \(B_\infty\), the same lemma gives only the polynomial-length bound, which suffices for the proof payload for every UNSAT formula. Conversely if P=NP and \(C\) is polynomially bounded, standard search-to-decision self-reduction finds a satisfying assignment or an accepted proof within the fixed respective polynomial length bounds, using padded encoding for variable lengths. The resulting FP tagged finder's universal correctness identity is in \(\UFP\) and implies \(\Gamma_C\). No converse \(B_\infty\) claim follows merely from proof-length boundedness.
+\end{proof}
+
+\begin{corollary}\label{cor:comp}
+For a fixed standard sound complete checker \(C\):
+\begin{enumerate}
+\item P\(\ne\)NP implies independence of \(\Gamma_C\) from \(B_1\).
+\item NP\(\ne\)coNP implies independence of \(\Gamma_C\) from \(B_\infty\).
+\item A known superpolynomial proof-length lower bound for \(C\) implies unconditional independence of \(\Gamma_C\) from \(B_\infty\).
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:comp} gives the first and third. For the second, soundness and polynomial boundedness put UNSAT in NP, contrary to NP\(\ne\)coNP (the Cook--Reckhow theorem \cite{cookreckhow}). Standard truth excludes a proof of the negation in all cases.
+\end{proof}
+In particular ordinary resolution completeness is independent of full \(T_2+\UFP\) by Haken's known lower bound \cite{haken}. This is not a newly obtained proof-length lower bound. The full \(T_2\) conclusion uses NP\(\ne\)coNP or an existing superpolynomial lower bound, not merely P\(\ne\)NP.
+
+\begin{theorem}[Simultaneous missing certificates]\label{thm:common}
+Under P\(\ne\)NP there is one model of \(B_1\) with a legal formula \(F^*\) that is internally unsatisfiable and has no represented accepted certificate in any fixed standard-sound FP refutation checker. Under NP\(\ne\)coNP this also holds for \(B_\infty\).
+\end{theorem}
+\begin{proof}
+Externally enumerate the countable class of fixed standard-sound FP checkers \(C_1,C_2,\ldots\), not necessarily complete. No effective test for their soundness is assumed. For each finite sublist, define an actual sound FP union checker that takes a tag specifying one member. If the base proved tagged totality for that union (every legal formula has a satisfying witness or a union proof), Lemma~\ref{lem:parikh} would give an ordinary FP SAT decision algorithm over \(B_1\), or a polynomial-length proof bound for all UNSAT formulas over \(B_\infty\). The first contradicts P\(\ne\)NP; the second makes the union a complete polynomially bounded sound standard refutation system, contradicting NP\(\ne\)coNP. So the base plus the omissions on a named legal \(F^*\) is consistent for each finite set of checkers. First-order compactness gives a single model satisfying every condition on the same \(F^*\).
+\end{proof}
+The named formula is \emph{internally} UNSAT, and its SAT status in a larger true model is unspecified. A separate FP hull over \(\UFP\) alone can guarantee ambient SAT under P\(\ne\)NP: for each finite portfolio of FP witness selectors there exists a standard satisfiable formula avoiding the entire portfolio (otherwise that portfolio decides SAT). Compactness in true arithmetic yields an ambient satisfiable formula whose FP term-generated hull omits all its witnesses. Universal soundness identities exclude every standard absolute proof there as well. This hull need not satisfy \(S_2^1\); it cannot be substituted for the model in Theorem~\ref{thm:common}.
+
+For fixed checkers \(C_1,C_2\), \(C_1\) standard sound and \(C_2\) standard sound and complete, let
+\[
+ \Sigma_{12}:=\forall F,\pi\,\bigl(C_1(F,\pi)\to\exists\sigma\,C_2(F,\sigma)\bigr).
+\]
+It is standard true. Uniform p-simulation requires an actual FP proof translation, whereas polynomial-length simulation requires only a target proof of length polynomial in the source input-plus-proof length.
+
+\begin{theorem}[Simulation classification]\label{thm:sim}
+\(B_1\vdash\Sigma_{12}\) iff \(C_2\) uniformly p-simulates \(C_1\), equivalently \(\UFP\vdash\Sigma_{12}\). A proof in \(B_\infty\) implies polynomial-length simulation. Thus failure of polynomial-length simulation gives unconditional independence from \(B_\infty\).
+\end{theorem}
+\begin{proof}
+Rewrite simulation as unbounded existential search on \((F,\pi)\), with dummy output when the source rejects. Apply the corresponding parts of Lemma~\ref{lem:parikh}. Conversely the translator's true universal-open correctness identity lies in \(\UFP\). Standard truth excludes the opposite proof.
+\end{proof}
+Using a fixed ordinary polynomial-time conversion of CNF pigeonhole formulas to propositional formulas and back to their equivalent refutation formulation, resolution fails polynomial-length simulation of extended resolution by the known pigeonhole bounds \cite{haken,busspigeon}. The associated simulation sentence is independent of full \(B_\infty\). The established polynomial-size Frege PHP proofs also give the corresponding Frege-to-resolution example under standard encodings.
+
+An elementary calibration is the explicit truth-table refutation system: specify one falsified source clause for every assignment. Formulas with contradictory unit clauses and tautological occurrences of \(n\) variables require \(2^n\) table entries but have constant-many resolution derivation lines. Hence non-simulation of resolution by explicit truth tables yields an unconditional independent simulation sentence in \(B_\infty\). In the reverse direction, polynomially in the paid explicit table size, weaken each falsified clause to the full assignment clause and resolve neighboring assignments along the resulting binary tree. The same proof of \(\Sigma_{12}\) in \(\UFP\) applies to this actual translation for resolution with weakening. These are standard proof-complexity examples, not new lower bounds.
+
+\begin{figure}[ht]
+\centering\fbox{\parbox{.83\linewidth}{\small\centering
+Proof of unbounded tagged completeness\\[5pt]
+\(\swarrow\hspace{4cm}\searrow\)\\[-2pt]
+\(S_2^1+\UFP\) \hspace{3.5cm} \(T_2+\UFP\)\\[5pt]
+Uniform FP tag finder \hspace{2cm} polynomial proof-length bound\\[5pt]
+\(\Downarrow\hspace{4cm}\Downarrow\)\\[3pt]
+P=NP and \(C\) p-bounded \hspace{1cm} \(C\) p-bounded\\[4pt]
+\(\Downarrow\hspace{4cm}\Downarrow\)\\[2pt]
+P\(\ne\)NP obstructs proof \hspace{1cm} NP\(\ne\)coNP obstructs proof}}
+\caption{Distinct resources extracted at the two arithmetic levels. Known superpolynomial length lower bounds obstruct completeness at either level.}
+\end{figure}
+
+\section{Relative Total-Search Closure and a Conditional Hierarchy}
+For a sound base \(T\) let \(\TFNP(T)\) be actual FP polynomially balanced relations with their proper definitions whose bounded totality is provable in \(T\). Let \(\TFNP^*(T)\) be its ordinary many-one search-reduction closure. This distinction is standard \cite{pudlak}.
+
+\begin{theorem}[Relative closure]\label{thm:closure}
+For a sound bounded-axiom base \(T\) satisfying the polynomial Parikh hypothesis of Lemma~\ref{lem:parikh},
+\[
+       \TFNP(T(\PV)+\UFP)=\TFNP^*(T).
+\]
+In particular, the corresponding extensions of \(T_2^1\) and \(S_2^2\) have exactly polynomial local search (PLS) as their total-search class.
+\end{theorem}
+\begin{proof}
+The forward inclusion is precisely the bounded tuple-search construction of Lemma~\ref{lem:parikh}: it gives \(Q\) provably total in \(T\) and an actual FP witness projection to the desired relation. Conversely, if \(R\le_m Q\) with \(Q\in\TFNP(T)\), the fixed reduction maps' true open correctness identity is in \(\UFP\); with provable \(Q\) totality this proves \(R\) totality. The PLS statement follows from the established \(T_2^1\) witnessing and \(S_2^2\) conservation results \cite{bk,buss}.
+\end{proof}
+
+Pudl\'ak's conjecture that \(\TFNP\) has no complete problem under polynomial many-one search reductions \cite[Sec.~4]{pudlak} is a substantial unproved condition. It implies NP\(\ne\)coNP: otherwise searching for either a satisfying assignment or an NP certificate of unsatisfiability is total and complete for arbitrary NP total searches by the usual Cook reduction.
+
+\begin{lemma}[Complete external search for a provable class]\label{lem:complete}
+If \(T\) is a recursively enumerable sound base containing the customary arithmetic for proper computation definitions, there exists an actual total NP search relation \(Q_T\) to which every relation in \(\TFNP^*(T)\) reduces.
+\end{lemma}
+\begin{proof}
+Use a guarded universal search (cf.\ \cite[Sec.~4]{pudlak}). Its input gives a verifier, a proof of its bounded totality in \(T\), an instance, and explicit unary bounds paying for the search witness size and checking time. Require the proved sentence to assert totality of the \emph{exact} bounded machine computation relation, with its explicit input-dependent polynomial bounds. Reject a certificate not syntactically asserting that relation, not matching the supplied input bounds, or not containing a valid proof. For an r.e.\ axiom set, supply the actual finite accepting enumerator transcripts for the axioms used. On a malformed input admit a designated dummy; on a genuine input accept a witness and bounded computation transcript that the specified machine accepts within the paid bounds. The universal verifier uses time polynomial in the actual input and output lengths, and every permitted output has polynomial length in the paid input. Soundness of \(T\) guarantees existence for every genuine input. For a fixed provably total relation, choose its properly formalized machine, proof and fixed bounds, hardwire finite axiom records, and supply the polynomial padding; a valid universal output yields a genuine witness by projection. Hence every base-provably-total relation, and by composition its reduction closure, reduces to \(Q_T\). The construction asserts external totality only, not that \(T\) proves \(Q_T\) total.
+\end{proof}
+For full \(T_2\) proofs use finitely many axioms and definitions; the r.e.\ base in this construction is \(T_2\), not the generally non-r.e.\ extension \(\UFP\).
+
+\begin{corollary}[Full bounded arithmetic and a conditional strict chain]\label{cor:chain}
+If TFNP has no complete problem, there is an actual \(R\in\TFNP\) such that \(\Theta_R\) is independent of \(B_\infty\). Under the same conjecture there exists a countable chain of deductive theories
+\[
+ B_\infty\subsetneq B_\infty+\Theta_{R_0}
+ \subsetneq B_\infty+\Theta_{R_0}+\Theta_{R_1}\subsetneq\cdots
+\]
+in which each new true totality is independent of its predecessor and the corresponding reduction-closed search classes strictly increase.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:complete}, some actual total \(R\) does not reduce to \(Q_{T_2}\), since otherwise \(Q_{T_2}\) would be complete for all TFNP. Thus \(R\notin\TFNP^*(T_2)\). Theorem~\ref{thm:closure} yields nonprovability, and truth gives independence. Iterate by adding each fixed true bounded-totality axiom to the r.e.\ base \(T_2\), leaving the universal-open extension unchanged. Every finite base remains sound, recursively axiomatized by universal closures of bounded formulas, and retains polynomial Parikh bounds. At each stage a newly provable totality was outside the previous reduction-closed class, so both strictness statements follow.
+\end{proof}
+This chain starts above full Buss bounded arithmetic; it neither separates the standard finite levels nor asserts density, continuum cardinality, effective selection, or a named natural independent problem. The conclusion is a relative extension of the classical finite-incompleteness conjecture, not a proof of it. Arbitrary PA or ZFC extensions do not meet the polynomial Parikh assumption.
+
+\section{Scope and Computational Verification}
+Natural examples of genuine total search include one-way permutation inversion and complete prime factorization with prime-checked outputs and explicit malformed input handling. If such a named relation lacks a randomized FP finder succeeding at every input with constant probability, Lemma~\ref{lem:random} rules out a proof of its totality. Ordinary one-way-function inversion on arbitrary outputs is not necessarily total. We do not establish a new hardness result for these named problems. An alternative world of almost-everywhere average-case NP hardness in the absence of OWF is already known to yield hard TFNP via Pass and Venkitasubramaniam \cite{pv}. Our accompanying research notes investigate explicit polynomial banks and simultaneous omitted-index models, but their exact cryptographic inversion alignment and adaptive-index entropy penalties are not needed for the main results here.
+
+The accompanying Lean 4.26.0 and Python research controls certify local resource and logic interfaces. The table reports the named checks in the five relevant source modules, whose logs and hash manifests are preserved under the project's research continuation records. A fresh replay was performed in the preparation of the working drafts.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{.20\linewidth}rr>{\raggedright\arraybackslash}p{.47\linewidth}}
+\hline
+Module & Checks & Axiom-free & Checked scope\\ \hline
+L2374 &6&6& Finite relation/guard logic, projection and composition.\\
+ROOT2271 &7&5& Tagged completeness, union soundness, simulation, omissions.\\
+ROOT2023 &5&3& Unary framing, padding and resource-hull interfaces.\\
+L2342 &5&3& Finite-image probability and abstract hitting logic.\\
+ROOT2343 &8&2& Rate bounds and verified retrieval.\\ \hline
+Total &31&19& No reported \texttt{sorryAx}.\\ \hline
+\end{tabular}
+\caption{Local checked declarations for the five main supporting modules. Axiom-free refers to the named Lean declaration reports, not a complete global dependency audit.}
+\end{table}
+Controls include 270 exact exponent schedules, 145 sparse-length inverse cases and 3,126 raw SAT witness validations (ROOT2343); 103 small CNFs, 559 SAT witness tests and 808 explicit resolution rows (ROOT2271). The manuscript's simpler single-root schedule is within the sparse-length argument but not claimed as a separately mechanized theorem. Relevant continuation directories: \texttt{C2369\_C2376/L2374}, \texttt{C2265\_C2272/ROOT2271}, \texttt{C2017\_C2024/ROOT2023}, and \texttt{C2337\_C2344/L2342,ROOT2343}. Source and replay logs remain available with the project. The tests do not instantiate a hard NP machine, an EXP truth table with a proved superpolynomial lower bound, or a hard-table generator under a verified hardness premise. No end-to-end Lean formalization of Parikh, Buss, Wilkie, compactness, Cook--Reckhow or the classical lower bounds is claimed.
+
+\section{Conclusion}
+The strongest target-strength conclusions concern completeness in full bounded arithmetic and total-search independence above \(T_2\) under no-complete-TFNP. They are classical metatheoretic consequences in specified relative theories. The potentially more distinctive result is the randomized total-search criterion under sparse superpolynomial circuit hardness in EXP plus unary witness hardship. It combines familiar complexity conjectures without claiming a new general derandomization or witnessing theorem.
+
+Useful next steps are to identify a named natural independent search in stronger arithmetic under a weaker premise; compare the exact sparse-length statement against specialist prior work; mechanize the general witness and model transfers beyond the local checked interfaces; and seek an \emph{internal} reduction from a conventional complexity-class separation statement to one of these search obstructions. A standard-equivalence argument alone is not such a reduction. Neither this hierarchy nor the missing-proof model proves conventional P versus NP independence, and no essential tensor-geometric technique is claimed in this paper.
+
+\begin{thebibliography}{99}
+\bibitem{buss} S. R. Buss. Bounded arithmetic. In \emph{Handbook of Proof Theory}, 1998. \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/handbookII/ChapterII.pdf}{Author chapter}.
+\bibitem{bk} S. R. Buss and J. Kraj\'{\i}\v{c}ek. An application of Boolean complexity to separation problems in bounded arithmetic. \emph{Proc. London Math. Soc.} 69(1), 1--21, 1994. \href{https://doi.org/10.1112/plms/s3-69.1.1}{DOI}.
+\bibitem{parikh} E. Je\v{r}\'abek. Induction rules in bounded arithmetic. \href{https://users.math.cas.cz/~jerabek/papers/bdrules.pdf}{Author manuscript}, Theorem 2.1 and Corollary 2.3.
+\bibitem{generators} J. Kraj\'{\i}\v{c}ek. \emph{Proof Complexity Generators}. \href{https://www.karlin.mff.cuni.cz/~krajicek/k4.pdf}{Author manuscript}, Sections 8.1 and 9.5.
+\bibitem{thapen} N. Thapen. How to fit large complexity classes into TFNP. Total Search Problems in TCS workshop, STOC 2025. \href{https://users.math.cas.cz/~thapen/TFNP_STOC_25.pdf}{Author slides}.
+\bibitem{pudlak} P. Pudl\'ak. Incompleteness in the finite domain. \href{https://users.math.cas.cz/~pudlak/inco.pdf}{Author manuscript}, 2017.
+\bibitem{cookreckhow} S. A. Cook and R. A. Reckhow. The relative efficiency of propositional proof systems. \emph{J. Symbolic Logic} 44(1), 36--50, 1979. \href{https://doi.org/10.2307/2273702}{DOI}.
+\bibitem{kcourse} J. Kraj\'{\i}\v{c}ek. Logic and complexity. \href{https://www.karlin.mff.cuni.cz/~krajicek/ls.html}{Author course outline}.
+\bibitem{haken} A. Haken. The intractability of resolution. \emph{Theor. Comput. Sci.} 39, 297--308, 1985. \href{https://doi.org/10.1016/0304-3975(85)90144-6}{DOI}.
+\bibitem{busspigeon} S. R. Buss. Polynomial size proofs of the propositional pigeonhole principle. \emph{J. Symbolic Logic} 52(4), 916--927, 1987. \href{https://doi.org/10.2307/2273826}{DOI}.
+\bibitem{jerabek} E. Je\v{r}\'abek. Dual weak pigeonhole principle, Boolean complexity, and derandomization. \emph{Annals of Pure and Applied Logic} 129, 1--37, 2004. \href{https://users.math.cas.cz/~jerabek/papers/wphp.pdf}{Author manuscript}.
+\bibitem{tfzpp} N. Fleming, S. Grosser, S. Jain, J. Li, H. Ren, M. Shirley, and W. Yuan. Total search problems in ZPP. ITCS 2026. \href{https://drops.dagstuhl.de/storage/00lipics/lipics-vol362-itcs2026/LIPIcs.ITCS.2026.60/LIPIcs.ITCS.2026.60.pdf}{Proceedings paper}.
+\bibitem{apx} Chen, Li, Oliveira and Williams. A theory for probabilistic polynomial-time reasoning. \href{https://arxiv.org/abs/2602.09302}{arXiv:2602.09302}, 2026.
+\bibitem{bfnw} L. Babai, L. Fortnow, N. Nisan and A. Wigderson. BPP has subexponential time simulations unless EXPTIME has publishable proofs. \emph{Computational Complexity} 3, 307--318, 1993. \href{https://lance.fortnow.com/papers/files/bppexp.pdf}{Author copy}.
+\bibitem{umans} C. Umans. Pseudo-random generators for all hardnesses. \emph{J. Comput. System Sci.} 67, 419--440, 2003. \href{https://doi.org/10.1016/S0022-0000(03)00046-1}{DOI}.
+\bibitem{su} R. Shaltiel and C. Umans. Simple extractors for all min-entropies and a new pseudorandom generator. \href{https://users.cms.caltech.edu/~umans/papers/SU01-final.pdf}{Author manuscript}.
+\bibitem{hp} J. M. Hitchcock and A. Pavan. Hardness hypotheses, derandomization, and circuit complexity. \emph{Computational Complexity} 17, 2008. \href{https://www.eecs.uwyo.edu/~jhitchco/papers/hhdcc.pdf}{Author manuscript}.
+\bibitem{karplipton} R. M. Karp and R. J. Lipton. Some connections between nonuniform and uniform complexity classes. STOC 1980. \href{https://doi.org/10.1145/800141.804678}{DOI}.
+\bibitem{pv} R. Pass and M. Venkitasubramaniam. Is it easier to prove theorems that are guaranteed to be true? \href{https://arxiv.org/abs/1906.10837}{arXiv:1906.10837v2}, 2020.
+\end{thebibliography}
+\end{document}
+
