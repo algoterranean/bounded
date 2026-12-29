@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C1985_C1992 synthesis](C1985_C1992/SYNTHESIS.md) — true internal nonimplication and conditional literal deterministic transfer via Early roots.
+
 - [C1977_C1984 synthesis](C1977_C1984/SYNTHESIS.md) — superpolynomial compression reservoir, dense inversion constraint, and exact arithmetic/relative proof generators.
 
 - [C1969_C1976 synthesis](C1969_C1976/SYNTHESIS.md) — exterior degree full-cut transfer, cofinal native histories, arithmetic essential interfaces and compression-carrier limit.

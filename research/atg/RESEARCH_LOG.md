@@ -1,3 +1,11 @@
+# Cycle 1992 — Genuine internal separation and exact deterministic transfer premise
+
+- [Loop 1985–1992 synthesis](continuation/C1985_C1992/SYNTHESIS.md), [eight claims](continuation/C1985_C1992/MASTER_CLAIMS.csv), [independent X1992 audit](continuation/C1985_C1992/X1992/AUDIT.md), [next focus](continuation/C1985_C1992/NEXT_LOOP.md).
+- R1985 ordinary uniform OWF ⇒ same actual S₂¹+U_FP model positive standard-equivalent bounded annotation/NTM but ¬original deterministic D and even uncapped physical history-totality, via fresh PRG query and dominance guarding every future history for each e. Genuine internal nonimplication, not full independence.
+- L1990 Early-index surjection + actual sharply bounded inverse replacement + growth base B≤ell^C + same safe complete verifier ⇒ one literal e_D non-exhaustive dovetail, actual per-F polynomial carrier, one internal degree, original full deterministic D. Exact Early finite feasibility; recursive saturation obstructed. Coexistence unresolved, not assumed from range hardness. ROOT1991 PV positive proof dummy-certified code covers force EF p-boundedness, including challenge-independent one-code choice, finite menu alone not enough (separate YES witness). D1986 actual preprocessing proof receipts, native wrapper lemma remaining; Z1987 actual conditioned root solver; G1988 lex exact K; A1989 checked local invariant generator. No original D positive model yet, no push.
+
+---
+
 # Cycle 1984 — Superpolynomial noninitial compression reservoir and exact inversion boundary
 
 - [Loop 1977–1984 synthesis](continuation/C1977_C1984/SYNTHESIS.md), [eight claims](continuation/C1977_C1984/MASTER_CLAIMS.csv), [independent X1984 audit](continuation/C1977_C1984/X1984/AUDIT.md), [next focus](continuation/C1977_C1984/NEXT_LOOP.md).

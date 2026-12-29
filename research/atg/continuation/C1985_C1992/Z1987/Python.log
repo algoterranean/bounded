@@ -1,0 +1,1 @@
+{'cases': 100, 'affine_pins': 434, 'branch_nodes': 51, 'dead': 25, 'completed': 126, 'root_counts': 100, 'root_lifts': 126, 'proof_nodes': 92, 'proof_reject': 1, 'cap_abort': 1, 'wide_projection': 1, 'large_conditioned': 1, 'proof_gain': 1, 'essential_candidates': 1142}

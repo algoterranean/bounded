@@ -1,0 +1,3 @@
+18 actual wide-context source fixtures, context width up to 128, 96 local update transfers, 8121 exact sparse PC lines (max 3 terms)
+18 actual raw-to-sealed witness projections, 192 invalid invariant/context rejects
+Actual pinned raw clauses and local proof generation; finite sealed-root controls, not cryptographic hardness or arbitrary PV translation.

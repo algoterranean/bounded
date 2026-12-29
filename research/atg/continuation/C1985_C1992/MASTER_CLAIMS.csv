@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R1985,1,R,X,Ordinary OWF same-model internal nonimplication,R1929 ROOT1951,ordinary uniform OWF PRG/EUF; sampled precision type,S2^1+U_FP positive B/branch but ¬literal D and uncapped physical totality,R1985/NOTE.md
+D1986,1,D,X,Proof-bearing normalizer receipts,D1962 A1973,actual ordinary resolution receipts and pinned native wrapper interface,proof of witness transport; object-PV physical wrapper lemma isolated,D1986/NOTE.md
+Z1987,1,Z,X,Proof-conditioned affine root search,Z1979 D1970 D1962,checked resolution consequences and paid affine cell caps,exact local nonexhaustive recovery; source escape condition,Z1987/NOTE.md
+G1988,1,G,ROOT X,Lex-preserving width/occurrence normalization,D1962 G1980,actual deterministic full witness extension,K_lex bijective prefix identity; generic pure K lex lift implies P=NP,G1988/NOTE.md
+A1989,1,A,X,Local invariant proof generator,A1973 A1981,actual touched-wire updates and shared wide context,checked local resolution/PC inference with paid sealed-root relative receipt,A1989/NOTE.md
+L1990,1,L,X,Early-index same-model deterministic transfer,L1982 L1918 ROOT1951,Early+inverse replacement+B scale+safe complete verifier SAME model,actual literal deterministic D dovetail; exact Early feasibility and saturation obstruction,L1990/NOTE.md
+ROOT1991,1,ROOT,X,Positive proof dummy-certified code menu obstruction,C1221 ROOT1264,PV proof D with polynomial dummy-certified EF cover,EF p-boundedness; one-code challenge-independent extraction excluded if EF hard,ROOT1991/NOTE.md
+X1992,1,X,ROOT,Independent proof and component audit,R1985 D1986 Z1987 G1988 A1989 L1990 ROOT1991,stated exact premises,scope review and fresh verification; no original D positive yet,X1992/AUDIT.md
