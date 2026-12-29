@@ -1,0 +1,32 @@
+(1, 1)
+(1, 1)
+true
+[(1, 1, 1), (1, 1, 1), (0, 0, 0), (0, 0, 0)]
+0
+'D2146.numericFlag_sub' depends on axioms: [propext, Quot.sound]
+'D2146.numericFlag_up' depends on axioms: [propext, Quot.sound]
+'D2146.numericFlag_at' depends on axioms: [propext, Quot.sound]
+'D2146.flagInv_sub' depends on axioms: [propext, Quot.sound]
+'D2146.flag_complete_half' depends on axioms: [propext, Quot.sound]
+'D2146.flag_complete_paid' depends on axioms: [propext, Quot.sound]
+'D2146.flag_complete_at' depends on axioms: [propext, Quot.sound]
+'D2146.numericBase_sub' depends on axioms: [propext, Quot.sound]
+'D2146.numericBase_up' depends on axioms: [propext, Quot.sound]
+'D2146.numericBase_at' depends on axioms: [propext, Quot.sound]
+'D2146.baseToFlag' depends on axioms: [propext, Quot.sound]
+'D2146.baseComplete_source' depends on axioms: [propext, Quot.sound]
+'D2146.baseSound_source' depends on axioms: [propext, Quot.sound]
+'D2146.baseEquivalent_source' depends on axioms: [propext, Quot.sound]
+'D2146.archived_baseEquivalent' depends on axioms: [propext, Quot.sound]
+'D2146.emptySat_source' depends on axioms: [propext, Quot.sound]
+'D2146.receiptRefutes_source' depends on axioms: [propext, Quot.sound]
+'D2146.archived_receiptRefutes' depends on axioms: [propext, Quot.sound]
+'D2146.subst_goalAt' depends on axioms: [propext, Quot.sound]
+'D2146.receiptHead_sub' depends on axioms: [propext, Quot.sound]
+'D2146.receiptHead_up' depends on axioms: [propext, Quot.sound]
+'D2146.receiptUnsat_source' depends on axioms: [propext, Quot.sound]
+'D2146.archived_receiptUnsat' depends on axioms: [propext, Quot.sound]
+(1, 1)
+[(false, 0, 0), (false, 0, 0), (false, 0, 0), (false, 0, 0)]
+(true, 768)
+0

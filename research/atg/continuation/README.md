@@ -1,5 +1,7 @@
 # ATG continuation research record
 
+- [C2145_C2152 synthesis](C2145_C2152/SYNTHESIS.md) — actual native canonical wrapper, internal paid clock, exact formed witness maps, and empty-receipt semantics.
+
 - [C2137_C2144 synthesis](C2137_C2144/SYNTHESIS.md) — key-only proof-source quotients, complete receipt soundness, actual moment packets and exact period reduction.
 
 - [C2129_C2136 synthesis](C2129_C2136/SYNTHESIS.md) — partial certified forecasts, fingerprint rank reserve, global resolution soundness and actual moment ER.

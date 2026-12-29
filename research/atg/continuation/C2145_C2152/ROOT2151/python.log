@@ -1,0 +1,3 @@
+actual historical packed clock two-stage transfer controls 2160
+pipeline states 1624 source states 1 fast False
+actual physical two-stage Q 2 2 365 C 3 new unary degree 18 old/new clock bits 7 6955 full wrapper trace bits 2623075
