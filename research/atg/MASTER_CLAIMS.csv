@@ -4386,3 +4386,11 @@ A2013,1,A,X,Hard-witness calibration and proof-local positive search,ROOT2007 A1
 L2014,1,L,X,NE characterization and joint relative hardness obstruction,ROOT2007 G1267,random oracle or E exponential hardness,exact NE and description equivalence; sampler class retrieval,L2014/NOTE.md
 ROOT2015,1,ROOT,X,Unrelativized NP p-measure obstruction to IO-A,L1582 ROOT2007,nonzero global p-measure of NP,total unary g_q defeats each deterministic 2^{O(n^q)} finder; IO-A forces p-null NP,ROOT2015/NOTE.md
 X2016,1,X,ROOT,Independent proof and component audit,R2009 D2010 Z2011 G2012 A2013 L2014 ROOT2015,stated premises only,scope and fresh verification,X2016/AUDIT.md
+R2017,1,R,X,Source-local dangerous-key roster and dynamic restart,ROOT1903 R2009,finite fixed-capacity actual dangerous key or upgrade path,unconditional nonwinning criterion for restricted actual refuters,R2017/NOTE.md
+D2018,1,D,X,Actual full outer Q transport and physical raw guard,D2010 G2012,actual target record and genuine projections,real original Q transport and explicit clock bound; object PV proof remains,D2018/NOTE.md
+Z2019,1,Z,X,Actual reversible chart canonical union and tensor recovery,Z2011 A1981,real forward coverage and actual reverse sections,leaf-count ambiguity and actual localized prime moment finder,Z2019/NOTE.md
+G2020,1,G,ROOT X,Bidirectional proof receipts for actual sparse raw normalizer,D2010 G2012,actual checked syntax and genuine witness maps,polynomial resolution and ER receipts; exact target Q verification,G2020/NOTE.md
+A2021,1,A,X,Affine cut-intersection DP witness retrieval,A2013,checked XOR grouping and small actual cut rank,genuine positive finder poly(raw)2^{2w},A2021/NOTE.md
+L2022,1,L,X,Hard total witness carrier obstruction and window hardness,ROOT2015 ROOT1959,nonzero global NP p-measure,universal-open clipped trial failure; positive D forces omission or carrier deficit,L2022/NOTE.md
+ROOT2023,1,ROOT,X,Conditional total NP search independence and strict resource hulls,ROOT2015 L1582,nonzero global NP p-measure,Θ_q independent of S₂¹(PV)+U_FP; exact strict same-ambient LPV substructures,ROOT2023/NOTE.md
+X2024,1,X,ROOT,Independent proof and component audit,R2017 D2018 Z2019 G2020 A2021 L2022 ROOT2023,stated assumptions only,scope and replay check; no unrestricted D independence,X2024/AUDIT.md

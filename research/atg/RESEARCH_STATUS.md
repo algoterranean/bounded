@@ -1,3 +1,11 @@
+# Cycle 2024 — Conditional S₂¹ total-search independence and proof-local original D work
+
+- [Loop 2017–2024 synthesis](continuation/C2017_C2024/SYNTHESIS.md), [eight claims](continuation/C2017_C2024/MASTER_CLAIMS.csv), [independent X2024 audit](continuation/C2017_C2024/X2024/AUDIT.md), [next focus](continuation/C2017_C2024/NEXT_LOOP.md).
+- ROOT2023: under nonzero global p-measure(NP), fixed total NP relations R_q built from same cofinal hard L; their ordinary bounded totality Θ_q independent of S₂¹(PV)+U_FP by true standard truth and FP witnessing. Every allowed deterministic 2^{O(n^q)} unary finder fails eventually. Common H_1 omits all at one seed; H_k real same-ambient LPV substructures give strict increasing resource hulls. This is not conventional D, L chosen nonconstructively.
+- R2017 fixed-capacity dangerous-key restart gives source-local nonwinning condition; Z2019 exact leaf-DAG reversible sections and A2021 affine cut-rank DP give actual positive local recovery; L2022 hard-family universal-open trial identity forces omission or inadequate carrier in D-positive model and rules out succinct robust windows under measure. D2018 full chosen Q actual guarded replay transport; G2020 concrete two-way resolution proof receipts; complete ordinary object-PV compiler proof remains. Continue original D target, no push.
+
+---
+
 # Cycle 2016 — Global IO-A credibility obstruction and full sparse native Q composition
 
 - [Loop 2009–2016 synthesis](continuation/C2009_C2016/SYNTHESIS.md), [eight claims](continuation/C2009_C2016/MASTER_CLAIMS.csv), [independent X2016 audit](continuation/C2009_C2016/X2016/AUDIT.md), [next focus](continuation/C2009_C2016/NEXT_LOOP.md).

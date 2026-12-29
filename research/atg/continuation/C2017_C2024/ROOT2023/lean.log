@@ -1,0 +1,8 @@
+Hull.lean:33:30: warning: unused variable `q`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root2023.power_injective' depends on axioms: [propext, Quot.sound]
+'Root2023.distinct_length' depends on axioms: [propext, Quot.sound]
+'Root2023.common_omission' does not depend on any axioms
+'Root2023.strict_hull' does not depend on any axioms
+'Root2023.monotone_union' does not depend on any axioms

@@ -1,0 +1,6 @@
+actual raw controls 250 sat 92 transition tests 94301
+dense parity raw 8 width 2 tests 91 rawbits 8737
+dense parity raw 24 width 2 tests 315 rawbits 68977
+dense parity raw 64 width 2 tests 875 rawbits 468217
+wide raw clause 64 width 0 tests 1
+wide raw clause 256 width 0 tests 1
