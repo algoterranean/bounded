@@ -1,3 +1,11 @@
+# Cycle 2080 — Parallel-oracle hardness and complementary three-round forks
+
+- [Loop 2073–2080 synthesis](continuation/C2073_C2080/SYNTHESIS.md), [eight claims](continuation/C2073_C2080/MASTER_CLAIMS.csv), [X2080 audit](continuation/C2073_C2080/X2080/AUDIT.md), [next focus](continuation/C2073_C2080/NEXT_LOOP.md).
+- ROOT2079 replaces adaptive SAT-oracle circuit hardness for unrestricted original ≤2-round nonwinning by one parallel SAT layer; final existential sign-feasibility predicates bound winning mass. R2073 parallel masks strengthen hidden first NO return obstruction to ≥1/4−o and complementary first YES universal opposite-polarity fresh unresolved final fork. Not arbitrary finite-round nonproof.
+- Z2075/A2077 actual proof-conditioned and projected affine/categorical returning witness menus, full Q/receipt controls, source-specific cheap coverage only. L2078 particular logged finite replay model admits no genuine legal negative terminal history under preserving extension. D2074 full actual all-index PIND conditional on exact lessZero/lessSucc; G2076 uniform successful actual tree/forest packet producer and local schedules. Full original independence remains open. 106 new Lean checks no sorryAx. No push.
+
+---
+
 # Cycle 2072 — Same-code witness transport and carrier-route obstruction
 
 - [Loop 2065–2072 synthesis](continuation/C2065_C2072/SYNTHESIS.md), [eight claims](continuation/C2065_C2072/MASTER_CLAIMS.csv), [X2072 audit](continuation/C2065_C2072/X2072/AUDIT.md), [next focus](continuation/C2065_C2072/NEXT_LOOP.md).

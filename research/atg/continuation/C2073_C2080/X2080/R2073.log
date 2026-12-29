@@ -1,0 +1,15 @@
+NOTE.md: OK
+Fork.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'R2073.maskUnion' depends on axioms: [propext, Quot.sound]
+'R2073.replayableSmall' depends on axioms: [propext, Quot.sound]
+'R2073.obstructionMass' depends on axioms: [propext, Quot.sound]
+'R2073.forkMass' depends on axioms: [propext, Quot.sound]
+'R2073.positiveFork' does not depend on any axioms
+'R2073.negativeFork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2073.unknownIfWin' does not depend on any axioms
+same-code hidden-YES ideal contexts {'Y': 360, 'E': 60, 'P': 180, 'positiveFork': 90, 'negativeFork': 60, 'ordinaryAllPass': 192}
+cheap-second existential masks 360 coverage 30
+matching fork no-complete cases 60 universal positive witness pairs 216 universal negative first witnesses 48

@@ -1,0 +1,9 @@
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected
+label 0 actual source steps 89993 receipt lines 306 334 ambient free dimension 5 projection rank 1 actual carrier witnesses 0 valid menu 0
+label 1 actual source steps 89993 receipt lines 306 334 ambient free dimension 5 projection rank 1 actual carrier witnesses 5 valid menu 1
+full Q first/second 10520 77864 first prefix steps 12055 return witness bits 24
+large carrier spec-only 336726 ambient free 13 projected rank 1 menu vectors 2
