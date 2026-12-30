@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.bitBeyond3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.allOnesLast3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.zeroAssignmentValue3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nonfinalCut3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

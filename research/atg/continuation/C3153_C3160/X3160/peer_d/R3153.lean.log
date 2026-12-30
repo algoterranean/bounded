@@ -1,0 +1,8 @@
+'PolyFault3153.inc_len' depends on axioms: [propext]
+'PolyFault3153.inc_overflow' depends on axioms: [propext, Quot.sound]
+'PolyFault3153.inc_value' depends on axioms: [propext, Quot.sound]
+'PolyFault3153.inc_no_overflow' depends on axioms: [propext, Quot.sound]
+'PolyFault3153.inc_overflow_max' depends on axioms: [propext, Quot.sound]
+'PolyFault3153.known_missed_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyFault3153.repair_correct' depends on axioms: [propext]
+'PolyFault3153.empty_clock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

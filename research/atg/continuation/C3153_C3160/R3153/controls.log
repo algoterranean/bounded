@@ -1,0 +1,11 @@
+actual polynomial native family h 1 M 1 parser states 87 total states 106 dense bits 2988036 legal raw 5 degree 12
+actual polynomial native family h 2 M 4 parser states 90 total states 120 dense bits 3382682 legal raw 25 degree 15
+actual polynomial native family h 3 M 7 parser states 93 total states 134 dense bits 3907576 legal raw 150 degree 19
+actual legal raw runs 1310 malformed rejects 318 Q packets 30 max elapsed 10001
+structural actual graph states 1 87 table states bound 107
+structural actual graph states 2 90 table states bound 122
+structural actual graph states 4 96 table states bound 152
+structural actual graph states 8 108 table states bound 212
+structural actual graph states 32 180 table states bound 572
+structural actual graph states 64 276 table states bound 1052
+structural actual graph states 128 468 table states bound 2012

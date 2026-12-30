@@ -1,0 +1,12 @@
+research/atg/continuation/C3153_C3160/A3158/FaultQuotient3158.lean:41:24: warning: This simp argument is unused:
+  Nat.mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3158.all_action_injective' does not depend on any axioms
+'A3158.class_menu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3158.one_common_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3158.bit_cube_menu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3158.global_menu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

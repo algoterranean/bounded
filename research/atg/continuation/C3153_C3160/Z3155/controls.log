@@ -1,0 +1,6 @@
+core (105, 105, 111) threshold 180 actual dense bits 1223775 root counts [0, 2, 3, 2, 0, 5] exact near witness checked six fields
+d 2 dims (107, 107, 113) k 182 coordinate/Boolean residuals (1293737, 59514) nonzero restricted coords 8
+d 3 dims (108, 108, 114) k 183 coordinate/Boolean residuals (1329696, 60390) nonzero restricted coords 27
+d 5 dims (110, 110, 116) k 185 coordinate/Boolean residuals (1403600, 62160) nonzero restricted coords 125
+d 8 dims (113, 113, 119) k 188 coordinate/Boolean residuals (1519511, 64860) nonzero restricted coords 512
+exact all-coordinate sparse support check count 5793468 extension packets 8 max paid bits 194581

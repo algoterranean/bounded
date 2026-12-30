@@ -1,0 +1,13 @@
+research/atg/continuation/C3153_C3160/Z3155/Near3155.lean:22:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C3153_C3160/Z3155/Near3155.lean:22:59: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.Near3155.core_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Near3155.core_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Near3155.core_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Near3155.all_blocks_one_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Near3155.sel_zero' depends on axioms: [propext]
+'ATG.Near3155.sel_zero_nonroot' depends on axioms: [propext]
+'ATG.Near3155.sel_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

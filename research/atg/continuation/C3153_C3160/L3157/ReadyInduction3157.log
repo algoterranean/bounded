@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.readyIndExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boundedReadyInduction3157' depends on axioms: [propext, Classical.choice, Quot.sound]

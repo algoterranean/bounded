@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.staticExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rankAgreeExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]

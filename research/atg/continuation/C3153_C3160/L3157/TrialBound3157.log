@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.trialBudgetPositive3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.trialFinishBound3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.trialAcceptBound3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.roomAdvance3157' depends on axioms: [propext]

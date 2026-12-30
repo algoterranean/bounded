@@ -1,0 +1,14 @@
+research/atg/continuation/C3153_C3160/ROOT3159/Power3159.lean:18:0: warning: automatically included section variable(s) unused in theorem `ATG.Power3159.eval_mul`:
+  [CharP R 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP R 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.Power3159.eval_mul' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.second_root' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.splitInv_eval' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.splitEval_inv' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.split_mul' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.tensor_factor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Power3159.core_budget' depends on axioms: [propext, Quot.sound]
+'ATG.Power3159.pure_budget' depends on axioms: [propext, Quot.sound]

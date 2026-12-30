@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.qSizeExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cellBaseTermExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.widthTermExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.frameSpecExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rowFrameExact3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

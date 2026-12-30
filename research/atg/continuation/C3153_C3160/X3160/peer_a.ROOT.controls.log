@@ -1,0 +1,8 @@
+amplified r 1 core dimension 2 F2 core rank 3 GF4 2 dense bits 64 GF4 witness bits 97 variable diagonal slots 1 literal residuals checked 112
+amplified r 2 core dimension 4 F2 core rank 6 GF4 4 dense bits 512 GF4 witness bits 385 variable diagonal slots 2 literal residuals checked 704
+amplified r 3 core dimension 8 F2 core rank 12 GF4 8 dense bits 4096 GF4 witness bits 1537 variable diagonal slots 4 literal residuals checked 4864
+amplified r 4 core dimension 16 F2 core rank 24 GF4 16 dense bits 32768 GF4 witness bits 6145 variable diagonal slots 8 literal residuals checked 3077
+pure power r 1 side 4 F2 rank 5 GF4 rank 4 threshold 4 gap 1 dense bits 64 paid GF4 word 97 variable diagonal slots 1 literal residuals checked 112
+pure power r 2 side 16 F2 rank 22 GF4 rank 16 threshold 20 gap 2 dense bits 4096 paid GF4 word 1921 variable diagonal slots 2 literal residuals checked 5056
+pure power r 3 side 64 F2 rank 92 GF4 rank 64 threshold 88 gap 4 dense bits 262144 paid GF4 word 33793 variable diagonal slots 4 literal residuals checked 16901
+exact CRT basis multiplications 340 literal rank/Boolean specializations 30826 max paid GF4 bits 33793

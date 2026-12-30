@@ -1,0 +1,5 @@
+actual empty clause h 1 M 1 states 106 elapsed 53 enumerated assignments 2 necessary d at least 1
+actual empty clause h 2 M 4 states 120 elapsed 350 enumerated assignments 16 necessary d at least 2
+actual empty clause h 3 M 7 states 134 elapsed 2705 enumerated assignments 128 necessary d at least 3
+actual empty clause h 4 M 10 states 148 elapsed 21524 enumerated assignments 1024 necessary d at least 4
+actual empty clause h 5 M 13 states 162 elapsed 172055 enumerated assignments 8192 necessary d at least 5

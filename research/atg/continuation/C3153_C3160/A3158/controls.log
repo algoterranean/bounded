@@ -1,0 +1,5 @@
+actual unique-fault full actions 8 states 692 dense bits 21524662 literal Q checks 64 passed 56 invalid 8 max elapsed 84 refinement [3, 10] initial classes 8 actual lift edges 64
+r 1 terminal-only classes 8 chronological-Q-status classes 8 literal menu 8 actual path receipt references 8 verified every-fiber edge table 8 rounds [2, 9]
+r 2 terminal-only classes 4 chronological-Q-status classes 8 literal menu 8 actual path receipt references 16 verified every-fiber edge table 16 rounds [3, 9]
+r 3 terminal-only classes 3 chronological-Q-status classes 8 literal menu 8 actual path receipt references 24 verified every-fiber edge table 24 rounds [4, 10]
+r 4 terminal-only classes 2 chronological-Q-status classes 8 literal menu 8 actual path receipt references 32 verified every-fiber edge table 32 rounds [5, 9]

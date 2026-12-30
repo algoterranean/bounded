@@ -1,0 +1,4 @@
+'ATG.AffineReads3154.same_reads' depends on axioms: [propext]
+'ATG.AffineReads3154.cancel_offset' does not depend on any axioms
+'ATG.AffineReads3154.output_injective_fiber' depends on axioms: [propext]
+'ATG.AffineReads3154.cover_rank_budget' depends on axioms: [propext, Quot.sound]

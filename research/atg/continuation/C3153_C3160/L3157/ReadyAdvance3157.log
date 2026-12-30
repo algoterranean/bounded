@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.readyAttach3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyAdvance3157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyInit3157' depends on axioms: [propext, Classical.choice, Quot.sound]
