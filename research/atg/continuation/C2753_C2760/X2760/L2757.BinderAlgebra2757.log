@@ -1,0 +1,13 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2753_C2760/L2757/BinderAlgebra2757.lean:33:45: warning: This simp argument is unused:
+  hu
+
+Hint: Omit it from the simp argument list.
+  simp_all [substF, ̲substT_id,̵h̵u̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2757.substF_comp' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.instantiate_shifted_self' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.instantiate_shifted_lift' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.boundUse' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.boundEqualUse' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.actual_bound_step' depends on axioms: [propext, Quot.sound]

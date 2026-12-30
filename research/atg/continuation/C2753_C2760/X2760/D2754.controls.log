@@ -1,0 +1,5 @@
+Actual Avoid success: omitted y 0
+Inner failure: false missing y 4 actual seed 0 old Val accepts true witness
+Outer failure: actual tester satisfiable, rejected candidate, known satisfying y 0
+PASS 32 inner historical Val checks, 24 outer historical Val checks and three exact source branches.
+Actual finite candidate portfolio verified 8 native raw targets.

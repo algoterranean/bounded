@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2757.dAnd' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dOrCases' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dNotIntro' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dAllIntro' does not depend on any axioms
+'ATG.PAResearch.L2757.dExElim' depends on axioms: [propext]

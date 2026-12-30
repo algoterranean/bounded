@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2757.boundedNegEx_standard' depends on axioms: [propext]
+'ATG.PAResearch.L2757.boundedDual_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.boundedDual_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.G2756.Trace.cost_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2756.Trace.enough_error_slack' depends on axioms: [propext, Quot.sound]
+'ATG.G2756.Trace.graph_card' depends on axioms: [propext]
+'ATG.G2756.Trace.transfer' depends on axioms: [propext]

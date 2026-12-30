@@ -1,0 +1,3 @@
+actual TT image 4 of 16 uniform density 1/4 independent triples 4096 dependent 4-tuples 4096 good seed fraction 1/64 all-domain good seeds 40 compiler fixture checks 160 native affine NAND output checks 65536
+fixed point uniform offset fiber checks 1024
+exact restricted RWZ trace density slack checks 4320

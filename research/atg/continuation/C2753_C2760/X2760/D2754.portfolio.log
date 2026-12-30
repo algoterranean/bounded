@@ -1,0 +1,2 @@
+'D2754.portfolio_accepts' depends on axioms: [propext, Quot.sound]
+'D2754.portfolio_correct' depends on axioms: [propext, Quot.sound]

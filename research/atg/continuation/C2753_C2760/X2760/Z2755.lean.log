@@ -1,0 +1,11 @@
+'Z2755.append_paid' depends on axioms: [propext]
+'Z2755.bad_no_win' depends on axioms: [propext]
+'Z2755.build_bad' depends on axioms: [propext, Quot.sound]
+'Z2755.kpt_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2755.source_stage' depends on axioms: [propext, Quot.sound]
+'Z2755.reply_stage' depends on axioms: [propext, Quot.sound]
+'Z2755.max_payment' depends on axioms: [propext]
+'Z2755.strict_exponent_slack' depends on axioms: [propext, Quot.sound]
+'Z2755.clip_bound' does not depend on any axioms
+'Z2755.clip_keeps_valid' depends on axioms: [propext]
+'Z2755.clipped_bad_fields' depends on axioms: [propext]

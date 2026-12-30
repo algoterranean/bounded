@@ -1,0 +1,8 @@
+'A2758.complete_bound_coeff' depends on axioms: [propext, Quot.sound]
+'A2758.coeff_complete' does not depend on any axioms
+'A2758.zero_coeff_length' does not depend on any axioms
+'A2758.zero_coeff_iff' depends on axioms: [propext, Quot.sound]
+'A2758.no_carrier_above' does not depend on any axioms
+'A2758.carrier_gives_eventual' does not depend on any axioms
+'A2758.power_smash' depends on axioms: [propext, Quot.sound]
+'A2758.finite_scale_cap' depends on axioms: [propext, Quot.sound]

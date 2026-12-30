@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2757.dAddSucc' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dSuccInj' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dNotEx' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dLtZero' depends on axioms: [propext]
+'ATG.PAResearch.L2757.actual_bound_base' depends on axioms: [propext]

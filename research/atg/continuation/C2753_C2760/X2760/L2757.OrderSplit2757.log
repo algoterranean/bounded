@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2757.predAll' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dPred' depends on axioms: [propext]
+'ATG.PAResearch.L2757.dWitnessSplit' depends on axioms: [propext]
+'ATG.PAResearch.L2757.actual_lt_split' depends on axioms: [propext]

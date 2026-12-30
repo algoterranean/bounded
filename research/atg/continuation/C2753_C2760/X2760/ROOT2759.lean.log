@@ -1,0 +1,7 @@
+'Pay2759.paid_step' depends on axioms: [propext, Quot.sound]
+'Pay2759.chain_paid' depends on axioms: [propext, Quot.sound]
+'Pay2759.log_marker_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pay2759.eventual_window' depends on axioms: [propext, Quot.sound]
+'Pay2759.paid_marker_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pay2759.internal_degree_pays' depends on axioms: [propext, Quot.sound]
+'Pay2759.correct_halt_defeats' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'ATG.G2756.Fiber.splitFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2756.Fiber.restrictFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2756.Fiber.total_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2756.Fiber.restrict_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2756.Fiber.all_output_error' depends on axioms: [propext, Classical.choice, Quot.sound]

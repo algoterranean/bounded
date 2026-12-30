@@ -1,0 +1,3 @@
+'D2754.uniform_success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2754.generated_success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2754.onebit_generated_success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

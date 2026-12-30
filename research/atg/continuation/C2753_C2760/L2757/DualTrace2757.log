@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2757.dualLeafAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.dualProofLocalD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.dualProofTraceD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.DualProvTrace_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.DualProvTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'R2753.found_sound' depends on axioms: [propext]
+'R2753.absent_sound' depends on axioms: [propext, Quot.sound]
+'R2753.errors_exact' depends on axioms: [propext]
+'R2753.mismatch_polarity' depends on axioms: [propext, Quot.sound]

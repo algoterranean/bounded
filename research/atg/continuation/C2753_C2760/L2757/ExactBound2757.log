@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2753_C2760/L2757/ExactBound2757.lean:26:2: warning: 'change DProof (dallBelow t (.neg f)) (.neg (.ex (dand (dlt (.var 0) (liftT t)) f)))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2757.actual_bounded_schemas' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2757.bound_hilbert_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.bound_numeric_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2757.actual_bounded_dual' depends on axioms: [propext, Quot.sound]
