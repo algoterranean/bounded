@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.numMul2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.numInj2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.numLe2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.termFinite2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.evalFinite2981' depends on axioms: [propext, Classical.choice, Quot.sound]

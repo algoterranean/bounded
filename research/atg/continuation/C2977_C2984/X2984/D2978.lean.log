@@ -1,0 +1,5 @@
+'ATG.PHMenu2978.yes_sound' does not depend on any axioms
+'ATG.PHMenu2978.no_safe' does not depend on any axioms
+'ATG.PHMenu2978.advertised_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PHMenu2978.anyAll_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PHMenu2978.budget_subclock' depends on axioms: [propext, Classical.choice, Quot.sound]

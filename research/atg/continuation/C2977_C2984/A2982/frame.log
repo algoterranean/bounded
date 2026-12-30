@@ -1,0 +1,6 @@
+'A2982.row_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.parseRows_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.cert_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.check_word_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.row_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.cert_size' depends on axioms: [propext, Classical.choice, Quot.sound]

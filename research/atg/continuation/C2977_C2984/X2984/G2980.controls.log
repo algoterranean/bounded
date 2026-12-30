@@ -1,0 +1,4 @@
+predicate a= 1 actual raw bits 527265 gate variables 185 quotient sign True elapsed 7
+predicate a= 3 actual raw bits 527265 gate variables 185 quotient sign False elapsed 7
+two-coordinate physical raw bits 2086779 valid hidden split 3
+{'block_tuple': 16, 'split_tuple': 48, 'native_Val': 11, 'physical_Q': 2, 'physical_NO_split': 1}

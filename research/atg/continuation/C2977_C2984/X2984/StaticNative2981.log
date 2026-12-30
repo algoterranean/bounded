@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.nativeRankMarkedPrefix2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standardStatic2981' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualNativeStatic2981' depends on axioms: [propext, Classical.choice, Quot.sound]

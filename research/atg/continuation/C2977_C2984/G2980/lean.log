@@ -1,0 +1,4 @@
+'ATG.PrimePartition2980.failed_no_extracts_split' does not depend on any axioms
+'ATG.PrimePartition2980.split_witness' does not depend on any axioms
+'ATG.PrimePartition2980.no_failure_if_no_split' does not depend on any axioms
+'ATG.PrimePartition2980.concrete_split' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,51 @@
+import LocalMap2982
+namespace A2982
+open PNP.TM PaperI.Native PaperI.ConventionalTrack
+open A2958
+set_option maxHeartbeats 400000
+theorem action_exact (C:Code)(s:Fin (C.q+2))(m:Mem)(o c:Carry)(j:Fin 6)(p:Fin 4)(tag:Fin 6)(a:Symbol):
+    mapRow (stateEquiv C.q) (fullAction C s m o c j p tag a)=
+      action C (s,m,o,c,j,p,tag) a:=by
+  unfold fullAction action
+  dsimp only
+  split
+  · split
+    · rfl
+    · split
+      · exact map_running _ _ _ _ _ _ _ _ _
+      · rw [read_transition,read_map]
+  · split
+    · split
+      · exact map_running _ _ _ _ _ _ _ _ _
+      · rw [back_transition,back_map]
+    · split
+      · exact map_running _ _ _ _ _ _ _ _ _
+      · split
+        · split
+          · exact map_running _ _ _ _ _ _ _ _ _
+          · rw [fwd_transition,fwd_map]
+        · split
+          · split
+            · exact map_running _ _ _ _ _ _ _ _ _
+            · rw [back_transition,back_map]
+          · exact map_running _ _ _ _ _ _ _ _ _
+
+theorem radix_machine_exact (C:Code):
+    radixMachine C=relabel (stateEquiv C.q) (fullMachine C):=by
+  unfold radixMachine relabel
+  congr 1
+  · funext q a
+    generalize hz:(fullDigits C.q).symm q=z
+    obtain ⟨s,m,o,c,j,p,tag⟩:=z
+    have hq:q=atState s m o c j p tag:=by
+      rw [←(fullDigits C.q).apply_symm_apply q,hz];rfl
+    rw [hq]
+    simp only [atState,Equiv.symm_apply_apply]
+    have he:(stateEquiv C.q).symm (fullDigits C.q (s,m,o,c,j,p,tag))=fullState s m o c j p tag:=by
+      simp [stateEquiv,fullState]
+    rw [he,full_transition,action_exact]
+  · exact (stateEquiv_at _ _ _ _ _ _ _).symm
+
+#print axioms action_exact
+#print axioms radix_machine_exact
+end A2982

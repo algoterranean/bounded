@@ -1,0 +1,4 @@
+'A2982.transition_exact' depends on axioms: [propext, Quot.sound]
+'A2982.step_exact' depends on axioms: [propext, Quot.sound]
+'A2982.steps_exact' depends on axioms: [propext, Quot.sound]
+'A2982.halt_exact' depends on axioms: [propext, Quot.sound]

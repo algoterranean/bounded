@@ -1,0 +1,13 @@
+'Transparent2983.reduction_clock' depends on axioms: [propext, Quot.sound]
+'Transparent2983.decisionOnlySigned' depends on axioms: [propext]
+'Transparent2983.orRows_width' depends on axioms: [propext, Quot.sound]
+'Transparent2983.orRows_exact' does not depend on any axioms
+'Transparent2983.chainRows_width' depends on axioms: [propext, Quot.sound]
+'Transparent2983.chainRows_sound' depends on axioms: [propext, Quot.sound]
+'Transparent2983.lit_append_old' depends on axioms: [propext]
+'Transparent2983.liftChain_extends' depends on axioms: [propext]
+'Transparent2983.liftChain_count' depends on axioms: [propext, Quot.sound]
+'Transparent2983.liftChain_exact' depends on axioms: [propext, Quot.sound]
+'Transparent2983.marker_verify' depends on axioms: [propext, Quot.sound]
+'Transparent2983.signed_relation_transport' does not depend on any axioms
+exit=0

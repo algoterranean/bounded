@@ -1,0 +1,57 @@
+===R2977
+NOTE.md: OK
+Partition2977.lean: OK
+lean.log: OK
+partition.py: OK
+controls.log: OK
+===D2978
+NOTE.md: OK
+PHMenu2978.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===Z2979
+PrimalityBoundary2979.lean: OK
+lean.log: OK
+NOTE.md: OK
+replay.sh: OK
+===G2980
+PrimePartition2980.lean: OK
+controls.py: OK
+NOTE.md: OK
+lean.log: OK
+controls.log: OK
+===L2981
+FiniteFormula2981.lean: OK
+FiniteRead2981.lean: OK
+StaticNative2981.lean: OK
+FiniteFormula2981.log: OK
+FiniteRead2981.log: OK
+StaticNative2981.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+===A2982
+Action2982.lean.draft: OK
+ActionMap2982.lean.draft: OK
+Compiler2982.lean: OK
+Conjugate2982.lean: OK
+Executable2982.lean: OK
+Frame2982.lean: OK
+LocalMap2982.lean.draft: OK
+NOTE.md: OK
+Radix2982.lean: OK
+compiler.log: OK
+conjugate.log: OK
+controls.log: OK
+controls.py: OK
+executable.log: OK
+frame.log: OK
+radix.log: OK
+replay.sh: OK
+===ROOT2983
+NOTE.md: OK
+Transparent2983.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK

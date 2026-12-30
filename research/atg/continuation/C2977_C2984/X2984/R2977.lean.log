@@ -1,0 +1,5 @@
+'R2977.visible_sound' depends on axioms: [propext, Quot.sound]
+'R2977.no_visible_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2977.failed_no_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2977.supplied_yes_pass' does not depend on any axioms
+'R2977.bad_reply_extract' depends on axioms: [propext, Classical.choice, Quot.sound]

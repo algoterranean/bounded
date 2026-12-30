@@ -1,0 +1,7 @@
+key 1 visible atoms [] terminal False elapsed 79 raw bits 6864
+key 5 visible atoms [5] terminal False elapsed 55 raw bits 6864
+key 6 visible atoms [6] terminal False elapsed 79 raw bits 6654
+key 25 visible atoms [5, 5] terminal True elapsed 145 raw bits 6759
+key 30 visible atoms [5, 6] terminal True elapsed 145 raw bits 6234
+key 36 visible atoms [6, 6] terminal True elapsed 145 raw bits 6129
+actual raw Val checks 704 physical Q checks 7 split extracts 5 same machine bits 11962803
