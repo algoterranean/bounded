@@ -1,0 +1,4 @@
+actual known-A compiler yes side 2 output bits 13
+actual known-A compiler no-idem side 2 output bits 51451
+actual known-A compiler no-comm side 3 output bits 181627
+known-A field identity pairs 15

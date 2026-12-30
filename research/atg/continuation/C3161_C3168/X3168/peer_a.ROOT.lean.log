@@ -1,0 +1,7 @@
+'ATG.PairAlgebra3167.pair_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.square_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.projector_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.diagonal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.normalized_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.unequal_labels_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PairAlgebra3167.binary_diagonal_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]

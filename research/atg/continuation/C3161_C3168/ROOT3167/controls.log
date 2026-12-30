@@ -1,0 +1,3 @@
+exhaustive binary 2³ {'guard': 82, 'yes': 108, 'no': 66} actual reconstructed words 108 rank2 set 190
+literal mode-transformed positives and split negatives 156
+arbitrary binary 3³ sanity (not rank oracle) 0 72 8

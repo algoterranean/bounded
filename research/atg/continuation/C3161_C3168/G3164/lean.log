@@ -1,0 +1,41 @@
+research/atg/continuation/C3161_C3168/G3164/Descent3164.lean:33:42: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3161_C3168/G3164/Descent3164.lean:71:63: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3161_C3168/G3164/Descent3164.lean:71:79: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3161_C3168/G3164/Descent3164.lean:71:105: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3161_C3168/G3164/Descent3164.lean:71:114: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.Descent3164.frobenius_sum_fixed' depends on axioms: [propext]
+'ATG.Descent3164.normal_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Descent3164.idem_slice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Descent3164.field_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Descent3164.mixed_adjugate_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Descent3164.diagonal_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.trialRejectBound3165' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.terminalReject3165' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,51 @@
+# D3162 — exact defect vector of actual supplied-field SAT→ST tensors and saturation barrier
+
+New quantitative classification of *where* original Schaefer–Štefankovič (ST) reduction lives relative to ROOT3167/G3164 saturated fully-concise stratum, not a new hardness reduction. Exact defect laws identify why common representation operations cannot repair it. Applies to literal ROOT3143 SAT-equivalent split tensors with actual supplied GF4 witness; no ordinary P vs NP independence.
+
+## 1. Exact normalized counts for actual constructor
+
+Use sealed Z3139/st_tensor.py and ROOT3143 source DAG. Let e≥1 original equations (constant/eq/add/mul); a total occurrences of variable positions, counting repeated original variable occurrences separately (const1, eq2, add/mul3), b number of original central variables occurring at least twice. Normalization allocates each original variable one central variable; each occurrence one fresh copy and equality link. Thus normalized m=e+a equations. Each fresh copy occurs exactly twice (original copied equation + link); central variable has its original occurrence multiplicity s. Let b1=# central variables occurring once, b=# s≥2; central count b1+b, sum s=a. Z3139 compiles one derivative rectangle per variable, plus one auxiliary offblock single-row derivative per occurrence of each repeated variable. Hence derivative count
+
+    d = (a+b1+b) + 2a + (a−b1) = 4a+b.
+
+The literal actual tensor shape (3m,3m,d+1), rank threshold k=2m+d, polynomial paid dense bits. This includes the fixed split selector h(t) DAG and arbitrary raw source CNFs, both SAT and UNSAT. Not a statement k equals binary tensor rank if UNSAT; it is original threshold, and known GF4 rank witness with k terms exact.
+
+## 2. Full flattening ranks over every allowed field
+
+Write A_v for original derivative rectangle (rows R_v × columns C_v for variable v's literal positions). By ST normalization, each variable occurs in at most one position per block, distinct positions in block refer to distinct copied variables, and any two normalized equations share at most one variable. For v with repeated occurrence positions (r_i,c_i), auxiliary Q_vi is row r_i and all C_v except c_i. In char2,
+
+    B_v=A_v+Σ_i Q_vi
+
+is exactly the sum of actual incidence elementary matrices E_{r_i,c_i}, with no offblock entries. For single occurrence no aux. This is an invertible linear slice change (retain all aux). Constant C already block diagonal. Thus restrict flattening observation to C plus corrected B_v. For any fixed block, local actual 3×3 variable slices each are one elementary unit. The displayed primary block shapes:
+- add: variable at col2 on each of 3 rows, distinct slices; each row detected uniquely. Columns0,1 independent on C (upper left I₂); col2 variable slice detects it.
+- mul: variable at rows0,1 col2 and row2 col1, distinct slices; each row unique, columns1,2 unique variable positions, col0 has constant unit.
+- eq: variables rows0,2 col2; detect those rows, row1 constant unit; columns0,1 independent C upper-left I₂, col2 variable.
+- const: variable row2 col2; rows0,1/cols0,1 independent C upper-left I₂; third row/col variable.
+These tests work over any field of characteristic2, with literally 0/1 pivot entries, not just rank measured F2. Even if variable shared between blocks, selected corrected slices are block diagonal, and restricting to relevant column/row block in flattening separates different block row/column dependencies. Hence first and second flattening rank exactly3m.
+
+Third slices originally independent: each diagonal actual variable entry occurs in only its original derivative A_v and no auxiliary offblock (normalization distinct within block). Constant diagonal fixed pivot e.g. top-left entry never touched by variable rectangles/aux: cross-block positions no pivot, within block distinct occurrence. Thus relation among derivatives + C first has coefficient C=0 and then each A_v=0. For each auxiliary Q_vi (only if v occurs≥2), choose an actual offblock position (r_i,c_j), j≠i. Two normalized equations share at most one variable, so no other variable rectangle/aux group has that offblock pair; same v's other auxiliaries use distinct rows. Thus after original coefficients zero the chosen entry sees only coefficient of Q_vi, must vanish. Third rank exactly d+1. Full concision of the actual ST shape, not saturation at its k. Native controls compute actual bitset Gaussian flattening ranks, exact corrected block diagonal slices and local ranks, and verify sparse enumerated support against actual dense literal T and supplied CP word. Extension does not change ranks.
+
+Consequently exact defects δ_i=k−r_i(T) are
+
+    δ_1=δ_2=d−m = 3a−e+b ≥ 2e >0,
+    δ_3=2m−1 >0.
+
+No accidental saturated shape, regardless SAT answer or supplied extension factor data. Uniformly linear in equation/occurrence count, not a constant-width padding artifact. ROOT3143 binary threshold k positive iff SAT by actual primary reduction and SAT-witness lift/reverse. Known GF4 witness obtained setting source t to fixed root and x=0 plus evaluated gates. All original source constructions paid.
+
+## 3. Representation-level obstruction and actual transport
+
+For field F, let r_i be ordinary flattening ranks, threshold k covers a supplied extension witness. Linear mode maps P_i send each rank-one CP term a⊗b⊗c to P_1a⊗P_2b⊗P_3c (some zero), preserve rank upper bound at **same** k and have r_i(T')≤r_i(T) by matrix multiplication. Thus at fixed budget δ_i(T')≥δ_i(T). Invertible mode transformations and removal of truly zero-dependent dimensions (with a known left/right inverse on mode span, prior ROOT3135) preserve all flatten ranks and defect exactly. These operations preserve positive witnesses and in invertible/compression cases reverse witnesses, but cannot attain r_i=k starting from all δ_i>0.
+
+Direct sum with any independent padding S having supplied rank upper bound q: actual term concatenation gives known witness k+q in extension, ordinary flattening ranks add exactly r_i(T)+r_i(S) because disjoint block row and column coordinates. Since r_i(S)≤q, new defect δ_i'≥δ_i; with diagonal saturated padding equality. No assumption of unrestricted tensor-rank direct-sum additivity for semantic reverse equivalence: only true flattening additivity. Diagonal rank additive known separately ROOT3151 gives exact threshold status for this padding, still defect unchanged.
+
+Tensor product with any supplied extension rank q factor S, q≥1: actual term cross product gives upper bound kq and flattening ranks multiply exactly r_i(T)r_i(S) (Kronecker matrices, Gaussian basis). Thus defect δ_i'≥q δ_i. In particular power of T with propagated k^r cannot erase deficit; tensoring with square saturated rank factor multiplies deficit. Actual rank tensor multiplicativity generally false/unknown; do not infer status preservation from this upper bound alone. Addition of mode coordinates or free zero pads cannot increase flattening rank. These are actual forward witness transport, not arbitrary rep-equivalence assertions.
+
+To erase defects by **lowering threshold**, must prove separate rank-gap/status transport; not a bookkeeping step. In the ST reverse extraction independent derivative slices consume d terms and a residual constant combination of rank ≤2m; deleting derivative slices and lowering k by d without recording actual chosen coefficient values does not implement that extraction. The primary residual rank argument depends on choosing original variable parameters solving equations and offblock correction (existing ST extract_solution from actual supplied witness), not the bare fixed constant slice. Likewise dropping some independent slices cannot increase their mode rank and if lower budget by same count, third-mode defect remains. No general forbidden pruning theorem for transformations with a nontrivial known threshold shift, nor proof that all arbitrary transformations preserve defects.
+
+## 4. Computational barrier for arbitrary proposed saturation map
+
+Assume ROOT3167 deterministic FP algorithm for fully concise square n×n×n F2 tensor testing rank≤n (with or without known GF4 witness) is valid. If any total uniform polynomial-time map sends the literal ROOT3143 SAT-derived (T,k,w4) actual paid source to a binary fully concise square T' of shape n³ and threshold n (also actual GF4 witness if the chosen decision algorithm requires one), satisfying binary rank(T')≤n iff binary rank(T)≤k on every legal input (or all supplied source family), then compose actual SAT→split construction and map and deterministic decision to decide SAT in P. Thus under P≠NP no such uniform polynomial-time saturation map even allowing arbitrary representation (not limited to transport above), if the deterministic algorithm is verified. Source actual supplied W4 easily constructed, preserving SAT status essential; could output unrestricted T' or non-saturated budget and bypass this criterion, or use superpoly time. Nonuniform polynomial circuits performing this map would instead imply NP⊆P/poly, excluded by PH noncollapse not by P≠NP alone. No claim that P≠NP itself established or independently unprovable. This locates genuine NP-hardness outside exact saturated-square stratum and prevents trivial transfer of G3164 complete compiler to entire SAT-derived family.
+
+Eight Lean Std checks of exact count/threshold identities and defect inequalities (rank laws mathematical elementary linear algebra not formalized in this local module), all standard axioms no sorryAx. Native actual ST dense tensors, actual supplied GF4 term checks and actual positive F2 checks, bitset flattening and corrected block support. Negative examples by ordinary raw finite SAT and existing primary reduction, not exhaustive search over enormous CP factor space. No public push, BRCP/PaidEscape/unary D.
+
+Final native exit0: six actual SAT-derived split tensors, dense shapes through 150×150×159 (3,577,500 bits), exact ranks equal all three dimensions, defects through (108,108,99); 6 complete actual GF4 CP checks,4 actual F2 positive CP checks,2 standard SAT-negative instances,1296 defect arithmetic tests. Eight Lean prints,0 axiom-free, no sorryAx. Five manifest entries (NOTE, Lean, controls, two logs).

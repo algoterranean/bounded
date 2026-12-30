@@ -1,0 +1,7 @@
+'A3166.saturated_tail' does not depend on any axioms
+'A3166.saturated_mono' depends on axioms: [propext]
+'A3166.actual_reclock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.canonical_row_prefix' depends on axioms: [propext, Quot.sound]
+'A3166.canonical_row_suffix' depends on axioms: [propext, Quot.sound]
+'A3166.width_budget' depends on axioms: [propext]
+'A3166.failed_clock_width' depends on axioms: [propext, Quot.sound]

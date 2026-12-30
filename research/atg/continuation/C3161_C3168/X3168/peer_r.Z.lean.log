@@ -1,0 +1,16 @@
+research/atg/continuation/C3161_C3168/Z3163/Descent3163.lean:65:0: warning: automatically included section variable(s) unused in theorem `ATG.Descent3163.evMul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/atg/continuation/C3161_C3168/Z3163/Descent3163.lean:69:24: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Descent3163.rankOneDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Descent3163.normalizedOuter' depends on axioms: [propext, Quot.sound]
+'ATG.Descent3163.orbitCoords' depends on axioms: [propext, Quot.sound]
+'ATG.Descent3163.orbitBinary' depends on axioms: [propext, Quot.sound]
+'ATG.Descent3163.evMul' depends on axioms: [propext, Quot.sound]
+'ATG.Descent3163.tracePair' depends on axioms: [propext, Quot.sound]
+'ATG.Descent3163.traceToMult' depends on axioms: [propext, Quot.sound]

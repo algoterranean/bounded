@@ -1,0 +1,8 @@
+actual saturated GF4 compiler 2 0 n 2 tag yes A!=I True A slices [0, 1] output bits 13
+actual saturated GF4 compiler 3 0 n 3 tag yes A!=I True A slices [0, 1, 2] output bits 28
+actual saturated GF4 compiler 4 0 n 4 tag yes A!=I True A slices [0, 1, 2, 3] output bits 49
+actual saturated GF4 compiler 0 1 n 2 tag no A!=I True A slices [0, 1] output bits 51571
+actual saturated GF4 compiler 1 1 n 3 tag no A!=I True A slices [0, 2] output bits 162325
+actual saturated GF4 compiler 2 1 n 4 tag no A!=I True A slices [0, 1, 3] output bits 405389
+actual saturated GF4 compiler 0 2 n 4 tag no A!=I True A slices [0, 1, 3] output bits 400325
+actual supplied GF4 cases 7 nonidentity A 7 no single invertible slice 6 scale/permutation checks 14 field identity pairs 20 exact symbolic 2 malformed/nonconcise rejects 16 max native packet bits 405389

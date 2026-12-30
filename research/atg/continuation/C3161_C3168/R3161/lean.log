@@ -1,0 +1,6 @@
+'PrefixBarrier3161.append_prefix_barrier' depends on axioms: [propext, Quot.sound]
+'PrefixBarrier3161.extend_teacher' depends on axioms: [propext, Quot.sound]
+'PrefixBarrier3161.same_NO_repeat' depends on axioms: [propext]
+'PrefixBarrier3161.padDegree_large' depends on axioms: [propext]
+'PrefixBarrier3161.padDegree_lt' does not depend on any axioms
+'PrefixBarrier3161.transfer_infinite' does not depend on any axioms

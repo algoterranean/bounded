@@ -1,0 +1,7 @@
+actual ST raw 0 e/a/b 5 11 4 dims/ranks (48, 48, 49) threshold 80 mode defects (32, 32, 31) dense bits 112896 checked nnz 165 F2 SAT True
+actual ST raw 6 e/a/b 7 16 7 dims/ranks (69, 69, 72) threshold 117 mode defects (48, 48, 45) dense bits 342792 checked nnz 247 F2 SAT False
+actual ST raw 15 e/a/b 9 22 9 dims/ranks (93, 93, 98) threshold 159 mode defects (66, 66, 61) dense bits 847602 checked nnz 340 F2 SAT True
+actual ST raw 30 e/a/b 12 30 12 dims/ranks (126, 126, 133) threshold 216 mode defects (90, 90, 83) dense bits 2111508 checked nnz 482 F2 SAT False
+actual ST raw 45 e/a/b 14 36 14 dims/ranks (150, 150, 159) threshold 258 mode defects (108, 108, 99) dense bits 3577500 checked nnz 583 F2 SAT True
+actual ST raw 33 e/a/b 10 25 11 dims/ranks (105, 105, 112) threshold 181 mode defects (76, 76, 69) dense bits 1234800 checked nnz 384 F2 SAT True
+exact supplied GF4 6 F2 positive 4 standard F2 negative 2 padding/tensor defect inequalities 1296

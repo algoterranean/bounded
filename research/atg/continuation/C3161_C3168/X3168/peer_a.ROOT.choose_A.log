@@ -1,0 +1,5 @@
+actual binary invertible slice combinations without supplied extension factors 33 no individually invertible slice 4
+actual no-input-witness binary factor n 2
+actual no-input-witness original full IPS profile (3,) paid bits 159293 gates 965 actual field pairs 3
+actual no-input-witness original full IPS profile (1, 3) paid bits 415917 gates 2240 actual field pairs 3
+actual no-input-witness original full IPS profile (2, 3) paid bits 887613 gates 4390 actual field pairs 3

@@ -1,0 +1,8 @@
+'A3166.finite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.cofinal_transcript' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.budget_covers' depends on axioms: [propext, Quot.sound]
+'A3166.budget_pos' depends on axioms: [propext]
+'A3166.pays_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.escape_or_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.avoid_finite_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3166.losing_source_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]

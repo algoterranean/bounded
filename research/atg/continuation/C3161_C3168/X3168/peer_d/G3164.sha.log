@@ -1,0 +1,10 @@
+NOTE.md: OK
+Descent3164.lean: OK
+saturated3164.py: OK
+controls.py: OK
+controls.log: OK
+knownA3164.py: OK
+known-controls.py: OK
+known.log: OK
+lean.log: OK
+replay.sh: OK

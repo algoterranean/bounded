@@ -1,0 +1,2 @@
+actual multiplication tensor field-degree profiles after binary invertible mode transforms 48 max minimum split degree 12
+exhaustive binary 2cube geometric-minimal profiles {"('guard', None)": 82, "('outside', None)": 54, "('etale', ((1, 1), 1))": 108, "('etale', ((2,), 2))": 12}

@@ -1,0 +1,6 @@
+fixed actual native NO witness-search code states 88 dense bits 2480634
+actual passing NO then failed essential repeat raw 15 elapsed 70 witness width 1 trace bits 83843
+actual passing NO then failed essential repeat raw 15 elapsed 109 witness width 1 trace bits 193901
+actual passing NO then failed essential repeat raw 27 elapsed 121 witness width 2 trace bits 238409
+actual passing NO then failed essential repeat raw 33 elapsed 305 witness width 2 trace bits 1443421
+exact parameter recovery controls 1998 actual Q checks 8

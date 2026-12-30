@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.satIndexExact3165' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.noSatEarlierExact3165' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastSat3165' depends on axioms: [propext, Classical.choice, Quot.sound]
