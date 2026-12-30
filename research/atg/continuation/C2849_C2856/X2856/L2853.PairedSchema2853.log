@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.pairSchemaBound2853' does not depend on any axioms
+'ATG.PAResearch.L2781.pairSchemaModel2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.pairSchemaTotal2853' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Z2851.le_two_pow' depends on axioms: [propext, Quot.sound]
+'Z2851.finite_clock' depends on axioms: [propext, Quot.sound]

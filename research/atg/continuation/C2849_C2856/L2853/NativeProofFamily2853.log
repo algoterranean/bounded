@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.proofFamilyPR2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.proofFamilyExact2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.failureSchemaProof2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.proofFamilyTotalIff2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastProofFamilyPR2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastProofFamilyTotal2853' depends on axioms: [propext, Classical.choice, Quot.sound]

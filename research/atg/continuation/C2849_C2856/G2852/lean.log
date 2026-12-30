@@ -1,0 +1,20 @@
+research/atg/continuation/C2849_C2856/G2852/FirstMessage2852.lean:23:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C2849_C2856/G2852/FirstMessage2852.lean:23:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C2849_C2856/G2852/FirstMessage2852.lean:41:57: warning: unused variable `hbq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2849_C2856/G2852/FirstMessage2852.lean:42:5: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.FirstMessage2852.first_message' depends on axioms: [propext, Quot.sound]
+'ATG.FirstMessage2852.padded_bool' depends on axioms: [propext]
+'ATG.FirstMessage2852.both_padded' depends on axioms: [propext]
+'ATG.FirstMessage2852.quadratic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.FirstMessage2852.branch_bound' depends on axioms: [propext, Quot.sound]
+'ATG.FirstMessage2852.branch_step' depends on axioms: [propext, Quot.sound]
+'ATG.FirstMessage2852.count_recovery' depends on axioms: [propext]
+'ATG.FirstMessage2852.padded_count_recovery' depends on axioms: [propext, Quot.sound]

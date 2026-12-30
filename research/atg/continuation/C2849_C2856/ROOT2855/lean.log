@@ -1,0 +1,4 @@
+'Schedule2855.grow_mono' depends on axioms: [propext, Quot.sound]
+'Schedule2855.bounded_previous_regeneration' depends on axioms: [propext, Quot.sound]
+'Schedule2855.log_bound_all_clock' depends on axioms: [propext, Quot.sound]
+'Schedule2855.strict_stage_dependency' depends on axioms: [propext, Quot.sound]

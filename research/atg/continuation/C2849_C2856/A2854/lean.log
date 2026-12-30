@@ -1,0 +1,5 @@
+'ATG.PaperII.Indexed2854.stage_grow' depends on axioms: [propext]
+'ATG.PaperII.Indexed2854.stage_strict' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Indexed2854.stage_final' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Indexed2854.actual_indexed_select' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Indexed2854.clock_bound' depends on axioms: [propext, Quot.sound]

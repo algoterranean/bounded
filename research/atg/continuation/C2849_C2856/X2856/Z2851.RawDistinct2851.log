@@ -1,0 +1,21 @@
+research/atg/continuation/C2849_C2856/Z2851/RawDistinct2851.lean:85:23: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2849_C2856/Z2851/RawDistinct2851.lean:85:37: warning: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z2851.unique_mem' depends on axioms: [propext, Quot.sound]
+'Z2851.unique_nodup' depends on axioms: [propext, Quot.sound]
+'Z2851.unique_weight' depends on axioms: [propext, Quot.sound]
+'Z2851.sorted_weight' depends on axioms: [propext, Quot.sound]
+'Z2851.distinct_weight' depends on axioms: [propext, Quot.sound]
+'Z2851.raw_formula_weight' depends on axioms: [propext, Quot.sound]
+'Z2851.native_sparse_bound' depends on axioms: [propext, Quot.sound]

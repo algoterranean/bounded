@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.instBound2853' does not depend on any axioms
+'ATG.PAResearch.L2781.schemaClosed2853' does not depend on any axioms
+'ATG.PAResearch.L2781.schemaTruth2853' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.schemaProof2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.schemaInstancePR2853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.schemaCodePR2853' depends on axioms: [propext, Classical.choice, Quot.sound]

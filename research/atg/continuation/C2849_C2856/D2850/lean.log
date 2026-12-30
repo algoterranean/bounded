@@ -1,0 +1,4 @@
+'D2850.true_first_passes' depends on axioms: [propext, Quot.sound]
+'D2850.fresh_submitted_passes' depends on axioms: [propext, Quot.sound]
+'D2850.two_round_passes' depends on axioms: [propext, Quot.sound]
+'D2850.clock_budget' depends on axioms: [propext, Quot.sound]

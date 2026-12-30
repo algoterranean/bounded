@@ -1,0 +1,10 @@
+actual strictly 3-distinct CNF count 7 raw 532 ER 355 EF 26422 records 9
+actual strictly 3-distinct CNF count 6 raw 583 ER 363 EF 27548 records 9
+actual strictly 3-distinct CNF count 5 raw 634 ER 369 EF 28399 records 9
+actual strictly 3-distinct CNF count 0 raw 889 ER 387 EF 32267 records 9
+native proof/Val and first coefficients 4 256 712 gadget-last zero prefix controls 2448
+wrong first message adaptive best acceptance count 0 16 of 25
+wrong first message adaptive best acceptance count 1 16 of 25
+wrong first message adaptive best acceptance count 2 16 of 25
+wrong first message adaptive best acceptance count 3 16 of 25
+wrong first message adaptive best acceptance count 4 16 of 25
