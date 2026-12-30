@@ -1,0 +1,9 @@
+'ATG.PAResearch.L2645.native_guard_forced_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.native_guard_standard_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_refuted_in_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeCoverage_excludes_truePi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_allModel_excludes_barePA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

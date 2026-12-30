@@ -1,0 +1,1215 @@
+'FeasibleLowerBounds.pair_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.greedy_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.assign_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.missing_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.refute_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.refute_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.matrix_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.polynomial_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.coloring_resources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueColoring.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueColoring.paintTable_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.read_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.write_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.monFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.countFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.valFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.cliqueFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.mismatchFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.eligibleFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.word_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.standard_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.pick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.pickFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.greedyFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.compressFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.compress_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.tableFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.table_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.missingFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.scoreFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.colorsFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.batch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.colorFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FP.graphBit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.outputFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.feasible_refuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Encoding.feasible_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Sub.Matches.realize' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Loop.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Link.matches_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Link.violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Link.from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Partial.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Partial.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Rectangle.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Rectangle.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Mask.coverRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Mask.coverCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Petal.used_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Petal.blocked_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Petal.chooseTerm_spec' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Petal.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Selection.greedyTerm_spec' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Selection.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Link.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Link.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Descent.from_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Search.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Layer.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Layer.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Layers.clean_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Layers.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.index_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Matrix.at_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Compact.replace_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Compact.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Compact.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Family.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Register.read_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Reduce.output_spec' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.Reduce.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Reduce.state_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Reduce.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Observe.test_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Observe.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Observe.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Observe.active_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Simulation.singleton_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Simulation.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Simulation.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.incl_excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.finite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Layers.compressed_storage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pairs.partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Rectangle.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Rectangle.unpair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pairs.flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pairs.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pairs.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Digit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Catalogue.term_spec' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Catalogue.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Catalogue.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Avoid.term_spec' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Avoid.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Batch.log_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Batch.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Batch.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Batch.answer_spec' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.Batch.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Candidates.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Candidates.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Candidates.exact_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Candidates.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.and_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.or_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Raw.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Reduce.output_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Bank.writeback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Bank.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Combine.term_spec' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Combine.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Combine.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Combine.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Append.exact_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.History.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Fold.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Fold.term_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.output_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.pick_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.valid_banks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Signal.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Observe.view_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.GateScan.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Source.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Source.bank_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Source.bits_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Graph.test_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Graph.simple_plant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.output_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.valid_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.yes_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.miss_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Palette.no_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Palette.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Palette.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Palette.rainbow_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.color_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.negative_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Count.select_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Clean.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Clean.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Clean.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pattern.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pattern.good_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pattern.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Clean.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Demands.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Demands.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Demands.requests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Board.from_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Demands.term_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.supports_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Menu.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.row_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.menu_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.from_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Sub.together' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Definable.upto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Track.pair' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Product.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Product.Fits.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Product.Fits.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Product.Fits.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Colors.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Product.Fits.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Partial.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Partial.term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gap.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Product.fixed_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Palette.total_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pattern.agrees_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Pattern.write_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gain.factor_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gain.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gain.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gain.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Gain.factor_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Score.term_spec' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.Score.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Score.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Score.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Score.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.ColorScan.term_spec' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.ColorScan.picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.ColorScan.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.group_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.exact_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.block_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.loss_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.small_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.claim_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.start_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Binary.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Estimate.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Description.fixed_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.main_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.powers_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.read_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.fixed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Literal.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Literal.edge' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Literal.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Literal.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Wire.single_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Wire.no_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.Derives.sound' depends on axioms: [propext, Classical.choice]
+'FeasibleLowerBounds.Internal.Ground.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.law_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.Table.truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.Table.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Ground.proof_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.main_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.powers_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Laws.on_markers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Probe.comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Probe.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.num_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.str_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.prop_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.rec_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.circuit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.run_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.check_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.usize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.clip_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.put_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.main_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.BinaryWord.powers_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.lt_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.smash_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.mark_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.clip_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.put_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Induction.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.basic' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.init' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.value_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.test_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Interpretation.error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.step' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.rev_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.rev_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.underflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.overflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.Model.interp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Digits.Recursion.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.semiring' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Elementary.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Diagram.quote_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Diagram.quote_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Diagram.induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Diagram.pind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Diagram.structureOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.main_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.powers_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.Witness.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.proof_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Ordinary.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Graph.simpleTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.refutation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.fullPower_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.full_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Inputs.fullPower_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.translate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.circuit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.translate_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.refuter_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.refuter_power_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.refuter_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.refuter_power_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.explicit_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Calculus.fixed_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.Interpretation.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.Diagram.truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.proof_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Body.sub_eval' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Body.render_eval' depends on axioms: [Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Pred.truth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.close_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.induction_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.pind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.quoteTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.quoteFormula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.elementary_ind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.elementary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.naming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.stepSymbol_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.boundSymbol_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.reduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.universal' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.assertion_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.consequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fixed_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.finite_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Standard.axiom_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Standard.model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Standard.run_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.explicit_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.powers_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.finite_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.oliveira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.zero_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.FirstOrderProof.Proves.mono' depends on axioms: [propext]
+'FeasibleLowerBounds.FirstOrderProof.Proves.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_subset' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_model' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_consequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.translate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.powers_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.explicit_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Parity.Selection.split_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Selection.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Selection.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Blocks.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.greedy_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.greedy_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.request_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Signed.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.congr_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.raw_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.raw_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.raw_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.lift_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.roots_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.size_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.eventually_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.output_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.parity_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.mod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Budget.block_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Budget.petal_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Budget.inspect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Budget.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Budget.all_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Frame.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Frame.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Trace.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Trace.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Trace.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.Trace.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.Codec.cancel' depends on axioms: [propext, Classical.choice]
+'FeasibleLowerBounds.Parity.Binary.Codec.injective' depends on axioms: [propext, Classical.choice]
+'FeasibleLowerBounds.Parity.Binary.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.Size.circuit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.Size.trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.Size.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.malformed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.sqrt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.le_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.iter_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Poly.term_eval' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Restriction.Poly.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.space_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.eval_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.lift_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.derivations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Weighted.weighted_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Weighted.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Weighted.Data.proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Weighted.Plan.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Weighted.Plan.derive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Script.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Script.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Flip.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Flip.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Flip.Task.extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Flip.Task.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Incidence.double_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Incidence.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Incidence.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedPetals.greedy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedPetals.Problem.premise_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedPetals.Problem.result_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedPetals.Problem.proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.extract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.storage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.final_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.table_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.Value.exact_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.Value.condition_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.Value.exact_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.Value.table_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.normal_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.eval_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.DAG.normalize_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Parity.Binary.ac_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.term_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.Grid.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.Grid.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.Grid.find' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.before_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.current_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.future_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.Input.premise_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.Input.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Sparse.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Polarity.agrees_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarGain.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarGain.factor_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScore.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScore.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScore.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScan.invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScan.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScan.menu_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScan.complete_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PolarScan.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Project.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Project.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Project.polarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.CleanSigned.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedReduce.all_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Slot.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Request.option_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Batch.read_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Batch.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Batch.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Batch.paint_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Batch.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.request_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.slot_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Bundle.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Bundle.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Fill.retained' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Restriction.Fill.frozen' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Restriction.Fill.truth_iff' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Restriction.Fill.extendsOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Bundle.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Bundle.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.final_spec' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.final_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.History.depends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Joint.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Joint.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Joint.depends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Joint.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Joint.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Fill.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Fill.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Flip.Task.refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedOutput.test_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.SignedOutput.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.support_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.uniform_ready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Schedule.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Cube.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Cube.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Cube.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Cube.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.PackSigned.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Children.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Children.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.compile_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Patch.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Patch.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Frame.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Frame.well' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Frame.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Frame.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.error_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Network.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Chain.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Chain.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Chain.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Chain.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Chain.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.logic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.inverter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.depth_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.depth_logic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.depth_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.not_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.equations_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.wires_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.conclusion_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Feasible.l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Test.iff_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Test.of_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Test.iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Test.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Test.strEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.encode_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.tabulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.std_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.unfold_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.string' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.unaryFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.padFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.outputFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.pad_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.refuteFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.pointer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.not_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.ac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.evaluates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.mask_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.packed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.validFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.guardedFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Raw.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.premise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.eval_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.isUniversal' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Restriction.Named.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.args' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.passes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.corresponds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.fragment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Named.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.diff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.Paired.num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.Paired.str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.diff_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.lt_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.string' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.symbolFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.pairFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Agreement.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.checkFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.produced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.reportFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.replayFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.replay_report' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.replay_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Certificate.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.ac_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.TermTime.Bridge.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.collapse_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Restriction.Ordered.not_gate_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.atom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.lower_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.mismatch_iff' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.AC.depth' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.no_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.AC.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.problem43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Binary.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Binary.mismatch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Binary.no_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Binary.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.problem44_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.parity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.binary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.Circuit.pos_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.Circuit.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.Circuit.next' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Oliveira.Wide.Circuit.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.Circuit.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.size' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Oliveira.Wide.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.tag_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.bank_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.left_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.right_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.next_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.bit_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.operand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.row_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.entry_trace' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.evaluated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.coeff' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.degree' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.cast_iff' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.matches_data' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Oliveira.Wide.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.width_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.read_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.no_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.wide_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.problem44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.as_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.row_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.vertex_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.source_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.edge_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.pair_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.pair_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Row.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Row.casesOnSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Row.legal_select' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Row.select_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.valid_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.pin_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.level_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.lift_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.standard_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.unwind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.read_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.eval_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.accepts_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.DAG.counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.ac_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.parityVerified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.cliqueVerified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.value' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.row_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.Chrono.counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.binaryVerified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.next_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.values_eq' depends on axioms: [propext, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.deeper' does not depend on any axioms
+'FeasibleLowerBounds.Internal.Oliveira.Cone.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.step_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.mask_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.quick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.premise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.mismatch_iff' depends on axioms: [propext]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.computes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.no_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.iff_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Cone.problem43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.output_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Ordinary.outputVerified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Bound.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.size43_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.size44_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.sizeBinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.theorem43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.theorem44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.theorem44_binary' depends on axioms: [propext, Classical.choice, Quot.sound]

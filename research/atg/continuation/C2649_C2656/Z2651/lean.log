@@ -1,0 +1,7 @@
+'Isolation2651.selector_exact' does not depend on any axioms
+'Isolation2651.arbitrary_boundary_pind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Isolation2651.unique_bit_reconstruct' depends on axioms: [Quot.sound]
+'Isolation2651.unique_pointwise' depends on axioms: [propext, Quot.sound]
+'Isolation2651.unique_mass_bound' depends on axioms: [propext, Quot.sound]
+'Isolation2651.scaled_margin' depends on axioms: [propext, Quot.sound]
+'Isolation2651.distinct_mod_cell' does not depend on any axioms

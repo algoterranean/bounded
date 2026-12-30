@@ -1,0 +1,3 @@
+actual raw Val evaluations 60176 base witness queries 24
+affine hash cells 576 actual pair-distinct queries 576 parallel bit queries 1728 unique recovered witnesses 145
+deterministic sparse residue cells 147 unique recovered witnesses 98

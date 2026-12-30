@@ -1,0 +1,33 @@
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:17:16: error(lean.unknownIdentifier): Unknown identifier `«C».add0`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:20:8: error(lean.unknownIdentifier): Unknown identifier `«C».addS`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:25:16: error(lean.unknownIdentifier): Unknown identifier `«C».mul0`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:29:8: error(lean.unknownIdentifier): Unknown identifier `«C».mulS`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:37:32: error(lean.unknownIdentifier): Unknown identifier `«C».noZero`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:40:30: error(lean.unknownIdentifier): Unknown identifier `«C».noZero`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:41:43: error(lean.unknownIdentifier): Unknown identifier `«C».inj`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:46:50: error: unknown free variable `_fvar.1892`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:49:24: error: unknown free variable `_fvar.1892`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:61:20: error: unknown free variable `_fvar.1911`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:60:55: error: unsolved goals
+A : Arithmetic
+m n : Nat
+⊢ leP A (standardEmbed A m) (standardEmbed A n) ↔ m ≤ n
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:69:42: error: unknown free variable `_fvar.1930`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:71:28: error: unknown free variable `_fvar.1930`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:73:15: warning: `Nat.lt.step` has been deprecated: Use `Nat.lt_succ_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.step` to `Nat.lt_succ_of_lt x`).
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:90:26: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:94:26: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:104:21: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:107:45: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:109:45: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:117:20: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:128:19: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:145:19: error(lean.unknownIdentifier): Unknown identifier `P`
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:148:37: error(lean.unknownIdentifier): Unknown identifier `P`
+'ATG.PAResearch.L2653.embed_injective' depends on axioms: [sorryAx]
+'ATG.PAResearch.L2653.embed_lt' depends on axioms: [propext, sorryAx]
+'ATG.PAResearch.L2653.standard_initial_segment' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.literal_standard_absolute' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.sigma_standard_upward' depends on axioms: [propext, sorryAx, Quot.sound]

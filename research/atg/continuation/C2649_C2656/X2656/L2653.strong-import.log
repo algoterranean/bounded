@@ -1,0 +1,15 @@
+'ATG.PAResearch.L2629.badMajorant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_excludes_truePi1_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_of_no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_no_sigma_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.shifted_total' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2629.standard_escape_iff_lt_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.eventual_majorant_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.noSigmaMajorant_iff_unbounded_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_unbounded_sigma_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_least_outruns' depends on axioms: [propext, Classical.choice, Quot.sound]

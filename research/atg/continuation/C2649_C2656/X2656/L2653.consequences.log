@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2653.native_positive_nonstandard_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.native_dense_standard_bound_every_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_independent_if_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2653.barePA_positive_iff_each_guard_countermodel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

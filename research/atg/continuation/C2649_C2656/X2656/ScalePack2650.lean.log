@@ -1,0 +1,3 @@
+'D2650.scaleDigits_length' depends on axioms: [propext]
+'D2650.scaleDigits_pack' depends on axioms: [propext, Quot.sound]
+'D2650.affine_pair_split' depends on axioms: [propext, Quot.sound]

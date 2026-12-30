@@ -1,0 +1,6 @@
+'TagCover2654.mixed_cover_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TagCover2654.slot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TagCover2654.cover_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TagCover2654.reference_injective' depends on axioms: [propext, Quot.sound]
+'TagCover2654.exact_positive_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TagCover2654.actual_tag_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

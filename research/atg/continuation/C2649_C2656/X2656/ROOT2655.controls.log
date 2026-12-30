@@ -1,0 +1,4 @@
+exact tensor support DAG rows 1509840 graphs 1096 adaptive leaf slice checks 4384
+triangle integer count 6; mod2 cancellation demonstrates support rule cannot be used in F2
+actual 6-witness mixed fiber: depth2 cap1 exact recover 4 of 6 ; depth2 cap2 and depth3 cap1 cover all
+constant zero-query any-witness selector succeeds on same source, not an exact-witness decoder

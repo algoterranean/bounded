@@ -1,0 +1,12 @@
+'FeasibleLowerBounds.Internal.Oliveira.problem44_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Binary.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.binary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.lower_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_subset' depends on axioms: [propext]
+'FeasibleLowerBounds.FirstOrderProof.proof_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.Standard.axiom_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.OliveiraAudit2633.binary_pv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OliveiraAudit2633.binary_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

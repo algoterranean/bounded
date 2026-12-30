@@ -1,0 +1,298 @@
+'ATG.PAResearch.L2517.markedLengthD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.substF_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.lenD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.bitD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.termD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.divBody_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedLengthD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.termD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:734:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:734:64: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:737:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L2517.decode_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.decode_surj' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.full_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_no_one_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_zero_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.lengthRel_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model_actual_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_canonical_same' does not depend on any axioms
+'ATG.PAResearch.L2517.actual_PA_TDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_PA_BinaryTDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_named_native_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.feval_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_all_fullFormula_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_named_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1443:72: warning: This simp argument is unused:
+  mval_lenI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵r̵k̵e̵d̵F̵o̵r̵m̵u̵l̵a̵,̵M̵a̵r̵k̵e̵d̵I̵,̵e̵v̵a̵l̵_̵e̵x̵,̵e̵v̵a̵l̵_̵c̵o̵n̵j̵,̵e̵v̵a̵l̵_̵e̵q̵E̵,̵e̵v̵a̵l̵_̵b̵i̵t̵E̵,̵m̵v̵a̵l̵_̵l̵e̵n̵I̵,̵m̵v̵a̵l̵_̵s̵u̵c̵c̵,̵v̵a̵l̵_̵b̵o̵u̵n̵d̵V̵a̵r̵]̵[̲m̲a̲r̲k̲e̲d̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲M̲a̲r̲k̲e̲d̲I̲,̲ ̲e̲v̲a̲l̲_̲e̲x̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲n̲j̲,̲ ̲e̲v̲a̲l̲_̲e̲q̲E̲,̲ ̲e̲v̲a̲l̲_̲b̲i̲t̲E̲,̲ ̲m̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲a̲l̲_̲b̲o̲u̲n̲d̲V̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_marker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_marked_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1584:57: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵r̵a̵w̵I̵n̵p̵u̵t̵s̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵h̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲r̲a̲w̲I̲n̲p̲u̲t̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_full_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_native_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.assignmentP_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_SAT_assignment_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1651:38: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [subNEnv, ̲evalTerm, ̲push, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1656:22: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1657:42: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵,̵h̵1̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲,̲ ̲h̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1663:39: warning: This simp argument is unused:
+  ATGPaperIIIModEntail.evalNatTerm_generic
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵N̵E̵n̵v̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵h̵0̵,̵A̵T̵G̵P̵a̵p̵e̵r̵I̵I̵I̵M̵o̵d̵E̵n̵t̵a̵i̵l̵.̵e̵v̵a̵l̵N̵a̵t̵T̵e̵r̵m̵_̵g̵e̵n̵e̵r̵i̵c̵]̵[̲s̲u̲b̲N̲E̲n̲v̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.clockWith_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.clockTruth_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_TDec_clock_rosters' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1768:64: warning: This simp argument is unused:
+  (C0).mul0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲ ̲(̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1768:88: warning: This simp argument is unused:
+  (C0).add0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:1768:98: warning: This simp argument is unused:
+  zero_add A C0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵ ̵A̵ ̵C0, (̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2541.clockFormula_actual_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.rowD_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.extract_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.paid_clock_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.clip_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_implies_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_clock_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_terminal_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_named_PA_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.capRowD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_bound_implies_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_iff_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.divAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.div_at_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.half_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prefixD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_marked_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.cellD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.addr_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.pack_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.paid_clock_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_record_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_power_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_named_PA_exponent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.powGraphD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.powAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.altTerminalD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_PA_power_sentence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scanBody_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scanGraphD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_graph_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_boolean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_bool_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:3112:59: warning: This simp argument is unused:
+  spec
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.dand_eval, ̲Arithmetic.substF_eval, ̲h,s̵p̵e̵c̵,̵ ̲boolD_eval A P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2573.negChild_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.quantD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.checker_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.checker_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.rawCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.staticCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.terminalCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.clockCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numericD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.ordinary_assignment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numeric_sat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.half_lt_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_lt_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.length_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_sat_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_code_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_terminal_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminal_finite_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_terminal_invalid_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numericD_no_separate_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.satScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.satScan_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.scanAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.termScanChild_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.scanQ_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSizeT_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminalScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.badD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.badD_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_PA_noBad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.failure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.prefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.least_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_least_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.degreeGuard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.rowWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.all_failures_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.window_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.windowPrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.no_positive_iff_model_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_window_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2589.standard_not_covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_survivor_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_named_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_PneNP_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_positive_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_divBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_powGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:4964:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.cmpFlip_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_cmp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.bitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.termBitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_termBit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:5121:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:5121:13: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.sigma_scanGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_quantD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkerGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_satScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_terminalScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_bad_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_verdict_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_numericBad_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_numericGood_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2649_C2656/L2653/Native2653.lean:5267:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.delta_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.literalBadMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.literalLeastMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_least_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_least_complement_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.native_guard_forced_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.native_guard_standard_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_refuted_in_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeCoverage_excludes_truePi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.denseNativeGuard_allModel_excludes_barePA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

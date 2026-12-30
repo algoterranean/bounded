@@ -1,0 +1,12 @@
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:56:14: warning: `Nat.lt.step` has been deprecated: Use `Nat.lt_succ_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.step` to `Nat.lt_succ_of_lt x`).
+research/atg/continuation/C2649_C2656/L2653/NumeralAbs2653.lean:79:15: warning: `Nat.lt.step` has been deprecated: Use `Nat.lt_succ_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.step` to `Nat.lt_succ_of_lt x`).
+'ATG.PAResearch.L2653.embed_injective' depends on axioms: [propext]
+'ATG.PAResearch.L2653.embed_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.standard_initial_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.literal_standard_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.sigma_standard_upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2653.coverage_gap_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]

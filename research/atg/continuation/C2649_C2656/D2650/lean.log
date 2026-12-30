@@ -1,0 +1,9 @@
+CarryTail2650.lean:6:52: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2650.nextCarry_bound' depends on axioms: [propext, Quot.sound]
+'D2650.nextCarry_mono' depends on axioms: [propext]
+'D2650.carry_bound' depends on axioms: [propext, Quot.sound]
+'D2650.upward_persistent' depends on axioms: [propext, Quot.sound]
+'D2650.downward_initial' depends on axioms: [propext, Quot.sound]
+'D2650.bounded_changes' depends on axioms: [propext, Classical.choice, Quot.sound]

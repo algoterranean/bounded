@@ -1,0 +1,5 @@
+'ATG.G2652.Native.c_eval' does not depend on any axioms
+'ATG.G2652.Native.exact_repeat' depends on axioms: [propext]
+'ATG.G2652.Native.tree_exact' does not depend on any axioms
+'ATG.G2652.Native.repeated_oracle_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.Native.repeated_oracle_decides' depends on axioms: [propext, Quot.sound]

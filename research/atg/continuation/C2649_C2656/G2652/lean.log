@@ -1,0 +1,8 @@
+'ATG.G2652.reuse_verified' depends on axioms: [propext]
+'ATG.G2652.reuse_legal_exhaust' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.valid_reuse_finds' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.trace_mem' depends on axioms: [propext]
+'ATG.G2652.outputs_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.querySolve_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.querySolve_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.actual_query_decides' depends on axioms: [propext, Quot.sound]

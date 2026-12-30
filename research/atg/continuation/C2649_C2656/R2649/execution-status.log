@@ -1,0 +1,10 @@
+Observed completed execution exit status:
+CACHE_EXIT=0 (prior continued session: official cached Mathlib unpack)
+BUILD_EXIT=0 (candidate original OliveiraClique and Oliveira; 5094 Lake jobs)
+BINARY_EXIT=0 (independent exact binary)
+WIDE_DIRECT_EXIT=0 (independent exact original wide problem44)
+WIDE_EXIT=0 (independent exact final summary)
+AGGREGATE_EXIT=0 (original full library; 5099 Lake jobs)
+CANDIDATE_AUDIT_EXIT=0 (original Audit.lean; 913 outputs)
+SMOKE_EXIT=0 (original OliveiraSmoke.lean)
+Optional general Smoke.lean was stopped at checkpoint without a completed result and is not claimed. ParitySmoke.lean was not run in this final role; no result claimed. Neither is part of the reported 4.4 endpoint checks.

@@ -1,0 +1,4 @@
+'FiberQueries2655.reply_mem_outputs' depends on axioms: [propext]
+'FiberQueries2655.output_bound' depends on axioms: [propext, Quot.sound]
+'FiberQueries2655.reconstruction_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberQueries2655.mixed_fraction_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'SupportSlices2655.patch_le' depends on axioms: [propext]
+'SupportSlices2655.adaptive_slice_reconstruct' depends on axioms: [propext]
+'SupportSlices2655.support_add' depends on axioms: [propext]
+'SupportSlices2655.support_mul' depends on axioms: [propext]
+'SupportSlices2655.read_support' depends on axioms: [propext]
+'SupportSlices2655.one_row_support' depends on axioms: [propext]
+'SupportSlices2655.run_support' depends on axioms: [propext]
+'SupportSlices2655.run_size' depends on axioms: [propext, Quot.sound]
+'SupportSlices2655.slice_reconstruct' does not depend on any axioms
+'SupportSlices2655.slice_cost' depends on axioms: [propext, Quot.sound]

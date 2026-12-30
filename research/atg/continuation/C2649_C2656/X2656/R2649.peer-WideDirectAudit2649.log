@@ -1,0 +1,13 @@
+'FeasibleLowerBounds.Internal.Oliveira.problem44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.no_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.evaluated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.read_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.Wide.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Oliveira.wide_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OliveiraAudit2649.wide_direct_pv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OliveiraAudit2649.wide_direct_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
