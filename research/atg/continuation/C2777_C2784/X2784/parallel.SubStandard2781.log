@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.generalProv_embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sub_trace_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sub_standard_trace_numeric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sub_standard_trace_hilbert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

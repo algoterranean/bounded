@@ -1,0 +1,5 @@
+'R2777.sat_mul' depends on axioms: [propext, Quot.sound]
+'R2777.sat_mul_left_any' depends on axioms: [propext, Quot.sound]
+'R2777.sat_square_mul' depends on axioms: [propext, Quot.sound]
+'R2777.binary_cap_exact' depends on axioms: [propext, Quot.sound]
+'R2777.deadline_exact' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.sub_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normal_bound_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.transfer_boundAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.transfer_boundEx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.transfer_negAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.transfer_negEx' depends on axioms: [propext, Classical.choice, Quot.sound]

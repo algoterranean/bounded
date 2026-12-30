@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.numeral_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.numeral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.numeral_not_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.negLtState_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.numeral_not_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'ATG.PaperII.Watchdog2782.bad_false' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.bad_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.alarm_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.first_no_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.cap_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.cap_accept_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.clock_tick_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.negative_alarm_forces_growth' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Watchdog2782.positive_only_example' does not depend on any axioms

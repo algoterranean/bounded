@@ -1,0 +1,6 @@
+'Hull2783.pair_names_replay' does not depend on any axioms
+'Hull2783.cap_polynomial_bound' depends on axioms: [propext, Quot.sound]
+'Hull2783.internal_clock_bound' depends on axioms: [propext, Quot.sound]
+'Hull2783.hull_positive' does not depend on any axioms
+480 finite actual elapsed/cap numeric controls, no full deadline representation
+294 exact capped row multiplication controls

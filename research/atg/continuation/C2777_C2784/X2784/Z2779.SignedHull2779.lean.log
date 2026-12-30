@@ -1,0 +1,9 @@
+'Z2779.signed_iff' does not depend on any axioms
+'Z2779.signed_total_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2779.sign_unique' does not depend on any axioms
+'Z2779.decision_domain' does not depend on any axioms
+'Z2779.decision_total_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2779.omitted_obstructs' does not depend on any axioms
+'Z2779.omitted_blocks_dec' does not depend on any axioms
+'Z2779.composed_exponent' depends on axioms: [propext]
+'Z2779.composed_budget' depends on axioms: [propext]

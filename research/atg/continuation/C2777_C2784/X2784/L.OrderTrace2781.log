@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.orderLeafAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.orderProofLocalD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.orderProofTraceD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.OrderProvTrace_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.OrderProvTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]

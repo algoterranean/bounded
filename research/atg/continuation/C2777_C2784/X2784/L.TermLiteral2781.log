@@ -1,0 +1,1 @@
+'ATG.PAResearch.L2781.term_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

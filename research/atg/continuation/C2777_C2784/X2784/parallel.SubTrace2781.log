@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.subLeafAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.subProofLocalD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.subProofTraceD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.SubProvTrace_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.SubProvTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]

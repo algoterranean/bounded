@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.term_lift_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.ltGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.eqGuard' depends on axioms: [propext, Classical.choice, Quot.sound]

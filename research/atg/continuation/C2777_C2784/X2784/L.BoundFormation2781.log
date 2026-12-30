@@ -1,0 +1,20 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2777_C2784/L2781/BoundFormation2781.lean:29:12: warning: This simp argument is unused:
+  if_pos hi
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵i̵f̵_̵p̵o̵s̵ ̵h̵i̵,̵f̵o̵r̵m̵T̵e̵r̵m̵M̵,̵h̵i̵]̵s̲i̲m̲p̲ ̲[̲f̲o̲r̲m̲T̲e̲r̲m̲M̲,̲ ̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2777_C2784/L2781/BoundFormation2781.lean:60:67: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵x̵B̵e̵l̵o̵w̵,̵d̵l̵t̵,̵d̵a̵n̵d̵,̵l̵i̵f̵t̵T̵,̵f̵o̵r̵m̵M̵,̵f̵o̵r̵m̵T̵e̵r̵m̵M̵,̵b̵o̵u̵n̵d̵e̵d̵E̵x̵M̵,̵l̵t̵B̵o̵d̵y̵M̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵]̵[̲d̲e̲x̲B̲e̲l̲o̲w̲,̲ ̲d̲l̲t̲,̲ ̲d̲a̲n̲d̲,̲ ̲l̲i̲f̲t̲T̲,̲ ̲f̲o̲r̲m̲M̲,̲ ̲f̲o̲r̲m̲T̲e̲r̲m̲M̲,̲ ̲b̲o̲u̲n̲d̲e̲d̲E̲x̲M̲,̲ ̲l̲t̲B̲o̲d̲y̲M̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2781.raise_underN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.term_liftN_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_dexTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_dallTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.form_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]

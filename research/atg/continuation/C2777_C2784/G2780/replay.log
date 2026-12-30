@@ -1,0 +1,4 @@
+'G2780.replay_pow' depends on axioms: [propext]
+'G2780.replay_majorizes' depends on axioms: [propext, Quot.sound]
+'G2780.dominates_at_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2780.no_win_of_ground_replay' does not depend on any axioms

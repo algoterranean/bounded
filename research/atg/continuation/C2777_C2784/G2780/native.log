@@ -1,0 +1,3 @@
+'G2780.goodSearch_sound' depends on axioms: [propext, Quot.sound]
+'G2780.goodSearch_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2780.canonicalCert_size' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'D2778.env_closed' depends on axioms: [propext]
+'D2778.dag_poly_bound' depends on axioms: [propext]
+'D2778.advice_program_paid' depends on axioms: [propext, Quot.sound]
+'D2778.short_cap_paid' depends on axioms: [propext, Quot.sound]
+'D2778.witness_matrix_refuted' does not depend on any axioms
