@@ -1,0 +1,6 @@
+'ATG.PAResearch.R2617.premLookup_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.boundNodeD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.inferenceRecord_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.premLookupD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.sizeUpdateD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.inferenceD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

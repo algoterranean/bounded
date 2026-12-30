@@ -1,0 +1,10 @@
+research/atg/continuation/C2617_C2624/L2621/SigmaChecker2621.lean:46:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2617_C2624/L2621/SigmaChecker2621.lean:46:13: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.sigma_scanGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_quantD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkerGraph' depends on axioms: [propext, Classical.choice, Quot.sound]

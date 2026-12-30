@@ -1,0 +1,66 @@
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2589.standard_not_covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_survivor_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_named_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_PneNP_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_positive_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY Totalization2597
+'ATG.PAResearch.L2597.noWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_modelTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_covers_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.no_standard_escape_of_PneNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.old_escape_iff_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PaidGraph2597
+'ATG.PAResearch.L2597.paidLeastWindow' does not depend on any axioms
+'ATG.PAResearch.L2597.positive_of_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.pair_of_PneNP_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PaidEval2597
+'ATG.PAResearch.L2597.std_le' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2597.failure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_standard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY GuardedTruth2597
+'ATG.PAResearch.L2597.paidMin' does not depend on any axioms
+'ATG.PAResearch.L2597.guard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.guarded_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_escape_guard_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ArithmeticUltra2613
+'ATG.PAResearch.L2613.mk_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.term_los' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.formula_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAUltra2613
+'ATG.PAResearch.L2613.lift_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.step_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.ultra_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY AllGuards2613
+'ATG.PAResearch.L2613.joinedTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.joinedMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.finite_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.guard_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_guards_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY Pi1Guard2613
+research/atg/continuation/C2609_C2616/L2613/Pi1Guard2613.lean:73:53: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+research/atg/continuation/C2609_C2616/L2613/Pi1Guard2613.lean:139:48: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L2613.assign_tail' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.assign_inner' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.allK_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.capEx_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.counter_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.universal_iff_noCounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_paid_universals_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PurePi12613
+'ATG.PAResearch.L2613.purePaid' does not depend on any axioms
+'ATG.PAResearch.L2613.actual_truePi1_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.actual_truePi1_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY EscapeExact2613
+'ATG.PAResearch.L2613.coverage_body_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.coverage_sentence_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.paid_escape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

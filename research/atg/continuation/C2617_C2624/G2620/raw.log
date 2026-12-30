@@ -1,0 +1,3 @@
+'ATG.G2620.unpack_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.actual_marked_witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.actual_first_native_witness_locator' depends on axioms: [propext, Classical.choice, Quot.sound]

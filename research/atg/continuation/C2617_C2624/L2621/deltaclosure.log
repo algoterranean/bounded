@@ -1,0 +1,7 @@
+research/atg/continuation/C2617_C2624/L2621/DeltaClosure2621.lean:15:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.delta_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dex' depends on axioms: [propext, Classical.choice, Quot.sound]

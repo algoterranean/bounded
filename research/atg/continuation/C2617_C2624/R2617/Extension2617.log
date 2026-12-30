@@ -1,0 +1,7 @@
+'ATG.PAResearch.R2617.literalLookup_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.literalLookup_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.literalAtD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.extensionRecord_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.extensionRecord_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.litAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.extensionD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

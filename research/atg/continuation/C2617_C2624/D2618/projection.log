@@ -1,0 +1,5 @@
+research/atg/continuation/C2617_C2624/D2618/ProjInstr2618.lean:44:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'D2618.projection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2618.source_open_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

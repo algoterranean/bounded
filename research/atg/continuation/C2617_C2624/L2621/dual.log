@@ -1,0 +1,10 @@
+research/atg/continuation/C2617_C2624/L2621/SigmaDual2621.lean:17:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.cmpFlip_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_cmp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.bitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.termBitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_termBit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bool' depends on axioms: [propext, Classical.choice, Quot.sound]

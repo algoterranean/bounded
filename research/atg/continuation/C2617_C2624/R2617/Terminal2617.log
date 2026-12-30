@@ -1,0 +1,48 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/R2617/Terminal2617.lean:49:12: error: invalid `▸` notation, expected result type of cast is 
+  KeyLookup A P G K (lineAt A P la lc i) (numA A 3) (A.succ root) A.zero A.zero
+however, the equality 
+  hj
+of type 
+  (expanded A ⋯).teval (push j (push i ρ)) (PATerm.var 0) =
+    (expanded A ⋯).beta ((expanded A ⋯).teval (push j (push i ρ)) (PATerm.var 6))
+      ((expanded A ⋯).teval (push j (push i ρ)) (PATerm.var 7))
+      ((expanded A ⋯).teval (push j (push i ρ)) (PATerm.var 1))
+does not contain the expected result type on either the left or the right hand side
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/R2617/Terminal2617.lean:50:28: error: Application type mismatch: The argument
+  hk
+has type
+  KeyLookup A P G K (lineAt A P la lc i) (numA A 3) (A.succ root) A.zero A.zero
+but is expected to have type
+  (expanded A ⋯).feval (push ?m.126 (push i ρ))
+    (keyLookupD (PATerm.var 9) (PATerm.var 0) (numT 3) (PATerm.var 8).succ PATerm.zero PATerm.zero fun k =>
+      PATerm.var (k + 10))
+in the application
+  ⟨?m.131, hk⟩
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/R2617/Terminal2617.lean:50:24: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.130 = ?m.130
+but is expected to have type
+  (expanded A ⋯).teval (push ?m.126 (push i ρ)) (PATerm.var 0) =
+    (expanded A ⋯).beta ((expanded A ⋯).teval (push ?m.126 (push i ρ)) (PATerm.var 6))
+      ((expanded A ⋯).teval (push ?m.126 (push i ρ)) (PATerm.var 7))
+      ((expanded A ⋯).teval (push ?m.126 (push i ρ)) (PATerm.var 1))
+in the application
+  And.intro rfl
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/R2617/Terminal2617.lean:46:62: warning: This simp argument is unused:
+  keyLookupD_eval A P _ G _ _ _ _ _ _ _ (hg _)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵d̵a̵n̵d̵_̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵d̵b̵e̵t̵a̵_̵e̵v̵a̵l̵[̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲d̲a̲n̲d̲_̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲d̲b̲e̲t̲a̲_̲e̲v̲a̲l̲ E H̵,̵k̵e̵y̵L̵o̵o̵k̵u̵p̵D̵_̵e̵v̵a̵l̵H̲,̲ ̲n̲u̲m̲T̲_̲e̲v̲a̲l̲ A P̵ ̵_̵ ̵G̵ ̵_̵ ̵_̵ ̵_̵ ̵_̵ ̵_̵ ̵_̵ ̵_̵ ̵(̵h̵g̵ ̵_̵)̵,̵n̵u̵m̵T̵_̵e̵v̵a̵l̵ ̵A̵ ̵P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/R2617/Terminal2617.lean:46:107: warning: This simp argument is unused:
+  numT_eval A P
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.dand_eval, ̲Arithmetic.dbeta_eval E H,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲keyLookupD_eval A P _ G _ _ _ _ _ _ _ (hg _),̵n̵u̵m̵T̵_̵e̵v̵a̵l̵ ̵A̵ ̵P̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.R2617.terminalRecord_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2617.terminalD_eval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

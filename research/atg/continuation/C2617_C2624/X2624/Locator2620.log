@@ -1,0 +1,49 @@
+ATG.G2620.bisect.induct (A : Nat → Bool) (motive : Nat → Nat → Prop)
+  (case1 :
+    ∀ (lo hi : Nat),
+      lo + 1 < hi →
+        have mid := (lo + hi) / 2;
+        A mid = true → motive mid hi → motive lo hi)
+  (case2 :
+    ∀ (lo hi : Nat),
+      lo + 1 < hi →
+        have mid := (lo + hi) / 2;
+        ¬A mid = true → motive lo mid → motive lo hi)
+  (case3 : ∀ (lo hi : Nat), ¬lo + 1 < hi → motive lo hi) (lo hi : Nat) : motive lo hi
+'ATG.G2620.bisect_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.bisect_transition' depends on axioms: [propext, Quot.sound]
+ATG.G2620.scan.induct (A : Nat → Bool) (n : Nat) (motive : Nat → Prop)
+  (case1 :
+    ∀ (x : Nat),
+      have lo := prev x;
+      n ≤ lo → motive x)
+  (case2 :
+    ∀ (x : Nat),
+      have lo := prev x;
+      have hi := min n (2 ^ x);
+      ¬n ≤ lo → A hi = false → motive x)
+  (case3 :
+    ∀ (x : Nat),
+      have lo := prev x;
+      have hi := min n (2 ^ x);
+      ¬n ≤ lo → ¬A hi = false → n ≤ 2 ^ x → motive x)
+  (case4 :
+    ∀ (x : Nat),
+      have lo := prev x;
+      have hi := min n (2 ^ x);
+      ¬n ≤ lo → ¬A hi = false → ¬n ≤ 2 ^ x → motive (x + 1) → motive x)
+  (j : Nat) : motive j
+'ATG.G2620.scan_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.scan_transition' depends on axioms: [propext, Quot.sound]
+'ATG.G2620.locate_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/G2620/Locator2620.lean:117:14: warning: This simp argument is unused:
+  hq
+
+Hint: Omit it from the simp argument list.
+  simp [hq̵,̵h̵e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2620.scan_clip_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.locate_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.first_false_power_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.locate_first_false_power' depends on axioms: [propext, Classical.choice, Quot.sound]

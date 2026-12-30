@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/G2620/PowerWitness2620.lean:45:5: warning: unused variable `hM`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2617_C2624/G2620/PowerWitness2620.lean:65:51: warning: unused variable `hM`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2620.witness_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.sentinel_locator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2620.localPredicate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

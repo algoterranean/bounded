@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2621.literalSigma2Matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_PA_pureSigma2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

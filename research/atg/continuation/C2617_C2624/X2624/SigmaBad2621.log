@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2621.sigma_satScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_terminalScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_bad_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2621.subst_lift' depends on axioms: [propext]
+'ATG.PAResearch.L2621.substLiteral' depends on axioms: [propext]
+'ATG.PAResearch.L2621.normalizeBounded' depends on axioms: [propext]

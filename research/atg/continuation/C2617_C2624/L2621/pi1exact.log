@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2621.delta_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.toPureBounded' does not depend on any axioms
+'ATG.PAResearch.L2621.universal_paid_to_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.purePi1_iff_paidUniversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.paid_escape_truePi1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

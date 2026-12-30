@@ -1,0 +1,6 @@
+'ATG.G2604.ell_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.ell_add_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.ell_mul_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.ell_sub_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.ell_div_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.ell_seed_two' depends on axioms: [propext, Classical.choice, Quot.sound]

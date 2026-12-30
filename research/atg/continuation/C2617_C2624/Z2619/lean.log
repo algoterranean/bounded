@@ -1,0 +1,7 @@
+'Padding2619.cubic_margin' does not depend on any axioms
+'Padding2619.exponential_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Padding2619.filler_true' depends on axioms: [propext]
+'Padding2619.pad_eval' depends on axioms: [propext]
+'Padding2619.project_conj' depends on axioms: [propext, Quot.sound]
+'Padding2619.projection_hard' does not depend on any axioms
+'Padding2619.cumulative_cover' does not depend on any axioms

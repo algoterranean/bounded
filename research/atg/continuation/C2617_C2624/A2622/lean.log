@@ -1,0 +1,21 @@
+research/atg/continuation/C2617_C2624/A2622/Weighted.lean:34:48: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵a̵,̵h̵b̵,̵h̵n̵e̵g̵]̵[̲h̲b̲,̲ ̲h̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2617_C2624/A2622/Weighted.lean:34:51: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵a̵,̵h̵b̵,̵h̵n̵e̵g̵]̵[̲h̲a̲,̲ ̲h̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.Weighted2622.common_zero_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Weighted2622.card_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Weighted2622.onehot_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Weighted2622.weighted_enabled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Weighted2622.bool_coeff_nonzero' depends on axioms: [propext]
+'ATG.Weighted2622.two_suffix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Weighted2622.bit_weight' depends on axioms: [propext]

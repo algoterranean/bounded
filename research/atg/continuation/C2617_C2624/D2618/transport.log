@@ -1,0 +1,7 @@
+'D2618.actual_cut_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2618.actual_cut_local_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2618.normalization_sem' depends on axioms: [propext, Quot.sound]
+'D2618.instrCap_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2618.standard_normalization_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2618.model_compact_equiv' depends on axioms: [propext, Quot.sound]
+'D2618.local_compact_equiv' depends on axioms: [propext, Quot.sound]

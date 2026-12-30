@@ -1,0 +1,4 @@
+'ATG.PaidAdaptive2623.closeAll_elim' depends on axioms: [propext, Quot.sound]
+'ATG.PaidAdaptive2623.strict_prefix_total' depends on axioms: [propext, Quot.sound]
+'ATG.PaidAdaptive2623.replay_eq' does not depend on any axioms
+'ATG.PaidAdaptive2623.trace_eq' does not depend on any axioms
