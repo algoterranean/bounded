@@ -1,0 +1,30 @@
+VERIFIED RUP p2_weighted.er.json records 497 extensions 158 rup 97 taut 242 explicit binary resolutions 253 weakenings 40
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/p2_weighted.expanded.er.json records 693 clauses 1009
+VERIFIED EXPANDED p2_weighted.expanded.er.json records 693 clauses 1009
+VERIFIED RUP p3_weighted.er.json records 682 extensions 262 rup 115 taut 305 explicit binary resolutions 367 weakenings 41
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/p3_weighted.expanded.er.json records 975 clauses 1499
+VERIFIED EXPANDED p3_weighted.expanded.er.json records 975 clauses 1499
+VERIFIED RUP composition_k2.er.json records 125 extensions 67 rup 35 taut 23 explicit binary resolutions 113 weakenings 18
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/composition_k2.expanded.er.json records 221 clauses 355
+VERIFIED EXPANDED composition_k2.expanded.er.json records 221 clauses 355
+VERIFIED RUP p2_power_k3.er.json records 822 extensions 246 rup 574 taut 2 explicit binary resolutions 2227 weakenings 311
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/p2_power_k3.expanded.er.json records 2786 clauses 3278
+VERIFIED EXPANDED p2_power_k3.expanded.er.json records 2786 clauses 3278
+VERIFIED RUP p3_power_k3.er.json records 1661 extensions 570 rup 1089 taut 2 explicit binary resolutions 5186 weakenings 597
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/p3_power_k3.expanded.er.json records 6355 clauses 7495
+VERIFIED EXPANDED p3_power_k3.expanded.er.json records 6355 clauses 7495
+VERIFIED RUP merged_chain.er.json records 1320 extensions 408 rup 388 taut 524 explicit binary resolutions 1125 weakenings 206
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/merged_chain.expanded.er.json records 2263 clauses 3088
+VERIFIED EXPANDED merged_chain.expanded.er.json records 2263 clauses 3088
+VERIFIED RUP direct_chain.er.json records 5 extensions 1 rup 4 taut 0 explicit binary resolutions 9 weakenings 0
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/direct_chain.expanded.er.json records 10 clauses 21
+VERIFIED EXPANDED direct_chain.expanded.er.json records 10 clauses 21
+VERIFIED RUP merged_chain.er.json.identity.json records 1309 extensions 408 rup 377 taut 524 explicit binary resolutions 1091 weakenings 197
+VERIFIED EXPANDED /tmp/tmp.CteeOTA9Im/merged.identity.expanded.er.json records 2220 clauses 3036
+VERIFIED EXPANDED merged_chain.identity.expanded.er.json records 2220 clauses 3036
+DETACHED RING CHECK p2_weighted.er.json.ring.json all source lines 209 terminal dependency lines 116 ER records 497 bytes 15248
+VERIFIED RUP /tmp/tmp.CteeOTA9Im/p2.er.json records 497 extensions 158 rup 97 taut 242 explicit binary resolutions 253 weakenings 40
+DETACHED RING CHECK p3_power_k3.er.json.ring.json all source lines 81 terminal dependency lines 81 ER records 1661 bytes 366276
+VERIFIED RUP /tmp/tmp.CteeOTA9Im/p3.er.json records 1661 extensions 570 rup 1089 taut 2 explicit binary resolutions 5186 weakenings 597
+PASS actual CNF exact 9 clauses; no-input identity trace exact prefix 1309 records; both explicit receipt units resolved; both scalar terminals in dependency DAG 930 clause nodes
+PASS exact free-interface countermodels for omission of either place, lower precision and every lower power

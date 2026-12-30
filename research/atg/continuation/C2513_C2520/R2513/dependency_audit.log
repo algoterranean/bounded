@@ -1,0 +1,2 @@
+PASS actual CNF exact 9 clauses; no-input identity trace exact prefix 1309 records; both explicit receipt units resolved; both scalar terminals in dependency DAG 930 clause nodes
+PASS exact free-interface countermodels for omission of either place, lower precision and every lower power

@@ -1,0 +1,5 @@
+'Z2515.oldBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2515.existentialReflection' does not depend on any axioms
+'Z2515.specializedNegation' does not depend on any axioms
+'Z2515.boundaryOfSameDomain' does not depend on any axioms
+'Z2515.skippedBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]

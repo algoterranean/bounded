@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2517.div_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_no_one_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

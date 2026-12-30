@@ -1,0 +1,6 @@
+'AffineCore.ie_union' depends on axioms: [propext]
+'AffineCore.common_implies_pairs' does not depend on any axioms
+'AffineCore.remove_contained' depends on axioms: [propext]
+'AffineCore.actual_transport' does not depend on any axioms
+'AffineCore.expectation_choice' depends on axioms: [propext, Quot.sound]
+'AffineCore.positive_prefix_choice' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+DETACHED RING CHECK p3_weighted.er.json.ring.json all source lines 209 terminal dependency lines 139 ER records 682 bytes 23141
+VERIFIED RUP /tmp/tmp.vSWPTlGowF/p3.er.json records 682 extensions 262 rup 115 taut 305 explicit binary resolutions 367 weakenings 41
+DETACHED RING CHECK p2_power_k3.er.json.ring.json all source lines 81 terminal dependency lines 81 ER records 822 bytes 106508
+VERIFIED RUP /tmp/tmp.vSWPTlGowF/p2.er.json records 822 extensions 246 rup 574 taut 2 explicit binary resolutions 2227 weakenings 311
+p2_weighted own terminal active, cross-place row-zero proof not used [(69, 10), (162, 14)]
+p3_weighted own terminal active, cross-place row-zero proof not used [(69, 10), (162, 14)]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2517.div_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_zero_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.lengthRel_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model_actual_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2517.markedLengthD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

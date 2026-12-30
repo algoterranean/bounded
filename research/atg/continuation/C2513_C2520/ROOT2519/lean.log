@@ -1,0 +1,3 @@
+'Committee.zero_fold' depends on axioms: [propext]
+'Committee.committee_of_selected_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Committee.represented_linear_zero' depends on axioms: [propext, Quot.sound]

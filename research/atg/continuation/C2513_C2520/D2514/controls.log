@@ -1,0 +1,2 @@
+PASS projection 180, count 132, prefix 3270, actual raw witness 96, expectation witnesses 75, actual grouped transport 216; two 256-bit sparse-overlap exact examples
+PASS actual 256-free-bit dense-affine CNF: 2849482 raw bytes, 521 witness bits, 31 disjoint forbidden flats, exact count 2^251.

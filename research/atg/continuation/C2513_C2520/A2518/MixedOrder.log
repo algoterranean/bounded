@@ -1,0 +1,4 @@
+'ATG.MixedOrder2518.lcomb_zero' depends on axioms: [propext]
+'ATG.MixedOrder2518.dependency_zero' depends on axioms: [propext, Quot.sound]
+'ATG.MixedOrder2518.nonzero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MixedOrder2518.extract_sound' does not depend on any axioms

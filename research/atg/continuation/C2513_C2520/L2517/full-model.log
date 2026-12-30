@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2517.termD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model' depends on axioms: [propext, Classical.choice, Quot.sound]

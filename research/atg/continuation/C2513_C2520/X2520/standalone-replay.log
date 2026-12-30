@@ -1,0 +1,65 @@
+=== R2513/Precision2513.lean ===
+'ATG.Precision2513.weight_expand' depends on axioms: [propext, Quot.sound]
+'ATG.Precision2513.insufficient_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Precision2513.sufficient_power' depends on axioms: [propext, Quot.sound]
+'ATG.Precision2513.hidden_at_other' depends on axioms: [propext]
+'ATG.Precision2513.lower_own_hidden' depends on axioms: [propext]
+'ATG.Precision2513.exact_two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Precision2513.exact_height' depends on axioms: [propext, Quot.sound]
+=== D2514/AffineCore.lean ===
+'AffineCore.ie_union' depends on axioms: [propext]
+'AffineCore.common_implies_pairs' does not depend on any axioms
+'AffineCore.remove_contained' depends on axioms: [propext]
+'AffineCore.actual_transport' does not depend on any axioms
+'AffineCore.expectation_choice' depends on axioms: [propext, Quot.sound]
+'AffineCore.positive_prefix_choice' depends on axioms: [propext, Quot.sound]
+=== Z2515/Generic2515.lean ===
+'Z2515.oldBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2515.existentialReflection' does not depend on any axioms
+'Z2515.specializedNegation' does not depend on any axioms
+'Z2515.boundaryOfSameDomain' does not depend on any axioms
+'Z2515.skippedBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== G2516/GradeForcing2516.lean ===
+G2516/GradeForcing2516.lean:138:6: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PA2516.H_ge_square' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_ge_self' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_ge2' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_growth' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_tail_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_alt_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_succ' depends on axioms: [propext]
+'ATG.PA2516.H_mono' does not depend on any axioms
+'ATG.PA2516.forced_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.double_jump' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.altEval_iff' does not depend on any axioms
+'ATG.PA2516.final_jump' does not depend on any axioms
+'ATG.PA2516.iterate_lower' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.all_jumps' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.exact_grade_lower' depends on axioms: [propext, Quot.sound]
+=== A2518/MixedOrder.lean ===
+'ATG.MixedOrder2518.lcomb_zero' depends on axioms: [propext]
+'ATG.MixedOrder2518.dependency_zero' depends on axioms: [propext, Quot.sound]
+'ATG.MixedOrder2518.nonzero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MixedOrder2518.extract_sound' does not depend on any axioms
+=== ROOT2519/Committee.lean ===
+'Committee.zero_fold' depends on axioms: [propext]
+'Committee.committee_of_selected_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Committee.represented_linear_zero' depends on axioms: [propext, Quot.sound]
+=== D2514/affine_controls.py ===
+PASS projection 180, count 132, prefix 3270, actual raw witness 96, expectation witnesses 75, actual grouped transport 216; two 256-bit sparse-overlap exact examples
+PASS actual 256-free-bit dense-affine CNF: 2849482 raw bytes, 521 witness bits, 31 disjoint forbidden flats, exact count 2^251.
+=== G2516/controls.py ===
+Depth-one forced threshold checks: 393
+Actual alternating truth threshold checks: 1411
+Concrete recurrence and growth checks: 35
+Naive exhaustive-clock counterexample scale checks: 63
+=== A2518/controls.py ===
+mixed-order exact finite identities and witness searches 64
+literal historical Val entries 72 exact mixed-order SAT/UNSAT witness tests 12
+recursive zero checks 2512 paid dependency checks 2209
+=== ROOT2519/controls.py ===
+Actual marked rows 94, affine parameter bits 172, actual independent row basis 44.
+Literal failure/Val polynomial controls 96256; candidate committee hits 1024, full success 0.

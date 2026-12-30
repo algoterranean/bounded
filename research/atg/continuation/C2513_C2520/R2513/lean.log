@@ -1,0 +1,7 @@
+'ATG.Precision2513.weight_expand' depends on axioms: [propext, Quot.sound]
+'ATG.Precision2513.insufficient_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Precision2513.sufficient_power' depends on axioms: [propext, Quot.sound]
+'ATG.Precision2513.hidden_at_other' depends on axioms: [propext]
+'ATG.Precision2513.lower_own_hidden' depends on axioms: [propext]
+'ATG.Precision2513.exact_two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Precision2513.exact_height' depends on axioms: [propext, Quot.sound]

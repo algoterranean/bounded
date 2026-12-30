@@ -1,0 +1,4 @@
+Depth-one forced threshold checks: 393
+Actual alternating truth threshold checks: 1411
+Concrete recurrence and growth checks: 35
+Naive exhaustive-clock counterexample scale checks: 63

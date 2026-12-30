@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2517.decode_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_len' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_surj' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.full_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
