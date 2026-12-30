@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2745_C2752/L2749/BoundedLeaves2749.lean:80:52: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2749.boundedAll_standard' depends on axioms: [propext]
+'ATG.PAResearch.L2749.bound_base_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.bound_step_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.boundedLeaves_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.boundedLeaf_standard_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.boundedLeaf_standard_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]

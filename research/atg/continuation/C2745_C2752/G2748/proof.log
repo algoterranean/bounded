@@ -1,0 +1,4 @@
+'ATG.G2748.Proof.eliminate' depends on axioms: [propext]
+'ATG.G2748.Proof.substitute_and_remove' depends on axioms: [propext]
+'ATG.G2748.Proof.remove_first' depends on axioms: [propext]
+'ATG.G2748.Proof.substitute_first' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'D2746.shifted_getD' depends on axioms: [propext, Quot.sound]
+'D2746.shifted_run' depends on axioms: [propext, Quot.sound]
+'D2746.hardwired_data_source' depends on axioms: [propext, Quot.sound]
+'D2746.source_wire_value' depends on axioms: [propext, Quot.sound]
+'D2746.selected_before' depends on axioms: [propext, Quot.sound]
+'D2746.selected_exact' depends on axioms: [propext, Quot.sound]
+'D2746.transcript_step' does not depend on any axioms
+'D2746.transcript_all' depends on axioms: [propext]

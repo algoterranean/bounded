@@ -1,0 +1,9 @@
+'Hybrid2751.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.hybrid_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.exact_one_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.unique_good_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.bit_reconstruct' depends on axioms: [Quot.sound]
+'Hybrid2751.exact_range_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+70 complete affine hash pairwise-independence tables
+28000 actual irregular-map hash trials, 6806 exact unique-seed reconstructions, 5 contaminations
+8192 exact finite iteration/hybrid computations

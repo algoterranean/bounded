@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+B=$(cd "$(dirname "$0")/../../../../.." && pwd)
+D=$(cd "$(dirname "$0")" && pwd)
+export LEAN_PATH=$(find "$B/.replication/mathlib4/.lake" -path '*/build/lib/lean' -type d | paste -sd:)
+cd "$D"
+"$B/../toolchains/lean-4.26.0-linux/bin/lean" Hybrid2751.lean
+python controls.py

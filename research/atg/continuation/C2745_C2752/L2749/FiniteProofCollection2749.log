@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2749.rowQ_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2749.rowProofsSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.collectSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.rowProofs_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.coverRows_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.collect_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.finite_collect' depends on axioms: [propext, Classical.choice, Quot.sound]

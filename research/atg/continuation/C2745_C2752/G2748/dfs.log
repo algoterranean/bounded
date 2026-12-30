@@ -1,0 +1,5 @@
+'ATG.G2748.DFS.refs_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2748.DFS.tags_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2748.DFS.labels_exact' depends on axioms: [propext]
+'ATG.G2748.DFS.parse_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2748.DFS.encoding_injective' depends on axioms: [propext, Quot.sound]

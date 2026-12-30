@@ -1,0 +1,12 @@
+research/atg/continuation/C2745_C2752/R2745/UniqueSeed2745.lean:44:13: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2745_C2752/R2745/UniqueSeed2745.lean:66:47: warning: unused variable `hJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2745.survives_iff' depends on axioms: [propext]
+'R2745.unique_bits' does not depend on any axioms
+'R2745.unique_seed_recovery' depends on axioms: [propext, Quot.sound]
+'R2745.unique_target' does not depend on any axioms
+'R2745.sum_domination' depends on axioms: [propext, Quot.sound]
+'R2745.weighted_error_budget' depends on axioms: [propext]

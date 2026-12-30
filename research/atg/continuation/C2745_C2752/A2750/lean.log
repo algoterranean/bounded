@@ -1,0 +1,10 @@
+'A2750.row_dichotomy' does not depend on any axioms
+'A2750.proof_complement' does not depend on any axioms
+'A2750.complete_cons' does not depend on any axioms
+'A2750.complete_length' does not depend on any axioms
+'A2750.complete_each' depends on axioms: [propext]
+'A2750.complete_range_complement' depends on axioms: [propext]
+'A2750.complete_impossible' depends on axioms: [propext]
+'A2750.row_width' depends on axioms: [propext, Quot.sound]
+'A2750.table_width' depends on axioms: [propext, Quot.sound]
+'A2750.fixed_coefficient_exceeded' does not depend on any axioms

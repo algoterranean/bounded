@@ -1,0 +1,6 @@
+'Hybrid2751.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.hybrid_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.exact_one_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.unique_good_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hybrid2751.bit_reconstruct' depends on axioms: [Quot.sound]
+'Hybrid2751.exact_range_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

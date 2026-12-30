@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2749.bound_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.bodyMap_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2749.boundState_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.bounded_all_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.qf_bounded_all_true' depends on axioms: [propext, Classical.choice, Quot.sound]

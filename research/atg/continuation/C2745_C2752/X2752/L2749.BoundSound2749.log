@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2749.bound_new_leaf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.bound_trace_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2749.bound_standard_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

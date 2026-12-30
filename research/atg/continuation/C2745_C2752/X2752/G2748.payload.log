@@ -1,0 +1,4 @@
+'ATG.G2748.Payload.payload_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2748.Payload.payload_bound' depends on axioms: [propext]
+'ATG.G2748.Payload.actual_payload_read' depends on axioms: [propext, Quot.sound]
+'ATG.G2748.Payload.exponent_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

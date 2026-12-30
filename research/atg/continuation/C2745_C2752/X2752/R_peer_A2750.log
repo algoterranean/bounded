@@ -1,0 +1,21 @@
+NOTE.md: OK
+CompleteTable2750.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+'A2750.row_dichotomy' does not depend on any axioms
+'A2750.proof_complement' does not depend on any axioms
+'A2750.complete_cons' does not depend on any axioms
+'A2750.complete_length' does not depend on any axioms
+'A2750.complete_each' depends on axioms: [propext]
+'A2750.complete_range_complement' depends on axioms: [propext]
+'A2750.complete_impossible' depends on axioms: [propext]
+'A2750.row_width' depends on axioms: [propext, Quot.sound]
+'A2750.table_width' depends on axioms: [propext, Quot.sound]
+'A2750.fixed_coefficient_exceeded' does not depend on any axioms
+LEAN_EXIT 0
+Actual marked Cook CNF for toy G(s)=s||0: 128 raw assignment comparisons, 8 real preimages, 8 actual signed EF proofs, 16 corrupt/positive-target rejections.
+Literal complete table 109920 logical bits, max payload 6964; cap formula exact.
+CONTROL_EXIT 0
+
+Independent mathematical review: ABMP Theorem 4 (https://mathweb.ucsd.edu/~sbuss/ResearchWeb/kproveApprox/MFCSfinal.pdf, pp.7–8) requires NP not contained in P/poly, polynomial additive disjoint-conjunction upper bound, exact restriction lower bound, and MAX proof length smooth super-polynomial growth. Authors state properties 1a,b for EF. Role derives smooth growth via uniform stretched-exponential lower bound on ordinary symbol/physical proof size and ordinary truth-table proof upper bound. Choose D with beta D>d+1, and ABMP's strict exponent interval endpoint by taking an upper constant D+1. Scope symbol metric; physical alternative encodings need explicit metric transport. Demi-bit actual range-complement exact soundness supplies NP not contained in P/poly. Complete table negative identity is true universal-open because ordinary accepted table would give forbidden deterministic target-index ND proof search. In the conditional T2+U model the LogLog carrier pays polynomial in 2^n bits, bounded existential table prefix induction can append a represented seed or EF proof row, and then violates that true identity. This requires full bounded induction as stated, actual fixed uniform G/Cook/checker and both paid table and numerical cap; no arbitrary-model contradiction with earlier positive model theorem. Thus conditional payment obstruction scope is sound; no new 5.14/5.15 unprovability.
