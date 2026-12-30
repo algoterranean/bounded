@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.literalNextExact3109' depends on axioms: [propext]
+'ATG.PAResearch.L2781.literalTimeSpan3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.parserTimeMono3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalTokenOrder3109' depends on axioms: [propext, Classical.choice, Quot.sound]

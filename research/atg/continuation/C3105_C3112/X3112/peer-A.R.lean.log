@@ -1,0 +1,7 @@
+'ChainAlias3105.evalGate_valid' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.evalChain_valid' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.gate_width' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_width' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_project' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_lift' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_marked_iff' depends on axioms: [propext, Quot.sound]

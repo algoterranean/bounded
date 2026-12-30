@@ -1,0 +1,5 @@
+'ATG.C3107.rect_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3107.normalized_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3107.normalized_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3107.minor1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3107.minor1_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

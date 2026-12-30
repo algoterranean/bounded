@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.clauseCloseUnique3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clauseLengthUnique3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,11 @@
+'A3110.masks_iff' depends on axioms: [propext, Quot.sound]
+'A3110.txn_guard_iff' depends on axioms: [propext, Quot.sound]
+'A3110.checked_schedule' depends on axioms: [propext, Quot.sound]
+'A3110.first_bad_exact' depends on axioms: [propext, Quot.sound]
+'A3110.guard_reject_produces_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3110.mask_count' depends on axioms: [propext]
+'A3110.nonlinear_block' depends on axioms: [propext]
+'A3110.nonlinear_block_not_affine' depends on axioms: [propext]
+'A3110.malformed_block_rejected' depends on axioms: [propext]
+'A3110.actual_nonlinear_fallback' depends on axioms: [propext, Classical.choice, Quot.sound]
+0

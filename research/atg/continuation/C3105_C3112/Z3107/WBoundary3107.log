@@ -1,0 +1,2 @@
+'ATG.C3107.W_not_two' depends on axioms: [propext, Quot.sound]
+'ATG.C3107.W_three' depends on axioms: [propext]

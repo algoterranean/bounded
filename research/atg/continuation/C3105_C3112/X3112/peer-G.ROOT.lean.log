@@ -1,0 +1,11 @@
+'Root3111.neg_true_iff' depends on axioms: [propext, Quot.sound]
+'Root3111.unit_sound' depends on axioms: [propext, Quot.sound]
+'Root3111.conflict_sound' depends on axioms: [propext, Quot.sound]
+'Root3111.refute_sound' depends on axioms: [propext, Quot.sound]
+'Root3111.rup_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3111.derive_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3111.header_tautology' depends on axioms: [propext, Quot.sound]
+'Root3111.physical_extension_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3111.physical_extension_project' depends on axioms: [propext, Quot.sound]
+'Root3111.marked_physical_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+0

@@ -1,0 +1,5 @@
+'G3108.chain_marked_iff' depends on axioms: [propext, Quot.sound]
+'G3108.chain_prefix' depends on axioms: [propext, Quot.sound]
+'G3108.forced_gate' depends on axioms: [propext, Quot.sound]
+'G3108.extension_check_iff' depends on axioms: [propext, Quot.sound]
+'G3108.marked_coherent_iff' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+accepted actual Q 0 raw 1626 width 4 trace 3329 checked unit/conflict steps 8
+accepted actual Q 7 raw 2640 width 10 trace 5357 checked unit/conflict steps 9
+actual proof-bearing aliases 12 marked Val/project/lift checks 60 RUP replay events 99 invalid proof/index rejects 48 actual Q packets 2 exhaustive soundness checks 568 max raw bits 2880

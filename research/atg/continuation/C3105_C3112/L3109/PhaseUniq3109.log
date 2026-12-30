@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.phaseTag3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.phaseBounds3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.phaseUnique3109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.phaseCover3109' depends on axioms: [propext, Classical.choice, Quot.sound]

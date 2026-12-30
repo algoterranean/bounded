@@ -1,0 +1,8 @@
+'ATG.Meta3106.triangular_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Meta3106.residual_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Meta3106.alias_elapsed_shift' depends on axioms: [propext, Quot.sound]
+'ATG.Meta3106.mul_min_cut' depends on axioms: [propext, Quot.sound]
+'ATG.Meta3106.capped_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Meta3106.clock_cell_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Meta3106.metadata_shapes' depends on axioms: [propext, Quot.sound]
+0
