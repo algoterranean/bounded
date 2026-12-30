@@ -1,0 +1,3 @@
+native least reachable sizes [2, 2] affine ranks [1, 1] closure transition checks 8 actual history updates 722 actual menu Val 12 ordinary raw Val 18 actual Q 12 max raw 869847 positive [(1, 1), (2, 1)] SAT/no reachable hit [(1, 2), (1, 3), (2, 2), (2, 3)]
+common all-bit states 512 cap16 witness states 17 reset common states 10 reset affine rank 9
+actual varying YES receipts 16 distinct valid fallback outputs fixed generator 16 actual wrapped Val 16 largest individual history trajectory 5

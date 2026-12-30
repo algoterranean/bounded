@@ -1,0 +1,2 @@
+'A3118.forced_affine_expansion' depends on axioms: [propext, Quot.sound]
+'A3118.forced_partial_failure' depends on axioms: [propext]

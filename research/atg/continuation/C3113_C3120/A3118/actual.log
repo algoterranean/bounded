@@ -1,0 +1,1 @@
+'A3118.literal_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]

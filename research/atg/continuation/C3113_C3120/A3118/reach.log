@@ -1,0 +1,10 @@
+'A3118.expand_mem' depends on axioms: [propext, Quot.sound]
+'A3118.iterate_sound' depends on axioms: [propext, Quot.sound]
+'A3118.reachable_finite_stage' depends on axioms: [propext, Quot.sound]
+'A3118.closed_contains_reachable' does not depend on any axioms
+'A3118.least_closed_stage' depends on axioms: [propext, Quot.sound]
+'A3118.schedule_closed' depends on axioms: [propext]
+'A3118.reset_closed' depends on axioms: [propext, Quot.sound]
+'A3118.reach_mono' does not depend on any axioms
+'A3118.common_all_bits' depends on axioms: [propext, Quot.sound]
+'A3118.reset_unit_reachable' depends on axioms: [propext, Quot.sound]

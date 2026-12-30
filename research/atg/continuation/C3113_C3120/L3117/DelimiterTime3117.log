@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.delimToken3117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.delimSpan3117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.delimOutsideLiteral3117' depends on axioms: [propext, Classical.choice, Quot.sound]

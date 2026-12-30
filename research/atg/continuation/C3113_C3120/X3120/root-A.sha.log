@@ -1,0 +1,15 @@
+NOTE.md: OK
+Reach3118.lean: OK
+AffineMin3118.lean: OK
+Actual3118.lean: OK
+reach.log: OK
+affine.log: OK
+actual.log: OK
+controls.py: OK
+controls.log: OK
+prior-rank.log: OK
+prior-core.log: OK
+prior-fallback.log: OK
+prior-affine.log: OK
+prior-closure.log: OK
+replay.sh: OK

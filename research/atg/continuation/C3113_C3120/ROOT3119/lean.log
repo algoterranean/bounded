@@ -1,0 +1,7 @@
+'ATG.Hybrid3119.pad_length' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.rank_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.repair_inside' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.repair_beyond' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.repair_progress' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.repair_count' depends on axioms: [propext, Quot.sound]
+'ATG.Hybrid3119.finite_repair_bound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,54 @@
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:59:26: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵x̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:59:28: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵x̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:64:26: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵y̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲h̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:64:28: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵y̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:75:28: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵x̵,̵h̵y̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲h̲x̲,̲ ̲h̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:75:30: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵x̵,̵h̵y̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲b̲,̲ ̲h̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/G3116/ERAlias3116.lean:75:33: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵t̵T̵r̵u̵e̵,̵←̵h̵a̵,̵b̵,̵h̵x̵,̵h̵y̵]̵[̲l̲i̲t̲T̲r̲u̲e̲,̲ ̲←̲ ̲h̲a̲,̲ ̲b̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3116.er_entails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3116.physical_er_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3116.resolve_sat' depends on axioms: [propext, Quot.sound]
+'G3116.extension_body' depends on axioms: [propext, Quot.sound]
+'G3116.er_refute_sound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'A3102.span_linear_image' depends on axioms: [propext, Quot.sound]
+'A3102.affine_map_preserves' depends on axioms: [propext, Quot.sound]
+'A3102.schedule_invariant' depends on axioms: [propext]
+'A3102.affine_words_length' depends on axioms: [propext]
+'A3102.affine_words_cover' depends on axioms: [propext, Quot.sound]

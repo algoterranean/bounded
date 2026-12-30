@@ -1,0 +1,9 @@
+'ATG.Indexed3114.raw_step' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.gate_step' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.prep_final' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.gate_row_time' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.raw_row_len' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.jump_budget' depends on axioms: [propext, Quot.sound]
+'ATG.Indexed3114.ignored_polarity' depends on axioms: [propext]
+'ATG.Indexed3114.terminal_heads' does not depend on any axioms
+lean exit=0

@@ -1,0 +1,37 @@
+research/atg/continuation/C3113_C3120/Z3115/Koszul3115.lean:16:8: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲F̲i̲n̲s̲e̲t̲.̲m̲u̲l̲_̲s̲u̲m̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/Z3115/Koszul3115.lean:16:27: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲i̲t̲e̲_̲e̲q̲'̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/Z3115/Koszul3115.lean:33:48: warning: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵o̵s̵z̵u̵l̵,̵w̵e̵d̵g̵e̵,̵c̵p̵T̵e̵n̵s̵o̵r̵,̵h̵i̵j̵,̵h̵i̵t̵,̵s̵u̵b̵_̵m̵u̵l̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵]̵[̲k̲o̲s̲z̲u̲l̲,̲ ̲w̲e̲d̲g̲e̲,̲ ̲c̲p̲T̲e̲n̲s̲o̲r̲,̲ ̲h̲i̲j̲,̲ ̲h̲i̲t̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/Z3115/Koszul3115.lean:33:56: warning: This simp argument is unused:
+  Finset.sum_sub_distrib
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵o̵s̵z̵u̵l̵,̵w̵e̵d̵g̵e̵,̵c̵p̵T̵e̵n̵s̵o̵r̵,̵h̵i̵j̵,̵h̵i̵t̵,̵s̵u̵b̵_̵m̵u̵l̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵]̵[̲k̲o̲s̲z̲u̲l̲,̲ ̲w̲e̲d̲g̲e̲,̲ ̲c̲p̲T̲e̲n̲s̲o̲r̲,̲ ̲h̲i̲j̲,̲ ̲h̲i̲t̲,̲ ̲s̲u̲b̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3113_C3120/Z3115/Koszul3115.lean:41:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.C3115.wedge_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3115.koszul_cp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3115.koszul_subst' depends on axioms: [propext, Quot.sound]
+'ATG.C3115.wedge_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3115.koszul_factor_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3115.koszul_minor_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
