@@ -1,0 +1,3 @@
+'ATG.C2947.exact_positive_pack' does not depend on any axioms
+'ATG.C2947.completed_truth' depends on axioms: [propext]
+'ATG.C2947.frozen_bank_factor' does not depend on any axioms

@@ -1,0 +1,4 @@
+'ATG.PaperII.NativeStateSix2949.state6Blank2949' does not depend on any axioms
+'ATG.PaperII.NativeStateSix2949.state6False2949' does not depend on any axioms
+'ATG.PaperII.NativeStateSix2949.state6True2949' does not depend on any axioms
+'ATG.PaperII.NativeStateSix2949.state6All2949' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.prefixOnesExact2949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.firstZero2949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clearedExists2949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clearTrueStep2949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clearFalseFinish2949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clearOverflow2949' depends on axioms: [propext, Classical.choice, Quot.sound]

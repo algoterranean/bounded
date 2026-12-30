@@ -1,0 +1,6 @@
+'ROOT2951.miss_quarter' depends on axioms: [propext, Quot.sound]
+'ROOT2951.constant_loss' does not depend on any axioms
+'ROOT2951.rounded_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2951.oracle_completion' depends on axioms: [propext]
+'ROOT2951.reflected_signature_conflict' does not depend on any axioms
+'ROOT2951.hull_safety' does not depend on any axioms

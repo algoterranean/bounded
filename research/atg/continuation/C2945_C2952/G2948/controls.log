@@ -1,0 +1,2 @@
+keys 6 reached ['A', 'B', 'C', 'D'] closure iterations 2 exact support counts [8, 8, 2, 16, 1, 8]
+{'native_Q': 102, 'Val': 3460, 'genuine_teacher': 34, 'unary': 48, 'product': 16, 'join_semantics': 24, 'edge_semantics': 64, 'omitted_valid': 9}

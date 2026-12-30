@@ -1,0 +1,6 @@
+'ATG.Holes2946.ambient_no' does not depend on any axioms
+'ATG.Holes2946.ambient_yes' does not depend on any axioms
+'ATG.Holes2946.walk_exact' depends on axioms: [propext]
+'ATG.Holes2946.bad_queries_injective' does not depend on any axioms
+'ATG.Holes2946.no_materialized' does not depend on any axioms
+'ATG.Holes2946.omitted_index' does not depend on any axioms

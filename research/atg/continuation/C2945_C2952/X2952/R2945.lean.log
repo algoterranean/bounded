@@ -1,0 +1,4 @@
+'R2945.closure_complete' does not depend on any axioms
+'R2945.fold_zero' depends on axioms: [propext]
+'R2945.max_pivot_survives' depends on axioms: [propext]
+'R2945.low_degree_no_high_pivot' depends on axioms: [propext, Quot.sound]
