@@ -1,0 +1,2 @@
+base raw bits 216 guard raw bits 530817 combined raw bits 537996
+{'guard_Val': 256, 'native_lift': 16, 'native_project': 8, 'physical_YES': 2, 'physical_NO_dummy': 2, 'actual_valid_challenge_reject': 2, 'default_payload': 3}

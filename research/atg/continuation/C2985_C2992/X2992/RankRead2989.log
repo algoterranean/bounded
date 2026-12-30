@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2985_C2992/L2989/RankRead2989.lean:48:66: warning: 'exact True.intro' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2985_C2992/L2989/RankRead2989.lean:48:66: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2985_C2992/L2989/RankRead2989.lean:60:66: warning: 'exact True.intro' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2985_C2992/L2989/RankRead2989.lean:60:66: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ATG.PAResearch.L2781.rankSplit2989' does not depend on any axioms
+'ATG.PAResearch.L2781.rankTailRead2989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.fullCodeRead2989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.staticInPackedW2989' depends on axioms: [propext, Classical.choice, Quot.sound]

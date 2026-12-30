@@ -1,0 +1,5 @@
+'ATG.OracleElim2986.actual_leaf_mem' depends on axioms: [propext]
+'ATG.OracleElim2986.all_actual' depends on axioms: [propext]
+'ATG.OracleElim2986.two_round_branch' depends on axioms: [propext]
+'ATG.OracleElim2986.candidate_unique' does not depend on any axioms
+'ATG.OracleElim2986.finite_range_closed' does not depend on any axioms

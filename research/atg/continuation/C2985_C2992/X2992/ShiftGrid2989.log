@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.shiftedHeadBound2989' depends on axioms: [propext]
+'ATG.PAResearch.L2781.shiftedSucc2989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.shiftExact2989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.shiftedGrid2989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.shiftedCarryGrid2989' depends on axioms: [propext, Classical.choice, Quot.sound]

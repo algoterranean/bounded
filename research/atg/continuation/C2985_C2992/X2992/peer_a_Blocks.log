@@ -1,0 +1,7 @@
+'A2990.encode_decode' depends on axioms: [propext, Quot.sound]
+'A2990.dispatch_old' depends on axioms: [propext, Quot.sound]
+'A2990.dispatch_grow' depends on axioms: [propext, Quot.sound]
+'A2990.map_old' depends on axioms: [propext, Quot.sound]
+'A2990.map_grow' depends on axioms: [propext, Quot.sound]
+'A2990.combine_conjugate' depends on axioms: [propext, Quot.sound]
+exit=0

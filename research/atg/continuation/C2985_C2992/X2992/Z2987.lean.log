@@ -1,0 +1,4 @@
+'PositivePack2987.collect_mask' does not depend on any axioms
+'PositivePack2987.choose_good' does not depend on any axioms
+'PositivePack2987.first_drop' depends on axioms: [propext, Quot.sound]
+'PositivePack2987.portfolio_failure' depends on axioms: [propext, Quot.sound]

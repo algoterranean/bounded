@@ -1,0 +1,5 @@
+'Replay2991.replayB_count' depends on axioms: [propext]
+'Replay2991.replayB_matches' depends on axioms: [propext]
+'Replay2991.passing_transfer' depends on axioms: [propext, Quot.sound]
+'Replay2991.coherence_transfer' depends on axioms: [propext, Quot.sound]
+'Replay2991.winning_transfer' depends on axioms: [propext, Quot.sound]

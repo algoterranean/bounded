@@ -1,0 +1,127 @@
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:12:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:24:40: warning: This simp argument is unused:
+  liftTransition
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵e̵a̵d̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲r̲e̲a̲d̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:24:55: warning: This simp argument is unused:
+  Subroutine.mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵e̵a̵d̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲r̲e̲a̲d̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:24:91: warning: This simp argument is unused:
+  mapRow
+
+Hint: Omit it from the simp argument list.
+  simp [liftTransition, ̲Subroutine.mapState, ̲readEmbed_exact,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲mapR̵o̵w̵,̵m̵a̵p̵State, ̲rowRunning, ̲stateEquiv_at, ̲hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:24:98: warning: This simp argument is unused:
+  mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵e̵a̵d̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲r̲e̲a̲d̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:24:107: warning: This simp argument is unused:
+  rowRunning
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵e̵a̵d̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲r̲e̲a̲d̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:33:40: warning: This simp argument is unused:
+  liftTransition
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:33:55: warning: This simp argument is unused:
+  Subroutine.mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:33:92: warning: This simp argument is unused:
+  mapRow
+
+Hint: Omit it from the simp argument list.
+  simp [liftTransition, ̲Subroutine.mapState, ̲sweepEmbed_exact,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲mapR̵o̵w̵,̵m̵a̵p̵State, ̲rowRunning, ̲stateEquiv_at, ̲hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:33:99: warning: This simp argument is unused:
+  mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:33:108: warning: This simp argument is unused:
+  rowRunning
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:44:42: warning: This simp argument is unused:
+  liftTransition
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:44:57: warning: This simp argument is unused:
+  Subroutine.mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:44:94: warning: This simp argument is unused:
+  mapRow
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:44:101: warning: This simp argument is unused:
+  mapState
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲r̲o̲w̲R̲u̲n̲n̲i̲n̲g̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/LocalMap2990.lean:44:110: warning: This simp argument is unused:
+  rowRunning
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵T̵r̵a̵n̵s̵i̵t̵i̵o̵n̵,̵S̵u̵b̵r̵o̵u̵t̵i̵n̵e̵.̵m̵a̵p̵S̵t̵a̵t̵e̵,̵s̵w̵e̵e̵p̵E̵m̵b̵e̵d̵_̵e̵x̵a̵c̵t̵,̵m̵a̵p̵R̵o̵w̵,̵m̵a̵p̵S̵t̵a̵t̵e̵,̵r̵o̵w̵R̵u̵n̵n̵i̵n̵g̵,̵s̵t̵a̵t̵e̵E̵q̵u̵i̵v̵_̵a̵t̵,̵h̵j̵]̵[̲l̲i̲f̲t̲T̲r̲a̲n̲s̲i̲t̲i̲o̲n̲,̲ ̲S̲u̲b̲r̲o̲u̲t̲i̲n̲e̲.̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲w̲e̲e̲p̲E̲m̲b̲e̲d̲_̲e̲x̲a̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲R̲o̲w̲,̲ ̲m̲a̲p̲S̲t̲a̲t̲e̲,̲ ̲s̲t̲a̲t̲e̲E̲q̲u̲i̲v̲_̲a̲t̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A2982.stateEquiv_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.read_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.fwd_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.back_map' depends on axioms: [propext, Classical.choice, Quot.sound]

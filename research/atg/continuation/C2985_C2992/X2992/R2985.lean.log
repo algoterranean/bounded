@@ -1,0 +1,4 @@
+'R2985.failed_candidate_missing' does not depend on any axioms
+'R2985.hidden_extract' does not depend on any axioms
+'R2985.firstMeta_append' depends on axioms: [propext]
+'R2985.later_witness_escape' depends on axioms: [propext]

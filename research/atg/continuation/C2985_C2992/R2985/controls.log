@@ -1,0 +1,5 @@
+raw key 0 terminal True submitted 1 Q True
+raw key 1 terminal False submitted 1 Q True
+raw key 1 terminal False submitted 3 Q False
+raw key 0 terminal True submitted 3 Q True
+raw Val compensation controls 64 physical Q 4 complete divisor enumerations 24

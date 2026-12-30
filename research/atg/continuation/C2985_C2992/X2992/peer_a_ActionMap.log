@@ -1,0 +1,6 @@
+research/atg/continuation/C2985_C2992/A2990/ActionMap2990.lean:54:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A2982.action_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2982.radix_machine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

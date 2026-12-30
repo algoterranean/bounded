@@ -1,0 +1,62 @@
+===R2985
+NOTE.md: OK
+LocalProjection2985.lean: OK
+lean.log: OK
+projection.py: OK
+controls.log: OK
+===D2986
+NOTE.md: OK
+OracleElim2986.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===Z2987
+PositivePack2987.lean: OK
+lean.log: OK
+NOTE.md: OK
+replay.sh: OK
+===G2988
+ReductionTotality2988.lean: OK
+controls.py: OK
+NOTE.md: OK
+lean.log: OK
+controls.log: OK
+===L2989
+OneHot2989.lean: OK
+RankRead2989.lean: OK
+ShiftGrid2989.lean: OK
+ShiftOneHot2989.lean: OK
+ShortRead2989.lean: OK
+OneHot2989.log: OK
+RankRead2989.log: OK
+ShiftGrid2989.log: OK
+ShiftOneHot2989.log: OK
+ShortRead2989.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+===A2990
+ActionMap2990.lean: OK
+Blocks2990.lean: OK
+Caller2990.lean: OK
+Forward2990.lean: OK
+LocalMap2990.lean: OK
+NOTE.md: OK
+OrdinaryBuilder2990.lean: OK
+RawAcceptance2990.lean.draft: OK
+RawFields2990.lean.draft: OK
+ReverseBuilder2990.lean: OK
+action.log: OK
+blocks.log: OK
+caller.log: OK
+forward.log: OK
+local.log: OK
+ordinary.log: OK
+replay.sh: OK
+reverse.log: OK
+===ROOT2991
+NOTE.md: OK
+Replay2991.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK

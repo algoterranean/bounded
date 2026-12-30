@@ -1,0 +1,8 @@
+research/atg/continuation/C2985_C2992/A2990/Forward2990.lean:28:7: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2985_C2992/A2990/Forward2990.lean:30:7: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2990.actual_forward_builder' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

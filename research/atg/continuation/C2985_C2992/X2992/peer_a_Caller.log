@@ -1,0 +1,12 @@
+research/atg/continuation/C2985_C2992/A2990/Caller2990.lean:48:7: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2985_C2992/A2990/Caller2990.lean:49:43: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2990.exit_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2990.ready_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2990.caller_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2990.caller_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2990.radix_dynamic_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

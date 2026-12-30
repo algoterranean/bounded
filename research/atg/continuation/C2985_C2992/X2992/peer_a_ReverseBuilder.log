@@ -1,0 +1,18 @@
+research/atg/continuation/C2985_C2992/A2990/ReverseBuilder2990.lean:45:46: warning: This simp argument is unused:
+  MachineState.isAccept
+
+Hint: Omit it from the simp argument list.
+  simp_all [MachineState.isA̵c̵c̵e̵p̵t̵,̵M̵a̵c̵h̵i̵n̵e̵S̵t̵a̵t̵e̵.̵i̵s̵Reject]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2985_C2992/A2990/ReverseBuilder2990.lean:45:68: warning: This simp argument is unused:
+  MachineState.isReject
+
+Hint: Omit it from the simp argument list.
+  simp_all [MachineState.isAccept,̵M̵a̵c̵h̵i̵n̵e̵S̵t̵a̵t̵e̵.̵i̵s̵R̵e̵j̵e̵c̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A2990.source_halt' depends on axioms: [propext]
+'A2990.build_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2990.convert_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

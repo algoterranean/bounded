@@ -1,0 +1,60 @@
+import ReverseBuilder2990
+namespace A2990
+open A2966 A2982 PNP.TM PaperI.Native
+open ATG.PaperII (Word)
+open ATG.PaperII
+set_option maxHeartbeats 800000
+open ATG.PaperII.Loader ATG.PaperII.ConventionalNativeController
+open ATG.PaperII.CanonicalRecords ATG.PaperII.StandardNativeDecision
+
+theorem raw_accepted_fields (E F u challenge z:Word)
+    (h:checkWordQ E F u challenge z=true):
+    ∃ n,∃ M:TM n,∃ raw c,parse E=some ⟨n,M⟩∧unmark F=some raw∧parseCert z=some c∧
+      u=degreeWord c.degree ∧ checkOrdinaryQ (serialize M) (mark raw) (degreeWord c.degree) challenge c=true:=by
+  cases hz:parseCert z with
+  | none=>rw [checkWordQ,hz] at h;contradiction
+  | some c=>
+    rw [checkWordQ,hz] at h
+    cases he:parse E with
+    | none=>rw [checkOrdinaryQ,he] at h;cases hh:unmark F <;> simp [hh] at h
+    | some m=>
+      obtain ⟨n,M⟩:=m
+      cases hf:unmark F with
+      | none=>rw [checkOrdinaryQ,he,hf] at h;contradiction
+      | some raw=>
+        have hh:=h
+        rw [checkOrdinaryQ,he,hf] at hh
+        simp only [Bool.and_eq_true,decide_eq_true_eq] at hh
+        have hu:=hh.1.1.1.2.2
+        have hmark:=unmark_exact hf
+        refine ⟨n,M,raw,c,he,hf,hz,hu,?_⟩
+        rw [checkOrdinaryQ,serialize_parse,unmark_mark,←hu]
+        rw [checkOrdinaryQ,he,hf,hmark] at h
+        exact h
+
+theorem raw_convert_fields (E F u challenge z:Word)
+    (h:checkWordQ E F u challenge z=true):
+    ∃ n,∃ M:TM n,∃ raw c,parse E=some ⟨n,M⟩∧F=mark raw∧
+      revCode E=markedCode .decision (PCMDecisionFull.code (spec M))∧
+      convert E F u challenge z=replyWord (build M raw c)∧
+      (build M raw c).degree=c.degree+3∧
+      checkPackedTrace .decision (revCode E) F (build M raw c).elapsed (build M raw c).trace=true∧
+      checkPackedClock (raw.length+2) (build M raw c).elapsed (build M raw c).degree (build M raw c).clock=true∧
+      firstTerminalRows .decision (PCMDecisionFull.code (spec M)) raw (build M raw c).elapsed
+         (records (PCMDecisionFull.code (spec M)) raw (build M raw c).elapsed)∧
+      lastState (PCMDecisionFull.code (spec M)) raw (build M raw c).elapsed=
+         (if (build M raw c).yes then (PCMDecisionFull.code (spec M)).q else (PCMDecisionFull.code (spec M)).q+1)∧
+      (if (build M raw c).yes then ATG.PaperII.RawParser.verify F (build M raw c).assignment
+        else !ATG.PaperII.RawParser.verify F challenge)=true:=by
+  obtain ⟨n,M,raw,c,he,hf,hz,hu,hc⟩:=raw_accepted_fields E F u challenge z h
+  have hm:=unmark_exact hf
+  have hr:revCode E=markedCode .decision (PCMDecisionFull.code (spec M)):=by simp [revCode,he]
+  have hconv:convert E F u challenge z=replyWord (build M raw c):=by simp [convert,h,he,hf,hz]
+  have hbuild:=build_exact M raw challenge c hc
+  exact ⟨n,M,raw,c,he,hm,hr,hconv,hbuild.2.2.1,by simpa [hr,hm] using hbuild.2.2.2.2.1,
+    hbuild.2.2.2.2.2.1,hbuild.2.2.2.2.2.2.1,hbuild.2.2.2.2.2.2.2.1,
+    by simpa [hm] using hbuild.2.2.2.2.2.2.2.2⟩
+
+#print axioms raw_accepted_fields
+#print axioms raw_convert_fields
+end A2990

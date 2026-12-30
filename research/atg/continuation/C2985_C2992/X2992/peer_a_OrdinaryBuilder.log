@@ -1,0 +1,3 @@
+'A2990.firstWithin_exact' depends on axioms: [propext, Quot.sound]
+'A2990.buildOrdinary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
