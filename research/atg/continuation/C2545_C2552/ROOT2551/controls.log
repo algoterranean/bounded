@@ -1,0 +1,4 @@
+actual literal embedding/restriction circuits=1200; prefix bit matches=52800
+exhaustive actual n=2 budget=2 gate codes=2354; distinct prefixes=14; missing=2; two-round first failure verified
+actual compact mismatch-index oracle checks=2354
+power-prefix threshold and constant slack controls passed

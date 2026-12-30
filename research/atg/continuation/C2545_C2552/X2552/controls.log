@@ -1,0 +1,36 @@
+===D2546
+PASS fixed full annotation verified both via exact spans and elimination-free local matrix identities; Boolean (NO counts) prefixes 430 actual positive Val 206 negative independent truth 224
+Tampered local glue rejected; common annotation restored
+literal shared fixed tree prefix 0 actual tag 0 raw bits 37 witness/EF bits 4
+literal shared fixed tree prefix 1 actual tag 0 raw bits 64 witness/EF bits 4
+literal shared fixed tree prefix 2 actual tag 0 raw bits 91 witness/EF bits 4
+literal shared fixed tree prefix 3 actual tag 0 raw bits 121 witness/EF bits 4
+literal shared fixed tree prefix 4 actual tag 1 raw bits 151 witness/EF bits 31983
+literal shared fixed tree prefix 5 actual tag 1 raw bits 166 witness/EF bits 31162
+===G2548
+Actual padded separate-menu monotonicity checks: 9799
+Log advice and canonical menu count checks: 1024
+Paid output-relative admission scale checks: 500
+===A2550
+actual global summary round 10 32 1 gates 104 code bits 7584
+actual global summary round 10 32 2 gates 205 code bits 14856
+actual global summary round 10 32 3 gates 169 code bits 12264
+actual global summary round 10 32 4 gates 111 code bits 8088
+actual global summary round 10 32 5 gates 205 code bits 14856
+actual global summary round 16 64 1 gates 299 code bits 21624
+actual global summary round 16 64 2 gates 435 code bits 31416
+actual global summary round 16 64 3 gates 368 code bits 26592
+actual global summary round 16 64 4 gates 352 code bits 25440
+actual global summary round 16 64 5 gates 435 code bits 31416
+actual global summary round 19 128 1 gates 652 code bits 47040
+actual global summary round 19 128 2 gates 941 code bits 67848
+actual global summary round 19 128 3 gates 980 code bits 70656
+actual global summary round 19 128 4 gates 809 code bits 58344
+actual global summary round 19 128 5 gates 941 code bits 67848
+actual global-summary proposal/preimage entries 1120 memoized words 3
+global-sensitive parity/count and literal padding controls 233
+===ROOT2551
+actual literal embedding/restriction circuits=1200; prefix bit matches=52800
+exhaustive actual n=2 budget=2 gate codes=2354; distinct prefixes=14; missing=2; two-round first failure verified
+actual compact mismatch-index oracle checks=2354
+power-prefix threshold and constant slack controls passed

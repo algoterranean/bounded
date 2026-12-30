@@ -1,0 +1,6 @@
+'ATG.SummaryTerms2550.compact_terms' does not depend on any axioms
+'ATG.SummaryTerms2550.hardwire_summary' does not depend on any axioms
+'ATG.SummaryTerms2550.hardwire_bit' does not depend on any axioms
+'ATG.SummaryTerms2550.bit_budget' depends on axioms: [propext]
+'ATG.SummaryTerms2550.memo_cons_preserve' depends on axioms: [propext]
+'ATG.SummaryTerms2550.memo_fresh' depends on axioms: [propext]

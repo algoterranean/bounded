@@ -1,0 +1,63 @@
+===R2545
+NOTE.md: OK
+EFNative2545.lean: OK
+lean.log: OK
+native.log: OK
+reject.log: OK
+small.log: OK
+small.raw.bits: OK
+small.ef.bits: OK
+replay.sh: OK
+replay.log: OK
+===D2546
+NOTE.md: OK
+fixed_tree.py: OK
+controls.log: OK
+NativeSplice.lean: OK
+splice.log: OK
+prior.log: OK
+AnnotatedGlue.lean: OK
+glue.log: OK
+===Z2547
+NOTE.md: OK
+Certified2547.lean: OK
+lean.log: OK
+===G2548
+NOTE.md: OK
+LogMenu2548.lean: OK
+proof.log: OK
+LogMenuCost2548.lean: OK
+cost.log: OK
+prior.log: OK
+priorcost.log: OK
+paperII.log: OK
+controls.py: OK
+controls.log: OK
+check.sh: OK
+===L2549
+AlternativeD2549.lean: OK
+AppendBit2549.lean: OK
+ClockPack2549.lean: OK
+Comprehension2549.lean: OK
+HalfShift2549.lean: OK
+NamedEquiv2549.lean: OK
+alternative.log: OK
+append-bit.log: OK
+clock-pack.log: OK
+comprehension.log: OK
+half-shift.log: OK
+named-equiv.log: OK
+run.sh: OK
+NOTE.md: OK
+===A2550
+NOTE.md: OK
+SummaryTerms.lean: OK
+SummaryTerms.log: OK
+controls.py: OK
+controls.log: OK
+===ROOT2551
+NOTE.md: OK
+RangeThreshold.lean: OK
+lean.log: OK
+threshold_controls.py: OK
+controls.log: OK

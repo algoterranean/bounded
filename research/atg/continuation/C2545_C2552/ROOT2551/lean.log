@@ -1,0 +1,7 @@
+'Range2551.collapse_false_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Range2551.firstFail_none' depends on axioms: [propext, Quot.sound]
+'Range2551.firstFail_sound' depends on axioms: [propext]
+'Range2551.firstFail_actual_avoid' depends on axioms: [propext]
+'Range2551.embed_missing' does not depend on any axioms
+'Range2551.restrict_hard' does not depend on any axioms
+'Range2551.mismatch_collection' does not depend on any axioms

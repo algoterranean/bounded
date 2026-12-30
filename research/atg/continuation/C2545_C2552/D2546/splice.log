@@ -1,0 +1,4 @@
+'NativeSplice2546.step_shape' depends on axioms: [propext, Quot.sound]
+'NativeSplice2546.run_relocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeSplice2546.step_relocate' depends on axioms: [propext, Quot.sound]
+'NativeSplice2546.embed_append' depends on axioms: [propext, Classical.choice, Quot.sound]

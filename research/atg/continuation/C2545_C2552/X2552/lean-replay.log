@@ -1,0 +1,81 @@
+=== R2545/EFNative2545.lean ===
+'EFNative2545.clause_eval' depends on axioms: [propext, Quot.sound]
+'EFNative2545.cnf_eval' depends on axioms: [propext, Quot.sound]
+'EFNative2545.literal_refutation_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.rules_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.schema_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.extension_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_target_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.stepD_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.runD_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.checked_decoded_refutation' depends on axioms: [propext, Quot.sound]
+=== D2546/AnnotatedGlue.lean ===
+'AnnotatedGlue2546.restrictions_from_zero' depends on axioms: [propext, Quot.sound]
+'AnnotatedGlue2546.inactive_leaf' does not depend on any axioms
+'AnnotatedGlue2546.active_zero' does not depend on any axioms
+'AnnotatedGlue2546.negative_pair' depends on axioms: [propext]
+=== Z2547/Certified2547.lean ===
+'Z2547.pairImpliesHard' does not depend on any axioms
+'Z2547.hardImpliesPair' does not depend on any axioms
+'Z2547.noPairTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2547.coneNoPair' does not depend on any axioms
+'Z2547.rowRepair' does not depend on any axioms
+'Z2547.unboundedWitnessNotReflected' depends on axioms: [propext, Quot.sound]
+=== A2550/SummaryTerms.lean ===
+'ATG.SummaryTerms2550.compact_terms' does not depend on any axioms
+'ATG.SummaryTerms2550.hardwire_summary' does not depend on any axioms
+'ATG.SummaryTerms2550.hardwire_bit' does not depend on any axioms
+'ATG.SummaryTerms2550.bit_budget' depends on axioms: [propext]
+'ATG.SummaryTerms2550.memo_cons_preserve' depends on axioms: [propext]
+'ATG.SummaryTerms2550.memo_fresh' depends on axioms: [propext]
+=== ROOT2551/RangeThreshold.lean ===
+'Range2551.collapse_false_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Range2551.firstFail_none' depends on axioms: [propext, Quot.sound]
+'Range2551.firstFail_sound' depends on axioms: [propext]
+'Range2551.firstFail_actual_avoid' depends on axioms: [propext]
+'Range2551.embed_missing' does not depend on any axioms
+'Range2551.restrict_hard' does not depend on any axioms
+'Range2551.mismatch_collection' does not depend on any axioms
+=== D2546/NativeSplice.lean ===
+'NativeSplice2546.step_shape' depends on axioms: [propext, Quot.sound]
+'NativeSplice2546.run_relocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeSplice2546.step_relocate' depends on axioms: [propext, Quot.sound]
+'NativeSplice2546.embed_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== G2548/LogMenu2548.lean ===
+'ATG.PA2548.menu3_member' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.logMenu_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.canonicalMenu_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.canonical_admits_single' depends on axioms: [propext, Quot.sound]
+=== G2548/LogMenuCost2548.lean ===
+'ATG.PA2548.Cost.log_menu_count' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.Cost.canonical_count' depends on axioms: [propext, Quot.sound]
+=== L2549/HalfShift2549.lean ===
+'ATG.PAResearch.L2549.divAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.div_at_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.half_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2549/AppendBit2549.lean ===
+'ATG.PAResearch.L2549.prepend_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2549/Comprehension2549.lean ===
+'ATG.PAResearch.L2549.prefixD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_marked_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2549/ClockPack2549.lean ===
+'ATG.PAResearch.L2549.cellD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.addr_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.pack_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.paid_clock_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2549/NamedEquiv2549.lean ===
+'ATG.PAResearch.L2549.actual_record_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_power_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_named_PA_exponent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2549/AlternativeD2549.lean ===
+'ATG.PAResearch.L2549.powGraphD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.powAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.altTerminalD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_PA_power_sentence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

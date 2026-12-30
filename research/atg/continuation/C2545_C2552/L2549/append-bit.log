@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2549.prepend_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_highest' depends on axioms: [propext, Classical.choice, Quot.sound]

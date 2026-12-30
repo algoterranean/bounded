@@ -1,0 +1,17 @@
+actual global summary round 10 32 1 gates 104 code bits 7584
+actual global summary round 10 32 2 gates 205 code bits 14856
+actual global summary round 10 32 3 gates 169 code bits 12264
+actual global summary round 10 32 4 gates 111 code bits 8088
+actual global summary round 10 32 5 gates 205 code bits 14856
+actual global summary round 16 64 1 gates 299 code bits 21624
+actual global summary round 16 64 2 gates 435 code bits 31416
+actual global summary round 16 64 3 gates 368 code bits 26592
+actual global summary round 16 64 4 gates 352 code bits 25440
+actual global summary round 16 64 5 gates 435 code bits 31416
+actual global summary round 19 128 1 gates 652 code bits 47040
+actual global summary round 19 128 2 gates 941 code bits 67848
+actual global summary round 19 128 3 gates 980 code bits 70656
+actual global summary round 19 128 4 gates 809 code bits 58344
+actual global summary round 19 128 5 gates 941 code bits 67848
+actual global-summary proposal/preimage entries 1120 memoized words 3
+global-sensitive parity/count and literal padding controls 233

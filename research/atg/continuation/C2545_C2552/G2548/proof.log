@@ -1,0 +1,7 @@
+'ATG.PA2548.menu3_member' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.menu3_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.logMenu_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.canonicalMenu_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.canonical_admits_single' depends on axioms: [propext, Quot.sound]

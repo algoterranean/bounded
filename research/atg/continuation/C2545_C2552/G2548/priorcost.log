@@ -1,0 +1,4 @@
+'ATG.PA2540.Cost.count_pad' depends on axioms: [propext, Quot.sound]
+'ATG.PA2540.Cost.padded_size' depends on axioms: [propext, Quot.sound]
+'ATG.PA2540.Cost.paid_horizon' depends on axioms: [propext, Quot.sound]
+'ATG.PA2540.Cost.menu_count' depends on axioms: [propext, Quot.sound]

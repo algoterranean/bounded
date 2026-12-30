@@ -1,0 +1,6 @@
+'Z2547.pairImpliesHard' does not depend on any axioms
+'Z2547.hardImpliesPair' does not depend on any axioms
+'Z2547.noPairTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2547.coneNoPair' does not depend on any axioms
+'Z2547.rowRepair' does not depend on any axioms
+'Z2547.unboundedWitnessNotReflected' depends on axioms: [propext, Quot.sound]

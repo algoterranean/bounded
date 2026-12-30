@@ -1,0 +1,8 @@
+PASS fixed full annotation verified both via exact spans and elimination-free local matrix identities; Boolean (NO counts) prefixes 430 actual positive Val 206 negative independent truth 224
+Tampered local glue rejected; common annotation restored
+literal shared fixed tree prefix 0 actual tag 0 raw bits 37 witness/EF bits 4
+literal shared fixed tree prefix 1 actual tag 0 raw bits 64 witness/EF bits 4
+literal shared fixed tree prefix 2 actual tag 0 raw bits 91 witness/EF bits 4
+literal shared fixed tree prefix 3 actual tag 0 raw bits 121 witness/EF bits 4
+literal shared fixed tree prefix 4 actual tag 1 raw bits 151 witness/EF bits 31983
+literal shared fixed tree prefix 5 actual tag 1 raw bits 166 witness/EF bits 31162

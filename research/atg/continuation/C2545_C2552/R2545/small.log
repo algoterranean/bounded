@@ -1,0 +1,6 @@
+'EFNative2545.rules_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.schema_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.extension_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_target_sound' depends on axioms: [propext, Quot.sound]
+Lean marked EF result some (7, 6, 0, 31); raw 7, proof 239

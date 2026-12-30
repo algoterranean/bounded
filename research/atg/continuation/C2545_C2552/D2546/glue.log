@@ -1,0 +1,4 @@
+'AnnotatedGlue2546.restrictions_from_zero' depends on axioms: [propext, Quot.sound]
+'AnnotatedGlue2546.inactive_leaf' does not depend on any axioms
+'AnnotatedGlue2546.active_zero' does not depend on any axioms
+'AnnotatedGlue2546.negative_pair' depends on axioms: [propext]

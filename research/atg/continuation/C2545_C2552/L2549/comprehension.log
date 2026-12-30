@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2549.prefixD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_marked_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PA2548.Cost.log_menu_count' depends on axioms: [propext, Quot.sound]
+'ATG.PA2548.Cost.canonical_count' depends on axioms: [propext, Quot.sound]
