@@ -1,0 +1,4 @@
+'D2554.append_prior' depends on axioms: [propext, Quot.sound]
+'D2554.chain_extend' depends on axioms: [propext, Quot.sound]
+'D2554.chain_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.sharply_bounded_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

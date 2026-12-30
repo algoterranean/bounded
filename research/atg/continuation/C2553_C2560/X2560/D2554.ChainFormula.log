@@ -1,0 +1,2 @@
+'D2554.ChainFormula.signedTable_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.ChainFormula.chainAt_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

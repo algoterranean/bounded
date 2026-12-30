@@ -1,0 +1,8 @@
+'ATG.PA2556.weighted_layer' depends on axioms: [propext]
+'ATG.PA2556.weighted_paid' depends on axioms: [propext]
+'ATG.PA2556.orbit_add' does not depend on any axioms
+'ATG.PA2556.no_repeat_before_first_halt' depends on axioms: [propext, Quot.sound]
+'ATG.PA2556.first_halt_config_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PA2556.log_budget' depends on axioms: [propext]
+'ATG.PA2556.advice_space_cost' depends on axioms: [propext]
+'ATG.PA2556.budget_fits_degree' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'Trace2559.row_unique' depends on axioms: [propext, Quot.sound]
+'Trace2559.trace_output_exact' depends on axioms: [propext, Quot.sound]
+'Trace2559.teacher_match' does not depend on any axioms
+'Trace2559.input_chain_unique' depends on axioms: [propext, Quot.sound]
+'Trace2559.strong_implies_weak' does not depend on any axioms

@@ -1,0 +1,15 @@
+actual sharp source round 10 32 1 literal gates 6 short indices 1 137 chain length 529
+actual sharp source round 10 32 2 literal gates 30 short indices 1 137 chain length 2257
+actual sharp source round 10 32 3 literal gates 30 short indices 1 137 chain length 2257
+actual sharp source round 10 32 4 literal gates 30 short indices 1 137 chain length 2257
+actual sharp source round 16 64 1 literal gates 6 short indices 4 29 chain length 529
+actual sharp source round 16 64 2 literal gates 47 short indices 4 29 chain length 3481
+actual sharp source round 16 64 3 literal gates 79 short indices 4 29 chain length 5785
+actual sharp source round 16 64 4 literal gates 47 short indices 4 29 chain length 3481
+actual sharp source round 19 128 1 literal gates 6 short indices 4 29 chain length 529
+actual sharp source round 19 128 2 literal gates 107 short indices 4 29 chain length 7801
+actual sharp source round 19 128 3 literal gates 195 short indices 4 29 chain length 14137
+actual sharp source round 19 128 4 literal gates 107 short indices 4 29 chain length 7801
+actual sharp-source/preimage bits 896 memo repeated replies 4
+exhaustive short-range sharp/first-failure predicates 510
+actual native-code canonical prefix halving checks 50844

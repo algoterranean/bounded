@@ -1,0 +1,44 @@
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:36:16: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵[̲h̲i̲'̲,̲ ̲s̲h̲o̲w̲ ̲i̲.̲v̲a̲l̲ ̲<̲ ̲k̲ ̲+̲ ̲1̲ by o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵z̵,̵h̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲z̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:36:19: warning: This simp argument is unused:
+  hi'
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵[̲h̲i̲,̲ ̲s̲h̲o̲w̲ ̲i̲.̲v̲a̲l̲ ̲<̲ ̲k̲ ̲+̲ ̲1̲ by o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵z̵,̵h̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲z̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:36:23: warning: This simp argument is unused:
+  show i.val < k + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵z̵,̵h̵e̵]̵[̲h̲i̲,̲ ̲h̲i̲'̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲z̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:47:16: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵[̲h̲i̲'̲,̲ ̲s̲h̲o̲w̲ ̲i̲.̲v̲a̲l̲ ̲<̲ ̲k̲ ̲+̲ ̲1̲ by o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:47:19: warning: This simp argument is unused:
+  hi'
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵[̲h̲i̲,̲ ̲s̲h̲o̲w̲ ̲i̲.̲v̲a̲l̲ ̲<̲ ̲k̲ ̲+̲ ̲1̲ by o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2553_C2560/L2557/Composition2557.lean:47:23: warning: This simp argument is unused:
+  show i.val < k + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵h̵i̵'̵,̵s̵h̵o̵w̵ ̵i̵.̵v̵a̵l̵<̵k̵+̵1̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵p̵u̵s̵h̵,̵h̵e̵]̵[̲h̲i̲,̲ ̲h̲i̲'̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲p̲u̲s̲h̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2557.compAux_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2557.composeFn' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2557.formedCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2557.bit_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2557.actualBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2557.actual_binary_named_PA' depends on axioms: [propext, Classical.choice, Quot.sound]

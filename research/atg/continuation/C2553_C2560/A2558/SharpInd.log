@@ -1,0 +1,5 @@
+'ATG.SharpInd2558.exists_elim' does not depend on any axioms
+'ATG.SharpInd2558.forall_elim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SharpInd2558.firstFalse_spec' depends on axioms: [propext, Quot.sound]
+'ATG.SharpInd2558.bounded_ind_from_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SharpInd2558.pind_from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
