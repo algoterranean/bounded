@@ -1,0 +1,5 @@
+'ATG.NativeHalvingCode2428.step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.NativeHalvingCode2428.witness_bound' depends on axioms: [propext, Quot.sound]
+'ATG.NativeHalvingCode2428.witness_zero' depends on axioms: [propext, Quot.sound]
+'ATG.NativeHalvingCode2428.witness_succ' depends on axioms: [propext, Quot.sound]
+'ATG.NativeHalvingCode2428.witness_spec' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'D2610.basic_halfGuard_nonzero' depends on axioms: [propext, Quot.sound]
+'D2610.bare_baseBound' depends on axioms: [propext, Quot.sound]
+'D2610.basic_succ_split' depends on axioms: [propext]
+'D2610.basic_succ_nonzero' depends on axioms: [propext, Quot.sound]
+'D2610.basic_size_half' depends on axioms: [propext, Quot.sound]
+'D2610.partial_radix_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

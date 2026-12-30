@@ -1,0 +1,5 @@
+'ATG.G2612.F_mono_x' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.F_mono_level' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.fast_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.tower_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.no_all_grades_bound' depends on axioms: [propext, Quot.sound]

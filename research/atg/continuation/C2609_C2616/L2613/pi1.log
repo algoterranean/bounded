@@ -1,0 +1,13 @@
+research/atg/continuation/C2609_C2616/L2613/Pi1Guard2613.lean:73:53: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+research/atg/continuation/C2609_C2616/L2613/Pi1Guard2613.lean:139:48: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L2613.assign_tail' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.assign_inner' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.allK_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.capEx_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.counter_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.universal_iff_noCounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_paid_universals_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

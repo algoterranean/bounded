@@ -1,0 +1,1 @@
+{'envelopes': 4, 'fanout_bounded_variables': 8527, 'actual_raw_circuit_comparisons': 1168, 'exhaustive_prefix_counts': 26, 'native_raw_Val_checks': 2, 'native_raw_bits': 306304}

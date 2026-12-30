@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2613.lift_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.step_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.ultra_PA' depends on axioms: [propext, Classical.choice, Quot.sound]

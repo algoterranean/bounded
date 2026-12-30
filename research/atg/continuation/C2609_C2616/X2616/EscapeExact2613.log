@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2613.coverage_body_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.coverage_sentence_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.paid_escape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

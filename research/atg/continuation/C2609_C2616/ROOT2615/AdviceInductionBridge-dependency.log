@@ -1,0 +1,4 @@
+'ATG.AdviceNative2431.rep_const' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.rep_msp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.toGHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.nativeBridge' depends on axioms: [propext, Classical.choice, Quot.sound]

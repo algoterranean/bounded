@@ -1,0 +1,31 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/G2428/NativeSharpCode2428.lean:200:31: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/G2428/NativeSharpCode2428.lean:195:64: warning: This simp argument is unused:
+  evalTerm
+
+Hint: Omit it from the simp argument list.
+  simp only [sharpTest_exact, ̲sharpB, ̲some_sem, ̲standard_value, ̲evalT̵e̵r̵m̵,̵e̵v̵a̵l̵Code, ̲k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/G2428/NativeSharpCode2428.lean:195:73: warning: This simp argument is unused:
+  evalCode
+
+Hint: Omit it from the simp argument list.
+  simp only [sharpTest_exact, ̲sharpB, ̲some_sem, ̲standard_value, ̲evalTerm,e̵v̵a̵l̵C̵o̵d̵e̵,̵ ̲k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/G2428/NativeSharpCode2428.lean:215:87: warning: This simp argument is unused:
+  evalCode
+
+Hint: Omit it from the simp argument list.
+  simp only [notT, ̲evalTerm, ̲not_exact, ̲sharpTest_exact, ̲sharpB, ̲all_sem, ̲standard_value,e̵v̵a̵l̵C̵o̵d̵e̵,̵ ̲k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.NativeSharpCode2428.testOpen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeSharpCode2428.selectStep_exact' depends on axioms: [propext, Quot.sound]
+'ATG.NativeSharpCode2428.selectStage_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeSharpCode2428.selectRaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeSharpCode2428.searchTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeSharpCode2428.inclusiveClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.NativeSharpCode2428.sharpTest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.G2612.core_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2612.term_grade' depends on axioms: [propext, Classical.choice, Quot.sound]

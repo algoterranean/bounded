@@ -1,0 +1,4 @@
+'ATG.G2612.capOrbit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.saturation_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2612.qClip_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2612.towerClip_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

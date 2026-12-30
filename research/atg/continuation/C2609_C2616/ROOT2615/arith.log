@@ -1,0 +1,5 @@
+'ATG.KeyedNative2615.rep_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.rep_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.rep_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.rep_paid_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.keyedArith' depends on axioms: [propext, Classical.choice, Quot.sound]

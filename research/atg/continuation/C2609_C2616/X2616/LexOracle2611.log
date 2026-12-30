@@ -1,0 +1,5 @@
+'LexOracle2611.greedy_actual' depends on axioms: [propext, Quot.sound]
+'LexOracle2611.high_field_order' depends on axioms: [propext]
+'LexOracle2611.complemented_yes_preferred' depends on axioms: [propext, Quot.sound]
+'LexOracle2611.hard_row_from_prefix' depends on axioms: [propext, Quot.sound]
+'LexOracle2611.menu_collapse' does not depend on any axioms

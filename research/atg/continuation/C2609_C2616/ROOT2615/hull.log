@@ -1,0 +1,6 @@
+'ATG.KeyedNative2615.core_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.rep_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.rep_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.small_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.keyedG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.keyedBridge' depends on axioms: [propext, Classical.choice, Quot.sound]

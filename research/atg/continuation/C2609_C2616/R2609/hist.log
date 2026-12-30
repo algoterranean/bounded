@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2609.rowStepD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.historyBody_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.historyPrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.history_total' depends on axioms: [propext, Classical.choice, Quot.sound]

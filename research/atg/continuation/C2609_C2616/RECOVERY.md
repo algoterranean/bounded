@@ -1,0 +1,2 @@
+# C2609–2616 recovery
+Warm cloud checkpoint retained exact brcp-pa-research at ea7e66948b64ce70971aae1a3c34a8ea014622e5 (public base 2f081fc81de5ba320e460931657e0c70fee87d78). Prior cold C2601 archive validation 1767 local import closure / 50 external / 0 failures unchanged. Lean 4.26.0 and exact pinned Mathlib retained, including Lucas and Primrec. ROOT2615 additionally rebuilt actual C2417–2432 prior model and arithmetic dependency modules into temporary object dir, stored source replay script/logs; no prior objects committed. No public changes.

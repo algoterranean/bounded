@@ -1,0 +1,4 @@
+actual native transitions 955 resolution/weak/taut/ext [496, 320, 45, 94] all canonical rows agree
+max compact instruction bits 35276 fixed paid cap bits 46720 full outer row cap bits 238739200
+changed metadata yields different generated rows 955 native terminal 1190
+small physical complete state row reconstruction PASS

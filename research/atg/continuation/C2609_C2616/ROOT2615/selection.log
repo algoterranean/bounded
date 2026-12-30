@@ -1,0 +1,22 @@
+KeySelection.lean:10:0: warning: automatically included section variable(s) unused in theorem `KeySelection2615.good_key`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+KeySelection.lean:23:0: warning: automatically included section variable(s) unused in theorem `KeySelection2615.finite_to_sequence`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+KeySelection.lean:34:0: warning: automatically included section variable(s) unused in theorem `KeySelection2615.finite_to_increasing`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'KeySelection2615.good_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeySelection2615.finite_to_sequence' depends on axioms: [Classical.choice]
+'KeySelection2615.finite_to_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeySelection2615.marginal_not_joint' does not depend on any axioms

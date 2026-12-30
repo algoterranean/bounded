@@ -1,0 +1,7 @@
+'GateTruth2615.and_gate' does not depend on any axioms
+'GateTruth2615.or_gate' does not depend on any axioms
+'GateTruth2615.not_gate' does not depend on any axioms
+'GateTruth2615.copy_gate' does not depend on any axioms
+'GateTruth2615.extension_count' depends on axioms: [propext, Quot.sound]
+'GateTruth2615.clause3' does not depend on any axioms
+'GateTruth2615.prefix_recode' depends on axioms: [propext, Quot.sound]

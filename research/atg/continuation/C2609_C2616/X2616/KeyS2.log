@@ -1,0 +1,2 @@
+'ATG.KeyedNative2615.keyed_native_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.keyedS2Models' depends on axioms: [propext, Classical.choice, Quot.sound]

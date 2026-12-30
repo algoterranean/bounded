@@ -1,0 +1,2 @@
+'G2428.fullS2Final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.fullArith' depends on axioms: [propext, Classical.choice, Quot.sound]

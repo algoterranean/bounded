@@ -1,0 +1,76 @@
+# A2614 — Adaptive integer/p-adic sum-check: genuine deterministic soundness but exponential paid receipt growth
+
+## Main conclusions
+
+A2606 excluded static public challenge tries. This cycle instead gives a **sound adaptive deterministic challenge policy on the actual historical raw CNF polynomial**, without assuming random or cryptographic soundness. It is an ordinary P checker in the full paid transcript length and is ambient-sound as a negative UNSAT receipt. However, for a specific *trivially contradictory* native family, **every accepted receipt for this policy is exponentially long**. Even the stronger class of arbitrary height-only endpoint-separating integer challenge rules has an exponential lower bound on the same family, with perfectly tight coefficient envelopes. A precise carry-free p-adic precision threshold and an ideal-hash low-challenge-domain forgery quantify further costs. Thus public deterministic adaptive challenges are not inherently unsound, but the natural magnitude/precision repair does not supply cheap BRCP/RLSC receipts. A specific sound receipt system that fails coverage is not a separation of all possible BRCP checkers, ordinary independence, or all cryptographic arguments. No new PA/PV theorem.
+
+Primary protocol reference: [Thaler, Proofs, Arguments, and Zero-Knowledge, §4.1–4.2](https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf) (standard sum-check and #SAT application). We use its elementary algebraic recurrence, not its interactive soundness theorem to justify the deterministic policy.
+
+## 1. Actual paid integer checker
+
+Use the literal original historical Q.val/C1201 marked CNF with n source variables (handle empty formula/clause and malformed words by ordinary checked parser). Literal satisfaction is x or 1−x; clause polynomial is one minus product of failure literals; raw product P_F equals actual Val indicator on the Boolean cube. Thus its integer Boolean-cube sum S exactly counts satisfying marked assignments. Evaluating P_F at arbitrary explicit integer points costs polynomial in the paid input bitlength; do not symbolically expand it to obtain its multilinear quotient.
+
+Let d_j be a safe literal degree bound for variable j (its occurrence count), L=2^(total literal occurrences + clause count). The raw polynomial has coefficient ℓ1 norm ≤L: each literal or its complement norm ≤2, clause norm ≤1+2^width≤2^(width+1), and norm is submultiplicative. At round i (zero-based), true partial univariate g_i*(X) is the sum of P_F(r_0,...,r_{i-1},X,y) over Boolean suffix y. Each coefficient has absolute value ≤ the explicit bound
+
+    B_i = L · 2^(n-i-1) · ∏_{j<i} max(1,|r_j|)^{d_j}.
+
+Proof: substitute fixed challenges, scale each monomial by no more than the indicated factors, evaluate suffix on 0/1 points and sum at most that many. Bitlength of B_i bounded polynomially in formula length and paid prior challenge bitlengths. Computing it is FP in those lengths by ordinary integer arithmetic.
+
+Prover supplies integer polynomial g_i of degree≤d_i. Verifier checks its endpoint sum against previous alleged scalar, then **chooses adaptive integer challenge**
+
+    r_i = 2+B_i+max_coeff_abs(g_i),
+
+which must match the explicit supplied challenge field. The next alleged scalar is g_i(r_i). At end check actual raw P_F on all chosen challenges, and require initial claim 0 for a negative receipt. Every polynomial/challenge is explicit binary signed integers, not compressed symbolic powers or hidden arbitrarily long field element. The whole checker is ordinary FP in explicit formula and transcript length: all arithmetic bitlengths are polynomial in paid input, incl B_i, raw polynomial evaluation (total degree ≤ literal occurrences), and Horner evaluations. Reject malformed or oversized degree/length encodings; safe early truncation against paid fields may be used. This is one fixed total checker, not unbounded solver on raw length alone.
+
+**Carry-free integer separation:** If h(X)=Σ_{j=0}^d a_j X^j has all |a_j|<r for positive integer r and h(r)=0, then all coefficients vanish. Mod r forces a_0 divisible by r, hence zero by bound; divide evaluation by r, induct on degree. Therefore if g_i differs from true g_i*, then the chosen r_i exceeds every coefficient difference and they differ at that point. A false incoming scalar means erroneous g_i, so error propagates round by round and fails actual final evaluation. The checker is exactly ambient-sound, hence satisfies old GlobalSafety for actual represented witnesses (no false UNSAT on any formula). Moreover **every accepted transcript of a correct claim is honest at every round**: any first incorrect polynomial, even if its endpoint sum happens to be correct, creates an error at the actual chosen challenge and cannot recover. This is a mathematical adaptive protocol proof; no arbitrary external randomness assumed.
+
+## 2. Exact native family forces every accepted receipt to be huge
+
+Let F_n be actual C1201 marked raw CNF with contradictory first-variable units x_0 and ¬x_0, and duplicate positive units x_i,x_i for each i>0. Native raw length Θ(n²) due to unary names. It has no accepted assignment even under trivial syntactic reasoning. Its raw polynomial
+
+    P = X_0(1−X_0) · ∏_{i=1}^{n−1} X_i².
+
+True sum zero. First true polynomial g_0*=X−X²; subsequent g_i*=a_i X² for i≥1 where
+
+    a_1=r_0(1−r_0),
+    a_{i+1}=a_i r_i².
+
+Initial r_0≥2 guarantees |a_1|≥2. Under the explicit adaptive policy every accepted message is honest and r_i>|a_i| for i≥1, so |a_{i+1}|≥|a_i|³. Hence |a_i|≥2^{3^{i−1}}, and already the last explicit coefficient requires ≥3^{n−2}+1 binary bits for n≥2. This is a lower bound on every accepting receipt, not just a worst-case estimate of one honest prover's implementation. It comes from the actual challenge recursion and honest transcript uniqueness. Set n=m; unary G_m emits literal singleton F_m in FP. An RLSC verified subpack containing its only row must negative-certify that exact singleton residual under this checker (no actual positive witness exists). Every fixed ordinary PPT/FP producer has output length polynomial in m and so cannot achieve coverage on sufficiently large seeds. Thus a perfectly ambient-sound checker can fail both BRCP and RLSC even for elementary contradiction families. This does not prove all other checkers fail; a syntactic contradiction receipt tag would solve this family immediately.
+
+## 3. Stronger bound for any height-only endpoint-separating policy
+
+This lower bound is not an artifact solely of picking r=B+2. Consider any integer challenge policy allowed to depend on the full reported polynomial g and supplied true coefficient envelope B, but whose **local separation guarantee** is:
+
+    for all integer degree≤2 q with max|coef q|≤B,
+    if q(r)=g(r), then q(0)+q(1)=g(0)+g(1).
+
+This is weaker than demanding coefficient equality for every competing q. It is a natural height-only guarantee preserving any endpoint-sum error, not an assumed property of every sound verifier. We show it entails exponential honest challenge/receipt growth even if B is the *tightest possible true envelope*. It does not constrain a source-specific policy that knows true polynomial/relations or certifies only a stricter structural family of q.
+
+At honest g=aX² with |a|≥2, if 2|r|+1≤|a|, take e=−sgn(a) and the actual A2606 universal correction
+
+    q(X)=aX²+e(2X−1)(X−r).
+
+Its constant and linear coefficients magnitudes ≤|a| by assumed bound; quadratic coefficient a+2e moves toward zero and is ≤|a|. Thus max coefficient magnitude ≤|a|≤B. Yet q(r)=g(r) and endpoint sum differs by e, violating the guarantee. Therefore any endpoint-separating policy must choose |r|>(|a|−1)/2. This lower bound does not rely on slack in B. At first honest g=X−X², r∈{−1,0,1,2} is impossible even at B=1: respectively choose alternative q=X−1, X, 1−X, −X, which agrees at the point but has different endpoint sum. Hence |r_0(1−r_0)|≥6. For a=|a_i|≥6, integer |r_i|>(a−1)/2 implies a≤2|r_i|≤r_i². Thus |a_{i+1}|≥|a_i|² and honest bitlength Ω(2^i), even for an optimally chosen integer endpoint-separating rule. This is a robust obstruction to generic adaptive magnitude-based soundness on actual native formula, not a universal proof-system lower bound.
+
+## 4. Exact p-adic precision cost and shared-place meaning
+
+Replace integer challenge r with p^k. If every integer difference coefficient |a_j|<r, then evaluation zero modulo r^{d+1}=p^{k(d+1)} also forces all coefficients zero by the same carry-free induction (mod r then divide by r; remaining modulus power drops by one). This is a safe finite-precision local separation rule. If true polynomial coefficients are bounded and reported coefficients explicit integer lifts, choose k so p^k exceeds their possible difference bound. Check endpoint equalities exactly, and at every next step compare alleged/expected evaluation modulo at least the preceding precision; if an incoming mismatch was nonzero modulo that precision then next polynomial cannot be true. Final exact or sufficiently precise raw evaluation detects it. If initial claim checked only modulo p^η, choose η>n log_p 2 to distinguish every possible positive witness count up to 2^n. No fixed low precision proof of integer UNSAT follows merely from count residue0.
+
+**Sharp worst-case precision threshold:** for any η<k(d+1), choose monomial c X^d with c=p^max(0,η−kd). It has 0<c<p^k, but its evaluation at p^k vanishes mod p^η. Thus below the specified threshold even one bounded nonzero coefficient can be invisible; if d≥1 its endpoint sum c is also nonzero modulo p^η (η≥1). For signed differences, require bound |a_j|<p^k; two arbitrary signed coefficient vectors individually bounded by p^k need not have bounded difference. This is exact carry-free resource, not a claim all evaluations over finite rings must use this scheme.
+
+For the actual easy contradictory family, choosing p^k above the coefficient height inherits the honest exponential-height growth. Precision k(d+1) has exponentially many bits once k reflects that height. Allowing just residues and secretly assuming true coefficients fit a much smaller lift does not enforce this property: unknown high digits can participate in cancellation. A height-limited exact integer representation together with paid prime-power precision may guarantee a genuine sound step, but cannot bypass the derived receipt-growth lower bound in that architecture. This complements ROOT2607's oracle group precision/exponent barrier and A2606's static integer transcript forgery; new point is safe adaptive repair and its actual resource failure.
+
+## 5. Public keyed-hash low-challenge-domain barrier and local-safety route
+
+An ordinary cryptographic argument only promises soundness against efficient forgery, not GlobalSafety's universal quantification over every receipt (including unbounded attackers). However LFIP checks fixed first-hit and witness menus: for fixed i,h,K, if a conflict exists among polynomially many actual generated choices, one fixed FP unary scan can output the offending receipt and actual witness of its false statement. Thus computational soundness **against such paid candidate generation** can imply scarcity of *local* conflicts on genuinely random public keys. Formal conditional bridge: extend model's input seed and local descriptor system to include actual key k at scale m; require keyed local coverage on common m with probability ≥m^(−c) in k, and a proof system whose soundness against every fixed poly(m)-time adversarially chosen false statement/witness/receipt search is negligible in m. For each fixed finite set of LFIP constraints, union bound over their conflict-finder failure events leaves positive probability of common-key coverage for sufficiently large good m. This is the appropriate regional alternative to all-receipt safety. It still requires explicit keyed native compiler/model and actual covering pack production. Existing unary seed m and polynomial-magnitude numerical advice permit arbitrary O(log m)-bit key advice, not arbitrary poly(m)-bit random keys. If key is supplied without trusted key distribution it can be adversarial; deterministic unary derivation gives no fresh entropy. Standard soundness only PPT in security parameter λ does not transfer automatically to poly(m) when λ=O(log m). Do not assert keyed soundness/coverage is already available.
+
+There is a small exact attack showing this mismatch is real even in the ideal independent random-hash model. Take actual native single variable F=(x)∧(x), true cube sum1. For every r∈F_q define candidate one-round prover message
+
+    g_r(X) = X² − (2X−1)(X−r)
+           = −X²+(2r+1)X−r.
+
+Endpoint sum zero, g_r(r)=r², and g_r pairwise distinct (constant coefficient −r). A standard one-round public ideal hash challenge on distinct message g_r (with fixed instance/key/domain tag) is independent uniform F_q across those q messages. Enumerate all q messages and accept the first with hash answer r; then the false count-zero receipt passes actual final evaluation. Success probability at least 1−(1−1/q)^q≥1/2 (q≥2; Bernoulli on reciprocal yields bound). For q≤poly(m), actual adversary time poly(m) (paid public hash oracle); hence this concrete low-challenge-domain method fails the desired negligible local-conflict estimate even with an ideal hash. The actual unique marked witness is the easy constant 1. Independent repetitions using separately hashed messages are likewise forgeable in polynomially many attempts with amplification, but cross-coupled transcripts, large challenge fields, commitment-based protocols and real cryptographic constructions are not ruled out. This is a random-oracle experiment/theorem, not an assertion of ordinary deterministic hash insecurity. It explains why simply naming Fiat–Shamir or borrowing PPT-in-log(q) security is insufficient for the paid first-hit model.
+
+## Verification
+
+CarryBound2614.lean: thirteen clean theorem audits. Checked exact bounded signed Horner digits zero under modulus r^length, integer and prime-power separation, hidden monomial below threshold, tight-envelope rival matches/sum/height, endpoint-separation challenge lower bound, square-growth kernel and iterated growth, public-hash candidate injectivity and local equations. Ordinary axioms only, no sorryAx. Full adaptive protocol, actual source-specific lower bound and random oracle/complexity transfer arguments are external mathematics. Native controls: 126 actual marked assignments of small contradictory formulas rejected, nine actual honest adaptive integer receipts and nine false-claim receipts rejected after adaptive challenge propagation. At n=9 raw word 487 bits, one largest honest coefficient 285,369 bits, actual paid integer transcript 855,862 bits. 2,047 exact tight-envelope rival tests; 9,600 carry-free signed digit checks and 288 below-threshold invisible monomials. Actual native one-row public-hash family 436 distinct candidate equations, 168,213 ideal hash evaluations across seven fields (600 independent keys each); constant success fractions reproduced. Finite controls validate actual syntax/arithmetic and concrete ideal-model attack, not arbitrary real cryptographic claims. No commit/push.

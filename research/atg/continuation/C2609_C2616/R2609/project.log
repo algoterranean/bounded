@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2609.shiftBeta_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.beta_shift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.produced_arena_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.actual_arena_decode' depends on axioms: [propext, Classical.choice, Quot.sound]

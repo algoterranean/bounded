@@ -1,0 +1,4 @@
+'ATG.G2612.scanRepeat_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.scan_none_iff' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.scan_some_exact' depends on axioms: [propext, Quot.sound]

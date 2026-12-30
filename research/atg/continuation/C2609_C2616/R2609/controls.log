@@ -1,0 +1,9 @@
+tiny nodes 70 end 1567 max expanded size 27 maxvar 2 field checks 283
+stored-affine nodes 132706 end 8577861 max expanded size 7157 maxvar 390 field checks 530827
+empty nodes 0 end 1 max expanded size 0 maxvar 0 field checks 3
+duplicate rejected
+future rejected
+zero-var rejected
+bad-op rejected
+over-cap rejected
+valid nodes 6 end 67 max expanded size 13 maxvar 3 field checks 27

@@ -1,0 +1,2 @@
+'D2610.instr_exact' depends on axioms: [propext, Quot.sound]
+'D2610.nextStateCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

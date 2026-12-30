@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2613.joinedTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.joinedMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.finite_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.guard_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_guards_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

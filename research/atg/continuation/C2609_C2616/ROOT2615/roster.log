@@ -1,0 +1,4 @@
+'ATG.KeyedNative2615.formed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.roster_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.core_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.KeyedNative2615.represented_key_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

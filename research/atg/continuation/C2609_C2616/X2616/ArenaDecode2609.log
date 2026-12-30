@@ -1,0 +1,3 @@
+'ATG.PAResearch.R2609.arenaAcceptD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.arenaAccepted_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.accepted_arena_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]

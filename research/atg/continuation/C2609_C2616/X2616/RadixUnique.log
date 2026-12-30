@@ -1,0 +1,3 @@
+'D2610.digits_pack' depends on axioms: [propext, Quot.sound]
+'D2610.digits_get' depends on axioms: [propext, Quot.sound]
+'D2610.seven_reconstruct' depends on axioms: [propext, Quot.sound]

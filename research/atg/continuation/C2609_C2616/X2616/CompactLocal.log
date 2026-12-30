@@ -1,0 +1,4 @@
+'D2610.compact_witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2610.compactForm_sem' depends on axioms: [propext, Quot.sound]
+'D2610.compact_to_local' depends on axioms: [propext, Quot.sound]
+'D2610.compact_source_completion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.R2609.metaRuleD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.metaRowD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.metaBody_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.metaPrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.metadata_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2609.parsed_metadata' depends on axioms: [propext, Classical.choice, Quot.sound]

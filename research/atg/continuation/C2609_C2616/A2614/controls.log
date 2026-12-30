@@ -1,0 +1,5 @@
+actual raw unsat assignments 126 honest adaptive receipts 9 adaptive false claim rejected 9
+n raw_bits paid_integer_bits largest_coefficient_bits [(1, 31, 10, 1), (2, 67, 64, 19), (3, 109, 331, 111), (4, 157, 1435, 485), (5, 211, 5608, 1885), (6, 271, 20626, 6903), (7, 337, 73057, 24395), (8, 409, 252325, 84169), (9, 487, 855862, 285369)]
+tight-envelope same-point false-endpoint rivals 2047
+carry-free signed digit tests 9600 below precision hidden monomial witnesses 288
+ideal public keyed-hash candidate checks 436 actual hash queries 168213 wins/600 {2: 468, 3: 430, 5: 406, 11: 370, 31: 400, 127: 362, 257: 373}

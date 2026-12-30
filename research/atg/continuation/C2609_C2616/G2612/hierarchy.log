@@ -1,0 +1,5 @@
+'ATG.G2612.orbit_power_lower' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.trace_orbit' depends on axioms: [propext]
+'ATG.G2612.trace_count_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.peel_length_cases' depends on axioms: [propext, Quot.sound]
+'ATG.G2612.tower_peel_length_cases' depends on axioms: [propext, Quot.sound]

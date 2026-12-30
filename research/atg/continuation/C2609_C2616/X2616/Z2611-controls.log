@@ -1,0 +1,4 @@
+native adaptive SAT traces 48 steps 6 different next query after altered answer 40
+actual marked raw Val comparisons 20736 distinct queries 1296
+candidate transcripts 3072 legal YES-certified transcripts 768
+extreme payload field-order checks 1536
