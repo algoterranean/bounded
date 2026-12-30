@@ -1,0 +1,4 @@
+'Pool3073.enough_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pool3073.choose_actual_unused' depends on axioms: [propext, Quot.sound]
+'Pool3073.mutate_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pool3073.allocated_bound' depends on axioms: [propext, Quot.sound]

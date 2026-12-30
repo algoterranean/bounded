@@ -1,0 +1,6 @@
+'ATG.Lifted3074.unique_graph' depends on axioms: [propext]
+'ATG.Lifted3074.run_length' depends on axioms: [propext]
+'ATG.Lifted3074.affine_span_zero' depends on axioms: [propext]
+'ATG.Lifted3074.lifted_degree_budget' depends on axioms: [propext, Quot.sound]
+'ATG.Lifted3074.lift_injective' does not depend on any axioms
+'ATG.Lifted3074.lifted_even_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

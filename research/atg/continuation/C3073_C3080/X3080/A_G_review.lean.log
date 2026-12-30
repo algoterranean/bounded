@@ -1,0 +1,7 @@
+'G3076.pivot_adjust' depends on axioms: [propext]
+'G3076.pivot_repaired_direction' depends on axioms: [propext]
+'G3076.parity_append' depends on axioms: [propext]
+'G3076.affine_xor' depends on axioms: [propext]
+'G3076.affine_not' does not depend on any axioms
+'G3076.signed_xor_macro' does not depend on any axioms
+'G3076.linearization_exact' depends on axioms: [propext]

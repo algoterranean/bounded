@@ -1,0 +1,4 @@
+'A3078.infinite_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3078.adaptive_cell_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3078.aggregate_precision_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+0

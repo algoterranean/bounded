@@ -1,0 +1,4 @@
+'ATG.C3075.private_budget' depends on axioms: [propext, Quot.sound]
+'ATG.C3075.enough_parity' depends on axioms: [propext, Quot.sound]
+'ATG.C3075.untouched_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3075.no_shallow_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]

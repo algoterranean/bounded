@@ -1,0 +1,5 @@
+'Root3079.excess_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3079.block_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3079.coefficient_dominance' depends on axioms: [propext]
+'Root3079.cancellation_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3079.adaptive_count_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

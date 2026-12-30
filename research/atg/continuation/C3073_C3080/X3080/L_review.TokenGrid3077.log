@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.oneFrame3077' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.fourFrames3077' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
