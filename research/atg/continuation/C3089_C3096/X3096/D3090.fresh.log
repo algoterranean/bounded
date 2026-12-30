@@ -1,0 +1,7 @@
+'ATG.Projection3090.yes_witness_ignored' does not depend on any axioms
+'ATG.Projection3090.no_failure_genuine' depends on axioms: [propext]
+'ATG.Projection3090.no_one_bit' does not depend on any axioms
+'ATG.Projection3090.candidate_replay' does not depend on any axioms
+'ATG.Projection3090.projected_term_replay' depends on axioms: [propext]
+'ATG.Projection3090.failed_row_has_witness' depends on axioms: [propext]
+0

@@ -1,0 +1,5 @@
+'ATG.C3091.affine_and_refine' does not depend on any axioms
+'ATG.C3091.affine_xor_represent' does not depend on any axioms
+'ATG.C3091.refinement_partition' depends on axioms: [propext]
+'ATG.C3091.retained_dimension' depends on axioms: [propext, Quot.sound]
+'ATG.C3091.enough_private_minority' depends on axioms: [propext, Classical.choice, Quot.sound]

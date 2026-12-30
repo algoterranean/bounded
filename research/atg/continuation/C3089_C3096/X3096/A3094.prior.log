@@ -1,0 +1,12 @@
+research/atg/continuation/C3081_C3088/A3086/Core3086.lean:120:5: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3086.shifted_literal' depends on axioms: [propext]
+'A3086.wrapped_width' depends on axioms: [propext, Quot.sound]
+'A3086.wrapped_extract' depends on axioms: [propext, Quot.sound]
+'A3086.wrapped_inject' depends on axioms: [propext, Quot.sound]
+'A3086.literal_raw_wrapped_iff' depends on axioms: [propext, Quot.sound]
+'A3086.marked_raw_split' depends on axioms: [propext, Quot.sound]
+'A3086.prefix_unit_binding' depends on axioms: [propext, Quot.sound]
+'A3086.graft_count_transfer' depends on axioms: [propext, Quot.sound]
+0

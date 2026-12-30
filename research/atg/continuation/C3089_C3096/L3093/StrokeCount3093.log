@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.strokeBitExact3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.strokeCountExact3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.strokePrefixExists3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.strokePrefixStep3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawIsStroke3093' depends on axioms: [propext, Classical.choice, Quot.sound]

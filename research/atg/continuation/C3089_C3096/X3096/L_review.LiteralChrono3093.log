@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.literalCount3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.simpleTokenChrono3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalChrono3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

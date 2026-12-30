@@ -1,0 +1,4 @@
+'Compact3089.expand_compress' depends on axioms: [propext]
+'Compact3089.abstract_injective' depends on axioms: [propext]
+'Compact3089.unary_delimiter' depends on axioms: [propext]
+'Compact3089.run_digits_exact' depends on axioms: [propext]

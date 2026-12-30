@@ -1,0 +1,7 @@
+native lifted raw bits 13264 clauses 139 selector vars 18 guarded lines 55 actual pure resolution/weakening records 297 packed native proof bits 24359 exact native permuted restrictions and false rows 48
+F3 actual same-order IPS packets 18 tamper rejects 18 extensionless field point identities 2997 max packet bits 32617 mixed raw bits 25945 mixed cert bits 59041 two exact native branch restrictions, two mixed tamper rejects
+actual q circuit leaf (1, 0, 1540, 578, 12)
+actual q circuit leaf (1, 1, 1540, 97617, 3)
+actual q circuit leaf (2, 0, 13369, 7175, 91)
+actual q circuit leaf (2, 1, 13369, 3206681, 10)
+native circuit leaf accepts and tamper rejects 8 wire cases [(1, 0, 1540, 578, 12), (1, 1, 1540, 97617, 3), (2, 0, 13369, 7175, 91), (2, 1, 13369, 3206681, 10)] random literal XOR-AND output partitions 180 affine cells/wire controls 5281

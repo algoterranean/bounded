@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3093.sumBody3093_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3093.sum_exists3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3093.sum_unique3093' depends on axioms: [propext, Classical.choice, Quot.sound]

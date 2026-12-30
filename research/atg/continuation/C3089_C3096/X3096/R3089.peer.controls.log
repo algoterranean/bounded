@@ -1,0 +1,2 @@
+actual native prelude states 135 raw roundtrip checks 1041 max prelude steps 494 raw/compact lengths 60 37 all malformed/raw strict bits retained
+actual compact router total states 257 even fibers [6, 6, 6, 6] native Q checks 6 actual raw elapsed 256 252 literal trace bits 1075564 1043680 earlier full raw physical packet preserved

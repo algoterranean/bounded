@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.strokeIntervalBound3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.strokeCountBound3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.parserTimesOrdered3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.parserTimeFourBound3093' depends on axioms: [propext, Classical.choice, Quot.sound]

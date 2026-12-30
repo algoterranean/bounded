@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.clauseOpenUnique3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clauseDisjoint3093' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,6 @@
+'Root3095.carry_exact' depends on axioms: [propext]
+'Root3095.carry_modular' depends on axioms: [propext]
+'Root3095.zero_prefix' depends on axioms: [propext]
+'Root3095.error_precision' depends on axioms: [propext]
+'Root3095.lift_retained_precision' depends on axioms: [propext, Quot.sound]
+'Root3095.actual_count' depends on axioms: [propext, Classical.choice, Quot.sound]

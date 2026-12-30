@@ -1,0 +1,2 @@
+'G3092.signed_yes_independent' depends on axioms: [propext, Quot.sound]
+'G3092.signed_no_invalid' depends on axioms: [propext, Quot.sound]
