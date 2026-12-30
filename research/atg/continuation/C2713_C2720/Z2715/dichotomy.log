@@ -1,0 +1,5 @@
+'SemanticDichotomy2715.row_sound' does not depend on any axioms
+'SemanticDichotomy2715.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticDichotomy2715.mixed_implies_pure' does not depend on any axioms
+'SemanticDichotomy2715.terminal_obstruction' does not depend on any axioms
+'SemanticDichotomy2715.NP_immunity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

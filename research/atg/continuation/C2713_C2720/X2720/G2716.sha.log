@@ -1,0 +1,11 @@
+NOTE.md: OK
+Actual2716.lean: OK
+Fields2716.lean: OK
+Readout2716.lean: OK
+ResetLatch2716.lean: OK
+controls.py: OK
+actual.log: OK
+controls.log: OK
+fields.log: OK
+latch.log: OK
+readout.log: OK

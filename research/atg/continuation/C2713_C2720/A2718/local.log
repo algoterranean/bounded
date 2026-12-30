@@ -1,0 +1,12 @@
+research/atg/continuation/C2713_C2720/A2718/LocalDecoder.lean:118:24: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵c̵a̵n̵,̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲s̲c̲a̲n̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ReceiptDecoder2718.graph_bounds' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.bad_extension' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.candidate_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.scan_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.local_cutoff' depends on axioms: [propext, Quot.sound]

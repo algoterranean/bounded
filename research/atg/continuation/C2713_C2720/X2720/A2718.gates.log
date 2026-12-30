@@ -1,0 +1,9 @@
+'ATG.PaperII.ReceiptDecoder2718.lit_append' depends on axioms: [propext]
+'ATG.PaperII.ReceiptDecoder2718.lit_neg' does not depend on any axioms
+'ATG.PaperII.ReceiptDecoder2718.row_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.run_has_prefix' depends on axioms: [propext]
+'ATG.PaperII.ReceiptDecoder2718.run_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.preserve_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.row_preserve' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.graph_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReceiptDecoder2718.old_and_graph' depends on axioms: [propext, Quot.sound]

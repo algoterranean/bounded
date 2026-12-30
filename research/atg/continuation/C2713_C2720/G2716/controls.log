@@ -1,0 +1,5 @@
+actual legal rows 64 compact raw address gates 1334 queries 4 accepting 2 physical bits 896 paid output bits 1792
+actual legal rows 128 compact raw address gates 1648 queries 4 accepting 2 physical bits 2048 paid output bits 4096
+actual legal rows 256 compact raw address gates 2091 queries 8 accepting 4 physical bits 4608 paid output bits 9216
+actual legal rows 16384 compact raw address gates 3226 queries 16 accepting 8 physical bits 491520 paid output bits 983040
+literal raw address checks 6418

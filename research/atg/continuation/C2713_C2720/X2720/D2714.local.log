@@ -1,0 +1,3 @@
+'D2714.local_positive' depends on axioms: [propext]
+'D2714.cofinal_extract' depends on axioms: [propext]
+'D2714.unbounded_image' does not depend on any axioms

@@ -1,0 +1,9 @@
+'ATG.G2716.run_append' does not depend on any axioms
+'ATG.G2716.zeros' depends on axioms: [propext]
+'ATG.G2716.data_exact' depends on axioms: [propext]
+'ATG.G2716.marker_reset' depends on axioms: [propext]
+'ATG.G2716.rows_exact' depends on axioms: [propext]
+'ATG.G2716.block_exact' depends on axioms: [propext]
+'ATG.G2716.enc_step' does not depend on any axioms
+'ATG.G2716.update_mod' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.scan_state' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2717.traceProvOf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.trace_H1_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.trace_H2_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.ConTrace_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

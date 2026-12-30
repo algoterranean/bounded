@@ -1,0 +1,7 @@
+NOTE.md: OK
+DecoderGates.lean: OK
+LocalDecoder.lean: OK
+controls.py: OK
+gates.log: OK
+local.log: OK
+controls.log: OK

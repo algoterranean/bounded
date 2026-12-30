@@ -1,0 +1,60 @@
+'ATG.G2636.supported_legal' does not depend on any axioms
+'ATG.G2636.sat_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2636.no_false_accept' does not depend on any axioms
+'ATG.G2636.explore_back' depends on axioms: [propext, Quot.sound]
+'ATG.G2636.explore_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2636.bounded_dictionary_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2636.pooled_span' does not depend on any axioms
+'ATG.G2636.pooled_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2644.firstC_some' depends on axioms: [propext]
+'ATG.G2644.firstC_none' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.run_spec' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.no_exhaustion' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.demand_refutes_iff' depends on axioms: [propext]
+'ATG.G2644.actual_partition' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.advice_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.advice_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.reuse_verified' depends on axioms: [propext]
+'ATG.G2652.reuse_legal_exhaust' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.valid_reuse_finds' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.trace_mem' depends on axioms: [propext]
+'ATG.G2652.outputs_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.querySolve_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.querySolve_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.actual_query_decides' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.Native.c_eval' does not depend on any axioms
+'ATG.G2652.Native.exact_repeat' depends on axioms: [propext]
+'ATG.G2652.Native.tree_exact' does not depend on any axioms
+'ATG.G2652.Native.repeated_oracle_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2652.Native.repeated_oracle_decides' depends on axioms: [propext, Quot.sound]
+'R2713.weight_flip' depends on axioms: [propext, Quot.sound]
+'R2713.flip_length' depends on axioms: [propext]
+'R2713.flip_twice' depends on axioms: [propext]
+'R2713.lowMasks_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.lowMasks_count' depends on axioms: [propext]
+'R2713.tails_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.tails_count' depends on axioms: [propext]
+'R2713.volume_le' depends on axioms: [propext, Quot.sound]
+'R2713.tails_poly_bound' depends on axioms: [propext, Quot.sound]
+'R2713.mask_length' depends on axioms: [propext]
+'R2713.walk_mask' depends on axioms: [propext]
+'R2713.tailSolve_sound' depends on axioms: [propext, Quot.sound]
+'R2713.tailSolve_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.predicted_reuse_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.missed_positive_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.menu_sound' depends on axioms: [propext, Quot.sound]
+'R2713.menu_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.missed_menu_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.menuCandidates_count' depends on axioms: [propext, Quot.sound]
+'R2713.menuCandidates_bound' depends on axioms: [propext, Quot.sound]
+'R2713.Native.erase_predTree' does not depend on any axioms
+'R2713.Native.native_replay' depends on axioms: [propext]
+'R2713.Native.native_biased_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.Native.native_balanced_miss' does not depend on any axioms
+'R2713.Native.native_other_prediction_hit' does not depend on any axioms
+'R2713.Native.native_unsat_all_predictions' does not depend on any axioms
+actual first-demand rows 204 direct verified witnesses 84 positive demands 15 negative demands 105 actual C/D gate checks 13088 literal first-demand reply checks 7680 dictionary size 6
+exact width-ledger arithmetic controls 857
+same-witness actual source rows 204 SAT 99 UNSAT 105 verified true replays direct 402 double-demand 138 literal D gate checks 2160 all budget leaves 3852 adaptive query nodes 2832 completed-path raw reads 10880 positive low-budget misses 25
+exponential exception ledger 334
+PASS 612 actual predictor/formula pairs, 1620 exact honest replay masks, 38640 guessed masks, 1018 accepted runs, 35 positive budget misses; 49152 exact tail masks counted

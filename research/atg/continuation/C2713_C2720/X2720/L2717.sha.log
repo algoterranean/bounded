@@ -1,0 +1,14 @@
+Leaf2717.lean: OK
+Trace2717.lean: OK
+Concat2717.lean: OK
+TraceClosure2717.lean: OK
+TraceStandard2717.lean: OK
+TraceHBL2717.lean: OK
+Leaf2717.log: OK
+Trace2717.log: OK
+Concat2717.log: OK
+TraceClosure2717.log: OK
+TraceStandard2717.log: OK
+TraceHBL2717.log: OK
+NOTE.md: OK
+replay.sh: OK

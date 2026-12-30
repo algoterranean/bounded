@@ -1,0 +1,5 @@
+actual first-demand rows 204 direct verified witnesses 84 positive demands 15 negative demands 105 actual C/D gate checks 13088 literal first-demand reply checks 7680 dictionary size 6
+exact width-ledger arithmetic controls 857
+same-witness actual source rows 204 SAT 99 UNSAT 105 verified true replays direct 402 double-demand 138 literal D gate checks 2160 all budget leaves 3852 adaptive query nodes 2832 completed-path raw reads 10880 positive low-budget misses 25
+exponential exception ledger 334
+PASS 612 actual predictor/formula pairs, 1620 exact honest replay masks, 38640 guessed masks, 1018 accepted runs, 35 positive budget misses; 49152 exact tail masks counted

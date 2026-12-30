@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2717.mpD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.genD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.contraD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.localD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.traceD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.ProvTrace_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.ProvTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]

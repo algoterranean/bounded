@@ -1,0 +1,6 @@
+'R2713.mask_length' depends on axioms: [propext]
+'R2713.walk_mask' depends on axioms: [propext]
+'R2713.tailSolve_sound' depends on axioms: [propext, Quot.sound]
+'R2713.tailSolve_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.predicted_reuse_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.missed_positive_errors' depends on axioms: [propext, Classical.choice, Quot.sound]

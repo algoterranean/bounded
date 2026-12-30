@@ -1,0 +1,6 @@
+'D2714.selected_constraints' depends on axioms: [propext]
+'D2714.selected_progress' depends on axioms: [propext]
+'D2714.step_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2714.run_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2714.no_hit_const' depends on axioms: [propext, Quot.sound]
+'D2714.cofinal_hits' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'R2713.weight_flip' depends on axioms: [propext, Quot.sound]
+'R2713.flip_length' depends on axioms: [propext]
+'R2713.flip_twice' depends on axioms: [propext]
+'R2713.lowMasks_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.lowMasks_count' depends on axioms: [propext]
+'R2713.tails_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.tails_count' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'ATG.G2716.Readout.latch_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Readout.literal_state_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Readout.actual_block_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Readout.final_three' does not depend on any axioms
+'ATG.G2716.Readout.data_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Readout.marker_legal' depends on axioms: [propext, Classical.choice, Quot.sound]

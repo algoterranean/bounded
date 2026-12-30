@@ -1,0 +1,6 @@
+'R2713.Native.erase_predTree' does not depend on any axioms
+'R2713.Native.native_replay' depends on axioms: [propext]
+'R2713.Native.native_biased_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.Native.native_balanced_miss' does not depend on any axioms
+'R2713.Native.native_other_prediction_hit' does not depend on any axioms
+'R2713.Native.native_unsat_all_predictions' does not depend on any axioms

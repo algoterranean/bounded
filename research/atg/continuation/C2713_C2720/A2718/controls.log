@@ -1,0 +1,4 @@
+native signed NAND decoder proof receipts 3 single-source exact extension comparisons 12 actual Val witness transfers 24 mixed native residual bits 673 mixed receipt bits 21577
+actual receipt-dependent hardcoded-anchor safety failure accepted 1485 absolute ER fallback bits 23 six corrupt or wrong decoder/source cases rejected
+actual fixed-prefix trial scan recovered 12 anchor witnesses incl 8 first-hit conflicts; marked first-hit masks later conflict
+uniform polynomial clause-local RUP producer 4 arbitrary signed source permutations 70 target clauses 6208 source bits 48292 receipt bits; no assignment enumeration

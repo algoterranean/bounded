@@ -1,0 +1,5 @@
+'R2713.menu_sound' depends on axioms: [propext, Quot.sound]
+'R2713.menu_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.missed_menu_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2713.menuCandidates_count' depends on axioms: [propext, Quot.sound]
+'R2713.menuCandidates_bound' depends on axioms: [propext, Quot.sound]

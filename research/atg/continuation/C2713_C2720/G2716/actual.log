@@ -1,0 +1,18 @@
+research/atg/continuation/C2713_C2720/G2716/Actual2716.lean:120:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C2713_C2720/G2716/Actual2716.lean:118:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/continuation/C2713_C2720/G2716/Actual2716.lean:120:25: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.G2716.Native.latch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Native.low_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Native.high_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Native.step0_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Native.step1_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Native.latchCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Native.latchStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Native.actual_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2716.Native.actualState' depends on axioms: [propext, Classical.choice, Quot.sound]

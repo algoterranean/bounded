@@ -1,0 +1,11 @@
+'AdviceSchedule2719.packed_step' does not depend on any axioms
+'AdviceSchedule2719.frame_len' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.pack_length_mono' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.pack_contains' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.finite_prefix_fits' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.maximal_fit_grows' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.bitsVal_lt' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.marked_value_bound' depends on axioms: [propext, Quot.sound]
+'AdviceSchedule2719.firstHit_append_hit' depends on axioms: [propext]
+'AdviceSchedule2719.firstHit_origin' depends on axioms: [propext]
+'AdviceSchedule2719.local_firstHit_truth' depends on axioms: [propext]

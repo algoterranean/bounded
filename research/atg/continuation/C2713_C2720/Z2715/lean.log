@@ -1,0 +1,7 @@
+'MarkedJoin2715.marker_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.concat_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.join_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.join_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.sliceBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.sliceCode_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedJoin2715.sliceCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.G2716.Fields.word_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Fields.word_zeros' depends on axioms: [propext]
+'ATG.G2716.Fields.data_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Fields.marker_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Fields.data_field' depends on axioms: [propext, Quot.sound]
+'ATG.G2716.Fields.marker_field' depends on axioms: [propext, Quot.sound]

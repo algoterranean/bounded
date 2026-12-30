@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2713_C2720/L2717/Leaf2717.lean:58:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L2717.leafOK_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.leafNum_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.LeafSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.LeafD_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2717.leafAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
