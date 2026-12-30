@@ -1,0 +1,5 @@
+actual trie q 17 keys 1 same-raw late upgrade rejected True
+actual trie q 27 keys 2 same-raw late upgrade rejected True
+actual trie q 63 keys 2 same-raw late upgrade rejected True
+actual complete physical Q packets 11 bits 302548
+exact injective raw/marked Val tests 5460

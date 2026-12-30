@@ -1,0 +1,8 @@
+'L2246.universal_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2246.residual_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2246.conditioned_cardinality' depends on axioms: [propext]
+'L2246.rank_difference' depends on axioms: [propext, Quot.sound]
+'L2246.hidden_plan_repair' does not depend on any axioms
+'L2246.selected_repair_advice' does not depend on any axioms
+'L2246.xor_clause_true' depends on axioms: [propext]
+'L2246.xor_clause_other' depends on axioms: [propext]

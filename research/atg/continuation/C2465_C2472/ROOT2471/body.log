@@ -1,0 +1,27 @@
+research/atg/continuation/C2465_C2472/ROOT2471/TaggedBody2471.lean:64:15: warning: This simp argument is unused:
+  hstage
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵h̵s̵t̵a̵g̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2465_C2472/ROOT2471/TaggedBody2471.lean:78:15: warning: This simp argument is unused:
+  hstage
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵h̵s̵t̵a̵g̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2465_C2472/ROOT2471/TaggedBody2471.lean:65:4: warning: 'change
+  (steps (actualBody M) _ k).state = .halted .accept ∧
+    TapeEquiv (steps (actualBody M) _ k).tape (stateTape m F ps)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C2465_C2472/ROOT2471/TaggedBody2471.lean:79:4: warning: 'change
+  (steps (actualBody M) _ k).state = .halted .reject ∧
+    TapeEquiv (steps (actualBody M) _ k).tape (answerTape row.bit)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.BatchPhysical2471.run_tagged_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.tagged_body_equiv' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.tagged_malformed_equiv' depends on axioms: [propext, Quot.sound]

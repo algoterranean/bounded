@@ -1,0 +1,26 @@
+=== D1641/AffineRoster.lean
+'ATG.PaperII.AffineRoster1641.certified_range_funnel' does not depend on any axioms
+'ATG.PaperII.AffineRoster1641.parity_range' depends on axioms: [propext]
+'ATG.PaperII.AffineRoster1641.empty_range_relative' does not depend on any axioms
+=== L1646/AdviceLeak.lean
+'L1646.short_success_cover' does not depend on any axioms
+'L1646.tail_bound_counts' depends on axioms: [propext, Quot.sound]
+'L1646.forced_long_count' depends on axioms: [propext, Quot.sound]
+'L1646.fold_checked_tier' does not depend on any axioms
+=== ROOT1647/Nerve.lean
+'ROOT1647.face_downward' does not depend on any axioms
+'ROOT1647.forbidden_lift_conflict' does not depend on any axioms
+'ROOT1647.proper_face_boundary' does not depend on any axioms
+'ROOT1647.round_budget' depends on axioms: [propext, Quot.sound]
+'ROOT1647.no_full_if_bounded' depends on axioms: [propext, Quot.sound]
+=== Z1643/Core.lean
+'CycleZ1643.correlated_no_failure' does not depend on any axioms
+'CycleZ1643.independent_deletions' does not depend on any axioms
+'CycleZ1643.correlated_joint_refute' does not depend on any axioms
+'CycleZ1643.conditional_branch_win' does not depend on any axioms
+'CycleZ1643.positive_with_other' does not depend on any axioms
+=== A1645/FuelObstruction.lean
+'protected_fuel_forces_right' does not depend on any axioms
+'fuel_and_left_incompatible' does not depend on any axioms
+'record_supplies_fuel' does not depend on any axioms
+'timer_clock_enough' does not depend on any axioms

@@ -1,0 +1,5 @@
+'PaperI.Seven.NativeOldTruth2425.std_term_compare' depends on axioms: [propext]
+'PaperI.Seven.NativeOldTruth2425.std_bounded_compare' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.NativeOldTruth2425.std_true_old_bounded' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.NativeOldTruth2425.std_augmented_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeOldTruth2425.extension_inclusion' depends on axioms: [propext, Quot.sound]

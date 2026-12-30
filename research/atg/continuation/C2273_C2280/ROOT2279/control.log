@@ -1,0 +1,2 @@
+actual historical raw inputs 11 UNSAT/SAT [2, 9] native states 278 live names 225 observed rows 235 transition replays 370 full Q bits 834638 Q challenge checks 66
+all exact trie, standard-degree one, live-name relabeling, and full native history controls passed

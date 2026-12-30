@@ -1,0 +1,1 @@
+{'random_worlds': 20, 'actual_toy_runs': 4960, 'replays': 9120, 'blocked_keys': 720, 'future_queries': 4960, 'shortcut_queries': 9120, 'untouched_fields': 4960, 'padding_checks': 627, 'query_count_inequalities': 144}

@@ -1,0 +1,1 @@
+150 native trajectory circuits, 1575 exhaustive input/terminal checks, 9575 exact chronological configuration comparisons, maximum gates 774

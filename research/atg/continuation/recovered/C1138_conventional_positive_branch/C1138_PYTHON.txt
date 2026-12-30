@@ -1,0 +1,9 @@
+finite common bound when total 25077
+nested witness saturation profile 119810
+native circuit tape-cell comparison 3810
+native circuit state and head checks 2012
+actual Boolean gates compiled 3944
+input-dependent tape-cell comparisons 8010
+parity native circuits and terminal verdict 300
+literal record and circuit scale checks 80000
+TOTAL 242963

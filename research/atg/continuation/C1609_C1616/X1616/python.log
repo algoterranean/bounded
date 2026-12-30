@@ -1,0 +1,23 @@
+==== D1609/relative.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+==== L1614/check.py
+actual critical bank formulas 120 bank rows 793 genuine projections 149 finite checked classifier rosters 960
+==== R1612/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+raw satisfiable controls 6752 raw unsat blocker refutations 1248 blocker/local resolution steps 15000 fuel comparisons 20
+==== ROOT1615/check.py
+800 raw module conjunctions; 3008 boundary rows exactly checked; 542 satisfiable, 258 unsatisfiable; all stitched witnesses actual.
+==== A1613/check.py
+entry projection/truth checks 521 positive 331 negative 190 padded nonentries 240
+==== G1610/check.py
+local ring fibres 250; quotient checks 617; actual module sections 617; full-surjectivity cases 1; original raw fibre formulas 80; genuine witness-preserving moves 1888
+==== Z1611/check.py
+tag index implications 9330 finite descending cofinal chains 1
+capped exponent comparisons 56712 cofinal-index bounds 17174 huge binary cutoff controls 3
+abstract guarded certificate cases 64 accepted exact omitted examples 12

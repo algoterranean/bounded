@@ -1,0 +1,4 @@
+'A1282.bound_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1282.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1282.fooling_set_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1282.chronological_suffix' depends on axioms: [propext, Quot.sound]

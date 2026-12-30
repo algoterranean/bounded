@@ -1,0 +1,8 @@
+'ROOT2143.clause_membership' does not depend on any axioms
+'ROOT2143.taut_clause' does not depend on any axioms
+'ROOT2143.duplicate_taut_padding' does not depend on any axioms
+'ROOT2143.no_transport' does not depend on any axioms
+'ROOT2143.yes_transport' does not depend on any axioms
+'ROOT2143.quotient_path' does not depend on any axioms
+'ROOT2143.repeat_reply' does not depend on any axioms
+'ROOT2143.discrepancy_bound' depends on axioms: [propext, Quot.sound]

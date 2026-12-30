@@ -1,0 +1,4 @@
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+{'actual_fixture_state_count': 4002, 'recursive_invocations': 9, 'max_depth': 2, 'physical_replay_runs': 6, 'discarded_ineligible': 8, 'terminal_guard_hits': 1, 'prefix_widths': [4, 4, 8]}
+{'lookahead_raw_prefix_controls': 64, 'positive_tables': 15}

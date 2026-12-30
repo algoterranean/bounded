@@ -1,0 +1,1 @@
+{'fixtures': 90, 'prime_tests': 156, 'coefficient_checks': 6970, 'isolated': 64, 'recovered': 71, 'false_candidates': 38, 'contractions': 4117, 'prime_bad_bound': 64, 'normalizer_lifts': 3, 'hidden_duplicate': 3, 'unique_target': 4, 'arith_mismatch': 1}

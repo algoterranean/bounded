@@ -1,0 +1,6 @@
+'L2062.firstKnownPass' does not depend on any axioms
+'L2062.repeatFailure' depends on axioms: [propext, Quot.sound]
+'L2062.otherCorrectPass' does not depend on any axioms
+'L2062.onlyFirstFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2062.survival' depends on axioms: [propext, Quot.sound]
+'L2062.twoStage' depends on axioms: [propext, Quot.sound]

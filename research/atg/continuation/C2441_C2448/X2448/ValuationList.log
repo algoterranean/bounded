@@ -1,0 +1,5 @@
+'G2444.padded_bit' depends on axioms: [propext, Quot.sound]
+'G2444.valuationWord_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuationLift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuationLift_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.total_valuation_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

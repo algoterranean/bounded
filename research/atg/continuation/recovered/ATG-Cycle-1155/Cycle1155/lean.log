@@ -1,0 +1,5 @@
+'C1155.threshold_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1155.pullback_hardness' does not depend on any axioms
+'C1155.disjoint_join_hardness' does not depend on any axioms
+'C1155.false_each_implies_false_disj' does not depend on any axioms
+'C1155.kpt_contradiction' does not depend on any axioms

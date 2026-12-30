@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPrefixRuntime.vsym_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPrefixRuntime.shift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

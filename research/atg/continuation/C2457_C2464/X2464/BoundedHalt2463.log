@@ -1,0 +1,8 @@
+BoundedHalt2463.lean:63:22: warning: This simp argument is unused:
+  solverCode
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵o̵l̵v̵e̵r̵C̵o̵d̵e̵,̵A̵,̵x̵]̵[̲A̲,̲ ̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.BatchPhysical2451.bounded_linked_native' depends on axioms: [propext, Classical.choice, Quot.sound]

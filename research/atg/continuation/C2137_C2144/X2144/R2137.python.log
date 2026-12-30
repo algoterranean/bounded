@@ -1,0 +1,5 @@
+five-field projection/marker roundtrip 1000 private-field redactions 1000 numeric inverse tests 1000
+actual full native Q packets 18 genuine passing numeric local checks 45 guard checks 18 packet bit range 240 828
+actual passing physical packets used as scan budget 54 bad certificate candidates 2970 underpaid false-equality controls 50
+one-hot bit predicate 100 cases
+multi-hit certificate counterexample 0

@@ -1,0 +1,7 @@
+'Z2379.macroDiff' depends on axioms: [propext, Quot.sound]
+'Z2379.capBound' depends on axioms: [propext, Quot.sound]
+'Z2379.lowerCap' depends on axioms: [propext, Quot.sound]
+'Z2379.boundaryStrict' depends on axioms: [propext, Quot.sound]
+'Z2379.splitPow' depends on axioms: [propext, Quot.sound]
+'Z2379.reverseCap' depends on axioms: [propext, Quot.sound]
+'Z2379.firstTerminalTransfer' does not depend on any axioms

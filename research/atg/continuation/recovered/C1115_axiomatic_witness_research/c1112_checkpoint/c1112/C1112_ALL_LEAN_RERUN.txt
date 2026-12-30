@@ -1,0 +1,35 @@
+== c1110/EqualPowerSelection1110.lean ==
+'EqualPowerSelection.exact_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.strict_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.weighted_bound' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.mass_bound' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.advice_tail' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.Cube.subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.Cube.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualPowerSelection.Cube.completion_count' depends on axioms: [propext, Quot.sound]
+'EqualPowerSelection.Cube.completion_nodup' depends on axioms: [propext, Quot.sound]
+== c1111/GuardedInterval1111.lean ==
+c1111/GuardedInterval1111.lean:186:22: warning: unused variable `hdB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ResourceFollowup.Guarded.endpoint_guard_iff' does not depend on any axioms
+'ResourceFollowup.Guarded.guard_synergy_top' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.restrict_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResourceFollowup.Guarded.guard_iff' does not depend on any axioms
+'ResourceFollowup.Guarded.extend_restrict' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.restrict_maximal' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Guarded.guard_synergy' does not depend on any axioms
+== c1111/SuppliedTrace1111.lean ==
+'ResourceFollowup.Trace.finite_to_valid' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.finite_trap_excludes_halt' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.prefix_unique' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.trap_persistent' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.Trace.trap_excludes_halt' depends on axioms: [propext, Quot.sound]
+== c1112/UniversalChoice1112.lean ==
+'ResourceFollowup.UniversalChoice.prefix_agreement' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.first_halt_unique' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.halt_certifies_guard' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.nohalt_implies_guard' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.opposite_guards_nohalt' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.disagree_profiles_nohalt' does not depend on any axioms

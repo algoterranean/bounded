@@ -1,0 +1,11 @@
+'D2194.section_cross' depends on axioms: [propext]
+'D2194.abs_sum_le_count' depends on axioms: [propext, Quot.sound]
+'D2194.error_row_bound' depends on axioms: [propext, Quot.sound]
+'D2194.dominated_row_no_kernel' depends on axioms: [propext, Quot.sound]
+'D2194.sum_double' depends on axioms: [propext, Quot.sound]
+'D2194.exact_half_row_no_kernel' depends on axioms: [propext, Quot.sound]
+'D2194.rational_numerator_height' does not depend on any axioms
+'D2194.piece_separates' depends on axioms: [propext]
+'D2194.sum_all_zero' depends on axioms: [propext]
+'D2194.sum_zero_except' depends on axioms: [propext]
+'D2194.protocol_leaf_factorization' depends on axioms: [propext, Quot.sound]

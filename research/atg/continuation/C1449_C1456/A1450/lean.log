@@ -1,0 +1,2 @@
+'reverseAdd' depends on axioms: [propext]
+'projectionSplit' depends on axioms: [propext, Quot.sound]

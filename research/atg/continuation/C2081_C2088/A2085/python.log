@@ -1,0 +1,9 @@
+exact parity clause ideal identities 8
+complementary decoder ('CERT', 3, 2, 8)
+valid image ('SAT', (0, 1), 0, 0)
+mixed gate impossible image ('CERT', 7, 4, 28)
+three-bit impossible image ('CERT', 9, 8, 88)
+zero rank empty clause ('CERT', 1, 1, 2)
+actual parity-clause refutation ('CERT', 4, 4, 20) original constraints 10 nonzero multipliers 7
+affine Boolean substitution identities 32 clause telescope 1
+no-return not ambient UNSAT distinction checked

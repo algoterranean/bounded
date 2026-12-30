@@ -1,0 +1,3 @@
+'PaperI.Seven.NativeSourceTruth2433.old_source_true_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeSourceTruth2433.old_source_augmentedTV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeSourceTruth2433.old_source_fixed_union' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+==== G1426/MinSource.lean
+'G1426.terminal_residual' does not depend on any axioms
+'G1426.minimum_excludes_cover' depends on axioms: [propext, Quot.sound]
+'G1426.split_gives_separator' does not depend on any axioms
+'G1426.separator_gives_split' does not depend on any axioms
+==== Z1428/ReplayClasses.lean
+'Z1428.transported_old_yes' depends on axioms: [propext]
+'Z1428.cached_no_pass' depends on axioms: [propext]
+'Z1428.only_cached_no_obstruction' depends on axioms: [propext]
+'Z1428.positive_table_excludes_upgrade' does not depend on any axioms
+'Z1428.repair_new' depends on axioms: [propext]
+'Z1428.cache_monotone' depends on axioms: [propext, Quot.sound]

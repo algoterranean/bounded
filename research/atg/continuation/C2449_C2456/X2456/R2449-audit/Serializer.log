@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/G2452/Serializer.lean:110:5: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'G2452.SelectorFamily.initBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.SelectorFamily.timeBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.SelectorFamily.allTime_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.SelectorFamily.queryTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

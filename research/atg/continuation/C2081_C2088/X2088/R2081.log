@@ -1,0 +1,18 @@
+NOTE.md: OK
+Return.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'R2081.outsideImageNoIncoming' does not depend on any axioms
+'R2081.certSound' does not depend on any axioms
+'R2081.signCoverage' depends on axioms: [propext, Quot.sound]
+'R2081.unionCoverage' depends on axioms: [propext, Quot.sound]
+'R2081.noShortCert' depends on axioms: [propext, Quot.sound]
+'R2081.rankDrop' depends on axioms: [propext, Quot.sound]
+'R2081.rankNotCycle' depends on axioms: [propext, Quot.sound]
+'R2081.returnedLocalPass' depends on axioms: [propext]
+'R2081.returnedMatch' does not depend on any axioms
+functional graphs 8476 orbit classifications 205014 rank drops 85683 cycle roots 46304 undetected 38470
+actual raw returning solver toy contexts 15000 authenticated matches 4441 all Q local pass 4441 fallback cases 10559
+negative certificate conditional contexts 40 SAT target counterexamples to toy winning premise 80
+constant-second-image fresh activated orbits 4092

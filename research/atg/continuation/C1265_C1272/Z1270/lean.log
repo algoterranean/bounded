@@ -1,0 +1,5 @@
+'Z1270.negative_case' does not depend on any axioms
+'Z1270.positive_case' does not depend on any axioms
+'Z1270.next_prompt' does not depend on any axioms
+'Z1270.refine_truth' does not depend on any axioms
+'Z1270.stage_slots' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.G2332.slice_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2332.constant_cancel' depends on axioms: [propext, Quot.sound]
+'ATG.G2332.density_multiply' depends on axioms: [propext, Quot.sound]
+'ATG.G2332.weighted_domination' does not depend on any axioms
+'ATG.G2332.binary_budget' does not depend on any axioms
+'ATG.G2332.amplification_cover' does not depend on any axioms

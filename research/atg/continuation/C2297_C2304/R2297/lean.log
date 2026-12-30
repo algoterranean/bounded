@@ -1,0 +1,11 @@
+'R2297.extension_injective' depends on axioms: [propext]
+'R2297.collision_difference' does not depend on any axioms
+'R2297.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2297.signed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2297.bounded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2297.strict_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2297.phase_margin' depends on axioms: [propext, Quot.sound]
+'R2297.circular_half_separation' depends on axioms: [propext, Quot.sound]
+'R2297.small_multiple_zero' depends on axioms: [propext, Quot.sound]
+'R2297.phase_level_decode' depends on axioms: [propext, Quot.sound]
+'R2297.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

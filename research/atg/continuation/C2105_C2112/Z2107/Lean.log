@@ -1,0 +1,9 @@
+'Z2107.resolve_sound' does not depend on any axioms
+'Z2107.imply_compose' does not depend on any axioms
+'Z2107.imply_clause' does not depend on any axioms
+'Z2107.opposite_paths' does not depend on any axioms
+'Z2107.dead_child_complete' does not depend on any axioms
+'Z2107.fixed_prefix_resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2107.finite_extension_exclusion' does not depend on any axioms
+'Z2107.splice_sound' does not depend on any axioms
+'Z2107.tree_partition_glue' depends on axioms: [propext, Classical.choice, Quot.sound]

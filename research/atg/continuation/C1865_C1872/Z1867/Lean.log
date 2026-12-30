@@ -1,0 +1,5 @@
+'Z1867.decoded_row_code' does not depend on any axioms
+'Z1867.no_false_prune' depends on axioms: [propext, Quot.sound]
+'Z1867.completion_equivalence' depends on axioms: [propext]
+'Z1867.representative_join' depends on axioms: [propext]
+'Z1867.bound_progress' depends on axioms: [propext, Quot.sound]

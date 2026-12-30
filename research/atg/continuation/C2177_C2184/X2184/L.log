@@ -1,0 +1,10 @@
+NOTE.md: OK
+Detour.lean: OK
+check.py: OK
+BaseReplay.log: OK
+Lean.log: OK
+Python.log: OK
+'L2182.prepend_refutation' depends on axioms: [propext]
+'L2182.shifted_prepend' depends on axioms: [propext]
+'L2182.forecast_both' does not depend on any axioms
+canonical keys 3 actual passing packets 60 steps 256 packed bits 85648 history-selected distinct key cases 30

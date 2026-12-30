@@ -1,0 +1,3 @@
+'ATG.PaperII.PulseLive1413.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseLive1413.pulse_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseLive1413.wraps_exact' depends on axioms: [propext, Quot.sound]

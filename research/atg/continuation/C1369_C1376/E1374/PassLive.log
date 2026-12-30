@@ -1,0 +1,3 @@
+'ATG.PaperII.PassLive1374.ready' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PassLive1374.threshold_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PassLive1374.positive_live' depends on axioms: [propext, Classical.choice, Quot.sound]

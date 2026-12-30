@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2113,1,R,X,Archived syntax proof-local forecast support,R2105 ROOT2111,checked actual packed input factorization and support property,constructive compact transducer on recognized source terms,R2113/NOTE.md
+D2114,1,D,X,Archived original equality reflection and row rule semantics,D2106 D2098,exact printed-source derivation and full checker acceptance,actual eq correctness primitive goal equality and row-rule bounds input assignment soundness,D2114/NOTE.md
+Z2115,1,Z,X,Actual affine XOR extended-resolution blocker transport,Z2107 A2109,verified fresh gate definitions and affine separator/zero-defect relaxed negative,actual Gaussian blockers and original ideal/ER specialization,Z2115/NOTE.md
+G2116,1,G,X,Actual direct lazy packed DAG traversal,G2108,actual accepted packed DAG and goals,direct generated accepted compact packet and bounded visits/expansions,G2116/NOTE.md
+A2117,1,A,X,Exact shared syndrome ideal certificates,A2109 A2093,explicit affine literal tree relation syndrome and unsupported DP tables,cofactor-transport GF2 certificate with size poly N times 2^(h+2Delta),A2117/NOTE.md
+L2118,1,L,X,PH-only replicated sparse coefficient observations,ROOT2111 ROOT2119,verified total compact forecast with adaptive sparse leakage budget,NP hybrid excludes source class without global palette,L2118/NOTE.md
+ROOT2119,1,ROOT,X,PH-only no-palette monomial pivot sign source exclusion,ROOT2111 L2110 R2105,PH noncollapse and verified polynomial counterfactual source forecast,arbitrary finite-round restricted source nonwinning with polynomial trace menu extension,ROOT2119/NOTE.md
+X2120,1,X,ROOT,Independent loop audit,R2113 D2114 Z2115 G2116 A2117 L2118 ROOT2119,scoped exact artifacts,independent replay and limitations,X2120/AUDIT.md

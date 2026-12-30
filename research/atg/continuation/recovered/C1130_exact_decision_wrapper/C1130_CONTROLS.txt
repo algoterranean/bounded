@@ -1,0 +1,2 @@
+verifier finite states: 173
+{'verifier_direct': 5766, 'wrapper': 306, 'clock': 40, 'serialized_rows': 356724, 'malformed': 40, 'inclusive_boundary': 9}

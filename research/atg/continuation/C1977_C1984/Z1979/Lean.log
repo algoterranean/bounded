@@ -1,0 +1,8 @@
+'Z1979.split_value' does not depend on any axioms
+'Z1979.equal_affine_product' does not depend on any axioms
+'Z1979.opposite_affine_product' does not depend on any axioms
+'Z1979.projected_surj' does not depend on any axioms
+'Z1979.half_count' depends on axioms: [propext]
+'Z1979.prefix_step' depends on axioms: [propext]
+'Z1979.no_root_of_zero' does not depend on any axioms
+'Z1979.checked_root_lift' does not depend on any axioms

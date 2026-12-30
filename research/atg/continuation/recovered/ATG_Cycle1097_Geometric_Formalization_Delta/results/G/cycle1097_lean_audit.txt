@@ -1,0 +1,332 @@
+Lean version: Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Mathlib revision: 2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Prior paired source/olean hashes verified: 228
+
+Combined audit (all 17 new sources freshly compiled):
+TARGETS 17 DEPENDENCIES 245 JOBS 8
+PASS SparsePLSPoint existing (1/245 elapsed 0.0s)
+PASS GrammarRecords existing (2/245 elapsed 0.0s)
+PASS PaperI existing (3/245 elapsed 0.0s)
+PASS GeoSISPack1095 existing (4/245 elapsed 0.0s)
+PASS PaperIIITrace existing (5/245 elapsed 0.0s)
+PASS TwoSortedSemantics existing (6/245 elapsed 0.0s)
+PASS NonstandardArithmetic existing (7/245 elapsed 0.0s)
+PASS GeoSISLift1095 existing (8/245 elapsed 0.0s)
+PASS TwoSortedProof existing (9/245 elapsed 0.0s)
+PASS GrammarPumping existing (10/245 elapsed 0.0s)
+PASS PaperIVBalanced1077 existing (11/245 elapsed 0.0s)
+PASS PaperINativeFormula existing (12/245 elapsed 0.0s)
+PASS GeoSISStandardTotal1095 existing (13/245 elapsed 0.0s)
+PASS NonstandardStrings existing (14/245 elapsed 0.0s)
+PASS V0Syntax existing (15/245 elapsed 0.0s)
+PASS PaperIVBalancedOccurrence1077 existing (16/245 elapsed 0.0s)
+PASS PaperIVBalancedRank1077 existing (17/245 elapsed 0.0s)
+PASS CanonicalStrings existing (18/245 elapsed 0.0s)
+PASS CanonicalV0Proof existing (19/245 elapsed 0.0s)
+PASS GeoSISBridge1095 existing (20/245 elapsed 0.0s)
+PASS PowerCut existing (21/245 elapsed 0.0s)
+PASS PaperIIIModSyntax existing (22/245 elapsed 0.0s)
+PASS BinaryPVCut existing (23/245 elapsed 0.0s)
+PASS BoundedCanonicalTransfer existing (24/245 elapsed 0.0s)
+PASS PowerCutProof existing (25/245 elapsed 0.0s)
+PASS PaperIIIModNative existing (26/245 elapsed 0.0s)
+PASS PaperIVBalancedSize1077 existing (27/245 elapsed 0.0s)
+PASS GeoSISWord1095 existing (28/245 elapsed 0.0s)
+PASS PaperIIIModEntail existing (29/245 elapsed 0.0s)
+PASS PaperIVBalancedUnique1077 existing (30/245 elapsed 0.0s)
+PASS GeoSISPrime1096 existing (31/245 elapsed 0.0s)
+PASS PaperIIIV0Arith existing (32/245 elapsed 0.0s)
+PASS BinaryPVFormation existing (33/245 elapsed 0.0s)
+PASS GeoSISVerifier1096 existing (34/245 elapsed 0.0s)
+PASS PaperIIIV0MoreArith existing (35/245 elapsed 0.0s)
+PASS PaperIVBalanced1078 existing (36/245 elapsed 0.0s)
+PASS BinaryPVOpenInduction existing (37/245 elapsed 0.0s)
+PASS PaperIIIV0Mod existing (38/245 elapsed 0.0s)
+PASS StandardV0 existing (39/245 elapsed 0.0s)
+PASS PaperIIIBitGuard existing (40/245 elapsed 0.0s)
+PASS MonotoneTV0 existing (41/245 elapsed 0.0s)
+PASS BinaryPVBaseAxioms existing (42/245 elapsed 0.0s)
+PASS PaperIIINativeScanFormula existing (43/245 elapsed 0.0s)
+PASS GeoSISMarkedTotal1096 existing (44/245 elapsed 0.0s)
+PASS PaperIVMCVPFold1096 existing (45/245 elapsed 0.0s)
+PASS PaperIVBalancedPoint1078 existing (46/245 elapsed 0.0s)
+PASS PaperIIIBitGuardModel existing (47/245 elapsed 0.0s)
+PASS PowerGrammarHorizon existing (48/245 elapsed 0.0s)
+PASS PaperIIINativeOnly existing (49/245 elapsed 0.0s)
+PASS BinaryPVDefiningAxioms existing (50/245 elapsed 0.0s)
+PASS GrammarCut existing (51/245 elapsed 0.0s)
+PASS PaperIVBalancedIncidence1078 existing (52/245 elapsed 0.0s)
+PASS GrammarCYK existing (53/245 elapsed 0.0s)
+PASS PaperIIIPureBitLength existing (54/245 elapsed 0.0s)
+PASS GrammarBounded existing (55/245 elapsed 0.0s)
+PASS PaperIVBalancedSize1078 existing (56/245 elapsed 0.0s)
+PASS PaperIIICNExponent existing (57/245 elapsed 0.0s)
+PASS PaperIVBalanced1079 existing (58/245 elapsed 0.0s)
+PASS BinaryPVCompositional existing (59/245 elapsed 0.0s)
+PASS GrammarLowerStandard existing (60/245 elapsed 0.0s)
+PASS PaperIVBalancedGate1078 existing (61/245 elapsed 0.0s)
+PASS PaperIVBalancedNormalize1078 existing (62/245 elapsed 0.0s)
+PASS PaperIVBalancedFinal1078 existing (63/245 elapsed 0.0s)
+PASS PaperIVBalancedRows1079 existing (64/245 elapsed 0.0s)
+PASS PaperIIICNBare existing (65/245 elapsed 0.0s)
+PASS GrammarField existing (66/245 elapsed 0.0s)
+PASS PaperIVBalancedCompareRows1078 existing (67/245 elapsed 0.0s)
+PASS GrammarWidth existing (68/245 elapsed 0.0s)
+PASS PaperIVBalancedSparse1079 existing (69/245 elapsed 0.0s)
+PASS PaperIIICNBarePow existing (70/245 elapsed 0.0s)
+PASS PaperIVBalancedRect1081 existing (71/245 elapsed 0.0s)
+PASS PaperIVBalancedEncoding1079 existing (72/245 elapsed 0.0s)
+PASS PaperIVBalancedFresh1078 existing (73/245 elapsed 0.0s)
+PASS GrammarRecordCheck existing (74/245 elapsed 0.0s)
+PASS TV0ActualPair existing (75/245 elapsed 0.0s)
+PASS PaperIVBalancedRectTransfer1081 existing (76/245 elapsed 0.0s)
+PASS PaperIVBalancedCircuit1079 existing (77/245 elapsed 0.0s)
+PASS PaperIVBalancedStandard1079 existing (78/245 elapsed 0.0s)
+PASS PaperIVMCVPProjection1096 existing (79/245 elapsed 0.0s)
+PASS GrammarListCheck existing (80/245 elapsed 0.0s)
+PASS TV0ActualMCVP existing (81/245 elapsed 0.0s)
+PASS PaperIVBalancedCompose1080 existing (82/245 elapsed 0.0s)
+PASS PaperIVMCVPChartRead1096 existing (83/245 elapsed 0.0s)
+PASS GrammarArbitraryCYK existing (84/245 elapsed 0.0s)
+PASS PaperIVBalancedEmit1081 existing (85/245 elapsed 0.0s)
+PASS PaperIVBalancedLocalOptimum1078 existing (86/245 elapsed 0.0s)
+PASS GrammarPackedFields existing (87/245 elapsed 0.0s)
+PASS GrammarWholeFormula existing (88/245 elapsed 0.0s)
+PASS GrammarPhysicalRows existing (89/245 elapsed 0.0s)
+PASS PaperIVBalancedAllocation1079 existing (90/245 elapsed 0.0s)
+PASS PaperIVMCVPLayerBridge1096 existing (91/245 elapsed 0.0s)
+PASS PaperIVBalancedChart1079 existing (92/245 elapsed 0.0s)
+PASS GrammarProjection existing (93/245 elapsed 0.0s)
+PASS PaperIVBalancedEmitExact1081 existing (94/245 elapsed 0.0s)
+PASS GrammarRuleProjection existing (95/245 elapsed 0.0s)
+PASS PaperIVBalancedCoverage1082 existing (96/245 elapsed 0.0s)
+PASS PaperIVBalancedIndex1079 existing (97/245 elapsed 0.0s)
+PASS PaperIVBalancedSlots1082 existing (98/245 elapsed 0.0s)
+PASS PaperIVBalancedRank1079 existing (99/245 elapsed 0.0s)
+PASS PaperIVBalancedRows1082 existing (100/245 elapsed 0.0s)
+PASS PaperIVBalancedExtension1080 existing (101/245 elapsed 0.0s)
+PASS GrammarBundle existing (102/245 elapsed 0.0s)
+PASS PaperIVBalancedLOC1080 existing (103/245 elapsed 0.0s)
+PASS GrammarBundleCut existing (104/245 elapsed 0.0s)
+PASS PaperIVBalancedPacked1080 existing (105/245 elapsed 0.0s)
+PASS PaperIVBalancedUnique1080 existing (106/245 elapsed 0.0s)
+PASS PaperIVBalancedInput1082 existing (107/245 elapsed 0.0s)
+PASS GrammarClosed existing (108/245 elapsed 0.0s)
+PASS PaperIVBalancedIncidence1081 existing (109/245 elapsed 0.0s)
+PASS PaperIVBalancedChartWord1080 existing (110/245 elapsed 0.0s)
+PASS PaperIVBalancedLiteral1080 existing (111/245 elapsed 0.0s)
+PASS PaperIVBalancedSparse1081 existing (112/245 elapsed 0.0s)
+PASS PaperIVBalancedIncidence1082 existing (113/245 elapsed 0.0s)
+PASS PaperIVBalancedSparse1082 existing (114/245 elapsed 0.0s)
+PASS GrammarClosedFail existing (115/245 elapsed 0.0s)
+PASS PaperIVBalancedUniform1082 existing (116/245 elapsed 0.0s)
+PASS GrammarParseNodes existing (117/245 elapsed 0.0s)
+PASS GrammarParsePacked existing (118/245 elapsed 0.0s)
+PASS GrammarParseFormula existing (119/245 elapsed 0.0s)
+PASS GrammarParseCorrect existing (120/245 elapsed 0.0s)
+PASS PaperIVBalancedGateEmit1083 existing (121/245 elapsed 0.0s)
+PASS GrammarTreeBundle existing (122/245 elapsed 0.0s)
+PASS GrammarClosedTree existing (123/245 elapsed 0.0s)
+PASS PaperIVBalancedGateLegal1083 existing (124/245 elapsed 0.0s)
+PASS GrammarCYKAlgorithm existing (125/245 elapsed 0.0s)
+PASS PaperIVBalancedGateSem1083 existing (126/245 elapsed 0.0s)
+PASS PaperIVBalancedGatePin1083 existing (127/245 elapsed 0.0s)
+PASS GrammarCYKCost existing (128/245 elapsed 0.0s)
+PASS BinaryPVGrammarBits existing (129/245 elapsed 0.0s)
+PASS PaperIVMCVPGateExtract1096 existing (130/245 elapsed 0.0s)
+PASS PaperIVBalancedGatePinBridge1083 existing (131/245 elapsed 0.0s)
+PASS BinaryPVGrammarProjection existing (132/245 elapsed 0.0s)
+PASS GrammarNamedModel existing (133/245 elapsed 0.0s)
+PASS BinaryPVFOL existing (134/245 elapsed 0.0s)
+PASS PaperIVBalancedGateFormula1083 existing (135/245 elapsed 0.0s)
+PASS GrammarNamedSentence existing (136/245 elapsed 0.0s)
+PASS BinaryPVProof existing (137/245 elapsed 0.0s)
+PASS GrammarNamedBridge existing (138/245 elapsed 0.0s)
+PASS PaperIVBalancedBlock1084 existing (139/245 elapsed 0.0s)
+PASS BinaryPVLiteralGrammar existing (140/245 elapsed 0.0s)
+PASS GrammarVPVSorted existing (141/245 elapsed 0.0s)
+PASS GrammarVPVNamed existing (142/245 elapsed 0.0s)
+PASS BinaryPVConcreteBridge existing (143/245 elapsed 0.0s)
+PASS PaperIVBalancedBlockExact1084 existing (144/245 elapsed 0.0s)
+PASS GrammarVPVSchemes existing (145/245 elapsed 0.0s)
+PASS GrammarVPVLanguage existing (146/245 elapsed 0.0s)
+PASS BinaryPVGrammarIndependence existing (147/245 elapsed 0.0s)
+PASS PaperIVBalancedGlue1084 existing (148/245 elapsed 0.0s)
+PASS BinaryPVNamedPower existing (149/245 elapsed 0.0s)
+PASS BinaryPVIteration existing (150/245 elapsed 0.0s)
+PASS GrammarVPVBase existing (151/245 elapsed 0.0s)
+PASS BinaryPVComprehension existing (152/245 elapsed 0.0s)
+PASS GrammarVPVAxiomSchemas existing (153/245 elapsed 0.0s)
+PASS BinaryPVBoundedInduction existing (154/245 elapsed 0.0s)
+PASS BinaryPVComprehensionExact existing (155/245 elapsed 0.0s)
+PASS BinaryPVSelect existing (156/245 elapsed 0.0s)
+PASS BinaryPVSortedRep existing (157/245 elapsed 0.0s)
+PASS GrammarVPVTheory existing (158/245 elapsed 0.0s)
+PASS PaperIVBalancedGlueExact1084 existing (159/245 elapsed 0.0s)
+PASS BinaryPVCompare existing (160/245 elapsed 0.0s)
+PASS GrammarVPVProofSemantics existing (161/245 elapsed 0.0s)
+PASS GrammarVPVLK existing (162/245 elapsed 0.0s)
+PASS PaperIVBalancedGlueWF1084 existing (163/245 elapsed 0.0s)
+PASS BinaryPVRawIteration existing (164/245 elapsed 0.0s)
+PASS GrammarVPVFormation existing (165/245 elapsed 0.0s)
+PASS BinaryPVSortedComprehension existing (166/245 elapsed 0.0s)
+PASS PaperIVBalancedGlueSem1084 existing (167/245 elapsed 0.0s)
+PASS BinaryPVSortedMin existing (168/245 elapsed 0.0s)
+PASS GrammarVPVFormedPower existing (169/245 elapsed 0.0s)
+PASS PaperIVBalancedBlockSem1084 existing (170/245 elapsed 0.0s)
+PASS PaperIVBalancedCircuitCompose1084 existing (171/245 elapsed 0.0s)
+PASS GrammarVPVCodedLK existing (172/245 elapsed 0.1s)
+PASS PaperIVBalancedCompare1085 existing (173/245 elapsed 0.1s)
+PASS PaperIVBalancedSourceFormula1084 existing (174/245 elapsed 0.1s)
+PASS PaperIVBalancedCompareFinite1085 existing (175/245 elapsed 0.1s)
+PASS GrammarVPVBoundedCompiler existing (176/245 elapsed 0.1s)
+PASS PaperIVBalancedCompareState1085 existing (177/245 elapsed 0.1s)
+PASS PaperIVBalancedBlockExtract1084 existing (178/245 elapsed 0.1s)
+PASS GrammarVPVFormedCYK existing (179/245 elapsed 0.1s)
+PASS PaperIVBalancedPad1085 existing (180/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpEmit1085 existing (181/245 elapsed 0.1s)
+PASS PaperIVBalancedPadLegal1085 existing (182/245 elapsed 0.1s)
+PASS GrammarVPVFormedField existing (183/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpAddress1085 existing (184/245 elapsed 0.1s)
+PASS GrammarVPVFormedRow existing (185/245 elapsed 0.1s)
+PASS GrammarVPVFormedWidth existing (186/245 elapsed 0.1s)
+PASS PaperIVBalancedPadWitness1085 existing (187/245 elapsed 0.1s)
+PASS GrammarVPVFormedValid existing (188/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpExact1085 existing (189/245 elapsed 0.1s)
+PASS PaperIVBalancedPadSelector1085 existing (190/245 elapsed 0.1s)
+PASS GrammarVPVFormedProjection existing (191/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpWF1085 existing (192/245 elapsed 0.1s)
+PASS PaperIVBalancedPadPrefix1085 existing (193/245 elapsed 0.1s)
+PASS PaperIVBalancedCostProjection1085 existing (194/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpSem1085 existing (195/245 elapsed 0.1s)
+PASS GrammarVPVFormedExtract existing (196/245 elapsed 0.1s)
+PASS PaperIVBalancedSpare1085 existing (197/245 elapsed 0.1s)
+PASS GrammarVPVFormedRawCYK existing (198/245 elapsed 0.1s)
+PASS GrammarVPVAllFormedNamed existing (199/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpBridge1085 existing (200/245 elapsed 0.1s)
+PASS GrammarVPVCodedSubstitution existing (201/245 elapsed 0.1s)
+PASS PaperIVBalancedSelectedOptimal1085 existing (202/245 elapsed 0.1s)
+PASS PaperIVBalancedBlockPack1085 existing (203/245 elapsed 0.1s)
+PASS PaperIVBalancedProjectLOC1085 existing (204/245 elapsed 0.1s)
+PASS GrammarVPVCodedSourceLK existing (205/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpOptimal1085 existing (206/245 elapsed 0.1s)
+PASS PaperIVBalancedLinkedPack1085 existing (207/245 elapsed 0.1s)
+PASS GrammarVPVUniversalSourceLK existing (208/245 elapsed 0.1s)
+PASS PaperIVBalancedLOCCompiler1085 existing (209/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpTraceComplete1085 existing (210/245 elapsed 0.1s)
+PASS GrammarVPVTextbookSyntax existing (211/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpFill1085 existing (212/245 elapsed 0.1s)
+PASS GrammarVPVTextbookLK2 existing (213/245 elapsed 0.1s)
+PASS PaperIVBalancedLOCDecode1085 existing (214/245 elapsed 0.1s)
+PASS PaperIVBalancedCmpFillComplete1085 existing (215/245 elapsed 0.1s)
+PASS GrammarVPVLiteralAxioms existing (216/245 elapsed 0.1s)
+PASS BinaryPVTruncation1070 existing (217/245 elapsed 0.1s)
+PASS PaperIVBalancedLOCPack1085 existing (218/245 elapsed 0.1s)
+PASS BinaryPVRecursion1070 existing (219/245 elapsed 0.1s)
+PASS PaperIVBalancedOriginalCompiler1085 existing (220/245 elapsed 0.1s)
+PASS PaperIVBalancedOriginalLOC1085 existing (221/245 elapsed 0.1s)
+PASS BinaryPVCNCompiler existing (222/245 elapsed 0.1s)
+PASS BinaryPVSharpSearch1071 existing (223/245 elapsed 0.1s)
+PASS PaperIVBalancedChartEval1095 existing (224/245 elapsed 0.1s)
+PASS PaperIVMCVPAssembly1096 existing (225/245 elapsed 0.1s)
+PASS BinaryPVHalvingWitness1071 existing (226/245 elapsed 0.1s)
+PASS BinaryPVBisectionWitness1071 existing (227/245 elapsed 0.1s)
+PASS GeoSISPVArithmetic1096 existing (228/245 elapsed 0.1s)
+PASS GeoSISSigned1097 0 (229/245 elapsed 2.6s)
+PASS PaperIVMCVPAddress1097 0 (230/245 elapsed 3.4s)
+PASS GeoSISPVForall1097 0 (231/245 elapsed 3.7s)
+PASS GeoSISPVSums1097 0 (232/245 elapsed 4.4s)
+PASS PaperIVMCVPRowSyntax1097 0 (233/245 elapsed 4.7s)
+PASS PaperIVMCVPRowUnique1097 0 (234/245 elapsed 7.1s)
+PASS GeoSISPVLocal1097 0 (235/245 elapsed 7.1s)
+PASS GeoSISPVChecks1097 0 (236/245 elapsed 10.4s)
+PASS GeoSISPVVerify1097 0 (237/245 elapsed 14.2s)
+PASS GeoSISPVSentence1097 0 (238/245 elapsed 18.1s)
+PASS PaperIVMCVPRowEmit1097 0 (239/245 elapsed 18.2s)
+PASS PaperIVMCVPRowLookup1097 0 (240/245 elapsed 20.8s)
+PASS GeoSISInputEncode1097 0 (241/245 elapsed 21.1s)
+PASS PaperIVMCVPLocalRows1097 0 (242/245 elapsed 23.0s)
+PASS PaperIVMCVPRowBounds1097 0 (243/245 elapsed 25.3s)
+PASS PaperIVMCVPEmitter1097 0 (244/245 elapsed 27.6s)
+PASS PaperIVMCVPRankOmission1097 0 (245/245 elapsed 29.7s)
+DONE 245 FAILED 0 PENDING 0 seconds 29.7
+
+New module axiom outputs:
+== GeoSISInputEncode1097.lean ==
+'ATG.GeoSISInputEncode1097.encodeInput_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISInputEncode1097.accepted_original_sis_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVChecks1097.lean ==
+'ATG.GeoSISPVChecks1097.coordinateAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVChecks1097.chartCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVChecks1097.rowAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVChecks1097.nonzeroCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVChecks1097.inputAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVForall1097.lean ==
+'ATG.GeoSISPVForall1097.fullAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVForall1097.allT_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVForall1097.allT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVLocal1097.lean ==
+'ATG.GeoSISPVLocal1097.cellTerm_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVLocal1097.rankCell_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVLocal1097.pairAll_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVSentence1097.lean ==
+'ATG.GeoSISPVSentence1097.witnessBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVSentence1097.pureStatement_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVSentence1097.accepted_prime_signed_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVSums1097.lean ==
+'ATG.GeoSISPVSums1097.rowCode_partial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVSums1097.nonzeroCode_partial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVSums1097.rowCode_legal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVSums1097.nonzeroCode_legal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISPVVerify1097.lean ==
+'ATG.GeoSISPVVerify1097.markedT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVVerify1097.pureBody_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVVerify1097.pureVerifier_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoSISPVVerify1097.pureVerifier_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GeoSISSigned1097.lean ==
+'ATG.GeoSISSigned1097.pure_word_short_integer_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPAddress1097.lean ==
+== PaperIVMCVPEmitter1097.lean ==
+'ATG.PaperIVMCVPEmitter1097.emitted_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPEmitter1097.emit_mcvp_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPEmitter1097.emit_mcvp_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPLocalRows1097.lean ==
+'ATG.PaperIVMCVPLocalRows1097.mask_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPLocalRows1097.init_wire_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPLocalRows1097.local_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPRankOmission1097.lean ==
+'ATG.PaperIVMCVPRankOmission1097.acyclic_geometric_implies_TV0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPRankOmission1097.model_omits_rank_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPRowBounds1097.lean ==
+'ATG.PaperIVMCVPRowBounds1097.row_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPRowBounds1097.row_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPRowBounds1097.row_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPRowEmit1097.lean ==
+'ATG.PaperIVMCVPRowEmit1097.table_bit_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPRowEmit1097.tag_bit_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPRowEmit1097.emit_raw_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPRowLookup1097.lean ==
+'ATG.PaperIVMCVPRowLookup1097.emitted_cell_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPRowLookup1097.emitted_cell_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPRowLookup1097.emitted_tag_exact' depends on axioms: [propext]
+'ATG.PaperIVMCVPRowLookup1097.relation_rowAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPRowLookup1097.emitted_GateWF' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PaperIVMCVPRowSyntax1097.lean ==
+'ATG.PaperIVMCVPRowSyntax1097.row_rel_semantics' depends on axioms: [propext, Quot.sound]
+== PaperIVMCVPRowUnique1097.lean ==
+
+Previous controls rerun: {
+  "composite_pure_not_literal": true,
+  "corrupted_certificate_rejections": 1248,
+  "prime_root_cases": 56,
+  "q3_all_residues_ternary": true,
+  "round_trip_cases": 624
+}
+
+Prior manifest entries checked:   6668 SHA256SUMS.txt
+     6 CYCLE_1094_DELTA_SHA256SUMS.txt
+    11 CYCLE_1095_DELTA_SHA256SUMS.txt
+    13 CYCLE_1096_DELTA_SHA256SUMS.txt
+  6698 total

@@ -1,0 +1,5 @@
+'ATG.C1218.overwrite_injective' depends on axioms: [propext]
+'ATG.C1218.overwrite_preserves_protected' depends on axioms: [propext]
+'ATG.C1218.overwrite_receipt' depends on axioms: [propext]
+'ATG.C1218.escape_base' does not depend on any axioms
+'ATG.C1218.escape_overwrite' depends on axioms: [propext]

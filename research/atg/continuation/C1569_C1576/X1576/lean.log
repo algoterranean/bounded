@@ -1,0 +1,23 @@
+==== D1569/Kernel.lean
+'ATG.PaperII.Kernel1569.fail_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Kernel1569.total_section' does not depend on any axioms
+==== ROOT1575/Coatom.lean
+'Root1575.coatom_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1575.one_negative_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1575.two_negative_barrier' does not depend on any axioms
+'Root1575.candidate_sum_sound' does not depend on any axioms
+'ATG.PaperII.Kernel1569.fail_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Kernel1569.total_section' does not depend on any axioms
+'ATG.PaperII.Kernel1569.local_unique' does not depend on any axioms
+'ATG.PaperII.Kernel1569.seed_injective' does not depend on any axioms
+'profile_cover' does not depend on any axioms
+'negative_profile_cover' does not depend on any axioms
+'two_distinct_decreases' does not depend on any axioms
+'two_decreases_not_single_exception' does not depend on any axioms
+==== Z1571/CriticalBank.lean
+'Z1571.singletonImpossible' depends on axioms: [propext]
+'Z1571.noPair' depends on axioms: [propext]
+'Z1571.bankSubset' does not depend on any axioms
+'Z1571.bankFull' does not depend on any axioms
+'Z1571.noChallengePass' depends on axioms: [propext]
+'Z1571.commonProjection' does not depend on any axioms

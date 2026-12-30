@@ -1,0 +1,6 @@
+'Z2411.maximalPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2411.exactMask' does not depend on any axioms
+'Z2411.noRepairOfNegative' does not depend on any axioms
+'Z2411.diagonalElapsed' depends on axioms: [propext, Quot.sound]
+'Z2411.selectedNotUniversal' does not depend on any axioms
+'Z2411.thresholdBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]

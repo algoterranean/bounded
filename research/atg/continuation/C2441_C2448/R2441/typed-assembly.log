@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/R2441/NativeTypedAssembly2441.lean:45:2: warning: 'change Eval listModel (bodyEnv (q.1 x) (b.1 x)) _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PaperI.Seven.NativeTypedAssembly2441.valid_from_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeTypedAssembly2441.terminal_from_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Seven.NativeTypedAssembly2441.typed_ordinary_from_names' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeTypedAssembly2441.typed_literal_from_names' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeTypedAssembly2441.covered_independence_from_typed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

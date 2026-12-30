@@ -1,0 +1,3 @@
+'Z2147.numericBase_exact' depends on axioms: [propext]
+'Z2147.verified_receipt_refutes_extension' depends on axioms: [propext, Quot.sound]
+'Z2147.archived_verified_receipt_refutes_extension' depends on axioms: [propext, Quot.sound]

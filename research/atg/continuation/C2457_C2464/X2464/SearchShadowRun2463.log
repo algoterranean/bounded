@@ -1,0 +1,10 @@
+SearchShadowRun2463.lean:19:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+SearchShadowRun2463.lean:82:36: warning: 'change c.output.length ≤ T' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.SearchShadow2463.search_iter_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadow_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.extract_shadow' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SearchShadow2463.search_from_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]

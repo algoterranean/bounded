@@ -1,0 +1,5 @@
+'Z1883.first_difference_owner' does not depend on any axioms
+'Z1883.no_global_improvement' does not depend on any axioms
+'Z1883.same_continuation' depends on axioms: [propext]
+'Z1883.syndrome_replacement' depends on axioms: [propext]
+'Z1883.less_projection' does not depend on any axioms

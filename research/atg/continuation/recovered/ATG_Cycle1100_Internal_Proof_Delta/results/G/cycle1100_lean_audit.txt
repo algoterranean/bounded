@@ -1,0 +1,32 @@
+Cycle 1100 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 + 18 files verified; 0 failures. Python C1099 exact replay passed.
+5 modules / 53 theorem declarations / 65 named declaration lines
+PASS GeoCutPVInternalCore1100 0 (133/137 elapsed 2.6s)
+PASS GeoCutPVInternalCaps1100 0 (134/137 elapsed 5.0s)
+PASS GeoCutPVResidual1100 0 (135/137 elapsed 7.5s)
+PASS GeoCutPVLiteralBounds1100 0 (136/137 elapsed 9.6s)
+PASS GeoCutPVInternalSideLaws1100 0 (137/137 elapsed 11.6s)
+DONE 137 FAILED 0 PENDING 0 seconds 11.6
+--- GeoCutPVInternalCaps1100.log
+'ATG.GeoCutPVInternalCaps1100.tightNext_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVInternalCaps1100.cappedLift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVInternalCaps1100.tight_bound_reordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVInternalCaps1100.lift_bound_reordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVInternalCore1100.log
+'ATG.GeoCutPVInternalCore1100.seed_derived' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVInternalCore1100.reorder_derived' depends on axioms: [propext]
+'ATG.GeoCutPVInternalCore1100.cost_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVInternalSideLaws1100.log
+'ATG.GeoCutPVInternalSideLaws1100.internalSideLaws_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVInternalSideLaws1100.closedSideLaws_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVLiteralBounds1100.log
+'ATG.GeoCutPVLiteralBounds1100.sumBoundD' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVLiteralBounds1100.costBoundD' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVLiteralCaps1100.costLaw_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVLiteralCaps1100.tightBoundD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVLiteralCaps1100.liftBoundD' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVResidual1100.log
+'ATG.GeoCutPVResidual1100.closedResidual_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVResidual1100.residual_min_implies_cutStatement' depends on axioms: [propext, Classical.choice, Quot.sound]

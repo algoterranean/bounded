@@ -1,0 +1,1 @@
+{'wrapper_live_states': 24, 'scan_groups': 23328, 'permitted_rows': 24192, 'real_nondet_branch_runs': 15, 'exact_source_checkpoints': 270, 'uniform_elapsed_bound_degree': 6, 'timeout_branch_rejected': True}

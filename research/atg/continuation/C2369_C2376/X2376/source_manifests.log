@@ -1,0 +1,44 @@
+=== R2369 ===
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+=== D2370 ===
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== Z2371 ===
+NOTE.md: OK
+Checks.lean: OK
+catalog.py: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+=== G2372 ===
+NOTE.md: OK
+Persist.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+=== A2373 ===
+NOTE.md: OK
+Checks.lean: OK
+catalogue.py: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== L2374 ===
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== ROOT2375 ===
+NOTE.md: OK
+Checks.lean: OK
+control.py: OK
+control.log: OK
+lean.log: OK

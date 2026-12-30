@@ -1,0 +1,5 @@
+'Z1587.observedReplay' does not depend on any axioms
+'Z1587.commonWitnessSummary' does not depend on any axioms
+'Z1587.freshFinal' does not depend on any axioms
+'Z1587.affineMask' depends on axioms: [propext, Quot.sound]
+'Z1587.repeatedNo' does not depend on any axioms

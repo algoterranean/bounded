@@ -1,0 +1,7 @@
+'Z2211.structural_projection' depends on axioms: [propext]
+'Z2211.structural_omission' depends on axioms: [propext]
+'Z2211.and_positive' does not depend on any axioms
+'Z2211.or_positive_left' does not depend on any axioms
+'Z2211.nodes_paid' depends on axioms: [propext, Quot.sound]
+'Z2211.paid_record_sum' depends on axioms: [propext, Quot.sound]
+'Z2211.cube_bound' depends on axioms: [propext, Quot.sound]

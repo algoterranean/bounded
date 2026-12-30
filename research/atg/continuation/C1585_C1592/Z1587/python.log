@@ -1,0 +1,1 @@
+PASS 1296 exact residue coset tests, 864 surjective summaries, 1032 actual raw lifts; 136080 serialized parsed native rows, 24 real-vs-projected source matches, 24 actual two-query replays (24 SAT-terminal invalid challenge NO), 8 injective headers

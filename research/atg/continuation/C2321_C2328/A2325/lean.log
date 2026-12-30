@@ -1,0 +1,6 @@
+'A2325.signed_cancel' does not depend on any axioms
+'A2325.all_true_implies_zero' does not depend on any axioms
+'A2325.signed_relaxation_retains' does not depend on any axioms
+'A2325.affine_restrict_retains' does not depend on any axioms
+'A2325.too_many_bad' depends on axioms: [propext, Quot.sound]
+'A2325.no_upgrade_if_retrieved' does not depend on any axioms

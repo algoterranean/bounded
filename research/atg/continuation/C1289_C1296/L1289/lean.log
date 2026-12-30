@@ -1,0 +1,3 @@
+'CycleL1289.same_record_failed_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleL1289.guard_continuation_exist' does not depend on any axioms
+'CycleL1289.guard_decides_sat' does not depend on any axioms

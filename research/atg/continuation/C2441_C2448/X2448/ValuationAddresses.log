@@ -1,0 +1,3 @@
+'G2444.valuation_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuation_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.valuation_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'A2261.xor_shift' does not depend on any axioms
+'A2261.project_response' depends on axioms: [Quot.sound]
+'A2261.bank_receipt_safe' does not depend on any axioms
+'A2261.bank_or_safe' does not depend on any axioms
+'A2261.slot_cap' depends on axioms: [propext]
+'A2261.scaled_loss' depends on axioms: [propext, Quot.sound]

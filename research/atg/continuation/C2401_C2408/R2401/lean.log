@@ -1,0 +1,10 @@
+Checks.lean:58:5: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2401.count_bound' depends on axioms: [propext, Quot.sound]
+'R2401.count_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2401.pair_interval' depends on axioms: [propext, Quot.sound]
+'R2401.pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2401.canonical_row_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2401.verified_yes_selection' does not depend on any axioms
+'R2401.case_neutral_disjunction' does not depend on any axioms

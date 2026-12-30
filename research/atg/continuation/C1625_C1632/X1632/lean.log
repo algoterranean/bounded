@@ -1,0 +1,23 @@
+==== D1625/Funnel.lean
+'ATG.PaperII.Funnel1625.joint_route' does not depend on any axioms
+'ATG.PaperII.Funnel1625.no_prefix_reflection' does not depend on any axioms
+'ATG.PaperII.Funnel1625.omitted_route' does not depend on any axioms
+'ATG.PaperII.Funnel1625.suffix_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== ROOT1631/TypeRoute.lean
+'ROOT1631.represented_certificate_exists' does not depend on any axioms
+'ROOT1631.disjoint_cert' does not depend on any axioms
+'ROOT1631.cap_separates' depends on axioms: [propext, Quot.sound]
+'ROOT1631.multiplication_trace_prefix' does not depend on any axioms
+'ROOT1631.isolate_by_prefix' depends on axioms: [propext, Quot.sound]
+==== Z1627/Core.lean
+'CycleZ1627.joint_transport' does not depend on any axioms
+'CycleZ1627.opaque_coherence' does not depend on any axioms
+'CycleZ1627.same_function_congruence' does not depend on any axioms
+'CycleZ1627.critical_not_forced' does not depend on any axioms
+'CycleZ1627.bounded_joint_failure' does not depend on any axioms
+'CycleZ1627.duplicate_padding' does not depend on any axioms
+==== A1629/FairCausal.lean
+'causal_two_sided_success' does not depend on any axioms
+'fair_stage_includes' depends on axioms: [propext]
+'early_within_cap' does not depend on any axioms
+'remaining_case' does not depend on any axioms

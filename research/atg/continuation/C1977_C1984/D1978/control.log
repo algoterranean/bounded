@@ -1,0 +1,1 @@
+finite circuits=54; trial outputs=6048; actual raw prefix queries=7716; dense mismatch checks=216; good represented-root analogue=422; mismatch on positive y entails timeout=530; successful no-timeout audits=287; logarithmic path ceiling checks=1024

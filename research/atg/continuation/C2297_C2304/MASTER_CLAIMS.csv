@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2297,1,R,G,Robust approximate phase witness-cover and span,ROOT2207 L2206,paid low shared rank-height and inverse-poly full phase accuracy,actual dissociated column cover and exact phase rank correction,R2297/NOTE.md
+D2298,1,D,L,Sharp one-sided adelic denominator obstruction,L2206 ROOT2207,lower p-divisibility diagonal unit and bounded denominator valuation,rank times denominator budget and simultaneous prime cost,D2298/NOTE.md
+Z2299,1,Z,L,Winning-preserving crossed source obstruction and one-sided ring bound,G2204 D2202,actual native prefix padding and witnessed canonical easy substitutions,unrestricted all-prefix rank claim false and sharp one-sided ring width,Z2299/NOTE.md
+G2300,1,G,R,Fixed-precision actual tensor amplification,ROOT2199 G2204,coherent coefficient mod8 and strict mod2+mod4 Smith deficit,tensor width exponential gap with loss-free interpolation,G2300/NOTE.md
+A2301,1,A,Z,Joint signature bad-module and additive annihilator,D2234 ROOT2207,common actual factor and row-local repair separation or paid count roots,polynomial actual witness cover under charged width,A2301/NOTE.md
+L2302,1,L,D,Paid activated source and graded modular rank forcing,ROOT2207 L2206,ordinary winning finite W and actual candidate advice budget,minimum weighted basis cost exceeds any fitting budget,L2302/NOTE.md
+ROOT2303,1,ROOT,Z,Winning W triangular rank forcing and one-sided GLN packing,D2282 ROOT2279,hypothetical ordinary winning W and actual witness portfolio plus phase accuracy for inequality,genuine unit-diagonal actual proof-generated Val sequence and one-sided rank-height necessity,ROOT2303/NOTE.md
+X2304,1,X,ROOT,Independent audit,R2297 D2298 Z2299 G2300 A2301 L2302 ROOT2303,source and reviewer checks,independent scoped verification without conventional independence overclaim,X2304/AUDIT.md

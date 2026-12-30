@@ -1,0 +1,14 @@
+true
+true
+true
+true
+true
+true
+'ATG.PaperII.RowPadNative1333.width_delta' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RowPadNative1333.reemit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RowPadNative1333.native_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RowPadNative1333.rows_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RowPadNative1333.body_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RowPadNative1333.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RowPadNative1333.rule_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RowPadNative1333.row_run' depends on axioms: [propext, Quot.sound]

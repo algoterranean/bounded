@@ -1,0 +1,6 @@
+120 exhaustive affine lattice/bag/overlap/pointwise tests PASS
+128 distinct affine atoms: exact union capacity; peak 128, cap127 correctly aborts
+actual marked F1/F2 lengths 3913 2242 actual source rank 24
+single-clause optimal forest mass 20185088 bag mass 15728640 capacity 16777216 peak dictionary 60 actual Val PASS
+120 actual positive/dead pairs; each pair of dead preimage clauses compatible, triple exactly covers entire affine image, raw dead key 61 bits
+actual nonempty-separator mass 16515072 without separator 25952256 capacity 16777216 peak 48 PASS

@@ -1,0 +1,4 @@
+'G2428.openCheck_correct' depends on axioms: [propext, Quot.sound]
+'G2428.Bridge.sharp_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.native_sharp_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.native_sharp_extra' depends on axioms: [propext, Classical.choice, Quot.sound]

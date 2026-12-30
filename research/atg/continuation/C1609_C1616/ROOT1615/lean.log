@@ -1,0 +1,4 @@
+'ROOT1615.tensorProductExact' does not depend on any axioms
+'ROOT1615.joinedSupportExact' depends on axioms: [Classical.choice]
+'ROOT1615.witnessedTableJoin' does not depend on any axioms
+'ROOT1615.zeroProductNoWitness' depends on axioms: [propext]

@@ -1,0 +1,1 @@
+PASS: 3560 dense tensor coordinates; 7120 sparse tensor coordinates; 28-vertex graph, 28 frames, uniform incidence 3; 38860 Boolean star coordinates; 12 exact flattening ranks.

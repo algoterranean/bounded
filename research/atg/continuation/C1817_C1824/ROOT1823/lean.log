@@ -1,0 +1,5 @@
+'Root1823.root_key' depends on axioms: [propext, Quot.sound]
+'Root1823.child_keys' depends on axioms: [propext, Quot.sound]
+'Root1823.decoder_cover' depends on axioms: [propext, Quot.sound]
+'Root1823.decoder_count' depends on axioms: [propext]
+'Root1823.branches_bound' does not depend on any axioms

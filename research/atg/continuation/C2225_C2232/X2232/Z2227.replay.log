@@ -1,0 +1,8 @@
+'Z2227.absolute_leaf_safe' does not depend on any axioms
+'Z2227.chosen_branch_refutes' does not depend on any axioms
+'Z2227.mixed_negative' does not depend on any axioms
+'Z2227.paid_masks' depends on axioms: [propext, Quot.sound]
+'Z2227.descriptor_bound' depends on axioms: [propext, Quot.sound]
+'Z2227.cap_preserved' depends on axioms: [propext, Quot.sound]
+nonlinear leaves 5 positive 3 actual raw checks 128 mutation guards 18 largest (raw,receipt) (239173, 12332)
+mixed CASE and J raw receipt 10480 1092 12385 1101 actual anchor projections 2

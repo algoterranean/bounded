@@ -1,0 +1,2 @@
+'ATG.C2446.outCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2446.ordinary_queries_formed_word' depends on axioms: [propext, Classical.choice, Quot.sound]

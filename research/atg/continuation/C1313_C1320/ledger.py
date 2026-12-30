@@ -1,0 +1,38 @@
+import csv,pathlib
+p=pathlib.Path(__file__).resolve().parent
+header=['id','version','owner','reviewers','classification','dependencies','hypotheses','conclusion','record']
+rows=[]
+def add(i,o,cl,dep,h,c):
+    rows.append([i,'1',o,'X(self)' if o=='L' else 'X',cl,dep,h,c,f'{i.split(".")[0]}/NOTE.md'])
+add('A1313.1','A','Actual raw grammar fact','PaperII','Tagged clauses with two polarity orders','2^v distinct keys; actual all-zero valid assignment')
+add('A1313.2','A','Restricted actual native protocol','R1309,Z1310','External synchronized native compiler and designated query domain','Unique NO key G_y encodes hidden SAT witness')
+add('A1313.3','A','Conditional alternative-learner obstruction','A1313.1,A1313.2','P≠NP and compact predictable all-YES projections; log leakage; same domain','No alternative winning compact learner on local protocol')
+add('A1313.4','A','Scope','A1313.3','Full hypothetical target proof may rewrite domain','No generic full target proof impossibility')
+add('A1313.5','A','Restricted unconditional diagonal obstruction','A1313.3','Explicit time-diagonal hidden word and domain-preserving subexponential learner','All-YES candidate list misses selected word; full target unaffected')
+add('L1314.1','L','Computability obstruction','ROOT1311','Arbitrary word semantic equivalence','Safe Boolean term equivalence not r.e.')
+add('L1314.2','L','Proof-normalization undecidability','L1314.1','Ordinary PV-provable safe equivalence on all words','Existence r.e. but undecidable; uniform FP evaluator obstructed')
+add('L1314.4','L','Ground proof conversion','ROOT1264','Certified finite disjunction and actual ground false instance','PV valuation yields concrete contradiction without global compiler proof')
+add('G1315.1','G','Actual pinned native clock identity','PaperI','Genuine capped clock','Rows exact zero runs separated by single 1')
+add('G1315.2','G','Exact finite menu theorem','G1315.1','Numeric zero-map transient s and period p; compact operations','O(ds+dp) coherent adaptive whole-clock fold summaries')
+add('G1315.3','G','Algebraic periodicity certificate','G1315.2','Fixed characteristic ℓ; M^s(M−I)^r=0','p=ℓ^ceil(logℓ r)≤ℓr gives exact periodicity')
+add('G1315.4','G','Unconditional restricted learner nonproof','G1315.3,G1307','Whole-clock folds and bounded other observations','Global polynomial menu defeats old Q; no general normalization')
+add('R1316.1','R','Raw grammar quantitative bound','PaperII','Distinct unary variable names','v=O(√N); brute force only occurring variables')
+add('R1316.2','R','Necessary proof consequence','ROOT1287,R1316.1','Hypothetical winning proof; fixed partial finder A','All-large FP genuine A-missed sampler above c log² d')
+add('R1316.3','R','Exact self-refuting resource obstruction','R1316.1','Uniform direct refuter below subcritical physical clock','Direct fail selector impossible in stated budget; no KPT flattening')
+add('R1316.5','R','Necessary variable threshold','R1316.1','Actual truth-through-v native adversary and winning learner','Failure v>Ω(d log N), N>Ω(d² log² d)')
+add('R1316.7','R','Calibration','R1316.2,R1293','Syndetic hardness of every fixed FP finder','Padding permits polylog sampled hard pairs; no expected-hardness contradiction')
+add('E1317.1','E','Lean actual native gate composition','E1308,PaperIIFiniteList','Legal D, normalized tagged candidate, actual horizon','Reject bypasses D; accept enters state0 at +5 offset')
+add('E1317.2','E','Lean actual native SAT verifier','E1317.1,DynamicVerifier','Real raw candidate and status','Exact b AND rawV(F,a) native verdict')
+add('E1317.3','E','Lean original source path integration','E1300,E1317.2,DynamicPositive','Legal H, actual source first terminal and time slack','Original status flag to strip gate and raw Val; original_ready')
+add('E1317.4','E','Scope','E1317.3','Variable WRep extended source serializer separate','No full independence formalization')
+add('Z1318.1','Z','Exact finite-information menu theorem','Z1310,G1307','DAG cut; finite label range and compact decoder','Enumerate whole-history predicates or certified affine output fibers')
+add('Z1318.2','Z','Restricted source learner nonproof','Z1318.1,Z1310','Same actual wrapper and bounded semantic patch cover','All true candidate paths covered; no HALF-GAP')
+add('Z1318.3','Z','Typed source proof extraction','Z1318.1','Opaque universal signature including finite outputs','Herbrand substitutions preserve typed class; ordinary axioms not automatically typable')
+add('Z1318.5','Z','Failure-preserving cover theorem','Z1318.2','Exact next raw F and candidate list with some valid witness when actual supplied w verifies','No need to recover exact late witness words')
+add('ROOT1319.1','ROOT','Exact witness-independent factorization','ROOT1264,PaperII','Old Q branch definitions','Q=R∧(N→¬Val); empty physical witness universally invalid')
+add('ROOT1319.2','ROOT','Unconditional global proof rewrite','ROOT1319.1','Any certified Herbrand disjunction; raw-key cache','One external record per distinct key; substitute aliases')
+add('ROOT1319.3','ROOT','Necessary normalized failure type','ROOT1319.2,ROOT1287','Actual staged first-key candidate checking','Failure is valid witness upgrade of previous genuine NO; recovery open')
+add('X1320.1','X','Independent audit','A1313,G1315,R1316,E1317,Z1318,ROOT1319','Explicit external compiler caveats','Scoped results reviewed; L1314 self-audited')
+with open(p/'MASTER_CLAIMS.csv','w',newline='') as f:
+    w=csv.writer(f,lineterminator="\n");w.writerow(header);w.writerows(rows)
+print('cycle rows',len(rows))

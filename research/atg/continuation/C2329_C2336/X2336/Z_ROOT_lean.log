@@ -1,0 +1,7 @@
+'Root2335.oneHotLength' depends on axioms: [propext, Quot.sound]
+'Root2335.tailLength' depends on axioms: [propext, Quot.sound]
+'Root2335.clockLength' depends on axioms: [propext]
+'Root2335.foldConcat' depends on axioms: [propext, Quot.sound]
+'Root2335.grammarRepeat' does not depend on any axioms
+'Root2335.noUpgrade' does not depend on any axioms
+'Root2335.frozenMask' does not depend on any axioms

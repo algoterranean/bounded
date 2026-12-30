@@ -1,0 +1,4 @@
+actual bounded-occurrence source core 7 raw vars 7 rank 7 factors 7
+actual bounded-occurrence source core 14 raw vars 14 rank 14 factors 14
+actual bounded-occurrence source core 21 raw vars 21 rank 21 factors 21
+{'fixtures': 82, 'steps': 368, 'merges': 48, 'singletons': 320, 'period_rank': 141, 'private_rank': 184, 'old_rank': 224, 'new_rank': 42, 'forward': 455, 'inverse': 82, 'exhaustive': 79, 'overcap_rescue': 1, 'irreducible_pairs': 322, 'rank_identity': 368}

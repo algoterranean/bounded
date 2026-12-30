@@ -1,0 +1,10 @@
+'ATG.G2228.evalMon_append' depends on axioms: [propext]
+'ATG.G2228.evalMon_repeat' depends on axioms: [propext]
+'ATG.G2228.evalPoly_append' depends on axioms: [propext]
+'ATG.G2228.evalPoly_cancelPair' does not depend on any axioms
+'ATG.G2228.evalPoly_mulVar' depends on axioms: [propext]
+'ATG.G2228.derivation_sound' depends on axioms: [propext]
+'ATG.G2228.one_refutes' depends on axioms: [propext]
+'ATG.G2228.stable_closure_complete' does not depend on any axioms
+'ATG.G2228.mul_cancel_distribute' does not depend on any axioms
+'ATG.G2228.chain_zero_step' does not depend on any axioms

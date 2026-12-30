@@ -1,0 +1,83 @@
+D2154Base.lean:3099:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D2154Base.lean:3904:108: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  simp [C̵,̵hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:4873:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D2154Base.lean:5338:6: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D2154Base.lean:5339:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D2154Base.lean:5946:77: warning: This simp argument is unused:
+  subst_succT
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵u̵l̵T̵,̵b̵i̵t̵T̵,̵f̵l̵i̵p̵T̵,̵n̵e̵g̵T̵,̵a̵d̵d̵T̵,̵m̵s̵p̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵s̵c̵a̵n̵4̵]̵[̲m̲u̲l̲T̲,̲ ̲b̲i̲t̲T̲,̲ ̲f̲l̲i̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲s̲c̲a̲n̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:5946:130: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp only [mulT, ̲bitT, ̲flipT, ̲negT, ̲addT, ̲mspT, ̲succT, ̲subst_binary, ̲subst_unary, ̲subst_succT,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲subst_const_one, ̲subst_c2, ̲substTerm, ̲h0, ̲h1, ̲h2̵,̵h̵3, ̲hscan4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:5946:136: warning: This simp argument is unused:
+  hscan4
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵u̵l̵T̵,̵b̵i̵t̵T̵,̵f̵l̵i̵p̵T̵,̵n̵e̵g̵T̵,̵a̵d̵d̵T̵,̵m̵s̵p̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵s̵c̵a̵n̵4̵]̵[̲m̲u̲l̲T̲,̲ ̲b̲i̲t̲T̲,̲ ̲f̲l̲i̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲s̲u̲c̲c̲T̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:7230:46: warning: This simp argument is unused:
+  subst_succT
+
+Hint: Omit it from the simp argument list.
+  simp only [̵x̵o̵r̵T̵,̵a̵d̵d̵T̵,̵m̵u̵l̵T̵,̵m̵s̵p̵T̵,̵n̵e̵g̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵5̵]̵[̲x̲o̲r̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲u̲l̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:7542:44: warning: This simp argument is unused:
+  subst_succT
+
+Hint: Omit it from the simp argument list.
+  simp only [̵x̵o̵r̵T̵,̵a̵d̵d̵T̵,̵m̵u̵l̵T̵,̵m̵s̵p̵T̵,̵n̵e̵g̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵]̵[̲x̲o̲r̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲u̲l̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:7675:77: warning: This simp argument is unused:
+  subst_succT
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵u̵l̵T̵,̵b̵i̵t̵T̵,̵f̵l̵i̵p̵T̵,̵n̵e̵g̵T̵,̵a̵d̵d̵T̵,̵m̵s̵p̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵s̵c̵a̵n̵4̵]̵[̲m̲u̲l̲T̲,̲ ̲b̲i̲t̲T̲,̲ ̲f̲l̲i̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲s̲c̲a̲n̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:7675:130: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp only [mulT, ̲bitT, ̲flipT, ̲negT, ̲addT, ̲mspT, ̲succT, ̲subst_binary, ̲subst_unary, ̲subst_succT,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲subst_const_one, ̲subst_c2, ̲substTerm, ̲h0, ̲h1, ̲h2̵,̵h̵3, ̲hscan4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D2154Base.lean:7675:136: warning: This simp argument is unused:
+  hscan4
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵u̵l̵T̵,̵b̵i̵t̵T̵,̵f̵l̵i̵p̵T̵,̵n̵e̵g̵T̵,̵a̵d̵d̵T̵,̵m̵s̵p̵T̵,̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵s̵u̵c̵c̵T̵,̵s̵u̵b̵s̵t̵_̵c̵o̵n̵s̵t̵_̵o̵n̵e̵,̵s̵u̵b̵s̵t̵_̵c̵2̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵s̵c̵a̵n̵4̵]̵[̲m̲u̲l̲T̲,̲ ̲b̲i̲t̲T̲,̲ ̲f̲l̲i̲p̲T̲,̲ ̲n̲e̲g̲T̲,̲ ̲a̲d̲d̲T̲,̲ ̲m̲s̲p̲T̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲u̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲_̲s̲u̲c̲c̲T̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲u̲b̲s̲t̲_̲c̲o̲n̲s̲t̲_̲o̲n̲e̲,̲ ̲s̲u̲b̲s̲t̲_̲c̲2̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

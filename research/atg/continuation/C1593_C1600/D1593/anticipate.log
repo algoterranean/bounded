@@ -1,0 +1,4 @@
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+{'physical_runs': 3, 'initial_no_elapsed': 3491, 'anticipated_yes_elapsed': 3491, 'actual_late_witness': (0, 1, 1), 'speculative_valid_witness': (0, 1, 1), 'streams_to_find': 2, 'distinct_guesses': 2, 'one_bit_cap_rejected': True, 'short_time_cap_rejected': True}
+8-bit parity obstruction; 16 adaptive actual transcript checks

@@ -1,0 +1,11 @@
+'L2222.compensated_count' does not depend on any axioms
+'L2222.compensated_support' does not depend on any axioms
+'L2222.varying_chart_failure' does not depend on any axioms
+'L2222.valid_count_zero' does not depend on any axioms
+'L2222.conditioned_coset_obstruction' does not depend on any axioms
+'L2222.shared_cover' does not depend on any axioms
+'L2222.union_chart_advice' does not depend on any axioms
+'L2222.hit_mass_after_cut' depends on axioms: [propext, Quot.sound]
+'L2222.eval_append' depends on axioms: [propext]
+'L2222.eval_scale' depends on axioms: [propext]
+'L2222.difference_factor' depends on axioms: [propext, Quot.sound]

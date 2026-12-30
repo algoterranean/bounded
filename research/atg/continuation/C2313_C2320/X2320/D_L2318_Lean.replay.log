@@ -1,0 +1,7 @@
+'L2318.insert_irrelevant_query' does not depend on any axioms
+'L2318.insert_ignored_history' does not depend on any axioms
+'L2318.diagonal_rect' does not depend on any axioms
+'L2318.metadata_activation' depends on axioms: [propext]
+'L2318.one_more_query_keeps_fixed_count' does not depend on any axioms
+'L2318.proof_protocol_fit' does not depend on any axioms
+'L2318.arithmetic_defect_bound' depends on axioms: [propext, Quot.sound]

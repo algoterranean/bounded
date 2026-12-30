@@ -1,0 +1,13 @@
+'C1197.countSplit' depends on axioms: [propext, Quot.sound]
+'C1197.countMono' depends on axioms: [propext, Quot.sound]
+'C1197.countUnionLe' depends on axioms: [propext, Quot.sound]
+'C1197.multiUnionLe' depends on axioms: [propext, Quot.sound]
+'C1197.countPosWitness' depends on axioms: [propext]
+'C1197.denseAvoids' depends on axioms: [propext, Quot.sound]
+'C1197.finiteStageInverse' does not depend on any axioms
+'C1197.selectorSound' does not depend on any axioms
+'C1197.completeTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1197.inverseBitSeparator' does not depend on any axioms
+'C1197.noShortHint' does not depend on any axioms
+'C1197.extendTruePrefix' depends on axioms: [propext, Quot.sound]
+'C1197.coherentToWitness' depends on axioms: [propext, Quot.sound]

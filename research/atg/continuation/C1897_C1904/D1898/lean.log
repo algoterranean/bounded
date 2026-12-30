@@ -1,0 +1,4 @@
+'D1898.lex_flip' depends on axioms: [propext, Quot.sound]
+'D1898.rank_growth' depends on axioms: [propext, Quot.sound]
+'D1898.finite_budget' depends on axioms: [propext, Quot.sound]
+'D1898.stale_recipe_safe' depends on axioms: [propext]

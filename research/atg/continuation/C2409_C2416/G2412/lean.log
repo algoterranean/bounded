@@ -1,0 +1,6 @@
+'G2412.bounded_exists_transfer' does not depend on any axioms
+'G2412.adjacent_refutes_step' does not depend on any axioms
+'G2412.certified_pind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2412.mid_updates' depends on axioms: [propext, Quot.sound]
+'G2412.no_advice_conflict' does not depend on any axioms
+'G2412.prefix_projection' depends on axioms: [propext, Quot.sound]

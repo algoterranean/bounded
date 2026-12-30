@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchPhysical2451.qSeq_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.widthSeq_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.degSeq_small' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.nativeData_of_linked' depends on axioms: [propext, Classical.choice, Quot.sound]

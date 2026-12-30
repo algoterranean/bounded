@@ -1,0 +1,40 @@
+R1865:
+'R1865.prefixPack' depends on axioms: [propext, Quot.sound]
+'R1865.lengthStep' depends on axioms: [propext, Quot.sound]
+'R1865.onePindInstance' depends on axioms: [propext, Quot.sound]
+'R1865.signedPackBit' does not depend on any axioms
+D1866:
+'D1866.swap_involutive' depends on axioms: [propext]
+'D1866.swap_fixes' depends on axioms: [propext]
+'D1866.swap_injective' depends on axioms: [propext]
+'D1866.plant_preserves_old' depends on axioms: [propext]
+'D1866.plant_new' depends on axioms: [propext]
+'D1866.inversion_event' does not depend on any axioms
+Z1867:
+'Z1867.decoded_row_code' does not depend on any axioms
+'Z1867.no_false_prune' depends on axioms: [propext, Quot.sound]
+'Z1867.completion_equivalence' depends on axioms: [propext]
+'Z1867.representative_join' depends on axioms: [propext]
+'Z1867.bound_progress' depends on axioms: [propext, Quot.sound]
+G1868:
+'G1868.local_coherent' depends on axioms: [propext]
+'G1868.local_complete' depends on axioms: [propext]
+'G1868.local_mono' depends on axioms: [propext]
+'G1868.table_below' depends on axioms: [propext]
+'G1868.opposite_tables_impossible' does not depend on any axioms
+A1869:
+'A1869.adaptiveReplay' depends on axioms: [propext, Quot.sound]
+'A1869.boundedOutputs' depends on axioms: [propext, Quot.sound]
+L1870:
+'L1870.frontier_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.selected_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.progress_discover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.progress_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.key_fuel' depends on axioms: [propext, Quot.sound]
+'L1870.replay_factor' does not depend on any axioms
+ROOT1871:
+'SignedInduction.signed_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedInduction.and_positive' does not depend on any axioms
+'SignedInduction.cook_signed_absence' does not depend on any axioms
+'SignedInduction.interval_right' does not depend on any axioms
+'SignedInduction.final_min' does not depend on any axioms

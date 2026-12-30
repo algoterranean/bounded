@@ -1,0 +1,6 @@
+'ATG.PaperII.PulseArithmetic1405.exact_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.cell_zero' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.fit_value' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.pulse_mode' depends on axioms: [propext, Quot.sound]

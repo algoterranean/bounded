@@ -1,0 +1,1 @@
+{'fixtures': 20, 'preimage_lifts': 194, 'raw_projections': 918, 'selector_rejects': 1110, 'comparators': 97, 'comparator_lifts': 209, 'protected_projections': 55, 'signature_checks': 152, 'finite_cut_minima': 77}

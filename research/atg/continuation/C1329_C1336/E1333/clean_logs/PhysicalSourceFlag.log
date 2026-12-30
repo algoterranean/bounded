@@ -1,0 +1,20 @@
+some [true, true, true]
+some [true, true, false]
+none
+none
+some [true]
+some [false]
+some [false, false, true]
+some [false, false, false]
+some [true, true]
+none
+'ATG.PaperII.PhysicalSourceFlag1300.flagged_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flagged_serialized_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flag_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.decodeStatus_append' depends on axioms: [propext]
+'ATG.PaperII.PhysicalSourceFlag1300.flag_option_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flagged_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flagged_rule_old' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flag_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flag_rule_terminal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PhysicalSourceFlag1300.flag_step_terminal' depends on axioms: [propext, Quot.sound]

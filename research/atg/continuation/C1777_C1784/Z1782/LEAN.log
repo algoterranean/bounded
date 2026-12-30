@@ -1,0 +1,6 @@
+'Z1782.tag_pos' depends on axioms: [propext, Quot.sound]
+'Z1782.tag_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1782.tag_formula' depends on axioms: [propext]
+'Z1782.rounding' does not depend on any axioms
+'Z1782.capped_recovery' depends on axioms: [propext, Quot.sound]
+'Z1782.disjoint_round_intervals' does not depend on any axioms

@@ -1,0 +1,42 @@
+=== R1897 ===
+NOTE.md: OK
+LocalAuth.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1898 ===
+NOTE.md: OK
+Patch.lean: OK
+patch_controls.py: OK
+lean.log: OK
+control.log: OK
+=== Z1899 ===
+NOTE.md: OK
+Moment.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+=== G1900 ===
+NOTE.md: OK
+Forced.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== A1901 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1902 ===
+NOTE.md: OK
+Debt.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+=== ROOT1903 ===
+NOTE.md: OK
+Advice.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

@@ -1,0 +1,6 @@
+'A2173.older_gate_unchanged' depends on axioms: [propext]
+'A2173.appended_gate_value' depends on axioms: [propext]
+'A2173.hash_cons_add' does not depend on any axioms
+'A2173.hash_cons_mul' does not depend on any axioms
+'A2173.coefficient_zero_elimination' does not depend on any axioms
+'A2173.coefficient_duplicate_elimination' does not depend on any axioms

@@ -1,0 +1,7 @@
+'Cycle1146.dot_add' depends on axioms: [propext]
+'Cycle1146.add_involution' depends on axioms: [propext]
+'Cycle1146.kernel_shift_preserves' depends on axioms: [propext]
+'Cycle1146.kernel_shift_flips' depends on axioms: [propext]
+'Cycle1146.affine_fiber_pairing' depends on axioms: [propext]
+'Cycle1146.hit_budget' depends on axioms: [propext, Quot.sound]
+'Cycle1146.exposed_rank_budget' does not depend on any axioms

@@ -1,0 +1,4 @@
+'Z1286.descent_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1286.candidate_lift' does not depend on any axioms
+'Z1286.target_projection' does not depend on any axioms
+'Z1286.honest_image_unbounded' depends on axioms: [propext, Quot.sound]

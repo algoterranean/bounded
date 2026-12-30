@@ -1,0 +1,5 @@
+'Reflect.excluded_finite_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflect.full_cut_records' does not depend on any axioms
+'Reflect.exact_negative' does not depend on any axioms
+'Reflect.local_pi3_sound' does not depend on any axioms
+'Reflect.local_pi3_complete' does not depend on any axioms

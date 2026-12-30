@@ -1,0 +1,48 @@
+NOTE.md: OK
+Carrier.lean: OK
+Carrier.log: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+Replay.log: OK
+'Z2179.powerEven' depends on axioms: [propext, Quot.sound]
+'Z2179.powerEqBase' depends on axioms: [propext, Quot.sound]
+'Z2179.powerEqStep' depends on axioms: [propext, Quot.sound]
+'Z2179.powerEqClosed' depends on axioms: [propext, Quot.sound]
+'Z2179.equalPower' depends on axioms: [propext, Quot.sound]
+'Z2179.equalCanon' depends on axioms: [propext, Quot.sound]
+'Z2179.oneNonzero' depends on axioms: [propext, Quot.sound]
+'Z2179.lenOne' depends on axioms: [propext, Quot.sound]
+'Z2179.powerNonzero' depends on axioms: [propext, Quot.sound]
+'Z2179.powerLen' depends on axioms: [propext, Quot.sound]
+'Z2179.canonLen' depends on axioms: [propext, Quot.sound]
+'Z2179.canonZero' depends on axioms: [propext, Quot.sound]
+'Z2179.canonNonzero' depends on axioms: [propext, Quot.sound]
+'Z2179.canonParent' depends on axioms: [propext, Quot.sound]
+'Z2179.subGateValue' depends on axioms: [propext, Quot.sound]
+'Z2179.gateCongrR' depends on axioms: [propext, Quot.sound]
+'Z2179.gateCongrJ' depends on axioms: [propext, Quot.sound]
+'Z2179.builderLenCongr' depends on axioms: [propext, Quot.sound]
+'Z2179.canonInvSub' depends on axioms: [propext, Quot.sound]
+'Z2179.canonInvBase' depends on axioms: [propext, Quot.sound]
+'Z2179.canonInvHalf' depends on axioms: [propext, Quot.sound]
+'Z2179.canonInvClosed' depends on axioms: [propext, Quot.sound]
+'Z2179.canonGenerator' depends on axioms: [propext, Quot.sound]
+'Z2179.equalGenerator' depends on axioms: [propext, Quot.sound]
+'Z2179.bitCongrState' depends on axioms: [propext, Quot.sound]
+'Z2179.posMono' depends on axioms: [propext, Quot.sound]
+'Z2179.strictLeTrans' depends on axioms: [propext, Quot.sound]
+'Z2179.birthInvSub' depends on axioms: [propext, Quot.sound]
+'Z2179.birthBase' depends on axioms: [propext, Quot.sound]
+'Z2179.birthHalf' depends on axioms: [propext, Quot.sound]
+'Z2179.birthClosed' depends on axioms: [propext, Quot.sound]
+'Z2179.birthPersist' depends on axioms: [propext, Quot.sound]
+'Z2179.oldInputPersist' depends on axioms: [propext, Quot.sound]
+'Z2179.archiveEqualGenerator' depends on axioms: [propext, Quot.sound]
+'Z2179.archiveBirthPersist' depends on axioms: [propext, Quot.sound]
+'Z2179.gateCongrBits' depends on axioms: [propext, Quot.sound]
+'Z2179.bornGate' depends on axioms: [propext, Quot.sound]
+'Z2179.archiveBornGate' depends on axioms: [propext, Quot.sound]
+'Z2179.directRaw' depends on axioms: [propext, Quot.sound]
+'Z2179.archiveDirectRaw' depends on axioms: [propext, Quot.sound]
+equal-power checks 5462 actual equal-length states 3906 actual birth carrier pairs 112902 persisted bits 849940 actual final gate identities 108876 old input bit checks 12348

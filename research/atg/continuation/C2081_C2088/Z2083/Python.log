@@ -1,0 +1,5 @@
+random exact affine forest mass and checked completions: 100
+large affine output rank 33 ordinary union mass 12884901888 forest mass 7247757312 capacity 8589934592 checked witness (1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+actual F1 14689 bits, width 96 actual F2 4180 bits, width 36
+actual source chart rank 33 plain mass 12884901888 forest mass 7247757312 capacity 8589934592 whole-image rank 96
+actual marked positive lifts and opposite dead branches 120 pairs; exact preimage units [((0, 1),), ((0, 0),)] PASS

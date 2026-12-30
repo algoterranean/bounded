@@ -1,0 +1,3 @@
+'ATG.Fixed1714.mismatch_positive' depends on axioms: [propext]
+'ATG.Fixed1714.deterministic_no_mismatch' does not depend on any axioms
+'ATG.Fixed1714.omitted_accepting' does not depend on any axioms

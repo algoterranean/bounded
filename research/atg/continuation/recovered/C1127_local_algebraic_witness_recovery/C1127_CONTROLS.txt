@@ -1,0 +1,4 @@
+2249 exhaustive nonzero low-degree polynomials, 34508 translated hitting checks, 2249 minimum-distance checks
+120 sparse one-sided corruption controls, 314 disjoint center-pair checks, 120 sharper origin-subcube controls
+3441 exact native padding cube controls, 5704 verified witness projections
+87380 sparse negative-conjunction unique-support expansion controls

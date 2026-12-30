@@ -1,0 +1,5 @@
+'G1771.noAmalgam' does not depend on any axioms
+'G1771.staysBelow' does not depend on any axioms
+'G1771.otherTarget' depends on axioms: [propext, Quot.sound]
+'G1771.noWindowBound' does not depend on any axioms
+'G1771.certificatePersistsNegative' does not depend on any axioms

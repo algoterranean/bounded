@@ -1,0 +1,7 @@
+historical Args/Code/Term/capValue/recValue/evalCode blocks verbatim, standard Nat.size and right-shift adapter
+actual intrinsic Code trees exported: [673, 1531, 1833, 1227, 8549, 295, 195533, 7879]
+actual F1 14689 bits, width 96 actual F2 4180 bits, width 36
+actual source chart rank 33 plain mass 12884901888 forest mass 7247757312 capacity 8589934592 whole-image rank 96
+actual marked positive lifts and opposite dead branches 120 pairs; exact preimage units [((0, 1),), ((0, 0),)] PASS
+source F2 projection actual formed receipt 27 base clauses 6 proof rows 2 exact goals width 72 PASS; two malformed rejected
+dead chart opposite mixed clauses to empty actual formed receipt 2 base clauses 3 proof rows 1 exact goals width 2 PASS; two malformed rejected

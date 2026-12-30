@@ -1,0 +1,7 @@
+'D2274.erase_column_on_slice' does not depend on any axioms
+'D2274.erase_column_good' does not depend on any axioms
+'D2274.local_image_capture' does not depend on any axioms
+'D2274.column_free_merge' depends on axioms: [Classical.choice]
+'D2274.local_budget' depends on axioms: [propext]
+'D2274.final_check_sound' does not depend on any axioms
+'D2274.valid_without_old_column' does not depend on any axioms

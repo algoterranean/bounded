@@ -1,0 +1,15 @@
+NOTE.md: OK
+Parallel.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'Root2079.subset_one_small' depends on axioms: [propext, Quot.sound]
+'Root2079.subset_zero_small' depends on axioms: [propext, Quot.sound]
+'Root2079.two_predicate_mass' depends on axioms: [propext, Quot.sound]
+'Root2079.no_two_round_win' depends on axioms: [propext, Quot.sound]
+'Root2079.replayable_rarity' depends on axioms: [propext, Quot.sound]
+'Root2079.transport_mass' depends on axioms: [propext, Quot.sound]
+'Root2079.infeasible_match' does not depend on any axioms
+actual raw two-round local existential feasibility 1024 ambient good union 256 possible final signs 538
+opposite-subset finite accuracy inequalities 82246
+second-stage and transport finite bounds 10920

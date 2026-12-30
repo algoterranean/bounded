@@ -1,0 +1,4 @@
+'D1922.actual_path_in_tree' does not depend on any axioms
+'D1922.actual_witness_menu' does not depend on any axioms
+'D1922.global_first_repetition' does not depend on any axioms
+'D1922.lex_rank_flip' depends on axioms: [propext, Quot.sound]

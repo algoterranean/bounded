@@ -1,0 +1,20 @@
+==== A1565/check.py
+minimal-label checks 11354 nonminimal obstructions 2329 extremal tests 1500 raw YES lifts 772 raw NO projection cases 728 antichain unique tests 510
+==== D1561/width_dfa.py
+{'v': 0, 'states': 56, 'controls': 32, 'serialized_bits': 1524154, 'max_raw': 48}
+{'v': 1, 'states': 588, 'controls': 38, 'serialized_bits': 0, 'max_raw': 6006}
+{'v': 2, 'states': 7952, 'controls': 42, 'serialized_bits': 0, 'max_raw': 6006}
+{'v': 3, 'states': 453376, 'controls': 50, 'serialized_bits': 0, 'max_raw': 6006}
+==== G1562/check.py
+label logic 1060; original raw affine selector 960; actual witness lifts 1104; actual witness projections 3344; affine constancy 200; refinements 558
+==== L1566/check.py
+nested/menu prefix checks 8240 finite branch nodes 19440
+disjoint isolated successes calibration 1
+==== ROOT1567/check.py
+Smith charts 600 enumerated lifts 114326 gate local controls 49752 functional extension seeds 7680 SAT cases 68 UNSAT cases 57 exact clock bounds 42
+PASS exact probability budget; 130050 explicit antichain affine cosets; 128 common-F raw compiler checks; 160 genuine lifts; 128 projections; 48 guarded negative coordinates; 4 sole-branch equivalences; 60 deletion checks; 80 rank-projection/antichain hits
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+canonical actual raw masks 1020 marked near-bank lifts 1012
+finite monotone support controls 32

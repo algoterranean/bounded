@@ -1,0 +1,3 @@
+'ATG.PaperII.ExtendBodyLink1446.elapsed_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ExtendBodyLink1446.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ExtendBodyLink1446.run' depends on axioms: [propext, Classical.choice, Quot.sound]

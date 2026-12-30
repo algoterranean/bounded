@@ -1,0 +1,5 @@
+'ROOT1319.empty_challenge_invalid' depends on axioms: [propext]
+'ROOT1319.cached_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1319.honest_cached_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1319.unrecoverable_reply' does not depend on any axioms
+'ROOT1319.repeat_upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]

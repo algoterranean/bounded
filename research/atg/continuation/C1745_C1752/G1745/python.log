@@ -1,0 +1,2 @@
+PASS 1000 random affine fibers; 7456 projected core assignments; 48978 actual XOR CNF marked extensions; 1000 row rewrite invariance; 23 enumerated subspaces; 70231 graph subspaces
+PASS 9 determinantal charts; 1104 exact low-rank displacements; 1104 distinct moved graphs

@@ -1,0 +1,24 @@
+ROOT1535/check.py
+actual slot evaluations, exact sections, projections, refined raw type witnesses, normal forms: 1536 249 817 437 24
+1000-gate control verified
+D1529/finite_cut.py
+{'formulas': 256, 'positive': 126, 'negative': 130, 'sections': 126, 'projections': 512, 'noninterface_rejected': 16}
+G1530/check.py
+exact modular support counts, actual modular sections, exhaustive witness projections, basis lifts, large private gadget controls: 320 279 1185 78 1 raw width 43
+R1531/check.py
+adaptive lex oracle transcript controls 138
+arbitrary induction endpoint bisection controls 4095
+unary compact input/bit controls 4097
+L1532/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+actual residual instances 768 actual projections 8240 omitted branch projections 4197 sections 4043
+actual strictly decreasing nested residual chain 16
+Z1533/check.py
+PASS 1022 marked dense-clique evaluations; 2120 marked multiplexer transfers; 100 exact squared contractions; 99 completed paired decodes; 693 modular conditioning identities
+A1534/controls.py
+coarse lower/upper ([True, True], [True, False]) refined lower/upper ([True, True, False], [True, True, False])
+30 actual native first-terminal trajectories; 4 raw lower lifts; 77 ER upper section proof steps
+ROOT1535/windows.py
+compact padded output-bit controls 63 first matching generator controls 305

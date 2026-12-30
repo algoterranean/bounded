@@ -1,0 +1,9 @@
+note: "version 2" Tectonic command-line interface activated
+note: Running TeX ...
+warning: Axiomatic_and_Witness_Information.tex:46: Overfull \hbox (6.47841pt too wide) in paragraph at lines 45--46
+note: Rerunning TeX because "Axiomatic_and_Witness_Information.aux" changed ...
+warning: Axiomatic_and_Witness_Information.tex:46: Overfull \hbox (6.47841pt too wide) in paragraph at lines 45--46
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `Axiomatic_and_Witness_Information.pdf` (126.755859375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

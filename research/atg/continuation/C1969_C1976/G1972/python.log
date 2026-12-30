@@ -1,0 +1,7 @@
+small 40 max initial/pinned width 5 5
+trace 6 raw bits 2542 initial/pinned/dense (2, 2, 5)
+trace 10 raw bits 6376 initial/pinned/dense (2, 2, 9)
+trace 16 raw bits 15277 initial/pinned/dense (2, 2, 15)
+alias 12 raw width 12 affine/pinned/dense (1, 1, 1)
+alias 24 raw width 24 affine/pinned/dense (1, 1, 1)
+alias 48 raw width 48 affine/pinned/dense (1, 1, 1)

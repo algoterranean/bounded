@@ -1,0 +1,5 @@
+'G2428.Translated.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.compile_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.native_sigma_pind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.native_sigma_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.Bridge.native_s2_extra' depends on axioms: [propext, Classical.choice, Quot.sound]

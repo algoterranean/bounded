@@ -1,0 +1,7 @@
+'L2326.first_witness_stable' depends on axioms: [propext]
+'L2326.added_true_witness_hit' depends on axioms: [propext, Quot.sound]
+'L2326.lex_no_to_yes' depends on axioms: [propext, Quot.sound]
+'L2326.pair_mass_weak' depends on axioms: [propext, Quot.sound]
+'L2326.pair_mass_strict' depends on axioms: [propext, Quot.sound]
+'L2326.potential_step_bound' depends on axioms: [propext, Quot.sound]
+'L2326.actual_reply_safe' does not depend on any axioms

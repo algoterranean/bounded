@@ -1,0 +1,4 @@
+'boolean_local_product_gf3' does not depend on any axioms
+'modus_ponens_violation_gf3' depends on axioms: [propext]
+'terminal_state_factor' does not depend on any axioms
+'saturated_vanishing_refutes' does not depend on any axioms

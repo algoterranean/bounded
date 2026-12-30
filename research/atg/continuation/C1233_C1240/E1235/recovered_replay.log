@@ -1,0 +1,17 @@
+'Cutoff1235.copyLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.cpStart' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.cpBit' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.cpEnd' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepLegal' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepStep' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepBits' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepFinished' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepShiftRule' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepShiftStep' depends on axioms: [propext, Quot.sound]
+'Cutoff1235.prepShiftChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1235.compiledPrepMilestone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cutoff1235.compiledPrepParse' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+true
+true

@@ -1,0 +1,3 @@
+scheduler completeness, validity and monotonicity: 320000 output changes: 2963
+superpoly timeout dominance: 1360 inverse padding checks: 10986
+small-range compression collision controls: 8292

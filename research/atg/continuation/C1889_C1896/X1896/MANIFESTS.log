@@ -1,0 +1,42 @@
+=== R1889 ===
+NOTE.md: OK
+Compound.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1890 ===
+NOTE.md: OK
+Late.lean: OK
+native_fixture.py: OK
+lean.log: OK
+control.log: OK
+=== Z1891 ===
+NOTE.md: OK
+Guarded.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+=== G1892 ===
+NOTE.md: OK
+Strategy.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== A1893 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1894 ===
+NOTE.md: OK
+Activation.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+=== ROOT1895 ===
+NOTE.md: OK
+Adaptive.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

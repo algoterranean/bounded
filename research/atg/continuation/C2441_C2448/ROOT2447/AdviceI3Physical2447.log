@@ -1,0 +1,2 @@
+'ATG.AdviceNative2431.I3_physical_and_cook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.S2_standard_ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

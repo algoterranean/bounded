@@ -1,0 +1,5 @@
+'Cycle1149.window_correct' does not depend on any axioms
+'Cycle1149.cofinal_windows_correct' does not depend on any axioms
+'Cycle1149.bounded_record_transfer' does not depend on any axioms
+'Cycle1149.finite_violation_contradiction' does not depend on any axioms
+'Cycle1149.walk_yes' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1 @@
+{'fixtures': 6, 'rawbits': 186459, 'groups': 574, 'affine_rows': 500, 'reconstructed': 48, 'actual_val': 48, 'rejected': 0, 'crossprime_strict': 6, 'seed_bits': 18, 'max_single_rankgap': 22, 'saturation_tests': 105, 'force_steps': 2120, 'arbitrary_raw_cases': 120, 'arbitrary_raw_assignments': 417, 'local_contradictions': 61}

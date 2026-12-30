@@ -1,0 +1,3 @@
+60 feasible literal fallback responses, 60 earlier ambient MIN conflict paths, 120 exact conflict projections (NEG or earlier MIN)
+60 raw Less-to-signature-pair extractions, 60 fresh literal classifications, 60 dynamic never-sign registry denials
+Finite candidate table, actual Ed25519 signatures with ambient test secret; not production full verifier Cook circuit or real security attack.

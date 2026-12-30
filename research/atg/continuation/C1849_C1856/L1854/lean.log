@@ -1,0 +1,5 @@
+'L1854.common_survives' does not depend on any axioms
+'L1854.project_glue' does not depend on any axioms
+'L1854.deletion_fuel' depends on axioms: [propext, Quot.sound]
+'L1854.path_budget' depends on axioms: [propext, Quot.sound]
+'L1854.same_action' does not depend on any axioms

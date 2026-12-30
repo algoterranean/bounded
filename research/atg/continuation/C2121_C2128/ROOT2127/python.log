@@ -1,0 +1,5 @@
+guarded source sequences 155520 valid 450 invalid 155430 private divergence invalid 153479
+candidate trace sign cases 508 wrong sign 254 local violations 254 wrong mutated traces 762
+one-sided mass identities 102
+hidden GF32 fingerprint pairs 105 triples 455 collision-free rank rows 13650
+reserve-copy cases 150 uniform latent vectors 2400

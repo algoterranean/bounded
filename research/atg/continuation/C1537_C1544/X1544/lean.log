@@ -1,0 +1,35 @@
+=== ROOT1543/MaskFixed.lean
+1496e6f6f4366d692ab94c2e46be7942f97111579d9df0163e9be25728d2fe9e  ROOT1543/MaskFixed.lean
+'Root1543.monotone_iter_step' does not depend on any axioms
+'Root1543.strict_rank_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1543.signed_flip_involutive' does not depend on any axioms
+=== D1539/PrefixReplay.lean
+b3a73f8ab77e36961ac3e9bb328f04b103710a5c5bc1062ffde0c4a967913feb  D1539/PrefixReplay.lean
+'ATG.PaperII.PrefixReplay1539.prototype_mask' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.prototype_no' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.finite_prefix' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.prototype_mask' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.prototype_no' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.finite_prefix' does not depend on any axioms
+'ATG.PaperII.PrefixReplay1539.diagonal' does not depend on any axioms
+=== Z1541/ResidueTransfer.lean
+0a28706f7abbcad72f263f1023d04f1e3670b770949e9bfb1ed8921f7bd5ecf3  Z1541/ResidueTransfer.lean
+'Z1541.slackAdd' depends on axioms: [propext, Quot.sound]
+'Z1541.annihilatorAdd' depends on axioms: [propext]
+'Z1541.annihilatorScale' depends on axioms: [propext]
+'Z1541.nonzeroSumHasBranch' depends on axioms: [propext]
+'Z1541.booleanSelect' depends on axioms: [propext]
+'Z1541.affineProduct' depends on axioms: [propext, Quot.sound]
+'Z1541.slackAdd' depends on axioms: [propext, Quot.sound]
+'Z1541.annihilatorAdd' depends on axioms: [propext]
+'Z1541.annihilatorScale' depends on axioms: [propext]
+'Z1541.nonzeroSumHasBranch' depends on axioms: [propext]
+'Z1541.booleanSelect' depends on axioms: [propext]
+'Z1541.affineProduct' depends on axioms: [propext, Quot.sound]
+2f6312a969c40a5a17a5da6768d88e5ab6f8e9a8f04eaa1c6412cffe8b1cc188  A1542/FirstMatch.lean
+'providerCorrect' does not depend on any axioms
+'representedNegative' does not depend on any axioms
+'matchedIndex' depends on axioms: [propext, Quot.sound]
+'providerCorrect' does not depend on any axioms
+'simultaneousEarlier' does not depend on any axioms
+'representedNegative' does not depend on any axioms

@@ -1,0 +1,2 @@
+'ATG.PaperII.NativeT2Assembly2446.U3_ious_compiled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.I4_ious_compiled' depends on axioms: [propext, Classical.choice, Quot.sound]

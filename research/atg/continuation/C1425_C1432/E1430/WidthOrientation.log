@@ -1,0 +1,3 @@
+'ATG.PaperII.WidthOrientation1430.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthOrientation1430.ready_mode' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthOrientation1430.width_two' depends on axioms: [propext, Quot.sound]

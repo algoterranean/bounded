@@ -1,0 +1,6 @@
+'ATG.G2364.hit_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.G2364.paid_projection_sound' does not depend on any axioms
+'ATG.G2364.distinct_tag' does not depend on any axioms
+'ATG.G2364.pair_bound' does not depend on any axioms
+'ATG.G2364.same_param_transport' does not depend on any axioms
+'ATG.G2364.threshold_count' does not depend on any axioms

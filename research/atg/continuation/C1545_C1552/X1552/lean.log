@@ -1,0 +1,40 @@
+=== ROOT1551/Conditional.lean
+31ef07ee2d56935aa9ed64a46d1f3d41f02942ca90b8390c95631e7247ea0b98  ROOT1551/Conditional.lean
+'Root1551.forbidden_pattern' does not depend on any axioms
+'Root1551.partial_forbidden' does not depend on any axioms
+'Root1551.real_match_contradicts' does not depend on any axioms
+=== D1545/Feedback.lean
+9505068c41ba626532d87b23dd7eeb4c7ab2487ffb7c20274b213e7f5ed79eb9  D1545/Feedback.lean
+'ATG.PaperII.Feedback1545.forbids_negative' does not depend on any axioms
+'ATG.PaperII.Feedback1545.fixed_all' does not depend on any axioms
+'ATG.PaperII.Feedback1545.gauge_compose' does not depend on any axioms
+'ATG.PaperII.Feedback1545.forbids_negative' does not depend on any axioms
+'ATG.PaperII.Feedback1545.fixed_all' does not depend on any axioms
+'ATG.PaperII.Feedback1545.gauge_compose' does not depend on any axioms
+'ATG.PaperII.Feedback1545.negative_loop_impossible' does not depend on any axioms
+'ATG.PaperII.Feedback1545.balanced_example' does not depend on any axioms
+'ATG.PaperII.Feedback1545.negative_example' does not depend on any axioms
+=== A1550/SemanticLift.lean
+058b0826a05ce6d3c035902d66e9528000e65fd3b281c1960e87955762d13fc6  A1550/SemanticLift.lean
+'decreasing_lift_complements' does not depend on any axioms
+'no_complement_forces_positive' does not depend on any axioms
+'opposite_lifts_force_equal' depends on axioms: [propext]
+'ambient_negative_preserves' does not depend on any axioms
+'decreasing_lift_complements' does not depend on any axioms
+'no_complement_forces_positive' does not depend on any axioms
+'opposite_lifts_force_equal' depends on axioms: [propext]
+'ambient_negative_preserves' does not depend on any axioms
+=== Z1547/FeedbackAlgebra.lean
+bf5a48634c50560b1ddbe56c44b21626c67b1fc11698b037f638d7e400f954d2  Z1547/FeedbackAlgebra.lean
+'Z1547.weightedEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.nonlinearSmaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.balancedNoConstant' depends on axioms: [propext, Quot.sound]
+'Z1547.syndromeLift' depends on axioms: [propext, Quot.sound]
+'Z1547.zeroSyndrome' depends on axioms: [propext]
+'Z1547.actualWeightedFixture' does not depend on any axioms
+'Z1547.weightedEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.nonlinearSmaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1547.balancedNoConstant' depends on axioms: [propext, Quot.sound]
+'Z1547.syndromeLift' depends on axioms: [propext, Quot.sound]
+'Z1547.zeroSyndrome' depends on axioms: [propext]
+'Z1547.actualWeightedFixture' does not depend on any axioms

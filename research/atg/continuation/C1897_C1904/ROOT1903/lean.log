@@ -1,0 +1,5 @@
+'Advice.exists_plan_count' depends on axioms: [propext]
+'Advice.covered_attack' does not depend on any axioms
+'Advice.counting_bound' does not depend on any axioms
+'Advice.decode_complete' does not depend on any axioms
+'Advice.winning_repeat_excludes' does not depend on any axioms

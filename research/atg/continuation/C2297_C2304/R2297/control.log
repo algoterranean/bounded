@@ -1,0 +1,7 @@
+actual signed decomposition finite-group controls 4113 layers 720
+historical native Q packets 62 bits 46852 actual crossed Val 516
+noisy false nonzero 228 bad invalid exceptions 30 actual covered rows 30 total selected words (all n) 56
+exception peeling genuine Val duplicate-vector case [0] [1]
+rank-one high-precision identity diagnostics 10
+real-rank actual Q-source rational phase cells 68 r/L [(2, 2), (4, 3), (5, 5)] full Q 14 bits 6468
+generic prime-phase max-volume quantization cells 1920 max r/L (3, 6)

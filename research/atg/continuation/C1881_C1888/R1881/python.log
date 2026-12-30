@@ -1,0 +1,3 @@
+128 actual new Ed25519 minimum-query signatures; 960 actual old literal-signature checks; 960 rejected old signatures on new literal
+128 ambient-satisfiable strict-minimum queries; 128 exact projected hidden-preimage assignments
+Toy preimage permutation truth tables are exhaustive fixtures; finite standard controls have all ambient witnesses; omission and same-q global safety are the nonstandard conditional model theorem, not experimentally inferred.

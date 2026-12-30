@@ -1,0 +1,9 @@
+'C1153.span_mono' does not depend on any axioms
+'C1153.span_annihilator' does not depend on any axioms
+'C1153.span_linear_image' does not depend on any axioms
+'C1153.next_span' does not depend on any axioms
+'C1153.next_actual' does not depend on any axioms
+'C1153.rank_menu_exact' does not depend on any axioms
+'C1153.full_basis_correct' does not depend on any axioms
+'C1153.xor_annihilator' depends on axioms: [propext]
+'C1153.three_clause_bad' does not depend on any axioms

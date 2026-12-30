@@ -1,0 +1,5 @@
+'Z1931.implicant_completion' does not depend on any axioms
+'Z1931.matching_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1931.residual_unit' does not depend on any axioms
+'Z1931.unknown_hitter' does not depend on any axioms
+'Z1931.component_merge' does not depend on any axioms

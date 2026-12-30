@@ -1,0 +1,4 @@
+'D1890.late_upgrade' does not depend on any axioms
+'D1890.missing_image_no_pass' does not depend on any axioms
+'D1890.recovery_inverts' does not depend on any axioms
+'D1890.splice_valid' depends on axioms: [propext]

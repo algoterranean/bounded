@@ -1,0 +1,15 @@
+research/atg/continuation/C1985_C1992/ROOT1991/Menu.lean:9:5: warning: unused variable `disjunction`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C1985_C1992/ROOT1991/Menu.lean:36:28: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Menu.cover_forces_negative' does not depend on any axioms
+'Menu.one_code_negative' does not depend on any axioms
+'Menu.two_code_weaker' depends on axioms: [propext]
+'Menu.no_yes_dummy' depends on axioms: [propext]
+'Menu.finite_cover_cases' does not depend on any axioms

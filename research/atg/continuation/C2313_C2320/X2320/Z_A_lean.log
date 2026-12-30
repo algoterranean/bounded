@@ -1,0 +1,6 @@
+'A2317.all_zero_survives' depends on axioms: [propext]
+'A2317.nonzero_kills' depends on axioms: [propext]
+'A2317.one_sided' depends on axioms: [propext]
+'A2317.xor_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2317.odd_dependency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2317.budget' depends on axioms: [propext, Quot.sound]

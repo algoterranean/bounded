@@ -1,0 +1,4 @@
+'G2428.represented_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.represented_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.represented_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.represented_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

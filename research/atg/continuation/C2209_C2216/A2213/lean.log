@@ -1,0 +1,5 @@
+'A2213.success_split' depends on axioms: [propext, Quot.sound]
+'A2213.mixed_inverter' depends on axioms: [propext, Quot.sound]
+'A2213.receipt_inverts' does not depend on any axioms
+'A2213.witness_inverts' does not depend on any axioms
+'A2213.public_coupling_transfer' does not depend on any axioms

@@ -1,0 +1,4 @@
+'ATG.AdviceNative2431.roster_formed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.roster_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.core_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.represented_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

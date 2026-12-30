@@ -1,0 +1,5 @@
+'A2069.menu_safe' does not depend on any axioms
+'A2069.finite_label_cover' depends on axioms: [propext, Quot.sound]
+'A2069.safe_no_not_global_unsat' depends on axioms: [propext]
+'A2069.prefix_factor' does not depend on any axioms
+'A2069.repeated_safe' does not depend on any axioms

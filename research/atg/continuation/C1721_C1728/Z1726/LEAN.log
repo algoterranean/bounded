@@ -1,0 +1,7 @@
+Window.lean:14:39: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z1726.descriptor_liar' does not depend on any axioms
+'Z1726.padded_window' depends on axioms: [propext, Quot.sound]
+'Z1726.full_cut_negative' does not depend on any axioms
+'Z1726.bounded_accept_exact' does not depend on any axioms

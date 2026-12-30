@@ -1,0 +1,6 @@
+'A2293.clause_subsumed' does not depend on any axioms
+'A2293.guard_project' does not depend on any axioms
+'A2293.relative_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2293.residual_yes' does not depend on any axioms
+'A2293.backdoor_branch_no' does not depend on any axioms
+'A2293.triple_approx' depends on axioms: [propext, Quot.sound]

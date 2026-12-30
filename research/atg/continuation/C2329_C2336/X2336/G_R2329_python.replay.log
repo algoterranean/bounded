@@ -1,0 +1,8 @@
+actual delay toy preimage (0,) T 9 full Q bits 4162 native code bits 524902 trials 1
+actual delay toy preimage (1,) T 9 full Q bits 4162 native code bits 524902 trials 2
+actual delay toy preimage (0, 1) T 18 full Q bits 17898 native code bits 2114177 trials 2
+actual delay toy preimage (1, 1) T 18 full Q bits 17898 native code bits 2114177 trials 4
+actual delay toy preimage (1, 0, 1) T 35 full Q bits 62234 native code bits 4140864 trials 6
+actual time-only full native packets 7 packet bits 139074 actual literal Val trials 20
+additional exact native counter/off-path elapsed checks 24
+counter closed elapsed sum tests 12

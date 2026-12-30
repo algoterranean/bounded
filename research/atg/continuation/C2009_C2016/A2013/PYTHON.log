@@ -1,0 +1,3 @@
+224 actual raw DP fixtures (166 SAT/58 UNSAT), 4 large constant-frontier instances, 11669 actual transition attempts, 224 invalid width rejects
+89 genuine nondeterministic modular path backtracks, 1022 binary/unary index checks, 6 finite circuit witness checks
+Finite syntax/search controls only, not proof of IO-A-US, easy-witness theorem or original native D execution.

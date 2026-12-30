@@ -1,0 +1,56 @@
+=== research/atg/continuation/C2369_C2376/L2374/Checks.lean ===
+'L2374.true_axiom_eliminate' does not depend on any axioms
+'L2374.witness_projection' does not depend on any axioms
+'L2374.apply_reduction' does not depend on any axioms
+'L2374.compose_projection' does not depend on any axioms
+'L2374.guard_sound' does not depend on any axioms
+'L2374.false_branch_absent' does not depend on any axioms
+=== research/atg/continuation/C2265_C2272/ROOT2271/Checks.lean ===
+'ROOT2271.completeness_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2271.union_sound' does not depend on any axioms
+'ROOT2271.tagged_decision' does not depend on any axioms
+'ROOT2271.malformed_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2271.simulation_from_translator' does not depend on any axioms
+'ROOT2271.no_total_of_gap' does not depend on any axioms
+'ROOT2271.ambient_sound_omission' does not depend on any axioms
+=== research/atg/continuation/C2337_C2344/ROOT2343/Checks.lean ===
+'Root2343.inverseHardLength' depends on axioms: [propext, Quot.sound]
+'Root2343.paidExponent' depends on axioms: [propext, Quot.sound]
+'Root2343.largerChild' depends on axioms: [propext, Quot.sound]
+'Root2343.approximateChoice' depends on axioms: [propext, Quot.sound]
+'Root2343.greedyStep' depends on axioms: [propext, Quot.sound]
+'Root2343.cumulativePositive' depends on axioms: [propext]
+'Root2343.verifiedOutput' does not depend on any axioms
+'Root2343.hardFamilyContradiction' does not depend on any axioms
+=== research/atg/continuation/C2337_C2344/L2342/Checks.lean ===
+'L2342.failure_in_image' does not depend on any axioms
+'L2342.failure_card' depends on axioms: [propext, Quot.sound]
+'L2342.success_half' depends on axioms: [propext, Quot.sound]
+'L2342.hitting_finder' does not depend on any axioms
+'L2342.distinct_extra_seed' does not depend on any axioms
+=== research/atg/continuation/C1921_C1928/ROOT1927/FixedChecker.lean ===
+'FixedChecker.whole_record_bound' depends on axioms: [propext, Quot.sound]
+'FixedChecker.wrapper_safe' does not depend on any axioms
+'FixedChecker.tagged_generator_safe' does not depend on any axioms
+'FixedChecker.fixed_code_fragment' does not depend on any axioms
+'FixedChecker.fixed_code_endpoint' does not depend on any axioms
+'FixedChecker.immediate_cap' does not depend on any axioms
+=== research/atg/continuation/C1929_C1936/R1929/Consolidate.lean ===
+'R1929.packStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1929.retainedSafe' does not depend on any axioms
+'R1929.boundedContinuation' does not depend on any axioms
+'R1929.halfTransition' depends on axioms: [propext, Quot.sound]
+'R1929.ambientStatusAgreement' does not depend on any axioms
+=== research/atg/continuation/C1945_C1952/ROOT1951/Annotation.lean ===
+'Annotation.decisive_correct' does not depend on any axioms
+'Annotation.decisive_no' does not depend on any axioms
+'Annotation.no_menu' does not depend on any axioms
+'Annotation.no_uniform_menu' does not depend on any axioms
+'Annotation.fixed_tuple_bound' does not depend on any axioms
+=== research/atg/continuation/C2289_C2296/L2294/Cover.lean ===
+'L2294.no_bad_cover' does not depend on any axioms
+'L2294.passing_implies_cover' does not depend on any axioms
+'L2294.cap_or_terminal_carrier' does not depend on any axioms
+'L2294.insufficient_live' depends on axioms: [propext, Quot.sound]
+'L2294.terminal_at_boundary' depends on axioms: [propext, Quot.sound]
+All eight local component files replayed successfully; no sorryAx in printed dependency reports.

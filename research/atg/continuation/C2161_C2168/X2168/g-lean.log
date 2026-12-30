@@ -1,0 +1,79 @@
+/tmp/X2168-G.lean:111:56: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp ̲[movePacked, ̲moveV, ̲cellSet, ̲hp, ̲H.flag i hi t,h̵e̵,̵ ̲Ne.symm he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/X2168-G.lean:118:65: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵m̵o̵v̵e̵P̵a̵c̵k̵e̵d̵,̵m̵o̵v̵e̵V̵,̵c̵e̵l̵l̵S̵e̵t̵,̵h̵h̵,̵h̵p̵,̵h̵p̵0̵,̵H̵.̵f̵l̵a̵g̵s̲i̲m̲p̲ ̲[̲m̲o̲v̲e̲P̲a̲c̲k̲e̲d̲,̲ ̲m̲o̲v̲e̲V̲,̲ ̲c̲e̲l̲l̲S̲e̲t̲,̲ ̲h̲h̲,̲ ̲h̲p̲,̲ ̲h̲p̲0̲,̲ ̲H̲.̲f̲l̲a̲g̲ i hi t̵,̵h̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵e̵,̵h̵o̵l̵d̵,̵N̵e̵.̵s̵y̵m̵m̵t̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲e̲,̲ ̲h̲o̲l̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲N̲e̲.̲s̲y̲m̲m̲ hold]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/X2168-G.lean:118:79: warning: This simp argument is unused:
+  hold
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵m̵o̵v̵e̵P̵a̵c̵k̵e̵d̵,̵m̵o̵v̵e̵V̵,̵c̵e̵l̵l̵S̵e̵t̵,̵h̵h̵,̵h̵p̵,̵h̵p̵0̵,̵H̵.̵f̵l̵a̵g̵s̲i̲m̲p̲ ̲[̲m̲o̲v̲e̲P̲a̲c̲k̲e̲d̲,̲ ̲m̲o̲v̲e̲V̲,̲ ̲c̲e̲l̲l̲S̲e̲t̲,̲ ̲h̲h̲,̲ ̲h̲p̲,̲ ̲h̲p̲0̲,̲ ̲H̲.̲f̲l̲a̲g̲ i hi t̵,̵h̵e̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵e̵,̵h̵o̵l̵d̵,̵N̵e̵.̵s̵y̵m̵m̵t̲,̲ ̲h̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲N̲e̲.̲s̲y̲m̲m̲ hold]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/X2168-G.lean:292:44: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵o̵n̵l̵y̵[̵i̵f̵_̵n̵e̵g̵ ̵h̵n̵,̵O̵p̵t̵i̵o̵n̵.̵i̵s̵S̵o̵m̵e̵_̵n̵o̵n̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵h̵s̵]̵s̲i̲m̲p̲ ̲o̲n̲l̲y̲ ̲[̲i̲f̲_̲n̲e̲g̲ ̲h̲n̲,̲ ̲O̲p̲t̲i̲o̲n̲.̲i̲s̲S̲o̲m̲e̲_̲n̲o̲n̲e̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/X2168-G.lean:582:20: warning: unused variable `ph`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/X2168-G.lean:594:44: warning: This simp argument is unused:
+  set_self_getD
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵d̵i̵r̵e̵c̵t̵R̵e̵a̵d̵,̵i̵n̵p̵u̵t̵_̵s̵t̵a̵y̵s̲i̲m̲p̲ ̲[̲d̲i̲r̲e̲c̲t̲R̲e̲a̲d̲,̲ ̲i̲n̲p̲u̲t̲_̲s̲t̲a̲y̲ _ _ h̵h̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵s̵e̵t̵_̵s̵e̵l̵f̵_̵g̵e̵t̵D̵]̵h̲h̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2164.walk_right' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.walk_left' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.seek_head_offset' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.seek_miss_offset' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.flag_to_symbol' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.symbol_to_flag' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.moveflag_right_five' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.moveflag_left_five' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.rewind_packed_origin' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.gh_direct_apply' depends on axioms: [propext]
+'ATG.G2164.lane_apply' depends on axioms: [propext]
+'ATG.G2164.gh_then_append_input' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.macro_cost_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.runWrites_length' depends on axioms: [propext]
+'ATG.G2164.runWrites_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.flagOps_exact' depends on axioms: [propext]
+'ATG.G2164.headOps_exact' depends on axioms: [propext]
+'ATG.G2164.allPackedOps_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.headOps_paid' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.allPackedOps_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.native_packed_list_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.gather_remaining' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.gather_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.seekFlag_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.paired_input_move' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.gatheredRule_actual' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.valTape_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.vHeads_apply' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.vStores_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.native_packed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.pos_inj' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.pos_inside' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.marker_ne' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.writePacked_ok' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.movePacked_ok' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.appendBlank_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.move_inside_new' depends on axioms: [propext, Quot.sound]
+'ATG.G2164.moveflag_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2164.updatePacked_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

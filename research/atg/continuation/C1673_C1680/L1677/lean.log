@@ -1,0 +1,4 @@
+'L1677.false_negative_forgery' does not depend on any axioms
+'L1677.safe_failure_negative' does not depend on any axioms
+'L1677.fresh_key' does not depend on any axioms
+'L1677.budget_padding' depends on axioms: [propext]

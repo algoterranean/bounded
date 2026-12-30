@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/D2426/PaperIIAliasTrueOpen2426.lean:29:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/D2426/PaperIIAliasTrueOpen2426.lean:33:7: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/D2426/PaperIIAliasTrueOpen2426.lean:34:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.AliasTrueOpen2426.embed_open_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasTrueOpen2426.close_all_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasTrueOpen2426.true_open_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasTrueOpen2426.provable_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasTrueOpen2426.old_provable_translate' depends on axioms: [propext, Quot.sound]

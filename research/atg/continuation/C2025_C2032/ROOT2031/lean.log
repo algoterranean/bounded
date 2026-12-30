@@ -1,0 +1,5 @@
+'Root2031.clipped_timeout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2031.cofinal_stage' does not depend on any axioms
+'Root2031.no_uniform_elapsed' does not depend on any axioms
+'Root2031.exponent_excluded' depends on axioms: [propext, Quot.sound]
+'Root2031.timed_record_too_large' depends on axioms: [propext, Quot.sound]

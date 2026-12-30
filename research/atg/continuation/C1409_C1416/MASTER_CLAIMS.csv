@@ -1,0 +1,18 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1409.1,1,A,X,Ordinary-PV symbolic prefix certificate,,hypothetical ordinary PV proof W,Checked existential reachability and completion proofs give sound negative certificate,A1409/NOTE.md
+A1409.2,1,A,X,Reflection and generic negative extraction obstruction,,NP≠coNP; ordinary PV proof syntax,Own soundness entails Con(PV); guarded graft first cert completeness impossible,A1409/NOTE.md
+A1409.3,1,A,X,Conditional source reachability,,PV-provable positive reachability guard,Herbrand provides FP decoder; actual coverage unproved,A1409/NOTE.md
+L1410.1,1,L,X,Balanced multi-block oracle collapse,,random local full-support balanced patterns,"EXP=NP=coNP persists, not PH/non-coNP calibration",L1410/NOTE.md
+G1411.1,1,G,X,Exact dynamic PC tensor splitting,,"disjoint Boolean polynomial blocks, rectangular degrees","Product refutation splits to block, satisfying prefix eliminates y",G1411/NOTE.md
+G1411.2,1,G,X,Weighted extension terminal splitting,,acyclic gates bounded expanded terminal degree,Sound fixed-degree FP negative guard without earlier witnesses,G1411/NOTE.md
+R1412.1,1,R,X,Exact terminal predicate complexity,,"bounded histories, supplied vs guessed prefix/key","coNP, DP, Sigma2 vs certified winning NP distinction",R1412/NOTE.md
+R1412.2,1,R,X,Ordinary PV source EF certificate,,PV proof W and exact checker translation,"Bounded product EF refutation, feasible interpolation source target",R1412/NOTE.md
+R1412.3,1,R,X,Generic negative recognizer barrier,,hard disjoint NP pair conditional graft,"Uniform absolute negative coverage separates pair, no base PH implication",R1412/NOTE.md
+E1413.1,1,E,X,Lean actual q+3 pulse controller,,readable width and correct orientation,Fixed repeated actual pulses yield physical widen/no-widen verdict,E1413/NOTE.md
+E1413.2,1,E,X,Lean rewind-linked native mode driver,,actual q header with body cursor,"18-state exact mode source, restores cursor/heads",E1413/NOTE.md
+Z1414.1,1,Z,X,Conditional first-round force-pass elimination,,no later valid same-key upgrade,"Forward actual Lift yields shorter winning source, exact mixed obstruction",Z1414/NOTE.md
+ROOT1415.1,1,ROOT,X,Intermediate guessed-prefix complexity,"G1411,ROOT1391",actual ordinary short native template,"Sigma2 completeness; supplied prefix coNP, earlier negative not certified terminal",ROOT1415/NOTE.md
+ROOT1415.2,1,ROOT,X,Conditional source graft PH coverage barrier,"G1411,ROOT1391",hypothetical W + PH noncollapse,No generic polynomial complete intermediate negative certificates even with guessed prefix/advice,ROOT1415/NOTE.md
+ROOT1415.3,1,ROOT,X,PH/window compatibility correction,"G1411,ROOT1391",two-query collapse,Source of earlier robust windows incompatible PH infinite; bare premise distinct,ROOT1415/NOTE.md
+ROOT1415.5,1,ROOT,X,High-degree tensor catalog algebraic recognizer,"G1411,ROOT1391",explicit polynomial rank-one factor catalog/multipliers,"Implicit coefficient row-space DP and linearized saturation exact FP UNSAT recognizer, conditional source coverage",ROOT1415/TENSOR_CATALOG.md
+X1416.1,1,X,X,Independent audit,,stated actual and external proof scopes,"Partial source and tensor results pass, conventional independence remains open",X1416/NOTE.md

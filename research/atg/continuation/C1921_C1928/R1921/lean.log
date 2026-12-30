@@ -1,0 +1,5 @@
+'R1921.boundedReflect' does not depend on any axioms
+'R1921.closureFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1921.stablePack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1921.internalCap' depends on axioms: [propext, Quot.sound]
+'R1921.downrankDebt' does not depend on any axioms

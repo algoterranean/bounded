@@ -1,0 +1,4 @@
+'L2150.minimum_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2150.path_label_iff' depends on axioms: [propext, Quot.sound]
+'L2150.implication_lift' does not depend on any axioms
+'L2150.prefix_potential' depends on axioms: [propext]

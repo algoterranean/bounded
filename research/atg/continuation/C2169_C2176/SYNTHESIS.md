@@ -1,0 +1,27 @@
+# ATG cycles 2169–2176 — actual marked internal-degree transport and proof-source normalization
+
+## Main progress: exact clock arithmetic, not exterior degree demotion
+
+[D2170](D2170/NOTE.md) completes the actual object-arithmetic portion of ROOT2151's measured native clock bound. It constructs canonical all-ones carriers, exact marked unary degree, and proves the actual attained saturated clock at the new degree with the four paid components and fixed overhead. The exact object length formula is 1+C((|q|+|r|+|ℓ|)+3); the payload is nonzero and the marked carrier is formed from actual arithmetic functions. Primitive addition/multiplication commutativity is verified in the faithful printed source, permitting the actual left coefficient in the original measured bound. This is still an **internal-to-internal** exponent conversion; C fixed standard does not force the represented q/r/ℓ or the result to be standard. [R2169](R2169/NOTE.md) proves the unchanged original D2034 historical selector/comparator correct and the exact archived numerical identity D2034.paidCode(q,b,B)=D2154.cappedCode(q,b,B) for B≥1, by actual guarded PIND. Thus the D2170 attained endpoint transfers to the original historical numerical clock itself. The original rectangular checker/actual outer Q formation still requires separate object-level linkage before claiming the complete native proof.
+
+This revisits Patrick's recollection of C1921–1928: the fixed-standard-code positive NP=coNP model was possible using a single standard verifier and an internal certificate exponent. A fixed program polynomial in its full explicit record is different from one fixed external polynomial degree bounding certificates in raw F. Neither today's marked degree compiler nor that earlier internal transfer resolves the latter.
+
+## Canonical proof-source and safe native wrapper
+
+[ROOT2175](ROOT2175/NOTE.md) removes the separately trusted recognizer by forming p_k(x)=eqCode(k(x),x) and proving exact primitive fixed-point recognition in the historical printed source. For arbitrary k and receipt r, on a normalized changed branch it certifies k(k(x))=k(x), and receipt success. It proves exact identity-vs-change witness map behavior, including a real recordCode selecting R0 or R1 using eq(S(F),F). Two actual branch proof obligations with the same E(e),U(e,u) now assemble the exact ROOT2167Logic.Transport formula in the actual object calculus. This is a conditional branch proof assembler, not the actual native proof of both branches.
+
+[L2174](L2174/NOTE.md) gives an explicit chronological proof-bearing transformation of an original KPT source into a canonical-key source. The initial internal candidate is transformed by E,U and each canonical response record is converted by R before the old continuation runs. Exact substitution/checked final formula correspondence preserves the original proof refutation if the actual open Q transfer is available. Actual cache controls merge different raw strings with the same canonical key; a canonical repeat-NO/new-valid challenge is a real obstruction, not an arbitrary cache failure. Full unrestricted source coverage remains open.
+
+[G2172](G2172/NOTE.md) proves actual literal seek/rewind chronology lifted through the historical Native.step for arbitrary exact local generated row-map, generic uniform actualRule finite-array selection, and exact quadratic supplied-history schedule bounds independent of target state count. The physical 99,147,002-bit wrapper has exact complete target-side label transitions in three old Q fixtures. Its complete arbitrary serialized compiler and safe fallback physical wrapper remain unformalized.
+
+For the PH-noncollapse route, ordinary PV proof of the whole canonical equivalence is unnecessary if in one true-universal-open extension U we have C→D and U⊬¬C. Then PV⊬¬D, and under PH noncollapse soundness excludes PV⊢D. The new true universal identities must be actual FP identities on supplied paid records; arbitrary proof-source nonproof must hold in that same U, rather than a restricted collection of compact forecast learners. This is a useful strategy test, not an achieved independence theorem.
+
+## Generator and algebraic certificate progress
+
+[Z2171](Z2171/NOTE.md) extends actual formed generator arithmetic to arbitrary represented carrier q by actual open induction: previous paid assignment fit leads to correct nonzero recurrence, old-bit preservation, correct newly written gate bit and sibling equality. 27 Lean checks and 24,222 preserved-bit controls; actual full packed-history metadata coverage remains a separate obligation.
+
+[A2173](A2173/NOTE.md) constructs a shared original-generator GF(2) coefficient DAG. Its width-two Δ=34 fixed-star UNSAT construction uses 924 shared gates, 14,419 coefficient claims and 17,686 Gaussian tags. Six smaller cases receive complete exact expansion; larger deterministic reconstruction and span verification use small random point controls only as diagnostics. Fixed-interface proof scope, not arbitrary ordinary-PV proof coverage.
+
+## Audit
+
+See [X2176](X2176/AUDIT.md). 155 named Lean declarations, six axiom-free, and no sorryAx; all role controls independently replayed. No unrestricted conventional P vs. NP independence or fixed-exterior degree coNP independence, no stronger bounded-induction transfer, and no Github push. All results are recorded as local Markdown and actual Lean/control artifacts.

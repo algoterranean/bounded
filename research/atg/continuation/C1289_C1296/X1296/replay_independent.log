@@ -1,0 +1,14 @@
+===A1290/ChainBounds.lean
+'A1290.exact_padding_tokens' depends on axioms: [propext, Quot.sound]
+'A1290.exact_padding_bits' depends on axioms: [propext, Quot.sound]
+'A1290.stage_square_budget' depends on axioms: [propext]
+===L1289/OldQGuard.lean
+'CycleL1289.same_record_failed_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleL1289.guard_continuation_exist' does not depend on any axioms
+'CycleL1289.guard_decides_sat' does not depend on any axioms
+===Z1294/CertificateLift.lean
+'Z1294.implication_robust' does not depend on any axioms
+'Z1294.finite_candidate_sound' does not depend on any axioms
+'Z1294.branch_lift_sound' does not depend on any axioms
+'Z1294.prefix_weakening' does not depend on any axioms
+'Z1294.delayed_actual_failure' does not depend on any axioms

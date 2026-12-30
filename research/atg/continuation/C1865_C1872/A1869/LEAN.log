@@ -1,0 +1,2 @@
+'A1869.adaptiveReplay' depends on axioms: [propext, Quot.sound]
+'A1869.boundedOutputs' depends on axioms: [propext, Quot.sound]

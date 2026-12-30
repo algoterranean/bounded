@@ -1,0 +1,7 @@
+'Cycle1170.some_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1170.returned_bad' depends on axioms: [propext]
+'Cycle1170.finds_bad' depends on axioms: [propext]
+'Cycle1170.split_budget' depends on axioms: [propext]
+'Cycle1170.bounded_budget' depends on axioms: [propext]
+'Cycle1170.not_perfect' does not depend on any axioms
+'Cycle1170.inverter_from_search' does not depend on any axioms

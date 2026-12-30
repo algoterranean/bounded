@@ -1,0 +1,101 @@
+==== A2045/Checks.lean
+'A2045.single_coordinate_affine' depends on axioms: [propext]
+'A2045.left_inverse_injective' does not depend on any axioms
+'A2045.same_schedule_not_same_state' does not depend on any axioms
+'A2045.conditional_equal_steps' does not depend on any axioms
+==== L2046/FirstHit.lean
+'L2046.firstPasses' depends on axioms: [propext]
+'L2046.noPickFirstInvalid' depends on axioms: [propext]
+'L2046.noPickExtraInvalid' depends on axioms: [propext]
+'L2046.failureUpgrade' depends on axioms: [propext]
+'L2046.stableChosen' depends on axioms: [propext]
+==== ROOT2047/TwoRound.lean
+'Root2047.first_mask' does not depend on any axioms
+'Root2047.delayed_survival' depends on axioms: [propext, Quot.sound]
+'Root2047.two_round_survival' depends on axioms: [propext, Quot.sound]
+'Root2047.repeated' does not depend on any axioms
+'Root2047.fallback' depends on axioms: [propext]
+'Root2047.witness_external' does not depend on any axioms
+'Root2047.rank_exclusion' does not depend on any axioms
+==== Z2043/Joint.lean
+'Z2043.quotient_monotone' does not depend on any axioms
+'Z2043.coherent_section' does not depend on any axioms
+'Z2043.repeated_phase' does not depend on any axioms
+'Z2043.independent_not_joint' does not depend on any axioms
+'Z2043.envelope_label_cover' does not depend on any axioms
+'Z2043.hard_image_retrieval' does not depend on any axioms
+'Z2043.actual_lift' does not depend on any axioms
+==== D2042 extraction
+actual Code/Term, actual comparison syntax, exact base+notation+PIND Ax and Derives extracted
+actual G2036 formed Code + D2034 historical nonempty Ax combined
+/tmp/D2042-Object.lean
+/tmp/D2042-codes.txt
+/tmp/D2042fix.log
+/tmp/D2042zerofix.log
+==== D2042 formed-object replay
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+'D2042.one_le_one_any' depends on axioms: [propext, Quot.sound]
+'D2042.one_base_term' depends on axioms: [propext, Quot.sound]
+'D2042.scan_zero_rec' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_zero' depends on axioms: [propext, Quot.sound]
+'D2042.zero_le_term' depends on axioms: [propext, Quot.sound]
+'D2042.numeral_order_10' depends on axioms: [propext]
+'D2042.numeral_order_11' depends on axioms: [propext, Quot.sound]
+'D2042.zero_ne_one_object' depends on axioms: [propext, Quot.sound]
+'D2042.one_le_one_object' depends on axioms: [propext, Quot.sound]
+'D2042.proof_prefix_induction' depends on axioms: [propext]
+'D2042.goal_prefix_induction' depends on axioms: [propext]
+'D2042.proof_prefix_instantiate' depends on axioms: [propext]
+'D2042.goal_prefix_instantiate' depends on axioms: [propext]
+'D2042.one_bound_term' depends on axioms: [propext, Quot.sound]
+'D2042.scan_guard_at' depends on axioms: [propext, Quot.sound]
+'D2042.scan_even_rec' depends on axioms: [propext, Quot.sound]
+'D2042.scan_odd_rec' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_even' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_odd' depends on axioms: [propext, Quot.sound]
+'D2042.mul_bound_from' depends on axioms: [propext, Quot.sound]
+'D2042.proof_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.goal_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.base_step_guard' depends on axioms: [propext, Quot.sound]
+'D2042.eq_symm_object' depends on axioms: [propext, Quot.sound]
+'D2042.replace_le_left' depends on axioms: [propext, Quot.sound]
+'D2042.compose_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_code_bound' depends on axioms: [propext, Quot.sound]
+'D2042.less_code_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_bound' depends on axioms: [propext, Quot.sound]
+'D2042.less_bound' depends on axioms: [propext, Quot.sound]
+'D2042.exact_proof_step' depends on axioms: [propext]
+'D2042.proof_factor1_bound' depends on axioms: [propext, Quot.sound]
+'D2042.proof_factor2_bound' depends on axioms: [propext, Quot.sound]
+'D2042.exact_goal_step' depends on axioms: [propext]
+'D2042.goal_factor1_bound' depends on axioms: [propext, Quot.sound]
+'D2042.goal_factor2_bound' depends on axioms: [propext, Quot.sound]
+'D2042.subst_weaken_term' depends on axioms: [propext, Quot.sound]
+'D2042.replace_le_right' depends on axioms: [propext, Quot.sound]
+'D2042.const_one_bound' depends on axioms: [propext, Quot.sound]
+'D2042.const_one_bound_apply' depends on axioms: [propext, Quot.sound]
+'D2042.bit_bound' depends on axioms: [propext, Quot.sound]
+'D2042.zero_bound' depends on axioms: [propext, Quot.sound]
+'D2042.neg_bound' depends on axioms: [propext, Quot.sound]
+'D2042.xor_bound' depends on axioms: [propext, Quot.sound]
+'D2042.or_bound' depends on axioms: [propext, Quot.sound]
+'D2042.eq_bit_bound' depends on axioms: [propext, Quot.sound]
+'D2042.proof_scan_bound' depends on axioms: [propext, Quot.sound]
+'D2042.base_scan_bound' depends on axioms: [propext, Quot.sound]
+'D2042.goal_scan_bound' depends on axioms: [propext, Quot.sound]
+actual local/scan/clock Code trees exported lengths [194133, 7567, 483, 96549, 1924, 1825, 6918, 3776]

@@ -1,0 +1,17 @@
+research/atg/continuation/C2217_C2224/D2218/AffineFiber.lean:54:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [if_p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵neg (Ne.symm hij)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2218.kernel_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2218.binary_affine_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2218.count_coordinate_change' depends on axioms: [propext, Quot.sound]
+'D2218.shear_involutive' depends on axioms: [propext, Quot.sound]
+'D2218.swap_involutive' depends on axioms: [propext, Quot.sound]
+'D2218.translate_involutive' depends on axioms: [Quot.sound]
+'D2218.op_involutive' depends on axioms: [propext, Quot.sound]
+'D2218.reverse_ops_inverse' depends on axioms: [propext, Quot.sound]
+'D2218.certified_basis_count' depends on axioms: [propext, Quot.sound]
+'D2218.scaled_support' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+=== A1885 ===
+'A1885.prefixPartition' does not depend on any axioms
+'A1885.fallbackUnique' does not depend on any axioms
+'A1885.fallbackTransport' depends on axioms: [propext]
+=== G1884 ===
+'G1884.challenge_equiv' does not depend on any axioms
+'G1884.total_finite_play' does not depend on any axioms
+'G1884.first_branch' depends on axioms: [propext, Quot.sound]
+'G1884.minimum_persistent' does not depend on any axioms
+=== R1881 ===
+'R1881.uniqueFallback' does not depend on any axioms
+'R1881.extendSafe' does not depend on any axioms
+'R1881.demandAbsent' does not depend on any axioms
+'R1881.finiteAvoidance' depends on axioms: [propext, Quot.sound]
+=== ROOT1887 ===
+'Canonical.selected_reflection' does not depend on any axioms
+'Canonical.pi2_transfer' does not depend on any axioms
+'Canonical.least_restrict' does not depend on any axioms
+'Canonical.mask_bad_step' does not depend on any axioms
+'Canonical.failure_choice' depends on axioms: [propext, Classical.choice, Quot.sound]

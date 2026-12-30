@@ -1,0 +1,6 @@
+'A2237.xor_translate' does not depend on any axioms
+'A2237.xor_easy' does not depend on any axioms
+'A2237.translate_word' depends on axioms: [Quot.sound]
+'A2237.verifier_transport' depends on axioms: [Quot.sound]
+'A2237.gap_budget' depends on axioms: [propext]
+'A2237.joint_gap' does not depend on any axioms

@@ -1,0 +1,11 @@
+'R2321.covered_forecast' does not depend on any axioms
+'R2321.sound_sparse_forecast' does not depend on any axioms
+'R2321.mon_mask_inside' depends on axioms: [propext, Quot.sound]
+'R2321.mon_mask_outside' depends on axioms: [propext, Quot.sound]
+'R2321.two_coordinate_mobius' depends on axioms: [propext, Quot.sound]
+'R2321.singleton_mobius' depends on axioms: [propext, Quot.sound]
+'R2321.zero_subtract' depends on axioms: [propext, Quot.sound]
+'R2321.four_forces' does not depend on any axioms
+'R2321.unique_false_aux' does not depend on any axioms
+'R2321.first_yes_stable' depends on axioms: [propext]
+'R2321.range_cost' does not depend on any axioms

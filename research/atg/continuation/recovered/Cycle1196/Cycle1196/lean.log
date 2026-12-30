@@ -1,0 +1,8 @@
+'C1196.pairAgreement' does not depend on any axioms
+'C1196.countLe' depends on axioms: [propext, Quot.sound]
+'C1196.sumAgreement' depends on axioms: [propext, Quot.sound]
+'C1196.densityStep' depends on axioms: [propext, Quot.sound]
+'C1196.iterateDensity' depends on axioms: [propext, Quot.sound]
+'C1196.positiveStage' depends on axioms: [propext, Quot.sound]
+'C1196.transcriptPrefix' depends on axioms: [propext, Quot.sound]
+'C1196.repeatedLabelTruth' depends on axioms: [propext]

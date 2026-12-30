@@ -1,0 +1,7 @@
+'Cycle1191.mask_bit' does not depend on any axioms
+'Cycle1191.pivot_bit' does not depend on any axioms
+'Cycle1191.sign_xor' does not depend on any axioms
+'Cycle1191.support_upper' depends on axioms: [propext, Quot.sound]
+'Cycle1191.support_pigeonhole' depends on axioms: [propext, Quot.sound]
+'Cycle1191.any_witness_recovers' does not depend on any axioms
+'Cycle1191.negative_transfer' does not depend on any axioms

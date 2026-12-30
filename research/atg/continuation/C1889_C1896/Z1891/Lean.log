@@ -1,0 +1,5 @@
+'Z1891.envelope_negative' depends on axioms: [propext]
+'Z1891.rejected_prefix' depends on axioms: [propext]
+'Z1891.selected_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1891.equal_selector_unique' does not depend on any axioms
+'Z1891.projected_safe' does not depend on any axioms

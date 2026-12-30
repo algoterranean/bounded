@@ -1,0 +1,1 @@
+raw finite-tree cases=1500; global recipe patches=280; actual failures with counterfactual global first key=179; backward patches cases=10; maximum patches=3; incompatible semantic menu keys=1

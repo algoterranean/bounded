@@ -1,0 +1,13 @@
+PASS exact full-flat geometry and simultaneous height inequalities
+2 False 0.382053231
+2 True 0.018020535
+4 False 0.430939944
+4 True 0.207813562
+6 False 0.449545873
+6 True 0.286502889
+8 False 0.459312061
+8 True 0.335422847
+10 False 0.46530924
+10 True 0.367316336
+12 True 0.388501612
+PASS 11 exact rate comparisons; 4094 cycle cuts; 3584 path matching controls; 160 diagonal type controls

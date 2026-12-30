@@ -1,0 +1,6 @@
+'ATGPaperIIINativeArbitraryPrefixScale.marked_prefix_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.B_nativeEvalAt_time_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.prefix_time_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGPaperIIINativeArbitraryPrefixScale.prefix_guard_rebase' depends on axioms: [propext, Quot.sound]

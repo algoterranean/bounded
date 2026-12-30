@@ -1,0 +1,4 @@
+actual local-source candidate Q good first NO + YES 15332 16674 ambient F0 valid witness omitted; bad repeated challenge fails same NO
+actual bounded replay nesting/Val comparisons 288 local good conflicts 0 bad conflicts 18 bad zero-bound blacklist after permits 3
+actual repaired bad-source same code two YES packets 121618
+finite nested partial-to-total count modulus rows 840

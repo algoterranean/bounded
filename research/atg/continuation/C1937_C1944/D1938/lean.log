@@ -1,0 +1,4 @@
+'D1938.hit_long_clause' does not depend on any axioms
+'D1938.all_clause_merge' depends on axioms: [propext]
+'D1938.exact_component_budget' does not depend on any axioms
+'D1938.square_floor' does not depend on any axioms

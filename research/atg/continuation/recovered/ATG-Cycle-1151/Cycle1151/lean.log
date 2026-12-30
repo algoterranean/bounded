@@ -1,0 +1,16 @@
+Cycle1151/CountCircuit.lean:24:28: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cycle1151.count_bound' depends on axioms: [propext, Quot.sound]
+'Cycle1151.count_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1151.recurrence_certifies' depends on axioms: [propext]
+'Cycle1151.large_modulus_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1151.power_two_modulus_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1151.mask_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1151.mask_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1151.mask_fixed_boolean_sum' depends on axioms: [propext]
+'Cycle1151.clause_factors_bit' does not depend on any axioms

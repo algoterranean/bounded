@@ -1,0 +1,8 @@
+'Cycle1189.timeout_positive' depends on axioms: [propext, Quot.sound]
+'Cycle1189.timeout_cost' depends on axioms: [propext, Quot.sound]
+'Cycle1189.no_uniform_bound' does not depend on any axioms
+'Cycle1189.modulus_diagonal' does not depend on any axioms
+'Cycle1189.guarded_negative' does not depend on any axioms
+'Cycle1189.guarded_cover' depends on axioms: [propext]
+'Cycle1189.representatives_to_certificate' does not depend on any axioms
+'Cycle1189.status_diagonal' depends on axioms: [propext]

@@ -1,0 +1,295 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!60!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\AC}{\mathrm{AC}^0}
+\newcommand{\FAC}{\mathrm{FAC}^0}
+\newcommand{\V}{\mathrm V^0}
+\newcommand{\NP}{\mathrm{NP}}
+\newcommand{\Pclass}{\mathrm P}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\Pref}{\operatorname{Prefix}}
+\newcommand{\Good}{\operatorname{Good}}
+\newcommand{\Start}{\operatorname{Starts}}
+\newcommand{\Adm}{\operatorname{Adm}}
+\title{Axiomatic and Witness Information\\\large Near-Linear Assistance Bounds and Compressed-Witness Independence}
+\author{Research note --- C1115}
+\date{December 25, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We quantify the external information needed to recover verified witnesses while keeping computational power fixed. For constant-depth polynomial-size circuits with prime-modulus gates, solving modular-prefix search for a different prime requires nearly linear assistance, up to polylogarithmic factors. The bound holds even for joint processing of multiple inputs and simultaneous identification of independent provability facts. It transfers to explicit satisfiable path-CNF formulas and fixed triangular linear systems. Over weak bounded arithmetic, a compressed boundary-witness totality sentence is independent even though reconstruction from admissible hints is provably correct. A related bound constrains explicit Herbrand candidate lists. These results concern restricted circuit classes, not an independence or resolution of P versus NP.
+\end{abstract}
+
+\section{Introduction}
+A mathematical theory may be deductively stronger than another while proving the totality of exactly the same computational functions. This raises an operational question: can additional axiomatic information substitute for the instance-specific information needed to calculate a witness? To answer it precisely, one must specify how external information is delivered, the computational resources of the decoder, the semantics of the witness and the provability facts being identified.
+
+We study a family of modular-prefix witnesses with easy local verification. The principal quantitative result has the form
+\[
+ \boxed{a+b\ \ge\ k+\gamma t-1+\log_2\eta}.
+\]
+Here $a+b$ counts all externally supplied bits; $k$ counts independent provability facts identified about an unknown theory with fixed computational strength; $t$ is the number of sufficiently long disjoint input blocks; $\eta$ is the probability of joint success; and $\gamma=\log_2(4/3)$. For a polynomial-size decoder of fixed depth and a single input of length $N$, $t=\Omega(N/\log^{O(1)}N)$. This is not a count of all theorems a system can prove. Nor does it identify external oracles with axioms.
+
+The arithmetic results use the same natural prefix relation, rather than treating axioms as merely an arbitrary bit string. We exhibit a true unprovable compressed-witness existence statement in any sound theory with a specified weak provably total function class. Its conditional reconstruction theorem is already provable in the base. A further result rules out all bounded admissibility predicates that provide subcritical-length hints and have provably correct total reconstruction. The results do not reach unrestricted polynomial-time reasoning.
+
+\section{Prior Research}
+Razborov and Smolensky \cite{Raz,Smo87,Smo93} approximate constant-depth prime-modulus circuits by low-degree finite-field polynomials and use algebraic obstructions for other moduli. We use the pointwise randomized approximation (see also Goldreich \cite{Goldreich}). Lockhart's \texttt{DirectProduct.lean} module in CSLib Frontier \cite{Lockhart} already proves an exponential agreement bound for simultaneous block phase characters via a dimension and block-excess estimate. We give a related elementary proof with a coordinatewise clipped-product bound. We make no priority claim for block direct products. Caha and Coiteux-Roy \cite{Caha} use multi-output approximations and a different blockwise dimension argument for a verifiable quantum relation; Fefferman, Shaltiel, Umans and Viola \cite{FSUV} study repeated-sampling generators and hybrid loss. A particularly close antecedent is Cai's help-bit theorem \cite{Cai}: with $m-1$ arbitrary Boolean help functions, computing $m$ disjoint parities by constant-depth circuits (including odd-prime modular gates) requires exponential size for the range $m\le N^{1/5-\varepsilon}$ in the preliminary report's Theorem 3.2 (total input length $N$). Our circuit application therefore belongs to the established help-bit literature; the particular rates, multi-residue version and the provability-profile and arithmetic formulations below should be evaluated against it. Our more numerous blocks are allowed at the cost of bounding a constant fraction of the required help bits rather than one fewer than the exact block count. Nisan, Rudich and Saks \cite{NRS} consider help bits in decision trees, and G\'al and Miltersen \cite{GM} give the tight systematic prefix-parity redundancy/probe tradeoff $t=\Theta(n/(r+1))$ (Theorem 3). Their model charges input bit probes rather than unbounded-fan-in circuit size, and their checkpoint upper bound is the same reusable-prefix construction. Freely replacing the input by its prefix vector destroys that particular systematic-representation constraint. We keep the original inputs, allow arbitrary help bits, and explicitly fix the circuit model.
+
+Limited nondeterminism has long been studied as a computational resource; see Buss and Goldsmith \cite{BG} and Goldsmith, Levy and Mundhenk \cite{GLM}. Our SAT logarithmic-information characterization below is the standard enumeration and self-reduction argument. Cook and Nguyen \cite{CN}, Je\v r\'abek \cite{Jer}, and Oliveira \cite{Ol} provide universal extensions and witnessing for bounded arithmetic. The theory-profile construction uses the classical simultaneous incompleteness/universal-program idea discussed by Hamkins \cite{Ham}. These prior ingredients are explicitly separated from the witness-information, compressed-table and Herbrand-width applications. A comprehensive novelty review remains necessary.
+
+\section{Information profiles and feasible search}
+Fix a polynomially verifiable witness relation $R(x,w)$ and a deterministic bounded decoder $D(x,A,h)$, where $A$ is reusable data and $h$ is an instance-specific hint. For a fixed instance and reusable data, define
+\[
+ I_D(x,A)=\min\{|h|:R(x,D(x,A,h))\},
+\]
+with value $\infty$ if no hint succeeds. Hints may be arbitrary auxiliary information; they need not be literal bits of a witness. The decoder is fixed before instances are selected. A bit budget is meaningful only together with a time or circuit resource bound.
+
+\begin{theorem}[Classical SAT calibration]\label{thm:satcal}
+For ordinary SAT search, the following are equivalent:
+(i) $\Pclass=\NP$; (ii) a uniform polynomial-time decoder can return a valid assignment on every satisfiable length-$n$ formula given some $O(\log(n+2))$-bit hint. With arbitrary polynomial-length advice depending only on input length, the analogous existence is equivalent to $\NP\subseteq\Pclass/\mathrm{poly}$.
+\end{theorem}
+\begin{proof}
+Enumerate every short hint and check the returned assignment; a valid assignment exists for every satisfiable input and cannot exist for an unsatisfiable one. This is deterministic polynomial time, or polynomial-size nonuniform circuits with advice hardwired. Conversely a polynomial-time SAT decision procedure produces witnesses by the standard variable-fixing self-reduction. If SAT merely has polynomial-size decision circuits, concatenate the descriptions of decision circuits for all lengths up to a polynomial bound for that self-reduction; this gives polynomial advice and zero hints. No assumption about $\NP\not\subseteq\Pclass/\mathrm{poly}$ follows from $\Pclass\ne\NP$.
+\end{proof}
+An equivalent time-bounded program-information view takes the minimum program length for a fixed universal machine to return a valid witness within a prescribed time. Ordinary unbounded conditional description of the lexicographically first satisfying assignment, given a satisfiable formula, takes only a fixed program (exhaustive search). Thus the issue is computational information, not ordinary conditional entropy.
+
+\subsection{Independent axiomatic choices}
+A length-$r$ profile $z\in\{0,1\}^r$ will label a theory in which $r$ distinct specified membership facts have truth values $z_j$ (membership means provability, not standard truth of the sentence). We require all theories to have the same provably total function class. One natural realization uses independent prime counting axioms over $\V$; Ken \cite{Ken} records their exact fixed-modulus separations. For the wrong-prime setting below a universal realization over $\V(p)$ is also available.
+
+For completeness, let $B=\V(p)$ with sound standard universal conservative expansion. For a deterministic blank-tape machine $e$, write $R_e(t,Z)$ for the bounded check of an actual supplied first-halting computation tableau and $\Gamma_e$ for the universal assertion that no such tableau exists. Let $U_{i,b}(e)$ say every such tableau has final output bit $i$ equal to $b$ (zero outside its width). All of these are universal closures of bounded-number formulas, translatable in the universal expansion. A fixed finite actual first-halting run gives $B$ a literal counterexample to $\Gamma_e$ and also proves each of its selected output guards: compare any supplied tableau to that fixed finite run by deterministic local transition checking, reject shorter or longer alleged first-halts, and compare the output. This uses only bounded-number arithmetic and represented rows.
+
+By the effective parameterization/recursion construction, choose $e$ that enumerates proofs of its own $\Gamma_e$ from $B$ plus the guards for each finite output word $s$, dovetailing all words. Upon the first hit it writes that word and halts. Such a hit would make $B$ prove both $\neg\Gamma_e$ and all chosen guards, contradicting $B$'s consistency. Thus it never halts, all guards are true, and no finite choice proves $\Gamma_e$. Each opposing guard pair implies $\Gamma_e$ by Boolean exclusivity. Therefore $T_z=\Th(B+\{U_{i,z_i}:i<r\})$ proves exactly its chosen guard at each index. By universal witnessing, adjoining these true universal axioms preserves the exact class $\FAC[p]$: any proof of bounded existential graph totality gives finitely many term candidates in the conservative expanded language, whose verification and first-success selection are in the same class. The reverse inclusion follows by monotonicity. This also describes the continuum family using all infinite profiles; the finite cube suffices below. The argument is an application of standard universal-program and witnessing machinery, not a new generic incompleteness theorem.
+
+\section{A direct-product bound on successful computation}
+Fix distinct primes $p,q$. Our search problem is the unique vector of residues
+\[
+ r_0=0,\qquad r_{i+1}=r_i+x_i\pmod q
+ \quad(0\le i<N),\qquad x\in\{0,1\}^N.
+\]
+Checking a proposed full trace requires only a conjunction of fixed local checks. The residue of any interval is the difference of its end and start residues, so a full trace supplies every selected block sum.
+
+\begin{lemma}[Clipped monomial dimension]\label{lem:rank}
+Let $F$ be a field, $\omega\in F\setminus\{0,1\}$, and partition the coordinates of $Y=\{1,\omega\}^{N}$ into disjoint blocks $B_i$ of sizes $n_i$. Let polynomials $P_i$ have total degree at most $d$, and suppose $P_i(y)=\prod_{j\in B_i}y_j$ for all $i$ and all $y\in G\subseteq Y$. Then
+\[
+ |G|\ \le\ \prod_i \sum_{j=0}^{\min(n_i,\lfloor(n_i+d)/2\rfloor)}
+ \binom{n_i}{j}.
+\]
+The $P_i$ may depend on every coordinate.
+\end{lemma}
+\begin{proof}
+The square-free monomials $M_A=\prod_{j\in A}y_j$ span all functions on $Y$ by multilinear interpolation, and their restrictions span the $|G|$-dimensional space of functions on $G$. If a monomial contains $k> (n_i+d)/2$ variables in block $B_i$, on $G$ replace it by
+\[
+ M_{A\setminus B_i}\,P_i\prod_{j\in B_i\setminus A}y_j^{-1}.
+\]
+Inversion on $\{1,\omega\}$ is affine, so the replacement has degree at most $|A|-k+d+n_i-k<|A|$. Reducing by $(y_j-1)(y_j-\omega)=0$ does not increase degree. Induction on total degree thus spans every restricted monomial by ones which are below the clipping threshold in every block. Counting these monomials proves the inequality. Cross-block terms are permitted in the replacement; the strictly decreasing total degree is what guarantees termination.
+\end{proof}
+This estimate is related to Lockhart's block-excess bound \cite{Lockhart}; the per-block clipping proves a stronger product counting bound in the equal-degree, equal-width case, by iterative degree reduction. The exponential direct-product phenomenon itself is already known.
+
+\begin{lemma}[Relative pointwise approximation]\label{lem:relative}
+Let a depth-$D$ Boolean $\AC[p]$ circuit of size $s$ output bits describing all selected block residues mod $q$. Let $E$ be the set of inputs on which all those predictions are correct. Put
+\[
+ \ell=\lceil\log_p(2\max(1,s))\rceil,
+ \qquad d=((p-1)\ell)^D.
+\]
+For one-hot residue outputs, its successful fraction is at most
+\[
+ \min\left(1,\ 2\prod_i 2^{-n_i}
+ \sum_{j=0}^{\min(n_i,\lfloor(n_i+d)/2\rfloor)}\binom{n_i}{j}\right).
+\]
+\end{lemma}
+\begin{proof}
+For an OR gate on Boolean values $z$, approximate by
+$1-\prod_{j=1}^{\ell}(1-L_j(z)^{p-1})$ over $\mathbb F_p$,
+with independently uniform linear forms $L_j$. It is exact at the zero vector and erroneous with probability $p^{-\ell}$ at a fixed nonzero vector. AND follows by complements; NOT and the mod-$p$ gate have exact low-degree expressions. Recursively substituting gives total degree at most $d$. For any fixed input, the event that every gate approximates its true input values implies that the whole output tuple is correct, by induction on the circuit. The union bound gives probability at least $1-s/p^\ell\ge1/2$, simultaneously for all output bits.
+
+Now average over the success set $E$, not over the whole cube. The expected number of points in $E$ on which all output approximants agree is at least $|E|/2$. Some seed therefore agrees simultaneously on a subset $G\subseteq E$ of cardinality at least $|E|/2$; the empty case is trivial. This relative step eliminates the need for an exponentially small absolute polynomial-approximation error.
+
+Choose a primitive $q$th root of unity $\omega$ in the extension field $\mathbb F_{p^{q-1}}$ and substitute $y_j=\omega^{x_j}$, an invertible affine change on the Boolean cube. For each block combine one-hot approximations $Q_{i,r}$ by $P_i=\sum_{r=0}^{q-1}\omega^r Q_{i,r}$; on $G$ this equals the block phase. Lemma~\ref{lem:rank} bounds $|G|$, hence bounds $|E|$. Unselected coordinates can be fixed, then averaged, without increasing depth or degree.
+\end{proof}
+
+\noindent
+For a circuit predicting full prefix traces, one can directly approximate its residue outputs, rather than append Boolean block-difference circuits: the phase of each predicted boundary is a polynomial of constant degree in its fixed number of output bits, and a block phase is end phase times start phase to the power $q-1$. On correct traces this is exact. This changes $d$ to at most $c_q d$ for a constant $c_q$ (depending only on the representation of residues), while preserving the raw circuit depth $D$.
+
+Choose a common block length $L=64(c_qd+1)^2$. The central binomial bound $\max_j 2^{-L}\binom Lj\le1/\sqrt{L+1}$ implies that the clipped mass at threshold $(L+c_qd)/2$ is at most $1/2+(c_qd+1)/\sqrt L\le3/4$. For $m$ inputs of lengths $N_i$, select $t=\sum_i\lfloor N_i/L\rfloor$ disjoint blocks within individual traces; let unused coordinates be free. For every fixed transcript a depth-$D$ size-$s$ decoder returning all prefix witnesses has success fraction at most
+\begin{equation}
+ \epsilon\ \le\ \min(1,2(3/4)^t). \label{eq:eps}
+\end{equation}
+No local-decoder restriction is needed. For size polynomial in total length $N=\sum_iN_i$ and fixed depth, $L=O(\log^{2D}N)$; if each $N_i\ge2L$, then $t\ge N/(2L)$. The exact floor expression covers short inputs. This bounds simultaneous correct block outputs; it is not an improved single-output parity correlation bound.
+
+\section{Joint information accounting}
+Allow the decoder to see the entire batch of inputs, a reusable $a$-bit message, and local hints of total length $b$. Padding gives fixed-length budgets. The encoder may choose all bits jointly and use the unknown profile $z$ and every input. For fixed inputs and transcript, a status decoder reports $k$ selected coordinates of $z$ (possibly selected according to inputs and transcript). Those values must be correct whenever the encoding succeeds. No secret access to $z$ beyond the transcript is permitted.
+
+\begin{center}
+$\begin{array}{ccc}
+\boxed{\text{Theory profile }z} & & \boxed{\text{Input batch }x}\\
+ & \searrow\quad\swarrow & \\
+ & \boxed{\text{Shared code and hints }(A,h)} & \\
+ & \downarrow & \\
+ & \boxed{\text{Fixed bounded decoder}} & \\
+ & \swarrow\qquad\searrow & \\
+\boxed{k\text{ provability statuses}} && \boxed{\text{Verified witnesses}}
+\end{array}$
+\end{center}
+
+\begin{theorem}[Joint deficit]\label{thm:joint}
+Let the profile and input batch be independent and uniform on their finite domains. With $t$ as in \eqref{eq:eps}, the success event and number $k$ of certified profile statuses obey
+\[
+ \mathbb E[\mathbf 1_{\mathrm{success}}2^k]\le
+ 2^{a+b+1}(3/4)^t.
+\]
+If joint success has probability at least $\eta>0$ and reveals at least $k_0$ statuses on successes, then
+\[
+ a+b\ge k_0+t\log_2(4/3)-1+\log_2\eta.
+\]
+In particular under worst-case success, for one length-$N$ input
+$a+b\ge k_0+\Omega(N/\log^{2D}N)$ for fixed depth and polynomial size.
+\end{theorem}
+\begin{proof}
+Fix a transcript $c$ and input batch $x$. If the same $c$ on $x$ reveals $k(c,x)$ coordinates, at most $2^{r-k(c,x)}$ profiles can receive $c$ and succeed consistently with those declarations. Their weighted contribution is at most $2^r$. For a fixed $c$, the input tuples allowing successful computation form a set of relative size at most \eqref{eq:eps}, since all bits of $c$ can be hardwired. Sum the weighted profile count over that success set, then sum over the at most $2^{a+b}$ transcripts. Normalize by the number of input/profile pairs. The expectation lower bound $\eta 2^{k_0}$ gives the displayed inequality.
+\end{proof}
+
+The same proof yields the tail bound
+$\Pr[\mathrm{success}\;\&\; k\ge u]\le
+2^{a+b+1-u}(3/4)^t$.
+If $A$ is chosen before the instances, for example depending on profile and length alone, conditioning on a fixed profile makes $A$ fixed. The upper bound for computation alone is then $2^{b+1}(3/4)^t$, with no $2^a$ factor. Static data can select a circuit but cannot evade a nonuniform lower bound of that size. This statement does not govern a proof oracle, which might provide computational resources not accounted for by the decoder. In particular, external enumeration of a theory is distinct from access to its theoremhood oracle.
+
+There is a simple upper assistance bound: give the starting residue for each logarithmic-width block of a length-$N$ prefix trace, and reconstruct within each block by a polynomial-size truth-table lookup circuit at constant depth. This uses $O(N/\log N)$ hints for fixed $q$. The lower and upper rates are nearly linear up to polylogarithmic factors, not known here to have matching log exponents. For a separate long-block setting, choosing $\ell=\lceil\log_p(4s)\rceil$ gives relative averaging factor $4/3$ instead of $2$. If every block has length at least a sufficiently large constant times $t^2(c_qd+1)^2$, then the clipped product gives $\epsilon<2^{1-t}$. Indeed $\epsilon\le(4/3)2^{-t}(1+2(c_qd+1)/\sqrt L)^t<2^{1-t}$ for such $L$. Consequently exact worst-case decoding of those $t$ blocks requires at least $t$ help bits, recovering the no-one-bit-saving conclusion in the long-block regime of the help-bit literature. We do not claim a priority result for that regime. For any fixed $\alpha<1$, a budget $N^\alpha$ eventually falls below the established lower bound (unless further input-dependent bits are supplied).
+
+\subsection{A matched benchmark with bit probes}
+A useful comparison is a systematically stored raw input and a decoder that receives $b$ help bits for free and probes at most $u\ge1$ raw bits adaptively for each requested prefix. G\'al--Miltersen \cite{GM} establish the sharp order $u=\Theta(n/(b+1))$ for parity. A direct modulo-$q$ variant is elementary: divide into $m=\lfloor n/(2u)\rfloor$ full blocks of $2u$ bits. For a fixed hint, run the decoder at all $m$ right boundaries, then difference consecutive answers. Each resulting query transcript reads at most $mu$ distinct raw bits, so at least $\lceil m/2\rceil$ blocks still contain an unread bit. Conditional on a transcript of an adaptive deterministic algorithm, unqueried independent uniform raw bits remain independent and uniform. Expose all except one unread bit per such block. Those remaining bits now independently change their block residues by one, so simultaneous success has probability at most $2^{-\lceil m/2\rceil}$. Union over $2^b$ hints yields $b\ge\lceil m/2\rceil$ for all-input success, or $(b+1)u=\Omega(n)$. Conversely, store a residue at each block start and read at most $u$ raw bits, using $O_q(n/u)$ helper bits. With zero probes the whole prefix vector is injective, requiring at least $n$ bits. This provides a matched work--information curve in the raw-probe model, not a novelty claim or an identification of probes with gates. For parity, if free re-encoding were permitted, storing the prefix vector in place of the raw input would remove the need for extra bits; for general fixed modulus the corresponding injective prefix representation has a fixed-width residue overhead, or can be succinctly represented with a different encoding. The forward computational transformation must not be given away.
+
+\section{Natural reductions: satisfiable path formulas and linear systems}
+\begin{theorem}[Path search]\label{thm:path}
+For every prime $p$, there is an explicit family of always satisfiable, uniquely solvable bounded-width CNF instances with $n$ chain variables, for which a fixed-depth polynomial-size $\AC[p]$ decoder returning satisfying assignments requires $\Omega(n/\log^{O(1)}n)$ externally supplied bits in the worst case. For odd $p$, the formulas can be chosen to be 2-CNF.
+\end{theorem}
+\begin{proof}
+For odd $p$ choose $q=2$. Introduce $r_0,\ldots,r_n$, the unit clause $\neg r_0$, and for each $x_i=0$ the pair
+$(\neg r_i\lor r_{i+1})\land(r_i\lor\neg r_{i+1})$.
+For each $x_i=1$ use
+$(r_i\lor r_{i+1})\land(\neg r_i\lor\neg r_{i+1})$.
+These pairs impose $r_{i+1}=r_i\oplus x_i$, so the unique assignment is the prefix trace. Input preprocessing is an $\AC$ map with fixed variable identifiers and input-dependent literal signs, and recovering $r$ is a projection. For $p=2$, choose $q=3$. Encode the constant-field residue using fixed many bits. A fixed finite truth table enforces valid residues and equality or increment according to $x_i$; encode its Boolean checker via gate equivalences and an accept clause, yielding a constant number of 3-CNF clauses per step. Every valid assignment restricts to the unique prefix, and gate-definition auxiliaries are uniquely determined by the primary bits. The preprocessing remains constant depth and polynomial size. Apply Theorem~\ref{thm:joint} without a profile.
+\end{proof}
+The bit encoding of these formulas has length $M=O(n\log n)$; the rate is also $\Omega(M/\log^{O(1)}M)$ in the usual fixed-width identifier encoding. They are very easy for general polynomial-time algorithms. The difficulty is specific to the restricted modulus and depth, and requires a witness rather than a yes/no answer (which is constantly yes).
+
+Similarly, over $\mathbb F_q$ let $A$ be the fixed lower bidiagonal difference matrix with diagonal all ones and subdiagonal minus ones. Solving $Ar=x$ for a Boolean vector $x$ embedded in the field has unique solution $r=A^{-1}x$, with $A^{-1}$ the lower triangular all-ones matrix. Verification is the same local recurrence. Theorem~\ref{thm:joint} applies to this fixed linear tensor contraction; no unrestricted algebraic rank or circuit lower bound is asserted.
+
+\section{Native bounded arithmetic: compressed witnesses}\label{sec:native}
+Write $B=\V$ in the standard two-sorted language. A string represents a finite subset of number indices; to handle trailing zeros without changing the instance, use an explicit number $n$ with $|X|\le n$, interpreting absent bits as zero. Define $\Pref_q(n,X,Y)$ by one-hot encoding of $n+1$ residues in $q(n+1)$ positions (string length at most this bound), residue zero at row zero, and the fixed local recurrence. This is a $\Sigma^B_0$ formula; in $B$ uniqueness follows by bounded-number induction comparing any two supplied rows.
+
+Take number parameters $L\ge1,M\ge1,m$ satisfying $mL\le n<(m+1)L$, and two supplied strings $U,V$ with bounds $ML$ and $qM(L+1)$. Row $a<M$ encodes a word $U_a$ of length $L$ by $U(aL+v)$, together with its one-hot local trace $V_a$ in the consecutive $q(L+1)$ positions of $V$. Define
+\[
+\operatorname{Match}(X,U,a,j):\quad
+ \forall v<L\ [U(aL+v)\leftrightarrow(jL+v<n\land X(jL+v))].
+\]
+The formula $\Good(n,X,L,m,M,U,V)$ asserts the shape bounds, that each row $V_a$ is a valid zero-start trace of $U_a$, and $\forall j\le m\ \exists a<M\ \operatorname{Match}(X,U,a,j)$. This is bounded-number, with no unbounded trace construction. Even the last block is matched after zero padding. Under $\Good$, bounded minimization selects the least matching row $a(j)$; statements using this function are abbreviations for its bounded graph.
+
+Let $H$ encode one-hot boundary starts $h_0,\ldots,h_m$ in $q(m+1)$ positions. Write $\operatorname{Start}$ for the formula that $h_0=0$, with unique legal residue in each row, and
+\[
+ h_{j+1}=h_j+V_{a(j)}[L]\pmod q\qquad(0\le j<m).
+\]
+Here $V_a[u]$ denotes the unique represented residue of row $a$ at offset $u$. Every residue test and addition mod $q$ is a fixed finite disjunction. Thus $\operatorname{Start}$ is also $\Sigma^B_0$ after expanding least-match abbreviations.
+
+\begin{center}
+$\begin{array}{ccccccccc}
+h_0 & \xrightarrow{\ U_{a(0)}\ } & h_1 &
+\xrightarrow{\ U_{a(1)}\ } & h_2 &
+\longrightarrow & h_m & \xrightarrow{\text{tail}} & \text{end}\\
+0 & V_{a(0)} & \bullet &
+V_{a(1)} & \bullet &
+\cdots & \bullet & \text{local row} &
+\end{array}$
+\end{center}
+\noindent
+Only the boundary starts are externally supplied; each local trace is selected from a table independent of the particular instance when it is complete.
+
+\begin{lemma}[Native conditional equivalence]\label{lem:native}
+In $B$,
+\[
+ \Good\ \longrightarrow \bigl(\exists H\le q(m+1)\ \operatorname{Start}
+ \ \leftrightarrow\ \exists Y\le q(n+1)\ \Pref_q(n,X,Y)\bigr),
+\]
+where the string bounds abbreviate length bounds and all other free parameters are universally closed.
+\end{lemma}
+\begin{proof}
+Given $\Good$ and $\operatorname{Start}$, for $i\le n$ use the quotient and remainder $i=jL+u$ with $u<L$ (choose largest $j\le i$ such that $jL\le i$; bounded minimization on the complementary finite relation gives existence; ordered multiplication and the maximality give the unique remainder). The usual bounded subtraction graph defines $u$. Bounded comprehension forms the one-hot $Y$ with residue
+$Y[i]=h_j+V_{a(j)}[u]\pmod q$.
+At $i=0$ this is zero. At each step internal to a block, the local table transition verifies the global recurrence. When $u+1=L$ the boundary equation verifies it and the next block's local row-zero condition applies. All arithmetic needed is on bounded indices and fixed residues; both cases follow from the Euclidean decomposition and the table assumptions.
+
+Conversely, given $Y$, use bounded comprehension to copy the one-hot starts at positions $jL$. In each matched full block, bounded-number induction on the represented positions $u\le L$ proves the prefix equals its boundary start plus the local table residue: the two traces have the same zero-offset value after translation and the same successive updates. At $u=L$ this gives the start transition. This reasoning compares supplied rows only, and does not assume totality of an unbounded computation or construction of the lookup table.
+\end{proof}
+
+\begin{theorem}[Compressed-witness independence]\label{thm:compressed}
+For any prime $p\ne q$ and any sound extension $T$ of $\V$ whose standard provably total $\Sigma^B_1$-definable function class is exactly $\FAC[p]$, the following sentence is independent of $T$:
+\[
+ \Phi_q:\quad\forall n,X,L,m,M,U,V\,
+  (\Good\to\exists H\le q(m+1)\ \operatorname{Start}).
+\]
+\end{theorem}
+\begin{proof}
+The sentence is true: on a supplied table matching the input blocks, take the actual modular prefix and its starting residues. Suppose $T$ proves it. By Lemma~\ref{lem:native}, $T$ proves totality of the function returning the unique valid full prefix trace when $\Good$ holds and the empty string otherwise. Its graph is bounded-number with polynomial output bound; uniqueness follows from the local recurrence in $B$. The function belongs to $\FAC[p]$ by hypothesis.
+
+For standard $n\ge2$, fix $L=\lfloor\log_2 n\rfloor$, $m=\lfloor n/L\rfloor$, $M=2^L$, and a complete table containing every length-$L$ word and its correct prefix. Length $O(n\log n)$ suffices, and $\Good$ holds for all $n$-bit Boolean vectors even with trailing zeros. Hardwire these data into the purported nonuniform polynomial-size, fixed-depth circuit for the function. It would compute the full $\bmod q$ prefix on every input, contradicting \eqref{eq:eps}, or the classical mod-$q$ lower bound for just the final residue. Soundness excludes proof of the negation.
+\end{proof}
+The existence statement has a compressed witness of $O(n/\log n)$ bits on these standard complete tables, rather than the whole $\Theta(n)$ trace. Lemma~\ref{lem:native} shows that conditional reconstruction is provable in the base, while the hypothesis class in Theorem~\ref{thm:compressed} excludes totality of the starts. In particular it applies to the equal-power universal extensions in Section 3. It also holds for plain $\V$ by the corresponding inclusion $\FAC\subseteq\FAC[p]$. It is not a statement about every possible formalization; the exact supplied-table sentence and encoding above are material. At $\mathrm{TV}^0$ and $\mathrm{PV}_1$, polynomial-time prefix computation is available, and these lower-bound arguments do not apply.
+
+\section{Short admissibility predicates and Herbrand certificates}
+The same argument gives a formulation-independent-in-a-specified-class obstruction. Let $H(n,X,h)$ be an arbitrary fixed $\Sigma^B_0$ predicate, with an explicit polynomial bound on h. Suppose externally there exists at least one accepted $h$ of length at most $n^\alpha$ for every $n$-bit $X$, for a fixed $\alpha<1$. No proof of this admissibility totality in $T$ is assumed.
+
+\begin{corollary}[General short-hint obstruction]\label{cor:short}
+In every sound $T$ as in Theorem~\ref{thm:compressed}, the bounded conditional totality sentence
+\[
+ \forall n,X,h\ (|X|\le n\land H(n,X,h)
+     \to \exists Y\le q(n+1)\ \Pref_q(n,X,Y))
+\]
+is independent, where $H$ ranges over the fixed predicates with the standard short-hint property just specified and the polynomial h-length bound is included in its definition.
+\end{corollary}
+\begin{proof}
+The conditional is standard true because the prefix exists for every input. A $T$-proof would show totality of the function returning the unique prefix on admissible inputs and empty otherwise. It has a bounded graph, so the hypothesized function class supplies a polynomial-size, constant-depth decoder. Supplying only the accepted short h solves each input, contradicting Theorem~\ref{thm:joint} for $a=k=0$ beyond a sufficiently large length. The negation is false and hence unprovable in sound $T$.
+\end{proof}
+
+A quantitative version uses explicit Herbrand candidate lists. Suppose a sound universal expansion plus true universal axioms proves a conditional prefix totality whose bounded predicates translate into quantifier-free form. Herbrand extraction yields finitely many terms $w_j(x,h)$ ($1\le j\le K$) whose disjunction is correct on admissible pairs. The following bound also concerns an explicit, length-dependent list of candidate circuits; it does not require a proof extraction theorem for those lists.
+
+\begin{theorem}[Candidate-width/assistance bound]\label{thm:width}
+Suppose every length-$n$ input admits some $b(n)$-bit hint and some candidate in an explicit list of $K(n)$ correct prefix candidates in the sense that at least one returns a valid trace. Assume each candidate is a size-at-most-$s(n)$, depth-at-most-$D$ prime-$p$ circuit. Then for the block scale above,
+\[
+ b(n)+\log_2 K(n)\ge
+ \lfloor n/L\rfloor\log_2(4/3)-1.
+\]
+Consequently at polynomial size and fixed depth, if $b(n)=O(n^\alpha)$ for $\alpha<1$, then $K(n)\ge 2^{\Omega(n/\log^{2D}n)}$.
+\end{theorem}
+\begin{proof}
+For each pair of fixed hint and candidate index, hardwire the hint and apply \eqref{eq:eps} to that candidate. Since the union of at most $2^b K$ such success sets covers the whole input cube, $1\le 2^bK\,2(3/4)^t$. Take logarithms. The asymptotic follows since $n^\alpha$ is eventually smaller than any positive constant times $n/\log^{2D}n$.
+\end{proof}
+For a single standard universal theory proof, $K$ is a constant and term functions are fixed feasible functions, so the obstruction is especially clear. An exponential lower bound for an explicit candidate list is \emph{not} a lower bound for arbitrary first-order proof size or printed axiom length: cut elimination and Herbrand expansion can be huge, and a short function symbol may hide a large circuit. No bound of that kind is inferred here.
+
+\section{Discussion and reproducibility}
+The results separate two resources. Additional axioms can change arbitrary provability facts without enlarging the feasible function class. But if those axioms support a proof of an existential bounded witness statement, witnessing requires an actual feasible computation. Input-specific assistance cannot in general be removed by supplying more static information. For the natural modular-prefix family it obeys a quantitative lower bound even under combined coding. Compressed witnesses expose the exact logical split between reconstruction, which may be weakly provable, and existence, which remains independent.
+
+The information law is distributional only for partial success; the worst-case bound uses counting all input/profile pairs. It is not a conservation law on theorem counts. The restricted arithmetic and circuits in the main results do not imply an unconditional lower bound for general polynomial-time SAT search. The classical SAT threshold in Theorem~\ref{thm:satcal} is a characterization, not a resolution. A natural future direction is to study other nontrivial certificate families, and to seek quantitative proof extraction for named proof calculi rather than assuming bounded-width Herbrand expansion.
+
+The accompanying Lean files verify finite incidence averaging, cardinality and degree-descent arithmetic, and exact conditional trace-gluing and 2-CNF recurrence lemmas. Python checks exercise finite field polynomial rank, arbitrary cross-block dependencies, random-gate counts, relative subset averaging, local tables and path formulas. Neither the entire circuit argument nor the native first-order proof syntax and witnessing metatheorems are fully formalized in this checkpoint. The proofs above are mathematical arguments referencing classical results.
+
+\begin{thebibliography}{99}
+\bibitem{Raz} A. A. Razborov. Lower bounds on the size of bounded-depth networks over a complete basis with logical addition. 1987. \href{https://doi.org/10.1007/BF01137685}{DOI}.
+\bibitem{Smo87} R. Smolensky. Algebraic methods in the theory of lower bounds for Boolean circuit complexity. STOC, 1987. \href{https://doi.org/10.1145/28395.28404}{DOI}.
+\bibitem{Smo93} R. Smolensky. On representations by low-degree polynomials. FOCS, 1993. \href{https://doi.org/10.1109/SFCS.1993.366874}{DOI}.
+\bibitem{Goldreich} O. Goldreich. On teaching the approximation method for circuit lower bounds. ECCC TR23-034. \href{https://eccc.weizmann.ac.il/report/2023/034/}{Report}.
+\bibitem{Lockhart} E. Lockhart. Smolensky direct-product bound for multiplicative phase characters. CSLib Frontier, 2026. \href{https://github.com/cslib-community/cslib-frontier/blob/main/CslibFrontier/Computability/Circuit/Boolean/Smolensky/DirectProduct.lean}{Lean source}.
+\bibitem{Caha} L. Caha and X. Coiteux-Roy. Unconditional quantum advantage at the Razborov--Smolensky frontier. December 2026. \href{https://arxiv.org/abs/2612.15452}{arXiv:2612.15452}.
+\bibitem{FSUV} B. Fefferman, R. Shaltiel, C. Umans and E. Viola. On beating the hybrid argument. \emph{Theory of Computing}, 9, 2013. \href{https://theoryofcomputing.org/articles/v009a026/}{Article}.
+\bibitem{Cai} J.-Y. Cai. Lower bounds for constant-depth circuits in the presence of help bits. \emph{Information Processing Letters}, 36(2), 79--83, 1990. \href{https://doi.org/10.1016/0020-0190(90)90101-3}{DOI}; \href{https://engineering.yale.edu/application/files/8117/3713/8106/tr670.pdf}{preliminary report}.
+\bibitem{NRS} N. Nisan, S. Rudich and M. Saks. Products and help bits in decision trees. \emph{SIAM Journal on Computing}, 28, 1999. \href{https://doi.org/10.1137/S0097539795282444}{DOI}.
+\bibitem{GM} A. G\'al and P. B. Miltersen. The cell probe complexity of succinct data structures. \emph{Theoretical Computer Science}, 379, 405--417, 2007. \href{https://doi.org/10.1016/j.tcs.2007.02.047}{DOI}.
+\bibitem{BG} J. F. Buss and J. Goldsmith. Nondeterminism within P. \emph{SIAM Journal on Computing}, 1993. \href{https://cs.uky.edu/~goldsmit/papers/NondetWithinP.pdf}{Author copy}.
+\bibitem{GLM} J. Goldsmith, M. Levy and M. Mundhenk. Limited nondeterminism. \emph{SIGACT News}, 1996. \href{https://doi.org/10.1145/235767.235769}{DOI}.
+\bibitem{CN} S. Cook and P. Nguyen. \emph{Logical Foundations of Proof Complexity}. Cambridge University Press, 2010. \href{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}{Author draft}.
+\bibitem{Jer} E. Je\v r\'abek. Iterated multiplication in $\mathrm{VTC}^0$. \href{https://users.math.cas.cz/~jerabek/papers/vtcimul.pdf}{Author paper}.
+\bibitem{Ol} I. C. Oliveira. Meta-mathematics of computational complexity theory. 2025. \href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}.
+\bibitem{Ham} J. D. Hamkins. The modal logic of arithmetic potentialism and the universal algorithm. \href{https://arxiv.org/abs/1801.04599}{arXiv:1801.04599}.
+\bibitem{Ken} E. Ken. On some $\Sigma^B_0$-formulae generalizing counting principles over $V^0$. \href{https://arxiv.org/abs/2203.10237}{arXiv:2203.10237}.
+\end{thebibliography}
+\end{document}

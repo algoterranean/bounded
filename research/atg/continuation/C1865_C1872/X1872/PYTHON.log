@@ -1,0 +1,25 @@
+R1865:
+19531 explicit rosters, 112305 witnessed prefix extensions, 672 adaptive transcripts, 11088 checked adaptive steps
+finite toy negative checks are exhaustive over exactly 3 variables; not a general NP=coNP claim
+D1866:
+planting cases=31530; per-input success equivalences=504264; CNF witness cases=104088
+Z1867:
+passed m=4 noise=2
+passed m=5 noise=3
+passed m=6 noise=4
+passed m=8 noise=3
+passed m=10 noise=2
+passed m=12 noise=2
+{'fixtures': 6, 'rawbits': 686763, 'signatures': 1864, 'discoveries': 81, 'solves': 71, 'joins': 4220, 'lifts': 6, 'largest_cut': 1, 'max_scope': 33, 'max_code': 1, 'arbitrary_mask_checks': 160}
+G1868:
+pinned CNF records=328,050; root positive 71; root negative 69; corruption rejections=966; generated clause literals=230,100; strict lazy/total witness differences=10
+actual toy base auth fields + root-mode readout checked for all fixtures; no full native compiler claimed
+A1869:
+174 genuine Ed25519 token issues, 9216 exact adaptive replay controls, 25 entropy controls
+Strict ordinal verified even with adaptive future memo growth; lower rank alone fails.
+L1870:
+{'fixtures': 8, 'rawbits': 462974, 'discoveries': 70, 'promotions': 39, 'projections': 39, 'joins': 226, 'lifts': 8, 'signatures': 745, 'replays': 335, 'oldrows': 119, 'max_local_log': 12, 'minimum_savings': 25}
+ROOT1871:
+nested bounded-quantifier rail fixtures: 120 signed query nodes: 2520
+certificate-backed binary minima: 250 signed interval steps: 723
+actual marked raw checks: 46170 certificate checks: 20055 raw bits: 2932605

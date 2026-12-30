@@ -1,0 +1,3 @@
+'ATG.PaperII.ModeRun1413.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeRun1413.extra_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeRun1413.run' depends on axioms: [propext, Classical.choice, Quot.sound]

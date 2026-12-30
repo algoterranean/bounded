@@ -1,0 +1,8 @@
+'D2410.subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2410.missing_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2410.prefix_cost' depends on axioms: [propext, Quot.sound]
+'D2410.some_row_exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2410.no_batch' does not depend on any axioms
+'D2410.threshold_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2410.saturation_boundary' depends on axioms: [propext, Quot.sound]
+'D2410.residual_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

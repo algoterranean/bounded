@@ -1,0 +1,6 @@
+'ATG.G2324.early_recovery' does not depend on any axioms
+'ATG.G2324.no_late_upgrade' does not depend on any axioms
+'ATG.G2324.moebius_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2324.product_ball_paid' does not depend on any axioms
+'ATG.G2324.split_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2324.low_weight_not_all_ones' depends on axioms: [propext, Quot.sound]

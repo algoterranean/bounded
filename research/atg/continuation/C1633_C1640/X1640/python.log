@@ -1,0 +1,25 @@
+=== A1637/check.py
+actual joint bank lifts 400 actual zero-switch projections 13008 joint obstruction cases 1 finite union controls 26
+=== D1633/recovery_funnel.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+roster-positive branch (0, 1) joint ER steps 1
+roster-empty relative branch relative ER steps 12 joint ER steps 1
+{'actual_code_bits': 682372, 'physical_runs': 12, 'actual_source_controls': 8, 'essential_core_deletion_checks': 4, 'roster_size': 1}
+=== G1634/check.py
+joint evaluator cases 120; complete iterations 350; strict signed updates 230; repeated complete-pair checks 700; retained genuine raw Q sign/witness controls 1050; all-pass outputs 120
+=== L1638/check.py
+actual padding cases 180 injective variants 4100 true witness projections 19748
+finite advice coverage games 512
+fractional paired hard distributions 1520
+=== ROOT1639/check.py
+595 hard-support finite partitions; 595 easy deletions; 2043 finite earliest-phase cells; 4096 raw witness-transport checks; 256 genuine false-NO-to-anchor projections.
+=== Z1635/check.py
+disjoint actual preimage CNF pairs 1360 F truth cells 559232 valid relative-route projections 1360
+toy interpreter rosters 3584 valid all-reject traces 940 quasipoly cap comparisons 3986
+=== R1636/check.py
+finite Stone checks 65224 fixed preceding phase patterns 5 trace prefix controls 4096

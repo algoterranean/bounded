@@ -1,0 +1,5 @@
+'ATG.C2422.emb_value' depends on axioms: [Quot.sound]
+'ATG.C2422.emb_open' depends on axioms: [propext, Quot.sound]
+'ATG.C2422.exists_bounded_transfer' depends on axioms: [propext, Quot.sound]
+'ATG.C2422.full_bounded_elementarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2422.true_universal_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

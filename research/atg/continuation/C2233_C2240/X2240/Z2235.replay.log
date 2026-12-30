@@ -1,0 +1,7 @@
+'Z2235.actual_pc_leaf' does not depend on any axioms
+'Z2235.checked_prefix' does not depend on any axioms
+'Z2235.actual_weight_two' does not depend on any axioms
+'Z2235.graph_record_budget' depends on axioms: [propext, Quot.sound]
+'Z2235.common_paid_cap' depends on axioms: [propext, Quot.sound]
+actual PC negative leaves 7 historical raw checks 384 mutations 32 max raw 5199802 max cert 207320
+mixed PC CASE/J exact raw and certificates 130432 20300 139201 20309 anchor projections 2

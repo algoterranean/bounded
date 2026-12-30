@@ -1,0 +1,3 @@
+'ATG.PaperII.DispatchReaderLink1397.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DispatchReaderLink1397.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DispatchReaderLink1397.readers_run' depends on axioms: [propext, Classical.choice, Quot.sound]

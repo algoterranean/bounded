@@ -1,0 +1,9 @@
+'ROOT2239.retry_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2239.equal_subtype_weight' does not depend on any axioms
+'ROOT2239.depth_budget' depends on axioms: [propext, Quot.sound]
+'ROOT2239.markov_scaled' depends on axioms: [propext]
+'ROOT2239.tail_budget' depends on axioms: [propext, Quot.sound]
+'ROOT2239.union_failure' depends on axioms: [propext, Quot.sound]
+'ROOT2239.hybrid_transfer' depends on axioms: [propext, Quot.sound]
+'ROOT2239.first_hit_valid' does not depend on any axioms
+'ROOT2239.response_from_verified_seed' does not depend on any axioms

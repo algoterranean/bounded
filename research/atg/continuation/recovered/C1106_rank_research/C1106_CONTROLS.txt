@@ -1,0 +1,1 @@
+PASS: 7168 lift coordinates, 2340 projections, 18900 residual identities, 1071 kernel controls, 256 square-factor obstruction cases.

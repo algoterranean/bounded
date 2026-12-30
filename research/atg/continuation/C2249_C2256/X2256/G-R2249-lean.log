@@ -1,0 +1,7 @@
+'R2249.root_factor' depends on axioms: [propext, Quot.sound]
+'R2249.diff_power' depends on axioms: [propext, Quot.sound]
+'R2249.numerator_div' depends on axioms: [propext, Quot.sound]
+'R2249.high_precision' depends on axioms: [propext, Quot.sound]
+'R2249.normalized_one' depends on axioms: [propext]
+'R2249.combined_kernel' depends on axioms: [propext]
+'R2249.conserved_split' depends on axioms: [propext, Quot.sound]

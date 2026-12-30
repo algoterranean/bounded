@@ -1,0 +1,12 @@
+==== L2046
+1638400 adaptive four-round dialogues; 6161920 accepted rounds; 391680 exact repeat-upgrades; 4259840 stable YES records
+==== ROOT2047
+actual raw two-round ideal-sign controls 64 all good 24 good repeats 16 fresh second masks 16
+positive survival error levels 8
+==== Z2043
+{'fixtures': 80, 'compatible': 55, 'quotient_exhaust': 80, 'joint_lifts': 57, 'forward': 55, 'monotone': 315, 'strict': 114, 'independent_fail': 1, 'repeat_conflict': 1, 'cross_conflict': 1, 'actual_shells': 3, 'actual_observation': 8, 'prime_joint': 1, 'hard_image': 1, 'hard_image_rank': 1, 'phase_only': 3, 'affine_label_checks': 17, 'long_label_rank': 2}
+==== A2045 smaller physical controls
+guarded affine sign variants 87 steps 174899 state coordinates 174986 states 285
+exact symbolic wrapper prefix checks 8 steps each 2564 state variation counts [18, 69, 14] output variation counts [2351, 2184, 1965]
+action chart True leaves 2 max independent split 1 ignored ambiguous reads 0 verified inputs 4
+action chart False leaves 1 max independent split 0 ignored ambiguous reads 3 verified inputs 4

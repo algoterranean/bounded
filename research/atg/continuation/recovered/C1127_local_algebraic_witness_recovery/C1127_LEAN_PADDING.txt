@@ -1,0 +1,23 @@
+c1127/LocalPadding1127.lean:74:35: warning: This simp argument is unused:
+  List.getElem?_take
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵t̵a̵k̵e̵,̵s̵h̵o̵w̵ ̵i̵-̵1̵<̵v̵[̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲,̲ ̲s̲h̲o̲w̲ ̲i̲ ̲-̲ ̲1̲ ̲<̲ ̲v̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LocalPadding1127.slot_truth' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.slot_length' does not depend on any axioms
+'LocalPadding1127.slots_distinct' does not depend on any axioms
+'LocalPadding1127.cube_truth' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.slot_list_length' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.cube_length' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.vecList_length' depends on axioms: [propext]
+'LocalPadding1127.exactCube_truth' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.exactCube_length' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.trim_agrees' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.cnf_used_congr' depends on axioms: [propext]
+'LocalPadding1127.projected_witness' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.success_projects' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.unsat_rejects' depends on axioms: [propext, Quot.sound]
+'LocalPadding1127.recovered_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPadding1127.subcube_recovered_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

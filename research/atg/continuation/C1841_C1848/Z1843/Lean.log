@@ -1,0 +1,5 @@
+'Z1843.threshold_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1843.threshold_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1843.intersects_cardinality' depends on axioms: [propext, Quot.sound]
+'Z1843.exact_progress' depends on axioms: [propext, Quot.sound]
+'Z1843.gate_extension_factors' does not depend on any axioms

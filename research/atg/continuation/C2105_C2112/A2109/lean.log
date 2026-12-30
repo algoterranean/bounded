@@ -1,0 +1,8 @@
+Checks.lean:3:48: warning: unused variable `zero`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2109.kernel_constraints_complete' does not depend on any axioms
+'A2109.xor_pair_recover' depends on axioms: [propext]
+'A2109.candidate_convolution' does not depend on any axioms
+'A2109.relaxation_no' does not depend on any axioms
+'A2109.local_cost' depends on axioms: [propext, Quot.sound]

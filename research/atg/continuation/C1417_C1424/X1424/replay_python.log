@@ -1,0 +1,5 @@
+GF(3) exact controls: 245 implicit row-span; 245 quotient TT product; 9270 streaming/equality evaluation; 6 equality flattening ranks.
+7136 exact finite rank controls passed over GF(2), GF(3), GF(4)
+81944 specialization/PC local identity checks
+implicit rank controls=125; products=1550; prefix spans=500; interleaved block spans=125
+76 local lift cells; 331776 adaptive tables, 391680 actual visits, max repairs 2

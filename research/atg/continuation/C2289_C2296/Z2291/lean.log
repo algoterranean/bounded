@@ -1,0 +1,6 @@
+'Z2291.const_conj' depends on axioms: [propext, Quot.sound]
+'Z2291.both_sign_taut' does not depend on any axioms
+'Z2291.fallback_union' does not depend on any axioms
+'Z2291.promoted_outside' does not depend on any axioms
+'Z2291.residual_rank' depends on axioms: [propext, Quot.sound]
+'Z2291.append_residual' depends on axioms: [propext, Quot.sound]

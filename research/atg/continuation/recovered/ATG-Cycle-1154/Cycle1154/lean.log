@@ -1,0 +1,7 @@
+'C1154.catalog_compat' does not depend on any axioms
+'C1154.unbounded_mono' does not depend on any axioms
+'C1154.diagonal_permit' does not depend on any axioms
+'C1154.halt_bound_decides' does not depend on any axioms
+'C1154.count_supplies_halt_bound' depends on axioms: [propext, Quot.sound]
+'C1154.clock_selector_split' does not depend on any axioms
+'C1154.hard_selector_finite' depends on axioms: [propext]

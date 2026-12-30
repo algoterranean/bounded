@@ -1,0 +1,45 @@
+# R2145 — Actual intrinsic dense-witness gather and zero-lift for canonical SAT quotient
+
+## Result
+
+The ROOT2143 canonical D transport now has **actual archived intrinsic formed witness-map Codes** rather than only abstract FP existence. Given a certified surviving-variable mask M and paid old raw-width carrier y, gather densely projects the raw chronological marked assignment in increasing old-name order, and scatter lifts the compact marked assignment by inserting zero for every discarded coordinate. Both operate on the exact R2121/G2012 numeric bit-word convention and preserve terminal markers, including zero surviving names. No arbitrary function primitive, integer mask oracle or placeholder parser is used. Kernel proofs establish exact list semantics of the actual notation recursions, exact dense rank bits, full marked output widths, gather-after-scatter inverse, and the two SAT witness implications for certified canonical clauses. This closes the witness-map evaluator part of ROOT2143's wrapper interface; production of the surviving-name mask and normalized raw CNF by the actual full parser, matching the native clock/record and archived object proof remain open. No unrestricted independence theorem.
+
+## 1. Exact numerical convention and paid bounds
+
+Raw payload width n is length(y), not magnitude(y). y may be any paid carrier of that bit length, including y=0 for width zero. M has the raw surviving-variable membership bits at original variable positions j<n; no out-of-range M bits influence the output. Numeric assignment word is chronological little-endian payload with one high terminal marker, as G2012 qnum. All source code uses the same standard actual intrinsic Code constructors from BinaryPVFormation (via prior exact extraction); no hidden FP constructor.
+
+To append a new chronological bit b to a marked number z, the actual appendCode computes
+
+    z + (b+1) · (smash(z,1) >> 1).
+
+Here smash(z,1)=2^|z| and the shifted value is the position of the old high marker. The formula replaces old high marker by b and puts a fresh marker one position higher. appendMarked proves equality with wordNum(w ++ [b,true]) for z=wordNum(w ++ [true]); no length loss for trailing zero payload bits. The fold cap is actual 2·smash(y,1)=2^(n+1), sufficient for n output payload bits and high mark. Caps are proved never to reset a valid fold; no rewriting of historical cap behavior.
+
+The prefix popcount intrinsic countCode uses bounded notation on actual carrier y with step old + parity(msp(M,|previousPrefix|)), initialized 0, cap current length. It counts exactly the selected raw variables below each paid prefix index. countExact proves the exact natural recurrence, and countBound bounds all intermediate counts by paid prefix length. It uses ordinary formed parity from R2121, not a primitive popcount.
+
+## 2. Actual gather and scatter Codes
+
+gatherCode takes (y,M,w). Both even and odd notation branches examine raw bit index i=length(previousPrefix); if bit(M,i)=1, append actual raw bit(w,i) immediately before current marker, otherwise leave current packed result unchanged. The selector is actual arithmetic on formed Boolean parity and its parity-of-successor complement. Start with numeric 1 (empty marked word). gatherExact proves output equals exact wordNum of retained chronological raw bits plus terminal marker, using induction on actual numeric notation argument. gatherLength gives number of retained symbols = countN(M,n), and projectWidth shows output length is exactly countN(M,n)+1.
+
+scatterCode takes (y,M,a). At each raw i it appends the product
+
+    bit(M,i) · bit(a,countN(M,i)),
+
+where countN uses the actual prefix-popcount formed Code on previous paid carrier. Mask-zero positions become literal zero, selected positions get their own dense-ranked compact bit. scatterExact and liftWidth prove exact wordNum of n raw coordinates plus high marker. scatterBit proves each actual output feature; no lookup on an unretained private history. The process uses at most polynomial work in raw paid width and input sizes (straight notation with nested prefix counts gives at most quadratic loop count; elementary numeric operations on polynomial length words). Neither dependence on large numeric cap magnitude nor arbitrary-length index enumeration is used.
+
+gatherSelectedBit / projectBit show for each selected j<n, the projected bit at new coordinate countN(M,j) is exactly old bit(w,j). Strict prefix rank growth across surviving names makes this the increasing dense renaming; countN rank monotonicity follows its one-bit nonnegative increments. liftBit proves for each raw j<n the lifted bit equals compact bit at that rank if selected, else zero. For any compact payload w of length countN(M,n), gatherScatterMarked and gatherScatterCode establish exact roundtrip on actual intrinsic Codes, including original compact high marker. The proof does not assert scatter(gather(raw)) equals discarded raw bits: it deliberately zeroes those bits.
+
+## 3. Actual clause and canonical witness implications
+
+For retained old clause c with all variable indices j<n and M_j=1, let dense(M,c) map each signed literal (j,b) to (countN(M,j),b). actualProjectClause and actualLiftClause prove both satisfaction transports using the actual formed witness outputs and proved bit identities, not a hypothetical witness map. The SAT predicates here are standard numerical assignment/list semantics. In particular a genuine satisfying raw witness projects to a satisfying dense clause; a genuine satisfying dense clause lifts to satisfy the original retained clause.
+
+If kept clauses have literal-membership equivalent original counterparts and each original clause is tautological or literal-membership equivalent to one kept clause, projectCanonical and liftCanonical prove the two global CNF satisfaction implications. They use the actual formed numeric witness map and kernel sameClause / tautClause proofs. Duplicate literals/clauses or ordering differences do not change satisfying assignment conditions, and tautology-only old coordinates may safely be zeroed. Empty clause/empty conjunction and zero surviving coordinates retain the exact marked semantics. The canonical normalizer must certify that M is the true surviving-variable mask and kept clauses are exact in this sense. We do not claim this abstract list-CNF condition has already been translated into the historical raw parser/Val object representation; the independent controls use that exact parser to check the numerical transport.
+
+## 4. Intended internal wrapper application and remaining work
+
+ROOT2143 D_can⇒D requires actual wrapper on arbitrary raw F, computing canonical K plus witness map and replaying old valid Q response. On legal marked raw F, the paid carrier width n is the actual raw variable width (bounded by raw unary name encoding), so these formed gather/scatter operations have polynomial raw-size cost. Marked assignment widths prove exact forward/reverse geometry, and the source can check malformed/wrong-width raw challenges and supply canonical invalid fallback as a separate branch; malformed challenge projection is not claimed valid. If full Val(F,w) holds, the forward implication gives actual canonical Val(K,gather(w)); canonical NO invalidity contrapositive then establishes original local NO validity. On YES true canonical assignment scatters with exact old width to genuine raw satisfying assignment. This is a real source-level numeric Code construction, not yet proof of exact historical outer Q qnum identity, global D equivalence, or actual physical native wrapper.
+
+Needed next: actual formed parser/normalizer and survivor mask computation with raw grammar/width and invalidity branches, object-calculus transfer of these semantic evaluator bit/list identities or independent physical construction, and fixed native physical Q chronology/clock compiler with represented internal code/degree. ROOT2143 paid saturated clock calculation is complementary and does not require these map routines to run in time polynomial in compact K alone; ordinary raw-length overhead is paid by actual host width. There is no claim arbitrary W factors through the key.
+
+## 5. Verification
+
+Pinned Lean 4.26.0; 20 new named R2145 theorem prints, none axiom-free, no sorryAx (standard propext/Quot.sound only). Exact prior archived intrinsic evaluation and earlier adapters. Concrete actual formed gather/scatter evaluation for y=8 (old width 4), M=5 (names 0,2), old marked assignment 29 gives 7, and scattering compact 7 gives 21. Independent Python executes unchanged actual ROOT2143 canonical raw parser/core and witness map controls plus 21,845 exhaustive marked masks/assignments of widths 0..7, and 736 actual canonical raw satisfying-witness projection and zero-lift checks (actual raw/normalized parser verification on both ends). Prior replay includes 28 genuine actual Q packets and rejects 20 wrong NO challenges. Controls are not object-PV derivations or native wrapper execution. No commit/push.

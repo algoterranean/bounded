@@ -1,0 +1,4 @@
+'A1941.paddingNegative' does not depend on any axioms
+'A1941.paddingCap' does not depend on any axioms
+'A1941.shortUnissued' depends on axioms: [propext, Quot.sound]
+'A1941.reificationDebt' does not depend on any axioms

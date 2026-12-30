@@ -1,0 +1,48 @@
+=== ROOT1519/Packing.lean
+1ba4d178cbfe851a78bc788c834f114796782f9006574ae98327fb32703dad1f  ROOT1519/Packing.lean
+'Root1519.packed_padding_exceeds' depends on axioms: [propext, Quot.sound]
+'Root1519.no_bounded_decoder' depends on axioms: [propext, Quot.sound]
+'Root1519.true_guard_excludes' does not depend on any axioms
+'Root1519.dichotomy_exclusive' does not depend on any axioms
+=== D1513/Cofactor.lean
+e548289a6f6f170e846a9d653ec9efa3ba106bbe982b8417b29b16dd8e1ca008  D1513/Cofactor.lean
+'ATG.PaperII.Cofactor1513.factor_one' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.expand_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.Q_pair_mix' does not depend on any axioms
+'ATG.PaperII.Cofactor1513.common_menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.common_menu_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.Q_from_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.same_mask_mix' does not depend on any axioms
+'ATG.PaperII.Cofactor1513.factor_one' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.expand_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.leaves_length' depends on axioms: [propext]
+'ATG.PaperII.Cofactor1513.menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.cofactor_covered' depends on axioms: [propext]
+'ATG.PaperII.Cofactor1513.cofactor_clean' depends on axioms: [propext]
+'ATG.PaperII.Cofactor1513.leaf_static' depends on axioms: [propext]
+'ATG.PaperII.Cofactor1513.eval_static' depends on axioms: [Quot.sound]
+'ATG.PaperII.Cofactor1513.common_menu' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.common_menu_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Cofactor1513.Q_pair_mix' does not depend on any axioms
+'ATG.PaperII.Cofactor1513.Q_from_leaves' depends on axioms: [propext, Quot.sound]
+=== Z1517/SignatureRouting.lean
+222aa1e937667f9b7ffa63195fed5520ee8ea92f3fa48e3b2e00ff2ae3556191  Z1517/SignatureRouting.lean
+'Z1517.actualSignature' depends on axioms: [propext]
+'Z1517.factorRectangle' depends on axioms: [propext]
+'Z1517.splitProduct' depends on axioms: [propext, Quot.sound]
+'Z1517.omittedWordDivisible' depends on axioms: [propext, Quot.sound]
+'Z1517.splitCongruence' depends on axioms: [propext, Quot.sound]
+'Z1517.actualSignature' depends on axioms: [propext]
+'Z1517.factorRectangle' depends on axioms: [propext]
+'Z1517.splitProduct' depends on axioms: [propext, Quot.sound]
+'Z1517.omittedWordDivisible' depends on axioms: [propext, Quot.sound]
+'Z1517.splitCongruence' depends on axioms: [propext, Quot.sound]
+=== A1518/Transport.lean
+270ee521d611a59b8bd52d0be838faf951f4002b927f11097771ae99728f3ebd  A1518/Transport.lean
+'resolutionSound' does not depend on any axioms
+'omittedTransport' does not depend on any axioms
+'resolutionSound' does not depend on any axioms
+'freshAnd' does not depend on any axioms
+'omittedTransport' does not depend on any axioms
+'repeatedNO' does not depend on any axioms

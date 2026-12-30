@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2177,1,R,X,Actual historical rectangular serializer row object proof,R2169 R2161 D2178,paid accumulator and exact common rectangle cap,actual guarded row recurrence and one-hot rows,R2177/NOTE.md
+D2178,1,D,X,Actual historical clock marker and rectangle arithmetic,D2170 R2169,paid old endpoints and measured overhead plus time carrier,old actual numerical endpoint and exact rectangle guard,D2178/NOTE.md
+Z2179,1,Z,X,Actual generator equal-length and final birth-bit transfer,Z2171 Z2163,explicit fit and paid earlier carriers,arbitrary final bit and original gate plus raw membership semantics,Z2179/NOTE.md
+G2180,1,G,ROOT,Actual same-wrapper safe native fallback,G2172 ROOT2175,physical supplied old Q and checked chosen receipt,same E/U legal identity changed and fallback full records plus malformed NO,G2180/NOTE.md
+A2181,1,A,X,Restricted relative anchor polynomial certificate generator,A2173 A2093,omitted ambient SAT anchor in FP hull and checked affine transport,genuine fixed degree relative negatives on explicit class,A2181/NOTE.md
+L2182,1,L,X,Exact same-theory Herbrand and canonical forecast obstruction,L2174 ROOT2127,PH noncollapse and actual proof syntax,universal source criterion and hard next-key detour barrier,L2182/NOTE.md
+ROOT2183,1,ROOT,X,Positive-wrapper first-step coverage criterion,A2181 ROOT1719,universal J(G) negative certificate coverage or deterministic generator,fixed degree coNP positivity or conditional conventional D transfer,ROOT2183/NOTE.md
+X2184,1,X,ROOT,Independent audit,R2177 D2178 Z2179 G2180 A2181 L2182 ROOT2183,recorded scoped proofs and controls,verified independent replay and limited conclusions,X2184/AUDIT.md

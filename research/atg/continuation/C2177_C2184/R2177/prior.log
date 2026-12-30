@@ -1,0 +1,44 @@
+R2169Actual.lean:118:15: warning: This simp argument is unused:
+  subst_unary
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵u̵b̵s̵t̵_̵u̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵_̵b̵i̵n̵a̵r̵y̵,̵s̵u̵b̵s̵t̵T̵e̵r̵m̵,̵m̵s̵p̵T̵,̵s̵]̵[̲s̲u̲b̲s̲t̲_̲b̲i̲n̲a̲r̲y̲,̲ ̲s̲u̲b̲s̲t̲T̲e̲r̲m̲,̲ ̲m̲s̲p̲T̲,̲ ̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+R2169Actual.lean:256:5: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2169.recurrence_base' depends on axioms: [propext, Quot.sound]
+'R2169.recurrence_half' depends on axioms: [propext, Quot.sound]
+'R2169.recurrence_at' depends on axioms: [propext, Quot.sound]
+'R2169.archived_recurrence_equivalence' depends on axioms: [propext, Quot.sound]
+'R2169.archived_oldComparator' depends on axioms: [propext, Quot.sound]
+'R2169.oldCap_exact' depends on axioms: [propext, Quot.sound]
+'R2169.paidStep_exact' depends on axioms: [propext, Quot.sound]
+'R2169.paid_zero' depends on axioms: [propext, Quot.sound]
+'R2169.paid_half' depends on axioms: [propext, Quot.sound]
+'R2169.oldClock_expand' depends on axioms: [propext, Quot.sound]
+'R2169.lenOne' depends on axioms: [propext, Quot.sound]
+'R2169.oldClock_len' depends on axioms: [propext, Quot.sound]
+'R2169.oldClock_satA' depends on axioms: [propext, Quot.sound]
+'R2169.oldClock_satB' depends on axioms: [propext, Quot.sound]
+'R2169.oldLe_expand' depends on axioms: [propext, Quot.sound]
+'R2169.oldLe_correct' depends on axioms: [propext, Quot.sound]
+'R2169.oldLe_boolean' depends on axioms: [propext, Quot.sound]
+'R2169.oldStep_guard' depends on axioms: [propext, Quot.sound]
+'R2169.scan_zero3' depends on axioms: [propext, Quot.sound]
+'R2169.scan_even3' depends on axioms: [propext, Quot.sound]
+'R2169.scan_odd3' depends on axioms: [propext, Quot.sound]
+'R2169.scan_bool3' depends on axioms: [propext, Quot.sound]
+'R2169.paid_lex_at' depends on axioms: [propext, Quot.sound]
+'R2169.old_not_identity' does not depend on any axioms
+'R2169.old_lsb_identity' does not depend on any axioms
+'R2169.old_bit_expand' depends on axioms: [propext, Quot.sound]
+'R2169.old_not_ground' depends on axioms: [propext, Quot.sound]
+'R2169.old_eqbit_branch' depends on axioms: [propext, Quot.sound]
+'R2169.oldStep_formula' depends on axioms: [propext, Quot.sound]
+'R2169.oldStep_digit_result' depends on axioms: [propext, Quot.sound]
+'R2169.chooseBound_eq' depends on axioms: [propext, Quot.sound]
+'R2169.old_choose_zero' depends on axioms: [propext, Quot.sound]
+'R2169.old_choose_one' depends on axioms: [propext, Quot.sound]
+'R2169.old_choose_bool' depends on axioms: [propext, Quot.sound]

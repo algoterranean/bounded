@@ -1,0 +1,3 @@
+'ATG.PaperII.HeaderHalveLink1357.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderHalveLink1357.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderHalveLink1357.run' depends on axioms: [propext, Classical.choice, Quot.sound]

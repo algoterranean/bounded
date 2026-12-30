@@ -1,0 +1,20 @@
+'StrongCuts1133.iter_add' depends on axioms: [propext]
+'StrongCuts1133.iter_mono' does not depend on any axioms
+'StrongCuts1133.iter_strict' does not depend on any axioms
+'StrongCuts1133.free_to_grid' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.grid_to_free' depends on axioms: [propext]
+'StrongCuts1133.orbit_increasing' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.half_height_slack' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.general_deficit_slack' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.E_add' depends on axioms: [propext]
+'StrongCuts1133.E_mono' does not depend on any axioms
+'StrongCuts1133.exp_gt' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.tower_ge' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.tower_strict_step' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.tower_two_base' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.variable_clock_bound' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.packed_clock_size' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.packed_trace_size' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.slow_exponent_blocks_failure' depends on axioms: [propext, Quot.sound]
+'StrongCuts1133.counterexample_race' does not depend on any axioms
+'StrongCuts1133.first_terminal_positive' depends on axioms: [propext, Quot.sound]

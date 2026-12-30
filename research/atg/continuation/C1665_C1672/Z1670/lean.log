@@ -1,0 +1,7 @@
+'CycleZ1670.no_first_mismatch' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.rank_pivot_increment' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.canonical_rank_first' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.shared_record_verdict' does not depend on any axioms
+'CycleZ1670.open_branch_preserves' depends on axioms: [propext]
+'CycleZ1670.prefix_test_first' depends on axioms: [propext, Quot.sound]
+'CycleZ1670.record_time_bound' depends on axioms: [propext, Quot.sound]

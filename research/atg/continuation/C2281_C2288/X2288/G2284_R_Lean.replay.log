@@ -1,0 +1,8 @@
+'ATG.G2284.no_fit_expanded_history' depends on axioms: [propext, Quot.sound]
+'ATG.G2284.no_fit_header_q' depends on axioms: [propext, Quot.sound]
+'ATG.G2284.enough_slots' depends on axioms: [propext, Quot.sound]
+'ATG.G2284.half_feedback' depends on axioms: [propext, Quot.sound]
+'ATG.G2284.alternate' does not depend on any axioms
+'ATG.G2284.no_singleton_fixed' does not depend on any axioms
+'ATG.G2284.replay_same' does not depend on any axioms
+'ATG.G2284.factor_signature' does not depend on any axioms

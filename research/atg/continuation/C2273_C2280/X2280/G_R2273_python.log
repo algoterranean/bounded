@@ -1,0 +1,5 @@
+linear mode quotient random weighted networks 118 view cells 11925 cut dimensions 708 hidden dims total 53
+dense actual recoding modes 6 cut overlap 1 gates 11 raw bits 4725
+dense actual recoding modes 8 cut overlap 2 gates 15 raw bits 8064
+dense actual recoding modes 10 cut overlap 2 gates 19 raw bits 12186
+dense actual raw rows 10 full assignment Val checks 5248 projected count/repair cells 144 full Q 6 changed 3 bits 201132

@@ -1,0 +1,4 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+REPLAY: ../C2441_C2448/D2442/PaperIIExactStandard2442.lean
+0af9506c0acf2c08ecf6c5e6dbe8b27f8c75de9837f3140ba7526161a8b457cf  /workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/X2456/../../C2441_C2448/D2442/PaperIIExactStandard2442.lean
+PASS: PaperIIExactStandard2442

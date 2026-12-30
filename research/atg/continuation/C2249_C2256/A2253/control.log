@@ -1,0 +1,4 @@
+splice case 2 2 3 groups (0, 1) anchor rows 9 paid palette 4
+splice case 3 1 2 groups (0, 1, 2) anchor rows 8 paid palette 1
+splice case 3 2 3 groups (0, 0, 1) anchor rows 9 paid palette 4
+actual raw ordinary-response splicing 9 transports 6 rejects max bits 239731

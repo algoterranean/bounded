@@ -1,0 +1,4 @@
+'ATG.PaperII.FlaggedWire1325.widenRow_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FlaggedWire1325.widenBody_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FlaggedWire1325.wire_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FlaggedWire1325.wire_parse_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]

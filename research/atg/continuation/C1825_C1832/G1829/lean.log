@@ -1,0 +1,4 @@
+'G1829.mass_step' does not depend on any axioms
+'G1829.cap_step' depends on axioms: [propext]
+'G1829.active_union' depends on axioms: [propext]
+'G1829.transported_positive' does not depend on any axioms

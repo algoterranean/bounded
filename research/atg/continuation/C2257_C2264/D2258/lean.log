@@ -1,0 +1,8 @@
+'D2258.split_hit' does not depend on any axioms
+'D2258.false_flag' does not depend on any axioms
+'D2258.internal_merge' does not depend on any axioms
+'D2258.whole_clause' does not depend on any axioms
+'D2258.syndrome_merge' does not depend on any axioms
+'D2258.merge_equiv' does not depend on any axioms
+'D2258.paid_pair_bound' depends on axioms: [propext]
+'D2258.witness_state_assembled' does not depend on any axioms

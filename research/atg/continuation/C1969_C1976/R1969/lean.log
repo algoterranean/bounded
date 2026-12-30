@@ -1,0 +1,7 @@
+'R1969.coupledMeet' does not depend on any axioms
+'R1969.localStrict' does not depend on any axioms
+'R1969.lexProjection' does not depend on any axioms
+'R1969.addStrict' depends on axioms: [propext, Quot.sound]
+'R1969.sumLe' does not depend on any axioms
+'R1969.sumDecrease' depends on axioms: [propext, Quot.sound]
+'R1969.ordinalBound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+'Z2099.resolve_lift' depends on axioms: [propext, Quot.sound]
+'Z2099.dp_sound_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2099.dp_pair_necessity' does not depend on any axioms
+'Z2099.path_truth' does not depend on any axioms
+'Z2099.component_equiv' does not depend on any axioms
+'Z2099.component_contradiction' does not depend on any axioms
+'Z2099.independent_component_cover' does not depend on any axioms
+'Z2099.dead_component' does not depend on any axioms
+'Z2099.solved_first_masks' depends on axioms: [propext, Quot.sound]

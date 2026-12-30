@@ -1,0 +1,19 @@
+'AdviceAndExistence1122.bundle_bound' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.bundled_scales' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.code_advice_bundle' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.next_scale_bound' does not depend on any axioms
+'AdviceAndExistence1122.chosen_scale_bound' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.scale_selection' does not depend on any axioms
+'AdviceAndExistence1122.recover_correct' depends on axioms: [propext]
+'AdviceAndExistence1122.finite_portfolio' depends on axioms: [propext]
+'AdviceAndExistence1122.boolean_prefix_induction' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.perfect_sat_collapse' does not depend on any axioms
+'AdviceAndExistence1122.bounded_exists_collapse' does not depend on any axioms
+'AdviceAndExistence1122.induction_from_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceAndExistence1122.nat_le_two_pow' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.wrapper_clock' depends on axioms: [propext, Quot.sound]
+'AdviceAndExistence1122.unbounded_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceAndExistence1122.zero_witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceAndExistence1122.bounded_witness_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceAndExistence1122.no_bounded_but_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceAndExistence1122.standard_unique_if_true' does not depend on any axioms

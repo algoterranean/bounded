@@ -1,0 +1,5 @@
+'Z1437.truthful_small' depends on axioms: [propext]
+'Z1437.forced_large' depends on axioms: [propext]
+'Z1437.two_round_small_or_forced' depends on axioms: [propext]
+'Z1437.cached_no_only_upgrade' depends on axioms: [propext]
+'Z1437.failure_not_truthful_small' depends on axioms: [propext]

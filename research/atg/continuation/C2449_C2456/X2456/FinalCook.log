@@ -1,0 +1,4 @@
+'G2452.actualPhysicalMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.actualPhysicalCook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.actualFixedCook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2452.actualS2Model' depends on axioms: [propext, Classical.choice, Quot.sound]

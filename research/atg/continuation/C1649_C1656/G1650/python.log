@@ -1,0 +1,1 @@
+literal native code bits 4302230; actual full trajectory runs 14; Z1643 local rows 2, separator mismatch 1, false history-only match 1; pair actual source checks 24; exact equal separator supports 3; pair partial joins 12; positive actual selected witness section 1; cyclic joint empty 1; checked reduced ER proofs 2 (1+5 steps)

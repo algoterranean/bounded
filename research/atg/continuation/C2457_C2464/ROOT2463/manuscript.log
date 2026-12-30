@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2451.actualNativeData_of_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

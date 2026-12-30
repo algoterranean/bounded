@@ -1,0 +1,5 @@
+'D2234.peel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2234.selected_repair' does not depend on any axioms
+'D2234.genuine_completion' does not depend on any axioms
+'D2234.completion_correct' depends on axioms: [Quot.sound]
+'D2234.cost_bound' does not depend on any axioms

@@ -1,0 +1,3 @@
+'ATG.PaperII.MinimalCore1649.joint_unsat' depends on axioms: [propext]
+'ATG.PaperII.MinimalCore1649.each_essential' does not depend on any axioms
+'ATG.PaperII.MinimalCore1649.no_funnel' does not depend on any axioms

@@ -1,0 +1,1 @@
+{'fixtures': 6, 'rawbits': 319014, 'projected_rows': 2016, 'signature_checks': 383, 'discoveries': 54, 'atoms': 17, 'lifts': 6, 'replay_checks': 219, 'rank_checks': 20, 'overflow_exclusions': 239, 'max_d': 8, 'max_s': 2}

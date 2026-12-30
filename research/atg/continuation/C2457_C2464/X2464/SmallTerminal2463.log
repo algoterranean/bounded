@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2451.exteriorHorizon_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.eventual_small_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

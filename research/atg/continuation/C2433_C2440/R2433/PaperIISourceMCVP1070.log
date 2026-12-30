@@ -1,0 +1,12 @@
+research/atg/formalization/PaperIISourceMCVP1070.lean:54:13: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵m̵k̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.SourceMCVP1070.repArgs_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceMCVP1070.witness_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceMCVP1070.pointwise_mcvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceMCVP1070.old_mcvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceMCVP1070.old_satisfies_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]

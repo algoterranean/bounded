@@ -1,0 +1,3 @@
+'budgetStep' depends on axioms: [propext, Quot.sound]
+'preservePath' does not depend on any axioms
+'preserveFrozenPath' does not depend on any axioms

@@ -1,0 +1,7 @@
+'R2289.fresh_put_preserves' depends on axioms: [propext]
+'R2289.fresh_extension' depends on axioms: [propext]
+'R2289.extension_trans' does not depend on any axioms
+'R2289.terminal_invariant' depends on axioms: [propext]
+'R2289.ghost_capacity' depends on axioms: [propext, Quot.sound]
+'R2289.read_capacity' depends on axioms: [propext, Quot.sound]
+'R2289.lex_increase' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'G1948.accept_clause_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1948.omitted_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1948.smaller_not_accept' does not depend on any axioms
+'G1948.earlier_terminal' does not depend on any axioms
+'G1948.zero_first' does not depend on any axioms

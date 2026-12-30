@@ -1,0 +1,39 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:38:49: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:38:49: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:136:15: warning: This simp argument is unused:
+  one
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵j̵,̵z̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵e̵v̵a̵l̵C̵o̵d̵e̵]̵[̲h̲j̲,̲ ̲z̲,̲ ̲s̲u̲c̲c̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:136:19: warning: This simp argument is unused:
+  succ
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵j̵,̵z̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵e̵v̵a̵l̵C̵o̵d̵e̵]̵[̲h̲j̲,̲ ̲z̲,̲ ̲o̲n̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:130:2: warning: 'change (_ = 1 ↔ _) ∧ _ ≤ 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:148:45: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [hj,h̵e̵,̵ Bool.toNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/A2446/OrdinaryOutput2446.lean:152:13: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [hj,̵h̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.C2446.finalField_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C2446.right_output_formed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+(some 10, 10)
+(some 5, 11)
+(some 15, 10)
+(some 14, 11)
+(some 7, 11)
+(some 19, 11)
+(some 20, 10)
+(some 9, 11)
+'ATG.PaperII.GatedContinuation1317.reject_no_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.eqVerifier_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_eq_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.cfg_key' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gate_runs' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.reject_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.reject_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_label' depends on axioms: [propext]

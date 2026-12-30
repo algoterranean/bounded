@@ -1,0 +1,3 @@
+75 actual arbitrary raw DP fixtures, 17 genuine empty residual refutations, 40 recovered sealed-core fixtures (retained width up to40, eliminated width3)
+376 actual opposing resolution pairs, 2941 exact sparse PC lines, 631 raw/residual/core witness checks, 72 invalid width/pivot rejects
+Toy sealed roots and explicit graph/proof checks, not cryptographic security or native machine history.

@@ -1,0 +1,7 @@
+'Cycle1186.strokes_triangular' depends on axioms: [propext, Quot.sound]
+'Cycle1186.unary_width' depends on axioms: [propext, Quot.sound]
+'Cycle1186.prefix_budget' depends on axioms: [propext, Quot.sound]
+'Cycle1186.beyond_prefix' does not depend on any axioms
+'Cycle1186.long_overhead' depends on axioms: [propext, Quot.sound]
+'Cycle1186.compact_budget_impossible' depends on axioms: [propext, Quot.sound]
+'Cycle1186.square_scale' depends on axioms: [propext]

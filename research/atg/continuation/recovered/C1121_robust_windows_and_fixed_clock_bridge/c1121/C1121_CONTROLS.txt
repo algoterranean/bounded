@@ -1,0 +1,3 @@
+18250 exact grammar/length/truth padding controls, including empty conjunction and empty clauses
+8188 malformed raw words through length 12 reject at validation
+7560 exact ordinary-clock controls for d=m²

@@ -1,0 +1,9 @@
+actual historical clock graph rows 3321 accepted 2810 unsaturated rejected 511
+arbitrary non-power base and code/degree overhead saturation checks 120259
+q 1 new degree 96 paid code+record bits 24135 old/new Q bits 296 676
+q 2 new degree 112 paid code+record bits 47552 old/new Q bits 304 748
+q 3 new degree 128 paid code+record bits 73895 old/new Q bits 322 830
+q 7 new degree 192 paid code+record bits 178281 old/new Q bits 380 1144
+q 17 new degree 352 paid code+record bits 448493 old/new Q bits 538 1942
+q 31 new degree 576 paid code+record bits 847437 old/new Q bits 800 3100
+genuine historical Q packets 12 bits 11080 literal code bits 1609705

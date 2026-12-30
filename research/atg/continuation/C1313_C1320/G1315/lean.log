@@ -1,0 +1,5 @@
+'G1315.hot_runs' depends on axioms: [propext, Quot.sound]
+'G1315.capped_row_runs' depends on axioms: [propext, Quot.sound]
+'G1315.iter_add' depends on axioms: [propext]
+'G1315.periodic_after' depends on axioms: [propext]
+'G1315.checked_vals_exact_run' depends on axioms: [propext, Quot.sound]

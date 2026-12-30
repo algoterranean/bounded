@@ -1,0 +1,18 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1377.1,1,A,X,Dual negative-only finite quotient,ROOT1375,compact actual UNSAT key cover,Nonuniform negative table teacher answers unrestricted SAT keys,A1377/NOTE.md
+A1377.2,1,A,X,Monotone semantic polarity fixed point,ROOT1375,finite code-dependent monotone map,"Stable table, code-bit flip counterexample when not monotone",A1377/NOTE.md
+A1377.3,1,A,X,Joint-obstruction hitting criterion,ROOT1375,finite negative menu meeting each incompatible group,"Same-code extension covers all other old YES keys, not new keys",A1377/NOTE.md
+L1378.1,1,L,X,Bare P≠NP proof-certified guard model,ROOT1375,PA-certified bounded compiler and true universal Good soundness,"Same e,u full Phys and NO safety preserved in every U_anchor extension",L1378/NOTE.md
+L1378.2,1,L,X,Extension-stable e.c. same-code model,ROOT1375,P≠NP and U_anchor e.c. extension,All new physical records and safe NO; negative YES gap remains,L1378/NOTE.md
+G1379.1,1,G,X,Geometric irreducible joint repair,,OWF or NP⊄P/poly,"k independent anchor blocks, every proper subset can repair, full cannot",G1379/NOTE.md
+G1379.2,1,G,X,Exact certificate arity threshold,,proper T old witnessed subset,"S has relative joint certificate iff S union T all k, actual same-code NO-safe extensions",G1379/NOTE.md
+R1380.1,1,R,X,Exact SAT irreducible joint obstruction,,OWF or NP⊄P/poly,"All physically total same-code proper-subset witness extensions, full incompatible",R1380/NOTE.md
+R1380.2,1,R,X,Absolute negative selection hardness,,"disjoint NP pair separation, OWP subclass",Selecting genuine negative from exhaustive exclusive pair is classifier,R1380/NOTE.md
+E1381.1,1,E,X,Lean counted physical cycle,,actual marked counter and cyclic invariants,Emit exact unary log width in 18-state cyclic machine,E1381/NOTE.md
+E1381.2,1,E,X,Lean native raw header counted cycle,,original raw 1^q0 descriptor,"Fixed 21-state true-origin exact width output, elapsed≤14q+19",E1381/NOTE.md
+Z1382.1,1,Z,X,PRG-free joint original Q repair,ROOT1375,NP⊄P/poly,"Matched positive/negative hard distributions and entire old list simultaneous witness extension, all physical records",Z1382/NOTE.md
+Z1382.2,1,Z,X,Robust finite hard pivot,ROOT1375,fixed guarded joint transport and nonuniform anchor hardness,"Individual key residual remains hard on positive mass, changing code may invalidate pivot",Z1382/NOTE.md
+ROOT1383.1,1,ROOT,X,Uniform tuple physical and transport guarantees,ROOT1375,P≠NP,Actual Φ total and bounded P NO-transport universally in expanded model,ROOT1383/NOTE.md
+ROOT1383.2,1,ROOT,X,Contextual e.c. extension,ROOT1375,"universal V includes Ttl,Tr,O(Y)","E.c. same e,u,b all records/NO safety and finite context certificate for negatives",ROOT1383/NOTE.md
+ROOT1383.3,1,ROOT,X,Stratified contextual guard soundness,ROOT1375,verified physical and strictly lower transport ranks,Actual direct transport by induction; same-rank circular obstruction,ROOT1383/NOTE.md
+X1384.1,1,X,X,Independent audit,,stated external and native scopes,"All results pass scope, conventional target unresolved",X1384/NOTE.md

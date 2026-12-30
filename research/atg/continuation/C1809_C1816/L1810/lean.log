@@ -1,0 +1,5 @@
+'L1810.eraseImpliesLaterHigher' does not depend on any axioms
+'L1810.retainedOlderOrLower' does not depend on any axioms
+'L1810.eraserEarlier' does not depend on any axioms
+'L1810.bucketTailIncrease' depends on axioms: [propext]
+'L1810.graftPreserves' does not depend on any axioms

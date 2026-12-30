@@ -1,0 +1,7 @@
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected
+mixed exact-one first/second native source steps 87541 124229 first global rank 6 projected ordinary rank 0 categorical cosets 6 valid carrier assignments 24 menu 6
+mixed coset compression 1 2 exact vectors 4 naive product 6

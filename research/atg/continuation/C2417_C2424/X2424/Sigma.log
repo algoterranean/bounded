@@ -1,0 +1,2 @@
+'G2420.Sigma.normalize_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2420.Sigma.full_PIND' depends on axioms: [propext, Classical.choice, Quot.sound]

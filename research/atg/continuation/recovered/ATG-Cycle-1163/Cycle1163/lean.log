@@ -1,0 +1,20 @@
+Cycle1163/RandomWindow.lean:8:5: warning: unused variable `hN`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Cycle1163/RandomWindow.lean:12:5: warning: unused variable `hN`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Cycle1163/RandomWindow.lean:54:23: warning: This simp argument is unused:
+  Nat.add_mul
+
+Hint: Omit it from the simp argument list.
+  simp [Nat.mul_add, Nat.a̵d̵d̵_̵mul,̵ ̵N̵a̵t̵.̵m̵u̵l̵_comm, Nat.mul_left_comm, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cycle1163.positive_majority' depends on axioms: [propext, Quot.sound]
+'Cycle1163.negative_majority' depends on axioms: [propext, Quot.sound]
+'Cycle1163.hitting_positive' depends on axioms: [propext, Quot.sound]
+'Cycle1163.hard_scale_alignment' depends on axioms: [propext]
+'Cycle1163.parameter_table_security' does not depend on any axioms
+'Cycle1163.key_loading_bound' depends on axioms: [propext]
+'Cycle1163.adversary_scale' depends on axioms: [propext]

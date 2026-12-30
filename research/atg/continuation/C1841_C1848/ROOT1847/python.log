@@ -1,0 +1,6 @@
+exact branching networks: 180 parallel wire cases: 94 repeated guess cases: 173 nonzero roots: 128
+partial assignment span checks: 7598 actual candidate vector/label checks: 5255
+large tree factors: 7 shared guess bits: 6 bond assignments nominal: 4096 actual accepted label bits: 6
+large tree factors: 15 shared guess bits: 14 bond assignments nominal: 268435456 actual accepted label bits: 14
+large tree factors: 31 shared guess bits: 30 bond assignments nominal: 1152921504606846976 actual accepted label bits: 30
+large tree factors: 63 shared guess bits: 62 bond assignments nominal: 21267647932558653966460912964485513216 actual accepted label bits: 62

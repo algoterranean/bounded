@@ -1,0 +1,2 @@
+# Recovery record
+Cloud workspace reset lost the original unpushed local branch. These records reconstruct the prior cycle notes from retained turn context. Reconstructed summaries, source and reported historical test counts are not byte-exact archive restorations. Original Git objects, checksums and raw logs are unavailable in this workspace. Source lemmas are re-entered from prior tool text where possible and should be replayed before any fresh verification claim. Paths retain original loop/role names. No remote writes.

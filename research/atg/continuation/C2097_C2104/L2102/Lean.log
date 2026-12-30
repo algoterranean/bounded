@@ -1,0 +1,7 @@
+'L2102.xor_support_le_union' depends on axioms: [propext]
+'L2102.coefficient_support' depends on axioms: [propext]
+'L2102.singleton_span' does not depend on any axioms
+'L2102.hit_fold_append' depends on axioms: [propext]
+'L2102.close_iff' depends on axioms: [propext]
+'L2102.hit_dominates' depends on axioms: [propext]
+'L2102.merge_future' does not depend on any axioms

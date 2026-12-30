@@ -1,0 +1,4 @@
+'ATG.PaperII.StatusRecord1325.source_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusRecord1325.original_report_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusRecord1325.ready_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusRecord1325.original_certified' depends on axioms: [propext, Classical.choice, Quot.sound]

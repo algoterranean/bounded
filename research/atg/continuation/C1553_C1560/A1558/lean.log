@@ -1,0 +1,4 @@
+'collapse_excludes_mask' does not depend on any axioms
+'prune_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exclude_zero_has_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'negative_total_nonzero' does not depend on any axioms

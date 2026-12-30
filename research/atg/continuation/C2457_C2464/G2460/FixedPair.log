@@ -1,0 +1,4 @@
+'ATG.PaperII.BatchRegion2460.pairFields_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.pairFields_exact' does not depend on any axioms
+'ATG.PaperII.BatchRegion2460.fixedPair_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchRegion2460.manuscript_coverage_data' depends on axioms: [propext, Classical.choice, Quot.sound]

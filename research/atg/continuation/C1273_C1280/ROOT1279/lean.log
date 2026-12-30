@@ -1,0 +1,12 @@
+'ROOT1279.legal' depends on axioms: [propext, Quot.sound]
+'ROOT1279.row_exact' depends on axioms: [propext, Quot.sound]
+'ROOT1279.step_exact' depends on axioms: [propext, Quot.sound]
+'ROOT1279.run_chain' depends on axioms: [propext, Quot.sound]
+'ROOT1279.native_prefix' depends on axioms: [propext, Quot.sound]
+'ROOT1279.terminal' depends on axioms: [propext, Quot.sound]
+'ROOT1279.earlier_live' depends on axioms: [propext, Quot.sound]
+'ROOT1279.packed_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+true
+true

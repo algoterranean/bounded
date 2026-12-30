@@ -1,0 +1,5 @@
+random actual raw syndrome repairs 112 positive 51 paid width-zero unknown 39
+dense row basis paired actual repair {'m': 64, 'equation_rank': 32, 'kernel': 32, 'max_j': 1, 'max_k': 1, 'budget': 2, 'states': 2}
+many live actual raw clauses merged by duplicate suffix {'m': 80, 'equation_rank': 0, 'kernel': 80, 'max_j': 0, 'max_k': 1, 'budget': 1, 'states': 2}
+single wide actual clause repair {'m': 80, 'equation_rank': 0, 'kernel': 80, 'max_j': 0, 'max_k': 1, 'budget': 1, 'states': 2}
+genuine historical Q packets 6 total bits 820160 changed repaired assignment packets 2

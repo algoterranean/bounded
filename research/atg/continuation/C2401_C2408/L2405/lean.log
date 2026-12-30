@@ -1,0 +1,6 @@
+'L2405.collapse_equivalence' depends on axioms: [propext, Quot.sound]
+'L2405.exact_nonproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2405.pcm_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2405.pcm_only_barrier' depends on axioms: [propext, Quot.sound]
+'L2405.selected_output' depends on axioms: [propext]
+'L2405.provable_total_graph_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

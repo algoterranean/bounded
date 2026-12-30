@@ -1,0 +1,3 @@
+'ATG.SevenAcceptance2447.old_augmented_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2447.old_augmented_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2447.old_augmented_independence' depends on axioms: [propext, Classical.choice, Quot.sound]

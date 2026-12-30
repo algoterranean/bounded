@@ -1,0 +1,5 @@
+'Z1907.debt_blocks_pack' does not depend on any axioms
+'Z1907.guard_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1907.mismatch_kind' depends on axioms: [propext]
+'Z1907.chain_true' does not depend on any axioms
+'Z1907.threshold_chain' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,51 @@
+=== R2353 ===
+'R2353.active_first_outside' does not depend on any axioms
+'R2353.no_subset_from_excluded_accept' does not depend on any axioms
+'R2353.unique_row' depends on axioms: [propext, Quot.sound]
+'R2353.packet_cap_exclusion' depends on axioms: [propext, Quot.sound]
+'R2353.large_trace_not_poly' does not depend on any axioms
+'R2353.late_upgrade' does not depend on any axioms
+'R2353.last_index_count' depends on axioms: [propext, Quot.sound]
+'R2353.log_power_threshold' depends on axioms: [propext, Quot.sound]
+=== D2354 ===
+'D2354.verified_subset' does not depend on any axioms
+'D2354.immunity_conflict' does not depend on any axioms
+'D2354.row_avoidance' does not depend on any axioms
+'D2354.prefix_count' does not depend on any axioms
+'D2354.finite_membership_history' does not depend on any axioms
+'D2354.expected_permit' does not depend on any axioms
+=== Z2355 ===
+'Z2355.discoveredBlocks' does not depend on any axioms
+'Z2355.trueRecordPermits' does not depend on any axioms
+'Z2355.stableFirstHit' does not depend on any axioms
+'Z2355.fixedNoStop' does not depend on any axioms
+'Z2355.candidateAdviceCharge' depends on axioms: [propext, Quot.sound]
+'Z2355.validNoConflict' does not depend on any axioms
+=== G2356 ===
+'ATG.G2356.sound_selected' does not depend on any axioms
+'ATG.G2356.conflict_before_stage' depends on axioms: [propext, Quot.sound]
+'ATG.G2356.upper_envelope_last' depends on axioms: [propext, Quot.sound]
+'ATG.G2356.diagonal_no_cert' does not depend on any axioms
+'ATG.G2356.diagonal_completeness_impossible' does not depend on any axioms
+'ATG.G2356.syndrome_sound' does not depend on any axioms
+=== A2357 ===
+'A2357.enumerated_transfer' does not depend on any axioms
+'A2357.old_negative_stable' does not depend on any axioms
+'A2357.finite_q_transfer' does not depend on any axioms
+'A2357.sound_mask_subset' does not depend on any axioms
+'A2357.no_flip' does not depend on any axioms
+'A2357.distinct_anchor' does not depend on any axioms
+=== L2358 ===
+'L2358.union_budget' does not depend on any axioms
+'L2358.safe_key' depends on axioms: [propext, Quot.sound]
+'L2358.represented_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2358.independent_test' does not depend on any axioms
+'L2358.advice_all_pairs' does not depend on any axioms
+'L2358.verifier_composition' does not depend on any axioms
+=== ROOT2359 ===
+'Root2359.trueRecordPasses' does not depend on any axioms
+'Root2359.knownEarlierBlocks' depends on axioms: [propext, Quot.sound]
+'Root2359.boundedLevelsStop' depends on axioms: [propext, Quot.sound]
+'Root2359.conflictProjects' does not depend on any axioms
+'Root2359.guardForcesEarlierSpec' does not depend on any axioms
+'Root2359.finiteEnumerationHit' depends on axioms: [propext, Quot.sound]

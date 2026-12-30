@@ -1,0 +1,5 @@
+'Local.checked_conflict' does not depend on any axioms
+'Local.generated_subhull' does not depend on any axioms
+'Local.stage_enough' depends on axioms: [propext, Quot.sound]
+'Local.internal_clock' depends on axioms: [propext, Quot.sound]
+'Local.finite_seed_obstruction' does not depend on any axioms

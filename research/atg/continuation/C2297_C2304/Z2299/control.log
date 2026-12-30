@@ -1,0 +1,6 @@
+source width 1 actual prefix words 2 paired raw length 31 exact Q-existence rank 2 first-failure rank mod2 2 normalized rank 1
+source width 2 actual prefix words 4 paired raw length 67 exact Q-existence rank 4 first-failure rank mod2 4 normalized rank 1
+source width 3 actual prefix words 8 paired raw length 109 exact Q-existence rank 8 first-failure rank mod2 8 normalized rank 1
+source width 4 actual prefix words 16 paired raw length 157 exact Q-existence rank 16 first-failure rank mod2 16 normalized rank 1
+actual prefix packets 60 exact assignment retractions 60 actual third packets 340 raw Val controls 4680 pair checks 340 packed packet bits 294352 two-copy phase controls 69904
+one-sided sharp modular block factorizations 96 matrix cells 2448 injective p-ary coefficient sums 57020 tensor-lift precision counterexamples 3

@@ -1,0 +1,5 @@
+'C1157.grid_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1157.preserve_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1157.safe_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1157.strictly_shorter' does not depend on any axioms
+'C1157.no_guard_if_bounded' does not depend on any axioms

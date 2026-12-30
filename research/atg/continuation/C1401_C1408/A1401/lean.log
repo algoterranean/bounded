@@ -1,0 +1,4 @@
+'shorter_proof_induction' does not depend on any axioms
+'length_rule_sound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'near_threshold_minimum' depends on axioms: [propext, Quot.sound]
+'source_repair_contradiction' does not depend on any axioms

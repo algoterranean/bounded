@@ -1,0 +1,3 @@
+actual guarded 2SAT fallback 39 62 1 projected ambient witnesses 435 max bits 595 2SAT brute checks 150
+actual strict protected backdoor NO 622 bits 3 backdoor vars 12 ambient projections
+backdoor exact bounded controls 180 55 66 59 approx checks 180

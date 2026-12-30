@@ -1,0 +1,25 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/L2429/HistoricalCookCNF.lean:95:44: warning: This simp argument is unused:
+  List.getElem?_eq_getElem hj
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵r̵e̵a̵d̵B̵i̵t̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵ ̵h̵j̵]̵s̲i̲m̲p̲ ̲[̲r̲e̲a̲d̲B̲i̲t̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2425_C2432/L2429/HistoricalCookCNF.lean:132:34: warning: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [witnessSlice, ̲readBits, ̲List.get_eq_getElem, ̲List.getD_eq_getElem?_getD,
+        List.getElem?_eq_getElem hb,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.HistoricalCook2429.lowerCNF_poly_size' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.witnessSlice_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.lowerCNF_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.lowerLit_ofFn' depends on axioms: [propext]
+'ATG.PaperII.HistoricalCook2429.pad_ofFn' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.lowerCNF_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.historical_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.readBits_ofFn' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.ofFn_readBits' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HistoricalCook2429.historical_decode' depends on axioms: [propext, Classical.choice, Quot.sound]

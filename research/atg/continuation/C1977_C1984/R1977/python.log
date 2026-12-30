@@ -1,0 +1,4 @@
+80 layered graphs; 274 state paths; 142400 exhaustive raw candidate checks
+50 MIN, 30 NEG; 243 strict additive updates; 243 independent active DP checks; 323 real Ed25519 signatures
+15 sample global normalized images exceed additive edge budget
+5 exponential valid-state-path counts over linear edge count; 01 and 10 valid, their bitwise meet 00 invalid

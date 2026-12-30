@@ -1,0 +1,3 @@
+'ATG.PaperII.BodyLive1454.row_live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BodyLive1454.body_live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BodyLive1454.live' depends on axioms: [propext, Classical.choice, Quot.sound]

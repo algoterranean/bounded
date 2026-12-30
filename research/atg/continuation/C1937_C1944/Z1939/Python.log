@@ -1,0 +1,1 @@
+{'arbitrary_raw': 100, 'rawbits': 84903, 'actual_words': 288, 'fd_groups': 337, 'fd_tables': 250, 'strict_support': 8, 'ordered_seed': 26, 'affine_seed': 92, 'greedy_seed': 42, 'hidden_name_cases': 3, 'interpolation_checks': 699, 'actual_gate_words': 30, 'invalid_rejected': 323, 'control_circuits': 8}

@@ -1,0 +1,8 @@
+WidthRaw2461.lean:25:55: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [strokeScan, ̲strokeUpdate,h̵,̵ ̲tokenPos, ̲tokenNeg, ̲tokenStroke]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.RawGuard2461.actual_width_scan' depends on axioms: [propext, Classical.choice, Quot.sound]

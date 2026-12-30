@@ -1,0 +1,9 @@
+'D2018.run_append' depends on axioms: [propext]
+'D2018.stroke_run' depends on axioms: [propext]
+'D2018.lit_run' depends on axioms: [propext]
+'D2018.lits_run' depends on axioms: [propext]
+'D2018.clause_run' depends on axioms: [propext]
+'D2018.formula_run' depends on axioms: [propext]
+'D2018.guard_time_degree' depends on axioms: [propext, Quot.sound]
+'D2018.no_transport' does not depend on any axioms
+'D2018.yes_transport' does not depend on any axioms

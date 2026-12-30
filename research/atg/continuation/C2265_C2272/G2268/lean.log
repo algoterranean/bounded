@@ -1,0 +1,8 @@
+'ATG.G2268.count_partition' depends on axioms: [propext, Quot.sound]
+'ATG.G2268.divisibility_count' depends on axioms: [propext]
+'ATG.G2268.precision_truncate' depends on axioms: [propext, Quot.sound]
+'ATG.G2268.combined_precision' depends on axioms: [propext, Quot.sound]
+'ATG.G2268.ordered_minor_zero' does not depend on any axioms
+'ATG.G2268.ordered_product_zero' does not depend on any axioms
+'ATG.G2268.replicate_prod' depends on axioms: [propext]
+'ATG.G2268.sharp_product' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'RelativeCoverage1114.total_swap' depends on axioms: [propext, Quot.sound]
+'RelativeCoverage1114.relative_half' depends on axioms: [propext, Quot.sound]
+'RelativeCoverage1114.relative_rank_cap' depends on axioms: [propext, Quot.sound]

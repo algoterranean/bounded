@@ -1,0 +1,12 @@
+'R2225.one_variable' does not depend on any axioms
+'R2225.telescope' depends on axioms: [propext]
+'R2225.sumProducts_zero' depends on axioms: [propext]
+'R2225.ideal_negative' depends on axioms: [propext]
+'R2225.receipts_same' depends on axioms: [propext, Quot.sound]
+'R2225.cycle_telescopes' does not depend on any axioms
+'R2225.closed_cycle_even' does not depend on any axioms
+'R2225.wt_append' depends on axioms: [propext]
+'R2225.simplex_weight' does not depend on any axioms
+'R2225.simplex_mod4' does not depend on any axioms
+'R2225.block_divisible' depends on axioms: [propext, Quot.sound]
+'R2225.no_weight_two' depends on axioms: [propext, Quot.sound]

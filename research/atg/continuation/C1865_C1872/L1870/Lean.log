@@ -1,0 +1,6 @@
+'L1870.frontier_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.selected_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.progress_discover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.progress_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1870.key_fuel' depends on axioms: [propext, Quot.sound]
+'L1870.replay_factor' does not depend on any axioms

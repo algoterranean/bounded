@@ -1,0 +1,6 @@
+'R1985.correctTerminalPredicts' depends on axioms: [propext]
+'R1985.falsePolarityNoWitness' does not depend on any axioms
+'R1985.badHistory' does not depend on any axioms
+'R1985.countsBound' depends on axioms: [propext, Quot.sound]
+'R1985.discreteBias' depends on axioms: [propext, Quot.sound]
+'R1985.cutoffMonotone' does not depend on any axioms

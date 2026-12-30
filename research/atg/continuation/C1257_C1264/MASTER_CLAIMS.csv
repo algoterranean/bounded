@@ -1,0 +1,30 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+ROOT1264.1,1,ROOT,X,Conditional true universal theorem,"ROOT1256,Herbrand","IO-T_iter-US, standard LPV exact old FP checker and ordinary native simulation",Conditional independence in U_FP and PV1 under P≠NP; external compiler and witnessing logical closure,ROOT1264/NOTE.md
+ROOT1264.2,1,ROOT,X,Independent oracle calibration,ROOT1256.4 Allender Theorem12 and random oracle,Relativized witness relations,Generic and random oracles demonstrate P≠NP with and without recovery premise at oracle level,ROOT1264/NOTE.md
+ROOT1264.3,1,ROOT,X,Prior-art comparison,Krajicek Problem5.2,IO-T_iter-US,Implied weaker low-Kt NP-set question; converse not established,ROOT1264/NOTE.md
+L1257.1,1,L,X,Mathematical exact transcript,FP^NP oracle terms,NP=coNP two-polarity certificate availability,Verified transcript forces true adaptive oracle run,L1257/NOTE.md
+L1257.2,1,L,X,Conditional full T2 theorem,L1257.1 ROOT1256,P≠NP+NP=coNP+IO-T_iter-US,Full Buss T₂ conditional independence via finite staged validated oracle terms,L1257/NOTE.md
+L1257.3,1,L,X,Alternative conditional T2^1 theorem,"ROOT1256, Z lex oracle transcript",Sound partial lex-max selector,T₂¹ literal nonproof without NP=coNP,L1257/NOTE.md
+Z1262.1,1,Z,X,Conditional stronger-theory independence,"ROOT1256, higher KPT Herbrand",IO-T_iter-US[FP^NP] generators; deterministic no-oracle finder,"T2^1 and true universal FP^NP theory nonproof, independence if P≠NP",Z1262/NOTE.md
+Z1262.2,1,Z,X,Lex oracle witness theorem,Z1262.1,Positive SAT oracle witnesses only,True full adaptive oracle transcript is maximal among validated candidates,Z1262/NOTE.md
+Z1262.3,1,Z,X,Native staged construction,Z1262.2 ROOT1256,Fixed finite FP^NP KPT terms,Actual surrogate learner runs same explicit genuine previous histories and lex maximal validated candidate,Z1262/NOTE.md
+Z1262.4,1,Z,X,Conditional finite thinning,Z1262.3,"FP^NP unary generation and external mask, deterministic T_iter recovery",Actual surrogate agrees with true oracle learner on infinite nested sets,Z1262/NOTE.md
+Z1262.5,1,Z,X,Alternative lex premise,Z1262.2–4,"Ordinary FP generators, sound partial lex-max selector",Same T2^1 conclusion without stronger generator or NP=coNP,Z1262/NOTE.md
+A1258.1,1,A,X,Weaker-in-implication recovery theorem,ROOT1256,Growing near-logstar IO-GAP-US selector bound,Original literal PV1 nonproof with one broader envelope,A1258/NOTE.md
+A1258.2,1,A,X,Conditional source-linked implication,Krajicek arXiv2208.11642v4,Extreme-stretch TT generator hard for every proof system,IO-QP-US from range hitting and power-of-two padding,A1258/NOTE.md
+A1258.3,1,A,X,Plausibility and hardness barrier,"A1258.2 Allender, Krajicek",Extreme TT hard-all,Forces i.o. linear circuits E; conflicts with IW a.e. hardness; exponential EF output-length hardness impossible for polylog seeds,A1258/NOTE.md
+G1259.1,1,G,PI X,Oracle separation calibration,"IO-T_iter-US, random-oracle singleton and parity",Relativized E circuit lower bound,E exponential hardness+P≠NP does not relativizingly imply sparse recovery,G1259/NOTE.md
+G1259.2,1,G,PI X,Conditional dense recovery,IW,Valid completion density high enough for declared bound,"Deterministic dense witness finder, not arbitrary sparse generator",G1259/NOTE.md
+G1259.3,1,G,PI X,Source-linked implication limits,Krajicek generator conjectures,Fixed composition and stretch,Minimal stretch insufficient to derive T_iter bound; stronger polynomial stretch still too weak,G1259/NOTE.md
+R1261.1,1,R,X,Conditional independent upper-bound implication,Murray-Williams easy witness lemma,NTIME(2^n)⊆SIZE stated low circuit time rates,IO-T_iter-US follows by enumerating witness circuits; counter-consensus premise,R1261/NOTE.md
+R1261.2,1,R,X,Weaker witness-circuit sufficient premise,R1261.1,Infinitely often compact witness address circuits,Direct deterministic recovery by enumeration,R1261/NOTE.md
+R1261.3,1,R,X,Necessary decision consequence,IO-T_iter-US,NE∩coNE,Whole-length i.o. exact deterministic deciders via aggregate verifying witness conjunction,R1261/NOTE.md
+E1263.1,1,E,X,Actual native source theorem,"E1255, original PaperI",Literal candidate and legal continuation,Stages origin-blank candidate on tape 2 in |a|+1 actual steps,E1263/NOTE.md
+E1263.2,1,E,X,Exact loaded native trajectory,E1263.1 E1235,Original literal loader and sufficient horizon,Advice+candidate actual checkpoint after |w|+|a|+1; original parse/shift,E1263/NOTE.md
+E1263.3,1,E,X,Implementation gap,E1263.2,Candidate literal not generated at runtime,"Dynamic frame, full pair prefix transport, bounded verifier dispatch remain",E1263/NOTE.md
+L1257.4,1,L,PI,Same-premise strict base-theory strengthening,"ROOT1256, L_FP universal Herbrand","T_iter-time deterministic witness axioms, separate finite NP bit calls",Independence in base B_iter strictly stronger than TPV by iterated-smash hull example,L1257/NOTE.md
+X1264.1,1,X,PI,Adversarial audit,ROOT1264,Stated restrictions and assumptions,"Universal Herbrand and standard native existence closure audited, exact old-checker LPV scope maintained",X1264/NOTE.md
+X1264.2,1,X,PI,Adversarial audit,L1257.1–3,Stated restrictions and assumptions,Full T₂ NP=coNP conditional extension and lex logic checked,X1264/NOTE.md
+X1264.3,1,X,PI,Adversarial audit,Z1262,Stated restrictions and assumptions,FP^NP generator and lex genuine transcript proof checked,X1264/NOTE.md
+X1264.4,1,X,PI,Adversarial audit,A1258 R1261,Stated restrictions and assumptions,Growing-depth rates and easy-witness upper-bound calibration checked,X1264/NOTE.md
+X1264.5,1,X,PI,Adversarial audit,E1263 G1259,Stated restrictions and assumptions,Actual source stage audited; G self-review explicit,X1264/NOTE.md

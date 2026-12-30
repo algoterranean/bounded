@@ -1,0 +1,34 @@
+# R2153 — Exact historical D2034 paidCode semantics, actual one-hot clock bit accessor and variable unary degree transform
+
+## Result
+
+ROOT2151 standard historical packed clock theorem now connects to the **actual intrinsic D2034 paidCode** used by the earlier object proof route. The exact original comparator, conditional, bit extractor, length-clock algebra and generic bounded notation iterator from the historical formed binary PV source have been replayed with standard mathematical evaluator proofs in Std Lean, where D2034 previously omitted these semantic proofs owing to Mathlib-dependent helper lemmas. No alternate primitive or arbitrary FP name is used. The actual unchanged D2034 paidCode evaluates to the original capped recurrence at the length of its paid prefix. A new explicit formed rowBitCode obtains any specified actual original one-hot clock row bit from that prefix, matching PaperI.Native.oneHot. A new actual formed degree Code computes the exact ROOT2151 marked internal degree transform, through represented length algebra without using a fixed externally standard target exponent.
+
+These are exact standard evaluator equalities of actual formed Code, not a full actual historical PrintedProvable theorem for the cap algebra, full packed row serializer, physical native wrapper or D_can equivalence in bare PV. The earlier D2034 object recurrence definitions/deployment remain unchanged.
+
+## 1. Actual unchanged recurrence and comparator
+
+Extraction uses R2145/R2137/R2121 actual intrinsic Code/Term/evalCode/recValue with standard equivalent numeric size/shift adapter. The prior D2034 extraction supplies the exact historical BinaryPVNamedPower, Select, GrammarBits, Compare, Iteration, and paidG/paidH/paidB/paidStep/paidCode bodies; two original Iteration helper definitions stepArgs and stage are restored literally from archive because the earlier extraction omitted them. The original finite-vector notation is implemented in prior extraction using nested Fin.cases; only annotation/evaluator proof changes are needed here. No semantic assertion made an object axiom.
+
+Kernel checks:
+- exact nonzero conditional and Boolean negation/equality (historical Code);
+- actual stepCode replaces paid prefix numeral by its binary length. Bounded iterator equality follows by strong induction on numeral, actual capValue and length-half identity, with explicit bounded-stage premise;
+- actual clockAdd and clockMul return paid length equal to sum/product of input lengths. Their smash terms have output length polynomial in those paid lengths;
+- actual comparator leStage scans low-to-high and overwrites its flag only at most recent differing bit, using exact bitCode and equality/complement. Its induction invariant compares the remaining shifted prefixes or, when equal, uses current flag. The historical comparison clock length is sum of operand lengths, hence both remaining prefixes vanish. le_exact proves actual leCode is literal Boolean numeric ≤; eq_exact proves actual eqCode numerical equality;
+- D2034 paidH follows from this comparison and exact historical chooseCode: step v ↦ min(S,bv). Base 1 when S≥1. The actual paidCode is the historical iterCode with cap S, and every recurrence stage ≤S; paid_iter_exact proves the exact old Code evaluator equals recurrence b S |clock| for all standard inputs S≥1. This recurrence is definitionally the same initial/step form as PaperI capped, with no uncapped exponent term used in the recurrence.
+
+## 2. Original one-hot row bit access
+
+Actual formed rowBitCode : Code 4 uses inputs (paid prefix c, b,T,bit index j). It composes unchanged paidCode(c,b,T) with actual eqCode to return Boolean 1 iff j=capped(b,T,|c|). The original PaperI.Native.oneHot is the literal List.range map of equality; its original getD equation is checked here. originalRowBit proves that at every j<T+1 with T≥1 this formed value equals exact corresponding Boolean bit of that historical row. For degree d the paid prefix lengths 0..d specify exactly the original chronological rows (d+1) of width T+1. This is an actual uniform row-address evaluator, not a construction of the entire packed W by a formed Code. ROOT2151 independently supplies standard FP makePaidClock actual full historical pack constructor and exact acceptance. Remaining formed serializer must generate all row bits and final mark with actual paid carriers and connect its single numeric result to row access; object-PV arithmetic guard proofs remain separate.
+
+## 3. Actual variable internal unary degree Code
+
+Use actual source carrier j (length is preprocessing degree), original marked unary target u (length d+1, so shift-right 1 has length d), actual fixed-size budget carrier L, and explicit overhead carrier C (length C, may be a fixed standard chosen constant). The actual formed degreeClock is
+
+    clockAdd(clockMul(C, clockAdd(clockAdd(clockAdd(j, msp(u,1)),L), four)), one)
+
+where numeric four has **bitlength 3**. Its paid length is exactly C*(j+d+L+3)+1, using actual clockAdd/Mul evaluator identities (here letters on RHS denote length, not magnitude). C chosen uniformly and L dependent only on e,u as ROOT2151's quantifier order requires. allOneCode is an actual bounded notation loop: zero base, each paid bit step old↦2old+1, cap actual smash(carrier,1). allOne_exact gives exact numeric word of that many true bits. degreeCode applies this loop to formed degreeClock; resulting chronological numeric word consists of d′ unary ones plus its high marker, exactly d′=C(j+d+L+3). This is the generic new transform, not the earlier D2034 fixed 28d+40 expression. All constructed output bitlengths are polynomial in explicit input length carriers. No theorem assumes a nonstandard degree equals a standard numeral; the scope is standard evaluator semantics of a uniformly formed function. The inner theory must separately prove these formed length/marker facts.
+
+## 4. Independent controls and current gap
+
+Independent Python probes the actual unchanged original G2004 pack_clock/check_clock on 705 genuine accepted packed clocks; all 3,026 paid row vectors and 108,058 row bits match the capped-row specification and final marker. 420 represented-variable degree choices checked exact original marked unary encoding/length. Lean 4.26.0 reports 16 new named statements, none axiom-free, only standard propext/Classical.choice/Quot.sound and no sorryAx. Lean controls execute the actual unchanged historical formed paidCode on 36 cases, new formed rowBitCode on every paid row position for those cases, and degree Code returns length19 on an actual represented example; all passed. These checks do not substitute for actual formed or object proof. No full arbitrary physical Q wrapper, full formed packed-clock output constructor, original object derivation from base axioms of arbitrary cap transport, or independence result. No commit/push.

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2273,1,R,G,Exact dual-overlap tensor contraction,R2265 R2249,fixed linear observations and nonlinear local tables,common observed dual dimension gives cut point bond and exact multiplicity,R2273/NOTE.md
+D2274,1,D,L,Column-free local-point tree witness repair,D2266 L2262,public row-only tree and bounded local conditional projected image,independent local slices and exact row-state merge with no old global column,D2274/NOTE.md
+Z2275,1,Z,L,Strict multi-source typed bank receipt coverage,Z2267 A2261,actual combined source witnesses and paid projection slots,genuine joint bank witness where all single-source strategies fail,Z2275/NOTE.md
+G2276,1,G,R,Mixed-edge transfer rank truncation,G2268 ROOT2215,explicit pointwise rank and crossed entry factor width,precision-sensitive charged run bound and wide-clause rank obstruction,G2276/NOTE.md
+A2277,1,A,Z,Conditional full-cut specialization,R1458 ROOT2007,uniform standard SAT within fixed iterated log envelope plus P≠NP,actual internal-degree D independence conditional on nonconsensus runtime premise,A2277/NOTE.md
+L2278,1,L,D,Proof-certified diagonal failure independence,ROOT2271 D624 L1249,standard sound complete checker and P≠NP,standard-equivalent certified failure Δ independent of S2^1+U_FP not ordinary negation D,L2278/NOTE.md
+ROOT2279,1,ROOT,Z,Fixed-degree standard-input state diversity obstruction,G2004 G2012,actual D standard degree and NP not subset P/poly for diversity,external circuit extraction and nonstandard packed-record cost with finite trie calibration,ROOT2279/NOTE.md
+X2280,1,X,ROOT,Independent audit,R2273 D2274 Z2275 G2276 A2277 L2278 ROOT2279,scoped source and review checks,independent verification without unrestricted conventional independence claim,X2280/AUDIT.md

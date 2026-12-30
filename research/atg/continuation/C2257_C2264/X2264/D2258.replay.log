@@ -1,0 +1,11 @@
+'D2258.split_hit' does not depend on any axioms
+'D2258.false_flag' does not depend on any axioms
+'D2258.internal_merge' does not depend on any axioms
+'D2258.whole_clause' does not depend on any axioms
+'D2258.syndrome_merge' does not depend on any axioms
+'D2258.merge_equiv' does not depend on any axioms
+'D2258.paid_pair_bound' depends on axioms: [propext]
+'D2258.witness_state_assembled' does not depend on any axioms
+random raw tree exact full-tape controls 60 positive 37 leaf states 417 merge pairs 248 budget-zero unknown 25
+actual grouped local mass tree 8 leaves 176 variables {'nodes': 15, 'leaves': 8, 'max_budget': 3, 'max_j': 1, 'max_k': 2, 'leaf_states': 56, 'leaf_successes': 16, 'pairs': 28, 'unknown': False}
+actual original+changed separate assignment Q packets 2 bits 1367424

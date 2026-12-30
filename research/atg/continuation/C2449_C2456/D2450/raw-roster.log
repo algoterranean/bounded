@@ -1,0 +1,6 @@
+'ATG.AdviceNative2431.RawRoster2450.rawRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.RawRoster2450.rawRow_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.RawRoster2450.fullRawRosterTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.RawRoster2450.rawRosterTerm_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.RawRoster2450.flat_formed_rawRoster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.RawRoster2450.native_raw_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

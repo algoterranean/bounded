@@ -1,0 +1,8 @@
+Receipt.lean:21:5: warning: unused variable `fwd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G1996.conditionalUnit' depends on axioms: [propext]
+'G1996.contextResolve' depends on axioms: [propext]
+'G1996.deterministicTail' does not depend on any axioms
+'G1996.prefixEarlier' does not depend on any axioms
+'G1996.recordProjection' does not depend on any axioms

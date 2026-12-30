@@ -1,0 +1,15 @@
+PrefixEmit.lean:1:0: error: unknown module prefix 'PaperIIControllerRepOn'
+
+No directory 'PaperIIControllerRepOn' or file 'PaperIIControllerRepOn.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/z2435
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/seven-new
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean

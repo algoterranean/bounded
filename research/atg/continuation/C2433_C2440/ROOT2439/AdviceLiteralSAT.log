@@ -1,0 +1,6 @@
+'ATG.AdviceNative2431.verifier_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.sat_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.marked_coord_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.ordinary_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.binary_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.U2_literal_with_physical_and_cook' depends on axioms: [propext, Classical.choice, Quot.sound]

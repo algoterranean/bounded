@@ -1,0 +1,5 @@
+'Root1256.tower_monotone' does not depend on any axioms
+'Root1256.tower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root1256.tower_add' depends on axioms: [propext]
+'Root1256.pad_payload' depends on axioms: [propext]
+'Root1256.scale_shift' depends on axioms: [propext]

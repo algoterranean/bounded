@@ -1,0 +1,8 @@
+genuine native metadata signs (0, 0, 0) selected actual key 0 Q passes genuine challenge False bits 12192
+genuine native metadata signs (1, 0, 1) selected actual key 1 Q passes genuine challenge False bits 16164
+genuine native metadata signs (1, 1, 0) selected actual key 2 Q passes genuine challenge False bits 20712
+genuine native metadata signs (1, 1, 1) selected actual key 0 Q passes genuine challenge True bits 12194
+actual full native trie Q 4 bits 61262
+exact corrected-prefix escape patterns 1002
+actual source sound coefficient restrictions 36 support evaluations 144
+exact influence overwrite controls 20

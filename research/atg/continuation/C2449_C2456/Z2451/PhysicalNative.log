@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchPhysical2451.malformed_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.sourceCode_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.solverCode_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.affine_clock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.source_term_of_linked_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.fixed_prefix_native' depends on axioms: [propext, Classical.choice, Quot.sound]

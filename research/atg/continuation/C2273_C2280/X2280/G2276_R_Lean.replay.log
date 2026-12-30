@@ -1,0 +1,9 @@
+'ATG.G2276.count_partition' depends on axioms: [propext, Quot.sound]
+'ATG.G2276.prod_div' depends on axioms: [propext]
+'ATG.G2276.charged_truncate' depends on axioms: [propext, Quot.sound]
+'ATG.G2276.paid_bound_strong' depends on axioms: [propext, Quot.sound]
+'ATG.G2276.paid_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2276.paid_precise' depends on axioms: [propext, Quot.sound]
+'ATG.G2276.ordered_mixed_minor' does not depend on any axioms
+'ATG.G2276.fails_eq_one' depends on axioms: [propext]
+'ATG.G2276.clause_nonzero' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1 @@
+{'grids': 8, 'cells': 136, 'prefix_signatures': 72, 'suffix_witnesses': 64, 'packed_lookups': 136, 'source_dags': 48, 'raw_assignments': 317, 'pin_tests': 960, 'greedy_steps': 276, 'minima': 23, 'negative_sources': 25, 'comparator_lifts': 21}

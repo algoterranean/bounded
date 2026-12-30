@@ -1,0 +1,3 @@
+Lean version 4.26.0, release archive SHA256 873c252b1c6b1392e5720ad8d5a137aabbe72c9f96a930fdb5a1dd1ddc5da454.
+Upstream source at a43302e52ce6fe3a8eaac525bddbfa85df1fcf55.
+PaperI.lean SHA256 dfee3981b703981f7b74d7ccd23a119ab66e36dff630273e7eb3b5044833eb55.

@@ -1,0 +1,11 @@
+exact-one raw 3 witnesses 3 balanced cuts 12 minimum semantic rank 2 rawbits 133
+exact-one raw 4 witnesses 4 balanced cuts 100 minimum semantic rank 3 rawbits 259
+exact-one raw 5 witnesses 5 balanced cuts 1344 minimum semantic rank 4 rawbits 442
+exact-one raw 6 witnesses 6 balanced cuts 57772 minimum semantic rank 4 rawbits 691
+connected lift 4 source witnesses 2 total witnesses 7 balanced cuts 12 minimum semantic rank 2
+connected lift 5 source witnesses 2 total witnesses 9 balanced cuts 100 minimum semantic rank 3
+connected lift 6 source witnesses 2 total witnesses 11 balanced cuts 1344 minimum semantic rank 4
+categorical raw 150 sat 78 transition tests 2477
+categorical connected 8 rawbits 1576 tests 49
+categorical connected 24 rawbits 27016 tests 145
+categorical connected 64 rawbits 436696 tests 385

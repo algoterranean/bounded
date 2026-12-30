@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchPhysical2459.steps_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.no_exact_answer_from_nontrivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.BatchPhysical2459.suffix_tail' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2459.loop_equiv' depends on axioms: [propext, Quot.sound]

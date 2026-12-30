@@ -1,0 +1,4 @@
+'residual_indicator_or' depends on axioms: [propext]
+'residual_reduce' depends on axioms: [propext]
+'frozen_context_transport' does not depend on any axioms
+'no_residual_total' does not depend on any axioms

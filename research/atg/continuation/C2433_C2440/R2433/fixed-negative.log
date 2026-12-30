@@ -1,0 +1,22 @@
+'PaperI.Seven.NativeFixedNegative2433.augmented_TV0_models_fixed_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.fixed_base_in_subpower' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.fixed_union_in_subpower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.actual_fixed_union_negative_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.actual_fixed_union_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.fixed_prime_base_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.fixed_union_any_prime_nonproof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperI.Seven.NativeFixedNegative2433.augmented_TV0_models_fixed_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

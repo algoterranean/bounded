@@ -1,0 +1,6 @@
+'A2101.crossing_cancel' does not depend on any axioms
+'A2101.image_of_relation_split' does not depend on any axioms
+'A2101.common_vector_cancels' does not depend on any axioms
+'A2101.additive_width' does not depend on any axioms
+'A2101.zero_defect_optimal' depends on axioms: [propext, Quot.sound]
+'A2101.defect_split' depends on axioms: [propext, Classical.choice, Quot.sound]

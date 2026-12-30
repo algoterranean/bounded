@@ -1,0 +1,114 @@
+verbatim historical intrinsic Code/Term/evaluator/recValue; standard numeric adapters
+/tmp/R2145.lean:148:26: warning: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2145.lean:203:28: warning: This simp argument is unused:
+  evalTerm
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵C̵0̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲C̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2145.lean:203:37: warning: This simp argument is unused:
+  C0
+
+Hint: Omit it from the simp argument list.
+  simp [capValue, ̲evalCode, ̲evalTerm,̵C̵0̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2145.lean:262:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵o, ̲capValue, ̲evalCode, ̲evalTerm, ̲C0, ̲C1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2145.lean:269:32: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵0, ̲capValue, ̲evalCode, ̲evalTerm, ̲C1, ̲C0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2121.numericMarkedRoundtrip' depends on axioms: [propext, Quot.sound]
+'R2121.numericDrop' depends on axioms: [propext, Quot.sound]
+'R2121.trailFrame' depends on axioms: [propext, Quot.sound]
+'R2121.skipFrame' depends on axioms: [propext, Quot.sound]
+'R2121.stripMarked' depends on axioms: [propext, Quot.sound]
+'R2121.signProjection' depends on axioms: [propext, Quot.sound]
+'R2121.assignmentProjection' depends on axioms: [propext, Quot.sound]
+'R2121.numericRoundtrip' depends on axioms: [propext, Quot.sound]
+'R2121.publicFieldIndependence' depends on axioms: [propext, Quot.sound]
+'R2121.guardSign' depends on axioms: [propext, Quot.sound]
+'R2121.guardAssignment' depends on axioms: [propext, Quot.sound]
+'R2113.zeroCode_sound' depends on axioms: [propext, Quot.sound]
+'R2113.zeroTerm_sound' depends on axioms: [propext, Quot.sound]
+'R2113.recCongr' depends on axioms: [propext, Quot.sound]
+'R2113.codeDep_sound' depends on axioms: [propext, Quot.sound]
+'R2113.termDep_sound' depends on axioms: [propext, Quot.sound]
+'R2113.actualTermRedact' depends on axioms: [propext, Quot.sound]
+/tmp/R2145.lean:647:4: warning: unused variable `k`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2113.evalSubst' depends on axioms: [propext, Quot.sound]
+'R2113.evalExpand' depends on axioms: [propext, Quot.sound]
+'R2113.expandedRedact' depends on axioms: [propext, Quot.sound]
+'R2113.privateMulBefore' depends on axioms: [propext]
+'R2113.privateMulAfter' depends on axioms: [propext]
+'R2113.privateMulValue' depends on axioms: [propext, Quot.sound]
+'R2113.capCallerBefore' depends on axioms: [propext]
+'R2113.capCallerAfter' depends on axioms: [propext]
+'R2113.imageCover' depends on axioms: [propext, Quot.sound]
+'R2121.templateExact' depends on axioms: [propext, Quot.sound]
+'R2121.forecastExact' depends on axioms: [propext, Quot.sound]
+'R2121.demoBefore' depends on axioms: [propext]
+'R2121.demoAfter' depends on axioms: [propext]
+'R2121.demoForecast' depends on axioms: [propext, Quot.sound]
+/tmp/R2145.lean:937:14: warning: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵c̵,̵h̵e̵,̵s̵h̵o̵w̵ ̵c̵<̵y̵.̵s̵i̵z̵e̵[̲h̲e̲,̲ ̲s̲h̲o̲w̲ ̲c̲ ̲<̲ ̲y̲.̲s̲i̲z̲e̲ by o̵m̵e̵g̵a̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵s̵h̵o̵w̵ ̵c̵+̵1̵≤̵y̵.̵s̵i̵z̵e̵o̲m̲e̲g̲a̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲s̲h̲o̲w̲ ̲c̲ ̲+̲ ̲1̲ ̲≤̲ ̲y̲.̲s̲i̲z̲e̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2137.sizeHalf' depends on axioms: [propext, Quot.sound]
+'R2137.stepExact' depends on axioms: [propext, Quot.sound]
+'R2137.scanRec' depends on axioms: [propext, Quot.sound]
+'R2137.scanZero' depends on axioms: [propext, Quot.sound]
+'R2137.scanExact' depends on axioms: [propext, Quot.sound]
+'R2137.certifiedSearch' depends on axioms: [propext, Quot.sound]
+5
+true
+false
+0
+'R2137.maskTestExact' depends on axioms: [propext, Quot.sound]
+'R2137.sizeBound' depends on axioms: [propext, Quot.sound]
+'R2137.certificateSound' depends on axioms: [propext, Quot.sound]
+'R2137.certificateUnique' depends on axioms: [propext, Quot.sound]
+'R2137.compositeSound' depends on axioms: [propext, Quot.sound]
+'R2145.appendMarked' depends on axioms: [propext, Quot.sound]
+'R2145.countExact' depends on axioms: [propext, Quot.sound]
+'R2145.gatherExact' depends on axioms: [propext, Quot.sound]
+'R2145.scatterExact' depends on axioms: [propext, Quot.sound]
+'R2145.scatterBit' depends on axioms: [propext, Quot.sound]
+'R2145.gatherScatterPrefix' depends on axioms: [propext, Quot.sound]
+'R2145.prefixWord' depends on axioms: [propext, Quot.sound]
+'R2145.gatherScatterMarked' depends on axioms: [propext, Quot.sound]
+'R2145.gatherSelectedBit' depends on axioms: [propext, Quot.sound]
+'R2145.gatherScatterCode' depends on axioms: [propext, Quot.sound]
+'R2145.projectBit' depends on axioms: [propext, Quot.sound]
+'R2145.liftBit' depends on axioms: [propext, Quot.sound]
+'R2145.projectWidth' depends on axioms: [propext, Quot.sound]
+'R2145.liftWidth' depends on axioms: [propext, Quot.sound]
+'R2145.actualProjectClause' depends on axioms: [propext, Quot.sound]
+'R2145.actualLiftClause' depends on axioms: [propext, Quot.sound]
+7
+21
+'R2145.sameClause' depends on axioms: [propext]
+'R2145.tautClause' depends on axioms: [propext]
+'R2145.projectCanonical' depends on axioms: [propext, Quot.sound]
+'R2145.liftCanonical' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,16 @@
+==== ModeCleanup
+'ATG.PaperII.ModeCleanup1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== ModeLive
+'ATG.PaperII.ModeLive1422.joined_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.scan_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.extra_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeLive1422.mode_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== ResourceBudget
+'ATG.PaperII.ResourceBudget1422.stage_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ResourceBudget1422.final_width' depends on axioms: [propext]
+==== ModeCleanLink
+'ATG.PaperII.ModeCleanLink1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanLink1422.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

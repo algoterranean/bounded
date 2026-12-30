@@ -1,0 +1,3 @@
+500 genuine small raw CNFs, 6200 strict-comparator encodings, 20981 checked projected smaller assignments
+362 checked minimum records, 138 genuinely negative inputs, 1173 actual checked greedy prefix steps
+Finite toy checking exhaustively enumerates at most 10 Boolean variables; not a general feasible certificate of UNSAT or proposed actual model construction.

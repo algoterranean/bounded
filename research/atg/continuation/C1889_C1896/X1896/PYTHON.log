@@ -1,0 +1,19 @@
+=== R1889 ===
+1200 actual signed compound table entries, 852 MIN and 348 NEG; 1215 hidden-prefix counterexample projections
+652800 exhaustive actual raw-CNF assignment checks; 1200 exact Ed25519 token verifications across two dependent stages
+Toy finite preimage permutation; actual nonstandard safety and uniform all-tuples simulation are external conditional paper proof.
+=== Z1891 ===
+{'fixtures': 6, 'compound_neg': 24, 'compound_min': 18, 'base_min': 9, 'sel_min': 5, 'actual_raw_bits': 380865, 'actual_less_bits': 960852, 'proof_bits': 2138624, 'mask_checks': 42, 'actual_lifts': 713, 'ambient_counterexamples': 356, 'signature_checks': 2124, 'first_switch_checks': 359, 'wrong_proofs_rejected': 42}
+=== G1892 ===
+148 actual adaptive signed fixtures, 740 issued exact literal records, 148 exact memo hits, 296 genuine decreasing unsafe transport paths, 148 unissued signature classifications
+Toy preimages intentionally ambient-known; no standard OWF or global model safety inferred from these tests.
+=== A1893 ===
+35 actual raw injective-selector fixtures, 105 exactly unique per-index witnesses; 210 comparator projection/lift controls
+105 cut choices, 210 real signature checks, 110 toy support noncollision controls, 98 pivot finite approximants
+Toy permutations are not OWFs; finite controls do not prove all-cut cryptographic hardness or nonstandard compactness.
+=== L1894 ===
+{'grids': 8, 'cells': 136, 'prefix_signatures': 72, 'suffix_witnesses': 64, 'packed_lookups': 136, 'source_dags': 48, 'raw_assignments': 317, 'pin_tests': 960, 'greedy_steps': 276, 'minima': 23, 'negative_sources': 25, 'comparator_lifts': 21}
+=== ROOT1895 ===
+PASS 280 adaptive transcript runs; 4280 checked actual base queries; 726 memo signature issues; 560 corrupt transcript rejects
+=== D1890 ===
+actual serialized native runs=24; genuine local transition rows=2150; valid repeated-key NO upgrades=18; missing-image nonterminal controls=6

@@ -1,0 +1,4 @@
+'protected_nonamalgamation' does not depend on any axioms
+'projected_list_success' does not depend on any axioms
+'finite_complement_survives' depends on axioms: [propext]
+'fuel_relative_obstruction' does not depend on any axioms

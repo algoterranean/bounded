@@ -1,0 +1,7 @@
+native binary fuel 1 bits 1 source steps 1 physical elapsed 10 YES False
+native binary fuel 2 bits 2 source steps 2 physical elapsed 61 YES True
+native binary fuel 3 bits 2 source steps 2 physical elapsed 61 YES True
+native binary fuel 16 bits 5 source steps 2 physical elapsed 73 YES True
+native binary fuel 1048576 bits 21 source steps 2 physical elapsed 137 YES True
+actual binary wrapper local fixtures 10 Q bits 1473984
+actual rank-repaired binary-fuel validating source, code/history-dependent fixture 3 records 4 passes 12253960 Q bits

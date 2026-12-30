@@ -1,0 +1,30 @@
+WidthFormed2461.lean:35:27: warning: This simp argument is unused:
+  Nat.le_max_left
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵r̵o̵k̵e̵S̵c̵a̵n̵,̵N̵a̵t̵.̵l̵e̵_̵m̵a̵x̵_̵l̵e̵f̵t̵,̵N̵a̵t̵.̵l̵e̵_̵m̵a̵x̵_̵r̵i̵g̵h̵t̵]̵[̲s̲t̲r̲o̲k̲e̲S̲c̲a̲n̲,̲ ̲N̲a̲t̲.̲l̲e̲_̲m̲a̲x̲_̲r̲i̲g̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WidthFormed2461.lean:35:43: warning: This simp argument is unused:
+  Nat.le_max_right
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵r̵o̵k̵e̵S̵c̵a̵n̵,̵N̵a̵t̵.̵l̵e̵_̵m̵a̵x̵_̵l̵e̵f̵t̵,̵N̵a̵t̵.̵l̵e̵_̵m̵a̵x̵_̵r̵i̵g̵h̵t̵]̵[̲s̲t̲r̲o̲k̲e̲S̲c̲a̲n̲,̲ ̲N̲a̲t̲.̲l̲e̲_̲m̲a̲x̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WidthFormed2461.lean:108:29: warning: This simp argument is unused:
+  show ¬p.2 + 1 ≤ p.1 by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵b̵o̵o̵l̵N̵u̵m̵_̵i̵f̵,̵h̵m̵,̵s̵h̵o̵w̵ ̵¬̵p̵.̵2̵+̵1̵≤̵p̵.̵1̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵N̵a̵t̵.̵m̵a̵x̵_̵e̵q̵_̵r̵i̵g̵h̵t̵[̲h̲,̲ ̲b̲o̲o̲l̲N̲u̲m̲_̲i̲f̲,̲ ̲h̲m̲,̲ ̲N̲a̲t̲.̲m̲a̲x̲_̲e̲q̲_̲r̲i̲g̲h̲t̲ hm.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WidthFormed2461.lean:109:53: warning: This simp argument is unused:
+  Nat.max_eq_left (by omega : p.2 + 1 ≤ p.1)
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵b̵o̵o̵l̵N̵u̵m̵_̵i̵f̵,̵h̵m̵,̵s̵h̵o̵w̵ ̵p̵.̵2̵+̵1̵≤̵p̵.̵1̵[̲h̲,̲ ̲b̲o̲o̲l̲N̲u̲m̲_̲i̲f̲,̲ ̲h̲m̲,̲ ̲s̲h̲o̲w̲ ̲p̲.̲2̲ ̲+̲ ̲1̲ ̲≤̲ ̲p̲.̲1̲ by o̵m̵e̵g̵a̵,̵N̵a̵t̵.̵m̵a̵x̵_̵e̵q̵_̵l̵e̵f̵t̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵:̵p̵.̵2̵+̵1̵≤̵p̵.̵1̵)̵]̵o̲m̲e̲g̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.RawGuard2461.widthStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.widthTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,144 @@
+import PrefixHistory
+import PaperIIControllerRepOn
+import PaperIIPCMPermitTableFull
+set_option maxRecDepth 10000
+set_option maxHeartbeats 900000
+namespace ATG.PaperII.BatchPrefixRuntime
+open PaperI.Native Loader PCMKernelClosure PCMWordCompFull PCMRecordFields
+open ControllerRepOn ControllerWordOps ControllerUnaryDivision
+open CanonicalClockNative (U)
+open ConePack PCMPermitTableAlgebra
+noncomputable section
+
+abbrev Addr:=Nat×Nat
+def enc (v:Addr):Word:=pairRaw (U v.2) (U v.1)
+abbrev N (D:Addr→Prop)(f:Addr→Nat):Prop:=NR enc D f
+abbrev Wd (D:Addr→Prop)(f:Addr→Word):Prop:=WR enc D f
+
+variable {D:Addr→Prop}
+theorem n_m : N D Prod.fst := ⟨right,PCMRight.right_rep,fun x hx=>right_pair _ _⟩
+theorem n_j : N D Prod.snd := ⟨left,PCMLeft.left_rep,fun x hx=>left_pair _ _⟩
+
+theorem n_divv {f g : Addr→Nat} (hf:N D f) (hg:N D g)
+    (hp:∀ x,D x→0<g x) : N D (fun x=>f x/g x) := by
+  refine wr_congr (wr_comp (wr_pair hf hg) quotient quotient_rep) ?_
+  exact fun x hx=>quotient_exact _ _ (hp x hx)
+
+theorem n_modv {f g : Addr→Nat} (hf:N D f) (hg:N D g)
+    (hp:∀ x,D x→0<g x) : N D (fun x=>f x%g x) := by
+  refine wr_congr (wr_comp (wr_pair hf hg) remainder remainder_rep) ?_
+  exact fun x hx=>remainder_exact _ _ (hp x hx)
+
+def seed (v:Addr):Bits:=U v.1
+def phase (v:Addr):Nat:=v.2/972
+def inp (v:Addr):Nat:=v.2%972/243
+def off (v:Addr):Nat:=v.2%243
+def p (v:Addr):Nat:=phase v % W (seed v)
+def os (v:Addr):Nat:=phase v / W (seed v)
+def live (C:Code)(v:Addr):Prop:=v.2<Q C (seed v)*972
+
+theorem n_W : N D (fun v=>W (seed v)) := by
+  exact nr_congr (nr_add n_m (nr_const 2)) (fun v hv=>by simp [W,K,seed,U];omega)
+theorem n_K : N D (fun v=>K (seed v)) := by
+  exact nr_congr (nr_add n_m (nr_const 1)) (fun v hv=>by simp [K,seed,U])
+theorem n_phase:N D phase:=nr_div n_j 972 (by decide)
+theorem n_inp:N D inp:=nr_div (nr_mod n_j 972 (by decide)) 243 (by decide)
+theorem n_off:N D off:=nr_mod n_j 243 (by decide)
+theorem n_p:N D p:=n_modv n_phase n_W (fun v hv=>by simp [W,K])
+theorem n_os:N D os:=n_divv n_phase n_W (fun v hv=>by simp [W,K])
+
+theorem n_vsym : N D (fun v=>vsym (seed v) (p v) (inp v)) := by
+  have h := nr_if (nr_lt n_p n_K)
+    (nr_if (nr_eq n_p (nr_const 0)) (nr_const 0) (nr_const 2))
+    (nr_if (nr_eq n_inp (nr_const 0)) (nr_const 1) n_inp)
+  refine nr_congr h (fun v hv=>?_ )
+  unfold vsym
+  split
+  · rename_i hp
+    by_cases he:p v=0
+    · simp [he,inputSymbol]
+    · have hl : p v≤(seed v).length:=by unfold K at hp;omega
+      have hb : (seed v).getD (p v-1) false=true:=by
+        simp [seed,U,List.getD_eq_getElem?_getD,List.getElem?_replicate,show p v-1<v.1 by simp [seed,U] at hl;omega]
+      simp [inputSymbol,he,hl,hb,bitNat]
+  · rfl
+
+def addr (v:Addr):Nat:=os v*972+vsym (seed v) (p v) (inp v)*243+off v
+
+theorem n_addr : N D addr := nr_add (nr_add (nr_mul n_os (nr_const 972)) (nr_mul n_vsym (nr_const 243))) n_off
+
+theorem n_sourceDest (C:Code) (hc:Legal .decision C) :
+    N (live C) (fun v=>(sourceRow C (seed v) (os v) (p v) (inp v) (off v)).dest) := by
+  have hl := hc.2.1
+  rw [decision_scans] at hl
+  have hd : ∀ v,live C v→addr v<C.rows.length := by
+    intro v hv
+    have ho:os v<C.q:=by
+      unfold os phase live Q at *
+      rw [W_eq]
+      apply (Nat.div_lt_iff_lt_mul (FixedInput.W_pos _)).mpr
+      omega
+    have hi:inp v<4:=by unfold inp;have:=Nat.mod_lt v.2 (by decide : 0<972);omega
+    have hoff:off v<243:=Nat.mod_lt _ (by decide)
+    have hs:=vsym_bound (seed v) (p v) (inp v) hi
+    unfold addr; omega
+  exact nr_finite n_addr C.rows.length (fun j=>(C.rows.getD j (defaultRow C.q)).dest) hd
+
+theorem n_sourceAct (C:Code) (hc:Legal .decision C) (i d:Nat) :
+    N (live C) (fun v=>(sourceRow C (seed v) (os v) (p v) (inp v) (off v)).actions.getD i d) := by
+  have hl := hc.2.1
+  rw [decision_scans] at hl
+  apply nr_finite n_addr C.rows.length (fun j=>(C.rows.getD j (defaultRow C.q)).actions.getD i d)
+  intro v hv
+  have ho:os v<C.q:=by
+    unfold os phase live Q at *
+    rw [W_eq]
+    apply (Nat.div_lt_iff_lt_mul (FixedInput.W_pos _)).mpr
+    omega
+  have hi:inp v<4:=by unfold inp;have:=Nat.mod_lt v.2 (by decide : 0<972);omega
+  have hoff:off v<243:=Nat.mod_lt _ (by decide)
+  have hs:=vsym_bound (seed v) (p v) (inp v) hi
+  unfold addr; omega
+
+def src (C:Code)(v:Addr):Row:=sourceRow C (seed v) (os v) (p v) (inp v) (off v)
+def mv (C:Code)(v:Addr):Nat:=(src C v).actions.getD 5 1
+
+theorem n_nextMode (C:Code)(hc:Legal .decision C):N (live C) (fun v=>nextMode (seed v) (p v) (inp v) (mv C v)) := by
+  have hm:N (live C) (mv C):=n_sourceAct C hc 5 1
+  refine nr_congr (nr_if (nr_lt n_p n_K)
+    (nr_min (nr_sub (nr_add n_p hm) (nr_const 1)) n_K)
+    (nr_if (nr_eq n_inp (nr_const 0))
+      (nr_if (nr_eq hm (nr_const 0)) (nr_sub n_K (nr_const 1)) n_K) n_K)) ?_
+  intro v hv
+  unfold nextMode moveHead
+  by_cases hp:p v<K (seed v) <;> by_cases hi:inp v=0 <;> by_cases hm:mv C v=0 <;> simp [hp,hi,hm]
+
+theorem n_nextMove (C:Code)(hc:Legal .decision C):N (live C) (fun v=>nextMove (seed v) (p v) (inp v) (mv C v)) := by
+  have hm:N (live C) (mv C):=n_sourceAct C hc 5 1
+  refine nr_congr (nr_if (nr_lt n_p n_K) (nr_const 1)
+    (nr_if (nr_eq n_inp (nr_const 0))
+      (nr_if (nr_eq hm (nr_const 0)) (nr_const 1) hm) hm)) ?_
+  intro v hv
+  unfold nextMove
+  by_cases hp:p v<K (seed v) <;> by_cases hi:inp v=0 <;> by_cases hm:mv C v=0 <;> simp [hp,hi,hm]
+
+theorem n_Q (C:Code):N D (fun v=>Q C (seed v)) := by
+  exact nr_congr (nr_mul (nr_const C.q) n_W) (fun v hv=>by rw [W_eq];rfl)
+
+theorem n_dest (C:Code)(hc:Legal .decision C):N (live C) (fun v=>(translate C (seed v) (p v) (inp v) (src C v)).dest) := by
+  have hd:N (live C) (fun v=>(src C v).dest):=n_sourceDest C hc
+  refine nr_congr (nr_if (nr_lt hd (nr_const C.q))
+    (nr_add (nr_mul hd n_W) (n_nextMode C hc))
+    (nr_if (nr_eq hd (nr_const C.q)) (n_Q C) (nr_add (n_Q C) (nr_const 1)))) ?_
+  intro v hv
+  simp [translate,FixedInput.state,W_eq]
+
+#print axioms n_vsym
+#print axioms n_addr
+#print axioms n_sourceDest
+#print axioms n_sourceAct
+#print axioms n_nextMode
+#print axioms n_nextMove
+#print axioms n_dest
+end
+end ATG.PaperII.BatchPrefixRuntime

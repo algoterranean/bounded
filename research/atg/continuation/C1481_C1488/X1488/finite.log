@@ -1,0 +1,12 @@
+==== G1481
+signed eligible edge sums, actual first-failure block sums, unknown flag choices, type entropy: 59 3552 1772 10
+==== A1482
+300 signed flows; 17328 strict repair edges; 300 within-fiber cancellation controls; 990 local type controls
+==== R1483
+mask bounds 9227
+maps 256 monotone 36 complement no fixed point 4
+==== L1484
+700 global projector residual decompositions; 2100 integer-local congruence controls; max maps used 3
+768 companion neighborhood bit controls; 128 actual ripple-addition controls
+==== Z1485
+280 robust extension-field rank decodes; 300 p-unit pivot reconstructions, 423 local column maps; 18 simultaneous Gram-pole checks

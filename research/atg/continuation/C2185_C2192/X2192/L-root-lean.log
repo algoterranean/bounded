@@ -1,0 +1,3 @@
+'L2190.guarded_payment' depends on axioms: [propext]
+'L2190.mixed_refutation' depends on axioms: [propext, Quot.sound]
+'L2190.paid_prefix' depends on axioms: [propext, Quot.sound]

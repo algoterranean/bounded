@@ -1,0 +1,31 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+PASS PaperI 15.4s
+PASS PaperIILoader 3.5s
+PASS PaperII 6.1s
+PASS PaperIIComparator 6.0s
+PASS PaperIIKeyMove 9.1s
+PASS PaperIIFiniteList 6.0s
+PASS PaperIIGeneratedList 3.0s
+PASS PaperIIDynamicStages 5.5s
+PASS PaperIIDynamicLCC 1.3s
+PASS PaperIILiteralVerifier 9.5s
+PASS PaperIIFixedInput 2.1s
+PASS PaperIILiteralGenerator 2.1s
+PASS PaperIILiteralCandidate 1.5s
+PASS PaperIIFairProducer 2.6s
+PASS PaperIINormalizedSearch 4.0s
+PASS PaperIINormalizedCleanup 6.0s
+PASS PaperIINormalizedFair 1.2s
+PASS PaperIIDynamicVerifier 8.1s
+PASS PaperIIDynamicPositive 1.7s
+PASS FirstTerminalNative 1.1s
+PASS CanonicalDeadline 1.7s
+PASS CappedSourceResult 1.5s
+PASS PhysicalSourceFlag 2.4s
+PASS StatusStrip 3.4s
+PASS GatedContinuation 2.9s
+PASS StatusSAT 1.8s
+PASS StatusRecord 1.1s
+PASS FlaggedWire 1.7s
+PASS RowPadNative 4.0s
+PASS all 29 modules in 116.3s

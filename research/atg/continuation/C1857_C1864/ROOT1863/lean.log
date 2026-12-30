@@ -1,0 +1,4 @@
+'StatusCut.adjacent_endpoint' does not depend on any axioms
+'StatusCut.transition_exists' does not depend on any axioms
+'StatusCut.no_status_vector' depends on axioms: [propext]
+'StatusCut.no_signed_pack' depends on axioms: [propext]

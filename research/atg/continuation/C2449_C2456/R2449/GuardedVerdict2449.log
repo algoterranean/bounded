@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchNativeConflict2449.guarded_stage_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchNativeConflict2449.guarded_runtime_sound' depends on axioms: [propext]
+'ATG.PaperII.BatchNativeConflict2449.guarded_runtime_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]

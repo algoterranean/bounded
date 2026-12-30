@@ -1,0 +1,4 @@
+'A1684.selected_profile_iff' does not depend on any axioms
+'A1684.and_mono' depends on axioms: [propext]
+'A1684.relative_exclusion' does not depend on any axioms
+'A1684.selected_xor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.Z2307.constant_pair_cost' does not depend on any axioms
+'ATG.Z2307.descriptor_cheaper_long' depends on axioms: [propext, Quot.sound]
+'ATG.Z2307.fixed_stream_escape' depends on axioms: [propext, Quot.sound]
+'ATG.Z2307.width_lift_sound' does not depend on any axioms
+'ATG.Z2307.activated_catalogue' does not depend on any axioms
+'ATG.Z2307.pay_transfer' does not depend on any axioms

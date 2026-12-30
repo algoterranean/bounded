@@ -1,0 +1,5 @@
+'A1282.marked_pair' depends on axioms: [propext]
+'A1282.diagonal_width' depends on axioms: [propext, Quot.sound]
+'A1282.diagonal_semantic' depends on axioms: [propext, Quot.sound]
+'A1282.diagonal_valid' depends on axioms: [propext, Quot.sound]
+'A1282.distinct_unit_conflict' depends on axioms: [propext, Quot.sound]

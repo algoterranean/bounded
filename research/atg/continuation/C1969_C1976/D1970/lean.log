@@ -1,0 +1,4 @@
+'D1970.expand_two' depends on axioms: [propext]
+'D1970.expand_projection' does not depend on any axioms
+'D1970.carrier_avoidance_barrier' does not depend on any axioms
+'D1970.elapsed_record_barrier' does not depend on any axioms

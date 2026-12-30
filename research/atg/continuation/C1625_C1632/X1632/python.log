@@ -1,0 +1,29 @@
+==== D1625/funnel.py
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+first local relative ER steps 12
+second local relative ER steps 12
+{'actual_native_code_bits': 419922, 'native_runs': 2, 'source_rows': [(0, False, True), (1, True, False)], 'joint_ER_steps': 1, 'global_relative_ER_steps': 18, 'wrong_mux_rejected': True, 'actual_repeated_NO_same_record': True}
+three arbitrary-first-query joint refutations: zero resolution steps (later empty clause)
+==== G1626/check.py
+signed raw online controls 759; strict updates 148; learned joint cells 225; incidence exact controls 180, forest 169, genuine positives 111; large-clause star 1
+==== L1630/check.py
+exact robust freeze-length controls 6552
+adaptive tiny-table controls 500
+certificate reachability budget controls 1392
+==== R1628/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+selective extension finite consistency controls 28534 actual negative tagged pair controls 2
+==== ROOT1631/check.py
+3072 finite checked witness/refutation program-menu attempts; 95 YES/417 NO exact selections; 1323 strict explicit growth prefix controls; 42 literal-clock exponent margins.
+==== Z1627/check.py
+ground core diagrams 800 essential retained leaves 1600 deleted leaves 4800
+joint Boolean equality CNF fixtures 200 truth cells 51200 opaque coherent assignments 2 opaque alias rejections 2
+==== A1629/check.py
+fair causal search 250 explicit raw positives 284 explicit raw negatives 316 clock controls 100

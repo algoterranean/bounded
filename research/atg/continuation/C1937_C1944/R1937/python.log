@@ -1,0 +1,3 @@
+150 genuine toy raw CNFs, 4642 literal branch-sequence simulations, 37 genuine accepting paths, 443 deterministic SAT self-reduction steps
+1008 numerical enumeration/history overhead comparisons
+Toy branch core verifies tiny CNFs exhaustively; general native simulator/tableau EFA argument is paper-level, not a tested full universal machine compiler.

@@ -1,0 +1,5 @@
+'Root1799.gate_type' does not depend on any axioms
+'Root1799.erased_nonce_cover' depends on axioms: [propext, Quot.sound]
+'Root1799.erased_nonce_count' depends on axioms: [propext]
+'Root1799.unsafe_after_promotion' does not depend on any axioms
+'Root1799.two_passes_contradict' does not depend on any axioms

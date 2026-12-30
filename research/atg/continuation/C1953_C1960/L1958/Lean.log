@@ -1,0 +1,4 @@
+'clippedFuel' depends on axioms: [propext]
+'inversionContradiction' does not depend on any axioms
+'prefixStep' does not depend on any axioms
+'lengthInitialProjection' does not depend on any axioms

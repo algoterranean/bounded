@@ -1,0 +1,5 @@
+'ROOT1631.represented_certificate_exists' does not depend on any axioms
+'ROOT1631.disjoint_cert' does not depend on any axioms
+'ROOT1631.cap_separates' depends on axioms: [propext, Quot.sound]
+'ROOT1631.multiplication_trace_prefix' does not depend on any axioms
+'ROOT1631.isolate_by_prefix' depends on axioms: [propext, Quot.sound]

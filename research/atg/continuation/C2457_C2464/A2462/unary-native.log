@@ -1,0 +1,8 @@
+research/atg/continuation/C2457_C2464/A2462/UnaryNative2462.lean:31:57: warning: This simp argument is unused:
+  ATG.PaperII.BinaryCNBase1071.BitsArg
+
+Hint: Omit it from the simp argument list.
+  simp [̵u̵n̵a̵r̵y̵I̵n̵p̵u̵t̵,̵e̵n̵c̵o̵d̵e̵E̵n̵v̵,̵a̵r̵g̵s̵,̵e̵n̵c̵o̵d̵e̵C̵a̵r̵,̵m̵a̵r̵k̵N̵u̵m̵_̵b̵i̵t̵s̵,̵A̵T̵G̵.̵P̵a̵p̵e̵r̵I̵I̵.̵B̵i̵n̵a̵r̵y̵C̵N̵B̵a̵s̵e̵1̵0̵7̵1̵.̵B̵i̵t̵s̵A̵r̵g̵]̵[̲u̲n̲a̲r̲y̲I̲n̲p̲u̲t̲,̲ ̲e̲n̲c̲o̲d̲e̲E̲n̲v̲,̲ ̲a̲r̲g̲s̲,̲ ̲e̲n̲c̲o̲d̲e̲C̲a̲r̲,̲ ̲m̲a̲r̲k̲N̲u̲m̲_̲b̲i̲t̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.UnaryNative2462.formed_unary_native' depends on axioms: [propext, Classical.choice, Quot.sound]

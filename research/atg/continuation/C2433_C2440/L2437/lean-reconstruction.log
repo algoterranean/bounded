@@ -1,0 +1,10 @@
+research/atg/continuation/C2433_C2440/L2437/WordQueryReconstruction.lean:26:65: warning: This simp argument is unused:
+  List.getElem?_eq_getElem h
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵a̵n̵s̵w̵e̵r̵R̵o̵w̵,̵p̵r̵e̵s̵e̵n̵t̵,̵h̵,̵v̵a̵l̵u̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵ ̵h̵]̵s̲i̲m̲p̲ ̲[̲a̲n̲s̲w̲e̲r̲R̲o̲w̲,̲ ̲p̲r̲e̲s̲e̲n̲t̲,̲ ̲h̲,̲ ̲v̲a̲l̲u̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.WordQueryReconstruction2437.reconstruct_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WordQueryReconstruction2437.reconstruct_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WordQueryReconstruction2437.arbitrary_queries_exact' depends on axioms: [propext, Quot.sound]

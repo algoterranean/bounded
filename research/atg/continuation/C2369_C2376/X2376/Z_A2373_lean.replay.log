@@ -1,0 +1,6 @@
+'A2373.slot_old_hit' does not depend on any axioms
+'A2373.old_negative_safe' does not depend on any axioms
+'A2373.live_slot_disjoint' does not depend on any axioms
+'A2373.count_escape' depends on axioms: [propext, Quot.sound]
+'A2373.cap_prefix' does not depend on any axioms
+'A2373.covered_record' does not depend on any axioms

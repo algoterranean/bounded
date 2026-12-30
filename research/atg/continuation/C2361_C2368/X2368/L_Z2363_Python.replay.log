@@ -1,0 +1,6 @@
+actual native density acceptance True seed hits 2 elapsed 76 packet bits 245092
+actual native density acceptance False seed hits 1 elapsed 47 packet bits 112622
+actual native density acceptance False seed hits 1 elapsed 48 packet bits 116302
+actual density physical packets 3 bits 474016 positive seed histories 2 bits 63840
+actual common-parameter Val checks 384 duplicate conflict records 108 distinct a 36 heavy rows emitted 35
+positive sample threshold integer rounding schedules 4140

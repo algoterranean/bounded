@@ -1,0 +1,7 @@
+'Z2083.choose_child' depends on axioms: [propext, Quot.sound]
+'Z2083.count_partition' depends on axioms: [propext, Quot.sound]
+'Z2083.singleton_good' depends on axioms: [propext, Quot.sound]
+'Z2083.no_bad_clause' depends on axioms: [propext, Quot.sound]
+'Z2083.lowMass_zeroLeaf' depends on axioms: [propext, Quot.sound]
+'Z2083.cover_with_dead' does not depend on any axioms
+'Z2083.forest_nonempty_root' depends on axioms: [propext, Quot.sound]

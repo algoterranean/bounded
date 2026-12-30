@@ -1,0 +1,10 @@
+'Z2211.structural_projection' depends on axioms: [propext]
+'Z2211.structural_omission' depends on axioms: [propext]
+'Z2211.and_positive' does not depend on any axioms
+'Z2211.or_positive_left' does not depend on any axioms
+'Z2211.nodes_paid' depends on axioms: [propext, Quot.sound]
+'Z2211.paid_record_sum' depends on axioms: [propext, Quot.sound]
+'Z2211.cube_bound' depends on axioms: [propext, Quot.sound]
+actual compositional receipt tasks: positive,negative,ambient-positive negative [51, 134, 56] malformed rejects 402 max raw bits 17179 max cert bits 7656
+actual 24-deep J certificate 21664 raw bits 226 receipt bits
+adaptive public sampled closure traces 96 joint good actual positive+negative receipt tasks 72 uniform per secret legal mass 0.75 bit leakage at most 1

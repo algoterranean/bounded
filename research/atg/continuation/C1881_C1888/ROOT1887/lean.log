@@ -1,0 +1,5 @@
+'Canonical.selected_reflection' does not depend on any axioms
+'Canonical.pi2_transfer' does not depend on any axioms
+'Canonical.least_restrict' does not depend on any axioms
+'Canonical.mask_bad_step' does not depend on any axioms
+'Canonical.failure_choice' depends on axioms: [propext, Classical.choice, Quot.sound]

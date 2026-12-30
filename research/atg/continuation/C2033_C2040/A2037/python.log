@@ -1,0 +1,4 @@
+native 1 False steps 655 rows 722 vars 230 clauses 458 rawbits 308521 width 1 3 tests 1495 sat True
+native 0 True steps 655 rows 720 vars 226 clauses 452 rawbits 298429 width 1 3 tests 810 sat True
+native 1 True steps 655 rows 720 vars 226 clauses 452 rawbits 298429 width 1 3 tests 732 sat False
+skeleton variants 277 physical steps 1101989 max 5112

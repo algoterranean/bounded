@@ -1,0 +1,3 @@
+160 marked raw CNFs; 1960 prefix queries; 2622 true lifts; 2622 comparator projections
+1200 fallback equivalence checks; 160 certified MIN fixtures; 265 genuine signed issued records; 73 unissued pre-parent signature rejections
+Real signatures test literal fixture messages, not production K checker or standard global safety.

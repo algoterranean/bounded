@@ -1,0 +1,4 @@
+'G1811.padding_group_margin' depends on axioms: [propext, Quot.sound]
+'G1811.linear_menu_margin' depends on axioms: [propext, Quot.sound]
+'G1811.core_reuse' does not depend on any axioms
+'G1811.unsafe_projects' does not depend on any axioms

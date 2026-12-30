@@ -1,0 +1,5 @@
+'classifier_correct_positive' does not depend on any axioms
+'transport_excludes_joint' does not depend on any axioms
+'joint_pivot_finite' does not depend on any axioms
+'dual_physical_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'hard_label_not_stable' does not depend on any axioms

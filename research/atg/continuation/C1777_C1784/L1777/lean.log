@@ -1,0 +1,8 @@
+SCCRollback.lean:19:4: warning: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'L1777.noBackwardErase' does not depend on any axioms
+'L1777.localNonceMargin' depends on axioms: [propext, Quot.sound]
+'L1777.replayClosed' does not depend on any axioms
+'L1777.lexicalPromotion' depends on axioms: [propext]
+'L1777.prefixBudget' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R1977,1,R,X,Compositional witness graph sampled MIN,R1969 R1929,checked feasible witness paths and polynomial local edge images,additive exact global MIN issuance; no arbitrary T2^1,R1977/NOTE.md
+D1978,1,D,X,Normalized root cofinality and squared path barrier,D1970 D1962 L1974,E exponential circuit hardness; U_FP+surj+D,genuine normalized inverse-query elapsed cofinal; no actual logarithmic squared path,D1978/NOTE.md
+Z1979,1,Z,X,Projected affine root charts and missing-output obstruction,D1970 Z1971,checked affordable actual circuit projection chart partition,exact local root search; full-rank >n projections must escape affordable charts,Z1979/NOTE.md
+G1980,1,G,ROOT X,Objective-sensitive affine period quotient,Z1971 G1972 A1973,actual weighted factors and checked low-width source,exact raw lex minimum preserved; pin-stable full factor cut and full-boundary lift,G1980/NOTE.md
+A1981,1,A,X,Proof-producing partial elimination,A1973 D1962,actual checked bounded induced-width private elimination; protected core,explicit residual algebraic provenance DAG and exact negative raw transport,A1981/NOTE.md
+L1982,1,L,X,Intermediate superpolynomial surjection hull,D1970 L1974,fixed-polynomial stretch dWPHP nonproof,one noninitial U_FP reservoir with ℓ superpoly n but all word lengths far below 2^n,L1982/NOTE.md
+ROOT1983,1,ROOT,X,General stretch nonexhaustive inverse and cofinal history boundary,D1970 D1978 L1982 L1974,HIT or exact RV∈FP; represented Gℓ surj; D for cofinality,no represented right inverse or FP list; cofinal native histories even superpoly stretch; RV equivalence,ROOT1983/NOTE.md
+X1984,1,X,ROOT,Independent proof and component audit,R1977 D1978 Z1979 G1980 A1981 L1982 ROOT1983,stated interfaces,scope review and component replay; original D unresolved,X1984/AUDIT.md

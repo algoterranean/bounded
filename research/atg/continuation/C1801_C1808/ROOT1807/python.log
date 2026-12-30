@@ -1,0 +1,2 @@
+49208 lex update controls; 1000 adaptive runs, 27365 updates, 13713 suffix erasures, 5990 late smaller-key inserts; 1280 decoder covers
+206220 bucket updates; 792 source growth exponent margins passed

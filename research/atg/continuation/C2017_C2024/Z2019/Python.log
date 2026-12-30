@@ -1,0 +1,1 @@
+{'graph_nodes': 50, 'edges': 88, 'dp_lines': 4774, 'paths': 2192, 'canonical_leaves': 9, 'leaf_duplicate': 3, 'forward': 73, 'reverse': 82, 'quotient_words': 6, 'coefficients': 765, 'direct_contractions': 480, 'prime_recover': 3, 'local_recover': 3, 'hidden_private': 6, 'forward_only_obstruction': 1, 'forged_shell': 3}

@@ -1,0 +1,4 @@
+75 actual raw CNFs, 28992 exhaustive witness checks, 170 canonical image entries
+52 certified-minimum candidates, 23 negative raw cases, 170 strict normalized revisions, 118 genuine strict-less projections, 245 Ed25519 verifications
+5 frozen final witness+ordinal range-count checks
+Toy finite formulas and worst-next descent illustrate the canonical bound; standard sampling/security/model arguments are external paper proofs.

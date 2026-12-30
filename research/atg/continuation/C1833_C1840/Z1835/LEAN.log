@@ -1,0 +1,5 @@
+'Z1835.expansion_consumes' depends on axioms: [propext, Quot.sound]
+'Z1835.solved_consumes' depends on axioms: [propext, Quot.sound]
+'Z1835.chosen_recipe_range' does not depend on any axioms
+'Z1835.local_projection_compose' does not depend on any axioms
+'Z1835.safe_negative_leaf' does not depend on any axioms

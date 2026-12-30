@@ -1,0 +1,4 @@
+'G1820.receipt_safe' does not depend on any axioms
+'G1820.actual_lift' does not depend on any axioms
+'G1820.identity_block_solution' depends on axioms: [propext]
+'G1820.semantic_label_replay' does not depend on any axioms

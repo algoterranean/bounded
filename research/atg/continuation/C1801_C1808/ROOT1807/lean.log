@@ -1,0 +1,10 @@
+'Root1807.value_bound' depends on axioms: [propext, Quot.sound]
+'Root1807.digit_increase' depends on axioms: [propext, Quot.sound]
+'Root1807.unchanged_pre_lift' depends on axioms: [propext]
+'Root1807.rank_update' depends on axioms: [propext, Quot.sound]
+'Root1807.finite_decoder_cover' depends on axioms: [propext, Quot.sound]
+Cache.lean:65:40: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root1807.bucket_tail_bound' depends on axioms: [propext, Quot.sound]
+'Root1807.bucket_update_first' depends on axioms: [propext, Quot.sound]

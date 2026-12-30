@@ -1,0 +1,3 @@
+factor contracts 1000 mutation rejects 2997
+latent policies 792 partial invalid paths 693 accepted certificate paths 792
+mass inequalities 15744

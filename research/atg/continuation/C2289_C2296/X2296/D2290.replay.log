@@ -1,0 +1,15 @@
+'D2290.dec_correct' depends on axioms: [propext, Quot.sound]
+'D2290.dec_length' depends on axioms: [propext]
+'D2290.exhausted' depends on axioms: [propext]
+'D2290.counted_step' depends on axioms: [propext, Quot.sound]
+'D2290.exact_limit' depends on axioms: [propext, Quot.sound]
+'D2290.validated_yes' does not depend on any axioms
+'D2290.inclusive_source_terminal' does not depend on any axioms
+native binary fuel 1 bits 1 source steps 1 physical elapsed 10 YES False
+native binary fuel 2 bits 2 source steps 2 physical elapsed 61 YES True
+native binary fuel 3 bits 2 source steps 2 physical elapsed 61 YES True
+native binary fuel 16 bits 5 source steps 2 physical elapsed 73 YES True
+native binary fuel 1048576 bits 21 source steps 2 physical elapsed 137 YES True
+actual binary wrapper local fixtures 10 Q bits 1473984
+actual rank-repaired binary-fuel validating source, code/history-dependent fixture 3 records 4 passes 12253960 Q bits
+early actual terminal trace 320421 clock 14491 full packet 669854 literal fuel 1048576 all shorter than fuel

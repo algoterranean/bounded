@@ -1,0 +1,66 @@
+c1128/DirectPhase1128.lean:30:26: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲o̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:30:29: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲o̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:30:32: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲o̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:30:35: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲o̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:30:38: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲o̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:30:41: warning: This simp argument is unused:
+  ho
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵R̵o̵w̵,̵f̵i̵e̵l̵d̵s̵,̵h̵d̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵h̵o̵,̵h̵c̵,̵h̵x̵]̵[̲l̲i̲f̲t̲R̲o̲w̲,̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲h̲d̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲h̲c̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:49:26: warning: This simp argument is unused:
+  search_scans
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵o̵w̵I̵n̵d̵e̵x̵,̵s̵c̵a̵n̵C̵o̵d̵e̵,̵s̵e̵a̵r̵c̵h̵_̵s̵c̵a̵n̵s̵,̵d̵e̵c̵i̵s̵i̵o̵n̵_̵s̵c̵a̵n̵s̵]̵[̲r̲o̲w̲I̲n̲d̲e̲x̲,̲ ̲s̲c̲a̲n̲C̲o̲d̲e̲,̲ ̲d̲e̲c̲i̲s̲i̲o̲n̲_̲s̲c̲a̲n̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1128/DirectPhase1128.lean:160:16: warning: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵,̵h̵s̵,̵h̵c̵]̵[̲s̲t̲e̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DirectPhase1128.liftRow_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectPhase1128.timeout_legal' depends on axioms: [propext, Quot.sound]
+'DirectPhase1128.scan_div' depends on axioms: [propext, Quot.sound]
+'DirectPhase1128.scan_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectPhase1128.phase_rows_length' depends on axioms: [propext]
+'DirectPhase1128.phaseRow_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectPhase1128.phase_code_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectPhase1128.lifted_apply_exact' depends on axioms: [propext, Quot.sound]
+'DirectPhase1128.phase_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectPhase1128.phase_step' depends on axioms: [propext, Classical.choice, Quot.sound]

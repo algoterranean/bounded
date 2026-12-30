@@ -1,0 +1,5 @@
+'L1762.firstActiveEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1762.witnessTransport' does not depend on any axioms
+'L1762.prefixEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1762.rosterBound' does not depend on any axioms
+'L1762.aliasWarning' does not depend on any axioms

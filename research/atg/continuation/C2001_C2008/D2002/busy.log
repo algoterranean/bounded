@@ -1,0 +1,2 @@
+pipeline states 1624 source states 1 fast False
+literal serialized bits 52093050 cases 3 source/target/physical steps, preprocessing cutoff, source/target exact checkpoints [48, 48, 39663, 16881, 51, 51]

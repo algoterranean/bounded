@@ -1,0 +1,6 @@
+'R1977.newKnownCandidate' does not depend on any axioms
+'R1977.someEdgeChanged' does not depend on any axioms
+'R1977.localFirstDifference' does not depend on any axioms
+'R1977.additiveStep' depends on axioms: [propext, Quot.sound]
+'R1977.budgetBound' depends on axioms: [propext, Quot.sound]
+'R1977.reconstructSafe' does not depend on any axioms

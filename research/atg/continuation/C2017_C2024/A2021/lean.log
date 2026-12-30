@@ -1,0 +1,4 @@
+'A2021.gluing_value' depends on axioms: [propext]
+'A2021.overlap' does not depend on any axioms
+'A2021.transition' does not depend on any axioms
+'A2021.xor_glue' depends on axioms: [propext]

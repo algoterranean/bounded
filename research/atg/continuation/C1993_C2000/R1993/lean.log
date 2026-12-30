@@ -1,0 +1,6 @@
+'R1993.acceptedPolarity' does not depend on any axioms
+'R1993.retrieved' does not depend on any axioms
+'R1993.unsafeVirtual' does not depend on any axioms
+'R1993.rangeCount' does not depend on any axioms
+'R1993.unionCount' does not depend on any axioms
+'R1993.freshLiteral' depends on axioms: [propext, Quot.sound]

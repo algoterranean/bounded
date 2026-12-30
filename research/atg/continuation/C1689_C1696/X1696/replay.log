@@ -1,0 +1,71 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+==== A1690
+NOTE.md: OK
+check.py: OK
+check.log: OK
+Generic.lean: OK
+lean.log: OK
+'A1690.local_to_all' does not depend on any axioms
+'A1690.protected_disjoint' does not depend on any axioms
+'A1690.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1690.extra_template_truth' does not depend on any axioms
+verified generic evaluation fixtures 768 nodes 4869 rejected false/forward-reference mutations 8330
+==== D1692
+NOTE.md: OK
+AcceptTrace.py: OK
+MachineBridge.lean: OK
+AcceptTrace.log: OK
+MachineBridge.log: OK
+replay.sh: OK
+'ATG.NCO1692.accepting_bridge' does not depend on any axioms
+'ATG.NCO1692.bounded_accepting' does not depend on any axioms
+'ATG.NCO1692.suffix_mismatch' does not depend on any axioms
+'ATG.NCO1692.clock_degree_bound' depends on axioms: [propext, Quot.sound]
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+{'actual_relation_states': 36, 'actual_transition_rows': 35640, 'genuine_nondet_paths': 62, 'accepted_paths': 1, 'tamper_rejected': 1, 'actual_resolution_rows': 1, 'capped_slack_controls': 1404}
+==== G1693
+NOTE.md: OK
+check.py: OK
+python.log: OK
+508 exact fixture histories; 4 accepted; 24 altered rows rejected; 64 sparse-index witness transports
+==== L1694
+NOTE.md: OK
+FormBridge.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+'L1694.fixed_source_iff' does not depend on any axioms
+'L1694.capped_transfer' does not depend on any axioms
+'L1694.both_signed_sv' does not depend on any axioms
+'L1694.sound_partial' does not depend on any axioms
+exact capped comparison controls 10000 common-degree finite controls 5100
+==== ROOT1695
+NOTE.md: OK
+RelativeUniversal.lean: OK
+lean.log: OK
+'ROOT1695.relative_negative' does not depend on any axioms
+'ROOT1695.relative_complete' does not depend on any axioms
+'ROOT1695.tagged_omit' does not depend on any axioms
+'ROOT1695.cut_witness_complete' does not depend on any axioms
+==== Z1691
+NOTE.md: OK
+NativeER.lean: OK
+check.py: OK
+LEAN.log: OK
+PYTHON.log: OK
+'Z1691.resolve_sound' depends on axioms: [propext]
+'Z1691.and_extension' does not depend on any axioms
+'Z1691.and_extension_reverse' depends on axioms: [propext]
+'Z1691.unchanged_nonhead' depends on axioms: [propext]
+'Z1691.write_at_head' depends on axioms: [propext]
+'Z1691.left_head_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1691.right_head_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+padded actual ER 100 certificate bits 239831 mutations 4000 rejected controls 4200 block symbol controls 27845 head flag controls 27845
+NOTE.md: OK
+RelativeUniversal.lean: OK
+lean.log: OK

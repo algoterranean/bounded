@@ -1,0 +1,3 @@
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'random_actual_witness_forced_checks': 307, 'actual_native_code_bits': 1224767, 'real_yes_witnesses': 6, 'forced_count': 2, 'proxy_genuinely_invalid': True, 'same_suffix_keys': 6, 'actual_native_runs': 2}
+{'raw_invariance_controls': 128, 'invariant_unsat_tables': 1}

@@ -1,0 +1,6 @@
+research/atg/continuation/C2417_C2424/L2421/IOUSStrictCook.lean:1:0: error: unknown module prefix 'PaperIIBinarySourceInduction1071'
+
+No directory 'PaperIIBinarySourceInduction1071' or file 'PaperIIBinarySourceInduction1071.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean

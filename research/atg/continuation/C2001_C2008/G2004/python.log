@@ -1,0 +1,4 @@
+symbolic states 713
+actual wrapper states 713 code bits 22177867 first terminal 271 packed trace bits 1316015 packed clock bits 5985 target trace bits 155
+{'trace_records': 8, 'rows': 30, 'clock': 24, 'corrupt': 49, 'lex': 3, 'native_wrapper': 1}
+Lean-crosscheck fixture 2 15 2 2 207 10

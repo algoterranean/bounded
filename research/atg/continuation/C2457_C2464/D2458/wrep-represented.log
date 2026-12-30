@@ -1,0 +1,30 @@
+WRepRepresented2458.lean:109:25: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WRepRepresented2458.lean:110:8: warning: This simp argument is unused:
+  List.getD_eq_getElem?_getD
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵j̵.̵i̵s̵L̵t̵,̵m̵a̵r̵k̵N̵u̵m̵_̵b̵i̵t̵s̵_̵e̵x̵a̵c̵t̵]̵[̲j̲.̲i̲s̲L̲t̲,̲ ̲m̲a̲r̲k̲N̲u̲m̲_̲b̲i̲t̲s̲_̲e̲x̲a̲c̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WRepRepresented2458.lean:110:35: warning: This simp argument is unused:
+  j.isLt
+
+Hint: Omit it from the simp argument list.
+  simp [List.getD_eq_getElem?_getD,j̵.̵i̵s̵L̵t̵,̵ ̲markNum_bits_exact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.WRepRepresented2458.wrep_tuple_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_tuple_decoded_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_tuple_decoded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_unary_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_unary_decoded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_seed_decoded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_unary_marked_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_seed_marked_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.rawFrame_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.rawFrame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_raw_tuple_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_raw_tuple_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WRepRepresented2458.wrep_raw_tuple_decoded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

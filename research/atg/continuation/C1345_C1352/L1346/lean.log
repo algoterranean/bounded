@@ -1,0 +1,3 @@
+'old_or_new_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_coverage_exclusions' does not depend on any axioms
+'honest_record_forces_negative_diagram_violation' does not depend on any axioms

@@ -1,0 +1,6 @@
+'FixedChecker.whole_record_bound' depends on axioms: [propext, Quot.sound]
+'FixedChecker.wrapper_safe' does not depend on any axioms
+'FixedChecker.tagged_generator_safe' does not depend on any axioms
+'FixedChecker.fixed_code_fragment' does not depend on any axioms
+'FixedChecker.fixed_code_endpoint' does not depend on any axioms
+'FixedChecker.immediate_cap' does not depend on any axioms

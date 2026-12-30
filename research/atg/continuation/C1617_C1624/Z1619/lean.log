@@ -1,0 +1,6 @@
+'CycleZ1619.false_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1619.false_cong₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1619.false_conflict' does not depend on any axioms
+'CycleZ1619.false_completed_Q' depends on axioms: [propext]
+'CycleZ1619.cut_risk_impossible' depends on axioms: [propext, Quot.sound]
+'CycleZ1619.cut_zero_conflict' depends on axioms: [propext, Quot.sound]

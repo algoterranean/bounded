@@ -1,0 +1,8 @@
+'L2262.trellis_refine' depends on axioms: [propext, Quot.sound]
+'L2262.trellis_refine_reverse' depends on axioms: [propext, Quot.sound]
+'L2262.exterior_budget' depends on axioms: [propext, Quot.sound]
+'L2262.projection_size' depends on axioms: [propext]
+'L2262.sum_bound' depends on axioms: [propext, Quot.sound]
+'L2262.some_slice' depends on axioms: [propext, Quot.sound]
+'L2262.pair_refined' does not depend on any axioms
+'L2262.point_advice' does not depend on any axioms

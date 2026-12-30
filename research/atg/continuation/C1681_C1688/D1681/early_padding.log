@@ -1,0 +1,8 @@
+{'relative_ER_steps': 12, 'actual_SAT_source_accepts_relative': True, 'wrong_explicit_fuel_rejected': True, 'wrong_transport_rejected': True, 'proof_branch_fuel0': 0, 'proof_branch_fuel1': 1}
+fuel fixture width 1 assignments 2 resolution rows 1
+fuel fixture width 2 assignments 4 resolution rows 3
+fuel fixture width 3 assignments 8 resolution rows 7
+fuel fixture width 4 assignments 16 resolution rows 15
+{'literal_trie_states': 18, 'code_bits': 472412, 'actual_native_runs': 4, 'old_truthful_bad_omitted': True, 'wrong_table_bad_witnessed': True, 'new_default_yes_positive': True, 'new_default_yes_negative': True, 'exact_relative_ER_steps': 1, 'positive_false_certificate_rejected': True}
+exact bank rows 1434 G-to-H derivations 120 H-to-G restricted proofs 120 checked weakening/resolution lines 9182
+{'actual_bank_anchors': [(2, 577, 10), (3, 12907, 63), (4, 155725, 301)], 'exact_bank_rows': 374, 'actual_resolution_rows': 1, 'relative_ER_rows': 17, 'SAT_source_relative_transport_controls': 2, 'actual_padded_code_bits': 843729, 'physical_runs': 2, 'early_source_controls': 12, 'passing_when_first_dropped': 8}

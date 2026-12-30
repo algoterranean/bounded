@@ -1,0 +1,6 @@
+'R1937.localPind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1937.branchSound' does not depend on any axioms
+'R1937.prefixStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1937.paddedBranch' depends on axioms: [propext]
+'R1937.branchCountBound' does not depend on any axioms
+'R1937.unaryCarrierNeed' does not depend on any axioms

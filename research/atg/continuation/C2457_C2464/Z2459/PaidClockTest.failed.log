@@ -1,0 +1,24 @@
+PaidClockTest.lean:16:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1500000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PaidClockTest.lean:50:14: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g : Word → Word
+hg : WRep g
+he :
+  ∀ (a : Env (prepend CanonicalClockFormed.Arg)),
+    g (encodeEnv a) = encodeCar Ty.str ((realizeCode CanonicalClockFormed.clockCode).run a)
+G : Word → Word := fun w => g (paidInput w)
+hG : WRep G
+f : Word → Bool := ControllerWordOps.eq G (nth 1)
+hf : BRep f
+b t d : ℕ
+⊢ 1 ≤ b → f (ConePack.encode [U b, U t, U d]) = true ↔ 1 ≤ b ∧ t = b ^ d
+'ATG.PaperII.BatchPhysical2459.paid_input_rep' does not depend on any axioms
+'ATG.PaperII.BatchPhysical2459.paid_input_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2459.exact_paid_clock_test' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

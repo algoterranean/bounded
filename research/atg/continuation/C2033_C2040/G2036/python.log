@@ -1,0 +1,2 @@
+formed receipt fixtures [(15, 69, 323, 'FW', 8, 3, 6, 5), (15, 69, 323, 'BW', 7, 1, 6, 5), (66, 426, 2045, 'FW', 35, 10, 22, 20), (66, 426, 2045, 'BW', 29, 2, 22, 15)]
+actual finite evaluator checks 930 proof/goal arrays 4 malformed variants 8

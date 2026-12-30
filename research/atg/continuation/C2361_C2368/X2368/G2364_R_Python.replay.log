@@ -1,0 +1,11 @@
+actual tag n 1 row 0 parameter bits 60 target bits 100 joint Val density 1/8 extra-seed joint 1/16 same-a collision 1/64
+actual tag n 1 row 1 parameter bits 60 target bits 100 joint Val density 1/4 extra-seed joint 1/8 same-a collision 1/32
+actual tag n 2 row 0 parameter bits 60 target bits 100 joint Val density 1/8 extra-seed joint 1/16 same-a collision 1/64
+actual tag n 2 row 1 parameter bits 60 target bits 100 joint Val density 1/4 extra-seed joint 1/8 same-a collision 1/32
+actual tag n 3 row 0 parameter bits 60 target bits 100 joint Val density 1/8 extra-seed joint 1/16 same-a collision 1/64
+actual tag n 3 row 1 parameter bits 60 target bits 100 joint Val density 1/4 extra-seed joint 1/8 same-a collision 1/32
+actual tag n 4 row 0 parameter bits 60 target bits 100 joint Val density 0 extra-seed joint 0 same-a collision 0
+actual tag n 4 row 1 parameter bits 60 target bits 100 joint Val density 0 extra-seed joint 0 same-a collision 0
+actual raw comparisons 896 same-a pair checks 2048 invalid cross-parameter checks 18 heavy rows 6 distinct tagged lengths 3 toy account 1/16
+actual historical native tagged NO/YES packets 2 bits 8136
+exact log-power Kt threshold checks 33

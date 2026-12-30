@@ -1,0 +1,4 @@
+820 exact raw-to-framed CNF round trips (including empty conjunction/clause)
+6560 assignment preservation controls
+14279 scaled-window inclusion controls
+8188 malformed raw inputs identified for explicit rejection

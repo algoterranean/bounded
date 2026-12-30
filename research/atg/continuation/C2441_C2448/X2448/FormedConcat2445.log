@@ -1,0 +1,4 @@
+'ATG.PaperII.FormedConcat2445.rowStream_length' depends on axioms: [propext]
+'ATG.PaperII.FormedConcat2445.concatStage_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedConcat2445.concatBound_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedConcat2445.concatTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.SevenAcceptance2455.I4_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.U3_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.I4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.U1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SevenAcceptance2455.U3' depends on axioms: [propext, Classical.choice, Quot.sound]

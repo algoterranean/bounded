@@ -1,0 +1,1 @@
+{'fixtures': 80, 'compatible': 55, 'quotient_exhaust': 80, 'joint_lifts': 57, 'forward': 55, 'monotone': 315, 'strict': 114, 'independent_fail': 1, 'repeat_conflict': 1, 'cross_conflict': 1, 'actual_shells': 3, 'actual_observation': 8, 'prime_joint': 1, 'hard_image': 1, 'hard_image_rank': 1, 'phase_only': 3, 'affine_label_checks': 17, 'long_label_rank': 2}

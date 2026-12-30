@@ -1,0 +1,13 @@
+'ATG.PaperII.SevenTrueOpen2418.pcm_true_sharp_positive_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.U1_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.U1_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.U1_bare_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.U1_bare_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.I2_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.I2_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.I2_bare_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.I2_bare_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.model_code_extensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SevenTrueOpen2418.alias_independent_of_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

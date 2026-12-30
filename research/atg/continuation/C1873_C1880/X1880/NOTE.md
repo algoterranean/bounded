@@ -1,0 +1,10 @@
+# X1880 — Final audit summary
+
+This is a local independent audit of the seven C1873–C1879 notes and fresh finite/Lean controls, with detailed mathematical review in AUDIT.md. G1876 is a self-replay of my assigned G track, separately independently audited by root; other tracks checked against their exact stated assumptions.
+
+Most significant results are ROOT1879's equivalence of full fixed-checker induction with several explicit truth-mask/witness-collection properties, and R1873's single persistent minimum-demand characterization (all over fixed q,K and checked actual raw interfaces). These sharpen the missing positive-model construction criterion without establishing that such a model exists. R1873 additionally requires full induction of models with actual fixed-paid internally correct ordinary FP SAT solver; neither unconditional conventional independence nor a fixed ordinary solver is obtained.
+
+Other tracks refine actual source-specific geometry/profile/record compilers. No unrestricted W coverage, external/internal exponent equivalence, or standard-complexity-only independence is demonstrated. All actual cryptographic margins and model-building interfaces remain explicit.
+
+Lean fresh replay includes 38 named declarations (R1873 5, D1874 5, Z1875 6, G1876 7, A1877 5, L1878 6, ROOT1879 4). A1877 originally printed one declaration; a temporary separate copy prints all five. No source alterations for the audit. All named declarations use no sorryAx; only the ordinary propext, Quot.sound, Classical.choice occur where shown, and numerous declarations are axiom-free. The independent Python fixtures for all seven tracks exited zero. These finite controls are not a complete native compiler, proof-theoretic, cryptographic, or model-theoretic verification.
+All seven final manifests were verified (35 listed artifacts). See MANIFESTS.log. No substantive mathematical correction arose; the D1874 conference citation title was flagged as a minor bibliographic wording correction. No commits or pushes.

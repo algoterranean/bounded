@@ -1,0 +1,6 @@
+'R2033.stableWitness' does not depend on any axioms
+'R2033.failedTranscriptNoRepeat' does not depend on any axioms
+'R2033.finiteClassBound' does not depend on any axioms
+'R2033.indexDrop' depends on axioms: [propext]
+'R2033.successiveIndexDrop' depends on axioms: [propext, Quot.sound]
+'R2033.rankPhaseSum' does not depend on any axioms

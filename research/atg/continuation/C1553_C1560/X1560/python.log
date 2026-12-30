@@ -1,0 +1,15 @@
+==== A1558/check.py
+exclusion/prune cases 984884 SAT entry removals 458934 raw disjunction controls 480 complete adversarial runs 1440
+==== D1553/factory.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+==== G1554/check.py
+exact compatibility=520; compatible fibres=284; dense masks=284; quotient both directions=406; descending quotient controls=576
+==== L1557/check.py
+bucket first-valid products: 254
+unguarded negative flag countercontrols: 1022
+==== ROOT1559/check.py
+projection 900 bias 475 affine hits 1050 sound pruning 501
+PASS 300 exact parametric residual controls (160 controllable); 375 independent-row Hall tests, 1 shared-bit barrier; 800 actual marked raw compiler cases, 200 true-condition transports, 522 negative branch projections; 112752 native rows, 12 actual first terminals
+masked-OR deletion truth controls 52
+all Boolean restriction pruning terminal controls 6200 intermediate states 16016
+witness-state deletion transfer controls 124

@@ -1,0 +1,11 @@
+'Z2219.case_relative_negative' does not depend on any axioms
+'Z2219.case_positive_lift' does not depend on any axioms
+'Z2219.absolute_holonomy_leaf' does not depend on any axioms
+'Z2219.mixed_case_omission' does not depend on any axioms
+'Z2219.list_node_bound' depends on axioms: [propext, Quot.sound]
+'Z2219.variadic_paid' depends on axioms: [propext, Quot.sound]
+'Z2219.common_cap6' depends on axioms: [propext, Quot.sound]
+original G2212 exact raw HOL leaves 2 actual raw Val labels 2048
+original raw random affine networks 27 positive 16 negative 11 bad guards 44 max selected rows 3
+mixed case actual projections 3 positive branch lift 1 absolute mixed case certificate 1 shared-case root bits 9952 cert bits 403 nested raw bits 35941 nested cert bits 15684
+explicit shared selector raw truth checks 32

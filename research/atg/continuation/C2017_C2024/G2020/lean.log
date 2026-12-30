@@ -1,0 +1,8 @@
+'G2020.resolution_sound' depends on axioms: [propext, Quot.sound]
+'G2020.weakening_sound' does not depend on any axioms
+'G2020.copy_definition' does not depend on any axioms
+'G2020.prefix_definition' does not depend on any axioms
+'G2020.prefix_falsity' does not depend on any axioms
+'G2020.trans_copy' does not depend on any axioms
+'G2020.no_record_transport' does not depend on any axioms
+'G2020.yes_record_transport' does not depend on any axioms

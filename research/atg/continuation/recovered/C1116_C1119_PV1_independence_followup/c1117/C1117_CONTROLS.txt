@@ -1,0 +1,2 @@
+11200 actual finite CNF witness projection checks; 600 finite helped-preservation controls
+1538 finite neighborhood/escape controls

@@ -1,0 +1,11 @@
+research/atg/continuation/C2425_C2432/ROOT2431/FullNumericAdvice.lean:73:13: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.AdviceNative2431.PolyMag.constant' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.PolyMag.add' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.code_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.seed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.core_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.formed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.represented_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.small_index' depends on axioms: [propext, Classical.choice, Quot.sound]

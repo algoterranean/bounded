@@ -1,0 +1,2 @@
+'ATG.PaperII.RawGuard2461.familyTerm_prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.injectTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

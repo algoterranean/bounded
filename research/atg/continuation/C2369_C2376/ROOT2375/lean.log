@@ -1,0 +1,7 @@
+'Root2375.finiteSubstitute' does not depend on any axioms
+'Root2375.subsetLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2375.finiteListAvoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2375.probesAllFail' depends on axioms: [propext, Quot.sound]
+'Root2375.probesYesSound' depends on axioms: [propext]
+'Root2375.sharedRawWitness' does not depend on any axioms
+'Root2375.matrixFromFixedRecord' does not depend on any axioms

@@ -1,0 +1,1 @@
+{'fixtures': 18, 'actual_reifications': 36, 'checked_records': 1344, 'demand_lifts': 43, 'negative_rail_lifts': 18, 'minimum_rail_lifts': 25, 'protected_rejects': 43, 'signature_checks': 36, 'indirect_lifts': 43}

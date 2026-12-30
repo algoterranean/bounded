@@ -1,0 +1,1 @@
+{'fixtures': 22, 'lines': 25629, 'goals': 5147, 'comparators': 22, 'tail_blocks': 209, 'prefix_units': 292, 'forged_reject': 22} stage receipts Counter({'literal_support': 6222, 'lines': 2819, 'goals': 1034, 'proofs': 88, 'split': 50, 'gates': 13, 'long': 4})

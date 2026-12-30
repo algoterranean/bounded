@@ -1,0 +1,114 @@
+Cycle 1098 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Prior manifests: 6668 + 6 + 11 + 13 + 20 files verified; zero failures. Python control replay exact byte match.
+14 newly replayed modules, 92 theorem declarations, 143 explicit named declaration lines.
+Target dependency DAG replay:
+PASS GeoLOCBoundedMin1098 0 (431/444 elapsed 2.8s)
+PASS PaperIVChartInvariant1098 0 (432/444 elapsed 2.9s)
+PASS PaperIVMCVPStandardGate1098 0 (433/444 elapsed 3.1s)
+PASS PaperIVMCVPDNFEdges1098 0 (434/444 elapsed 3.7s)
+PASS PaperIVMCVPTaggedBoundary1098 0 (435/444 elapsed 5.4s)
+PASS PaperIVMCVPDNFChart1098 0 (436/444 elapsed 6.0s)
+PASS PaperIVMCVPGeometricSentence1098 0 (437/444 elapsed 10.0s)
+PASS PaperIVMCVPGeometricIndependence1098 0 (438/444 elapsed 12.6s)
+PASS PaperIVChartConverse1098 0 (439/444 elapsed 12.7s)
+PASS PaperIVMCVPGeometricScope1098 0 (440/444 elapsed 13.2s)
+PASS PaperIVGeometricEquivalence1098 0 (441/444 elapsed 14.8s)
+PASS PaperIVMCVPProperStage1098 0 (442/444 elapsed 17.8s)
+PASS PaperIVGeometricProofStrength1098 0 (443/444 elapsed 18.2s)
+PASS PaperIVMCVPProperUnion1098 0 (444/444 elapsed 21.3s)
+DONE 444 FAILED 0 PENDING 0 seconds 21.3
+New module diagnostics:
+--- GeoLOCBoundedMin1098.log
+'ATG.GeoLOCBoundedMin1098.attain_sem' depends on axioms: [propext, Quot.sound]
+'ATG.GeoLOCBoundedMin1098.minimumAttained_sem' depends on axioms: [propext, Quot.sound]
+'ATG.GeoLOCBoundedMin1098.min_implies_local' depends on axioms: [propext, Quot.sound]
+'ATG.GeoLOCBoundedMin1098.min_implies_rank' depends on axioms: [propext, Quot.sound]
+--- PaperIVChartConverse1098.log
+'ATG.PaperIVChartConverse1098.trace_total_exact_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVChartConverse1098.trace_total_literal_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVChartInvariant1098.log
+'ATG.PaperIVChartInvariant1098.stage_formula_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVChartInvariant1098.trace_stage_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVChartInvariant1098.project_chart' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVChartInvariant1098.chart_witness_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVGeometricEquivalence1098.log
+'ATG.PaperIVGeometricEquivalence1098.TV0_implies_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVGeometricEquivalence1098.geometric_iff_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVGeometricProofStrength1098.log
+'ATG.PaperIVGeometricProofStrength1098.geometric_independent_any_proper_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVGeometricProofStrength1098.geometric_provable_iff_MCVP_of_V0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVGeometricProofStrength1098.geometric_exact_proof_strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVGeometricProofStrength1098.TV0_proves_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVGeometricProofStrength1098.geometric_proves_MCVP' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVMCVPDNFChart1098.log
+'ATG.PaperIVMCVPDNFChart1098.init_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPDNFChart1098.init_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPDNFChart1098.init_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPDNFChart1098.actual_chart_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPDNFChart1098.tv0_chart_evaluator' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVMCVPDNFEdges1098.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIVMCVPDNFEdges1098.lean:188:0: warning: automatically included section variable(s) unused in theorem `ATG.PaperIVMCVPDNFEdges1098.clause_two`:
+  HV
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit HV in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/PaperIVMCVPDNFEdges1098.lean:201:0: warning: automatically included section variable(s) unused in theorem `ATG.PaperIVMCVPDNFEdges1098.clause_single`:
+  HV
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit HV in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.PaperIVMCVPDNFEdges1098.A_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPDNFEdges1098.O_sem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPDNFEdges1098.A_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPDNFEdges1098.O_exact' depends on axioms: [propext, Quot.sound]
+--- PaperIVMCVPGeometricIndependence1098.log
+'ATG.PaperIVMCVPGeometricIndependence1098.geometric_independent_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- PaperIVMCVPGeometricScope1098.log
+'ATG.PaperIVMCVPGeometricSentence1098.geometricSentence_closed' does not depend on any axioms
+--- PaperIVMCVPGeometricSentence1098.log
+'ATG.PaperIVMCVPGeometricSentence1098.geometry_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPGeometricSentence1098.closed_sentence_semantics' depends on axioms: [propext, Quot.sound]
+'ATG.PaperIVMCVPGeometricSentence1098.actual_emitted_rank_gate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPGeometricSentence1098.exact_total_iff_semantic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPGeometricSentence1098.literal_geometric_implies_TV0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPGeometricSentence1098.literal_geometric_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- PaperIVMCVPProperStage1098.log
+'ATG.PaperIVMCVPProperStage1098.geometric_independent_all_proper_stages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPProperStage1098.geometric_independent_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVMCVPProperUnion1098.log
+'ATG.PaperIVMCVPProperUnion1098.geometric_independent_proper_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- PaperIVMCVPStandardGate1098.log
+'ATG.PaperIVMCVPStandardGate1098.standard_gate_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- PaperIVMCVPTaggedBoundary1098.log
+'ATG.PaperIVMCVPTaggedBoundary1098.standard_tagged_rank_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPTaggedBoundary1098.tagged_rank_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperIVMCVPTaggedBoundary1098.tagged_rank_total_iff_gate_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperIVMCVPTaggedBoundary1098.tagged_rank_implies_TV0' depends on axioms: [propext, Classical.choice, Quot.sound]

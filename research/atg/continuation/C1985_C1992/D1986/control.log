@@ -1,0 +1,2 @@
+{'proofs': 426, 'lines': 61052, 'goals': 37851, 'literal_support': 136519, 'peel': 150, 'complete': 6, 'long': 11, 'gates': 65, 'split': 97} forged pivot rejected
+constant branches and dense inverse checked; totals {'proofs': 429, 'lines': 61058, 'goals': 37854, 'literal_support': 136523, 'peel': 150, 'complete': 6, 'long': 11, 'gates': 65, 'split': 97}

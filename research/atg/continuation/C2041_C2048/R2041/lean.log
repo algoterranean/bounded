@@ -1,0 +1,6 @@
+'R2041.phasePrior' does not depend on any axioms
+'R2041.freshLevel' does not depend on any axioms
+'R2041.survivalStep' depends on axioms: [propext, Quot.sound]
+'R2041.selectedSum' depends on axioms: [propext, Quot.sound]
+'R2041.positiveMass' depends on axioms: [propext, Quot.sound]
+'R2041.staleGuard' does not depend on any axioms

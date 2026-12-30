@@ -1,0 +1,43 @@
+Safe.lean:98:63: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵p̵i̵c̵k̵,̵h̵,̵h̵e̵]̵s̲i̲m̲p̲ ̲[̲p̲i̲c̲k̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Safe.lean:98:65: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵p̵i̵c̵k̵,̵h̵,̵h̵e̵]̵s̲i̲m̲p̲ ̲[̲p̲i̲c̲k̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Safe.lean:132:6: warning: This simp argument is unused:
+  show ¬(1 ≤ n + 1 ∧ n + 1 < 1 + n) by omega
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵[̵s̵h̵o̵w̵ ̵¬̵(̵1̵≤̵n̵+̵1̵ ̵∧̵ ̵n̵+̵1̵<̵1̵+̵n̵)̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵H̵]̵s̲i̲m̲p̲ ̲[̲H̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2180.safe_row_apply' depends on axioms: [propext]
+'ATG.G2180.safe_read_apply' depends on axioms: [propext]
+'ATG.G2180.safe_native_row' depends on axioms: [propext]
+'ATG.G2180.safe_copy_pair' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.odd_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.paired_bit_fields' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.paired_wall_first' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.raw_bit_field' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.raw_wall' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.paired_compare_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.selected_eq' depends on axioms: [propext, Quot.sound]
+'ATG.G2180.eraseN_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.erase_forward_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.erase_blank_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.erased_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.erased_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.back_erased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.back_stop_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2180.safe_fixed' depends on axioms: [propext]
+'ATG.G2180.safe_map_keep' depends on axioms: [propext]
+'ATG.G2180.safe_map_changed' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'G1956.repeated_pinned' does not depend on any axioms
+'G1956.prefix_min_excludes' does not depend on any axioms
+'G1956.exact_terminal' does not depend on any axioms
+'G1956.distinct_residual' does not depend on any axioms
+'G1956.guard_reach' depends on axioms: [propext, Classical.choice, Quot.sound]

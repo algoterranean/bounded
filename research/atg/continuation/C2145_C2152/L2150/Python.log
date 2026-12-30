@@ -1,0 +1,1 @@
+{'graph_rows': 15552, 'product_edges': 31108, 'may_labels': 92, 'must_labels': 4, 'graph_path_controls': 1296, 'actual_Q1': 8, 'actual_Q2': 8, 'physical_steps': 112, 'raw_clauses': 184, 'optional_supersets': 168, 'raw_bits': 19886, 'canonical_bits': 392, 'projected_challenges': 8, 'yes_lifts': 4, 'no_lifts': 4, 'distinct_literal_pairs': 12}

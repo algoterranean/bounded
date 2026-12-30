@@ -1,0 +1,10 @@
+GridConsume2469.lean:61:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GridConsume2469.lean:61:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GridConsume2469.lean:61:63: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PaperII.GridExtract2469.consume' depends on axioms: [propext, Classical.choice, Quot.sound]

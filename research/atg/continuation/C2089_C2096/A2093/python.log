@@ -1,0 +1,6 @@
+chain 3 dense False global rank 3 expanded final True path (False, 2, 16, 6) tree (False, 2, 49, 5)
+chain 3 dense True global rank 2 expanded final True path (False, 2, 16, 6) tree (False, 2, 65, 5)
+chain 5 dense False global rank 5 expanded final False path (False, 2, 28, 10) tree (False, 3, 121, 9)
+chain 5 dense True global rank 4 expanded final False path (False, 3, 40, 10) tree (False, 3, 143, 9)
+random affine controls 25 sat 13 path local 25 tree local 72 recurrences 81
+large dimensional numerical DP only 64 cut width 2

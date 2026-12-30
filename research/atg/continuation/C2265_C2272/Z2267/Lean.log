@@ -1,0 +1,6 @@
+'Z2267.shift_preserves' does not depend on any axioms
+'Z2267.component_projection' depends on axioms: [Quot.sound]
+'Z2267.mixed_bank_or' depends on axioms: [propext]
+'Z2267.bank_omitted' does not depend on any axioms
+'Z2267.paid_record' depends on axioms: [propext, Quot.sound]
+'Z2267.common_paid_cap' depends on axioms: [propext, Quot.sound]

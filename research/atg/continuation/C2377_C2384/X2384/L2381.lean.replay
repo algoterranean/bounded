@@ -1,0 +1,6 @@
+'ATG.L2381.cell_cons' does not depend on any axioms
+'ATG.L2381.cell_no_write' depends on axioms: [propext]
+'ATG.L2381.cell_skip' depends on axioms: [propext]
+'ATG.L2381.last_write_unique' does not depend on any axioms
+'ATG.L2381.cell_replay' depends on axioms: [propext]
+'ATG.L2381.toggle_prefix' does not depend on any axioms

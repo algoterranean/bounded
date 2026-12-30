@@ -1,0 +1,4 @@
+actual cert delayed permit controls 100 true record highs 34 valid permits 100 bounded progress permits 16
+actual current membership acceptance Q 3 16674 steps 17
+actual reserved slots terminal controls [[(True, 0, 165), (False, 2, 589), (False, 2, 265)], [(True, 0, 165), (True, 1, 377), (False, 2, 265)]]
+actual reserved final NO Q records 2 bits 4372488 ordered evals 6 grammar multiplies 14892 direct bits 13117464

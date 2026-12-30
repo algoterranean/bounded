@@ -1,0 +1,9 @@
+'D2266.local_fiber_exact' does not depend on any axioms
+'D2266.leaf_good_exact' does not depend on any axioms
+'D2266.list_max_exists' depends on axioms: [propext, Quot.sound]
+'D2266.sum_bound' depends on axioms: [propext, Quot.sound]
+'D2266.local_slice_average' depends on axioms: [propext, Quot.sound]
+'D2266.choose_local_merge' depends on axioms: [Classical.choice]
+'D2266.tree_width_refine' depends on axioms: [propext, Quot.sound]
+'D2266.low_event_budget' depends on axioms: [propext, Quot.sound]
+'D2266.successful_gap' depends on axioms: [propext, Quot.sound]

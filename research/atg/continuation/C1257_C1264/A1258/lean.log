@@ -1,0 +1,4 @@
+'A1258.tower_mono' does not depend on any axioms
+'A1258.tower_comp' depends on axioms: [propext]
+'A1258.growing_depth_safe' depends on axioms: [propext, Quot.sound]
+'A1258.tower_bound_transport' depends on axioms: [propext]

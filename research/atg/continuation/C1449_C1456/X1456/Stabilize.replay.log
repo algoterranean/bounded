@@ -1,0 +1,3 @@
+'ROOT1455.bounded_monotone_stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1455.eventually_avoids' does not depend on any axioms
+'ROOT1455.retain_half_mass' depends on axioms: [propext, Quot.sound]

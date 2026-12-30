@@ -1,0 +1,6 @@
+'Cycle1183.it_add' does not depend on any axioms
+'Cycle1183.it_mono' does not depend on any axioms
+'Cycle1183.it_double' depends on axioms: [propext, Quot.sound]
+'Cycle1183.shifted_window' does not depend on any axioms
+'Cycle1183.exponential_obstruction' depends on axioms: [propext, Quot.sound]
+'Cycle1183.domination_iterations' depends on axioms: [propext]

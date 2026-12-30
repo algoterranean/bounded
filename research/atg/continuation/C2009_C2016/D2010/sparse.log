@@ -1,0 +1,2 @@
+sparse source states 255 serialized bits 193037
+native sparse cases 45 input bits 3345 output bits 39546 actual source steps 164699 max steps 11419 forward Val checks 232 backward satisfying transports 82

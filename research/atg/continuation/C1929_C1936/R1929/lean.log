@@ -1,0 +1,5 @@
+'R1929.packStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1929.retainedSafe' does not depend on any axioms
+'R1929.boundedContinuation' does not depend on any axioms
+'R1929.halfTransition' depends on axioms: [propext, Quot.sound]
+'R1929.ambientStatusAgreement' does not depend on any axioms

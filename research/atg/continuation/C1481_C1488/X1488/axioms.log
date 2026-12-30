@@ -1,0 +1,18 @@
+'conserveTransfer' depends on axioms: [propext, Quot.sound]
+'retainedPacket' depends on axioms: [propext, Quot.sound]
+'cancelPair' depends on axioms: [propext, Quot.sound]
+'progressBound' depends on axioms: [propext, Quot.sound]
+'Z1485.unique_near_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1485.different_decode_rank_gap' depends on axioms: [propext, Quot.sound]
+'Z1485.identical_decoded_inputs' depends on axioms: [Quot.sound]
+'Z1485.finite_decoding_equation' does not depend on any axioms
+'Z1485.clean_block_from_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Root1487Proof.physical_clause_expr' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SignedParity1486.flat_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SignedParity1486.signature_inverse' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.unsignature_inverse' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.flip_first' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.flip_second' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.flip_third' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.closing_parity' does not depend on any axioms
+'ATG.PaperII.SignedParity1486.lookup_sound' depends on axioms: [propext, Quot.sound]

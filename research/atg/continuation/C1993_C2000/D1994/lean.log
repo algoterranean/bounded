@@ -1,0 +1,8 @@
+'D1994.packed_injective' depends on axioms: [propext, Quot.sound]
+'D1994.packed_other_unchanged' depends on axioms: [propext, Quot.sound]
+'D1994.packed_right_offset' depends on axioms: [propext, Quot.sound]
+'D1994.packed_left_offset' depends on axioms: [propext, Quot.sound]
+'D1994.paired_right' depends on axioms: [propext, Quot.sound]
+'D1994.paired_left' depends on axioms: [propext, Quot.sound]
+'D1994.next_block_capacity' does not depend on any axioms
+'D1994.quadratic_bound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.PaperII.FormedStrictCook2454.boundedTest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.liftedBound_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.formed_of_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.formed_builder_from_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.U3_of_physical_builder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedStrictCook2454.I4_of_physical_builder' depends on axioms: [propext, Classical.choice, Quot.sound]

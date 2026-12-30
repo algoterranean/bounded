@@ -1,0 +1,5 @@
+'G1916.strict_pred' depends on axioms: [propext, Quot.sound]
+'G1916.repair_count' depends on axioms: [propext]
+'G1916.neg_first_count' depends on axioms: [propext, Quot.sound]
+'G1916.speculative_not_fresh' does not depend on any axioms
+'G1916.speculative_pair_not_fresh' does not depend on any axioms

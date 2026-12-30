@@ -1,0 +1,7 @@
+'ROOT2231.merge_bags' depends on axioms: [propext]
+'ROOT2231.preserve_local' does not depend on any axioms
+'ROOT2231.hybrid_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2231.sum_termwise' depends on axioms: [propext, Quot.sound]
+'ROOT2231.tag_error_bound' does not depend on any axioms
+'ROOT2231.verified_bag_seed' does not depend on any axioms
+'ROOT2231.extraction_overlap' depends on axioms: [propext, Quot.sound]

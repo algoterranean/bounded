@@ -1,0 +1,3 @@
+'ATG.PaperII.InitSelector2453.initPortTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.InitSelector2453.syntheticTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.InitSelector2453.initBitTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+PASS: 276640 superlog scale comparisons; 10000 actual hint encodings; 6400 helped finite-portfolio equivalences.

@@ -1,0 +1,6 @@
+'R2057.survivalStep' depends on axioms: [propext, Quot.sound]
+'R2057.threeConditional' depends on axioms: [propext, Quot.sound]
+'R2057.winningForcesHidden' depends on axioms: [propext, Quot.sound]
+'R2057.hiddenValid' does not depend on any axioms
+'R2057.sameRawInherits' does not depend on any axioms
+'R2057.absorbedEither' depends on axioms: [propext, Quot.sound]

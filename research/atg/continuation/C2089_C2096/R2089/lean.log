@@ -1,0 +1,8 @@
+'R2089.noLiteralSelfMatch' depends on axioms: [propext, Quot.sound]
+'R2089.continuationUnsat' does not depend on any axioms
+'R2089.earlyTransfer' does not depend on any axioms
+'R2089.lateSpecialize' does not depend on any axioms
+'R2089.localFirstHit' depends on axioms: [propext]
+'R2089.fixedYesTransfer' does not depend on any axioms
+'R2089.repeatedPair' does not depend on any axioms
+'R2089.encodingUnsat' does not depend on any axioms

@@ -1,0 +1,6 @@
+'L2086.even_nonzero_two' depends on axioms: [propext, Quot.sound]
+'L2086.collision_blocks_sign' does not depend on any axioms
+'L2086.guarded_collision' does not depend on any axioms
+'L2086.padding_disjoint' does not depend on any axioms
+'L2086.count_avoid' depends on axioms: [propext, Quot.sound]
+'L2086.rank_threshold' depends on axioms: [propext, Quot.sound]

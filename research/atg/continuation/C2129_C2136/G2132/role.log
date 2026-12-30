@@ -1,0 +1,33 @@
+BitDAG.lean:402:16: warning: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵a̵p̵p̵e̵n̵d̵]̵ ̵at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2132.readGoalRefs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.packetGoalRefs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.actual_wire_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.bitsNat_append' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.serialFields_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.serialFields_numeric' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.serialFields_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.readFields_exact' depends on axioms: [propext]
+'ATG.G2132.equal_word_numeric' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.readBitRows_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.packetBitRows_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.bitsGoals_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.bitsNat_mask_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.dec_enc' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.decode_rows' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.actual_bit_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.charge_mono' does not depend on any axioms
+'ATG.G2132.one_charge' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.two_charge' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.bitVisit_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.eqScan_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.findBits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2132.encRows_get' depends on axioms: [propext]
+'ATG.G2132.resultFit_append' depends on axioms: [propext]
+'ATG.G2132.fit_valid' depends on axioms: [propext, Quot.sound]
+'ATG.G2132.bitAdd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

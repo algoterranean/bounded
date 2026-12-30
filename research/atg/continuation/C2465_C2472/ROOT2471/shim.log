@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2471.entry_state' depends on axioms: [propext]
+'ATG.PaperII.BatchPhysical2471.exit_state' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.exit_answer' depends on axioms: [propext]

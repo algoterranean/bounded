@@ -1,0 +1,1 @@
+{'fixtures': 6, 'compound_neg': 24, 'compound_min': 18, 'base_min': 9, 'sel_min': 5, 'actual_raw_bits': 380865, 'actual_less_bits': 960852, 'proof_bits': 2138624, 'mask_checks': 42, 'actual_lifts': 713, 'ambient_counterexamples': 356, 'signature_checks': 2124, 'first_switch_checks': 359, 'wrong_proofs_rejected': 42}

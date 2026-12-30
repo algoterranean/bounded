@@ -1,0 +1,5 @@
+'L2294.no_bad_cover' does not depend on any axioms
+'L2294.passing_implies_cover' does not depend on any axioms
+'L2294.cap_or_terminal_carrier' does not depend on any axioms
+'L2294.insufficient_live' depends on axioms: [propext, Quot.sound]
+'L2294.terminal_at_boundary' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,51 @@
+=== R2337 ===
+'R2337.actual_owner_obstruction' does not depend on any axioms
+'R2337.no_paid_cover' does not depend on any axioms
+'R2337.bounded_charge' depends on axioms: [propext, Quot.sound]
+'R2337.rank_capacity' depends on axioms: [propext, Quot.sound]
+'R2337.sound_support' does not depend on any axioms
+'R2337.complete_reduction' does not depend on any axioms
+'R2337.weighted_rank_increment' depends on axioms: [propext, Quot.sound]
+=== D2338 ===
+'D2338.projected_subset' does not depend on any axioms
+'D2338.inverse_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2338.finite_fiber_bound' depends on axioms: [propext, Quot.sound]
+'D2338.genuine_success_decoded' does not depend on any axioms
+'D2338.capped_retrieval_sound' does not depend on any axioms
+'D2338.clock_product' depends on axioms: [propext]
+=== Z2339 ===
+'Z2339.copyPrefix' depends on axioms: [propext, Quot.sound]
+'Z2339.clearSpare' depends on axioms: [propext, Quot.sound]
+'Z2339.exactTail' depends on axioms: [propext, Quot.sound]
+'Z2339.fixedProjection' does not depend on any axioms
+'Z2339.stableWitnessProjection' does not depend on any axioms
+'Z2339.noToYesGain' does not depend on any axioms
+=== G2340 ===
+'ATG.G2340.mode_paid' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.heavy_detected' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.monotone_gain' depends on axioms: [propext, Quot.sound]
+'ATG.G2340.bounded_steps' does not depend on any axioms
+'ATG.G2340.exact_atom_bound' does not depend on any axioms
+'ATG.G2340.first_witness_stable' does not depend on any axioms
+=== A2341 ===
+'A2341.fair_bet' depends on axioms: [propext]
+'A2341.success_gain' depends on axioms: [propext]
+'A2341.exponent_margin' depends on axioms: [propext, Quot.sound]
+'A2341.packed_joint_budget' depends on axioms: [propext, Quot.sound]
+'A2341.omitted_under_lift' does not depend on any axioms
+'A2341.negative_reply_local' does not depend on any axioms
+=== L2342 ===
+'L2342.failure_in_image' does not depend on any axioms
+'L2342.failure_card' depends on axioms: [propext, Quot.sound]
+'L2342.success_half' depends on axioms: [propext, Quot.sound]
+'L2342.hitting_finder' does not depend on any axioms
+'L2342.distinct_extra_seed' does not depend on any axioms
+=== ROOT2343 ===
+'Root2343.inverseHardLength' depends on axioms: [propext, Quot.sound]
+'Root2343.paidExponent' depends on axioms: [propext, Quot.sound]
+'Root2343.largerChild' depends on axioms: [propext, Quot.sound]
+'Root2343.approximateChoice' depends on axioms: [propext, Quot.sound]
+'Root2343.greedyStep' depends on axioms: [propext, Quot.sound]
+'Root2343.cumulativePositive' depends on axioms: [propext]
+'Root2343.verifiedOutput' does not depend on any axioms
+'Root2343.hardFamilyContradiction' does not depend on any axioms

@@ -1,0 +1,55 @@
+# ATG Cycle 1186 — compact self-reference yields a stronger all-code refuter lower bound
+
+## Main result
+For each sufficiently large numerical fixed degree s, an externally correct witnessed native SAT refuter r_s on all legal machine codes must pay a stronger resource tradeoff than C1178 when the description of r_s is compact in s. In particular no fixed uniform algorithm H(s,e) can perform this task for all sufficiently large s in
+  2^{o(s log s)} (|e| + log(s+2) + 2)^{O(s)}
+time, with s input in binary. Equivalently, for polylog-size refuter descriptions and multiplicative clock constants polynomial in s, the required polynomial exponent is Omega(s log s / log log s), not merely Omega(s).
+
+This is an unconditional *resource implication* for genuine refuters, not an ordinary PV1 nonproof. It is compatible with exponential-secure OWF (C1170 actual refuter takes 2^{O(s log s)} poly(|e|)). It sharply narrows a possible uniform proof-to-refuter route to B8.
+
+## 1. Replace the expensive threshold code in C1178
+Read the actual C1178 note. Its prefix cutoff used O(s) finite states, so e's length was polynomial in |r_s|+s. That is sufficient for the earlier optimal multiplicative overhead bound for fixed code exponent, but weaker for degree-dependent exponents. The exact native source is PaperI.lean (pinned public revision a43302e52ce6fe3a8eaac525bddbfa85df1fcf55; also in C1130 archive). The native search machine has read-only input (four scanned symbols, including left/right walls), two work tapes of trits, and one write-only bit output. All 36 scan rows per live state are emitted explicitly; destination uses width bit_length(q+1), with 6 two-bit action fields, unary q header and marker. Physical transitions access their rule directly; serial code size and physical elapsed time are different resources.
+
+We constructed a real finite-table compact prefix scanner (compact_prefix.py). For a numerical cutoff N, load only its ell=bit_length(N) binary digits LSB-first onto a work tape between two sentinel trits. Each input symbol subtracts one by native borrow and rewind; if right input wall is reached before an underflow, choose the short branch, otherwise choose long. The two cleanup paths clear the used counter cells, reset both work heads and input head to their native origins, and leave output blank. The actual state count is 5 ell + 15 (with ell>=1). Marked serialized code length is
+  q + 2 + 36q(bit_length(q+1)+12) = O(ell log(ell+2)).
+Physical execution uses O((min(n,N)+1) ell + ell + 1) transitions. No host arithmetic, run-time universal transition lookup, or gigantic unary counter is used for the scanner. The actual output branch bodies can be attached by relocating the two target states into the full native table. This cycle tested the scanner in isolation, not the complete quine plus arbitrary refuter's native compiler.
+
+Crucially, the small branch loads only the cutoff's compact binary digits. Loading an arbitrarily large r_s or reconstructing e is delayed until the long branch. Thus even the smallest inputs can be processed in a resource bound depending on log N rather than the full code length. This addresses C1178's short-input loader concern.
+
+## 2. Protect a quadratic-logarithmic length prefix using unary variable names
+The exact raw native SAT syntax uses a positive unary stroke run for each variable index plus sign/terminator. It enforces output assignment width reaching the maximum actual variable index; unused bits may be zero. If d distinct variable indices occur, the stroke count is at least 1+...+d, since the sorted distinct indices are at least 0,...,d-1. Hence d <= sqrt(2n) for raw marked length n (the token-width factor gives a stronger bound, unused here). A fixed native brute force routine enumerates only the distinct names and then fills unused bits with zeros. It takes at most C*2^{a sqrt(n)}*(n+2)^c for fixed C,a,c, including polynomial literal parsing, verification and output. This is a standard exhaustive-search bound, not a new efficient SAT algorithm. The branch threshold scan adds a factor polynomial in n+ell.
+
+For large s choose N_s=floor(s floor(log2(s+2))/(4a))^2 (adjust constants if needed), so log N_s=O(log s). If n<=s, log runtime for the short branch is O(sqrt(s)+log(s+2))<s<=s log2(n+2). For s<n<=N_s, a sqrt(n)<= s log2(s+2)/4, and all polynomial overhead contributes O(log(s+2)); this is below s log2(n+2). Therefore the genuine small branch solves every satisfiable raw formula of length <=N_s within the inclusive clock for all sufficiently large s. Malformed or unsatisfiable formulas need no successful search output. The same compact argument works at a linear cutoff even without unary-index sparsity; the quadratic improvement exploits this particular native representation.
+
+## 3. Compact diagonal code and tradeoff
+Let r_s be an actual all-code refuter producing a genuine F,w against any legal native search code under inclusive clock (|F|+2)^s. Write l_s for its bit description length. Construct a native e_s with:
+- compact prefix front end and brute force branch from §§1–2;
+- on the long branch only, reconstruct its own exact native serialized code using the fixed C1160/C1178 literal self-description template with r_s and binary parameter s (and binary cutoff N_s);
+- run r_s(e_s), compare proposed formula F with the current input, verify the proposed assignment, and if this is the matching input emit the witness and accept.
+
+The fixed compiler and literal loading have polynomial code overhead in l_s+log(s+2), not s; the prefix itself is independently compiled as in §1. Classical literal self-reference uses fixed compiler template plus literal parameters, not a host oracle. The full quine and arbitrary r_s simulator remain a mathematical compiler argument (not an end-to-end Lean or native-table check). The prefix physical cost is independent of l_s.
+
+A genuine alleged failure F returned by r_s has n>N_s by prefix success. On that very input the long branch eventually outputs the supplied valid assignment. Its finishing time T therefore exceeds (n+2)^s >= (N_s+2)^s. Crucially the formula and witness output length is bounded by r_s's elapsed runtime; the physical input scan on the matching input and all constant-degree overhead for literal code reconstruction and simulation are polynomial in r_s runtime and code length. Hence if r_s has clock C_s(m+2)^{k_s} on code length m, and |e_s| <= poly(l_s+log(s+2)+2), there is a fixed constant K with
+  log2(T+2) <= K[1+log2(C_s+2)+(k_s+1) log2(l_s+log2(s+2)+2)].
+The lower bound log T > s log(N_s+2)=2s log s + 2s log log s - O(s) implies
+  log(C_s+2)+(k_s+1) log(l_s+log(s+2)+2) >= Omega(s log(s+2)).
+The fixed polynomial overhead may change the leading constant. It is the smaller log-description term in this tradeoff that is new relative to C1178. The raw-width improvement alone changes constants in the asymptotic lower bound, not the Theta rate.
+
+In particular, if l_s <= poly(log s) and log C_s=O(log s), k_s >= Omega(s log s/log log s). For a fixed uniform H(s,e) with numerical s in binary one can embed H only once, and put s in the literal code. Then |e_s| <= poly(log s). Thus any time bound of the form 2^{o(s log s)} (|e|+log(s+2)+2)^{O(s)} on all legitimate codes is contradicted: plugging e_s in the expression gives log runtime o(s log s)+O(s log log s)=o(s log s). This is true on every sufficiently large s where the claimed algorithm is correct and within its resource bound. It rules out a binary-parameterized cheap refuter even though an exponent linear in s seemed potentially sufficient from C1178.
+
+Under exponential-secure OWFs the C1170 constructive upper bound remains 2^{O(s log s)} (m+2)^A uniformly for fixed A; no contradiction. We do NOT derive nonproof from the existence of such cryptographic refuters.
+
+## 4. Herbrand and KPT consequences
+For the same finite alphabet and bounded-depth Herbrand forest assumptions as C1178, with forest encoded length L and nesting depth h, the upper evaluation bound leads now to
+  D^{h+1} log(L+log(s+2)+2) >= Omega(s log(s+2))
+for a fixed D>1. If L=polylog(s), one needs D^{h+1} >= Omega(s log s/log log s), strengthening the depth requirement at compact proof size. If L=poly(s) the original logarithmic depth obstruction is unchanged. This is a restricted explicit term-forest result only. Original proof length and Herbrand forest size/depth may diverge.
+
+A fixed proof of conventional not-D in T2 would, by the C1130/C1185 same-model interface, produce PV1 proofs of every standard L_s. If an effective proof normalization supplied a single native all-code refuter H with the above compact binary-parameter bound, this cycle would rule out that proof. The missing step is precisely that normalization. Fixed proof syntax does not ensure small witnessing time: the original degree is length-coded, construction of literal row rectangles uses unary d, and quantifier elimination composes s-specific trace computations. C1171 binary-magnitude reparametrization makes the first learner input compact, but later genuine certificates contain at least d bits and may be much larger, so one must not presume all subsequent query lengths polylog(s). C1171's necessary wide prefinal formula has >epsilon*d distinct variables; because input names are unary, this additionally entails raw length Omega(d^2), not just Omega(d). This explains where large proof-generated actual data must enter the strategy. No new unrestricted KPT-round separation is claimed.
+
+## 5. Verification and scope
+- Actual native finite-state binary prefix table serialized and parsed in the source format; simulations confirmed correct branch, clock bound, work tapes/head restoration and no output. Includes cutoffs whose binary literals are up to 512 bits without unrolling the cutoff value.
+- Lean seven support declarations verify sorted distinct stroke-length bound, abstract prefix and inclusive clock inequalities, and failure/time budget implications. No sorryAx.
+- Python finite width and clock controls test sparse enumeration against full enumeration and integer quantitative bounds. Full brute force native program, self-code compiler and proof normalization are mathematical/engineering obligations not discharged by these checks.
+- This is a stronger necessary cost condition for any genuine degree-uniform refuter, with no new speculative computational upper bound. The next step is to investigate the missing feasible extraction architecture, in particular whether a fixed proof's treatment of native trace lengths can be normalized to a compact degree input without feeding unary-sized or larger records into later polynomial operations.
+
+Prior sources: C1178, actual prefix-protected diagonal and finite Herb forest bound; C1171, actual magnitude reparam/2-round learner; C1130 and C1185, fixed-degree model interface. Pich–Santhanam (https://arxiv.org/abs/2312.08163) distinguish same-length circuit error witnessing from this arbitrary-length native task. No new claim of literature novelty without independent comparison.

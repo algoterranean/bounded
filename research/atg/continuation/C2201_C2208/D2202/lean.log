@@ -1,0 +1,9 @@
+'D2202.run_self' depends on axioms: [propext, Quot.sound]
+'D2202.run_replace' depends on axioms: [propext]
+'D2202.run_bind' depends on axioms: [propext]
+'D2202.agrees_pattern' does not depend on any axioms
+'D2202.run_pattern_replace' depends on axioms: [propext]
+'D2202.replay_rectangle' depends on axioms: [propext]
+'D2202.diagonal_view_unique' does not depend on any axioms
+'D2202.missing_bit_flip' depends on axioms: [propext]
+'D2202.full_cube_observe_all' depends on axioms: [propext, Classical.choice, Quot.sound]

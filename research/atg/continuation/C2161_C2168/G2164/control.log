@@ -1,0 +1,7 @@
+canonical native states 387 serialized bits 11661473
+static output contract rows 376164
+literal macro wrapper states 3000 bits 99147002 SHA256 d3153da96183e4069b229ebce170990383b6fdd46e62ad8c3cdc97b929228e1a
+macro fixture F/K 0 0 target steps 4 wrapper steps 423 cut 64 per target macro ticks [57, 81, 104, 117] phase counts {'read2': 4, 'gh': 14, 'gs0': 10, 'gf0': 10, 'gs1': 10, 'gf1': 10, 'append': 16, 'mv': 204, 'rew': 29, 'seek': 13, 'flag': 13, 'write': 8, 'moveflag': 8, 'markdest': 6, 'read1': 3}
+actual supplied old/new Q accepted multi-step YES degrees 2 9 traces 434 4006361 clock 4241
+macro fixture F/K 15 15 target steps 4 wrapper steps 1661 cut 1302 per target macro ticks [57, 81, 104, 117] phase counts {'read2': 4, 'gh': 14, 'gs0': 10, 'gf0': 10, 'gs1': 10, 'gf1': 10, 'append': 16, 'mv': 204, 'rew': 29, 'seek': 13, 'flag': 13, 'write': 8, 'moveflag': 8, 'markdest': 6, 'read1': 3}
+macro fixture F/K 24 0 target steps 4 wrapper steps 1210 cut 851 per target macro ticks [57, 81, 104, 117] phase counts {'read2': 4, 'gh': 14, 'gs0': 10, 'gf0': 10, 'gs1': 10, 'gf1': 10, 'append': 16, 'mv': 204, 'rew': 29, 'seek': 13, 'flag': 13, 'write': 8, 'moveflag': 8, 'markdest': 6, 'read1': 3}

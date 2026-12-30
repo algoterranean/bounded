@@ -1,0 +1,8 @@
+'R2377.state_roundtrip' depends on axioms: [propext]
+'R2377.binary_roundtrip' does not depend on any axioms
+'R2377.transpose_twice' does not depend on any axioms
+'R2377.cell_plane_inverse' does not depend on any axioms
+'R2377.column_inj' depends on axioms: [propext, Quot.sound]
+'R2377.column_bound' depends on axioms: [propext, Quot.sound]
+'R2377.preserve_first_terminal' depends on axioms: [propext, Quot.sound]
+'R2377.supplied_clock' does not depend on any axioms

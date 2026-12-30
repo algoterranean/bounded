@@ -1,0 +1,4 @@
+'D2402.parallel_search_correct' does not depend on any axioms
+'D2402.no_tail_cover_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2402.heap_unique' depends on axioms: [propext, Quot.sound]
+'D2402.trace_constructor_barrier' does not depend on any axioms

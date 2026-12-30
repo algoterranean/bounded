@@ -1,0 +1,3 @@
+'A2013.verifiedMask' does not depend on any axioms
+'A2013.mergeFrontier' does not depend on any axioms
+'A2013.binaryIndex' depends on axioms: [propext, Classical.choice, Quot.sound]

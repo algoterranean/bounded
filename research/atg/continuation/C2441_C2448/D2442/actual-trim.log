@@ -1,0 +1,3 @@
+'ATG.PaperII.ActualTrim2442.actual_trim_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualTrim2442.actual_nativeInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualTrim2442.actual_nativeInput_exact' depends on axioms: [propext, Quot.sound]

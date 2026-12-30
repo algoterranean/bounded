@@ -1,0 +1,42 @@
+=== ROOT1527/MaskOrder.lean
+729e92b9f3c0dbaea1009566c601ad661e61a885c40b35b6da17d6db950ca369  ROOT1527/MaskOrder.lean
+'Root1527.strict_split' does not depend on any axioms
+'Root1527.masks_distinct' does not depend on any axioms
+'Root1527.all_mask_lower' does not depend on any axioms
+'Root1527.quadratic_rate' does not depend on any axioms
+'Root1527.span_inclusion' does not depend on any axioms
+'Root1527.strict_meet_split' does not depend on any axioms
+=== D1524/Interval.lean
+52141241dfad1e985365f8619492794b46532908ec077dd700c7df3529a86805  D1524/Interval.lean
+/tmp/x1528-lean.ztB9Oz/Interval.lean:11:5: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.Interval1524.maximal_guard' does not depend on any axioms
+'ATG.PaperII.Interval1524.conditional_transport' does not depend on any axioms
+'ATG.PaperII.Interval1524.closed_sandwich' does not depend on any axioms
+'ATG.PaperII.Interval1524.maximal_guard' does not depend on any axioms
+'ATG.PaperII.Interval1524.conditional_transport' does not depend on any axioms
+'ATG.PaperII.Interval1524.negative_sandwich' does not depend on any axioms
+'ATG.PaperII.Interval1524.positive_sandwich' does not depend on any axioms
+'ATG.PaperII.Interval1524.closed_sandwich' does not depend on any axioms
+'ATG.PaperII.Interval1524.disjunctive_fixture' does not depend on any axioms
+=== A1526/Atom.lean
+e5b7916a359ff5c1087058695c89913ca95076cab884f4c85e421a27b0b7afcb  A1526/Atom.lean
+'maskCollapse' depends on axioms: [propext]
+'strictImage' does not depend on any axioms
+'maskCollapse' depends on axioms: [propext]
+'strictImage' does not depend on any axioms
+'taggedMeet' does not depend on any axioms
+'atomCriterion' does not depend on any axioms
+=== Z1525/DegreePattern.lean
+289c27257cd0fdd278531ee899bc72ff9d8002c92c0e106d07e4c11bba178a94  Z1525/DegreePattern.lean
+'Z1525.holdsIff' depends on axioms: [propext]
+'Z1525.evalAgree' depends on axioms: [propext]
+'Z1525.freshSplit' depends on axioms: [propext]
+'Z1525.freshSplitMissing' depends on axioms: [propext]
+'Z1525.counterAssignmentBlocks' depends on axioms: [propext]
+'Z1525.holdsIff' depends on axioms: [propext]
+'Z1525.evalAgree' depends on axioms: [propext]
+'Z1525.freshSplit' depends on axioms: [propext]
+'Z1525.freshSplitMissing' depends on axioms: [propext]
+'Z1525.counterAssignmentBlocks' depends on axioms: [propext]

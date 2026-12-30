@@ -1,0 +1,23 @@
+# Cycles 2137–2144 — Key-only source quotients and complete original proof-receipt soundness
+
+**Goal:** conventional P vs NP independence from ordinary PV₁ or stronger under P≠NP alone or a credible minimal additional premise. This loop advances proof-source normalization and validates an actual native proof-checker interface. No unrestricted ordinary-PV₁ independence established. Original deterministic D and physical Q remain unchanged.
+
+## Results
+
+- [ROOT2143](ROOT2143/NOTE.md): the PH-only certified forecast now uses short canonical SAT keys instead of literal raw formulas or challenge/witness packets. A checked one-way challenge projection makes NO locally safe; genuine canonical YES witnesses lift to actual raw assignments with deterministic repeat coherence. Actual raw may be extremely long, provided its key, state and verification certificates stay short. A strict hardness barrier shows even one-bit literal raw output may not have a compact NP certificate; duplicate-clause examples have trivial canonical key despite hidden hard-bit selection. This supports a real semantic normalization approach rather than demanding impossible reconstruction. Arbitrary source-relative quotient invariants still missing.
+- [R2137](R2137/NOTE.md): actual archived intrinsic notation scanner can search a long private Q-word's paid length for a unique public-test hit. Exact short certificate and sufficient paid budget replace the full scan, with verified source equality and composition. This is a concrete family of nondeterministic certificates not requiring deterministic compact search.
+- [L2142](L2142/NOTE.md): actual whole-history aggregate redaction through transition-graph potentials and cycle-space constraints. A verified source aggregate may otherwise read every physical step; endpoint values suffice when the exact transition feature is a coboundary. This targets nonlocal observations rather than another finite-read count.
+- [D2138](D2138/NOTE.md): full global original paid row induction and unchanged native proof/goal receipt assignment soundness, in the faithfully reconstructed archived printed-source open-induction calculus. All original input, weakening and resolution rules compose. Exact final native Q/compiler/ordinary theory transfer is separate.
+- [Z2139](Z2139/NOTE.md): actual moment ER proof packaged into original historical proofCode/goalCode format with checked fresh gate definitions and actual raw-variable transport; strict degree-two 9,442-row proof accepts the original packed checker via universal reflection and actual bit controls. Small actual intrinsic formed evaluator replay also done. This integrates algebraic certificates with the native receipt format; it does not prove all SAT instances admit such certificates.
+- [G2140](G2140/NOTE.md): exact physical bit/tape cache search bridge for the packed DAG implementation; actual microstep correctness/charged movement rather than merely numeric mask equality. See role note for remaining compiler-clock scope.
+- [A2141](A2141/NOTE.md): exact certified syndrome period quotient and sharp low-degree separator guarantee. A connected family with raw defect dimension 32 reduces to zero or one effective coordinate without enumerating all syndromes. Projected negative certificates remain exact identities in the original Boolean ideal. Classical dual Reed–Muller cardinality bound distinguished from application novelty; generic source coverage not claimed.
+
+Independent audit replayed 106 new named Lean declarations (20 axiom-free; no sorryAx) and all seven role controls. ROOT2143 also isolates paid saturated arithmetic for a possible actual variable internal-to-internal degree transfer for D_can↔D; exact native wrapper and original object checker equivalence remain open.
+
+See [X2144 audit](X2144/AUDIT.md) and [claims register](MASTER_CLAIMS.csv). All results recorded in the local repo; no push.
+
+## Decisive next steps
+
+1. Establish an actual ordinary proof-derived certified quotient/source normalization theorem or direct positive/negative model route. Substantive source classes now include checked prior guards, unique-hit relational searches, transition cocycles and massive raw syntactic padding. An arbitrary extracted term still may use a meaningful hard bit not captured by these invariants.
+2. Integrate the actual global proof/goal soundness in D2138 with Z2139 fresh-extension certificate transport and G2140 exact physical compiler. Distinguish standard semantics, reconstructed printed-source induction and original ordinary PV proof language.
+3. Use algebraic period quotients, certificate-bearing moment methods and actual receipts only when they provide source-specific coverage or a real proof/model bridge.

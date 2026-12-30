@@ -1,0 +1,1 @@
+{'arbitrary_raw': 150, 'rawbits': 48528, 'genuine_witnesses': 870, 'implicant_paths': 870, 'implicant_bits': 1660, 'weighted_bound_checks': 870, 'matching_cover_checks': 870, 'vertex_cover_exact_checks': 94, 'initial_forced': 115, 'component_checks': 870, 'component_free_cases': 165, 'taut_padding_gap': 40, 'component_seed_gap': 40, 'raw_width_bound_checks': 150}

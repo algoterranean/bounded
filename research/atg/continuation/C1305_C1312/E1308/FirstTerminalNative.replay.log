@@ -1,0 +1,11 @@
+none
+some 1
+some 1
+none
+some 2
+some 2
+none
+some 3
+'ATG.PaperII.PositiveNativeRecord1276.Standalone.first_from_actual_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

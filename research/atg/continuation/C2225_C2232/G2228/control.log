@@ -1,0 +1,20 @@
+chain auto 2 degree2 proof nodes 13
+chain 2 h 3 D 8 free vars 4 explicit degree2 nodes 4
+chain auto 3 degree2 proof nodes 20
+chain 3 h 5 D 11 free vars 6 explicit degree2 nodes 7
+chain auto 4 degree2 proof nodes 29
+chain 4 h 7 D 14 free vars 8 explicit degree2 nodes 10
+chain 8 h 15 D 26 free vars 16 explicit degree2 nodes 22
+chain 16 h 31 D 50 free vars 32 explicit degree2 nodes 46
+chain 32 h 63 D 98 free vars 64 explicit degree2 nodes 94
+chain 48 h 95 D 146 free vars 96 explicit degree2 nodes 142
+full-degree exhaustive small polynomial systems 120 refuted 49
+high-degree cancellation kernel control PASS
+actual chain negative False checks so far 128
+actual chain negative True checks so far 256
+actual raw controls 256 full Q 1 same-record substitutions 7 max raw bits 30735
+joint nonlinear+weight2 degree2 refutation 3 nodes 34
+joint nonlinear+weight2 degree2 refutation 4 nodes 61
+actual mixed count raw checks 256 full Q 2 same-trace substitutions 66
+actual graph+weight contradiction raw tests 256
+actual prefix receipt and mutation guards 8

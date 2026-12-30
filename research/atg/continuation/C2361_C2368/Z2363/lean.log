@@ -1,0 +1,7 @@
+'Z2363.denseHasSamples' depends on axioms: [propext, Quot.sound]
+'Z2363.samplesSoundDense' depends on axioms: [propext, Quot.sound]
+'Z2363.boundHeavySound' does not depend on any axioms
+'Z2363.sameParameterJoint' depends on axioms: [propext]
+'Z2363.delayedPositiveBlocks' does not depend on any axioms
+'Z2363.denseTrim' depends on axioms: [propext, Quot.sound]
+'Z2363.firstFixedPrefix' does not depend on any axioms

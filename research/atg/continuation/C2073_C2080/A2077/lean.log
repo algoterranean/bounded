@@ -1,0 +1,8 @@
+'A2077.affine_row_reduce' depends on axioms: [propext]
+'A2077.projected_candidate' depends on axioms: [propext, Quot.sound]
+'A2077.unavoidable_transport_menu' depends on axioms: [propext, Quot.sound]
+'A2077.no_candidate_no_transport' does not depend on any axioms
+'A2077.composed_projection' depends on axioms: [propext]
+'A2077.sumset_pair' depends on axioms: [propext, Quot.sound]
+'A2077.translation_injective' does not depend on any axioms
+'A2077.mixed_product_contains' depends on axioms: [propext, Quot.sound]

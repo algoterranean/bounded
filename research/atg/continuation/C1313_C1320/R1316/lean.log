@@ -1,0 +1,7 @@
+'R1316.sublist_sum_bound' depends on axioms: [propext, Quot.sound]
+'R1316.selected_distinct_variable_bound' depends on axioms: [propext, Quot.sound]
+'R1316.literal_stream_length' depends on axioms: [propext, Quot.sound]
+'R1316.clause_length' depends on axioms: [propext, Quot.sound]
+'R1316.formula_stroke_bound' depends on axioms: [propext, Quot.sound]
+'R1316.triangular_stroke_sum' depends on axioms: [propext, Quot.sound]
+'R1316.triangular_stroke_sum_zero' depends on axioms: [propext, Quot.sound]

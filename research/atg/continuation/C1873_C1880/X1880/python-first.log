@@ -1,0 +1,9 @@
+=== A1877 ===
+raw marked CNF: 108 coordinates, 192 clauses; local nonlinear+affine rank<=2, joined rank=24
+96 local rows frozen vs 16777216 joint projected rows; 82 real signed token issues; 4320 replay checks
+Invalid verified gate and oversized adaptive cone rejected; all frozen keys precede parent and survive later memo growth.
+=== G1876 ===
+5200 exact minimum/saturation comparisons; 1837 checked physical old records; 1837 corruption rejections; 1880 actual capped lifts; 7667 minimal substitution checks; 1643 real semantic outputs rejected by inherited cap
+depth 40 capped without expansion; first oversize depth 10; largest lifted prefix 3581 bytes; aliased diagonal marginal obstruction checked
+=== ROOT1879 ===
+PASS 1277 genuine raw sign records; 1277 prefix extensions; 8191 explicit masks; 1744 witnessed subsets; 500 ancestor rosters

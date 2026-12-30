@@ -1,0 +1,4 @@
+'G2436.rowCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.pack_rows_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.normal_check_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.bounded_normal_check' depends on axioms: [propext, Classical.choice, Quot.sound]

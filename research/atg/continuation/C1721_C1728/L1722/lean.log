@@ -1,0 +1,4 @@
+'L1722.necessity_exponent' depends on axioms: [propext]
+'L1722.slope_absorbed' depends on axioms: [propext, Quot.sound]
+'L1722.first_window' does not depend on any axioms
+'L1722.horizon_absorbed' depends on axioms: [propext, Quot.sound]

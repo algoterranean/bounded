@@ -1,0 +1,4 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+REPLAY: ROOT2455/SevenFiveAccepted2455.lean
+879a8ffa90e66acf02ef8ee1090341c8c8c23a695b6f178183cc3aa7763eef91  /workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/X2456/physical-audit/../../ROOT2455/SevenFiveAccepted2455.lean
+PASS: SevenFiveAccepted2455

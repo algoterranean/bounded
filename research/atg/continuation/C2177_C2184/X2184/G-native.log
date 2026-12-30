@@ -1,0 +1,8 @@
+canonical native states 387 serialized bits 11661473
+static output contract rows 376164
+same literal safe wrapper 1097 35188471 2341f21540ac9a463483981968e8c54a464ef281e4d62c30ce5b432dcefcf362
+actual same-wrapper Q 0 0 branch equality/receipt (True, True) changed False elapsed 118 cut 73 erase rows 0 old/new degree 1 22 trace bits 77 355524 clock 2738 assignment ()
+actual same-wrapper Q 15 15 branch equality/receipt (True, False) changed False elapsed 1446 cut 1401 erase rows 0 old/new degree 1 22 trace bits 107 33034077 clock 33282 assignment (1,)
+actual same-wrapper Q 18 15 branch equality/receipt (False, True) changed True elapsed 1668 cut 1623 erase rows 0 old/new degree 1 22 trace bits 107 43663116 clock 38388 assignment (0, 1)
+actual same-wrapper Q 21 21 branch equality/receipt (False, False) changed False elapsed 2093 cut 2048 erase rows 34 old/new degree 1 22 trace bits 119 68134098 clock 48163 assignment (1, 1, 1)
+same-wrapper malformed direct NO 1 37 degree 22 trace 75626

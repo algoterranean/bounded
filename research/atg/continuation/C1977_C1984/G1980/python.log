@@ -1,0 +1,6 @@
+dense parity chain 8 verified raw min 16
+dense parity chain 16 verified raw min 32
+dense parity chain 32 verified raw min 64
+{'cases': 50, 'positive': 36, 'negative': 14, 'abort': 0, 'steps': 955, 'rescue': 0, 'weighted_period': 400, 'pin_queries': 150}
+actual coupled parity constraints raw min (0, 0, 1, 1, 1, 1)
+paid objective-transparent local relation 3 to 2 rank

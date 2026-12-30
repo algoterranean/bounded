@@ -1,0 +1,80 @@
+'D2034.paid_block_pind_object' depends on axioms: [propext]
+'D2034.instantiate_paid_block' depends on axioms: [propext]
+'D2034.paid_bound_sub' depends on axioms: [propext]
+'D2034.paid_zero_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_even_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_odd_apply' depends on axioms: [propext, Quot.sound]
+'D2034.paid_bound_object' depends on axioms: [propext]
+'D2034.paid_zero_object' depends on axioms: [propext]
+'D2034.paid_even_object' depends on axioms: [propext]
+'D2034.paid_odd_object' depends on axioms: [propext]
+/tmp/ROOT2191Sem.lean:626:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:626:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:629:29: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:631:11: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h2̵,̵h̵e, ̲capValue, ̲C0, ̲C1, ̲succT, ̲evalCode, ̲evalTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:631:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵h̵e̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲h̲e̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:638:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:638:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:639:56: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ROOT2191Sem.lean:882:39: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ROOT2191.max_width_bound' depends on axioms: [propext]
+'ROOT2191.completed_token_width' depends on axioms: [propext, Quot.sound]
+'ROOT2191.marker_width_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2191.exact_encode7_bound' depends on axioms: [propext, Quot.sound]
+'ROOT2191.numeral_value' depends on axioms: [propext, Quot.sound]
+'ROOT2191.pack_value' depends on axioms: [propext, Quot.sound]
+'ROOT2191.field_value' depends on axioms: [propext, Quot.sound]
+'ROOT2191.pack_head' depends on axioms: [propext]
+'ROOT2191.pack_tail' depends on axioms: [propext, Quot.sound]
+'ROOT2191.pack_digit_rec' depends on axioms: [propext, Quot.sound]
+'ROOT2191.pack_digit' depends on axioms: [propext, Quot.sound]

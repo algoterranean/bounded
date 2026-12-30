@@ -1,0 +1,11 @@
+actual mixed weighted polynomial n 1 N 2 raw bits 27162 raw checks 64 full Q 5 same-trace substitutions 7
+coherent mod8 powers n 1 k 1 precision 2 entries 4 extension degree 2 node widths [0, 1, 1] mod4-only bounds [0, 1, 1] target width 2
+coherent mod8 powers n 1 k 2 precision 3 entries 16 extension degree 3 node widths [0, 3, 3, 3, 1] mod4-only bounds [0, 3, 3, 3, 3] target width 4
+coherent mod8 powers n 1 k 3 precision 4 entries 64 extension degree 3 node widths [0, 4, 4, 4, 1, 4, 4] mod4-only bounds [0, 4, 4, 4, 4, 4, 4] target width 8
+coherent mod8 powers n 1 k 4 precision 5 entries 256 extension degree 4 node widths [0, 11, 11, 11, 11, 11, 11, 11, 4] mod4-only bounds [0, 11, 11, 11, 11, 11, 11, 11, 11] target width 16
+actual mixed weighted polynomial n 2 N 4 raw bits 35730 raw checks 256 full Q 1 same-trace substitutions 55
+coherent mod8 powers n 2 k 1 precision 2 entries 16 extension degree 2 node widths [0, 3, 3] mod4-only bounds [0, 3, 3] target width 4
+coherent mod8 powers n 2 k 2 precision 3 entries 256 extension degree 3 node widths [0, 11, 11, 11, 11] mod4-only bounds [0, 11, 11, 11, 11] target width 16
+sharp slope equality failure coefficient 0 expected 4
+noncoherent node noise mod8 spoils amplified precision 5 node 1 correct (16, 0, 0, 0) wrong (16, 16, 8, 16)
+strict hypothetical profile [0,2,2,2] weighted rate 7/2 first certified k 32 node budget 65

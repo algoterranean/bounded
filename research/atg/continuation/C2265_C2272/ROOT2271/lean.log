@@ -1,0 +1,7 @@
+'ROOT2271.completeness_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2271.union_sound' does not depend on any axioms
+'ROOT2271.tagged_decision' does not depend on any axioms
+'ROOT2271.malformed_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2271.simulation_from_translator' does not depend on any axioms
+'ROOT2271.no_total_of_gap' does not depend on any axioms
+'ROOT2271.ambient_sound_omission' does not depend on any axioms

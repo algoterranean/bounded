@@ -1,0 +1,5 @@
+random actual row-only repair 84 positive 59 different genuine old projected point 27 leaf states 706 local slices tried 542 overbudget local skipped 133
+actual false-boundary-conditioned leaf: global dimension39, useful state dimension0 {'nodes': 3, 'leaves': 2, 'max_tree_budget': 1, 'max_local_dim': 39, 'leaf_states': 4, 'slices_tried': 3, 'overbudget_local': 1, 'merge_pairs': 2}
+actual public row tree 10 leaves 230 variables, global projected image dimension 10 local dimension1, unknown dense B omitted {'nodes': 19, 'leaves': 10, 'max_tree_budget': 3, 'max_local_dim': 1, 'leaf_states': 72, 'slices_tried': 90, 'overbudget_local': 0, 'merge_pairs': 36}
+genuine old unknown-column and new column-free repaired Q packets 2 bits 1973496
+actual row-only budget necessity: old cut0, row cut12, conditional local projection0

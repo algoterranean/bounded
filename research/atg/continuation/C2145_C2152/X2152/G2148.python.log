@@ -1,0 +1,9 @@
+canonical native states 387 serialized bits 11661473
+literal code SHA256 2b4eb6af4b84749655564f9d0c2cc60c32c15fc178a2d2fcd3d1ce9bc9aec03b
+native legal raw cases 49 input bits 5037 output bits 2406 actual transitions 2656174 max transitions 1080390 projection 1026 lifts 113
+malformed length 1 NO 35
+malformed length 1 NO 35
+malformed length 3 NO 58
+malformed length 3 NO 80
+malformed length 12 NO 222
+malformed length 9 NO 172

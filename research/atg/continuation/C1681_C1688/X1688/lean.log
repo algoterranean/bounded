@@ -1,0 +1,27 @@
+A1684/Selected.lean
+'A1684.selected_profile_iff' does not depend on any axioms
+'A1684.and_mono' depends on axioms: [propext]
+'A1684.relative_exclusion' does not depend on any axioms
+'A1684.selected_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+D1681/Early.lean
+'ATG.PaperII.Early1681.relative_safe' does not depend on any axioms
+'ATG.PaperII.Early1681.guarded_padding' does not depend on any axioms
+'ATG.PaperII.Early1681.initial_failure' does not depend on any axioms
+'ATG.PaperII.Early1681.union_sound' does not depend on any axioms
+L1685/SparseReplay.lean
+'L1685.collision_move' does not depend on any axioms
+'L1685.collision_move_eq' does not depend on any axioms
+'L1685.collision_prop' does not depend on any axioms
+'L1685.missing_positive' does not depend on any axioms
+'L1685.distinct_exclusion' does not depend on any axioms
+ROOT1687/VerifierModel.lean
+'ROOT1687.cap_accept' depends on axioms: [propext]
+'ROOT1687.bound_from_bits' does not depend on any axioms
+'ROOT1687.verifier_equivalence' does not depend on any axioms
+'ROOT1687.const_certificate' does not depend on any axioms
+Z1686/PrefixRepair.lean
+'Z1686.witnessed_prefix_mem' depends on axioms: [propext, Quot.sound]
+'Z1686.patch_full_path_fresh' depends on axioms: [propext, Quot.sound]
+'Z1686.patch_monotone_cover' depends on axioms: [propext, Quot.sound]
+'Z1686.small_pair_rank_bound' depends on axioms: [propext, Quot.sound]
+'Z1686.small_pair_rank_injective' depends on axioms: [propext, Quot.sound]

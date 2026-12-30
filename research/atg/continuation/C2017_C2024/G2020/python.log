@@ -1,0 +1,1 @@
+{'fixtures': 62, 'forward_lines': 2326, 'backward_lines': 2206, 'forward_goals': 640, 'backward_goals': 128, 'ext_checks': 478, 'actual_positive': 102, 'actual_negative': 34, 'source_rows': 171092, 'q_records': 19, 'corrupt': 371}

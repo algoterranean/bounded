@@ -1,0 +1,6 @@
+'Z2227.absolute_leaf_safe' does not depend on any axioms
+'Z2227.chosen_branch_refutes' does not depend on any axioms
+'Z2227.mixed_negative' does not depend on any axioms
+'Z2227.paid_masks' depends on axioms: [propext, Quot.sound]
+'Z2227.descriptor_bound' depends on axioms: [propext, Quot.sound]
+'Z2227.cap_preserved' depends on axioms: [propext, Quot.sound]

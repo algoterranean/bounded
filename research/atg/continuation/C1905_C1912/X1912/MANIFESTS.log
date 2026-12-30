@@ -1,0 +1,42 @@
+=== R1905 ===
+NOTE.md: OK
+Joint.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1906 ===
+NOTE.md: OK
+Hybrid.lean: OK
+hybrid.py: OK
+lean.log: OK
+control.log: OK
+=== Z1907 ===
+NOTE.md: OK
+PolarityDebt.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+=== G1908 ===
+NOTE.md: OK
+Reified.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== A1909 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1910 ===
+NOTE.md: OK
+Typed.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+=== ROOT1911 ===
+NOTE.md: OK
+DebtPlay.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

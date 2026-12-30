@@ -1,0 +1,4 @@
+'A2037.replay_exact' does not depend on any axioms
+'A2037.live_cell' depends on axioms: [propext]
+'A2037.compatible_merge' depends on axioms: [propext]
+'A2037.local_or_product' does not depend on any axioms

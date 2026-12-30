@@ -1,0 +1,10 @@
+'Z2203.xor_block_exact' does not depend on any axioms
+'Z2203.trail_length' depends on axioms: [propext]
+'Z2203.trail_valid' does not depend on any axioms
+'Z2203.chain_unique' does not depend on any axioms
+'Z2203.relative_safety' does not depend on any axioms
+'Z2203.ambient_positive' does not depend on any axioms
+'Z2203.certificate_postprocess' does not depend on any axioms
+'Z2203.finite_postprocess_cover' depends on axioms: [propext, Quot.sound]
+'Z2203.first_left_extractor' does not depend on any axioms
+'Z2203.three_not_power_two' depends on axioms: [propext, Quot.sound]

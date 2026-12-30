@@ -1,0 +1,9 @@
+historical Args/Code/Term/capValue/recValue/evalCode blocks verbatim, standard Nat.size and right-shift adapter
+actual intrinsic Code trees exported: [673, 1531, 1833, 1227, 8549, 295, 195533, 7879]
+actual signed packet 1 0 old/new vars,old/extra/canonical clauses,rows,goal,width,cap (2, 4, 3, 3, 4, 14, 13, 8, 8) numeric payload bits 55 555 4
+actual G2132 padded-wire compact 1 new rows,calls,expanded,probes,charge (7, 7, 7, 30, 270)
+actual intrinsic proofCode and goalCode accepted fresh-gate moment packet; two malformed rejected
+actual signed packet 2 1 old/new vars,old/extra/canonical clauses,rows,goal,width,cap (4, 13, 8, 26, 27, 376, 375, 26, 26) numeric payload bits 909 48858 9
+actual G2132 padded-wire compact 2 new rows,calls,expanded,probes,charge (113, 147, 113, 12522, 338094)
+actual signed packet 4 2 old/new vars,old/extra/canonical clauses,rows,goal,width,cap (7, 92, 16, 287, 289, 9442, 9441, 184, 184) numeric payload bits 56119 8686460 14
+metadata-free recognized raw original prefix exact, packed (7, 19, 16, 35, 36, 649, 648, 38, 38)

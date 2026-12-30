@@ -1,0 +1,4 @@
+'ATG.PaperII.SourceV0Comprehension1070.witness_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceV0Comprehension1070.witness_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceV0Comprehension1070.old_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SourceV0Comprehension1070.old_satisfies_V0' depends on axioms: [propext, Classical.choice, Quot.sound]

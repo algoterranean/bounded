@@ -1,0 +1,26 @@
+Z2451/PhysicalLoop
+PASS PhysicalLoop
+Z2451/PhysicalCost
+PASS PhysicalCost
+Z2451/PhysicalNative
+PASS PhysicalNative
+Z2451/PhysicalBRCP
+PASS PhysicalBRCP
+Z2451/PhysicalCoverage
+PASS PhysicalCoverage
+Z2451/UniformSeedRows2451
+PASS UniformSeedRows2451
+D2450/NativeRoster2450
+PASS NativeRoster2450
+D2450/RawRoster2450
+PASS RawRoster2450
+D2450/RecipeRoster2450
+PASS RecipeRoster2450
+D2450/TripleRoster2450
+PASS TripleRoster2450
+D2450/NormalizedRoster2450
+PASS NormalizedRoster2450
+ROOT2455/SevenFiveAccepted2455
+PASS SevenFiveAccepted2455
+A2454/ExactI4U32454
+PASS ExactI4U32454

@@ -1,0 +1,4 @@
+signed_integer_node_schemes 967
+optimal_precision_endpoints 128
+actual_oldQ_reply_counts [1, 3, 0, 4, 2, 2] actual_prefix_tensor_power_cases 120
+floor_rank_explosion 128

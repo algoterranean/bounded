@@ -1,0 +1,5 @@
+'L2142.xor_telescopes' depends on axioms: [propext]
+'L2142.residual_zero_iff' does not depend on any axioms
+'L2142.integer_telescopes' depends on axioms: [propext, Quot.sound]
+'L2142.product_contract' depends on axioms: [propext]
+'L2142.certified_edge_contract' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+monotone positive-table passes [(1, (30, 78, 54), (False, False, False), 1), (56, (54, 54, 102), (True, False, False), 1), (81, (78, 54, 78), (True, True, True), 0)]
+positive promotions 2 distinct code-dependent raw variants 3 literal packet bits 705458 actual Q challenge checks 18 taut-padding Val identity 140 invalid suffix rejected 6
+all actual original Q checks final; no earlier record stability used
+adaptive charged fixed-node binary observation trees 90 terminal signatures 580 budget bound <=8/tree
+actual native periodic-template escape controls 3 genuine SAT rejected; physical terminal replay

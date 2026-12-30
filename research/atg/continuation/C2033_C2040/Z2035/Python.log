@@ -1,0 +1,1 @@
+{'fixtures': 75, 'period_groups': 431, 'orbit_action': 3252, 'quotient_profiles': 113, 'quotient_exhaust': 73, 'compat_lifts': 237, 'canonical_lifts': 115, 'guard_no': 175, 'orbit_repairs': 1, 'exact_repairs': 5, 'arithmetic_no_repair': 1, 'guarded_shell_checks': 27, 'nonlinear_guard': 1, 'guard_reduces_orbits': 1, 'large_private': 1, 'actual_forward': 182, 'raw_chart_infer': 8}

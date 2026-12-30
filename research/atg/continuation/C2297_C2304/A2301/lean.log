@@ -1,0 +1,8 @@
+'A2301.mix_closed' depends on axioms: [propext]
+'A2301.outside_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2301.cover_or_outlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2301.dyadic_nonzero' does not depend on any axioms
+'A2301.dyadic_sep' does not depend on any axioms
+'A2301.budget' depends on axioms: [propext, Quot.sound]
+'A2301.radixProj_root' depends on axioms: [propext]
+'A2301.radixProj_zero' depends on axioms: [propext]

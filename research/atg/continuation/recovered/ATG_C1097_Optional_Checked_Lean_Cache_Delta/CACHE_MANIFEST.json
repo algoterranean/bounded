@@ -1,0 +1,74 @@
+{
+  "lean_release_sha256": "873c252b1c6b1392e5720ad8d5a137aabbe72c9f96a930fdb5a1dd1ddc5da454",
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "modules": {
+    "GeoSISInputEncode1097": {
+      "olean_sha256": "fac3a3d3ef7c293b0afd4560bd37897da1ba7b917df966f4af16e7ae692447f8",
+      "source_sha256": "464b925bc2c037502d9ca374ea8028fe0cd3bdf115f55f0ce48f8029a959bff4"
+    },
+    "GeoSISPVChecks1097": {
+      "olean_sha256": "9ccaea6ac48792960ca775b3ac1f3aeaff7f9cc977a8f6aaff2f2fed98f16b96",
+      "source_sha256": "1c65a634fd405df64437d23f20a093d49738a8b9f0608857ad5a3587861e5833"
+    },
+    "GeoSISPVForall1097": {
+      "olean_sha256": "7867228768e123ac4e477b53b95b67d7420dfa3c5cfc52b55ed279e14f7980b9",
+      "source_sha256": "91c258add6ace2132e0c22cef3fc62b189ca192782c377ef164132f90fe51829"
+    },
+    "GeoSISPVLocal1097": {
+      "olean_sha256": "2f83053cf898469799c061962af29d86debec6721ae45d60f78c27d96a4aea6a",
+      "source_sha256": "ea685bddb0a4a6580b368992a4af80998dfc33a8f68879ec086aab0caff6f096"
+    },
+    "GeoSISPVSentence1097": {
+      "olean_sha256": "91059211c14e8a5fbd0137e3540ab731f6e5db1ca73f66d06d47b7435218bf34",
+      "source_sha256": "efa1251a7c5d94c7453fa42880af72a1650cd6d4161074289884b888cbf41993"
+    },
+    "GeoSISPVSums1097": {
+      "olean_sha256": "f50da32f90b23df6145eb47ca0c2302d09bd0065a740f085cd77518aecfc9617",
+      "source_sha256": "172f26c78e0f778723c0220b115df012ae6bcec7c6c6589adc5884986d6ec13c"
+    },
+    "GeoSISPVVerify1097": {
+      "olean_sha256": "0c55ad1ffbd7a5ae3d39c173955b9d902c55b1cba3e2573eea0cb2a581fc9c92",
+      "source_sha256": "cb25bc9c40518c8e3c2f5a1d8d6ba59b4ad3b2d68d45f6e3c08c6193ad94e4f9"
+    },
+    "GeoSISSigned1097": {
+      "olean_sha256": "aad7029970f63787561d177db3592fd00c899f3b7b2b4907837d2a9e9e073723",
+      "source_sha256": "478582c77c963ff32112d150bc23a722b0e6a268a6866135a58cf5f45112c7c5"
+    },
+    "PaperIVMCVPAddress1097": {
+      "olean_sha256": "404b24ef6ec7c156786914655b6d8f488001308855b2be0a0449d56bc04b6644",
+      "source_sha256": "900aa43e6c671604afa9753b4c360d04ca64a9038d7b5f66251f9f5d53040e0e"
+    },
+    "PaperIVMCVPEmitter1097": {
+      "olean_sha256": "7fa8e26a30d675bdee10ca1ac50998cceab57b980ecf6067d147bd18f72484fd",
+      "source_sha256": "29e18c876c440b85c4247ea7e76b887d7ce57c9003e875d0b52069ada87cef9d"
+    },
+    "PaperIVMCVPLocalRows1097": {
+      "olean_sha256": "c33d5f1625f7a40d2c33988fa78c8cac46169da8aaf423b73b66246d9996aeb2",
+      "source_sha256": "ba4b591076d5fa28b462ebd1d572dc1ace103a1fd24db65a0a8c963618e2ee0d"
+    },
+    "PaperIVMCVPRankOmission1097": {
+      "olean_sha256": "75ad53dcdc7c0e899bb2d24bd90db54ff49fdd7e142ec575eedd96aee8049159",
+      "source_sha256": "cdb811717d89debbb70510d9ce845a53bbd8f6e82e5f68772e3cbeadf03e8cf5"
+    },
+    "PaperIVMCVPRowBounds1097": {
+      "olean_sha256": "dab48093bad40c9d8017ad664fe843f6e31a3638ff4d0532881fcc858ed84aba",
+      "source_sha256": "712f672c9ed2b00037d4201f020963493a8304e5ce26ed3e450c03ab249ff2a1"
+    },
+    "PaperIVMCVPRowEmit1097": {
+      "olean_sha256": "bf1b66b97470bcd0f5a584054ee3f3ca7e22b87dd5eac6f3202eb85877ad3576",
+      "source_sha256": "636eb019d3c85d360b759f89eb0b084aec5175d3936854ffda8c68428ded4e23"
+    },
+    "PaperIVMCVPRowLookup1097": {
+      "olean_sha256": "e6645510a8e9ecc1d648036e3bcccae851c88d852f336ddd72d84ffa4b052ff5",
+      "source_sha256": "cd165ee81a0bbcf94db82e44d7c86e25d6bdacc41cfba80066d5fea471992b95"
+    },
+    "PaperIVMCVPRowSyntax1097": {
+      "olean_sha256": "7e1dd9a6570b349dfea8fc0f863871a5236b11f3781a082bd7f26a28ec95549f",
+      "source_sha256": "0e1f2297fb11af407a6d331fde9a2b74e7ddff48b61b6d34e4603fa7e6115d73"
+    },
+    "PaperIVMCVPRowUnique1097": {
+      "olean_sha256": "fb1c06ddc76e108cf25f72d3ca267677075fee7bc8af34e4f9eedfeb0e6e5cb3",
+      "source_sha256": "5793bda87df2ae6ce0bd8a5dac12c8d92a64deafe93fd2981d3f126b6100be4f"
+    }
+  }
+}

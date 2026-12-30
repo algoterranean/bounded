@@ -1,0 +1,5 @@
+'Z1754.halve_lt' depends on axioms: [propext, Quot.sound]
+'Z1754.chain_product' depends on axioms: [propext]
+'Z1754.chain_cap' depends on axioms: [propext, Quot.sound]
+'Z1754.grade_safety' does not depend on any axioms
+'Z1754.provenance_budget' depends on axioms: [propext, Quot.sound]

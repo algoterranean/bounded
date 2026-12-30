@@ -1,0 +1,259 @@
+507
+23331
+true
+true
+(1, [true], true)
+(49, true, some true, some true)
+'PaperI.trace_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.trace_truncate' depends on axioms: [propext, Quot.sound]
+'PaperI.trace_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.first_terminal_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.min_mul_cap' depends on axioms: [propext, Quot.sound]
+'PaperI.capped_eq' depends on axioms: [propext, Quot.sound]
+'PaperI.capped_clock_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.clock_cert_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.boundary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.appointment_refutation' depends on axioms: [propext, Quot.sound]
+'PaperI.finite_appointments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.run_unique' depends on axioms: [propext, Quot.sound]
+'PaperI.dfa_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.splice_terminal' depends on axioms: [propext, Quot.sound]
+'PaperI.horizon_standard_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.aparse_length' depends on axioms: [propext, Quot.sound]
+'PaperI.aparse_complete' depends on axioms: [propext, Quot.sound]
+'PaperI.gparse_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.gparse_horizon' depends on axioms: [propext, Quot.sound]
+'PaperI.next_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.no_power_between' depends on axioms: [propext, Quot.sound]
+'PaperI.power_language_no_once_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.visible_pump_forces_exponentiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.finite_correct_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.residue_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.residue_step' depends on axioms: [propext, Quot.sound]
+'PaperI.residue_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.cyclic_dfa_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.product_prefix_extract' depends on axioms: [propext, Quot.sound]
+'PaperI.product_error_extract' depends on axioms: [propext, Quot.sound]
+'PaperI.modular_prefix_init' depends on axioms: [propext, Quot.sound]
+'PaperI.modular_prefix_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.residue_convolution' does not depend on any axioms
+'PaperI.finite_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.horizon_arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.search_scans' does not depend on any axioms
+'PaperI.Native.decision_scans' does not depend on any axioms
+'PaperI.Native.unmark_mark' depends on axioms: [propext]
+'PaperI.Native.unmark_exact' depends on axioms: [propext]
+'PaperI.Native.empty_marker_invalid' does not depend on any axioms
+'PaperI.Native.header_write' depends on axioms: [propext]
+'PaperI.Native.header_exact' depends on axioms: [propext]
+'PaperI.Native.beBits_length' depends on axioms: [propext]
+'PaperI.Native.beValue_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.beBits_value' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.width_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.width_lower' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rankRows_ok' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rank_forces_width' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rowFrom_length' depends on axioms: [propext]
+'PaperI.Native.rowOK_iff' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.parseRaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.parseMarked_rank' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.scanCode_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rowIndex_bound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.invalid_frozen' does not depend on any axioms
+'PaperI.Native.terminal_frozen' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.origin_initial' does not depend on any axioms
+'PaperI.Native.inputSymbol_bound' does not depend on any axioms
+'PaperI.Native.moveHead_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.moveHead_left_boundary' does not depend on any axioms
+'PaperI.Native.moveInput_right_boundary' depends on axioms: [propext]
+'PaperI.Native.moveInput_bound' depends on axioms: [propext]
+'PaperI.Native.appendAction_length' depends on axioms: [propext]
+'PaperI.Native.step_append_only' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decision_no_output' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.terminal_append_is_actual' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.actualRule_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actualRule_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.chain_check_exact' depends on axioms: [propext]
+'PaperI.Native.checkRows_exact' depends on axioms: [propext]
+'PaperI.Native.chain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkRows_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.makeChain_length' depends on axioms: [propext]
+'PaperI.Native.makeChain_head' does not depend on any axioms
+'PaperI.Native.makeChain_valid' depends on axioms: [propext]
+'PaperI.Native.concrete_trace_exists' depends on axioms: [propext]
+'PaperI.Native.term_clock_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.getD_mem' depends on axioms: [propext]
+'PaperI.Native.valid_getD' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.valid_set' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.initial_inv' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.inv_mono' does not depend on any axioms
+'PaperI.Native.inv_scanned' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.inv_applyRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.inv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.chain_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_trace_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.one_cell_write' depends on axioms: [propext]
+'PaperI.Native.oneHot_length' depends on axioms: [propext]
+'PaperI.Native.oneHot_get' depends on axioms: [propext]
+'PaperI.Native.oneHot_findIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.decodeHot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.decodeTrit_encode' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decodeList_map' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decodeWire_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkRank_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceMachine_valid' depends on axioms: [propext]
+'PaperI.Native.traceMachine_invalid' depends on axioms: [propext]
+'PaperI.Native.invalid_machine_initial_freeze' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceQ_usable' depends on axioms: [propext]
+'PaperI.Native.legal_initial_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireTrace_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.decision_chain_empty' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.checked_wire_roundtrip_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actual_wire_trace_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.codec_take_append' depends on axioms: [propext]
+'PaperI.Native.codec_drop_append' depends on axioms: [propext]
+'PaperI.Native.listCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.listCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.wireCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.wireCodec_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.encodeWire_packable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.unpackTrace_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedCodec_size' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packTrace_length' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.checkPacked_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.rankRows_packable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_roundtrip_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.actual_packed_trace_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.traceQ_le' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.traceMachine_q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.getD_take' depends on axioms: [propext]
+'PaperI.Native.restrict_cell' depends on axioms: [propext]
+'PaperI.Native.restrict_initial' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_scan' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_rule' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_applyRow' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.restrict_step' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.chain_take' does not depend on any axioms
+'PaperI.Native.chain_map_commutes' depends on axioms: [propext]
+'PaperI.Native.checked_trace_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_project_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.widen_cell' depends on axioms: [propext]
+'PaperI.Native.widen_initial' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_scan' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_rule' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_applyRow' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.widen_step' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.chain_append_last' depends on axioms: [propext]
+'PaperI.Native.checked_trace_extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_trace_common_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checked_packed_extend_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.checkClockVals_exact' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedClock_sound' depends on axioms: [propext, Quot.sound]
+'PaperI.Native.packedClock_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.packedClock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.Native.packedClock_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.blocks_length' depends on axioms: [propext]
+'ATG.PaperII.Loader.blocks_chunk' depends on axioms: [propext]
+'ATG.PaperII.Loader.rowBits_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.bodyBits_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.rowDecode' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.rowFrom_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.bodyRows_roundtrip' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.serialize_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.serialize_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.trit_lt' does not depend on any axioms
+'ATG.PaperII.Loader.loadRow_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.shiftRow_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_row_actual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_shifted_row' depends on axioms: [propext]
+'ATG.PaperII.Loader.tapeLoaded_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.tapeLoaded_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.initial_loading' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loading_next' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loading_chain' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loadRowsAux_getD' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loader_prefix_actual' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.compiled_loader_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_code_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loader_code_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.shifted_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.continuation_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.continuation_start' depends on axioms: [propext]
+'ATG.PaperII.Loader.continuation_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.makeChain_getD_at' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.makeChain_splice' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.compiled_whole_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.loaded_start_inv' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Loader.loadRowsAux_length' depends on axioms: [propext]
+'ATG.PaperII.Loader.compiled_first_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Loader.compiled_clock_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+none
+some 1
+some 1
+none
+some 2
+some 2
+none
+some 3
+'ATG.PaperII.PositiveNativeRecord1276.Standalone.first_from_actual_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== A1306/ProspectiveNo.lean
+'A1306.first_safe' depends on axioms: [propext]
+'A1306.repeated_safe' depends on axioms: [propext]
+'A1306.two_round_safe' depends on axioms: [propext]
+=== E1308/StatusStrip.lean
+'ATG.PaperII.StatusStrip1308.normalized_literal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.gate_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+true
+true
+true
+true
+true
+true
+6
+some 9
+'ATG.PaperII.StatusStrip1308.exact_run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.exact_live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.exact_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StatusStrip1308.empty_reject' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.gate_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.gate_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.strip_tag' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.StatusStrip1308.finish' depends on axioms: [propext, Quot.sound]
+=== G1307/OneHotSource.lean
+'G1307.encoded_work_head_at_most_one' depends on axioms: [propext, Quot.sound]
+'G1307.decoded_clock_row_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1307.oneHot_true_coordinate' depends on axioms: [propext]
+'G1307.actual_group_at_most_one' depends on axioms: [propext]
+'G1307.encoded_state_at_most_one' depends on axioms: [propext]
+'G1307.encoded_input_head_at_most_one' depends on axioms: [propext]
+=== L1305/GuardedSupport.lean
+'guard_lifts_winning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sole_failure_indispensable' does not depend on any axioms
+'no_deleted_prefix' does not depend on any axioms
+=== ROOT1311/ClockSuffix.lean
+'ROOT1311.hot_last' depends on axioms: [propext, Quot.sound]
+'ROOT1311.clock_flat' depends on axioms: [propext, Quot.sound]
+'ROOT1311.rows_last' depends on axioms: [propext, Quot.sound]
+'ROOT1311.genuine_suffix' depends on axioms: [propext, Quot.sound]
+=== Z1310/SweepSupport.lean
+'Z1310.local_head_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1310.equal_motion' does not depend on any axioms
+'Z1310.freeze_terminal' depends on axioms: [propext]
+'Z1310.projected_same' does not depend on any axioms
+=== G1307/check.py
+adaptive programs=70; real one-hot transcript reconstruction checks=3050; enumerated branches=6182
+=== Z1310/check.py
+virtual local update and fixed address schedule 3100
+=== Z1310/native_sweep_fixture.py
+240 actual native fixture runs; 9360 head schedule row controls; 13608 serialized rows replayed

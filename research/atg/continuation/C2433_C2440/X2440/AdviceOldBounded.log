@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/ROOT2439/AdviceOldBounded.lean:58:84: warning: 'change _ + _ = _ + _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/ROOT2439/AdviceOldBounded.lean:65:84: warning: 'change _ * _ = _ * _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/ROOT2439/AdviceOldBounded.lean:166:6: warning: 'change (s i).val m = (s j).val m ↔ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.AdviceNative2431.oldN_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.oldS_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.termSeq_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.termSeq_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.bit_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.small_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.bounded_coord' depends on axioms: [propext, Classical.choice, Quot.sound]

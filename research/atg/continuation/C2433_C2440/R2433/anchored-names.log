@@ -1,0 +1,2 @@
+'PaperI.Seven.ArchivedAnchoredNames2433.fixed_base_eq_archived' depends on axioms: [propext, Quot.sound]
+'PaperI.Seven.ArchivedAnchoredNames2433.fixed_stage_eq_archived' depends on axioms: [propext, Quot.sound]

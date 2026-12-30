@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/D2434/PaperIIFormedBound2434.lean:108:32: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵r̵i̵m̵,̵h̵e̵,̵d̵e̵c̵o̵d̵e̵B̵i̵t̵s̵,̵←̵i̵h̵,̵h̵e̵]̵[̲t̲r̲i̲m̲,̲ ̲d̲e̲c̲o̲d̲e̲B̲i̲t̲s̲,̲ ̲←̲ ̲i̲h̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.FormedBound2434.code_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedBound2434.term_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedBound2434.decode_bits_trim' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FormedBound2434.decode_size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FormedBound2434.polyPow_eval' depends on axioms: [propext]

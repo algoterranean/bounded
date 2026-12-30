@@ -1,0 +1,3 @@
+'G2436.code_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.term_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.accepted_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+18 monotone joint-blocker conditions, 72 compatible subsets, 72 blocked subsets, 147 actual projected signed records, 87 Ed25519 verifications
+80 dynamic ranked schedules, 800 residual edges, 125664 exact nonce possibilities, 5402 frozen guesses
+Diagnostic bounded record-bit CNF tests known genuine signature bytes; actual full FP verifier Cook compilation and nonstandard crypto reductions are paper-level proof.

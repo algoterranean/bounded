@@ -1,0 +1,7 @@
+'Z1691.resolve_sound' depends on axioms: [propext]
+'Z1691.and_extension' does not depend on any axioms
+'Z1691.and_extension_reverse' depends on axioms: [propext]
+'Z1691.unchanged_nonhead' depends on axioms: [propext]
+'Z1691.write_at_head' depends on axioms: [propext]
+'Z1691.left_head_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1691.right_head_local' depends on axioms: [propext, Classical.choice, Quot.sound]

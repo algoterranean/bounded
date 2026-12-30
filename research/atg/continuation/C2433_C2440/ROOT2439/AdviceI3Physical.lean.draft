@@ -1,0 +1,20 @@
+import AdviceSameSolver
+import PaperIIBinarySharpSAT1071
+
+/-! Replay after the archived standard-equivalence module is built.
+This is an exact conditional native assembly, still with two explicit
+technical premises. It is not I3 under BRCP alone. -/
+namespace ATG.AdviceNative2431
+open ATG.SevenNativeTheory2423 ATG.BinaryPVLiteralGrammar
+open ATG.PaperII.BinarySharpSAT1071 PNP.Complexity
+open PaperI.OrdinaryVerifier
+
+theorem I3_physical_and_cook (U : Ultrafilter Nat) (D : NativeSolverData U)
+    (C : G2436.FixedCook (G2428.fullG U) (sameSolver U D)) (hne : PneqNP) :
+    ¬ProvableWith S2PlusExtra BinaryTDec ∧
+      ¬ProvableWith S2PlusExtra (.not BinaryTDec) := by
+  refine ⟨actual_nonproof_pos s2Plus_standard (fun h => hne (binary_standard_iff.mp h)),?_⟩
+  exact U2_literal_same_solver U D C
+
+#print axioms I3_physical_and_cook
+end ATG.AdviceNative2431

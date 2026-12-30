@@ -1,0 +1,9 @@
+'R2313.resolution_sound' does not depend on any axioms
+'R2313.mismatch_unit' does not depend on any axioms
+'R2313.chain_step' does not depend on any axioms
+'R2313.chain_end' does not depend on any axioms
+'R2313.chain_impossible' depends on axioms: [propext, Quot.sound]
+'R2313.equality_bit_congruence' does not depend on any axioms
+'R2313.interpolant_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2313.core_required' does not depend on any axioms
+'R2313.eq_local_factor' does not depend on any axioms

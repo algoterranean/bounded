@@ -1,0 +1,6 @@
+'R2025.firstBitRank' depends on axioms: [propext, Quot.sound]
+'R2025.progressionStep' depends on axioms: [propext, Quot.sound]
+'R2025.progressionBound' depends on axioms: [propext, Quot.sound]
+'R2025.projectionCongr' does not depend on any axioms
+'R2025.earlierUnchanged' does not depend on any axioms
+'R2025.missingKey' does not depend on any axioms

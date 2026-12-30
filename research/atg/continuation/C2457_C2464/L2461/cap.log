@@ -1,0 +1,2 @@
+'ATG.PaperII.RawGuard2461.familyCap_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2461.budget_frame' depends on axioms: [propext, Quot.sound]

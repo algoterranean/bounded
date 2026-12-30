@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2145,1,R,X,Actual intrinsic canonical witness bit maps,ROOT2143 R2121,certified survivor mask and marked raw widths,formed gather/scatter exact semantics and satisfaction transport,R2145/NOTE.md
+D2146,1,D,X,Archived actual receipt existential UNSAT,D2138 D2130,accepted original empty goal receipt,refutes all assignments satisfying explicit packed bases,D2146/NOTE.md
+Z2147,1,Z,X,Actual object fresh gate and base classification,Z2139 D2146,verified indexed raw or fresh gate coverage,archived accepted receipt excludes indexed covered assignment,Z2147/NOTE.md
+G2148,1,G,X,Actual native canonical normalization stage,ROOT2143 D2002,literal legal raw input,actual physical output canonical key with exact controls,G2148/NOTE.md
+A2149,1,A,X,Constructive positive syndrome correction,A2141 A2133,certified translation period and affine closure,actual original assignment recovery and strict global quotient improvement,A2149/NOTE.md
+L2150,1,L,X,Whole-history mandatory subsumption quotient,L2142 ROOT2143,verified transition clause source and mandatory core,semantic key contract for nontrivial optional clauses,L2150/NOTE.md
+ROOT2151,1,ROOT,X,Actual packed internal degree clock transfer,ROOT2143 G2004 D2002 D2034,actual old packed clocks and paid wrapper elapsed inequality,deterministic exact new packed clock accepted without uncapped power,ROOT2151/NOTE.md
+X2152,1,X,ROOT,Independent loop audit,R2145 D2146 Z2147 G2148 A2149 L2150 ROOT2151,recorded scoped artifacts,replay controls and limitations,X2152/AUDIT.md

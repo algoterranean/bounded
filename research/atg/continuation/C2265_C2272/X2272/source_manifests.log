@@ -1,0 +1,48 @@
+===R2265
+NOTE.md: OK
+ModeTree.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+===D2266
+NOTE.md: OK
+PointTree.lean: OK
+refine.py: OK
+check.py: OK
+replay.sh: OK
+lean.log: OK
+python.log: OK
+===Z2267
+NOTE.md: OK
+BankLeaf.lean: OK
+Lean.log: OK
+bank.py: OK
+closure_b.py: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+Replay.log: OK
+===G2268
+NOTE.md: OK
+Transfer.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+===A2269
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+===L2270
+NOTE.md: OK
+Embed.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+===ROOT2271
+NOTE.md: OK
+Checks.lean: OK
+lean.log: OK
+control.py: OK
+control.log: OK

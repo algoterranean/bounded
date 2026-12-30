@@ -1,0 +1,5 @@
+'Refuter.globally_safe' does not depend on any axioms
+'Refuter.no_unsafe' does not depend on any axioms
+'Refuter.no_short_miss' does not depend on any axioms
+'Refuter.all_diagnostics_long' does not depend on any axioms
+'Refuter.budget_power' depends on axioms: [propext]

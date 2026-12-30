@@ -1,0 +1,6 @@
+native prefix-cell comparison 109315
+native state/head agreement 17689
+literal accepted assignment length 50625
+trivial full KPT disjunction and arbitrary first prefix 20000
+exact dimension bound 60000
+TOTAL 257629

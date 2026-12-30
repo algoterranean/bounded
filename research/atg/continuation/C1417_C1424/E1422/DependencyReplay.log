@@ -1,0 +1,176 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+PASS PaperI 17.1s
+PASS PaperIILoader 3.4s
+PASS PaperII 8.2s
+PASS PaperIIComparator 7.4s
+PASS PaperIIKeyMove 11.5s
+PASS PaperIIFiniteList 7.2s
+PASS PaperIIGeneratedList 3.9s
+PASS PaperIIDynamicStages 5.7s
+PASS PaperIIDynamicLCC 0.9s
+PASS PaperIILiteralVerifier 9.9s
+PASS PaperIIFixedInput 2.6s
+PASS PaperIILiteralGenerator 2.7s
+PASS PaperIILiteralCandidate 1.8s
+PASS PaperIIFairProducer 3.0s
+PASS PaperIINormalizedSearch 5.5s
+PASS PaperIINormalizedCleanup 6.5s
+PASS PaperIINormalizedFair 1.1s
+PASS PaperIIDynamicVerifier 8.4s
+PASS PaperIIDynamicPositive 1.8s
+PASS FirstTerminalNative 1.2s
+PASS CanonicalDeadline 2.3s
+PASS CappedSourceResult 2.8s
+PASS PhysicalSourceFlag 3.6s
+PASS StatusStrip 4.3s
+PASS GatedContinuation 2.8s
+PASS StatusSAT 1.8s
+PASS StatusRecord 1.3s
+PASS FlaggedWire 1.8s
+PASS RowPadNative 3.6s
+PASS all 29 modules in 134.0s
+START C1337_C1344/E1341/WidthRegister
+'ATG.PaperII.WidthRegister1341.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthRegister1341.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthRegister1341.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1337_C1344/E1341/WidthBodyLink
+'ATG.PaperII.WidthBodyLink1341.linked_elapsed_linear' depends on axioms: [propext, Quot.sound]
+true
+true
+true
+true
+true
+true
+'ATG.PaperII.WidthBodyLink1341.linked_old_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.suffix_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthBodyLink1341.linked_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1345_C1352/E1349/UnaryHalve
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+some 18
+'ATG.PaperII.UnaryHalve1349.halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.rounds_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halvingWork_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.widthFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.modeFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mode_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.actual_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.process_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1353_C1360/E1357/OriginalHeader
+'ATG.PaperII.OriginalHeader1357.loader_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.raw_descriptor_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OriginalHeader1357.code_legal' depends on axioms: [propext, Quot.sound]
+START C1361_C1368/E1365/ThresholdNative
+'ATG.PaperII.ThresholdNative1365.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.orient_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.yes_exact' depends on axioms: [propext, Quot.sound]
+START C1361_C1368/E1365/ThresholdLink
+'ATG.PaperII.ThresholdLink1365.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.threshold_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1369_C1376/E1374/PassLive
+'ATG.PaperII.PassLive1374.ready' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PassLive1374.threshold_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PassLive1374.positive_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1369_C1376/E1374/CyclicHalve
+bounded-repro/research/atg/continuation/C1369_C1376/E1374/CyclicHalve.lean:162:54: warning: unused variable `hT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.CyclicHalve1374.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.iter_reloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.time_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.finalN_exact' depends on axioms: [propext, Quot.sound]
+START C1377_C1384/E1381/CountedCycle
+'ATG.PaperII.CountedCycle1381.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CountedCycle1381.step_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CountedCycle1381.iter_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CountedCycle1381.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CountedCycle1381.run_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1385_C1392/E1389/CursorCycle
+'ATG.PaperII.CursorCycle1389.neutral' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.step_map' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CursorCycle1389.iter_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1385_C1392/E1389/HeaderCursorLink
+'ATG.PaperII.HeaderCursorLink1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderCursorLink1389.elapsed_linear' depends on axioms: [propext, Quot.sound]
+START C1385_C1392/E1389/SuffixReader
+'ATG.PaperII.SuffixReader1389.raw_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SuffixReader1389.ready_from_cursor' depends on axioms: [propext]
+'ATG.PaperII.SuffixReader1389.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SuffixReader1389.orient_apply' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SuffixReader1389.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1393_C1400/E1397/CursorLive
+'ATG.PaperII.CursorLive1397.counted_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CursorLive1397.cursor_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CursorLive1397.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1393_C1400/E1397/OrientationDispatch
+'ATG.PaperII.OrientationDispatch1397.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrientationDispatch1397.live' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrientationDispatch1397.cursor_ready' depends on axioms: [propext]
+START C1393_C1400/E1397/ReaderLive
+'ATG.PaperII.ReaderLive1397.raw_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1393_C1400/E1397/DispatchReaderLink
+'ATG.PaperII.DispatchReaderLink1397.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DispatchReaderLink1397.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.DispatchReaderLink1397.readers_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1393_C1400/E1397/HeaderReadableLink
+'ATG.PaperII.HeaderReadableLink1397.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderReadableLink1397.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderReadableLink1397.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderReadableLink1397.elapsed_linear' depends on axioms: [propext, Quot.sound]
+START C1401_C1408/E1405/BinaryPulse
+'ATG.PaperII.BinaryPulse1405.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPulse1405.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1401_C1408/E1405/PulseArithmetic
+'ATG.PaperII.PulseArithmetic1405.exact_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.cell_zero' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.fit_value' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PulseArithmetic1405.pulse_mode' depends on axioms: [propext, Quot.sound]
+START C1409_C1416/E1413/PulseLive
+'ATG.PaperII.PulseLive1413.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseLive1413.pulse_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PulseLive1413.wraps_exact' depends on axioms: [propext, Quot.sound]
+START C1409_C1416/E1413/RawPulseDriver
+'ATG.PaperII.RawPulseDriver1413.pulse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawPulseDriver1413.sched_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawPulseDriver1413.sched_false' depends on axioms: [propext, Quot.sound]
+START C1409_C1416/E1413/ModeRun
+'ATG.PaperII.ModeRun1413.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeRun1413.extra_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeRun1413.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+START C1409_C1416/E1413/RawRewind
+'ATG.PaperII.RawRewind1413.joined_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawRewind1413.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RawRewind1413.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawRewind1413.joined_run' depends on axioms: [propext, Classical.choice, Quot.sound]

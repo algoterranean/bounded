@@ -1,0 +1,6 @@
+'Z1875.profile_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1875.pin_drops' depends on axioms: [propext]
+'Z1875.nondefault_active' depends on axioms: [propext]
+'Z1875.monotone_transport' does not depend on any axioms
+'Z1875.atlas_fuel' depends on axioms: [propext, Quot.sound]
+'Z1875.cross_profile_warning' does not depend on any axioms

@@ -1,0 +1,7 @@
+'Z1987.consequence_shrink' does not depend on any axioms
+'Z1987.split_cover' does not depend on any axioms
+'Z1987.split_disjoint' does not depend on any axioms
+'Z1987.actual_resolution' depends on axioms: [propext]
+'Z1987.projection_disjoint' does not depend on any axioms
+'Z1987.safe_negative' does not depend on any axioms
+'Z1987.winning_escape' does not depend on any axioms

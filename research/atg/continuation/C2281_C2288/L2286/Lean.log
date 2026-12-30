@@ -1,0 +1,5 @@
+'L2286.represented_history_suffices' does not depend on any axioms
+'L2286.bad_from_q_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2286.no_bad_failure_missing_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2286.carrier_equivalence' does not depend on any axioms
+'L2286.source_false_no_reversal' does not depend on any axioms

@@ -1,0 +1,42 @@
+'D2162.doubleGrow_closed' depends on axioms: [propext, Quot.sound]
+'D2162.factor_growth' depends on axioms: [propext, Quot.sound]
+'D2162.capGrow_half' depends on axioms: [propext, Quot.sound]
+'D2162.capGrow_paid' depends on axioms: [propext, Quot.sound]
+'D2162.archived_capGrow' depends on axioms: [propext, Quot.sound]
+'D2162.addAssoc_closed' depends on axioms: [propext, Quot.sound]
+'D2162.distrib_closed' depends on axioms: [propext, Quot.sound]
+'D2162.mulAssoc_closed' depends on axioms: [propext, Quot.sound]
+'D2162.mulRightOne' depends on axioms: [propext, Quot.sound]
+'D2162.cap_mul_left' depends on axioms: [propext, Quot.sound]
+'D2162.smashOne_zero' depends on axioms: [propext, Quot.sound]
+'D2162.smashOne_half' depends on axioms: [propext, Quot.sound]
+'D2162.smashPos_paid' depends on axioms: [propext, Quot.sound]
+'D2162.join_base' depends on axioms: [propext, Quot.sound]
+'D2162.join_even' depends on axioms: [propext, Quot.sound]
+'D2162.join_positive' depends on axioms: [propext, Quot.sound]
+'D2162.joinLen_paid' depends on axioms: [propext, Quot.sound]
+'D2162.archived_joinLen' depends on axioms: [propext, Quot.sound]
+'D2162.cappedJoin_half' depends on axioms: [propext, Quot.sound]
+'D2162.cappedJoin_paid' depends on axioms: [propext, Quot.sound]
+'D2162.archived_cappedJoin' depends on axioms: [propext, Quot.sound]
+'D2162.attainFromLower' depends on axioms: [propext, Quot.sound]
+'D2162.slackTransfer_source' depends on axioms: [propext, Quot.sound]
+'D2162.archived_slackTransfer' depends on axioms: [propext, Quot.sound]
+'D2162.productTransfer_source' depends on axioms: [propext, Quot.sound]
+'D2162.archived_productTransfer' depends on axioms: [propext, Quot.sound]
+'D2162.cap_add_inside' depends on axioms: [propext, Quot.sound]
+'D2162.capAdd_bound' depends on axioms: [propext, Quot.sound]
+'D2162.sumGrow_source' depends on axioms: [propext, Quot.sound]
+'D2162.fourSumGrow_source' depends on axioms: [propext, Quot.sound]
+'D2162.archived_fourSumGrow' depends on axioms: [propext, Quot.sound]
+'D2162.repeatLen_source' depends on axioms: [propext, Quot.sound]
+'D2162.repeatBound_source' depends on axioms: [propext, Quot.sound]
+'D2162.fixedOverhead_source' depends on axioms: [propext, Quot.sound]
+'D2162.archived_fixedOverhead' depends on axioms: [propext, Quot.sound]
+(true, 576)
+(true, 240)
+(true, 1344)
+(true, 1800)
+(true, 35)
+(true, 2160)
+(18, 365, 365)

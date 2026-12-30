@@ -1,0 +1,3 @@
+100 Boolean-source tests, 324 new upgrades, 71 earlier repeated keys, 79 lex-decreasing (nonmonotone) transcripts, 4320 observed bits
+100 exact integer 2D module chains, 6000 minor/gcd steps, 369 strict profile changes, 250 nonmonotone invariant-output changes
+Toy finite controls; no claim historical native code/trace serialization or full proof normalization.

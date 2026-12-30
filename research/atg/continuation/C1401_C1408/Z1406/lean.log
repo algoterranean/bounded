@@ -1,0 +1,4 @@
+'guarded_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'decoder_search' does not depend on any axioms
+'mixed_bucket_refutes' does not depend on any axioms
+'pure_bucket_classifier' depends on axioms: [propext, Classical.choice, Quot.sound]

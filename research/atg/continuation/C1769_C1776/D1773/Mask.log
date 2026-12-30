@@ -1,0 +1,6 @@
+Mask.lean:9:38: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'masked_projection' does not depend on any axioms
+'mask_bijection' depends on axioms: [propext, Quot.sound]
+'no_amalgam' does not depend on any axioms

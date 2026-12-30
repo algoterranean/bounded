@@ -1,0 +1,14 @@
+NOTE.md: OK
+Transport.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'R2065.sameMask' depends on axioms: [propext, Quot.sound]
+'R2065.constantMass' depends on axioms: [propext, Quot.sound]
+'R2065.safeOrTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2065.transportWitness' does not depend on any axioms
+'R2065.realizedObservation' does not depend on any axioms
+'R2065.failedRosterContradiction' does not depend on any axioms
+same-code hidden runs 3360 {'direct': 172, 'transport': 36, 'complete': 56, 'wrong': 696, 'mask': 2400}
+transport all-valid-fiber checked witnesses 60
+ideal sign mask flips 20160 exact recurrences 2520

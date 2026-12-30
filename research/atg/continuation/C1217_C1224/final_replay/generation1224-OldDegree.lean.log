@@ -1,0 +1,2 @@
+'C1224.quadratic_degree_dominates' depends on axioms: [propext, Quot.sound]
+'C1224.old_rectangle_length' depends on axioms: [propext, Quot.sound]

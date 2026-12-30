@@ -1,0 +1,78 @@
+c1127/LocalPolynomial1127.lean:315:57: warning: This simp argument is unused:
+  Nat.mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵s̵t̵D̵i̵s̵t̵,̵N̵a̵t̵.̵m̵u̵l̵_̵a̵d̵d̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]̵[̲l̲i̲s̲t̲D̲i̲s̲t̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1127/LocalPolynomial1127.lean:361:42: warning: This simp argument is unused:
+  distance
+
+Hint: Omit it from the simp argument list.
+  simp_all ̵[̵d̵i̵s̵t̵a̵n̵c̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1127/LocalPolynomial1127.lean:486:12: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵e̵v̵a̵l̵]̵[̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1127/LocalPolynomial1127.lean:493:12: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵e̵v̵a̵l̵,̵e̵v̵a̵l̵_̵p̵l̵u̵s̵]̵[̲e̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲_̲p̲l̲u̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1127/LocalPolynomial1127.lean:502:48: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵h̵f̵,̵h̵g̵]̵[̲h̲f̲,̲ ̲h̲g̲]̲ at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LocalPolynomial1127.distance_zeros' depends on axioms: [propext]
+'LocalPolynomial1127.distance_symm' depends on axioms: [propext]
+'LocalPolynomial1127.zero_plus' depends on axioms: [propext]
+'LocalPolynomial1127.distance_triangle' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.eval_plus' depends on axioms: [propext]
+'LocalPolynomial1127.zero_parts' depends on axioms: [propext]
+'LocalPolynomial1127.zero_low' depends on axioms: [propext]
+'LocalPolynomial1127.low_mono' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.low_plus' depends on axioms: [propext]
+'LocalPolynomial1127.translated_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.low_weight_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.balls_disjoint' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.one_sided_robust_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.robust_translated_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.listDist_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.replicate_distance' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.repetition_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.listDist_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.repetition_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.ball_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.repeated_length' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.center_length' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.center_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.coefficients_zero_iff' depends on axioms: [propext]
+'LocalPolynomial1127.low_syntactic_iff' depends on axioms: [propext]
+'LocalPolynomial1127.ball_zero_count' depends on axioms: [propext]
+'LocalPolynomial1127.ball_count_bound' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.allVec_mem' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.positives_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.positives_congr' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.positives_node' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.filter_count_xor' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.positives_xor_bound' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.minimum_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.restrict_eval' depends on axioms: [propext]
+'LocalPolynomial1127.restrict_low' depends on axioms: [propext]
+'LocalPolynomial1127.embed_injective' depends on axioms: [propext]
+'LocalPolynomial1127.weight_le_dim' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.support_cover' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.allVec_nodup' depends on axioms: [propext, Quot.sound]
+'LocalPolynomial1127.robust_restricted_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomial1127.robust_origin_subcube' depends on axioms: [propext, Classical.choice, Quot.sound]

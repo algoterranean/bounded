@@ -1,0 +1,4 @@
+'nonface_support_no' does not depend on any axioms
+'accepted_face_yes' does not depend on any axioms
+'disclosure_step' depends on axioms: [propext]
+'face_fuel_compatible' does not depend on any axioms

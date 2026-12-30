@@ -1,0 +1,31 @@
+A1676/Rebase.lean
+'A1676.rebase_lower' depends on axioms: [propext]
+'A1676.bound_step' depends on axioms: [propext]
+'A1676.old_no_new_witness' does not depend on any axioms
+'A1676.same_code_no_incompatibility' does not depend on any axioms
+ROOT1679/RelativeCut.lean
+'ROOT1679.attained_cap' does not depend on any axioms
+'ROOT1679.prefix_step' does not depend on any axioms
+'ROOT1679.not_eventually_failure' does not depend on any axioms
+'ROOT1679.common_countermodel' does not depend on any axioms
+'ROOT1679.relative_both_polarities' does not depend on any axioms
+D1673/Backward.lean
+'ATG.PaperII.Backward1673.backward_negative' does not depend on any axioms
+'ATG.PaperII.Backward1673.conditional_prefix' does not depend on any axioms
+'ATG.PaperII.Backward1673.no_common_verdict' does not depend on any axioms
+Z1678/ScanModel.lean
+'CycleZ1678.inv_base' does not depend on any axioms
+'CycleZ1678.inv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.first_difference_in_any_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.first_difference_open_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Z1678/Acc.lean
+'CycleZ1678.fd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.div_double' depends on axioms: [propext, Quot.sound]
+'CycleZ1678.pref_decomposition' depends on axioms: [propext, Quot.sound]
+'CycleZ1678.no_diff_same_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.no_diff_equal_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+L1677/ArgReplay.lean
+'L1677.false_negative_forgery' does not depend on any axioms
+'L1677.safe_failure_negative' does not depend on any axioms
+'L1677.fresh_key' does not depend on any axioms
+'L1677.budget_padding' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'A1965.relativeProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1965.modeSafety' does not depend on any axioms
+'A1965.localIdeal' does not depend on any axioms

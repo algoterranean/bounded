@@ -1,0 +1,5 @@
+'earlyRootPresent' does not depend on any axioms
+'finalRootTransport' does not depend on any axioms
+'terminalSafe' does not depend on any axioms
+'dovetailCovered' does not depend on any axioms
+'chooseFuel' depends on axioms: [propext, Quot.sound]

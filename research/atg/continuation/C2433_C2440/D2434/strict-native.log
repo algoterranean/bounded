@@ -1,0 +1,10 @@
+PaperIIStrictSDNative2434.lean:75:70: warning: This simp argument is unused:
+  Nat.min_eq_right hle
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵e̵c̵,̵a̵c̵t̵i̵o̵n̵,̵h̵0̵,̵b̵i̵t̵N̵a̵t̵,̵z̵e̵r̵o̵T̵a̵p̵e̵,̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵N̵a̵t̵.̵m̵i̵n̵_̵e̵q̵_̵r̵i̵g̵h̵t̵ ̵h̵l̵e̵]̵[̲s̲p̲e̲c̲,̲ ̲a̲c̲t̲i̲o̲n̲,̲ ̲h̲0̲,̲ ̲b̲i̲t̲N̲a̲t̲,̲ ̲z̲e̲r̲o̲T̲a̲p̲e̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.StrictSDNative2434.scan_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StrictSDNative2434.scanRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.StrictSDNative2434.strict_valid_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

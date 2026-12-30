@@ -1,0 +1,5 @@
+'A1877.projectedRows' depends on axioms: [propext, Quot.sound]
+'A1877.projectionFactor' does not depend on any axioms
+'A1877.nonlinearFactor' does not depend on any axioms
+'A1877.exactAdaptiveKey' does not depend on any axioms
+'A1877.beforeParent' does not depend on any axioms

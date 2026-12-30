@@ -1,0 +1,1 @@
+PASS: 1560 interval map controls, 109 maximal-pair joins, 1912 guarded pairs, 1782 finite trace checks, 1296 schematic self-code event checks.

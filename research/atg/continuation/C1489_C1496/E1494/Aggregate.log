@@ -1,0 +1,2 @@
+'ATG.PaperII.Aggregate1494.no_shared_and' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Aggregate1494.no_shared_skolem' depends on axioms: [propext, Quot.sound]

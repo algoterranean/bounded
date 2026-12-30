@@ -1,0 +1,2 @@
+'ATG.PaperII.GridExtract2469.cleanup_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GridExtract2469.cleanup_tape_equiv' depends on axioms: [propext, Quot.sound]

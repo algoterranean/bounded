@@ -1,0 +1,20 @@
+ROOT1527/check.py
+mask pairs 16384 strict split controls 448 dependent-mask samples 81
+dependent-mask planted event mass 14 noncontainment count 33
+quadratic linear perturbations 16 uniform xor marginals 16 span masks 16384
+R1521/check.py
+actual/counterfactual circuit evaluations 20000 first differing point controls 1393 cf-unsat actual-sat 134
+two-half priority avoidance controls 560
+L1522/check.py
+finite dense-hitting implications 26431 finite union-avoidance controls 2093
+old order/lattice comparisons 167479 strict positive splits 3081
+G1523/check.py
+exhaustive marked projections, circuit normal forms, actual sections, finite table identities: 10721 180 119 1440
+D1524/sandwich.py
+54 exact decoder/sandwich tests, 24 external YES lifts, 18 safe NO, 12 explicit gaps, 196 genuine lower projections
+witnessless native covered-family table q=499, rows=485028, 42 actual first-terminals; gap pair satisfiable/unsatisfiable as G changes
+27 finite mask/quotient and maximal conditional guard controls
+A1526/controls.py
+1697 finite nested-mask controls; 35 independent-bank strict split/meet controls
+Z1525/check.py
+PASS 8 toy shared patterns; 9 adaptive selector event controls; 3 tuple-event controls; 20 monotone truth tables; 461 tagged expression transports; 232 counterassignment controls; 19 fresh proper split controls

@@ -1,0 +1,4 @@
+'ATG.PaperII.HeaderWidthMode1430.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.HeaderWidthMode1430.linked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderWidthMode1430.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.HeaderWidthMode1430.elapsed_bound' depends on axioms: [propext, Quot.sound]

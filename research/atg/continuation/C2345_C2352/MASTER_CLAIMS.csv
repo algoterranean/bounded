@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2345,1,R,G,Actual owner conflict count and rank,R2337 D2338 L2046,hard-language projection and paid actual owner universe,distinct-index count modulus and finite weighted rank capacity,R2345/NOTE.md
+D2346,1,D,L,Proof-local PCM finite W defeat,L2046 old PCM D2338,actual capped challenge routines and inductive P mask coverage,LP_W suffices to defeat same ordinary W,D2346/NOTE.md
+Z2347,1,Z,L,Exact stage-local private clock in PCM,Z2339 PaperII PCM L2326,fixed prefix actual accepted stage and frozen fields,full genuine Q FP represented and known stopping projection,Z2347/NOTE.md
+G2348,1,G,R,Collision-count PCM equivalence and omission,G2340 D2338,standard E hardness and paid actual verified decoder,global collision count equivalent to PCM; local bounded repair omission,G2348/NOTE.md
+A2349,1,A,Z,Uniform short-description omission and conflict-only counts,A2341 ROOT2343 old PCM,NP-machine hypothesis and charged conflict-only witness transport,computable count bound and actual finite diagram safety,A2349/NOTE.md
+L2350,1,L,D,Exact low-Kt PCM profile and weaker HALF-GAP barrier,D2338 ROOT2343 PaperII PCM,clocked Levin profile or NP-machine hypothesis,PCM equivalent effective count profile; same hard family local last-index,L2350/NOTE.md
+ROOT2351,1,ROOT,Z,Tagged simultaneous PCM counts and superpoly mask boundary,D2338 A2341 old PCM,nonzero p-measure with genuine tagged witness transport or finite FP rows,local advice-robust effective counts and unconditional near-QP thinning,ROOT2351/NOTE.md
+X2352,1,X,ROOT,Independent audit,R2345 D2346 Z2347 G2348 A2349 L2350 ROOT2351,source and reviewer manifests,verified scope no conventional D theorem,X2352/AUDIT.md

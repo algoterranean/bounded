@@ -1,0 +1,18 @@
+'R2113.zeroCode_sound' depends on axioms: [propext, Quot.sound]
+'R2113.zeroTerm_sound' depends on axioms: [propext, Quot.sound]
+'R2113.recCongr' depends on axioms: [propext, Quot.sound]
+'R2113.codeDep_sound' depends on axioms: [propext, Quot.sound]
+'R2113.termDep_sound' depends on axioms: [propext, Quot.sound]
+'R2113.actualTermRedact' depends on axioms: [propext, Quot.sound]
+/tmp/R2113-support.lean:334:4: warning: unused variable `k`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2113.evalSubst' depends on axioms: [propext, Quot.sound]
+'R2113.evalExpand' depends on axioms: [propext, Quot.sound]
+'R2113.expandedRedact' depends on axioms: [propext, Quot.sound]
+'R2113.privateMulBefore' depends on axioms: [propext]
+'R2113.privateMulAfter' depends on axioms: [propext]
+'R2113.privateMulValue' depends on axioms: [propext, Quot.sound]
+'R2113.capCallerBefore' depends on axioms: [propext]
+'R2113.capCallerAfter' depends on axioms: [propext]
+'R2113.imageCover' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'Z2275.pair_shift_xor' does not depend on any axioms
+'Z2275.two_translates_zero' does not depend on any axioms
+'Z2275.coordinate_transport' depends on axioms: [Quot.sound]
+'Z2275.joint_relative' does not depend on any axioms
+'Z2275.record_bound' depends on axioms: [propext, Quot.sound]
+'Z2275.common_cap' depends on axioms: [propext, Quot.sound]

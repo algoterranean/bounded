@@ -1,0 +1,6 @@
+'R2281.mask_correct' does not depend on any axioms
+'R2281.two_view_mask' does not depend on any axioms
+'R2281.observation_preserved' depends on axioms: [propext]
+'R2281.replay_equal' depends on axioms: [propext]
+'R2281.lex_promote' depends on axioms: [propext, Quot.sound]
+'R2281.bit_budget' depends on axioms: [propext, Quot.sound]

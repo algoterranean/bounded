@@ -1,0 +1,7 @@
+'R2073.maskUnion' depends on axioms: [propext, Quot.sound]
+'R2073.replayableSmall' depends on axioms: [propext, Quot.sound]
+'R2073.obstructionMass' depends on axioms: [propext, Quot.sound]
+'R2073.forkMass' depends on axioms: [propext, Quot.sound]
+'R2073.positiveFork' does not depend on any axioms
+'R2073.negativeFork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2073.unknownIfWin' does not depend on any axioms

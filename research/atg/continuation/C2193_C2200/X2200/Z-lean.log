@@ -1,0 +1,16 @@
+'Z2195.rank_defect_domination' depends on axioms: [propext]
+'Z2195.sum_domination' depends on axioms: [propext]
+'Z2195.selected_rank_mass' depends on axioms: [propext]
+'Z2195.projected_joint_iff' depends on axioms: [propext]
+'Z2195.disjoint_joint_exists' depends on axioms: [propext]
+'Z2195.xor_false' does not depend on any axioms
+'Z2195.xor_self_cancel' does not depend on any axioms
+'Z2195.vx_involution' depends on axioms: [Quot.sound]
+'Z2195.run_iff_fits' depends on axioms: [propext, Quot.sound]
+'Z2195.output_translate' does not depend on any axioms
+'Z2195.fits_translate' does not depend on any axioms
+'Z2195.adaptive_path_translate' depends on axioms: [propext, Quot.sound]
+'Z2195.adaptive_leaf_bijection' depends on axioms: [propext, Quot.sound]
+'Z2195.selective_safe_path' depends on axioms: [propext, Quot.sound]
+'Z2195.local_shift_union' depends on axioms: [propext]
+'Z2195.two_private_blocks_union' depends on axioms: [propext]

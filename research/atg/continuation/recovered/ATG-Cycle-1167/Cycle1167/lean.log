@@ -1,0 +1,11 @@
+'Cycle1167.rescale_input' depends on axioms: [propext]
+'Cycle1167.rescale_clock' depends on axioms: [propext, Quot.sound]
+'Cycle1167.repeat_add' does not depend on any axioms
+'Cycle1167.repeat_double' does not depend on any axioms
+'Cycle1167.slot_budget' does not depend on any axioms
+'Cycle1167.pooled_clock' depends on axioms: [propext]
+'Cycle1167.pooled_read_cost' depends on axioms: [propext]
+'Cycle1167.pooled_correct' does not depend on any axioms
+'Cycle1167.summary_correct' does not depend on any axioms
+'Cycle1167.summary_append' depends on axioms: [propext, Quot.sound]
+'Cycle1167.macro_simulation' does not depend on any axioms

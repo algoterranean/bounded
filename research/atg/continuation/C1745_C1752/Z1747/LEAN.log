@@ -1,0 +1,4 @@
+'Z1747.decoded_safety' does not depend on any axioms
+'Z1747.apply_guard_descent' does not depend on any axioms
+'Z1747.no_budget_from_rank_only' does not depend on any axioms
+'Z1747.padded_family_unbounded' depends on axioms: [propext, Quot.sound]

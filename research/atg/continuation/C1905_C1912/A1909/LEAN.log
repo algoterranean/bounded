@@ -1,0 +1,3 @@
+'A1909.olderFromEmbargo' depends on axioms: [propext, Quot.sound]
+'A1909.canonicalLift' does not depend on any axioms
+'A1909.directExtensionDebt' does not depend on any axioms

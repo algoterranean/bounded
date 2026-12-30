@@ -1,0 +1,3 @@
+'ATG.PaperII.ModeCleanup1422.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeCleanup1422.live' depends on axioms: [propext, Classical.choice, Quot.sound]

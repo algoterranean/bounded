@@ -1,0 +1,20 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2441_C2448/L2445/LocalTableau2445.lean:213:16: warning: This simp argument is unused:
+  hN
+
+Hint: Omit it from the simp argument list.
+  simp [N,̵h̵N̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.LocalTableau2445.tableau_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTableau2445.tableau_parser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.tableau_parser_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.tableau_parser_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.extend_input' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTableau2445.extend_row' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalTableau2445.extend_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.extend_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.tableau_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.tableau_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.initial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.time_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalTableau2445.rows_forced' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,55 @@
+NOTE.md: OK
+FixedRecognizer.lean: OK
+RecordBranch.lean: OK
+Controls.lean: OK
+check.py: OK
+replay.sh: OK
+lean.log: OK
+branch.log: OK
+python.log: OK
+'ROOT2167.map_unfold' depends on axioms: [propext, Quot.sound]
+'ROOT2167.map_kept' depends on axioms: [propext, Quot.sound]
+'ROOT2167.map_accepted' depends on axioms: [propext, Quot.sound]
+'ROOT2167.map_fallback' depends on axioms: [propext, Quot.sound]
+'ROOT2167.map_badrel' depends on axioms: [propext, Quot.sound]
+'ROOT2167.pair_image' depends on axioms: [propext, Quot.sound]
+'ROOT2167.val_congr_to' depends on axioms: [propext, Quot.sound]
+'ROOT2167.forward_safe' depends on axioms: [propext, Quot.sound]
+'ROOT2167.backward_safe' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_unfold' depends on axioms: [propext, Quot.sound]
+'ROOT2167.test_boolean' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_kept' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_accepted' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_fallback' depends on axioms: [propext, Quot.sound]
+'ROOT2167.rel_boolean' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_badrel' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_image' depends on axioms: [propext, Quot.sound]
+'ROOT2167.safe_idempotent' depends on axioms: [propext, Quot.sound]
+'ROOT2167.archived_safe_image' depends on axioms: [propext, Quot.sound]
+'ROOT2167.archived_safe_idempotent' depends on axioms: [propext, Quot.sound]
+'ROOT2175.exact_keep_map' depends on axioms: [propext, Quot.sound]
+'ROOT2175.exact_changed_map' depends on axioms: [propext, Quot.sound]
+'ROOT2175.archived_exact_keep_map' depends on axioms: [propext, Quot.sound]
+'ROOT2175.archived_exact_changed_map' depends on axioms: [propext, Quot.sound]
+'ROOT2175.fixed_unfold' depends on axioms: [propext, Quot.sound]
+'ROOT2175.less01' depends on axioms: [propext, Quot.sound]
+'ROOT2175.positive_bit' depends on axioms: [propext, Quot.sound]
+'ROOT2175.fixed_test_exact' depends on axioms: [propext, Quot.sound]
+'ROOT2175.fixed_test_iff' depends on axioms: [propext, Quot.sound]
+'ROOT2175.local_candidate' depends on axioms: [propext, Quot.sound]
+'ROOT2175.changed_certified' depends on axioms: [propext, Quot.sound]
+'ROOT2175.archived_recognizer' depends on axioms: [propext, Quot.sound]
+'ROOT2175.archived_local_candidate' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.kf_literal' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.cf_literal' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.assemble_exact_transport' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.record_unfold' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.record_keep' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.record_change' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.q_replace_f' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.q_replace_w' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.q_replace_z' depends on axioms: [propext, Quot.sound]
+'ROOT2175Branch.assemble_transport' depends on axioms: [propext, Quot.sound]
+(true, 512, 4096)
+(5, 4, 5)
+finite k and r configurations 13824 changed 4608 kept 36864 mapped 124416 honest 640

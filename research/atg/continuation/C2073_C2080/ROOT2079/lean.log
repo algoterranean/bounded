@@ -1,0 +1,7 @@
+'Root2079.subset_one_small' depends on axioms: [propext, Quot.sound]
+'Root2079.subset_zero_small' depends on axioms: [propext, Quot.sound]
+'Root2079.two_predicate_mass' depends on axioms: [propext, Quot.sound]
+'Root2079.no_two_round_win' depends on axioms: [propext, Quot.sound]
+'Root2079.replayable_rarity' depends on axioms: [propext, Quot.sound]
+'Root2079.transport_mass' depends on axioms: [propext, Quot.sound]
+'Root2079.infeasible_match' does not depend on any axioms

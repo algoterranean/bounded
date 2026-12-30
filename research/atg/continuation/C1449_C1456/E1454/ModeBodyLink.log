@@ -1,0 +1,3 @@
+'ATG.PaperII.ModeBodyLink1454.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ModeBodyLink1454.pair_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ModeBodyLink1454.run' depends on axioms: [propext, Classical.choice, Quot.sound]

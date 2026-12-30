@@ -1,0 +1,3 @@
+'ATG.PaperII.NativeShadowRead2466.actual_routine_search_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeShadowRead2466.actual_paid_search_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeShadowRead2466.actual_clocked_search_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

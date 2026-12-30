@@ -1,0 +1,12 @@
+moving common gauge dimension 1 ambient union 3 base overlap1 complete flag matrix 4 rank 2
+moving common gauge dimension 2 ambient union 5 base overlap1 complete flag matrix 8 rank 2
+moving common gauge dimension 3 ambient union 7 base overlap1 complete flag matrix 16 rank 2
+moving common gauge dimension 4 ambient union 9 base overlap1 complete flag matrix 32 rank 2
+moving common gauge dimension 5 ambient union 11 base overlap1 complete flag matrix 64 rank 2
+arbitrary joint-gauge private list controls 720
+integer/prime-power common gauge determinant controls 66335
+actual parser gauge common True mixed False rank flags [[0, 1], [0, 1], [0, 1]] literal Val [[0, 1], [1, 0], [0, 0]] raw bits 230424
+actual parser gauge common True mixed True rank flags [[0, 1], [0, 1], [0, 1]] literal Val [[0, 1], [1, 0], [0, 0]] raw bits 342555
+actual parser gauge common False mixed False rank flags [[0, 1], [1, 0], [0, 0]] literal Val [[0, 1], [1, 0], [0, 0]] raw bits 228285
+actual parser gauge common False mixed True rank flags [[0, 1], [1, 0], [0, 0]] literal Val [[0, 1], [1, 0], [0, 0]] raw bits 339648
+actual raw checks 108 full old Q 4 same-record assignment substitutions 35 copied gate bit checks 35 full packet bits 4564976 max raw bits 342555

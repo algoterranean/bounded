@@ -1,0 +1,22 @@
+bounded-repro/research/atg/continuation/C1313_C1320/E1317/GatedContinuation.lean:62:49: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+bounded-repro/research/atg/continuation/C1313_C1320/E1317/GatedContinuation.lean:223:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵true_and] at hB ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.GatedContinuation1317.reject_no_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.eqVerifier_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_eq_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gated_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.cfg_key' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.gate_runs' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.reject_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.reject_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GatedContinuation1317.accept_label' depends on axioms: [propext]

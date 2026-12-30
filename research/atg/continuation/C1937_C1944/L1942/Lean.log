@@ -1,0 +1,5 @@
+'L1942.enum_decision' does not depend on any axioms
+'L1942.explicit_floor' does not depend on any axioms
+'L1942.unsafe_search' does not depend on any axioms
+'L1942.overhead' depends on axioms: [propext, Quot.sound]
+'L1942.projecting_safety' does not depend on any axioms

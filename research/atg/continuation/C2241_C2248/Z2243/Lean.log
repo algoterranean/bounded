@@ -1,0 +1,6 @@
+'Z2243.prefix_transport' does not depend on any axioms
+'Z2243.relative_prefix' does not depend on any axioms
+'Z2243.absolute_rank_leaf' does not depend on any axioms
+'Z2243.charged_prefix_nodes' depends on axioms: [propext, Quot.sound]
+'Z2243.rado_record_bound' depends on axioms: [propext, Quot.sound]
+'Z2243.old_cap_bound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,10 @@
+'ATG.PaperII.NativeRoster2450.seed_bits_replicate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeRoster2450.seedAdapter_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeRoster2450.seedAdapter_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeRoster2450.formed_unary_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeRoster2450.native_roster_routine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeRoster2450.exact_roster_descriptor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeRoster2450.exact_legal_roster_descriptor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeRoster2450.represented_legal_query_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

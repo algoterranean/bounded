@@ -1,0 +1,10 @@
+actual W same-raw initial upgrade q 1 old NO passes first challenge, fails second, immutable repeated packet; sparse seed (0, 1, 1, 0)
+actual recompiled forecast candidate q 1292 YES survives repeated source; physical full Q packets 4 bits 853008 raw changed True
+actual raw sparse nonunit filter comparisons 27312 sparse forecast hits 42
+arbitrary nonzero ring polynomial sparse zeroing controls 590
+actual 3CNF fixed-aux block width 1 N 2 count rank 2 Val rank 2
+actual 3CNF fixed-aux block width 2 N 4 count rank 3 Val rank 4
+actual 3CNF fixed-aux block width 3 N 8 count rank 4 Val rank 8
+actual 3CNF fixed-aux block width 4 N 16 count rank 5 Val rank 16
+actual 3CNF fixed-aux block width 5 N 32 count rank 6 Val rank 32
+actual irredundant 3CNF raw cross pairs 1364 one-clause removal witnesses 1032 first-cut recovered 62

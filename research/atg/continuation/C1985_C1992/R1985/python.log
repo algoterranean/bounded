@@ -1,0 +1,3 @@
+600 finite bias identities; 327360 branch/terminal checks; 600 range collision bounds; 46806 correct terminal cases
+500 nested bad-event tests; 1350 charged output/dominance checks
+Toy maps and toy trace labels, not cryptographic or native historical validation.

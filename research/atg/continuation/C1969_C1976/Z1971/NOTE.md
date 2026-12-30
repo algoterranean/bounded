@@ -1,0 +1,63 @@
+# Z1971 — Dynamic arithmetic period shrink and greedy light-module merge of genuine normalized original-D keys
+
+## Main result
+
+Z1963 removed light regions of a *chosen original factor tree*. D1962 independently proved a hypothetical universally winning original-D finite source can be selected with actual width-three, occurrence-three, dense normalized raw keys. Here we give a deterministic polynomial normalizer on these keys which discovers actual light regions **without choosing a static decomposition**. It performs elimination, merger and arithmetic period shrink in one dynamic process. Merges can be cheap even if their uncompressed cut width exceeds the paid cap. The surviving key has an exact strong local irreducibility property, independent of raw variable names and redundant boundary forms. This is a new source selection theorem by D1962 pullback, not a claim every W has the property or an arbitrary SAT algorithm.
+
+It does not solve the central proof-source gap: there can be many residual factors and arbitrarily many residual variables. A locally irreducible instance need not actually be hard; this is a necessary obstruction to this particular solver. No independence result for original D follows yet.
+
+## 1. Actual local relations and minimal essential support
+
+First apply D1962's exact K normalization, obtaining width<=3, occurrence<=3 actual marked raw formula. Then use Z1955's actual affine extraction, x=o+Vc over GF2, retaining all original raw clauses. Each clause becomes a Boolean disjunction of literal affine-form evaluations. Every clause now has local form space U_C of rank<=3 (not necessarily three). Its exact satisfying relation D_C subset U_C^* is computed by at most 8 evaluations. A constraint is an actual pair (U,D) with D subset U^* and has semantics D(ell|U) for a common functional ell on the full span of all currently active modules.
+
+For any explicit relation D subset I^*, define its additive period subgroup
+
+    H(D) = { h in I^*: D+h = D },
+    J(D) = H(D)^perp subset I.
+
+The stabilizer is a linear subspace (identity, inverse, closure under translation composition). Restriction I^* -> J^* has kernel H(D). Thus D is exactly the inverse image of its projected relation E subset J^*, not just a set of arbitrary representative profiles. Indeed equal restrictions differ by a period, so membership is equivalent for every representative. J is the UNIQUE smallest linear support for the relation: if D factors through any L subset I, every h in L^perp is a period and hence H(D)^perp subset L. An explicit table of dimension s gives H by checking every shift against every table entry, at most 2^(2s) operations, with Gaussian annihilator computation.
+
+This is an arithmetic-geometric invariant beyond cut rank alone. Equivalently, J is the span of the nonzero Walsh-Fourier frequency forms of the exact 0/1 membership function of D: translation by h multiplies each character coefficient by (-1)^{h(u)}; the invertible Walsh transform makes invariance equivalent to annihilating each nonzero-frequency support. Fourier coefficients may be computed as exact integer sums without a model assumption. For finite abelian p-primary modules use the character pairing and subgroup annihilator instead, with log-cardinality in place of dim. This is the finite-module algebra statement; the concrete raw implementation below is GF2.
+
+Example genuine original clauses forbid exactly 000 and 110 on x,y,z, i.e. (x OR y OR z) AND (NOT x OR NOT y OR z). Their conjunction depends on x+y and z, so period includes simultaneous x,y flip, and rank-three local relation has essential rank two. No affine equation is required of all allowed assignments: six of eight are allowed. This is genuine nonlinear relation compression.
+
+## 2. Dynamic arbitrary region merge
+
+Choose fixed k>=3 with k=O(log(|K(F)|+2)), deterministic order (e.g. k=max(3,floor(c log2(|K(F)|+2))) for fixed c). Current factor supports have rank<=k. Trial a singleton or an arbitrary pair S of present factors (so not constrained to the static tree). Let
+
+    U = sum of supports in S,
+    O = sum of all other supports,
+    I = U intersect O.
+
+Since |S|<=2, dim U<=2k. Enumerate every U^*-functional, test BOTH actual local relations if a pair (or singleton), and collect exact allowed restriction table D on I with one genuine satisfying U-functional rep(alpha) for each alpha in D. All costs polynomial for fixed c. Empty D proves genuine whole formula UNSAT; no fake negative certificates. Compute H(D), J, E exactly as §1; even if dim I>k this is within 2k and paid. Accept a pair replacement by (J,E) iff dim J<=k. Accept singleton when support strictly decreases or is rank zero and full (delete it). A nonempty rank-zero relation is true and removed.
+
+Why sound: given any old satisfying global functional, restricting to O and J gives the new satisfaction. Conversely given any exterior functional ell_O satisfying the new configuration, alpha=ell_O|I satisfies D because ell_O|J lies in E and D inverse-image equality holds for *all* alpha with that J profile. Look up rep(alpha) on U. The U and O functionals agree on their EXACT full intersection I, so glue uniquely on U+O. All unchanged factors stay satisfied. Record the full I table and representative even when only smaller J is retained. Taking an arbitrary rep corresponding merely to ell|J would be unsound (possible disagreement on removed boundary forms).
+
+This operation dynamically eliminates private directions U/I and removes redundant shared forms I/J from the *new factor*. In particular a pair with dim I>k can be feasible to merge by an essential rank <=k. The factor count strictly decreases for pairs and deletions; between these, singleton changes decrease total support rank. Count never increases and rank per factor<=k, so deterministic repeated scans terminate in O(mk+m) successful steps. Each scan trials at most O(m²) pairs, ordinary elimination and finite truth tables of size 2^(2k) (period checks at most 2^(4k)); all metadata, representatives and actual maps remain fixed ordinary FP in original explicit raw input size. No search for optimum decomposition or arbitrary global subset is assumed.
+
+## 3. Exact rank accounting and residual characterization
+
+At each replacement new total support is exactly O (since J subset I subset O). Therefore total rank reduction is exactly dim U - dim I independently of the additional period reduction dim I - dim J. Summing over every dynamic step telescopes to initial total rank minus final rank. The period reduction drops local factor support, can enable future elimination as O changes, but cannot itself be credited as an immediate global rank loss. This prevents double-counting shared coordinates. The same arithmetic equality of log-cardinalities holds for finite module analogues by |U+O|/|O|=|U|/|U intersect O|.
+
+After every successful replacement restart scans so new interfaces are recomputed against the ACTUAL current active modules, not original raw syntax. At termination if not already fully solved:
+
+1. Each support U_i lies in sum of the other current supports (otherwise singleton projects smaller).
+2. Each retained relation has trivial translation stabilizer on its supported dual (otherwise singleton shrinks); every support positive rank <=k.
+3. Every pair S={i,j} has projected relation D_S whose essential rank is >k. An empty pair profile would have returned UNSAT, not stopped.
+4. An exact solver can directly enumerate retained total rank R, and each satisfying profile lifts via the reverse recorded chain. If R is within an existing solver budget, the old raw key is genuinely covered. But local irreducibility does not imply R<=a particular budget or impose semantic complexity lower bounds. Large connected cores and even collections of independent locally irreducible components remain.
+
+The algorithm is greedy, and no claim that every low-width decomposition is found, that it attains minimum rank, that arbitrary SAT has small residual, or that a different merge order cannot do better. It is stronger than a static light-tree check because pair eligibility depends on newly discovered exact relations and their translation periods, not just the original true geometric cut dimensions.
+
+## 4. Exact actual raw transport and source consequence
+
+Given actual K(F), use an explicit basis of final span R as free bits, actual XOR gate clauses for each needed residual form and explicit forbidden tuples encoding each final table. Width at most k in the semantic tables, polynomial output size including raw unary indices and gate wires. This is a genuine legal raw marked query G, not an external symbolic certificate. If contradiction found use canonical false; if no factors use canonical SAT formula/empty. A forward genuine marked K(F) witness determines an affine parameter by actual equations, then its values on final R and deterministic gate fields; actual G Val holds. Reverse: read actual G witness, build a functional on final R, unwind stored steps in reverse, each time preserving full O and using old FULL I profile with stored rep. Recover original affine coordinates and true marked witness. Finally compose with D1962's actual K witness projection/lift on F. All fields paid and deterministic; no arbitrary SAT search on hard residual.
+
+Apply D1962 normal-form pullback to this composition N∘K. If any finite standard-universally winning actual FP Herbrand source W for the original unannotated native D_u exists, a same-round source exists whose relevant target raw keys are actual normalizer outputs (with reverse metadata recomputed from old keys when transporting genuine wrapper records). No object-PV proof transformation or W existence asserted. The same genuine physical native wrapper compiler/actual first-terminal and explicit history replay premises of D1962 apply; fixed polynomial normalizer means its actual degree enlargement and real records still paid. If desired compose once again with K to obtain literal width-three/occurrence-three keys; semantic residual is the prior explicitly computed profile core, not the raw graph of the new gates. No raw fixed-point assertion for this combined normalizer.
+
+**Core significance:** this yields a concrete WLOG source selection where the substantive remaining obstruction is actual surviving independent information and locally irreducible nonlinear relations, not original arbitrary raw occurrence inflation or a chosen static clause order. It removes transparent variables and local periodic directions and iteratively discovers further disappearances. This plugs into Z1955/D1938 actual rank/variable budget only if the retained semantic core can fit that budget (if desired use fixed-width conversion, whose blowup must be charged). No inference that R fits merely from P≠NP, OWF, or PH noncollapse. Fixed k log threshold is essential for ordinary FP source construction; using much larger solver-time cap without source cost is not valid.
+
+## Verification
+
+Finite GF2 control implements actual pinned raw clause parser, affine extraction, dynamic support/profile scans, exact period computation, actual raw normalized formula and both genuine marked transports. Actual D1962 bounded-occurrence witnesses are used for nonempty locally irreducible cores (Fano-plane incidence controls, not hard SAT examples). All actual reverse lifts verify at original raw endpoints. Six Lean elementary lemmas (quotient membership exactness, merge projection/lift, overlap, rank telescope and transport composition) are axiom-free. Finite-module generalization and external source theorem are paper-level with the stated prior exact compiler interface, not an end-to-end Lean compiler proof. No commit/push.
+
+Fresh run: 82 successful normalized actual fixtures (79 exhaustive old-vs-new image checks and 3 actual D1962-shaped Fano-incidence families of 7, 14, 21 raw names); 455 genuine forward and 82 inverse lifts, 368 successful rank-accounted transformations (48 pair merges, 320 singleton changes), cumulative period ranks removed 141 and one genuine over-cap merge rescued by period compression. Of successful complete fixtures aggregate initial rank 224 to final 42; the 184 tally of intermediate private ranks includes transformations on subsequently contradictory trials, so is not equal to 224−42. All 322 residual pair trials verify the exact irreducibility condition; the three incidence families retain their full 7/14/21 rank while actual witnesses transport, demonstrating the limitation. Six Lean declarations replayed axiom-free, no sorryAx.

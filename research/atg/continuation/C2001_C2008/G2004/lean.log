@@ -1,0 +1,5 @@
+'G2004.rowShape' depends on axioms: [propext, Quot.sound]
+'G2004.clockLength' depends on axioms: [propext]
+'G2004.capFixed' does not depend on any axioms
+'G2004.badFirstTerminal' depends on axioms: [propext, Quot.sound]
+'G2004.witnessTransport' does not depend on any axioms

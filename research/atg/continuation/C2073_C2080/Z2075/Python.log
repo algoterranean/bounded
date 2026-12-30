@@ -1,0 +1,2 @@
+tally direct pipeline states 1035
+{'native_pre_steps': 12055, 'first_rank': 3, 'candidate_width': 24, 'return_labels': 5, 'verified_candidates': 5, 'actual_core_coverage': 5, 'nonreturn_escape': 1, 'actual_forward_circuit': 10, 'proof_rows': 6, 'full_yes_packet': 10520, 'full_no_packet': 15796, 'first_local_no': 1, 'uncovered_return_reject': 1, 'full_cover_pops': 7, 'projected_cover_pops': 7, 'actual_wrapper_prefix': 22416, 'full_joint_dimension': 113, 'projected_joint_dimension': 10}

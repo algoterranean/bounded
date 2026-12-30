@@ -1,0 +1,14 @@
+NOTE.md: OK
+Carrier.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'Root2071.cap_dominates' does not depend on any axioms
+'Root2071.positive_failure_conflict' does not depend on any axioms
+'Root2071.no_false_yes' does not depend on any axioms
+'Root2071.direct_inversion_failure' does not depend on any axioms
+'Root2071.guard_cap' depends on axioms: [propext]
+'Root2071.enumeration_budget' does not depend on any axioms
+'Root2071.positive_negative_exhaustive' does not depend on any axioms
+actual marked raw inversion lifts 5348 toy true-positive missed 833 toy negative false-YES 833
+degree floor explicit log budget checks 20000

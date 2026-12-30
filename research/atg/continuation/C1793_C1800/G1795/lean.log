@@ -1,0 +1,4 @@
+'G1795.genuineObservationIncluded' depends on axioms: [propext, Quot.sound]
+'G1795.menuReplay' does not depend on any axioms
+'G1795.twoDummyRounds' does not depend on any axioms
+'G1795.literalImageCover' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'ROOT1367.finite_candidates_decide' depends on axioms: [propext, Quot.sound]
+'ROOT1367.guard_cannot_hold' does not depend on any axioms
+'ROOT1367.seed_guard_gives_inverse' does not depend on any axioms
+'ROOT1367.coverage_or_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

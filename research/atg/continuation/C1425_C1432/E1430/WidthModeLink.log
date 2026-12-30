@@ -1,0 +1,3 @@
+'ATG.PaperII.WidthModeLink1430.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthModeLink1430.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthModeLink1430.run' depends on axioms: [propext, Classical.choice, Quot.sound]

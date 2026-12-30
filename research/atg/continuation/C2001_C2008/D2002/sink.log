@@ -1,0 +1,3 @@
+pipeline states 1624 source states 1 fast False
+full composite physical rows 366 independent local transitions 365 P and target exact histories 3 3 early elapsed 365
+cross-role exact old Q: target packed trace 157 wrapper packed trace 2623075 wrapper capped clock 9151 paid unary degree 24

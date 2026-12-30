@@ -1,0 +1,4 @@
+'ATG.PaperII.Synchronous1494.observed_and' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.observed_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.actual_query_selector' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Synchronous1494.actual_skolem_selector' depends on axioms: [propext, Quot.sound]

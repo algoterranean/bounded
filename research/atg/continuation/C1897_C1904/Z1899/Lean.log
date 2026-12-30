@@ -1,0 +1,5 @@
+'Z1899.guarded_nonzero' does not depend on any axioms
+'Z1899.origin_span_obstruction' does not depend on any axioms
+'Z1899.paired_cancellation' depends on axioms: [propext, Quot.sound]
+'Z1899.intersect_line_obstruction' does not depend on any axioms
+'Z1899.nonunit_trap' does not depend on any axioms

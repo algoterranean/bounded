@@ -1,0 +1,132 @@
+c1130/Verifier1130.lean:77:55: warning: This simp argument is unused:
+  run
+
+Hint: Omit it from the simp argument list.
+  simp only [List.singleton_append, ̲List.replicate_succ,r̵u̵n̵,̵ ̲step]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:77:59: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp only [List.singleton_append, ̲List.replicate_succ, ̲run,̵s̵t̵e̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:78:44: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵,̵s̵t̵e̵p̵]̵[̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲↓̲r̲e̲d̲u̲c̲e̲I̲t̲e̲,̲ ̲s̲t̲e̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:78:53: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.false_eq_true, ̲if_false,i̵f̵_̵t̵r̵u̵e̵,̵ ̲↓reduceIte, ̲step]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:78:72: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.false_eq_true, ̲if_false, ̲if_true, ̲↓reduceIte,̵s̵t̵e̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:83:12: warning: This simp argument is unused:
+  run
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵h̵,̵s̵h̵o̵w̵ ̵1̵+̵n̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵[̲s̲t̲e̲p̲,̲ ̲h̲,̲ ̲s̲h̲o̲w̲ ̲1̲ ̲+̲ ̲n̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵s̵h̵o̵w̵ ̵n̵+̵1̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵o̲m̲e̲g̲a̲,̲ ̲s̲h̲o̲w̲ ̲n̲ ̲+̲ ̲1̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]̵o̲m̲e̲g̲a̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:83:16: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵h̵,̵s̵h̵o̵w̵ ̵1̵+̵n̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵[̲r̲u̲n̲,̲ ̲h̲,̲ ̲s̲h̲o̲w̲ ̲1̲ ̲+̲ ̲n̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵s̵h̵o̵w̵ ̵n̵+̵1̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵o̲m̲e̲g̲a̲,̲ ̲s̲h̲o̲w̲ ̲n̲ ̲+̲ ̲1̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]̵o̲m̲e̲g̲a̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:83:23: warning: This simp argument is unused:
+  show 1 + n ≤ o.length by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵h̵,̵s̵h̵o̵w̵ ̵1̵+̵n̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵[̲r̲u̲n̲,̲ ̲s̲t̲e̲p̲,̲ ̲h̲,̲ ̲s̲h̲o̲w̲ ̲n̲ ̲+̲ ̲1̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵s̵h̵o̵w̵ ̵n̵+̵1̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]̵o̲m̲e̲g̲a̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:87:14: warning: This simp argument is unused:
+  run
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵s̵h̵o̵w̵ ̵¬̵1̵+̵o̵.̵l̵e̵n̵g̵t̵h̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵[̲s̲t̲e̲p̲,̲ ̲s̲h̲o̲w̲ ̲¬̲1̲ ̲+̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:87:18: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵s̵h̵o̵w̵ ̵¬̵1̵+̵o̵.̵l̵e̵n̵g̵t̵h̵≤̵o̵.̵l̵e̵n̵g̵t̵h̵[̲r̲u̲n̲,̲ ̲s̲h̲o̲w̲ ̲¬̲1̲ ̲+̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ ̲≤̲ ̲o̲.̲l̲e̲n̲g̲t̲h̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:89:14: warning: This simp argument is unused:
+  run
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵h̵]̵[̲s̲t̲e̲p̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:89:18: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵s̵t̵e̵p̵,̵h̵]̵[̲r̲u̲n̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:125:48: warning: This simp argument is unused:
+  run
+
+Hint: Omit it from the simp argument list.
+  simp only [clauseTokens, ̲List.singleton_append,r̵u̵n̵,̵ ̲step]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:125:52: warning: This simp argument is unused:
+  step
+
+Hint: Omit it from the simp argument list.
+  simp only [clauseTokens, ̲List.singleton_append, ̲run,̵s̵t̵e̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:183:56: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵hh̵, ̲ih, ̲Bool.or_assoc, ̲clausesOK,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲maxHitFormula, ̲List.all_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:183:58: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵h̵,̵i̵h̵,̵B̵o̵o̵l̵.̵o̵r̵_̵a̵s̵s̵o̵c̵,̵c̵l̵a̵u̵s̵e̵s̵O̵K̵,̵m̵a̵x̵H̵i̵t̵F̵o̵r̵m̵u̵l̵a̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵e̵q̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲i̲h̲,̲ ̲B̲o̲o̲l̲.̲o̲r̲_̲a̲s̲s̲o̲c̲,̲ ̲c̲l̲a̲u̲s̲e̲s̲O̲K̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲x̲H̲i̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲L̲i̲s̲t̲.̲a̲l̲l̲_̲e̲q̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+c1130/Verifier1130.lean:192:41: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵finish]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Verifier1130.run_append' depends on axioms: [propext]
+'Verifier1130.failure_frozen' depends on axioms: [propext]
+'Verifier1130.strokes_good' depends on axioms: [propext, Quot.sound]
+'Verifier1130.strokes_bad' depends on axioms: [propext, Quot.sound]
+'Verifier1130.literal_exact' depends on axioms: [propext, Quot.sound]
+'Verifier1130.scan_lits_exact' depends on axioms: [propext, Quot.sound]
+'Verifier1130.scan_clause_exact' depends on axioms: [propext, Quot.sound]
+'Verifier1130.scan_cnf_exact' depends on axioms: [propext, Quot.sound]
+'Verifier1130.semantic_literals_closed' depends on axioms: [propext, Quot.sound]
+'Verifier1130.semantic_clauses_closed' depends on axioms: [propext, Quot.sound]
+'Verifier1130.verifier_compiled_exact' depends on axioms: [propext, Quot.sound]

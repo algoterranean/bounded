@@ -1,0 +1,4 @@
+threshold fixtures: 36 native raw bits: 17782302
+signed/erased tokens: 843 solved leaf promotions: 141 negative cuts: 141
+all possible k-mask intersection checks: 61949 actual projections: 141 final actual lifts: 36
+weighted threshold cut exact optimum fixtures: 220

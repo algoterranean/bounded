@@ -1,0 +1,3 @@
+'negative_totality_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'finite_alternative_witness' does not depend on any axioms
+'finite_alternatives_impossible_on_unsat' does not depend on any axioms

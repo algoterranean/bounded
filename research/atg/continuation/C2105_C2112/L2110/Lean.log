@@ -1,0 +1,7 @@
+'L2110.nodup_cover_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2110.fresh_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2110.overwrite_agrees' depends on axioms: [propext]
+'L2110.transcript_agrees' depends on axioms: [propext]
+'L2110.gap_excludes_future' depends on axioms: [propext, Quot.sound]
+'L2110.dependency_below_target' depends on axioms: [propext, Quot.sound]
+'L2110.robust_padding_upper' depends on axioms: [propext]

@@ -1,0 +1,26 @@
+c1130/Wrapper1130.lean:125:29: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Wrapper1130.relocate_actions' does not depend on any axioms
+'Wrapper1130.relocate_legal' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.apply_relocated_live' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.apply_relocated_accept' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.apply_relocated_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wrapper1130.open_at' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.sealed_at' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.sealed_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wrapper1130.sealed_right' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.sealed_data' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.sealed_data_not_marker' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.cap_test_exact' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.unary_name_exact' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.empty_output_exact' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.rewind_exact' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.rewind_no_early_marker' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.rewind_finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wrapper1130.stage_le' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.elapsed_le' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.coeff_le' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.clock_bound' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.wrapper_bound' depends on axioms: [propext, Quot.sound]
+'Wrapper1130.wrapper_clock_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

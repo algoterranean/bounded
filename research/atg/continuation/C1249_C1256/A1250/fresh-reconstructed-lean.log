@@ -1,0 +1,6 @@
+'A1250.actual_budget_full' does not depend on any axioms
+'A1250.literal_clock_floor' depends on axioms: [propext, Quot.sound]
+'A1250.separate_input_clock' depends on axioms: [propext, Quot.sound]
+'A1250.cap_exact' depends on axioms: [propext]
+'A1250.genuine_repeat_failure' does not depend on any axioms
+'A1250.positive_to_inverse' does not depend on any axioms

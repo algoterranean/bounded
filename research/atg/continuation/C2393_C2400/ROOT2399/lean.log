@@ -1,0 +1,5 @@
+'SingleUniversalPCM.map_nodup' depends on axioms: [propext, Quot.sound]
+'SingleUniversalPCM.countBound_pullback' depends on axioms: [propext, Quot.sound]
+'SingleUniversalPCM.partial_modulus_pullback' depends on axioms: [propext, Quot.sound]
+'SingleUniversalPCM.infinite_image' does not depend on any axioms
+'SingleUniversalPCM.infinite_image_pullback' depends on axioms: [propext, Quot.sound]

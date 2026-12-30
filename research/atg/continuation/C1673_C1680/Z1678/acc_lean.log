@@ -1,0 +1,5 @@
+'CycleZ1678.fd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.div_double' depends on axioms: [propext, Quot.sound]
+'CycleZ1678.pref_decomposition' depends on axioms: [propext, Quot.sound]
+'CycleZ1678.no_diff_same_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1678.no_diff_equal_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

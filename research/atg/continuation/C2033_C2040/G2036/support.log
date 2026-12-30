@@ -1,0 +1,76 @@
+'ATG.G2036.memoArgs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2036.fastCode_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2036.fastTerm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/G2036-support.lean:306:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:306:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:309:29: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:311:11: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h2̵,̵h̵e, ̲capValue, ̲C0, ̲C1, ̲succT, ̲evalCode, ̲evalTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:311:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵2̵,̵h̵e̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲h̲2̲,̲ ̲h̲e̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:318:9: warning: This simp argument is unused:
+  dif_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲s̲u̲c̲c̲T̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:318:32: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵f̵_̵p̵o̵s̵,̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲d̲i̲f̲_̲p̲o̲s̲,̲ ̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/G2036-support.lean:319:56: warning: This simp argument is unused:
+  succT
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵C̵0̵,̵C̵1̵,̵s̵u̵c̵c̵T̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲C̲0̲,̲ ̲C̲1̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2036.bit0_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.zcheck_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.bit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.neg_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.xor_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.or_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.eqbit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2036.cap_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2036.mul_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2036.scanAnd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2036Replay.msp_adapter' depends on axioms: [propext]
+'ATG.G2036Replay.size_interval' depends on axioms: [propext]
+1
+1
+1
+1
+1

@@ -1,0 +1,18 @@
+short escape actual portfolio () q 1 b 1 selected (0,) candidate key trials 1 full Q bits 248
+short escape actual portfolio ((),) q 29 b 5 selected (0, 0, 0, 0, 0) candidate key trials 1 full Q bits 7130
+short escape actual portfolio ((0,),) q 120 b 7 selected (0, 0, 0, 0, 0, 0, 0) candidate key trials 1 full Q bits 44246
+short escape actual portfolio ((1,),) q 120 b 7 selected (0, 0, 0, 0, 0, 0, 0) candidate key trials 1 full Q bits 20534
+short escape actual portfolio ((0, 1),) q 211 b 8 selected (0, 0, 0, 0, 0, 0, 0, 0) candidate key trials 1 full Q bits 69934
+short escape actual portfolio ((0,), (1,)) q 240 b 8 selected (0, 0, 0, 0, 0, 0, 0, 0) candidate key trials 1 full Q bits 219598
+short escape actual portfolio ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0),) q 659 b 10 selected (0, 0, 0, 0, 0, 0, 0, 0, 0, 1) candidate key trials 2 full Q bits 3031918
+actual short-escape native full packets 7 packet bits 3393608 physical candidate trials 8
+actual cross-Val / Hamming comparisons 15876
+actual four-word count subset collision verified
+raw unit-key block width 1 N 2 count rank 2 Val rank 2
+raw unit-key block width 2 N 4 count rank 3 Val rank 4
+raw unit-key block width 3 N 8 count rank 4 Val rank 8
+raw unit-key block width 4 N 16 count rank 5 Val rank 16
+raw unit-key block width 5 N 32 count rank 6 Val rank 32
+raw unit-key block width 6 N 64 count rank 7 Val rank 64
+exact gap packing q=1 row cover controls 240
+actual general raw CNF local monomial/error comparisons 1512

@@ -1,0 +1,1 @@
+{'materialized_merkle_equalities': 110, 'actual_witness_lifts': 168, 'huge_virtual_only': [(40, 45), (64, 69), (128, 133), (256, 261), (512, 517), (1024, 1029)]}

@@ -1,0 +1,5 @@
+'Scale.ordered_mask' does not depend on any axioms
+'Scale.actual_catalog' does not depend on any axioms
+'Scale.repeated_key' does not depend on any axioms
+'Scale.budget_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale.degree_domination' depends on axioms: [propext, Quot.sound]

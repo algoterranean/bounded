@@ -1,0 +1,2 @@
+source states 129 serialized bits 93011
+native raw cases 125 original bits 14526 output bits 95022 actual physical steps 239648 max steps 7897 forward Val equivalences 1039 backward satisfying projections 575

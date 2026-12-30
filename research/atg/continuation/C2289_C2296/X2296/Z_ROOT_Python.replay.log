@@ -1,0 +1,2 @@
+actual homogeneous+anchor-prefix+residual native passes [(652, (105, 120, 33, 147), (False, True, False, False), 1), (672, (189, 120, 33, 147), (False, True, True, False), 0)]
+hard raw keys across passes 3 easy raw keys 1 residual promotions 1 full Q packet bits 2511416 anchor recovery projections 2 extra native terminal cases 26

@@ -1,0 +1,8 @@
+'R2265.exact_residue_support' depends on axioms: [propext]
+'R2265.product_bit_bound' depends on axioms: [propext]
+'R2265.positive_precision' depends on axioms: [propext, Quot.sound]
+'R2265.agreement_trans' does not depend on any axioms
+'R2265.joined_eq' does not depend on any axioms
+'R2265.union_mode_unique' depends on axioms: [Quot.sound]
+'R2265.shared_bit_two_branches' depends on axioms: [propext, Quot.sound]
+'R2265.or_block_cancellation' depends on axioms: [propext, Quot.sound]

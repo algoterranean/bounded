@@ -1,0 +1,22 @@
+=== R1905 ===
+18 monotone joint-blocker conditions, 72 compatible subsets, 72 blocked subsets, 147 actual projected signed records, 87 Ed25519 verifications
+80 dynamic ranked schedules, 800 residual edges, 125664 exact nonce possibilities, 5402 frozen guesses
+Diagnostic bounded record-bit CNF tests known genuine signature bytes; actual full FP verifier Cook compilation and nonstandard crypto reductions are paper-level proof.
+=== Z1907 ===
+{'fixtures': 7, 'branch_raw_checks': 352, 'debt_literals': 32, 'rawbits': 188528, 'signature_checks': 625, 'debt_lifts': 121, 'old_hull_fresh': 60, 'old_hull_hidden': 61, 'feasible_repairs': 2, 'forbidden_repairs': 70, 'fresh_debt_projection': 24, 'hidden_debt_projection': 24, 'proper_subfamily_repairs': 29, 'affine_consistency_checks': 2, 'affine_rank': 7}
+=== G1908 ===
+200 actual bounded-record-table Less projections; 100 prior issued contradiction paths, 100 forbidden exact/family literal paths, 50 alternate valid signature-pair classifications
+200 exact comparator-family parser and known witness checks; 50 recursive two-level reification descent fixtures
+Tiny explicit candidate-table reification, genuine salted Ed25519 pair fixtures; no production full checker Cook circuit or SUF security assertion from tests.
+=== A1909 ===
+24 initial ledgers, 96 certified reification levels, 24 actual earlier-token projections, 96 real valid unissued pair classifications, 48 embargo rejects, 144 actual issued signed pairs
+140 checked debt conjunctions, 319 exact direct-extension lifts
+Diagnostic R explicit tiny deterministic record-slot truth table: chronology/classification only, not production Cook signature checker or cryptographic hardness.
+=== L1910 ===
+{'formulas': 48, 'parses': 360, 'memo_sigs': 154, 'memo_reuses': 41, 'prior_guards': 56, 'future_blocks': 271, 'old_conflict_lifts': 224, 'recursive_levels': 6, 'reified_witnesses': 6, 'ambient_competitors': 6}
+=== ROOT1911 ===
+PASS 160 static branches; 1245 genuine old target signatures; 160 adaptive debt conflicts; 64 injective contradiction markers
+PASS 96 signature-indexed no-nonce branches; old verifying-word exclusion and actual adaptive target distinct
+=== D1906 ===
+raw source cases=3000; recipe repairs=137; backward-slot examples=2; changed earlier challenge fields with identical key/verdict/witness=23; strict key-only example=1
+genuine raw bundling provenance counterexamples=2

@@ -1,0 +1,7 @@
+'Root2047.first_mask' does not depend on any axioms
+'Root2047.delayed_survival' depends on axioms: [propext, Quot.sound]
+'Root2047.two_round_survival' depends on axioms: [propext, Quot.sound]
+'Root2047.repeated' does not depend on any axioms
+'Root2047.fallback' depends on axioms: [propext]
+'Root2047.witness_external' does not depend on any axioms
+'Root2047.rank_exclusion' does not depend on any axioms

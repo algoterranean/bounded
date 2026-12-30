@@ -1,0 +1,3 @@
+'ATG.PaperII.Normalize1601.actual_unit' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Normalize1601.actual_forced' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Normalize1601.guarded_transfer' does not depend on any axioms

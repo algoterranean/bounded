@@ -1,0 +1,4 @@
+'ATGRoot1783.success_in_candidates' depends on axioms: [propext, Quot.sound]
+'ATGRoot1783.candidate_count' depends on axioms: [propext]
+'ATGRoot1783.success_cover' depends on axioms: [propext, Quot.sound]
+'ATGRoot1783.mixed_orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

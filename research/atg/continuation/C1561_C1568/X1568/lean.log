@@ -1,0 +1,22 @@
+==== A1565/Extrema.lean
+'minimal_label_single_live' does not depend on any axioms
+'monotone_extreme' does not depend on any axioms
+'all_fibers_negative' does not depend on any axioms
+'isolated_tests_need_all' does not depend on any axioms
+==== D1561/WidthDFA.lean
+'ATG.PaperII.WidthDFA1561.append_clause' depends on axioms: [propext]
+'ATG.PaperII.WidthDFA1561.query_coverage' does not depend on any axioms
+==== ROOT1567/WitnessProfile.lean
+'Root1567.candidate_no' does not depend on any axioms
+'Root1567.candidate_yes' does not depend on any axioms
+'Root1567.clock_product' does not depend on any axioms
+'Root1567.cond_search' does not depend on any axioms
+'ATG.PaperII.WidthDFA1561.append_clause' depends on axioms: [propext]
+'ATG.PaperII.WidthDFA1561.query_coverage' does not depend on any axioms
+'ATG.PaperII.WidthDFA1561.scan_step' does not depend on any axioms
+'ATG.PaperII.WidthDFA1561.conditional_certificate' does not depend on any axioms
+'Z1563.soleLabel' does not depend on any axioms
+'Z1563.negativeCoordinate' does not depend on any axioms
+'Z1563.labelChartForbidden' does not depend on any axioms
+'Z1563.deletionPreserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1563.projectedRankBound' depends on axioms: [propext, Quot.sound]

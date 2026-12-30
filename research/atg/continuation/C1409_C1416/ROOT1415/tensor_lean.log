@@ -1,0 +1,3 @@
+'ROOT1415Catalog.local_boolean_product' depends on axioms: [propext]
+'ROOT1415Catalog.sound_catalog' does not depend on any axioms
+'ROOT1415Catalog.no_nonzero_valid' does not depend on any axioms

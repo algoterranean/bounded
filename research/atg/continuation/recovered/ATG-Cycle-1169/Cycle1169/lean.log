@@ -1,0 +1,6 @@
+'Cycle1169.exhausted' depends on axioms: [propext, Quot.sound]
+'Cycle1169.eliminated_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1169.correct_tag_survives' does not depend on any axioms
+'Cycle1169.exact_after_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1169.selected_region' depends on axioms: [propext, Quot.sound]
+'Cycle1169.max_bound' does not depend on any axioms

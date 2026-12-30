@@ -1,0 +1,3 @@
+60 toy rosters, 147 checked answers (90 positive, 57 negative); 1928 decoded root entries, 536 early lookup checks
+150 full finite range bounds; 450 early-prefix counts; 150 longer-fresh-message checks
+Toy decoder and truth-table proof checker only; no claimed standard finite AP feasibility or EUF proof.

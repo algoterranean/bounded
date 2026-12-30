@@ -1,0 +1,46 @@
+=== ROOT1535/Relational.lean
+87950704e975617997e3e48c94d420c50b95df2c7008128682f7eb7068b79907  ROOT1535/Relational.lean
+'Root1535.diff_signature_distinct' does not depend on any axioms
+'Root1535.partition_exact' does not depend on any axioms
+'Root1535.typed_section' does not depend on any axioms
+'Root1535.finite_type_transfer' does not depend on any axioms
+=== D1529/FiniteCut.lean
+5825878c3d73fbc2b4f40671a2ef29575e30344c8c8df96f06b193f5d18a9b4b  D1529/FiniteCut.lean
+'ATG.PaperII.FiniteCut1529.exact_cut' depends on axioms: [Classical.choice, Quot.sound]
+'ATG.PaperII.FiniteCut1529.no_mask' depends on axioms: [Classical.choice, Quot.sound]
+'ATG.PaperII.FiniteCut1529.yes_mask' depends on axioms: [Classical.choice, Quot.sound]
+'ATG.PaperII.FiniteCut1529.exact_cut' depends on axioms: [Classical.choice, Quot.sound]
+'ATG.PaperII.FiniteCut1529.no_mask' depends on axioms: [Classical.choice, Quot.sound]
+'ATG.PaperII.FiniteCut1529.yes_mask' depends on axioms: [Classical.choice, Quot.sound]
+=== A1534/Envelope.lean
+aadea41203b4b68a99c02cc6edc675ac1dd4955298c99ed50b3e091efaa59075  A1534/Envelope.lean
+'lowerEnvelope' does not depend on any axioms
+'noSection' does not depend on any axioms
+'lowerEnvelope' does not depend on any axioms
+'upperSection' does not depend on any axioms
+'negativeLower' does not depend on any axioms
+'noSection' does not depend on any axioms
+=== L1532/Residual.lean
+1c5ba48c16d6216021dd52bab4339363290414ebaf8bc69dec670202d4372fa0  L1532/Residual.lean
+'L1532.coverageIff' does not depend on any axioms
+'L1532.positiveIff' does not depend on any axioms
+'L1532.meetIdentity' does not depend on any axioms
+'L1532.chainComposition' does not depend on any axioms
+'L1532.coverageIff' does not depend on any axioms
+'L1532.positiveIff' does not depend on any axioms
+'L1532.meetIdentity' does not depend on any axioms
+'L1532.chainComposition' does not depend on any axioms
+=== Z1533/PairedTransfer.lean
+6c68c79dd3abdf83773939f1fac8910969dddc808f1827e8513033920f41da5b  Z1533/PairedTransfer.lean
+'Z1533.nonzeroSplit' depends on axioms: [propext]
+'Z1533.nonzeroProduct' depends on axioms: [propext]
+'Z1533.pairedFactor' depends on axioms: [propext, Quot.sound]
+'Z1533.pairedSum' depends on axioms: [propext, Quot.sound]
+'Z1533.positiveSquare' does not depend on any axioms
+'Z1533.nonzeroLowResidue' depends on axioms: [propext]
+'Z1533.nonzeroSplit' depends on axioms: [propext]
+'Z1533.nonzeroProduct' depends on axioms: [propext]
+'Z1533.pairedFactor' depends on axioms: [propext, Quot.sound]
+'Z1533.pairedSum' depends on axioms: [propext, Quot.sound]
+'Z1533.positiveSquare' does not depend on any axioms
+'Z1533.nonzeroLowResidue' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'R2257.power_coprime' depends on axioms: [propext]
+'R2257.nonzero_pow_residue' depends on axioms: [propext, Quot.sound]
+'R2257.opposite_support' depends on axioms: [propext, Quot.sound]
+'R2257.own_prime_cancellation' depends on axioms: [propext, Quot.sound]
+'R2257.affine_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2257.translate_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2257.leaf_product' depends on axioms: [propext]
+'R2257.xor_row_repair' does not depend on any axioms

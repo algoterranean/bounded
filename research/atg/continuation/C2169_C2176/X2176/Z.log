@@ -1,0 +1,34 @@
+NOTE.md: OK
+Generator.lean: OK
+Generator.log: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+'Z2171.subExtend' depends on axioms: [propext, Quot.sound]
+'Z2171.subY' depends on axioms: [propext, Quot.sound]
+'Z2171.subStep' depends on axioms: [propext, Quot.sound]
+'Z2171.subBase' depends on axioms: [propext]
+'Z2171.baseEq' depends on axioms: [propext]
+'Z2171.boundEq' depends on axioms: [propext, Quot.sound]
+'Z2171.stepEq' depends on axioms: [propext, Quot.sound]
+'Z2171.zeroGuard' depends on axioms: [propext, Quot.sound]
+'Z2171.evenGuard' depends on axioms: [propext, Quot.sound]
+'Z2171.oddGuard' depends on axioms: [propext, Quot.sound]
+'Z2171.extendCongr' depends on axioms: [propext, Quot.sound]
+'Z2171.actualRec' depends on axioms: [propext, Quot.sound]
+'Z2171.subFit' depends on axioms: [propext, Quot.sound]
+'Z2171.initialPos' depends on axioms: [propext, Quot.sound]
+'Z2171.initialWeight' depends on axioms: [propext, Quot.sound]
+'Z2171.fitBaseEq' depends on axioms: [propext, Quot.sound]
+'Z2171.fitBase' depends on axioms: [propext, Quot.sound]
+'Z2171.fitHalf' depends on axioms: [propext, Quot.sound]
+'Z2171.fitClosed' depends on axioms: [propext, Quot.sound]
+'Z2171.generatorFit' depends on axioms: [propext, Quot.sound]
+'Z2171.generatorStep' depends on axioms: [propext, Quot.sound]
+'Z2171.generatorOld' depends on axioms: [propext, Quot.sound]
+'Z2171.generatorNew' depends on axioms: [propext, Quot.sound]
+'Z2171.generatorSiblings' depends on axioms: [propext, Quot.sound]
+'Z2171.archivedGeneratorFit' depends on axioms: [propext, Quot.sound]
+'Z2171.archivedGeneratorOld' depends on axioms: [propext, Quot.sound]
+'Z2171.archivedGeneratorNew' depends on axioms: [propext, Quot.sound]
+actual guarded generator direct fit 3906 actual steps 3720 preserved bits 24222 sibling checks 3534 packed history controls 186

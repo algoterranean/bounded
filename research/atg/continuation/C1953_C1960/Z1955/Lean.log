@@ -1,0 +1,6 @@
+'Z1955.child_boundary_decomp' depends on axioms: [propext, Quot.sound]
+'Z1955.same_continuation' depends on axioms: [propext]
+'Z1955.overlap_glue' does not depend on any axioms
+'Z1955.forbidden_unique' does not depend on any axioms
+'Z1955.subtract_one' depends on axioms: [propext, Quot.sound]
+'Z1955.Boolean_guard' does not depend on any axioms

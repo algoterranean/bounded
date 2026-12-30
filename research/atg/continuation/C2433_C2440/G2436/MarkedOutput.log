@@ -1,0 +1,2 @@
+'G2436.markedTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.marked_output_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

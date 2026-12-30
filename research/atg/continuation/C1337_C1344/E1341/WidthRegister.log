@@ -1,0 +1,3 @@
+'ATG.PaperII.WidthRegister1341.loader_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.WidthRegister1341.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.WidthRegister1341.loader_run' depends on axioms: [propext, Classical.choice, Quot.sound]

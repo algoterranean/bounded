@@ -1,0 +1,4 @@
+'ROOT1687.cap_accept' depends on axioms: [propext]
+'ROOT1687.bound_from_bits' does not depend on any axioms
+'ROOT1687.verifier_equivalence' does not depend on any axioms
+'ROOT1687.const_certificate' does not depend on any axioms

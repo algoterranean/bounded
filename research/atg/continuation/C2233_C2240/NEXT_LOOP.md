@@ -1,0 +1,9 @@
+# Next loop C2241–2248
+
+Keep all three GLN directions, prioritizing the actual conventional independence interfaces, not endlessly adding unrelated SAT subclasses.
+
+1. A2237/ROOT2239: try to fill the uncovered intermediate Furer challenge subset via actual affine structured shift covers, shared public pad alignment and jointly certified transport; investigate whether fixed hypothesis proof-generated task families (rather than arbitrary SAT) enforce low-information separators. A source family must give genuine coherent named constraints and paid verified evidence; no conditioning on hidden anchor assignment. Consider true bounds preventing full coverage, not tautological premises. One-map entropy argument continues; OWF existence unknown.
+2. D2234/L2238: investigate a common chart for actual source rule-local selection with small *irreparable* error per row or logarithmic repair entropy; composition on actual proof-rule branches, including dynamic coefficients and physical record verification. Try to use chain-ring peel across a finite set of source sections. If cannot derive all-W, isolate exact failed step with native counterexample. Do not presume all FP implies low width.
+3. R2233/G2236/Z2235: extend fixed common-cap grammar to verified tree-decomposition proof or rank-deficient affine transversal leaf; exploit exact proof/receipt size bounds and actual source relevance. Try to link Rado rank and residue/PC geometry to source-produced witnesses rather than unrelated encodings. Keep exact audit of negative vs relative.
+4. ROOT: integrate one of these into the actual finite-model or proof-source theorem; continue loss-free fixed-prime interpolation where it gives meaningful resource improvement. Report novelty conservatively and exact hypotheses.
+5. Independent audit of all seven roles/Lean/actual controls, local Markdown ledger, no GitHub push.

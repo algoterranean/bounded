@@ -1,0 +1,5 @@
+70 toy CNFs with interleaved groups; 18240 exhaustive witness checks
+60 MIN, 10 NEG; 329 additive-budget revisions, 269 true Less lifts, 399 Ed25519 signatures
+2 toy cases where global canonical image exceeds additive budget
+5 exponentially large global-image counts vs additive local budget
+20 coupled Horn CNFs, 30860 actual pairwise-meet checks, 100 strict meet revisions

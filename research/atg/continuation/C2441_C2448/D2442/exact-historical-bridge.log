@@ -1,0 +1,6 @@
+'ATG.PaperII.ExactHistoricalBridge2442.exact_old_sharp' depends on axioms: [propext]
+'ATG.PaperII.ExactHistoricalBridge2442.D_bin_historical' depends on axioms: [propext]
+'ATG.PaperII.ExactHistoricalBridge2442.old_U1_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactHistoricalBridge2442.old_U1_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactHistoricalBridge2442.old_I2_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactHistoricalBridge2442.old_I2_ious' depends on axioms: [propext, Classical.choice, Quot.sound]

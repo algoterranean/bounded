@@ -1,0 +1,2 @@
+[(true, 125, 7), (true, 173, 7), (true, 221, 7), (true, 269, 7)]
+'Bank1500.extend_bank' depends on axioms: [propext, Quot.sound]

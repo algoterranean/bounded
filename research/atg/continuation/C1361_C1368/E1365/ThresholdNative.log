@@ -1,0 +1,5 @@
+'ATG.PaperII.ThresholdNative1365.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.orient_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.run' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdNative1365.yes_exact' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'G1940.earlier_block' depends on axioms: [propext, Quot.sound]
+'G1940.comparator_transport' does not depend on any axioms
+'G1940.greedy_no_smaller' does not depend on any axioms
+'G1940.fallback_conflict' does not depend on any axioms
+'G1940.half_dense_count' depends on axioms: [propext, Quot.sound]

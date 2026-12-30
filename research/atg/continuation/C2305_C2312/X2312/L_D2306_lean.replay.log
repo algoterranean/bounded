@@ -1,0 +1,6 @@
+'D2306.weighted_local_zero' depends on axioms: [propext]
+'D2306.selected_generator_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2306.union_place_cover' does not depend on any axioms
+'D2306.defect_charge' depends on axioms: [propext, Quot.sound]
+'D2306.descriptor_cost_fit' does not depend on any axioms
+'D2306.weighted_sum_bound' depends on axioms: [propext, Quot.sound]

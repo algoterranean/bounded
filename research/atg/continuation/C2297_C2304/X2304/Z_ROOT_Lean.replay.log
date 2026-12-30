@@ -1,0 +1,8 @@
+'Root2303.fresh_witness' does not depend on any axioms
+'Root2303.lower_triangular_step' does not depend on any axioms
+'Root2303.canonical_lower' does not depend on any axioms
+'Root2303.max_diff_cancels' does not depend on any axioms
+'Root2303.sum_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2303.half_phase_gap_scaled' depends on axioms: [propext, Quot.sound]
+'Root2303.packing_cell_gap' depends on axioms: [propext, Quot.sound]
+'Root2303.largest_diff_nonzero' depends on axioms: [propext, Quot.sound]

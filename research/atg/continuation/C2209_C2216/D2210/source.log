@@ -1,0 +1,2 @@
+'D2210Source.scannerInterface_source' depends on axioms: [propext, Quot.sound]
+'D2210Source.archivedScannerInterface' depends on axioms: [propext, Quot.sound]

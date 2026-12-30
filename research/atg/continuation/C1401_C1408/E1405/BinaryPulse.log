@@ -1,0 +1,2 @@
+'ATG.PaperII.BinaryPulse1405.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BinaryPulse1405.run' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Z2331.copyStage' depends on axioms: [propext, Quot.sound]
+'Z2331.clockLen_pow' depends on axioms: [propext]
+'Z2331.finalClockTime_eq' depends on axioms: [propext, Quot.sound]
+'Z2331.exactBit' does not depend on any axioms
+'Z2331.traceRowAddress' depends on axioms: [propext, Quot.sound]
+'Z2331.frameAddress' depends on axioms: [propext, Quot.sound]

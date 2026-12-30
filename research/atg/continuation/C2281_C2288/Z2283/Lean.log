@@ -1,0 +1,6 @@
+'Z2283.lex_promotion' depends on axioms: [propext, Quot.sound]
+'Z2283.finite_rank_bound' depends on axioms: [propext, Quot.sound]
+'Z2283.same_owner_sound' does not depend on any axioms
+'Z2283.final_no_challenge' does not depend on any axioms
+'Z2283.promoted_retained' does not depend on any axioms
+'Z2283.causal_prefix' does not depend on any axioms

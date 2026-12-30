@@ -1,0 +1,11 @@
+bounded-repro/research/atg/continuation/C1369_C1376/E1374/CyclicHalve.lean:162:54: warning: unused variable `hT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.CyclicHalve1374.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.iter_reloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.time_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CyclicHalve1374.finalN_exact' depends on axioms: [propext, Quot.sound]

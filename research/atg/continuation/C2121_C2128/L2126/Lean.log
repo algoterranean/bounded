@@ -1,0 +1,6 @@
+'L2126.access_agrees' does not depend on any axioms
+'L2126.transcript_agrees' depends on axioms: [propext]
+'L2126.dependency_inputs_agree' depends on axioms: [propext]
+'L2126.tagged_observation_agrees' depends on axioms: [propext]
+'L2126.profile_index_agrees' does not depend on any axioms
+'L2126.active_projection_separates' depends on axioms: [propext, Quot.sound]

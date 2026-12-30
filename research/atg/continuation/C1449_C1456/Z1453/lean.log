@@ -1,0 +1,5 @@
+'Z1453.earliest_match_has_no_predecessor' does not depend on any axioms
+'Z1453.no_match_no_recipe' does not depend on any axioms
+'Z1453.fresh_upgrade' depends on axioms: [propext]
+'Z1453.growth_injective' does not depend on any axioms
+'Z1453.positive_transport' does not depend on any axioms

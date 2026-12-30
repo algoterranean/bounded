@@ -1,0 +1,3 @@
+actual NO projected histories 8 Q bits 437992 noncommutative evaluations 24 grammar multiplies 12198 direct word bits 1313976
+actual repair YES Q bits 31920
+synthetic huge projection length log2 floor 104 matrix multiplies 4513 mod32 result (13, 10, 22, 17)

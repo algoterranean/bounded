@@ -1,0 +1,355 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\PV}{\mathrm{PV}_1}
+\newcommand{\SI}{S^1_2}
+\newcommand{\U}{U_{\rm FP}}
+\newcommand{\UB}{U_{\rm b}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\coNP}{\mathsf{coNP}}
+\newcommand{\PP}{\mathsf{P}}
+\newcommand{\FP}{\mathsf{FP}}
+\newcommand{\Val}{\operatorname{Val}}
+\newcommand{\Legal}{\operatorname{Legal}}
+\newcommand{\Safe}{\operatorname{Safe}}
+\newcommand{\Hist}{\operatorname{Hist}}
+\newcommand{\Pow}{\operatorname{PowLE}}
+\newcommand{\NCO}{\mathsf{NCO}_{\rm safe}}
+\newcommand{\Anno}{\mathsf{TV}_{B,\rm safe}}
+\newcommand{\Bad}{\operatorname{Bad}}
+\newcommand{\UD}{\operatorname{UD}}
+\title{Standard-Equivalent Formulations of Complexity-Class Equality in Bounded Arithmetic: Certified Counterexamples and Signature-Based Models}
+\author{Patrick Sullivan\\\small Working manuscript for independent review}
+\date{December 29, 2026}
+\hypersetup{pdfauthor={Patrick Sullivan},pdftitle={Standard-Equivalent Formulations of Complexity-Class Equality in Bounded Arithmetic}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study whether statements having the same ordinary mathematical meaning can differ in provability in weak arithmetic. Assuming ordinary one-way functions, we propose a signature-based nonstandard model of Buss's $\SI$ in which an explicit, totally terminating, bounded-annotation SAT machine exists. In standard arithmetic the very same sentence says $\PP=\NP$. With the additional assumption $\NP\ne\coNP$, a related explicit negative-certificate sentence is independent as well. We describe the principal model construction, a classical extension theorem at the universal-open level, and obstructions to eliminating annotations or replacing explicit computation records by implicit resources. These statements are not asserted to be internally equivalent to conventional deterministic SAT totality. Component formalizations and remaining proof-audit obligations are identified.
+\end{abstract}
+
+\section{Introduction}
+Complexity separations have both an algorithmic meaning and a formal logical meaning. A weak theory can distinguish two sentences that agree in the standard natural numbers: interpreting a quantified exponent as a nonstandard unary word, for instance, changes what computation histories a model can represent. This paper makes that distinction explicit rather than treating ordinary complexity-class notation as a single syntactically canonical arithmetic sentence.
+
+Our principal candidate is a conditional positive-model theorem. Fix ordinary feasible signature algorithms. In a nonstandard model we retain selected signatures on formulas without represented satisfying assignments. A sampler searches for ways that later feasible computations could discover assignments; successful discoveries are retained as positive witnesses, while corresponding negative signatures are removed. The construction must realize all finite demands jointly, preserve universal-open truth, and prevent discarded tokens from reappearing. A countable precision filter orders earlier and later samplers so that compatibility is preserved without assuming a SAT oracle.
+
+The consequences are exact sentences with genuine explicit histories. One of these describes a deterministic machine given a bounded auxiliary word. It demands a terminating evaluation on every allowed auxiliary word, not merely on successful guesses. In standard arithmetic its bound is a fixed natural number, making enumeration feasible up to a constant and giving precisely $\PP=\NP$. In our model the bound need not be standard or have a represented unary carrier. We identify a concrete obstruction to a uniform feasible list of candidate annotations for the constructed checker. Thus the model does not resolve independence of ordinary annotation-free deterministic SAT totality.
+
+The main proof is a mathematical manuscript, not an end-to-end kernel-checked formalization. We state and justify its source and coding interfaces, give a proof of the probability and model-selection argument, and explicitly record where independent verification remains necessary.
+
+\section{Prior research}
+Cook's feasible reasoning and Buss's bounded induction connect provability to feasible algorithms \cite{cook,buss}. Kraj\'i\v cek and Pudl\'ak's classical cofinal proof-complete models \cite{kpmodel} are especially close to our universal-open construction. Their weak-theory model results, reviewed by Oliveira \cite[Section 5.2]{oliveira}, already provide the conceptual basis for models with proof lengths that are individually polynomial on an external cofinal scale but have no common standard polynomial bound on raw formulas. We use a finite relative-axiom variant and emphasize its existential-open preservation. This portion should be viewed as an operational refinement, not a new general theory of model extension.
+
+Kraj\'i\v cek's definitions of polynomial classes in models allow nonstandard parameters while fixing a standard polynomial degree \cite{extensions}. Alam and Moniri \cite[Proposition 2.8]{alammoniri} delimit the standard bounded-definability interpretation of $\NP=\coNP$: its occurrence in a $\PV$ model entails actual equality. Our internal-degree sentence is not such an interpretation. Li's recent conditional unprovability theorem \cite[Definition 8.5, Theorem 8.2]{li} concerns a fixed proof checker and exterior standard polynomial bound under a uniform Extended Frege lower-bound conjecture. It is not implied by our results and it does not supply the nonstandard internal-degree model proved here. Kraj\'i\v cek's recent extension questions concerning preservation of lengths and bounded existential properties \cite{krajiceknew} are likewise not settled by existential-open conservation.
+
+Feasible error extraction has been studied via decision-search inconsistency and circuit lower bounds \cite{pich}, lists of candidate SAT errors \cite{gst}, algorithmic constructivity \cite{chen}, and student--teacher witnessing \cite{carmosino}. Our certified counterexample statements require full explicit negative computation records and use an internally varying paid unary degree, rather than a fixed exterior circuit bound. The distinction matters: a long physical execution can make a full counterexample record large regardless of the computational difficulty of locating the input on which the machine errs.
+
+The cryptographic premise of the principal construction is ordinary uniform existential unforgeability under adaptive chosen-message attack (EUF-CMA). This follows from standard one-way functions by the classical signature construction \cite{rompel,katzkoo}. There are established connections between cryptography and bounded arithmetic \cite{kpcrypto}; we do not claim novelty for cryptographic independence arguments in general. Our candidate contribution is the particular aggregate stripping, sampled joint closure, and multi-precision selection that preserve a single signature authority while realizing all explicitly represented status packs.
+
+\section{Language and exact sentences}
+We work in the usual first-order feasible-function language $L_{\rm PV}$ with all fixed polynomial-time functions on finite binary words, using ordinary numerical and sequence encodings. Words may have a marker so that leading zeroes and lengths are unambiguous. $\U=\operatorname{Th}_{\forall\text{-open}}(\mathbb N,L_{\rm PV})$ consists of all standard-true universal closures of quantifier-free formulas. Models of $\U$ are closed under every fixed feasible function; this does not assert that every internal code for a feasible function has a represented complete computation. Our base for the signature result is $\SI(L_{\rm PV})+\U$.
+
+A raw formula $F$ is a marked, explicitly encoded CNF, with feasible syntax test $\Legal(F)$ and relation $\Val(F,w)$ verifying a suitably framed satisfying assignment. Padding by tautological clauses is permitted and exact raw strings, not semantic equivalence classes, are keys. Every feasible fixed open relation has a fixed Cook conversion to a raw formula with feasible assignment/witness lift and projection. For each fixed exterior polynomial witness bound this conversion also supplies the input-specific formula in polynomial time. We use only these fixed-function identities, which are in $\U$, not uniform truth evaluation of arbitrary internal formulas.
+
+Let $\Pow(L,F,u)$ denote $L\le (|F|+2)^{|u|}$ where $u$ is a nonempty explicit unary degree word. This is feasible in the explicitly paid inputs by iterated multiplication clipped at $L+1$; no word of length $(|F|+2)^{|u|}$ is required. $\operatorname{Acc}(e,p,F,c)$ is a fixed feasible predicate checking the syntax and all local dependencies of an explicit accepting evaluation record $c$ for a program $e$ on $(p,F)$ and a guessed word. The record includes the full evaluation nodes and fields. For each \emph{fixed standard feasible program}, actual evaluation records can be constructed and their outputs reconstructed in polynomial time on the explicit arguments. We assume the standard literal finite-table/feasible-program interface described in Appendix~\ref{appendix:interfaces}; general totality of internally coded programs is not assumed.
+
+Define the sentence
+\begin{equation}
+\begin{aligned}
+\NCO:\quad \exists e,p,u\;\big[&|u|>0\ \land\\
+ &\forall F\big(\Legal(F)\to(\neg\exists w\,\Val(F,w)\to\\
+ &\qquad\exists c\;(\operatorname{Acc}(e,p,F,c)\land\Pow(|c|,F,u)))\big)\\
+ &\land\ \forall F,c,w\big(\Legal(F)\land\operatorname{Acc}(e,p,F,c)\\
+ &\qquad\to\neg\Val(F,w)\big)\big].
+\end{aligned}
+\label{eq:nco}
+\end{equation}
+The last clause is uncapped safety. This quantifies over legal programs (implicit in $\operatorname{Acc}$ and the witness syntax), parameters, and an internal exponent. In standard arithmetic it is equivalent to $\NP=\coNP$: the fixed program, parameter and degree yield a polynomially bounded certificate for UNSAT, and conversely a standard NP verifier for UNSAT can be recorded, enlarging the fixed degree to pay all history fields. The safety condition imposes correctness also on certificates larger than the completeness cap.
+
+For a literal deterministic finite-table machine $e$ write $\Hist(e,F,z,h,v,w)$ for a complete checked first-terminal history, on actual framed input $(F,z)$, with terminal verdict $v$ equal to YES, NO, or UNKNOWN; the YES output contains an actual marked witness. Non-YES has a canonical unused witness field. Denote the conjunction of both time and full-record cap checks by
+\[
+ C(e,F,z,h,v,w,u)=\Hist(e,F,z,h,v,w)\land
+       \Pow(t(h),F,u)\land \Pow(|h|,F,u).
+\]
+Define $\Anno$ by existentially quantifying legal $e$, positive unary $u$ and a number $B$, with three clauses:
+\begin{align*}
+\mathrm{Total}:&\quad\forall F,z\;(\Legal(F)\land |z|\le B\to\\
+&\qquad\exists h,v,w\ C(e,F,z,h,v,w,u)),\\
+\mathrm{Complete}:&\quad\forall F\;(\Legal(F)\to\exists z,h,v,w\;[|z|\le B\land\\
+&\qquad C(e,F,z,h,v,w,u)\land v\in\{\mathrm{YES},\mathrm{NO}\}]),\\
+\mathrm{Sound}:&\quad\forall F,z,h,v,w\;(\Legal(F)\land \Hist(e,F,z,h,v,w)\to\\
+&\qquad[(v=\mathrm{YES}\to\Val(F,w))\land\\
+&\qquad\phantom{[}(v=\mathrm{NO}\to\forall w'\neg\Val(F,w'))]).
+\end{align*}
+Here $z$ ranges over marked finite words (or all words with malformed ones mapped to UNKNOWN). Neither the soundness clause nor the history checker silently imposes a bound on all potential words.
+
+\begin{proposition}[Standard truth]\label{prop:truth}
+In $\mathbb N$, $\NCO\leftrightarrow (\NP=\coNP)$ and $\Anno\leftrightarrow(\PP=\NP)$.
+\end{proposition}
+\begin{proof}
+The certificate argument for $\NCO$ was given above. For $\Anno$, enumerate the finitely many marked words of length at most the fixed standard number $B$. Simulate the fixed table for its standard polynomial time bound on each. A decisive verdict exists and all such verdicts are correct. This yields a deterministic polynomial-time SAT decision algorithm. Conversely a polynomial SAT decider yields a polynomial witness extractor by prefix restriction: ask whether the formula has an assignment extending the current prefix and select a feasible next bit. Compile this fixed algorithm to a literal machine ignoring its annotation and select a sufficiently large fixed degree for its full histories. Use a constant $B$ admitting the empty annotation. This proves the three clauses.
+\end{proof}
+
+This proposition is a metatheorem about standard truth, not a proof of internal equivalence to a sentence with a standard exterior bound or with no supplementary input.
+
+\section{A sampled signature-model construction}
+\subsection{Statement and source interface}
+\begin{theorem}[Conditional signed-pack construction; proof-audit status]\label{thm:model}
+Assume uniform EUF-CMA signatures with polynomial key generation, signing and verification and perfect or negligible correctness error. Under the fixed ordinary coding interfaces below, there is an $L_{\rm PV}$ model $H\models \SI+\U$ with one public key $q$, a fixed standard signature verifier program and an internal positive unary $u$ witnessing $\NCO$. The model contains a number $B$ with $|x|<B$ for every represented word $x$. There is a fixed genuine SAT query, with parameter $q$, satisfiable in an ambient elementary model but having no represented satisfying assignment in $H$.
+\end{theorem}
+The proof below is the proposed mathematical proof: the uniform-security reductions, local compilation/projection, and collection normalization are substantive audit points, not claims of fully mechanized Lean verification.
+
+Use a standard security parameter $n$, carried by a marked unary word. Choose a fixed genuinely positive raw formula $P_0$ with a known witness. No signing request will ever be made on that exact raw key, even in a private sampling attempt. A genuine message is an injectively framed pair $(F,r)$ of literal raw formula and nonce. Every signing request obtains a \emph{fresh independently uniform} nonce of a caller-selected length, selected before sampling. The caller never specifies its bits. This is an interface restriction on simulation experiments, not a restriction on an adversary who generates alleged tokens from the final public state. The verifier accepts any valid explicit nonce/signature pair using the same key, so arbitrary adversarial output is covered by EUF-CMA.
+
+At each stage use a fixed feasible term of earlier retained state to produce a roster $L=(F_1,\ldots,F_\ell)$ of legal raw words (or a deterministic dummy state if illegal). Include each singleton and each explicitly framed finite roster eventually. Freeze the roster before nonce generation. Its positive pack $P$ contains a marker array and a genuine satisfying assignment for each marked row, with an unmarked dummy field elsewhere. Choose a fixed feasible upper bound $M(L)$ on the total bit length of $P$, including every marker and framing field. Such a polynomial exists because each genuine witness is polynomially bounded in its corresponding raw input and the whole roster is explicit. Choose a threshold
+\[
+ h\ge M(L)+n+1,\qquad h\ge h_{\rm prev}.
+\]
+Retain the threshold with the roster. Honest signatures are generated with independently sampled nonce width at least $h$ for each roster literal other than $P_0$. All copies of a positive literal are marked together. The initial pack marks $P_0$ using its known witness; all other rows begin unmarked. At any point the visible state is the initial visible history, frozen roster/threshold, positive pack and initial tokens at its unmarked rows. No private sampling data are retained.
+
+\begin{center}
+\begin{tikzpicture}[node distance=6mm, every node/.style={font=\small}, b/.style={draw,rounded corners,align=center,inner sep=5pt}, >=Stealth]
+\node[b] (a) {Frozen raw roster $L$\\public key $q$};
+\node[b,right=of a] (b) {Fresh initial\\signature tokens};
+\node[b,right=of b] (c) {Sample feasible\\improvement plans};
+\node[b,below=of c] (d) {Mark proven positive rows\\discard their tokens};
+\node[b,left=of d] (e) {Retain only pack +\\unmarked initial tokens};
+\node[b,left=of e] (f) {Next roster via\\fixed feasible term};
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (c)--(d);\draw[->] (d)--(e);\draw[->] (e)--(f);
+\draw[->] (d.east) -- ++(0.5,0) |- (c.east);
+\draw[->] (f)--(a);
+\end{tikzpicture}
+
+\smallskip
+\emph{One roster stage. Private signing attempts are not model generators.}
+\end{center}
+
+\subsection{Sampled closure}
+Enumerate all feasible clocked improvement programs $D_1,D_2,\dots$ with a fixed explicit code and polynomial clock in the full visible input. Such programs may use fresh virtual signing calls with the width guard and the ban on $P_0$. Their candidate output is an index and an assignment. The optimizer checks that the row is unmarked and the assignment actually satisfies the raw formula. Failed checks contribute nothing.
+
+At a fixed standard precision $k\ge1$, scan the first $k$ programs. For each, try $n^k$ independent fresh runs at the current fixed visible state. The first successful trial marks its raw literal and all copies, retains a genuine witness and strips their initial tokens. Restart the pass. Stop at a full unsuccessful pass or when all rows are marked. There are at most $\ell+1$ passes. For a fixed finite source path and fixed tuple of precisions this is a uniform PPT experiment: roster lengths and all explicit states are polynomial in $n$, and the finite program clocks have fixed exponents. Secret signing is only oracle simulation; no hidden truth selector is used.
+
+\begin{lemma}[Final-state improvement bound]\label{lem:sampling}
+For $j\le k$, the probability that a fresh independent run of $D_j$ on the final retained state finds a genuine witness for an unmarked row is at most
+\[
+ n^{-k/2}+k(\ell+1)e^{-n^{k/2}},
+\]
+with an upper bound on $\ell$ used if it is random.
+\end{lemma}
+\begin{proof}
+At the start of a pass, condition on the full past and secret key. Let $p_j$ be the probability of improvement on one fresh run at this state. If $p_j>n^{-k/2}$, all $n^k$ independent trials fail with probability at most $\exp(-n^{k/2})$. A final unsuccessful pass tests the first $k$ plans without changing the state; if every row is marked the bad event is empty. Union over the at most $\ell+1$ adaptive passes and the $k$ programs, using the conditional bound at each pass, bounds the event that some tested program's final improvement probability is too high. A fresh later run, with private randomness independent of the optimizer, has success probability at most $n^{-k/2}$ off this exceptional event.
+\end{proof}
+
+\subsection{Stripping and confinement}
+\begin{lemma}[Aggregate stripping]\label{lem:strip}
+On a fixed finite source path with all precisions fixed, the probability that any designated feasible output of the final visible data gives the exact nonce of a stripped initial token or a private test token, and that this message is not genuinely retained, is negligible in $n$.
+\end{lemma}
+\begin{proof}
+Fix a target initial nonce at a particular stage and condition on the frozen pre-stage state, secret key, other initial nonce and signer tapes, and fresh future visible computation tapes. These are independent of the target nonce. On the event that the target is stripped, the later visible computation is a deterministic function of the pack and the subset of other initial tokens determined by its mask. There are at most $2^{M+1}$ possible packs, even if the actual pack depends arbitrarily on the target nonce. Each possible pack determines at most one candidate output nonce. Uniform target width at least $M+n+1$ bounds exact recovery probability by $2^{-n}$. For a private test call, condition on its pre-query history and fresh visible future tapes instead; initial tokens were all sampled earlier and the only private influence retained is the pack. The caller selects width before the fresh nonce; the same bound applies. Union over a fixed polynomial number of potential initial and private call occurrences gives a negligible bound. Adaptive issuance can be indexed by call order, conditioning on the event that the indexed query is reached before its nonce is sampled. Re-use of actual honest messages is classified as retained first; nonce collisions have negligible probability by the same independent-width condition.
+\end{proof}
+
+On the same fixed path, producing any accepted token on a message never actually issued is an ordinary EUF-CMA forgery: simulate all the path's signing calls using the signing oracle, with the public key and own random coins. Thus in a selected model accepted tokens will confine to surviving initial tokens, provided the selection excludes the negligible events. Negligible correctness errors of honestly generated signatures and histories are handled by a union bound under each fixed path; malformed token outputs may be discarded as failed stage events. No strong unforgeability assumption is necessary, since confinement is to exact messages rather than signature bytes.
+
+\subsection{Ordering precision and selecting a model}
+A fixed precision does not make Lemma~\ref{lem:sampling} negligible. We therefore use a family of external experiments indexed by $(k_1,\ldots,k_s,n)$ for $s$ stages. The finite path is fixed, and each fixed tuple of precisions has polynomial resource bounds in $n$. Let $\mathcal{D}_s$ be the filter of tuple predicates generated by all fixed lower bounds on each $k_i$ and all dominance guards
+\[
+ k_i\ge f(k_{i+1},\ldots,k_s)\quad (i<s),
+\]
+where $f$ ranges over standard total computable functions. Every finite conjunction is satisfiable, choosing coordinates from right to left.
+
+For a finite event expression $E$ call it \emph{substantial} if there exists a fixed $c>0$ such that for every finite guard conjunction $D\in\mathcal{D}_s$ there is a fixed precision tuple $\mathbf{k}\models D$ with $\Pr_n(E(\mathbf{k},n))\ge n^{-c}$ for unbounded standard $n$. Otherwise call it small. The exponent $c$ cannot depend on the guard.
+
+\begin{lemma}[Selection]\label{lem:selection}
+Small events form a proper Boolean ideal. At each stage one can choose an ultrafilter of events disjoint from the ideal, and extend the earlier choice to the next stage preserving every old selected event.
+\end{lemma}
+\begin{proof}
+Downward closure is immediate. If $E_1,E_2$ are small, apply their definitions at exponent $c+1$ and combine guards; for each fixed admissible tuple their union eventually has probability less than $n^{-c}$. The full event is substantial, so the ideal is proper. Boolean ultrafilter separation supplies an ultrafilter disjoint from it.
+
+For extension, an old finite selected conjunction $E$ has a substantial exponent $c$. Its probability is unchanged marginally when a new sampler is appended. Given new finite guards, first choose a fixed newest precision satisfying its constant lower bounds. Substitute it into all earlier dominance functions, giving permitted old guards. Substantiality of $E$ produces an old tuple with probability at least $n^{-c}$ for unbounded $n$. The same exponent works for every new guard conjunction. Hence the lifted old filter remains disjoint from the new small ideal, and extend it by separation again.
+\end{proof}
+
+Any event negligible for each fixed precision tuple is small. The width error/cap failures that eventually vanish at each fixed tuple are small as well. More importantly, consider a later finite source path that, on its final visible state, purports to exhibit an assignment for a row left unmarked by stage $i$. This includes paths that generate new raw formulas from previous token bytes. The continuation from stage $i$ is itself one clocked improvement plan acting on its complete visible input, with fresh tapes and no hidden history. Its index $j=f(k_{i+1},\dots,k_s)$ is a computable function of \emph{later} fixed precisions and fixed future source descriptions, not of earlier precisions, since earlier state and precision are explicit input, and previous optimizers are not rerun. This is the key clock-interface requirement: each later procedure has a polynomial bound in full explicit input size with exponent effectively chosen from those later fixed algorithms. All new nonce calls obey stage $i$'s lower-width guard by monotonicity. For any $c$ impose $k_i\ge j$ and $k_i\ge 2c+4$. Lemma~\ref{lem:sampling} makes the later improvement event eventually smaller than $n^{-c}$ for each fixed admissible tuple. Thus it is small.
+
+Form a countable Boolean algebra of relevant open fact events, valid stage guards, finite source continuation failures, and bounds. Fairly append fixed source terms with already available support, using the common stage selection above. Every finite conjunction of chosen events is substantial; choose diagonal standard coordinates satisfying the first finitely many selected facts, with increasing $n$. For these coordinates take a nonprincipal ultrapower of the actual standard feasible-function structure. Let $H$ be the ordinary $L_{\rm PV}$ term hull of the security word, public key and all retained stage data. Future slots are arbitrary at early coordinates where not yet allocated and have their actual coherent values eventually. The ultrapower is standard-elementary, and its term substructure $H$ satisfies $\U$. This diagonal selection needs no uniform polynomial algorithm across all unbounded precision tuples; each cryptographic estimate was made before selection at a fixed tuple.
+
+\subsection{Safety, represented caps and induction}
+Consider any represented accepted signature on exact $F$ and any represented satisfying assignment for $F$. Its candidate token and witness are fixed terms in finitely many stages. The fresh-forgery and stripping events are small on each such finite path. Thus its message must match an actually retained unmarked initial token. If the witness exists, a fixed later continuation computes an improvement for its originating stage by matching a literal in that explicit roster and outputting the witness. There are only externally finitely many origin stages in the term's support, and adaptive index selection inside a roster is an ordinary feasible scan. Each improvement is small as proved above. Hence no such accepted token/witness pair exists in $H$. This proves the uncapped $\Safe(q)$ assertion, not merely safety of tokens selected for completeness.
+
+Every legal represented formula eventually appears as a singleton. Every represented explicit roster likewise appears as a roster; its marker array gives exact internal SAT status: marked rows have checked witnesses, and unmarked rows have represented accepted tokens, which by safety exclude witnesses. The lookup identities are standard-true open facts valid at every indexed roster position, including nonstandard positions of a represented list. This avoids replacing a represented vector by an exterior list of finitely many checks.
+
+Let $u=1^n$. For any fixed term and fixed finite precision tuple its explicit word length is polynomial in $n$. Consequently its actual complete record length and time, when generated by a fixed feasible program, eventually fit $2^n\le (|F|+2)^n$ even on a tiny raw formula. For each such term the cap-violation event is small. The public key and fixed standard signature-checking program therefore witness \eqref{eq:nco}. Also set $B=n\#n=2^{|n|^2}$ using the binary length of numeric security $n$; it eventually dominates each fixed polynomial in $n$. Each represented word has length $<B$, since violations are small, but no word of length $B$ need exist.
+
+For induction, consider a fixed sharp-bounded family of strict bounded existential-open queries. Its raw Cook roster is constructible by fixed ordinary feasible functions. The scheduled status pack supplies the exact witness collection for the positive entries, and the witness lift projects represented witnesses to the original query. Thus sharp-bounded conjunctions over bounded existential-open queries can be rewritten as one existential over a polynomially bounded packed witness vector. If a sharp universal of these queries is true but its represented exact mask contains a zero, an ordinary feasible first-zero scan would produce a represented counterexample index; hence the mask is all positive across its represented range, not just on standard positions. Induction on the finite syntax of a $\Sigma^b_1$ formula gives such a normal form: existential tuples and conjunctions are packed, disjunctions use a selector, sharp-bounded universal quantifiers use the stated collection; fixed sharp-bounded open computations have feasible characteristic functions. This is a semantic normalization in $H$, not a claim that every arbitrary code has a correct truth predicate. The usual sharply bounded quantifier conventions and fixed-width encodings of the LPV expansion must match these operations.
+
+For any fixed $\Sigma^b_1$ formula $A(x,a)$ and represented $t$, construct the explicit $|t|+1$-position half-chain $(0,\dots,t)$, with consecutive entries related by $x\mapsto\lfloor x/2\rfloor$ in reverse. Compile the fixed normal-form query roster for $A$ along it and read the represented status mask. If $A(0)$ and $\neg A(t)$ both hold, the mask contains a first true-to-false adjacent pair, found by feasible scan; this violates the polynomial induction premise $\forall x(A(\lfloor x/2\rfloor)\to A(x))$. Hence every fixed $\Sigma^b_1$ PIND instance holds and $H\models\SI+\U$.
+
+Finally, the Cook formula for existence of a verifying signature at a prescribed feasible nonce width on $P_0$ has an ambient witness from the honest signer. No simulation ever signs $P_0$, so a represented witness would give a fresh forgery by the fixed projection and violate the selected events. This is a genuine omitted witness query. It establishes that $H$ is not simply the full elementary ambient model. The proof of Theorem~\ref{thm:model} is complete at the stated mathematical interfaces, with the audit obligations in Section~\ref{sec:audit}.
+
+\section{Conditional independence and annotation elimination}
+\begin{theorem}[Principal consequences, conditional on Theorem~\ref{thm:model}]\label{thm:consequences}
+Under ordinary one-way functions, $\Anno$ is independent of $\SI+\U$. Under ordinary one-way functions and $\NP\ne\coNP$, $\NCO$ is also independent of $\SI+\U$.
+\end{theorem}
+\begin{proof}
+One-way functions imply uniform EUF-CMA and $\PP\ne\NP$: if $\PP=\NP$, inverse witnesses of an ordinary length-regular one-way function can be obtained by the standard feasible prefix-search using NP decision. The same implication holds in the usual polynomially balanced one-way-function definition.
+
+In $H$ of Theorem~\ref{thm:model}, construct a deterministic transducer on $(q,F,z)$. For a positive-tagged annotation, validate its explicit assignment and return YES copying it, or UNKNOWN. For a negative-tagged annotation, verify its explicit nonce/signature on exact $F$ and return NO, or UNKNOWN. Return UNKNOWN for malformed annotations. The fixed verifier is feasible in the total explicit input. Compile a represented literal machine with a state-per-parameter-bit loader for $q$ followed by the fixed verification/output program; every actual input has a genuine full first-terminal history by the fixed construction interface, even on wrong guesses. For a represented pair $(F,z)$ every such canonical history is a fixed term and is polynomially bounded in $n$ at each fixed precision tuple. Thus it fits both internal raw-formula caps with $u=1^n$. Every represented annotation has length $<B$ as above. A positive singleton roster supplies its valid assignment, and a negative singleton supplies its signature. This yields a decisive annotation for every represented formula. All genuine YES histories project to a valid assignment and all genuine NO histories to a verifying signature, hence uncapped soundness. So $H\models\Anno$.
+
+The standard model satisfies $\SI+\U$ and refutes $\Anno$ by Proposition~\ref{prop:truth} and $\PP\ne\NP$. Likewise $H$ satisfies $\NCO$, while the standard model refutes it under the additional assumption $\NP\ne\coNP$. Soundness gives both independence directions.
+\end{proof}
+
+The existential program in $\NCO$ matters. Our particular standard signature checker need not ever be a sound standard certificate system for all UNSAT formulas, even in a world where $\NP=\coNP$. It supplies the positive model witness. If one wants a fixed universal checker presentation, the original record must be carried as explicit input to a fixed standard checker, with a verified complete outer history and padded internal degree. It does not follow that a particular fixed signature checker itself is standard-equivalent to $\NP=\coNP$.
+
+\begin{proposition}[No explicit feasible annotation menu for this verifier]\label{prop:menu}
+In the constructed model, for every represented word $X$ there is a genuinely contradictory represented $F$ with $|F|\le n$ such that every negative decisive annotation for the constructed signature verifier contains more than $|X|$ bits. No fixed represented explicit list of annotations, and no fixed ordinary feasible query-dependent explicit list constructor with arbitrary represented parameter, covers all legal formulas for that verifier.
+\end{proposition}
+\begin{proof}
+Use a roster of at least $|X|+1$ copies of $P_0$ to force its positive-pack length bound and hence a later nonce threshold strictly above $|X|$. This legal roster is constructed by an ordinary feasible term and is eventually scheduled at an exterior finite stage $i$. Let $N$ denote the total explicit row count of the rosters through $i$; it is represented and bounded by the length of an explicitly concatenated list, hence $N<B$.
+
+There are $2^r$ distinct raw contradictions of length $O(r+1)$, for $r=|N|+1$: start with contradictory units $(x), (\neg x)$ and append $r$ tautological clauses with two distinct literal encodings selected by bits. A feasible sorting/first-missing-key procedure on the explicit prior roster list finds one of these not previously issued: sort and scan their fixed-width index words and choose a gap among the first $N+1$ indices. Its raw length is $O(|N|+1)$, which is $O(|n|^2+1)<n$ for nonstandard $n$, since $N<B$. This inequality is also the standard-true fixed feasible asymptotic comparison. No earlier roster contains this exact $F$. By confinement, every represented accepted token on it comes from a later retained stage, with nonce length above $|X|$. No positive annotation works for this actual contradiction.
+
+A fixed represented explicit list $X$ contains only words of length at most $|X|$, so cannot cover this $F$. For a fixed feasible list constructor $A(p,F)$ and arbitrary represented $p$, choose a represented padding word $X$ long enough to bound the total output list length on all $|F|\le n$, using the fixed polynomial bound in $|p|+n+2$. The same argument excludes every listed annotation for a suitable fresh $F$.
+\end{proof}
+
+The obstruction refers to this verifier and its explicit nonce payload; the raw contradictions are elementary. They can be recognized by an unrelated solver. Neither Proposition~\ref{prop:menu} nor absence of a represented unary carrier for $B$ rules out a different deterministic SAT algorithm with an internal clock. The construction does not show that $H$ refutes ordinary annotation-free totality. The standard enumeration proof in Proposition~\ref{prop:truth} is invalid internally without actual enumeration resources.
+
+\section{The universal-open extension theorem}
+We state the related classical-model result explicitly because it requires no cryptographic premise. Let $T$ be a consistent universal-open $L_{\rm PV}$ theory extending $\PV$. An embedding is existential-open elementary if existence of a witness for a quantifier-free formula on old parameters is reflected as well as preserved. It is not full bounded elementarity.
+
+\begin{theorem}[Operational cofinal extension]\label{thm:extension}
+Each $M\models T$ has an existential-open-elementary extension satisfying $T+\NCO+\Anno$. In particular this extension is $\Pi_2$-open conservative over $T$.
+\end{theorem}
+\begin{proof}
+Use compactness with the full old universal-open diagram $\UD(M)$. Consider a finite fragment: keep finitely many additional universal-open axioms $\Gamma$ and finitely many old diagram formulas whose parameters form a named tuple $b$. Combine the failures of those diagram formulas into a fixed feasible tagged predicate $J_b(z)$. Preserve $\forall z\neg J_b(z)$ along with $\PV+\Gamma$. Take a model containing $b$ and a nonstandard length word $a$ with $n=|a|$ exceeding their lengths and all standard indices, by elementary extension and finite satisfiability. Its finitely generated term hull has all word lengths bounded by some fixed exterior power of $n$ for each individual word.
+
+Use the classical relative proof-complete extension argument \cite{kpmodel,oliveira}. Explicitly, at each countable term hull maximize the set of old raw formulas for which jointly consistent witnessed positive requirements can be added, maintaining the ground open diagram and the relative universal theory
+\[
+ S_b=\PV+\Gamma+\{\forall z\neg J_b(z)\}.
+\]
+Compactness supplies an extension realizing these positives. Retain one genuine feasible-length witness per selected formula and take their term hull. Repeat and take the union $K$. All retained witness lengths have individual exterior polynomial bounds in their old raw formulas, so every element of $K$ has length at most some exterior power of $n$. Universality preserves the relative theory and each old open fact.
+
+If $F$ remains negative in $K$, at a stage containing $F$ the maximal positive family excludes it. Finite inconsistency gives a fixed finite $S_b$ derivation refuting $\Val(F,w)$ from finitely many old open guards and selected positive-witness facts. Their ground values are true in $K$. Use the fixed-width Cook translation for that \emph{fixed finite proof}, in the explicit represented data widths. A relative Extended Frege proof checker has the ordinary EF rules, fixed templates for the finitely many axioms $\Gamma$ and a template for $\neg J_b$ with parameter bits specialized. Verify each template instance with fixed feasible construction; require explicit widths/substitution and reject malformed circuits, so no hidden exponential output is admitted. It is sound in $K$: any genuine falsifying assignment to a checked proof gives a first false line, found by the ordinary feasible evaluation scan, and violates either an ordinary EF rule or a relative axiom. Every finite guarded negative derivation translates to an actual explicit accepted record in $K$ by fixed proof construction, using the retained actual positive and guard evidence. There is no generic proof search algorithm here, and proof-specific polynomial exponents may vary.
+
+This checker is a fixed standard feasible program for the chosen fragment, with a represented parameter $b$, and its entire accepting record is a represented word. All such record lengths fit $2^n$ individually, yielding $\NCO$ with $u=a$ after canonical unary length conversion. Use a deterministic three-terminal annotation program as before, accepting a genuine positive witness or an actual accepted record of the relative checker, and set numeric $B=n\#n$. Fixed feasible history construction gives Total for all represented words, and the chosen record/witness provides Complete; uncapped soundness follows from the checker. This proves $\Anno$ in $K$. The code of the checker may vary across finite fragments; the sentences themselves do not.
+
+Compactness now supplies one model of $T+\UD(M)+\NCO+\Anno$. The ground diagram embeds $M$, and all old negative existential-open facts are reflected by the universal-open diagram. Positive existential-open facts persist by witness. For a consequence $\forall x\exists y\theta(x,y)$ with $\theta$ open, take an arbitrary $M\models T$, extend it as above, and reflect each such witness assertion on old $x$; completeness gives the same consequence of $T$.
+\end{proof}
+
+The coding and fixed-proof translation interfaces deserve the same attention as in the classical EF-complete model construction; no kernel proof of the full theorem is asserted. The endpoint $T$ is standard-sound in this fixed language: a false universal-open axiom has a false standard numeral instance contrary to a ground feasible computation provable in $\PV$. Thus under $\NP\ne\coNP$ the standard model refutes $\NCO$, giving independence from $T$; under $\PP\ne\NP$ it refutes $\Anno$, giving independence from $T$. These statements in particular apply to $\PV$ and $\U$. The theorem cannot simply be extended to all true universal closures of bounded formulas; arbitrary bounded formulas are not preserved by term substructures or these chain unions.
+
+\section{Certified counterexample statements}
+For contrast, consider a negative standard-equivalent sentence based on complete explicit failure records. For a literal native machine candidate $e$ and unary degree $u$ define $\Bad_C(e,u,o)$ by the following tags:
+\begin{enumerate}[itemsep=1pt]
+\item malformed candidate with a canonical dummy receipt;
+\item a genuine consecutive all-live trace through the inclusive clock $(|F|+2)^{|u|}$ on a legal raw $F$;
+\item a genuine first-terminal NO through the clock, plus a satisfying assignment;
+\item a genuine first-terminal YES through the clock, plus an accepted refutation of $F$ in a fixed standard-sound, standard-complete feasible refutation checker $C$ (no refutation-length cap).
+\end{enumerate}
+Each tag checks the entire actual trace, not a claimed step count alone. Hence $\Bad_C$ is a fixed feasible relation on explicitly supplied words. For
+\[
+ \Delta_C:\quad\forall e,u\exists o\ \Bad_C(e,u,o)
+\]
+standard truth is precisely $\PP\ne\NP$: invalid candidates have trivial receipts, and a valid clocked decider failing to decide SAT has a timeout or wrong decision with an actual standard witness or refutation. Conversely any standard feasible SAT decider can be compiled with a fixed degree and has no valid receipt.
+
+In the appropriate direct deterministic-history syntax the checked failure rules give the implication $\Delta_C\to\neg D$ in $\U$, where $D$ is the original unannotated total-decision sentence requiring genuine two-sided correct histories. The reverse implication does not follow: $\neg D$ may assert absence of a correct represented computation without furnishing a represented whole failure history. Absolute refutation safety for internally negative formulas is a separate issue. For a version with a feasible checker sound in the model, or the true universal-open implication to exclusion of a genuine Q record, spell out the exact tag and fixed-program proof identities; standard soundness alone of $C$ must not be silently interpreted as arbitrary bounded induction.
+
+\begin{proposition}[Feasible finder obstruction]
+No single uniform ordinary feasible function always returns a checked $\Bad_C$ receipt. Consequently $\Delta_C$ is not provable in $\SI+\U$.
+\end{proposition}
+\begin{proof}
+If such a finder $f$ existed, specialize a fixed program with explicit self-description and unary $d$ to a literal candidate $e_d$ of polynomial description size in $d$. Its code computes its own table from the fixed program bytes and $d$, runs $f(e_d,1^d)$, and reads the nominated raw formula $G$. Halt promptly with NO on all inputs for malformed/timeout tags. For false NO halt YES on $G$, and for false YES halt NO on $G$; otherwise halt promptly. The actual code and runtime are bounded by a fixed polynomial in $d+|F|+2$. For sufficiently large standard $d$ this fits $(|F|+2)^d$ uniformly over $F$. Its code is legal, there is no timeout, and the nominated wrong verdict is inverted. This contradicts the receipt check. A proof of the unbounded existential open totality in $\SI+\U$ would give such a feasible finder by Parikh bounding and Buss witnessing, applying deduction to the finitely many used true universal-open axioms and adding their violations as alternative existential cases. Standard truth excludes those alternatives.
+\end{proof}
+
+Two operational variants remove absolute refutations by compiling a witness-validating machine. A fixed source computes a proposed SAT witness; a wrapper outputs YES only after actual validation. The first version has a clock-materializing prelude before source execution, and accepts only actual terminal false NO receipts for legal candidates; the lazy version has no such prelude and additionally accepts a genuine inclusive-cap live receipt. Standard equivalence survives: a feasible SAT witness-search algorithm yields a standard clocked correct wrapper, and a wrapper with no legal failure solves SAT. The lazy verifier checks each source transition and full terminal record; no earlier live prefix is counted as timeout. These variants make the resource issue explicit and remove dependence on absolute UNSAT proofs. They concern the wrapper family, not all original native machine codes.
+
+\begin{proposition}[Explicit-history length strengthening; review-stage proof]\label{prop:padding}
+For the full-history $\Delta_C$ and lazy variant, assuming their native code-generation and explicit-row conventions, and for the pre-materializing wrapper with its explicit record, $\PP\ne\NP$ implies independence from $T_2(L_{\rm PV})+\U$. The same argument applies to $\UB$, all true universally closed bounded formulas of the feasible-function language, subject to the Parikh language translation.
+\end{proposition}
+\begin{proof}
+For sufficiently large standard $d$ generate a legal table of polynomial size in $d$ that initializes a binary counter of width $\lfloor d/2\rfloor$, increments through every value, then returns NO. A fixed loop of ordinary tape transitions with an explicit polynomial-size initialization chain has delay at least $2^{\lfloor d/2\rfloor}$ and at most $\operatorname{poly}(d)2^{\lfloor d/2\rfloor}\le2^d$. It need not inspect the input. There is no malformed, false YES, or inclusive-cap timeout receipt. Every valid receipt must include the full actual false NO trace; its length is at least the delay. For the lazy source wrapper, the one-time startup and constant per-row overhead are absorbed by clock slack. The explicit materializing wrapper already pays at least $2^d$ physical steps on the smallest raw input.
+
+If a bounded base proved the existential receipt assertion for all candidate words, Parikh's theorem \cite{parikh,buss} bounds receipt bit length by an ordinary feasible term. Extra finitely many true bounded universal axioms can be removed by deduction: allow either the desired receipt or a violation of one of those used axioms, existentially quantifying the violating tuple; the resulting matrix is bounded. Apply Parikh in the bounded base, then evaluate in the standard model, where every auxiliary violation is false. A fixed term has polynomial output bit length. The constructed sequence violates this bound because the combined machine code and unary degree have polynomial length in $d$, whereas every valid receipt requires exponentially many explicit rows. Thus nonprovability follows. Under $\PP\ne\NP$ standard truth gives nonproof of the negation as well.
+\end{proof}
+
+This argument requires an actual unsuccinct physical history format and an internally quantified degree. It does not extend to succinct proofs of machine error or fixed-standard-degree slices. Its strength against true bounded arithmetic is a resource-sensitive property of an \emph{unbounded} receipt assertion, not a general TFNP lower bound. The native padding generator and Parikh translation have not yet been implemented and independently replayed in Lean; Proposition~\ref{prop:padding} is a review-stage mathematical strengthening.
+
+\section{Discussion and precise boundaries}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+Sentence & Standard truth and assumption & Theory and scope\\
+\midrule
+$\NCO$ & $\NP=\coNP$; assume inequality & $\PV,\U$; classical extension; internal cap\\
+$\NCO$ & Assume inequality and OWF & $\SI+\U$; signed-pack construction\\
+$\Anno$ & $\PP=\NP$; assume inequality & $\PV,\U$; classical extension; bounded annotation\\
+$\Anno$ & Assume OWF alone & $\SI+\U$; signed pack; total on every allowed annotation\\
+$\Delta_C$ & $\PP\ne\NP$; assume inequality & $\SI+\U$; explicit failures; proposed full-$T_2/\UB$ extension\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Each line gives independence of the exact listed sentence, not an equivalence inside the model to every other assertion with the same standard truth. The classical and cryptographic positive models have distinct logical scopes. The explicit failure proposition and cryptographic positive model cannot simply be combined to obtain ordinary $D$ independence, since they concern non-equivalent directions of distinct sentences.
+
+Why does this matter? The model construction attempts to go beyond an individual missing witness: the same public authority must stay sound while all represented explicit roster demands are met, including ones depending on earlier actual token bytes. This produces a concrete architecture and a proof-local probabilistic closure mechanism. The no-menu result demonstrates why merely adding computational totality of a verifier is not sufficient to construct a represented deterministic solver. The independence effect is real for its exact sentence but its generalization is a separate research problem.
+
+\section{Verification and remaining obligations}\label{sec:audit}
+The repository provides local Lean lemmas and finite executable controls for components. These are not a verification of the entire nonstandard-model argument. The principal proposed results require independent scrutiny of the following:
+\begin{enumerate}
+\item \textbf{Uniform cryptographic reduction.} Fix finite path and precision tuple before invoking security; verify that each simulated improvement program has a valid polynomial clock and accepts arbitrary explicit old data, and that every requested nonce is generated independently through the prescribed signing interface. Public metadata must not leak private attempts beyond the bounded pack. Verify all discarded and removed token cases and negligible correctness errors.
+\item \textbf{Event algebra and selection.} Check the common precision guards, preservation of the \emph{same} exponent in each old finite conjunction, fresh later tapes, conditional sampling before final-state selection, and the resulting countable simultaneous realization. Ensure that origin-stage lookup is feasible and that all term schemas are fairly scheduled, including future keys introduced by earlier token bytes.
+\item \textbf{Normal forms and literal history compiler.} Verify sharp-bounded witness collection in the exact LPV syntax; actual fixed Cook lift/projection, literal parameter loader, first-terminal uniqueness, positive witness output and UNKNOWN handling on all malformed inputs. A general internally coded polynomial-time interpreter is neither used nor supplied.
+\item \textbf{Relative proof-complete extension.} Independently check soundness of extra axiom generator templates, fixed-proof Cook translation with parameters, and old universal-open diagram reflection, against the classical literature. Do not promote universal-open preservation to bounded elementarity.
+\item \textbf{Certified counterexamples.} Verify the fixed native self-specializer, exact receipt syntax, and proposed binary-counter padding generator. Check Parikh bounding in each stated language extension, including $\UB$. No reverse bridge from ordinary $\neg D$ is established.
+\end{enumerate}
+The next significant target is an internally provable annotation-elimination or history-recovery result without an unavailable resource. The architecture-specific no-menu theorem identifies one attempted bridge that will not succeed in the constructed model. Any future claim of ordinary $\PP$ versus $\NP$ independence must either establish such a new bridge or use an entirely different positive model.
+
+\appendix
+\section{Coding interfaces and evidence map}\label{appendix:interfaces}
+The history convention used in the project stores the explicit finite transition table, start configuration, successive local transition rows and a first terminal. A fixed checker scans actual rows, frame lengths, tape symbols, head moves and state transitions. A complete explicit history has length at least its elapsed time. Fixed deterministic feasible programs with explicit data can generate their full histories in polynomial time on those data, even though arbitrary internally coded programs need not be total. Fixed compilation identities, including uniqueness checked by first discrepancy, are universal-open truths when expressed using the genuine feasible history checker. If a compiler outputs a literal parameter loader, its size is polynomial in the explicit parameter length; one cannot infer a uniform cost independent of its actual parameter. Fixed record relations are assumed to use the exact raw, marked input format and the explicit fields described above. These are conventional mathematical coding choices, whose full alignment with a particular native codec remains an implementation-audit task.
+
+The following table identifies repository components and distinguishes their checks from mathematical theorems. All paths are relative to \texttt{research/atg/continuation/}.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}X@{}}
+\toprule
+Component & Checked scope\\
+\midrule
+\texttt{C1929\_C1936/R1929/} & \texttt{Consolidate.lean}: five declarations, three axiom-free, no \texttt{sorryAx}; local pack truth, token splitting, pack factorization, half-chain and ambient agreement. Finite Python controls: 48 rosters, 366 passes, 8,798 attempted improvements, 450 actual signature checks. Toy 3-bit search, not general SAT.\\
+\texttt{C1945\_C1952/ROOT1951/} & \texttt{Annotation.lean}: five axiom-free checks; decisive verdict logic, explicit and uniform menu failure, fixed tuple bound. Finite actual signature/annotation parsing controls. Not complete native compilation.\\
+\texttt{C1937\_C1944/ROOT1943/} & Five finite lemmas on confinement, threshold, cap and fresh-key counting; actual raw contradiction fixtures.\\
+\texttt{C1913\_C1920/L1918/} & Five axiom-free relative checker, cap, tagged omission and reflection local lemmas; 768 evaluation fixtures and 40,960 integer cap comparisons. No formal compactness proof or general arbitrary proof-code soundness theorem.\\
+\texttt{C1921\_C1928/ROOT1927/} & Fixed standard outer checker with explicit old records and internally padded degree. Standard truth and internal transfer remain paper-level.\\
+\texttt{C2273\_C2280/L2278/} & Literal certified failure receipts; self-specialization proof and finite controls.\\
+\texttt{C2281\_C2288/L2286/} & Five Lean checks (three axiom-free), witness-validating wrapper and carrier equivalence.\\
+\texttt{C2289\_C2296/L2294/} & Five Lean checks (three axiom-free), actual lazy wrapper and inclusive-cap timeout/paid replay.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Each component has a \texttt{NOTE.md}, source, replay logs and checksum manifest. The present manuscript reuses the mathematical arguments, not an assertion that the headline model theorem is represented by a single kernel-checked declaration. The padding argument in Proposition~\ref{prop:padding} was identified during the novelty review and is explicitly new proof-audit work, not included in those old verification logs.
+
+\begin{thebibliography}{99}
+\bibitem{cook} S. A. Cook. Feasibly constructive proofs and the propositional calculus. \emph{STOC}, 1975. \href{https://doi.org/10.1145/800116.803756}{DOI}.
+\bibitem{buss} S. R. Buss. \emph{Bounded Arithmetic}. Bibliopolis, 1986; see also \href{https://mathweb.ucsd.edu/~sbuss/ResearchWeb/handbookII/ChapterII.pdf}{Handbook of Proof Theory chapter on first-order arithmetic}.
+\bibitem{kpmodel} J. Kraj\'i\v cek and P. Pudl\'ak. Propositional provability and models of weak arithmetic. CSL '89, LNCS 440, 193--210, 1990. \href{https://doi.org/10.1007/3-540-52753-2_40}{DOI}; \href{https://www.karlin.mff.cuni.cz/~krajicek/scan19.pdf}{author scan}.
+\bibitem{oliveira} I. C. Oliveira. Meta-mathematics of computational complexity theory. \href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}.
+\bibitem{extensions} J. Kraj\'i\v cek. Extensions of models of PV. Logic Colloquium '95, 1998. \href{https://www.karlin.mff.cuni.cz/~krajicek/pv.pdf}{author manuscript}.
+\bibitem{alammoniri} A. Alam and M. Moniri. Models of bounded arithmetic theories and some related complexity questions. \emph{Bulletin of the Section of Logic}, 2022. \href{https://doi.org/10.18778/0138-0680.2022.03}{DOI}.
+\bibitem{li} J. Li. On the time complexity of feasible proofs. ECCC TR25-187. \href{https://eccc.weizmann.ac.il/report/2025/187/}{report}.
+\bibitem{krajiceknew} J. Kraj\'i\v cek. On NP $\cap$ coNP proof complexity generators. \emph{Logical Methods in Computer Science} 22(2), 2026. \href{https://lmcs.episciences.org/18158/pdf}{paper}.
+\bibitem{pich} J. Pich. Circuit lower bounds in bounded arithmetics. \emph{Annals of Pure and Applied Logic}, 2014. \href{https://www2.karlin.mff.cuni.cz/~pich/clbaapal.pdf}{author manuscript}.
+\bibitem{gst} D. Gutfreund, R. Shaltiel, and A. Ta-Shma. If NP languages are hard on the worst-case, then it is easy to find their hard instances. \emph{Computational Complexity} 16, 412--441, 2007. \href{https://doi.org/10.1007/s00037-007-0235-8}{DOI}.
+\bibitem{chen} L. Chen, C. Jin, R. Santhanam, and R. Williams. Constructive separations and their consequences. \emph{TheoretiCS} 3, article 3, 2024. \href{https://doi.org/10.46298/theoretics.24.3}{DOI}.
+\bibitem{carmosino} M. Carmosino and S. Grosser. Student-teacher constructive separations and (un)provability in bounded arithmetic: Witnessing the gap. ECCC TR25-045. \href{https://marco.ntime.org/whups.pdf}{author manuscript}.
+\bibitem{rompel} J. Rompel. One-way functions are necessary and sufficient for secure signatures. \emph{STOC}, 1990, 387--394. \href{https://www.cs.princeton.edu/courses/archive/spr08/cos598D/Rompel.pdf}{paper}.
+\bibitem{katzkoo} J. Katz and C.-Y. Koo. On constructing universal one-way hash functions from arbitrary one-way functions. \href{https://eprint.iacr.org/2005/328}{IACR ePrint 2005/328}.
+\bibitem{kpcrypto} J. Kraj\'i\v cek and P. Pudl\'ak. Some consequences of cryptographical conjectures for $S^1_2$ and EF. \emph{Information and Computation}, 1998. \href{https://doi.org/10.1006/inco.1997.2674}{DOI}.
+\bibitem{parikh} R. Parikh. Existence and feasibility in arithmetic. \emph{Journal of Symbolic Logic} 36(3), 494--508, 1971. \href{https://doi.org/10.2307/2269958}{DOI}.
+\end{thebibliography}
+\end{document}

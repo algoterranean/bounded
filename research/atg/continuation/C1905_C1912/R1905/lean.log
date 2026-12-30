@@ -1,0 +1,5 @@
+'R1905.residualDecreases' depends on axioms: [propext, Quot.sound]
+'R1905.lexTrans' depends on axioms: [propext, Quot.sound]
+'R1905.noSelfRank' depends on axioms: [propext, Quot.sound]
+'R1905.permittedSubset' does not depend on any axioms
+'R1905.blockedJoint' does not depend on any axioms

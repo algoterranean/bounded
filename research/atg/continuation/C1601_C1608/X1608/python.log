@@ -1,0 +1,23 @@
+==== A1605/check.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'fresh_native_runs': 15, 'genuine_prefix_choices': 16, 'delayed_upgrades': 5, 'negative_payloads': 3, 'positive_provider_controls': 3}
+==== D1601/normalize.py
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'random_actual_witness_forced_checks': 307, 'actual_native_code_bits': 1224767, 'real_yes_witnesses': 6, 'forced_count': 2, 'proxy_genuinely_invalid': True, 'same_suffix_keys': 6, 'actual_native_runs': 2}
+{'raw_invariance_controls': 128, 'invariant_unsat_tables': 1}
+==== G1602/check.py
+exact source quotient gate outputs 10240; compatible affine charts 854; genuine raw candidate controls 1410, valid 798; necessary output projection 1410
+==== L1606/check.py
+exact recurrence majorants 186
+asymptotic log-log scale controls 27
+verified conditional estimates 765 steps 3501
+==== R1604/check.py
+protected family relative maximality 10754 numeric domination 35
+==== ROOT1607/check.py
+1526 adaptive rank-basis target controls, 274 nonanchor revelations
+1400 exact restricted affine solves; 817 actual marked witness lifts; 3264 actual projections; 473 omitted-witness NO controls
+actual finite decoded-family native table q=710, rows=690120, eight literal-degree-one prefix first-terminals passed; noncanonical input not covered
+fresh Gaussian image maps 300 actual nonempty sections 2777 marked genuine padded prefix and terminal relations 19172 false saturation counterexample 1
+==== Z1603/check.py
+actual CNF unique preimage raw keys 124 truth cells 149792 abstract marked delayed replay controls 124
+symbolic tick-log recurrence controls 15288 rational asymptotic parameter regimes 16

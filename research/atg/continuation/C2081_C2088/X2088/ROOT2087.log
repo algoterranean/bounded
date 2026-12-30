@@ -1,0 +1,14 @@
+NOTE.md: OK
+SV.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+'Root2087.np_correlation_upper' depends on axioms: [propext, Quot.sound]
+'Root2087.np_correlation_lower' depends on axioms: [propext, Quot.sound]
+'Root2087.difference_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2087.fixed_mask_correct' depends on axioms: [propext, Quot.sound]
+'Root2087.masked_three_round' depends on axioms: [propext, Quot.sound]
+'Root2087.signed_cell_indicator' does not depend on any axioms
+'Root2087.sat_conjunction' depends on axioms: [propext]
+fixed Boolean mask trials 600 exact cell expansions/fixed-pattern identities 12600 correcteligible bounds 600
+exact finite delay exponent identities 224

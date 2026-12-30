@@ -1,0 +1,14 @@
+# C1929–1936 — Original deterministic D, single-verifier strengthening, exponent transport
+
+Retain the strongest exact result: ROOT1927/L1918/L1926 under NP≠coNP alone conditional independence of the internal-degree operational or literal accepting-history coNP sentence over PV₁ and U_FP. Fixed **standard program code** U, variable parameter and internal unary certificate degree. Fixed actual checking overhead yields true universal-open internal→internal exponent transport d'=K(d+|q|+3)+C; does not yield fixed exterior degree. No generic S₂¹ independence. Classical literature precedents, no broad priority claim.
+
+1. R1929: actual S₂¹-covering tower consolidation or same-q repair. R1921 concrete maximal packed positive rosters; preserve new induction without exposing old protected omissions. Do not merely restate all-model fixed-K tower (PLS and PH obstructions).
+2. D1930: direct D use actual compact code and raw-key branch structure, D1922 semantic menu and Z1923 hypothesis-free raw seed obstruction. Derive real algebraic or proof-syntax constraints on large-rank raw query, or credible standard premise; no extra alias variants.
+3. Z1931: leverage actual mixed prime / saturated constraint method on source-generated failed F, not generic classes. Seek seed bound from proof source or exact complexity-theory consequence of >h(d); connect to actual proof dependence and input sizes.
+4. G1932: arbitrary source finite W game, G1924 actual sparse-fiber rank exemption and R1921 variable length nonce flexibility. For exterior K test actual nontrivial dense-fiber coverage, or a credible independent standard assumption. No repeat of sparse subclass.
+5. A1933: overcome A1925 exposure ambiguity via a trustworthy model-specific projection or provenance (not a public blind generic issuer); try explicit configuration where adaptive arbitrary F gains decisive coverage; keep global safety and old diagrams.
+6. L1934: exact machine statement and stronger theory: can one consolidate alternating S₂¹ tower with common fixed U parameter or build direct positive model satisfying induction? Distinguish standard NP class from internally variable degree. Look for prior Krajíček open problem and precise conservation.
+7. ROOT1935: independent original D or stronger bounded-theory theorem, not cosmetic code wrappers. In particular examine positive NCO parameter consolidation by genuinely feasible packed certificate authority; possible obstruction.
+8. X1936 independent audit actual proof statements and all controls.
+
+Standing: eight roles per loop, actual Markdown/Lean/controls recorded in repo, local commits only, no push, summary after each loop, continue until explicitly paused. C1921–1928 synthesis distinguishes confirmed theorem from missing direct D/stronger model. Use the algebraic technique if it materially advances proof.

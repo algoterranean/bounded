@@ -1,0 +1,5 @@
+'G1932.nonce_product' depends on axioms: [propext]
+'G1932.retained_range' depends on axioms: [propext]
+'G1932.forced_positive' does not depend on any axioms
+'G1932.all_records_exposed' does not depend on any axioms
+'G1932.smaller_changes_record' does not depend on any axioms

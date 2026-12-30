@@ -1,0 +1,3 @@
+actual marked preimage controls: 7680 actual signature controls: 7680 toy finite arbitrary-index tuple tests: 108000 invalid signature controls: 480
+actual finite opposite-endpoint transition controls: 8191
+drifting finite cut fixed-small-index adjacency controls: 3081

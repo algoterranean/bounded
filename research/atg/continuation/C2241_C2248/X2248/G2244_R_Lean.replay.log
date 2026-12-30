@@ -1,0 +1,16 @@
+'ATG.G2236.sums_length' depends on axioms: [propext]
+'ATG.G2236.zero_in_sums' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.affine_in_span' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.sum_closed' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.sums_subset_closed' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.nodup_subset_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2236.rank_receipt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2236.affine_choice_receipt' depends on axioms: [propext, Quot.sound]
+'ATG.G2236.rank_receipt_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2244.sum_in_closed' depends on axioms: [propext]
+'ATG.G2244.triangular_coeff_in_span' depends on axioms: [propext, Quot.sound]
+'ATG.G2244.evaluation_in_span' depends on axioms: [propext, Quot.sound]
+'ATG.G2244.shared_rank_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2244.quad_sparse_difference' does not depend on any axioms
+'ATG.G2244.shared_dependent' does not depend on any axioms
+'ATG.G2244.marginal_independent' does not depend on any axioms

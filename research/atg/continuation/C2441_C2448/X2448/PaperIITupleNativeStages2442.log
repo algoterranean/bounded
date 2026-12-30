@@ -1,0 +1,5 @@
+'ATG.PaperII.FormedCheckSyntax2434.parsed_bits' depends on axioms: [propext]
+'ATG.PaperII.TupleNativeStages2442.numericField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleNativeStages2442.certField_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleNativeStages2442.nativeInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TupleNativeStages2442.nativeInput_exact' depends on axioms: [propext, Quot.sound]

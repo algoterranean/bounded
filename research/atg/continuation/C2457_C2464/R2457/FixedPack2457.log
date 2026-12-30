@@ -1,0 +1,8 @@
+'ATG.PaperII.FixedPack2457.source_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.receipt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.receipt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.selectedWitness_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.selectedBit_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.firstIdx_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.selected_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.selected_stage_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

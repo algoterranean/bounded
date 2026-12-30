@@ -1,0 +1,3 @@
+'xor_fold_zero' depends on axioms: [propext]
+'diagonal_coefficient_zero' depends on axioms: [propext]
+'nonzero_diagonal_separates_rows' does not depend on any axioms

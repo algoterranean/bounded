@@ -1,0 +1,3 @@
+'ATG.PaperII.IOUSNative2421.canonical_tail_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.source_ambient_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.exists_source_ambient_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]

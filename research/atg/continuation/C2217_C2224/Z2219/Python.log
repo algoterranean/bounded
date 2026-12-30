@@ -1,0 +1,4 @@
+original G2212 exact raw HOL leaves 2 actual raw Val labels 2048
+original raw random affine networks 27 positive 16 negative 11 bad guards 44 max selected rows 3
+mixed case actual projections 3 positive branch lift 1 absolute mixed case certificate 1 shared-case root bits 9952 cert bits 403 nested raw bits 35941 nested cert bits 15684
+explicit shared selector raw truth checks 32

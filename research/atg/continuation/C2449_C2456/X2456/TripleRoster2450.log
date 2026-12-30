@@ -1,0 +1,6 @@
+'ATG.PaperII.TripleRoster2450.pack3_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TripleRoster2450.combined_row_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TripleRoster2450.rawRoster_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TripleRoster2450.fullTriples_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TripleRoster2450.raw_triples_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.TripleRoster2450.native_selectionInput' depends on axioms: [propext, Classical.choice, Quot.sound]

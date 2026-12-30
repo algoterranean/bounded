@@ -1,0 +1,8 @@
+'D2234.peel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2234.selected_repair' does not depend on any axioms
+'D2234.genuine_completion' does not depend on any axioms
+'D2234.completion_correct' depends on axioms: [Quot.sound]
+'D2234.cost_bound' does not depend on any axioms
+random prime-power bounded bad row, disjoint generator controls 2551
+genuine historical Q packets 8 packet bits 3184 raw Val checks 64 row-local exact completion tests 128 false fallback row bounds 8
+rank-one complete-comparison omission sharpness 8 columns; no claim low width for arbitrary real W

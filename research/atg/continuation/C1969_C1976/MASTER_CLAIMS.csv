@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R1969,1,R,X,Additive separator and meet MIN,R1961 R1929,polynomial separator list; Cartesian or meet-closed case guards; small local images,same-q actual global NEG/MIN with additive descent; no arbitrary T2^1,R1969/NOTE.md
+D1970,1,D,X,Published Avoid compression and carrier gap,D1962 ROOT1264 ILW,stated constant-inversion-round iO or demi-bit hardness,U_FP surj root compression finite depth but no exhaustive root history carrier,D1970/NOTE.md
+Z1971,1,Z,X,Dynamic arithmetic essential-interface normalization,Z1963 D1962,actual affine relations and bounded checked pair merges,"exact translation stabilizer reduction, inverse gluing; residual rank open",Z1971/NOTE.md
+G1972,1,G,ROOT X,Pin-stable affine live-interface DAG,G1964 Z1955,actual affine envelope and split pin guard,exact raw min via rank interface; pins do not increase h,G1972/NOTE.md
+A1973,1,A,X,Sparse algebraic proof DAG compiler,A1965,actual checked resolution/ER or fixed Frege/EF templates; paid proof/map,"polynomial sparse compilation, earlier-target witness descent",A1973/NOTE.md
+L1974,1,L,X,Cofinal genuine native history and path failure,L1966 ROOT1967,"U_FP+one quantitative hardness axiom+D, or ordinary OWF with principal word growth",bounded-domain Δ1 unbounded history and no represented actual finite growth path,L1974/NOTE.md
+ROOT1975,1,ROOT,X,Exterior degree arbitrary U_b full-cut reflection,L1950 L1934 ROOT1887,fixed bounded-scale record formulas; U_b,"full-cut equivalence, fixed external D refutation under nonuniform OWF, fixed K coNP robust Π3→Σ3 sublanguage",ROOT1975/NOTE.md
+X1976,1,X,ROOT,Independent proof and component audit,R1969 D1970 Z1971 G1972 A1973 L1974 ROOT1975,stated interfaces,"scope review and component replay, no unrestricted D independence",X1976/AUDIT.md

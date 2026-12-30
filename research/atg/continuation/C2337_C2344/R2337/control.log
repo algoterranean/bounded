@@ -1,0 +1,9 @@
+actual paid essential owner context q 1 port () failed same-raw upgrade True
+actual paid essential owner context q 29 port ((),) failed same-raw upgrade True
+actual paid essential owner context q 58 port ((), ()) failed same-raw upgrade True
+actual paid essential owner context q 120 port ((0,),) failed same-raw upgrade True
+actual paid essential owner context q 120 port ((1,),) failed same-raw upgrade True
+essential activated raw identity rank 2 minimum basis charge 8 all budget4 ports fail actual budget8 pair succeeds full Q packets 12 packet bits 330620
+actual prefix-dependent two-key repair controls 5
+graded modular weighted basis controls 240
+finite density-based hit-cover controls 80

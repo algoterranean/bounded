@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2471.routineAt_size2471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.stageDom_paid_clock' depends on axioms: [propext]

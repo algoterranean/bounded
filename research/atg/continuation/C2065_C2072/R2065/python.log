@@ -1,0 +1,3 @@
+same-code hidden runs 3360 {'direct': 172, 'transport': 36, 'complete': 56, 'wrong': 696, 'mask': 2400}
+transport all-valid-fiber checked witnesses 60
+ideal sign mask flips 20160 exact recurrences 2520

@@ -1,0 +1,49 @@
+'R2313.resolution_sound' does not depend on any axioms
+'R2313.mismatch_unit' does not depend on any axioms
+'R2313.chain_step' does not depend on any axioms
+'R2313.chain_end' does not depend on any axioms
+'R2313.chain_impossible' depends on axioms: [propext, Quot.sound]
+'R2313.equality_bit_congruence' does not depend on any axioms
+'R2313.interpolant_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2313.core_required' does not depend on any axioms
+'R2313.eq_local_factor' does not depend on any axioms
+'D2314.sum_zero_mod' depends on axioms: [propext]
+'D2314.row_coeff_transfer' depends on axioms: [propext, Quot.sound]
+'D2314.paired_transfer' depends on axioms: [propext]
+'D2314.basepoint_separates' depends on axioms: [propext]
+'D2314.zero_factor' depends on axioms: [propext]
+'D2314.denominator_charge' depends on axioms: [propext, Quot.sound]
+'D2314.zero_diag_requires_nonempty' does not depend on any axioms
+'Z2315.power_startup_bound' depends on axioms: [propext]
+'Z2315.native_clock_fit' depends on axioms: [propext, Quot.sound]
+'Z2315.earlier_invalid' does not depend on any axioms
+'Z2315.local_root_zero' depends on axioms: [propext]
+'Z2315.degree_budget' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.taylor_surplus' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.coarse_deficit' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.multiplicity_count' does not depend on any axioms
+'ATG.G2316.row_count_monotonic' depends on axioms: [propext, Quot.sound]
+'ATG.G2316.shifted_capacity' does not depend on any axioms
+'ATG.G2316.replace_tensor_pair' does not depend on any axioms
+'A2317.all_zero_survives' depends on axioms: [propext]
+'A2317.nonzero_kills' depends on axioms: [propext]
+'A2317.one_sided' depends on axioms: [propext]
+'A2317.xor_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2317.odd_dependency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2317.budget' depends on axioms: [propext, Quot.sound]
+'L2318.insert_irrelevant_query' does not depend on any axioms
+'L2318.insert_ignored_history' does not depend on any axioms
+'L2318.diagonal_rect' does not depend on any axioms
+'L2318.metadata_activation' depends on axioms: [propext]
+'L2318.one_more_query_keeps_fixed_count' does not depend on any axioms
+'L2318.proof_protocol_fit' does not depend on any axioms
+'L2318.arithmetic_defect_bound' depends on axioms: [propext, Quot.sound]
+'Root2319.positive_scaled_gap' depends on axioms: [propext, Quot.sound]
+'Root2319.negative_scaled_gap' depends on axioms: [propext, Quot.sound]
+'Root2319.pDigit_nonzero_mod' depends on axioms: [propext, Quot.sound]
+'Root2319.sparse_count_budget' depends on axioms: [propext, Quot.sound]
+'Root2319.sparse_error_budget' depends on axioms: [propext]
+'Root2319.last_diff_cancellation' does not depend on any axioms
+'Root2319.graded_restrict' does not depend on any axioms
+'Root2319.different_unit_key' does not depend on any axioms
+'Root2319.zero_rank_gap' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+adelic normalized descriptor blocks, gauge-invariance and exact digit injections 160880
+random one-sided exact pivot/injection 27 vectors 2760
+sharp row-specific block bounds and common denominator places PASS
+actual canonical native query catalogue sequence 3 failed true NO challenges 3 passing promoted YES 3 Q bits 1684426 raw/canonical crossed Val 18 cross matrix [[1, 1, 1], [0, 1, 1], [0, 0, 1]]
+actual chronological rank-one two-prime denominator equality 36
+actual canonical descriptor extraction: shared rank-one kernel defect 36 chosen genuine witness [2]
+weighted local basis versus exhaustive true basis costs 120

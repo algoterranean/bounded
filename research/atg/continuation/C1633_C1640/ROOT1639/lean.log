@@ -1,0 +1,4 @@
+'ROOT1639.hard_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1639.hard_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1639.relative_bad_yields_easy' does not depend on any axioms
+'ROOT1639.all_pass_contradicts' does not depend on any axioms

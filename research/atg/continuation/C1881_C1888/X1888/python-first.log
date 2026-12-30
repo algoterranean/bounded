@@ -1,0 +1,14 @@
+=== A1885 ===
+160 marked raw CNFs; 1960 prefix queries; 2622 true lifts; 2622 comparator projections
+1200 fallback equivalence checks; 160 certified MIN fixtures; 265 genuine signed issued records; 73 unissued pre-parent signature rejections
+Real signatures test literal fixture messages, not production K checker or standard global safety.
+=== G1884 ===
+actual capped NEG records 55, MIN records 45; 200 adaptive demand responses; 4566 actual safe-challenge checks
+36 deliberately unsafe MIN records; 186 exact smaller assignment lifts; 186 genuine rejected-zero branch transports; oversized uncapped safety violation and malformed dummy checked
+Ed25519 issuer uses exhaustive tiny raw fixtures only; no general negative proof or model existence asserted
+=== R1881 ===
+128 actual new Ed25519 minimum-query signatures; 960 actual old literal-signature checks; 960 rejected old signatures on new literal
+128 ambient-satisfiable strict-minimum queries; 128 exact projected hidden-preimage assignments
+Toy preimage permutation truth tables are exhaustive fixtures; finite standard controls have all ambient witnesses; omission and same-q global safety are the nonstandard conditional model theorem, not experimentally inferred.
+=== ROOT1887 ===
+PASS 462 actual unsafe pairs; 227 missing both; 111 feasible rosters; 1403 least raw witnesses; 700 ancestor masks

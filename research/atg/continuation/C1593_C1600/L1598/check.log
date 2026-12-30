@@ -1,0 +1,4 @@
+affine bad-fibre controls: 1500
+exact rational LLL thresholds: 300
+low-degree controls: 800 attempted (skip zero polynomial)
+disjoint exact resampling tails: 34

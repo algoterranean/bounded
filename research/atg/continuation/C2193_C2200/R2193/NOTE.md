@@ -1,0 +1,49 @@
+# R2193 — GLN interpolation on actual SAT-history powers: sharp integer-node denominator and fixed-prime precision tradeoff
+
+This applies the explicit interpolation ingredient of [GLN TensorPower.lean](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/Spectral/Degeneration/TensorPower.lean), pinned/read-only at 9924a353b78b2920c20fdf585ae0e302d6206451, to the project's genuine R1436 prefix-history tensor. Independent port/proof; no external source imported. GLN handles arbitrary designated **lowest** coefficients of a tensor-image degeneration using rational interpolation; below we treat the **highest designated coefficient** of a bounded-degree polynomial. This is the exact coefficient needed for the actual full-success history polynomial and gives a sharp denominator theorem for that linear operation, not a general optimality claim for every degeneration coefficient or coefficient-recovery algorithm.
+
+## 1. Actual source-history input and rational rank benefit
+
+R1436 §§1,4 fixes a hypothetical genuine safe-total winning source and the explicit disjunction pullback L_A; its real p_yes physical histories, separate checked assignments, old Q, and canonical consistent prefix certificates give integer counts C_j(A), j=0,...,d, with C_0=1, C_d>0 iff SAT(A). The fixed FP predicate checking an individual supplied history does not give FP access to these counts. Use a finite public family A and the polynomial P(X)=Σ_j C_j X^j (or the tensor/matrix incidence version with C_j genuine depth slices). The exact leading *designated* coefficient of P(X)^(⊗N), degree at most m=dN, is C_d^(⊗N), including zero coordinates. For each actual tensor coordinate this is simply the product of the N depth-d coefficients. This identity requires no positivity or guessed source coverage in the interpolation operation itself.
+
+For distinct integer nodes a_0,...,a_m, the top-coefficient functional over Q is uniquely
+
+    [X^m] F(X) = Σ_j F(a_j)/∏_{k≠j}(a_j−a_k).
+
+Indeed the Lagrange cardinal polynomial has that leading coefficient. For consecutive nodes 0,...,m the weights equal (−1)^(m−j) binom(m,j)/m!, hence the exact integral numerator operator is Δ^mF(0) and the common denominator is m! (individual weights at both endpoints have denominator m!). With any fixed flattening, if all evaluated matrices P(j) have rank ≤R over Q, rank of C_d^⊗N is ≤(m+1)R^N by Kronecker multiplicativity and subadditivity. The same summand count enters a rational tensor-image/direct-sum construction **conditional on** the evaluated polynomial maps being actual permitted restrictions. This is GLN's amortization: log(m+1)/N→0. It supplies no bounds on R or on deterministic uniform production of actual source-history entries by itself.
+
+## 2. Sharp denominator lower bound, independent of integer grid
+
+More generally let any finite integer-node linear extractor be given by denominator D≠0 and integer weights c_j, with correctness Σ_j c_j F(a_j)=D[X^m]F for *all* integer polynomials F of degree ≤m. This includes redundant nodes, signed nodes, and repeated nodes. Let g be a common nonzero integer divisor of all weights (one may first combine repeated observations).
+
+Test the specific monic falling factorial F(X)=X(X−1)...(X−m+1). Every integral evaluation is divisible by m!, also for negative a. Thus g·m! divides D. After reducing by a common factor of weights and denominator, no universal exact integer-node leading extractor can beat m! divisibility at any prime. The consecutive rule achieves m! simultaneously at every prime. This is a genuine sharp arithmetic lower/upper bound, not merely the denominator of one convenient interpolation algorithm.
+
+Lean explicitly proves the signed integer evaluation divisibility, not a bounded enumeration: Δ fall_(m+1)=(m+1)fall_m; induction in degree and positive/negative integer arguments from zero gives m!|fall_m(a). The Lean common-weight-factor theorem derives g·m!|D from exactness on the monic falling factorial. Δ^m on arbitrary integer falling-basis polynomial is proved to be m! times the designated leading coefficient. Monic triangular change of basis gives ordinary integer polynomials the same property.
+
+### Fixed-prime precision loss
+
+At a fixed prime p, with independent possible p^s-additive errors in each integer-node observation, a normalized rational linear extractor incurs worst-case loss at least v_p(m!). To see the exact statement for arbitrary integer coefficients D,c_j, take t=min_{j:c_j≠0}v_p(c_j), then g=p^t divides every weight, so v_p(D)−t≥v_p(m!). Perturb just a weight achieving t by p^s; the rational output error has valuation s+t−v_p(D). Consecutive nodes achieve exactly s−v_p(m!), with an endpoint perturbation attaining equality. This is a guarantee against arbitrary **coordinatewise** evaluation errors (not necessarily correlated evaluations of one common perturbed polynomial, nor a nonlinear reconstruction using integer promises). For s≥v_p(m!) the consecutive numerator is divisible by p^v_p(m!) and division by the residual unit preserves the stated modular precision. Legendre's formula gives
+
+    v_p(m!) = Σ_{a≥1} floor(m/p^a) = (m−s_p(m))/(p−1),
+
+where s_p is the base-p digit sum. For m=dN and fixed d,p>0, loss/N→d/(p−1). One linear unit of p-adic deficit per copy can therefore be overwhelmed; at p=2, even d=1 reaches asymptotic loss one per copy. In particular the sublinear rational rank overhead cannot simply be interpreted as a sublinear integral prime-power loss.
+
+## 3. Explicit rank/precision/height tradeoff by blocking
+
+If k divides N, interpolate k-copy blocks and tensor independently. The expanded extractor has (dk+1)^(N/k) summands, rank multiplier at most that quantity times R^N, scalar numerator l1 norm 2^(dN), and denominator ((dk)!)^(N/k). Treat it as a tensor product linear functional on independent block evaluations, not as a single diagonal grid. Worst-case loss on arbitrary independent product-grid evaluation errors is (N/k)v_p((dk)!), attained at all endpoint choices. Per copy the rank overhead is log(dk+1)/k and the precision loss is v_p((dk)!)/k. For d<p, k=1 has **zero** factorial loss but exponential summand count. For k→∞, rank overhead per copy vanishes and loss tends to d/(p−1). This is a concrete tradeoff among arithmetic precision and rational rank overhead, within the specified integer-node blocked method, not an assertion about all possible methods.
+
+Let all integral coefficients of a coordinate of P have magnitude at most H≥1. At integer nodes 0..m and m≥1, each evaluated N-copy coordinate has magnitude ≤((d+1)H m^d)^N, and the scaled sum has magnitude at most 2^m((d+1)H m^d)^N. Thus its archimedean bit height is bounded by
+
+    m + N(log₂(d+1)+log₂H+d log₂m) + O(1),
+
+and the common denominator's bit height is Θ(m log(m+1)) for m≥2. Numerators of the cleared weights are ≤2^m. For the blocked scheme replace m by dk in the log term, and denominator height becomes (N/k)log₂((dk)!). These are explicit coefficient/entry bit costs, not actual whole tensor storage (which can still grow exponentially) nor a claim that rational weights may be realized for free as integer local maps.
+
+## 4. Nonlinear digit shortcut does not preserve a rank bound
+
+Known positive coefficients and a large evaluation node could instead recover a leading integer coefficient by floor division. But a uniform flattening rank argument cannot replace the linear extractor with unrestricted entrywise floor. For any n≥1 set M=4n²+1, x_i=n+i, y_j=ceil(M/(n+j)), 0≤i,j<n. The integer matrix A_ij=x_i y_j has rank one, entries below 2M. For i<j, (n+i)ceil(M/(n+j))<M using M>(n+j)(n+j−1); for i≥j the product is at least M. Hence floor(A/M) is the lower triangular 0/1 all-ones-on-diagonal matrix, rank n over every field. This is a small-entry, precise obstruction to rank transfer by digit extraction, not a claim every such extraction is hard.
+
+For the actual R1436 **scalar support** problem one does not need interpolation at all: the reversed polynomial P_rev(p^h) evaluates to H with H≡C_d mod p^h for p^h>max C_j. Then v_p(H^N)≥Nh iff C_d=0. This avoids factorial losses, as already shown R1436, but available operations still require actual computation/certification of H. The new interpolation estimates help where an independent low-rank rational source representation is available, rather than furnishing an UNSAT certificate or PV₁ independence alone. ROOT2199's separate extension-field direction may avoid factorial losses using a different integral coefficient ring; that is not contradicted by this integer-node theorem.
+
+## 5. Verification and scope
+
+Fourteen named Lean checks, no sorryAx, all standard axioms only; the central signed-node factorial divisibility and common-weight-factor optimality are actually checked. Exact Python controls: 967 distinct signed integer grids (degrees 0..6) with all monomial exactness and four-prime precision lower bounds, 128 sharp consecutive endpoint errors, 128 rank-explosion matrices. Additionally six original raw CNF inputs, real always-YES historical five-tape machine, genuine physical terminal history and exact old packed Q check for every candidate assignment (G2004 actual module): reply counts [1,3,0,4,2,2]. Every three distinct keys gives a fixed actual consistent prefix sequence and exact product count at each depth, including genuine no-reply depth; 120 powers at N=1..6 test top extraction, reversed scalar valuation and all divisors k blocked equality. These are finite fixed genuine Q-history fixtures, not the hypothetical unrestricted winning source itself. The generic transfer to actual R1436 source is the mathematical identity of §1; no new source coverage is presumed. No object bounded-arithmetic formalization or conventional independence theorem is asserted in this role; native rectangle continuation demoted at user direction.

@@ -1,0 +1,7 @@
+SearchShadow2463.lean:66:30: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.SearchShadow2463.shadowCode_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SearchShadow2463.index_div' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadowRuleAt' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SearchShadow2463.shadowRow_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

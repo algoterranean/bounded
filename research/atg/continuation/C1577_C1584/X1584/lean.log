@@ -1,0 +1,22 @@
+==== D1577/Fold.lean
+'ATG.PaperII.SelfFold1577.repeated_key' does not depend on any axioms
+'ATG.PaperII.SelfFold1577.terminal_pass' depends on axioms: [propext]
+'ATG.PaperII.SelfFold1577.provider_gap' does not depend on any axioms
+==== Z1579/SelfGuard.lean
+'Z1579.soundConditionalGuard' does not depend on any axioms
+'Z1579.terminalInvalidNegative' depends on axioms: [propext]
+'Z1579.noSafeFirstFailure' depends on axioms: [propext]
+'Z1579.repairedInvalidPass' depends on axioms: [propext]
+'Z1579.compactClockFactor' does not depend on any axioms
+==== A1581/TerminalCover.lean
+'verdict_independent_exact' does not depend on any axioms
+'terminal_disj_cover' depends on axioms: [propext]
+'opposite_challenge_completion' does not depend on any axioms
+'disjunction_guards_negative' does not depend on any axioms
+==== ROOT1583/Guards.lean
+'Root1583.packed_exclusion' does not depend on any axioms
+'Root1583.guarded_packed_exclusion' does not depend on any axioms
+'Root1583.no_safe' does not depend on any axioms
+'Root1583.proof_escape' does not depend on any axioms
+'ATG.PaperII.SelfFold1577.terminal_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SelfFold1577.rank_decreases' does not depend on any axioms

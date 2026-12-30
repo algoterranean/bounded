@@ -1,0 +1,19 @@
+fixed finite scheduled row 0 threshold 1 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 0 threshold 2 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 0 threshold 3 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 0 threshold 4 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 1 threshold 1 heavy distinct n 0 actual returned hits 4 known finite bound 4
+fixed finite scheduled row 1 threshold 2 heavy distinct n 3 actual returned hits 4 known finite bound 4
+fixed finite scheduled row 1 threshold 3 heavy distinct n 4 actual returned hits 4 known finite bound 4
+fixed finite scheduled row 1 threshold 4 heavy distinct n 4 actual returned hits 4 known finite bound 4
+fixed finite scheduled row 2 threshold 1 heavy distinct n 0 actual returned hits 0 known finite bound 0
+fixed finite scheduled row 2 threshold 2 heavy distinct n 0 actual returned hits 0 known finite bound 0
+fixed finite scheduled row 2 threshold 3 heavy distinct n 0 actual returned hits 0 known finite bound 0
+fixed finite scheduled row 2 threshold 4 heavy distinct n 0 actual returned hits 0 known finite bound 0
+fixed finite scheduled row 3 threshold 1 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 3 threshold 2 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 3 threshold 3 heavy distinct n 5 actual returned hits 5 known finite bound 5
+fixed finite scheduled row 3 threshold 4 heavy distinct n 5 actual returned hits 5 known finite bound 5
+finite count transfer rows 16 literal Val checks 8192 heavy 51 mode returns 56
+actual historical observation native packets 2 bits 3420
+finite adaptive repair anchor scan stages 3 actual anchor comparisons bounded by 1632 heavy anchor stages 4 other-key collision only 12 distinct scanned anchor hits 4

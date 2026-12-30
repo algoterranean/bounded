@@ -1,0 +1,42 @@
+=== R1865 ===
+NOTE.md: OK
+PrefixPack.lean: OK
+lean.log: OK
+check.py: OK
+python.log: OK
+=== D1866 ===
+NOTE.md: OK
+Plant.lean: OK
+control.py: OK
+lean.log: OK
+control.log: OK
+=== Z1867 ===
+NOTE.md: OK
+Affine.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+=== G1868 ===
+SharedDAG.lean: OK
+NOTE.md: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+=== A1869 ===
+NOTE.md: OK
+Checks.lean: OK
+LEAN.log: OK
+check.py: OK
+PYTHON.log: OK
+=== L1870 ===
+Coverage.lean: OK
+Lean.log: OK
+NOTE.md: OK
+check.py: OK
+Python.log: OK
+=== ROOT1871 ===
+NOTE.md: OK
+SignedInduction.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK

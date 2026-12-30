@@ -1,0 +1,10 @@
+SparseSource.lean:51:51: warning: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2010.chain_forward' depends on axioms: [propext]
+'D2010.chain_backward' depends on axioms: [propext, Quot.sound]
+'D2010.implications_transitive' does not depend on any axioms
+'D2010.two_way_copy' depends on axioms: [propext]
+'D2010.occurrence_cap' depends on axioms: [propext, Quot.sound]
+'D2010.dense_aux_disjoint' depends on axioms: [propext, Quot.sound]
+'D2010.reverse_sign_count' depends on axioms: [propext]

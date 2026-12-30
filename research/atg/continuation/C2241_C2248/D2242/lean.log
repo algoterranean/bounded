@@ -1,0 +1,9 @@
+'D2242.specialize_false' depends on axioms: [propext]
+'D2242.specialize_true' does not depend on any axioms
+'D2242.dedup_suffix' does not depend on any axioms
+'D2242.taut_clause' does not depend on any axioms
+'D2242.merge_state' depends on axioms: [propext]
+'D2242.xor_suffix' does not depend on any axioms
+'D2242.syndrome_equiv' does not depend on any axioms
+'D2242.state_budget' depends on axioms: [propext]
+'D2242.accepting_repair' does not depend on any axioms

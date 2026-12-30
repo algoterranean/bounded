@@ -1,0 +1,2 @@
+'ATG.PaperII.CleanModeLive1430.cleanup_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CleanModeLive1430.live' depends on axioms: [propext, Classical.choice, Quot.sound]

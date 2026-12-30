@@ -1,0 +1,6 @@
+'Z2339.copyPrefix' depends on axioms: [propext, Quot.sound]
+'Z2339.clearSpare' depends on axioms: [propext, Quot.sound]
+'Z2339.exactTail' depends on axioms: [propext, Quot.sound]
+'Z2339.fixedProjection' does not depend on any axioms
+'Z2339.stableWitnessProjection' does not depend on any axioms
+'Z2339.noToYesGain' does not depend on any axioms

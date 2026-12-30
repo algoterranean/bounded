@@ -1,0 +1,5 @@
+'L2134.disjoint_dependencies' depends on axioms: [propext]
+'L2134.hybrid_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2134.hybrid_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2134.pivot_matching' depends on axioms: [propext, Quot.sound]
+'L2134.reserve_product_lower' depends on axioms: [propext]

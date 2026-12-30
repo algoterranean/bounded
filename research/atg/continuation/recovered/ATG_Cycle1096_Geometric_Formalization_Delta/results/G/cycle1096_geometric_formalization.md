@@ -1,0 +1,33 @@
+# Cycle 1096 — pure geometry, actual numeric certificates, and marked MCVP readback
+
+Ten new source modules containing 132 explicitly named declarations, including 77 theorems, passed Lean 4.26.0. The official toolchain release SHA and pinned Mathlib revision were verified again after a workspace reset. A fresh 218-module dependency build and a combined 228-module audit passed; all C1093–1095 source manifests were unchanged. C1094 finite controls reproduced.
+
+## G1096A: pure polynomial specialization is now checked
+
+GeoSISPrime1096 proves exactly the normalized rank-one pure system (literal ternarity removed, canonical residue guard preserved). In ZMod q with q prime, canonical residues satisfying the actual square and cube equations satisfy z³=z, so factorization z(z−1)(z+1)=0 proves z=0,1,q−1 as Nat representatives. The proof uses the actual rank, chart, symmetry, square and cube rows, not a supplied scalar cube premise. Theorems: cube_root_ternary, pure_cube_residue, pure_to_literal_prime, pure_iff_literal_prime, pure_rank_iff_collision_prime, pure_word_readback_prime and pure_word_ternary_prime.
+
+Every legal q≥3 admits a standard pure rank point and polynomial-size packed word (dense_pure_rank_polynomial_word); no primality test or prime distribution hypothesis needed for existence. Over prime q every accepted pure word yields a Boolean collision, supporting the SIS-hardness reduction. Composite control composite_pure_not_literal gives a full checked q=8, m=5, n=1 zero-matrix example admitting extra residue 3. This is not a proof of conditional bounded-theory independence.
+
+## G1096B: exact executable marked dense-code verifier, genuine formed PV operations
+
+GeoSISVerifier1096 introduces actual boolean bounded loops and exact witness checks, with guarded marked input. Legal header checks q≥3, n≥1, m≥nℓ+1, and exact binary input payload size nmℓ+1; one high marker preserves explicit dense length even for all-zero entries. The guard runs before loops, preventing exponentially large loops from malformed binary dimension parameters. Input access is actual fixed-width row-major division/remainder. checkLit_exact matches all nine existing LitPoint conditions; markedInput_exact gives the exact legal predicate; legal_dimensions establishes n,m,ℓ ≤ input bit length. verify takes malformed inputs only with dummy w=0; legal inputs must satisfy packed witness bit-length guard and the actual checker. verify_exact proved.
+
+GeoSISMarkedTotal1096 proves decoder readback and legality, supplied exact packed collision → accepted marked rank code, and ordinary unconditional totality of full executable verifier. Pure verifier verifies core polynomial constraints and has standard totality for every legal q; verify_pure_prime_exact establishes equality of accepted pure and literal codes at prime q. readWord_cell proves positional readback equals direct fixed-width access for all bounded coordinates.
+
+GeoSISPVArithmetic1096 provides actual intrinsic formed binary-PV Code, not an arbitrary function oracle: exact binary subtraction and division via the existing length-time bisection witness, modulus by subtracting q times quotient, direct fixed-width indexed field access via formed msp, smash and modulus. headerCode compiles the literal OpenFormula for marked dense header and checks its exact truth. Every theorem above kernel-checked.
+
+Remaining: construct formed bounded scan/sum and full pure/literal verifier code (header and digit operations done); express exact closed object-language totality sentence and derive positive proof from the required iWPHP instance using the actual calculus. Ordinary mathematical totality and formed code semantics do not by themselves certify the internal proof. The signed SIS norm/kernel projection can also be checked explicitly. The independent paper-level conditional nonproof uses Wilkie/Jeřábek randomized witnessing under SIS hardness as in C1094. No independence in a stronger system claimed mechanically checked.
+
+## G1096C: rank-to-literal MCVP readback in arbitrary V⁰ models
+
+Six modules (PaperIVMCVPFold1096, Projection1096, ChartRead1096, LayerBridge1096, GateExtract1096, Assembly1096) verified 30 actual model-level theorems. They establish bounded induction for the masked arbitrary-fan-in prefix accumulator at arbitrary model bounds, including nonstandard ones. Chart affine and layer edge projections are actual bounded comprehension words, not externally supplied evaluators. Exact marked history output Y is produced by bounded comprehension and has literal MCVPView. The affine predecessor-layer and accumulator endpoints, three actual gate rows and masked handoff semantics are derived from genuine GateWitness; no assumption that a separate evaluator supplies the result.
+
+Assembly.layer_rows_to_mcvp takes LayerRows and actual GateWitness, gives ∃Y MCVPView. Assembly.layer_rank_to_mcvp additionally invokes the checked C1095 chart_gate_rank with GateWF, and builds a real sparse rank input whose witness implies existence of a genuine MCVP history. This closes all rank/circuit-to-MCVP semantic readback work conditional on the actual emitter's row contracts.
+
+Remaining one-way reduction interface: for arbitrary M satisfying V⁰ and literal g,d,E,G,I, emit four actual marked source descriptor words s by bounded comprehension, prove GateWF and LayerRows; prove syntactic acyclicity (each row k drives k+1, operands≤k) and polynomial bounds with r=m=1+g+dg(1+3g). Shape covers arbitrary fan-in; handle g=0/d=0 separately if desired. Use existing rectangle coverage and pairing arithmetic. No arbitrary chosen row map or valuation in emission. Then combine rank existence principle with layer_rank_to_mcvp and literal mcvpView_exact. For full equivalence need converse TV⁰→acyclic AND/XOR chart evaluation using dual rails and actual layered MCVP collection. Do not claim TV⁰ equivalence or unconditional independence until emitter and target interpretation are checked.
+
+## Focused next cycle
+
+1. Complete actual marked layered emitter in arbitrary models with exact arithmetic coverage and row contracts, then derive one-way MCVP reversal. No additional extraction variants needed.
+2. Compile full geometric verifier via intrinsic binary-PV guarded scan/sum codes (header and arithmetic already in hand), express a literal syntactic sentence, and determine exact gap remaining for positive iWPHP proof. Formalize signed SIS norm and modular kernel if helpful.
+3. Audit published prior art and exact conditional proof statement before any manuscript changes. Do not publish or push without explicit new user request.

@@ -1,0 +1,202 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!60!black,citecolor=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\Pow}{\operatorname{Pow}}
+\newcommand{\Count}{\operatorname{Count}}
+\newcommand{\NH}{\operatorname{NH}}
+\newcommand{\DNC}{\mathrm{DNC}_2}
+\newcommand{\FAC}{\mathrm{FAC}^0}
+\newcommand{\FP}{\mathrm{FP}}
+\newcommand{\PV}{\mathrm{PV}_1}
+\newcommand{\TV}{\mathrm{TV}^0}
+\newcommand{\V}{\mathrm{V}^0}
+\newcommand{\cl}{\operatorname{Cn}}
+\title{Deductive Frontiers at Fixed Computational Power\\\large Universal Axioms, Information, and Effectivity}
+\author{Research note --- C1112}
+\date{December 25, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Computational power does not determine deductive power. We construct continuum-many sound theories with identical provably total function classes, including constant-depth and polynomial-time bases. A single self-referential finite-trace machine supplies complementary true universal axioms: any two different choices jointly imply an endpoint that neither proves alone. Within an equal-power single-axiom interval, maximal proper theories have an exact oracle threshold for enumerating axioms (PA degrees), and their theorem-set degrees form the cone above the halting problem. Finite choices also obey a sharp, presentation-independent information bound. These are scoped consequences of classical witnessing and incompleteness, not a proof of independence of P versus NP or a general conservation law.
+\end{abstract}
+
+\section{Introduction}
+A bounded-arithmetic theory is often associated with the computational functions whose totality it proves. This association leaves open how much deductive variation can remain when the function class is exactly fixed. We distinguish the standard function class from three external resources: the choice of true axioms, the minimum description of a presentation, and the oracle required to enumerate or decide a theory.
+Our first example uses independent prime counting principles within the interval from $\V$ to $\TV$. The central construction instead works for a general sound base with feasible witnessing and elementary checking of supplied machine traces. No model is assumed to contain all unbounded computation histories.
+
+The following summary specifies the distinction between the two frontiers:
+\begin{center}
+\begin{tabular}{c}
+Function class $\mathcal C$ throughout the interval\\[2pt]
+$E=\Th(B+\Gamma)$\\
+$\diagup\qquad\vert\qquad\diagdown$\\
+$M_0\qquad M_1\qquad M_2\ \cdots$ \\
+$\diagdown\qquad\vert\qquad\diagup$\\
+$B$
+\end{tabular}
+\end{center}
+\noindent
+Each $M_i$ is maximal proper \emph{relative to $E$}, not maximal among all sound theories of power $\mathcal C$. Any two distinct $M_i$ join to $E$. All $M_i$ lack a computably enumerable (c.e.) axiomatization. The upper endpoint itself is c.e.; the obstruction is therefore maximality under the restriction that $\Gamma$ remain unproved, not monotone computational cost of deductive strength in general.
+
+\section{Prior Research}
+Cook and Nguyen \cite{CN} develop universal conservative extensions and witnessing for standard two-sorted theories; their draft Corollary 5.74 explicitly covers true bounded-universal extensions of $\V$. Oliveira \cite{Ol} describes the standard universal polynomial-time language and witnessing for $\PV$. Ken \cite{Ken}, Theorem 7, records the exact fixed-modulus counting implication used below. We do not claim new witnessing or modular counting theorems.
+
+The self-reference argument is closely related to the simultaneous incompleteness tradition of Mostowski and Kripke and to universal programs (see Hamkins \cite{Ham}, especially Theorem 19). Its adaptation here checks \emph{literal supplied traces} in a bounded language, rather than invoking arithmetic expressibility alone. The structural interval map is elementary classical deduction. The recursion-theoretic part uses classical degrees of completions and binary diagonally noncomputable functions, related to the work of Jockusch and Soare \cite{JS}; the needed binary-tree argument is included. The comparison with optimization No Free Lunch \cite{NFL} is an analogy about information, not a transfer of that theorem. The potentially useful contribution is the joint calibration of these ingredients at fixed feasible witnessing strength; external novelty remains to be assessed.
+
+\section{Feasible power and a natural modular example}
+Fix a sound c.e. theory $B$ in an effective arithmetic language. Let $\Pow(B)$ denote its standard functions whose graphs have the usual first existential bounded definitions with provable totality and uniqueness. Work in the usual language of the chosen theory, or its conservative function-symbol expansion. For binary $\PV$, the graph predicate is a polynomial-time verifier with an existential witness of polynomially bounded bit length, projected to the function value. We do not identify different encodings of an arbitrary custom calculus.
+
+\begin{lemma}[Witnessing preservation]\label{lem:witness}
+Suppose $B$ has a conservative universal expansion whose term functions are exactly $\mathcal C$ and whose bounded graph verifiers can be implemented and selected among finitely many candidates in $\mathcal C$. Adding any set of true universal sentences in that expansion (or bounded-universal sentences in the old language that translate to it) preserves $\Pow(B)=\mathcal C$.
+\end{lemma}
+\begin{proof}
+Each proof of a first existential bounded graph totality statement invokes finitely many axioms. Translate its bounded verifier to a quantifier-free formula in the expansion. Herbrand's theorem gives finitely many term tuples, at least one satisfying the verifier for every standard input. Evaluate the tuples and select the first valid candidate, using closure of $\mathcal C$ under finite composition and conditional choice. Graph uniqueness identifies its output. The reverse inclusion follows by monotonicity. This proof also applies to an arbitrary, non-c.e. set of universal axioms. For $\V$, $\V(p)$ and $\TV$ the term classes are respectively $\FAC$, $\mathrm{FAC}^0[p]$ and $\FP$; for standard $\PV$ they are $\FP$. See \cite{CN,Ol} for the requisite expansions and bounded verifier translation.
+\end{proof}
+
+\begin{theorem}[Natural exact-power family]\label{thm:prime}
+For any set $S$ of primes, let $T_S=\Th(\V+\{\Count_p:p\in S\})$, where $\Count_p$ is the usual fixed-block modular partition axiom. Then
+\[
+ \Count_q\in T_S\iff q\in S,\qquad
+ T_S\subseteq T_U\iff S\subseteq U,\qquad
+ \Pow(T_S)=\FAC.
+\]
+Joins correspond to unions of selections. These theories lie below $\TV$. They are c.e. iff $S$ is c.e., and finitely axiomatizable relative to $\V$ iff $S$ is finite.
+\end{theorem}
+\begin{proof}
+The counting principles are true bounded-universal statements. By \cite[Thm.~7]{Ken}, $\V+\Count_a\vdash\Count_b$ exactly when $b$ divides a power of $a$ for fixed integers $a,b\ge2$. A proof from $T_S$ uses finitely many prime axioms: take their product $a$ (or choose a prime different from $q$ if support is empty). The product principle implies each used axiom but cannot imply $\Count_q$ when $q$ is omitted. Exact order and join follow. Counting by fixed-modulus blocks is provable in $\TV$ via its polynomial-time counting, hence all these theories lie below $\TV$; by Lemma~\ref{lem:witness} their function class is unchanged. Enumerating consequences recovers the selected primes, proving the c.e. equivalence. For a finite arbitrary presentation over $\V$, choose finite prime supports for each of its axioms; the exact order forces the original selection to be finite.
+\end{proof}
+There are exactly continuum-many such theories: the selections are the subsets of a countable infinite set, and the language is countable. Strict extensions in this family keep every old theorem without increasing function power. Thus any proposed law of equal gains and losses in theorem counts, merely from fixing computational power, fails even on natural combinatorial axioms. This does not assert that actual intersections correspond to intersections of prime subsets.
+
+\section{A universal complementary family from one machine}
+
+\subsection{Calibrating trace checks}
+Use a fixed deterministic one-sided machine $e$ with blank initial tape, a halt state $H$, and a nonhalting absorbing state $L$. A designated output track is initially zero; finite bit prefixes may be written before halting. Let $R_e(t,Z)$ check a supplied first-halting trace: rows $0,\ldots,t$ of width $t+2$, one marked head, legal state and symbols, blank initial row, the transition rule from row to row, no earlier $H$, and final state $H$. Head cannot leave this width before time $t$. Fixed many tracks can be coded as one finite alphabet. The bounded formula uses literal symbols and bounded cell/row indices rather than a claimed total simulation. In a two-sorted language its matrix is $\Sigma^B_0$; in the binary language encode the rectangle in $Z$, reject $t>|Z|$ or incorrect dimensions, and express bounded indices using the length of $Z$ and polynomial-time bit predicates. A quantifier-free predicate in the standard PV language represents those sharply bounded tests. Write
+\[
+ \Gamma_e=\NH_e:=\forall t,Z\ \neg R_e(t,Z).
+\]
+For every standard fixed $i$, let $\beta_i(t,Z)$ be the $i$th bit of the final output track (zero outside width). Its two values can be tested locally, including malformed traces which do not satisfy $R_e$.
+
+The following elementary proof properties are used. A concrete finite first-halt run gives a literal witness refuting $\NH_e$. If a standard fixed first-halt run has length $k$, all supplied first-halt traces have the same length and the same fixed output bits: for $t<k$ compare the finitely many prefix rows; for $t\ge k$ compare through row $k$, with remaining cells initially blank and unchanged away from the head. The condition of first halt forces $t=k$. In the case $t>k$, the contradiction already occurs at row $k$. Thus $B$ proves every fixed output guard actually satisfied by that run. Similarly if a standard fixed prefix of length $k$ instead enters $L$ and has not halted, $B$ proves $\NH_e$: split short traces as above, and for longer ones use bounded induction within supplied rows after row $k$, propagating $L$. The comparison invokes bounded number induction for the two-sorted base; in PV it invokes induction on polynomial-time predicates with row and cell bounds polynomial in $|Z|$. These inductions are on the supplied indices, not on a purported unbounded computation. This is a proof in the native standard presentations, not an assertion that a custom encoding has already been formally interpreted. The trace invariants have separate Lean checks at the finite deterministic-run level.
+
+\subsection{Self-referential output guards}
+\begin{theorem}[Single-machine universal choice]\label{thm:guard}
+For each standard base $B\in\{\V,\V(p),\TV,\PV\}$, there is a true universal $\Gamma$ unprovable in $B$ and an effective family of pairs of true universal sentences $U_{i,0},U_{i,1}$ such that:
+\begin{enumerate}
+\item $B+\Gamma$ proves both guards, and $B+U_{i,0}+U_{i,1}$ proves $\Gamma$.
+\item For every binary sequence $z$, finite or infinite (with its supplied indices), $T_z=\Th(B+\{U_{i,z(i)}\})$ does not prove $\Gamma$. For full infinite $z$, $T_z$ contains exactly the selected guard of each pair.
+\item For every two distinct full sequences, $T_z,T_{z'}$ are incomparable and their join is $\Th(B+\Gamma)$. All have the same exact feasible power as $B$.
+\item For a full sequence, $T_z$ has a c.e. axiomatization iff $z$ is computable.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+For the exact code of a machine $e$, put
+\[
+ U_{i,b}(e):=\forall t,Z\,(R_e(t,Z)\to \beta_i(t,Z)=b).
+\]
+For finite binary word $s$, the set of guards for $s$ is $U_s(e)=\{U_{i,s_i}(e):i<|s|\}$. Construct $e$ to dovetail theorem enumerations of $B+U_s(e)$ for every finite binary word $s$ (including the empty word). If it finds a proof of $\Gamma_e$ in any such theory, it writes that word $s$ to its output track and halts. Use an effective compiler $c(x,a)$ for a program with parameter $a$ hardcoded on its initial tape. A template $x_0$ on input $x$ forms the literal code $c(x,x)$, computes its guard syntax, and performs the search. Then $e=c(x_0,x_0)$ computes its own code. This uses the usual parameterization construction, without needing the base to prove that arbitrary enumerators terminate. All comparisons of theorem syntax are computable; enumeration is outside the bounded theory.
+
+If the first such proof occurs in standard time, the actual first-halt run is finite and has the selected output bits $s$. The trace properties above give $B\vdash\neg\Gamma_e$ and $B\vdash U_s(e)$. The observed proof gives $B+U_s(e)\vdash\Gamma_e$, contradicting consistency of $B$. Thus the event never occurs, $e$ does not halt, all guards and $\Gamma=\Gamma_e$ are standard true, and every finite selected prefix fails to prove $\Gamma$. Finite proof support then implies the same for any partial or full sequence: a finite selection is contained in some finite prefix. Both opposite guards imply no first-halting trace by Boolean exclusivity, whereas $\Gamma$ vacuously implies either. Hence no $T_z$ can prove an opposite guard at a selected index. Distinct complete profiles disagree at one index, giving incomparability and the join identity; every theory lies between $B$ and $\Th(B+\Gamma)$, with equal power by Lemma~\ref{lem:witness}. Finally, enumerate consequences until one of each guard occurs to compute $z$, and conversely use $z$ to generate the axioms.
+\end{proof}
+
+This strengthens the general guarded construction in Section~\ref{sec:interval}: both complementary axioms here are themselves universal, not an implication involving the negation of a universal sentence. It gives $2^n$ exactly distinguishable finitely strengthened theories for each $n$, and continuum-many full profiles, even for $\PV$ and $\TV$. A pair jointly proving $\Gamma$ does not imply that either has greater computational power than the other.
+
+\section{The entire equal-power interval}\label{sec:interval}
+Take any true universal $\Gamma$ unprovable in $B$ as above. Set $E=\Th(B+\Gamma)$, $D=\Th(B+\neg\Gamma)$. Every deductively closed $T$ between $B$ and $E$ is sound and has power $\Pow(B)$, whether or not $T$ is universally axiomatizable: inclusion on both sides gives equality. The countertheory $D$ is consistent, not sound.
+\begin{theorem}[Interval isomorphism]\label{thm:interval}
+The maps
+\[
+ G(T)=\Th(T+\neg\Gamma),\qquad F(S)=E\cap S
+\]
+are inverse order isomorphisms between $[B,E]$ and the deductively closed extensions of $D$ (including the inconsistent top). Maximal proper theories correspond to complete consistent extensions of $D$. Two distinct maximal proper theories join to $E$.
+\end{theorem}
+\begin{proof}
+If $\phi\in F(G(T))$, then $B\vdash\Gamma\to\phi$ and $T\vdash\neg\Gamma\to\phi$. Excluded middle yields $T\vdash\phi$; the converse is inclusion. For $\psi\in S$, $\Gamma\lor\psi\in E\cap S$, so adding $\neg\Gamma$ recovers $\psi$. Conversely $S$ contains both $F(S)$ and $\neg\Gamma$. The maps preserve inclusion. Classical maximal consistent theories extending $D$ are precisely its complete consistent extensions; two distinct completions prove opposite signs of some sentence, so their join is inconsistent.
+\end{proof}
+
+For later use we need effective independence over an arbitrary consistent c.e. extension $Q$ of $B$, even if $Q$ is not sound. Using the same exact-code compiler, a machine searches for the first proof of its own $\NH_e$ or its negation in $Q$. A positive hit halts; a negative hit enters the absorbing nonhalting state $L$. If either happens, the concrete trace properties give a $B$-proof of the opposite sign, contradicting consistency of $Q$. Thus both signs are independent over $Q$, and the true universal $\NH_e$ is obtained uniformly from the enumerator of $Q$. The same argument searches a finite collection of consistent extensions at once.
+
+\begin{corollary}
+There are continuum-many maximal proper theories in $[B,E]$; none is c.e. Every c.e. proper theory in that interval admits two distinct finitely strengthened c.e. proper theories whose join is $E$.
+\end{corollary}
+\begin{proof}
+Apply simultaneous independence inductively to all finitely many current sign extensions of $D$, obtaining a uniform sequence with every finite sign pattern consistent. Compactness and complete extensions give continuum-many completions. A c.e. completion is impossible by the effective independence construction; thus if a maximal proper $M$ were c.e., so would $G(M)$ be, a contradiction. For c.e. proper $T$, choose $\theta$ independent over $G(T)$, and add $\Gamma\lor\theta$ or $\Gamma\lor\neg\theta$. By the interval isomorphism both strengthen strictly and properly and together prove $\Gamma$.
+\end{proof}
+The last signed guards in a general interval need not be universal; the single-machine construction in Theorem~\ref{thm:guard} avoids this issue for a specifically chosen endpoint. The maximal proper theories need not admit universal-only axiomatizations.
+
+\section{Intrinsic oracle thresholds}
+A binary diagonally noncomputable function $d$ satisfies $d(e)\ne\varphi_e(e)$ whenever the latter halts with a binary output. An oracle computes such a function exactly when it has PA degree, in the standard terminology.
+\begin{theorem}[Enumerating axioms]\label{thm:enum}
+An oracle $A$ enumerates some axiomatization of a maximal proper theory of $[B,E]$ if and only if $A$ computes a binary DNC function.
+\end{theorem}
+\begin{proof}
+Suppose $A$ enumerates axioms of $M=E\cap C$ with $C$ a complete consistent extension of $D$. Enumerate its proofs and, for each sentence $\psi$, wait for $\Gamma\lor\psi$ or $\Gamma\lor\neg\psi$. Exactly one belongs to $M$ by Theorem~\ref{thm:interval}, so this computes $C$. For any $e$ effectively compile a machine $Q_e$ simulating $\varphi_e(e)$: on output zero halt, on output one enter the absorbing state $L$. If the result is zero, $B\vdash\neg\NH_{Q_e}$; on one, $B\vdash\NH_{Q_e}$. Define $d(e)=1$ when $\neg\NH_{Q_e}\in C$, and zero otherwise. This is a binary DNC function computable from $A$.
+
+Conversely, completions of consistent c.e. $D$ are paths of a nonempty computable binary tree: enumerate sentences and axioms, and at each finite length eliminate sign sequences whose prefixes have bounded-length contradiction proofs discovered so far. Every infinite path is complete and consistent by finite proof support. Given an infinite node of any computable binary tree, construct a partial program that searches for a finite level witnessing that one child has no extension and outputs that child's bit. Produce its index effectively from the node. Applying DNC to this index selects a child with infinite extensions. Iteration computes a completion $C$ from $A$. Since $E$ is c.e., filter its enumeration by membership in $C$, obtaining an $A$-enumeration of $M=E\cap C$. The theorem set serves as an axiomatization.
+\end{proof}
+
+\begin{theorem}[Deciding theoremhood]\label{thm:degrees}
+For every maximal proper theory $M=E\cap C$,
+\[
+ M\equiv_T E\oplus C\equiv_T 0'\oplus C .
+\]
+The degree spectrum of these theorem sets is exactly the cone above $0'$.
+\end{theorem}
+\begin{proof}
+Both endpoint and completion membership are computable probes:
+\[
+ \psi\in C\iff \Gamma\lor\psi\in M,\qquad
+ \phi\in E\iff \neg\Gamma\lor\phi\in M.
+\]
+In the first equivalence use $\neg\Gamma\in C$ and $\Gamma\in E$; in the second swap their roles. Intersection computes $M$ given $E,C$. The c.e. theory $E$ has degree $0'$ because halting reduces to membership of $\neg\NH_e$: actual halts are provable in $B$, while nonhalts cannot have a proof of halting in sound $E$.
+
+For exact realization fix $A\ge_T0'$. Starting with $D$, at stage $i$ effectively obtain an independent $\theta_i$ over the current c.e. finite extension using the preceding self-reference construction; add its sign encoding $A(i)$. Decide the $i$th sentence in an effective enumeration by testing consistency of adding its positive sign with the $0'$ oracle and choosing a consistent sign. The union's closure is a complete consistent $C$ computable in $A$. Conversely, reconstruct the earlier stages from $C$, query the sign of the effectively reconstructed $\theta_i$, recover $A(i)$, and query the sign of the enumerated sentence to continue. Thus $C\equiv_T A$ and the displayed equivalence yields $M\equiv_T A$.
+\end{proof}
+The Low Basis Theorem \cite{JS2} ensures that the enumeration threshold can be strictly below $0'$ (choose a low completion of $D$, which cannot compute $0'$). It is essential to distinguish enumeration from decision, and external oracles that describe axioms from oracle access by algorithms inside the theory. No such internal oracle is added. In fact, the lower bound $0'\le_T T$ holds for every sound intermediate $T$, including the c.e. endpoints: halting reduces to the same literal trace probe. The maximality-specific conclusion is the PA-degree threshold for axiom enumeration; the theorem-set result gives the exact degree spectrum at that frontier, not a new lower bound that first appears at maximality.
+
+\section{Finite description and information costs}
+Fix the first $n$ pairs of Theorem~\ref{thm:guard} and write $T_z$ for their selected finite extension, $z\in\{0,1\}^n$. Let $K(z\mid n)$ be prefix-free Kolmogorov complexity, and $K_{\rm ax}(T_z\mid n)$ the minimum program length, in a fixed effective prefix-free description system, enumerating any axiomatization with deductive closure $T_z$. Finite seed programs then enumerate indefinitely; the description convention is fixed independently of $z$.
+\begin{theorem}[Syntax-independent cost]
+\[
+ K_{\rm ax}(T_z\mid n)=K(z\mid n)+O(1).
+\]
+With prime-counting selections $S$ of fixed cardinality $k$ among the first $n$ primes, the analogous equality holds conditional on $(n,k)$. Their worst-case description cost is $\log_2\binom nk+O(1)$.
+\end{theorem}
+\begin{proof}
+Given $z$, generate the base and selected guards. Conversely enumerate proofs from any axiom presentation; for each $i<n$, wait for the unique selected guard. Exact exclusivity and finite termination recover $z$. Composition with fixed interpreters gives the uniform additive constant. In the prime case wait for exactly $k$ distinct probes among the first $n$. Enumerative coding and prefix-free counting give the worst-case formula.
+\end{proof}
+
+\begin{theorem}[Sharp finite information law]
+If a label of at most $b$ fixed-length bits describes an unknown $z\in\{0,1\}^n$, let $k(z)$ count the probe-membership statuses fixed for every profile with the same label. For $0\le b\le n$, some $z$ has $k(z)\le b$; under uniform $z$,
+\[
+ \mathbb E\,2^{k(z)}\le 2^b,\qquad \mathbb E\,k(z)\le b,
+ \qquad \Pr[k(z)\ge b+c]\le2^{-c}\quad(c\ge0).
+\]
+The worst-case and expectation bounds are attained by reporting the first $b$ bits.
+\end{theorem}
+\begin{proof}
+For each nonempty label fiber $F$, let $w=|F|$ and $k$ be the number of coordinates constant on $F$. Then $w\le2^{n-k}$. Some fiber has at least $2^{n-b}$ choices, implying $k\le b$. Summing $w2^k\le2^n$ over at most $2^b$ fibers establishes the exponential moment; Jensen and Markov give the remaining bounds. The first-$b$-bits label gives equality for the moment and mean.
+\end{proof}
+Both versions concern selected provability facts, not the standard truth values of those facts. All added guards are true. A theory that proves neither opposite pair can still have the same $\Pow$; joining choices can preserve every proved statement. The information bound applies to identifying an unknown profile, not to the number of consequences any particular theory can derive.
+
+\section{Discussion and reproducibility}
+The results provide three complementary statements about the limits of specifying a theory at fixed feasible power. Natural modular axioms show deductive variation without a compensating loss. Universal trace guards produce exact complementary selections even at polynomial-time power. Relative maximality introduces an exact effective-information obstruction: one cannot enumerate a maximal proper theory without a PA-degree oracle and cannot decide its theoremhood without the halting problem. Neither the maximality result nor the finite label law is a universal budget on axioms; finite sets of axioms can be conjoined into one sentence and the upper endpoint in our own construction is c.e.
+
+The Lean companion files verify finite-cube combinatorics, semantic interval maps, and deterministic supplied-trace invariants, including first-halt output agreement. The classical deduction, self-code compiler, actual native bounded-arithmetic syntax and recursion-theoretic arguments are mathematical proofs in this note, not fully formalized Lean metatheorems. No claim about every possible formulation of a complexity separation or about the independence of P versus NP follows. A useful next direction would be an analogous exact effectivity result with complementary \emph{natural complexity statements} as probes rather than self-reference, or a comparison based on proof length rather than provably total function classes. Those are open here.
+
+\begin{thebibliography}{9}
+\bibitem{CN} S. Cook and P. Nguyen. \emph{Logical Foundations of Proof Complexity}. Cambridge University Press, 2010. \href{https://www.karlin.mff.cuni.cz/~krajicek/cook-nguyen.pdf}{Author draft}, Chs. 5, 8--9.
+\bibitem{Ol} I. C. Oliveira. Meta-Mathematics of Computational Complexity Theory. 2025. \href{https://arxiv.org/abs/2504.04416}{arXiv:2504.04416}.
+\bibitem{Ken} E. Ken. On some $\Sigma^B_0$-formulae generalizing counting principles over $V^0$. 2024 revision. \href{https://arxiv.org/abs/2203.10237}{arXiv:2203.10237}.
+\bibitem{Ham} J. D. Hamkins. The modal logic of arithmetic potentialism and the universal algorithm. \href{https://arxiv.org/abs/1801.04599}{arXiv:1801.04599}.
+\bibitem{JS} C. G. Jockusch, Jr. and R. I. Soare. Degrees of members of $\Pi^0_1$ classes. \emph{Pacific Journal of Mathematics} 40(3), 1972. \href{https://msp.org/pjm/1972/40-3/pjm-v40-n3-p09-p.pdf}{Journal PDF}.
+\bibitem{JS2} C. G. Jockusch, Jr. and R. I. Soare. $\Pi^0_1$ classes and degrees of theories. \emph{Transactions of the American Mathematical Society} 173, 1972. \href{https://www.jstor.org/stable/1996261}{Journal reference}.
+\bibitem{NFL} D. H. Wolpert and W. G. Macready. No free lunch theorems for optimization. \emph{IEEE Transactions on Evolutionary Computation}, 1(1), 1997. \href{https://doi.org/10.1109/4235.585893}{DOI}; \href{https://www.cs.ubc.ca/~hutter/earg/papers07/00585893.pdf}{paper PDF}.
+\end{thebibliography}
+\end{document}

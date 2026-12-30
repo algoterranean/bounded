@@ -1,0 +1,1 @@
+{'literal_tables': 12, 'literal_rows': 112752, 'live_edges': 91368, 'cycle_residual_rank': 30, 'discovered_vectors': 320, 'rejected_weights': 2240, 'genuine_Q': 48, 'physical_steps': 304, 'packed_bits': 110152, 'scalar_folds': 1280, 'matrix_folds': 8, 'dead_states': 34}

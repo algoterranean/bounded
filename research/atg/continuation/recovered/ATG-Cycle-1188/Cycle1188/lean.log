@@ -1,0 +1,6 @@
+'Cycle1188.gap_correct' does not depend on any axioms
+'Cycle1188.double_iter' depends on axioms: [propext, Quot.sound]
+'Cycle1188.absorb_linear' depends on axioms: [propext, Quot.sound]
+'Cycle1188.no_largest' depends on axioms: [propext, Quot.sound]
+'Cycle1188.adjacent_conflict' does not depend on any axioms
+'Cycle1188.dyadic_tail_budget' depends on axioms: [propext, Quot.sound]

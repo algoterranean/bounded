@@ -1,0 +1,19 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/ROOT2439/AdviceOldPhysical.lean:64:12: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2433_C2440/ROOT2439/AdviceOldPhysical.lean:80:12: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.AdviceNative2431.bounded_list_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.old_valid_of_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.terminal_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.clock_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.clocked_terminal_of_physical' depends on axioms: [propext, Classical.choice, Quot.sound]

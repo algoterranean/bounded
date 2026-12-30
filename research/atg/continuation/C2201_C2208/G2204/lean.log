@@ -1,0 +1,8 @@
+'ATG.G2204.count0_eq' does not depend on any axioms
+'ATG.G2204.coeff_eq' depends on axioms: [propext]
+'ATG.G2204.coeff_div2_parity' depends on axioms: [propext]
+'ATG.G2204.coeff_baseline' does not depend on any axioms
+'ATG.G2204.sum_const' depends on axioms: [propext]
+'ATG.G2204.half_identity_kernel' depends on axioms: [propext, Quot.sound]
+'ATG.G2204.flag_parity' depends on axioms: [propext]
+'ATG.G2204.productFlagParity' depends on axioms: [propext]

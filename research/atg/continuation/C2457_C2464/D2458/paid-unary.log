@@ -1,0 +1,3 @@
+'ATG.PaperII.PaidUnary2458.unaryClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaidUnary2458.paidUnaryTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaidUnary2458.marked_small_unary_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

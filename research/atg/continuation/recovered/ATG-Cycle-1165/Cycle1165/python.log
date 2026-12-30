@@ -1,0 +1,5 @@
+Exact native dispatch / loader / stub controls: 26640
+Serialized native transition rows checked: 65556
+Serialized code bits checked: 1378153
+Exact arithmetic controls: 12108
+Total controls (excluding serialized bits): 104304

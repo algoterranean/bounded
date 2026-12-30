@@ -1,0 +1,38 @@
+=== R1905 ===
+'R1905.residualDecreases' depends on axioms: [propext, Quot.sound]
+'R1905.lexTrans' depends on axioms: [propext, Quot.sound]
+'R1905.noSelfRank' depends on axioms: [propext, Quot.sound]
+'R1905.permittedSubset' does not depend on any axioms
+'R1905.blockedJoint' does not depend on any axioms
+=== D1906 ===
+'D1906.candidate_coverage' depends on axioms: [propext]
+'D1906.same_projected_menu_same_answer' does not depend on any axioms
+'D1906.current_challenge_cannot_win' depends on axioms: [propext]
+'D1906.lex_patch' depends on axioms: [propext, Quot.sound]
+=== Z1907 ===
+'Z1907.debt_blocks_pack' does not depend on any axioms
+'Z1907.guard_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z1907.mismatch_kind' depends on axioms: [propext]
+'Z1907.chain_true' does not depend on any axioms
+'Z1907.threshold_chain' depends on axioms: [propext, Quot.sound]
+=== G1908 ===
+'G1908.demand_unique' does not depend on any axioms
+'G1908.reification_unique' does not depend on any axioms
+'G1908.larger_comparator_positive' does not depend on any axioms
+'G1908.new_pair' does not depend on any axioms
+=== A1909 ===
+'A1909.olderFromEmbargo' depends on axioms: [propext, Quot.sound]
+'A1909.canonicalLift' does not depend on any axioms
+'A1909.directExtensionDebt' does not depend on any axioms
+=== L1910 ===
+'L1910.other_min' does not depend on any axioms
+'L1910.canonical_demand' does not depend on any axioms
+'L1910.other_demand' does not depend on any axioms
+'L1910.before_conflict' does not depend on any axioms
+'L1910.reify_positive' does not depend on any axioms
+=== ROOT1911 ===
+'DebtPlay.adaptive_block' does not depend on any axioms
+'DebtPlay.no_complete_chain' does not depend on any axioms
+'DebtPlay.fresh_key_avoids' depends on axioms: [propext, Quot.sound]
+'DebtPlay.no_debt_of_allowed' does not depend on any axioms
+'DebtPlay.coherent_extend' depends on axioms: [propext, Classical.choice, Quot.sound]

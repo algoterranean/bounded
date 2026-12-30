@@ -1,0 +1,2 @@
+canonical augmented row-space controls=200; affine chart roundtrips=1500; actual marked raw generated witness checks=3000
+exact marked raw compiler recognition/rejection controls=144

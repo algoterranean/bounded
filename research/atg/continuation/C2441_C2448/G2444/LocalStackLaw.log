@@ -1,0 +1,4 @@
+'G2444.left_move_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.right_move_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2444.stay_fields' does not depend on any axioms
+'G2444.run_padding' depends on axioms: [propext, Classical.choice, Quot.sound]

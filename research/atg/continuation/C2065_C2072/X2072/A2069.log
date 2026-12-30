@@ -1,0 +1,12 @@
+'A2069.menu_safe' does not depend on any axioms
+'A2069.finite_label_cover' depends on axioms: [propext, Quot.sound]
+'A2069.safe_no_not_global_unsat' depends on axioms: [propext]
+'A2069.prefix_factor' does not depend on any axioms
+'A2069.repeated_safe' does not depend on any axioms
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected
+first pre-menu high rank 3 selected witness 24 guarded source steps 12055 full YES packet 10520 actual return label 0 repeat passes
+first ambient SAT but safe NO 2 middle fresh YES 2 outer bits 15796 352 full-packet label 1 repeat passes; uncovered genuine witness rejects

@@ -1,0 +1,5 @@
+'G1860.rail_sound' depends on axioms: [propext, Quot.sound]
+'G1860.rail_exact' depends on axioms: [propext]
+'G1860.signed_union_exclusive' depends on axioms: [propext, Quot.sound]
+'G1860.rail_swap_inv' does not depend on any axioms
+'G1860.total_requires_sign' depends on axioms: [propext, Quot.sound]

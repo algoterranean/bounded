@@ -1,0 +1,4 @@
+'forbidden_single_selector' does not depend on any axioms
+'both_certificate_directions' does not depend on any axioms
+'finite_answer_refutes_unknown' does not depend on any axioms
+'dichotomy_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

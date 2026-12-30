@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchPhysical2451.guarded_stage_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2451.actual_guarded_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

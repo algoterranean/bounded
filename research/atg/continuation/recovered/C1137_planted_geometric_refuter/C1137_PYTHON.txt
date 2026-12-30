@@ -1,0 +1,7 @@
+exact planted count and TV 2866
+planted rank/explicit checked SAT clauses 759232
+literal raw CNF verifier 1
+exhaustive permutation branch controls 40320
+probability and scale inequalities 20000
+permutation survival: [40320, 10080, 2400]
+TOTAL 822419

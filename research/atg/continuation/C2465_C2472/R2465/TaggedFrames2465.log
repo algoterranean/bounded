@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchState2465.taggedExhausted_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.taggedExhausted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.entryFrame_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.entryFrame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.taggedNextFrame_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.taggedNextFrame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

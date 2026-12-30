@@ -1,0 +1,6 @@
+'Cycle1177.zero_eval' depends on axioms: [propext]
+'Cycle1177.low_weight_determines' depends on axioms: [propext, Quot.sound]
+'Cycle1177.low_ball' depends on axioms: [propext, Quot.sound]
+'Cycle1177.high_ball' depends on axioms: [propext, Quot.sound]
+'Cycle1177.ball_mask_global' depends on axioms: [propext, Quot.sound]
+'Cycle1177.composed_reduction' does not depend on any axioms

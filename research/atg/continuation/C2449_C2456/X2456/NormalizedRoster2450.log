@@ -1,0 +1,7 @@
+'ATG.PaperII.NormalizedRoster2450.R_legal_generator_eq' does not depend on any axioms
+'ATG.PaperII.NormalizedRoster2450.R_guarded_roster_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NormalizedRoster2450.R_raw_represented_legal_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NormalizedRoster2450.rawRep_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NormalizedRoster2450.rawRep_to_represented' depends on axioms: [propext, Classical.choice, Quot.sound]

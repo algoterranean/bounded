@@ -1,0 +1,47 @@
+# ATG Cycle 1185 — constructive proof-strength collapse certificate for fixed clock L_s
+
+## Executive result
+For a fixed native search degree s, the C1130 model argument has an important converse consequence: conditional on its stated mathematical native/object-theory interfaces, **PV1 and full T2 prove exactly the same fixed-degree L_s statements.** This is not general conservativity. We also give an explicit polynomial-time error-or-local-optimum algorithm for PLS (including the earlier ATG cut-correlation local-optimum problem): with any native code e, it returns either a genuine satisfying-instance failure of e within its actual fixed clock, or a local optimum. The algorithm needs no correct-oracle assumption and the witness for a failed query is generated only after detecting a local improvement. This clarifies the direction of usable proof-theoretic reductions.
+
+## 1. Re-audit the native bridge's logical step
+Read the actual C1130 and C1128 archives, not merely earlier summaries. C1130 §5 states the following argument. In the textbook PV language, write
+  L_s = forall e exists z Bad_s(e,z)
+where Bad uses the literal native input, valid witness, and genuine failed inclusive fixed-clock computation; invalid codes have the specified format failure. With a fixed standard s, C1128/F_s supplies the trace using safe bit recursion; C1129/N* supplies fixed-formula bounded existential-to-SAT construction with a witness transport. Thus in any M |= PV1 + not L_s, there is one code e which finds a verifying witness for every internally satisfiable native SAT input. The characteristic of success at fixed degree s is PV-definable (as a function of e and F, actual polynomial trace cap).
+
+For each fixed bounded formula, recursively eliminate bounded quantifiers using this SAT-success function with e as a parameter, starting with its open matrix and the feasible Cook-Levin reduction. This is not a uniform truth predicate for formulas of arbitrary complexity. Open formula induction in PV1 is available by feasible bisection: if P(0) and not P(a), a binary search retaining opposite endpoints finds adjacent x,x+1 with P(x) and not P(x+1); it does not require monotonic P. The relevant induction can be executed with the PIND/bit-recursion construction. Therefore the original M satisfies every bounded ordinary induction instance by working with its open equivalent, hence M |= T2. C1130 additionally constructs an actual decision wrapper and a fixed numerical degree d=2s+12, giving D (conventional terminal-computation SAT sentence) in the same model.
+
+This is a same-model collapse under a perfect represented fixed-clock SAT solver, NOT an assertion T2 is generally conservative over PV1 or every PV1 model extends to T2. A fully checked object-calculus derivation for every native interface remains outstanding. Prior art: the general collapse of bounded arithmetic from provable P=NP is Krajicek–Pudlak–Takeuti 1991; Oliveira survey discusses it with Kannan lower bounds in §5.4. C1130's contribution is the literal native formulation interface.
+
+## 2. Exact equality of relative proof theories (logical consequence)
+Given the C1130 same-model interface, for every fixed s>=2, as theories in the common PV language:
+  PV1 + not L_s  =  T2 + not L_s
+where equality means deductive equivalence. Every model of the left is a model of the right by the preceding argument; the converse is automatic. By completeness, if T2 proves L_s then the right is inconsistent, whence the left is inconsistent, so PV1 proves L_s. The reverse direction is immediate. The same is true for every intervening theory: prove L_s in any fragment between PV1 and T2 iff PV1 proves L_s. This does NOT give a proof or nonproof of any L_s on its own.
+
+More generally for any theorem theta of T2, PV1 proves
+  not L_s -> theta,
+equivalently L_s or theta. If theta is an independent true T2 theorem for PV1, the two statements L_s and theta cannot both be false in one PV1 model. This is a restriction on posited joint independence; it is not independence of either claim alone. In particular it applies to any geometric local optimum sentence Gamma from the earlier ATG program once its T2 proof and same-language interpretation are established. Thus the geometric PLS obstruction and fixed-degree SAT nonproof are not independent knobs in model construction.
+
+## 3. General mixed-witnessing consequence
+Take any polynomial-time (open PV) relation Q(a,b) whose totality is provable in T2. Apply §2 to theta = forall a exists b Q(a,b). Distribution of classic quantifiers gives
+  PV1 proves forall e,a exists z,b [ Bad_s(e,z) or Q(a,b) ].
+Nonempty dummy values for the unused side suffice. Since PV1 has a universal axiomatization, Herbrand witnessing extracts a uniform FP function, followed by a finite disjunction scan, returning a tagged Bad_s witness or a Q solution. Output length and runtime are polynomial in |e|+|a|; no certificate about an actually absent SAT witness is used. This statement is conditional only on the native/theory interface, not on P!=NP or on a cryptographic assumption. It does not say that Q reduces to Bad_s: an algorithm may always take one branch, and in the true exp-secure OWF regime the Bad_s branch itself can always be solved. It cannot be used in reverse to prove B8 absent further reasoning.
+
+## 4. Explicit construction for circuit PLS without relying on general extraction
+Circuit PLS instance a describes a finite Boolean state space, a polynomial-bit integer-valued cost c(x), and a successor N(x). Goal: find x with c(N(x)) >= c(x) (minimization); every state is feasible. Take c'(x)=c(x)+1 so positive, fixed initial state w0. Let q be the bit length sufficient for shifted cost.
+
+For each threshold b, construct actual native CNF F_b asserting exists state x with c'(x)<=b, using a direct circuit Tseitin encoder with witness-preserving projection. Given any qualifying state x, evaluation supplies the full genuine CNF witness w. Run arbitrary supplied native code e up to exact inclusive (|F_b|+2)^s, and accept its output only if a properly framed, verifying SAT assignment is obtained; otherwise record failure on F_b. A bad return includes e's actual trace/certificate by the C1128 fixed degree construction. Invalid code handled by format failure. This call need not be correct.
+
+Maintain lo<hi, a represented w with c'(w)<=hi, and either lo=0 or a stored failed ask(lo). Initially (0,c'(w0),w0). While hi>lo+1, let b=floor((lo+hi)/2), ask F_b. If accepted, set hi=b and w=projected state. Otherwise set lo=b and store that actual failure. The potential gap hi-lo-1 at least halves per iteration, including zero if already adjacent. After at most q bounded calls, hi=lo+1. If c'(N(w))>=c'(w), return w (valid PLS local optimum). Otherwise c'(N(w))<c'(w)<=hi, so c'(N(w))<=lo. Positivity forces lo>0; the previously failed query at exactly lo now has a genuine satisfying assignment, namely the circuit evaluation of N(w). Return this actual witnessed failure of e. This produces EITHER local optimum OR actual valid failure no matter how adversarial e is. Earlier failed answers need not be sound NOs; no oracle consistency is assumed. The CNF length is polynomial in |a| independent of |e|, and simulation/trace encoding polynomial in |a|+|e| for fixed s. Standard finite source-code-to-trace transport as in C1128/1129 is still the separate object-level interface.
+
+This is an explicit feasible mixed selector for PLS. Via the previous C1099–1105 rank-one correlation encoding of weighted cuts/local optima, the local optimum branch can be transported to a normalized geometric rank-one witness when that instance representation and verification are fixed. It is an actual useful algorithmic relationship between the geometry and native search obstruction, and reinforces why a genuine PLS hardness reduction cannot be reversed into the actual-FP native failure relation under exponential OWFs.
+
+## 5. Verification and priorities
+Lean checks the classical disjunction exchange, binary search invariant, exact halving and adjacency bounds, and mixed result for arbitrary cost/neighbor/filtered oracle. No sorryAx. Python exhaustively considers all possible valid results and arbitrary failed queries across small circuit-state abstractions, plus random larger controls; it does not execute native TM code or verify the whole object theory. A lower bound on ordinary PV1 proofs of L_s remains open. The sharper logical equivalence provides a diagnostic for any future proposed stronger-theory proof: if such a proof is found, it would also imply a PV1 proof of fixed L_s; cannot be used as a separation from PV1.
+
+This cycle's results do not produce a new conditional independence theorem under bare P!=NP. The general witness disjunction is already implicit in the classical model-collapse approach; novelty candidate is the exact native failure certificate and the explicit mixed PLS algorithm. No literature novelty claim beyond that.
+
+Sources:
+- C1130_exact_decision_wrapper.zip, §5, and C1128_object_pv_trace_interface.zip (read actual archives).
+- Oliveira, *Meta-Mathematics of Computational Complexity Theory*, https://arxiv.org/abs/2504.04416 and author version https://www.dcs.warwick.ac.uk/~igorcarb/documents/papers/Oli25-Survey.pdf .
+- Buss and Krajicek, PLS characterization of T2^1, https://mathweb.ucsd.edu/~sbuss/ResearchWeb/Si2Ti2sep/index.html .
+- C1099–1105 geometric PLS bridge from the project.

@@ -1,0 +1,5 @@
+actual selected-index bank 2 2 0 all (Fraction(1, 1), 0.5, Fraction(3, 8), Fraction(11, 16), 48)
+actual selected-index bank 2 3 1 prefix (Fraction(1, 2), 1.0, Fraction(1, 3), Fraction(3, 4), 160)
+actual selected-index bank 4 2 2 prefix (Fraction(1, 4), 2.0, Fraction(1, 2), Fraction(1, 2), 576)
+actual selected-index bank 4 3 0 parity (Fraction(1, 2), 0.5, Fraction(13, 48), Fraction(11, 12), 10240)
+selected-index budget diagnostics 12

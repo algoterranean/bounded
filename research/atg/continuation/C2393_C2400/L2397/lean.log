@@ -1,0 +1,6 @@
+'L2397.gate_exact' does not depend on any axioms
+'L2397.unique_prefix' depends on axioms: [propext, Quot.sound]
+'L2397.complement_prefix' depends on axioms: [propext, Quot.sound]
+'L2397.physical_offset' depends on axioms: [propext, Quot.sound]
+'L2397.no_leak' does not depend on any axioms
+'L2397.no_preservation' does not depend on any axioms

@@ -1,0 +1,4 @@
+'remove_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dummy_substitution' does not depend on any axioms
+'gate_two_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gate_first_only' does not depend on any axioms

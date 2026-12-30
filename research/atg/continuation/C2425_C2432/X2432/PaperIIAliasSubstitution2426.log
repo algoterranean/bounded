@@ -1,0 +1,8 @@
+'ATG.PaperII.AliasSubstitution2426.embedOldTerm_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.embedOldForm_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.rename_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.substTerm_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.liftSub_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.subst_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.up_translate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.AliasSubstitution2426.instance_translate' depends on axioms: [propext, Quot.sound]

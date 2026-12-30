@@ -1,0 +1,5 @@
+'L2046.firstPasses' depends on axioms: [propext]
+'L2046.noPickFirstInvalid' depends on axioms: [propext]
+'L2046.noPickExtraInvalid' depends on axioms: [propext]
+'L2046.failureUpgrade' depends on axioms: [propext]
+'L2046.stableChosen' depends on axioms: [propext]

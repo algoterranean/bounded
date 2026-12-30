@@ -1,0 +1,7 @@
+canonical native states 387 serialized bits 11661473
+literal wrapper states 1774 serialized bits 56904600 SHA256 efa49b1bc1dafc10e374b2288919a33a524878793b4866eb30e34fba70d15c5c
+physical wrapper case 0 F/K bits 0 0 target steps 2 physical steps 227 phase cutoff 64 exact checkpoints 3
+actual historical old and wrapper Q both pass, degree 1 -> 18 target trace bits 162 wrapper trace bits 1204681 clock bits 4333
+physical wrapper case 1 F/K bits 15 15 target steps 17 physical steps 5560 phase cutoff 1302 exact checkpoints 18
+physical wrapper case 2 F/K bits 102 27 target steps 29 physical steps 24804 phase cutoff 13382 exact checkpoints 30
+physical wrapper case 3 F/K bits 48 21 target steps 23 physical steps 19590 phase cutoff 12182 exact checkpoints 24

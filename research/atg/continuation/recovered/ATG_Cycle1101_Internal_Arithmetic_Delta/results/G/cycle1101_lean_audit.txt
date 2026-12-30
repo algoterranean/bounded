@@ -1,0 +1,113 @@
+Cycle 1101 independent replay
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+Previous manifests: 6668 + 6 + 11 + 13 + 20 + 17 + 18 + 8 files verified; 0 failures. Python C1099 exact replay passed.
+9 modules / 107 theorem declarations / 129 named declaration lines
+PASS GeoCutPVModelArith1101 0 (139/147 elapsed 2.2s)
+PASS GeoCutPVModelRecursion1101 0 (140/147 elapsed 4.5s)
+PASS GeoCutPVModelBool1101 0 (141/147 elapsed 6.7s)
+PASS GeoCutPVModelOrder1101 0 (142/147 elapsed 9.1s)
+PASS GeoCutPVModelDouble1101 0 (143/147 elapsed 11.3s)
+PASS GeoCutPVModelLength1101 0 (144/147 elapsed 13.6s)
+PASS GeoCutPVModelCompareStep1101 0 (145/147 elapsed 16.0s)
+PASS GeoCutPVModelCompareInvariant1101 0 (146/147 elapsed 18.3s)
+PASS GeoCutPVModelCompareLoop1101 0 (147/147 elapsed 20.6s)
+DONE 147 FAILED 0 PENDING 0 seconds 20.6
+--- GeoCutPVModelArith1101.log
+'ATG.GeoCutPVModelArith1101.add_ge_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelArith1101.add_ge_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelArith1101.binary_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelBool1101.log
+'ATG.GeoCutPVModelBool1101.choose_exactM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBool1101.not_exactM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBool1101.nz_exactM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelBool1101.bit_booleanM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelCompareInvariant1101.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareInvariant1101.lean:59:15: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵n̵,̵false_or, ̲hpq, ̲true_and, ̲step_one_iff M h hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareInvariant1101.lean:59:18: warning: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵n̵,̵f̵a̵l̵s̵e̵_̵o̵r̵,̵h̵p̵q̵,̵t̵r̵u̵e̵_̵a̵n̵d̵,̵s̵t̵e̵p̵_̵o̵n̵e̵_̵i̵f̵f̵[̲h̲n̲,̲ ̲h̲p̲q̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲s̲t̲e̲p̲_̲o̲n̲e̲_̲i̲f̲f̲ M h hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareInvariant1101.lean:61:41: warning: This simp argument is unused:
+  one_ne_zero M h
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵t̵M̵,̵h̵A̵0̵,̵h̵B̵0̵,̵o̵n̵e̵_̵n̵e̵_̵z̵e̵r̵o̵ ̵M̵ ̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲l̲t̲M̲,̲ ̲h̲A̲0̲,̲ ̲h̲B̲0̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ (one_ne_zero M h)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareInvariant1101.lean:62:57: warning: This simp argument is unused:
+  one_ne_zero M h
+
+Hint: Omit it from the simp argument list.
+  simp [lt_succ_self M h h̵i̵,̵h̵A̵0̵,̵h̵B̵1̵,̵o̵n̵e̵_̵n̵e̵_̵z̵e̵r̵o̵ ̵M̵ ̵h̵,̵N̵e̵.̵s̵y̵m̵m̵h̲i̲,̲ ̲h̲A̲0̲,̲ ̲h̲B̲1̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ (one_ne_zero M h)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareInvariant1101.lean:65:29: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  simp [hn̵,̵h̵e, ̲hA1, ̲hB0, ̲one_ne_zero M h, ̲Ne.symm (one_ne_zero M h), ̲ltM,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲not_succ_le_self M h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.GeoCutPVModelCompareInvariant1101.comparison_step_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- GeoCutPVModelCompareLoop1101.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareLoop1101.lean:113:4: warning: 'change ((_ → _) ∧ (_ → _)) ↔ compInvariant M a b (lenM M c) (flagM M c a b)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.GeoCutPVModelCompareLoop1101.compare_loop_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCompareLoop1101.comparison_flag_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelCompareStep1101.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareStep1101.lean:32:88: warning: This simp argument is unused:
+  zero_mulM M h hi
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵a̵,̵h̵b̵,̵o̵n̵e̵_̵n̵e̵_̵z̵e̵r̵o̵[̲h̲a̲,̲ ̲h̲b̲,̲ ̲o̲n̲e̲_̲n̲e̲_̲z̲e̲r̲o̲ M h̵,̵N̵e̵.̵s̵y̵m̵m̵h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ (one_ne_zero M h̵)̵,̵m̵u̵l̵_̵o̵n̵e̵M̵h̲)̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲M̲ M h h̵i̵,̵m̵u̵l̵_̵z̵e̵r̵o̵M̵h̲i̲,̲ ̲m̲u̲l̲_̲z̲e̲r̲o̲M̲ M h̵,̵z̵e̵r̵o̵_̵m̵u̵l̵M̵ ̵M̵h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲M̲ ̲M̲ h h̵i̵,̵z̵e̵r̵o̵_̵a̵d̵d̵M̵h̲i̲,̲ ̲a̲d̲d̲_̲z̲e̲r̲o̲M̲ M h̵ ̵h̵i̵,̵a̵d̵d̵_̵z̵e̵r̵o̵M̵ ̵M̵ ̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelCompareStep1101.lean:47:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.GeoCutPVModelCompareStep1101.leStep_exactM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCompareStep1101.leStep_booleanM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelCompareStep1101.step_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelDouble1101.log
+'ATG.GeoCutPVModelDouble1101.double_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDouble1101.double_ne_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelDouble1101.msp_nextM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelLength1101.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelLength1101.lean:127:73: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GeoCutPVModelLength1101.add_order_cancel_rightM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelLength1101.len_shift_sumM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelLength1101.msp_after_lenM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelLength1101.bit_decompositionM' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- GeoCutPVModelOrder1101.log
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelOrder1101.lean:25:4: warning: 'change Holds M x (instanceOf (bEmbed p) z)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/research/atg/formalization/GeoCutPVModelOrder1101.lean:28:4: warning: 'change Holds M (extend w x) (ordinaryParent p)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.GeoCutPVModelOrder1101.le_totalM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelOrder1101.succ_le_iffM' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVModelOrder1101.le_antisymmM' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVModelOrder1101.le_transM' depends on axioms: [propext, Quot.sound]
+--- GeoCutPVModelRecursion1101.log
+'ATG.GeoCutPVModelRecursion1101.notation_zeroM' depends on axioms: [propext, Quot.sound]
+'ATG.GeoCutPVModelRecursion1101.notation_evenM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelRecursion1101.notation_oddM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GeoCutPVModelRecursion1101.nonzero_binary_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

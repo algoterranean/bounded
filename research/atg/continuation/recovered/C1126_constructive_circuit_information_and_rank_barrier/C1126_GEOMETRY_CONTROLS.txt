@@ -1,0 +1,6 @@
+5460 equality submatrix entries
+vars=1, mask bits=2, raw concatenated length=96: ranks D=4, ND=3
+vars=2, mask bits=4, raw concatenated length=288: ranks D=16, ND=15
+vars=3, mask bits=8, raw concatenated length=816: ranks D=256, ND=255
+276 exact mask grammar/valuation checks, 276 exact sign-coordinate checks, 65808 non-disjointness entries
+255 distinct rank-one matrices with arbitrary factor information

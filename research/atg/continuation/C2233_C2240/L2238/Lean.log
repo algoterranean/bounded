@@ -1,0 +1,7 @@
+'L2238.chosen_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2238.affine_fiber_valid' does not depend on any axioms
+'L2238.rank_fiber_size' depends on axioms: [propext]
+'L2238.reciprocal_mass_numerator' depends on axioms: [propext]
+'L2238.fiber_rank_monotone' does not depend on any axioms
+'L2238.advice_union' does not depend on any axioms
+'L2238.hidden_plan_not_needed' does not depend on any axioms

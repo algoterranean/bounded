@@ -1,0 +1,8 @@
+'Root2063.invalid_has_no_first' does not depend on any axioms
+'Root2063.first_valid_unique' does not depend on any axioms
+'Root2063.reused_output_valid' does not depend on any axioms
+'Root2063.first_match_recursion_decreases' depends on axioms: [propext, Quot.sound]
+'Root2063.guarded_response' does not depend on any axioms
+'Root2063.no_negative_with_witness' does not depend on any axioms
+'Root2063.negative_total_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root2063.carrier_forces_terminal' does not depend on any axioms

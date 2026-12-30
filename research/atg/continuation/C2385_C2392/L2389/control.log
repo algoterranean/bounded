@@ -1,0 +1,7 @@
+symbolic states 1571
+one literal wrapper states 1571 code bits 50392969 source bits 46660 SHA256 edb6bbff5ea9af434b1213e75d850c5d3993979bb6794a94e818a42a15cf8f49
+actual F/K bits 15 18 verdict True old/new elapsed 7 1031 cut 128 old/new packet bits 2376 35302212
+actual F/K bits 30 36 verdict False old/new elapsed 7 1141 cut 238 old/new packet bits 2660 42864210
+actual F/K bits 0 0 verdict True old/new elapsed 2 156 cut 18 old/new packet bits 352 1273994
+malformed raw direct NO 4 51306 total old/new Q 5388 79491722
+validity reflections/lifts/formulas [1953, 281, 31]

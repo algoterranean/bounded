@@ -1,0 +1,2 @@
+finite safe terminal residual controls=1; specialized disjoint selector / separator controls=1600
+4096 adaptive replay controls; 15999 simulated steps; 510 genuine-positive patches; 4046 old query events; {'full': 2734, 'old_fail': 1362}

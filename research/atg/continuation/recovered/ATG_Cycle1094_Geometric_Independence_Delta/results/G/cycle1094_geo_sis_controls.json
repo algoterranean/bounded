@@ -1,0 +1,7 @@
+{
+  "composite_pure_not_literal": true,
+  "corrupted_certificate_rejections": 1248,
+  "prime_root_cases": 56,
+  "q3_all_residues_ternary": true,
+  "round_trip_cases": 624
+}

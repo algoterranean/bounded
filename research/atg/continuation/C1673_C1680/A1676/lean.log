@@ -1,0 +1,4 @@
+'A1676.rebase_lower' depends on axioms: [propext]
+'A1676.bound_step' depends on axioms: [propext]
+'A1676.old_no_new_witness' does not depend on any axioms
+'A1676.same_code_no_incompatibility' does not depend on any axioms

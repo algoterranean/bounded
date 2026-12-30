@@ -1,0 +1,86 @@
+import PhysicalTapeRepair
+import PaperIIPCMDescriptor
+namespace ATG.PaperII.BatchPhysical2459
+open ATG.PaperII.BatchPhysical2451 PNP.TM
+open ATG.PaperII.BatchRuntime2443
+open ATG.PaperII.BatchModel (Raw Row)
+open ATG.PaperII.PCMEnum (Routine routineAt encodeRoutine)
+open ATG.PaperII.PCMKernelClosure
+open ATG.PaperII.PCMRecordFields
+open ATG.PaperII.PCMWordCompFull
+open ATG.PaperII.PCMRecordCompose
+open ATG.PaperII.FiniteFairIndices
+open ATG.PaperII.Loader PaperI.Native
+noncomputable section
+set_option maxHeartbeats 1800000
+set_option maxRecDepth 10000
+
+theorem suffix_bound {m:Nat}{ps:List Pair}(h:Suffix m ps):
+    ps.length≤m*m ∧ ∀ p∈ps,p.1<m ∧ p.2<m:=by
+  obtain ⟨pre,he⟩:=h
+  have hl:=congrArg List.length he
+  simp [schedule,square_length] at hl
+  refine ⟨by omega,?_⟩
+  intro p hp
+  have hm:p∈schedule m:=by rw [he]; exact List.mem_append_right _ hp
+  exact (square_mem m p.1 p.2).mp hm
+
+theorem seed_length (m:Nat):(sourceSeed m).length=m+1:=by simp [sourceSeed,PaperI.Native.mark]
+theorem pair_length (p:Pair):(pairWord p).length=2*(p.1+p.2)+9:=by
+  simp [pairWord,ConePack.encode_exact,seed_length]
+  omega
+
+theorem sum_payload_bound (m:Nat)(ps:List Pair)
+    (h:∀ p∈ps,p.1<m ∧ p.2<m):
+    (ps.map (fun p=>(pairWord p).length)).sum≤(4*m+9)*ps.length:=by
+  induction ps with
+  | nil=>simp
+  | cons p ps ih=>
+    have hp:=h p (by simp)
+    have htail:=ih (fun q hq=>h q (by simp [hq]))
+    have hp':(pairWord p).length≤4*m+9:=by rw [pair_length];omega
+    simp only [List.map_cons,List.sum_cons,List.length_cons,Nat.mul_succ]
+    omega
+
+theorem state_payload_bound (m:Nat)(F:Raw)(ps:List Pair)(h:Suffix m ps):
+    (statePayload m F ps).length ≤ 2*m+2*F.length+4*(4*m+9)*(m*m)+4*(m*m)+11:=by
+  obtain ⟨hl,hm⟩:=suffix_bound h
+  have hs:=sum_payload_bound m ps hm
+  have h1:=Nat.mul_le_mul_left (4*m+9) hl
+  simp only [statePayload,ConePack.encode_exact,List.map_cons,List.map_nil,List.sum_cons,List.sum_nil,List.length_cons,List.length_nil,seed_length,List.length_map] at *
+  simp only [List.map_map,Function.comp_def] at *
+  rw [Nat.mul_assoc]
+  omega
+
+/-- The real native descriptor decoder, not an arbitrary mathematical lookup,
+produces both actual encoded routines from a physical pair frame. -/
+
+def stageDescriptor (k:Nat):Word→Word:=fun w=>PCMDescriptor.routineOf (strip (nth k w))
+theorem stage_descriptor_rep (k:Nat):WRep (stageDescriptor k):=
+  wordComp _ _ PCMDescriptor.routineOf_rep (wordComp _ _ PCMStrip.strip_rep (nth_rep k))
+
+theorem stage_descriptor_exact (p:Pair):
+    stageDescriptor 0 (pairWord p)=encodeRoutine (routineAt p.1) ∧
+    stageDescriptor 1 (pairWord p)=encodeRoutine (routineAt p.2):=by
+  unfold stageDescriptor pairWord
+  rw [nth_encode _ _ (by simp),nth_encode _ _ (by simp)]
+  simp [sourceSeed,strip,unmark_mark,PCMDescriptor.routineOf_exact]
+
+def descriptorPair : Word→Word:=packFields [stageDescriptor 0,stageDescriptor 1]
+theorem descriptor_pair_rep:WRep descriptorPair:=by
+  apply packFields_rep
+  intro f hf
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hf
+  rcases hf with rfl|rfl <;> apply stage_descriptor_rep
+
+theorem descriptor_pair_exact (p:Pair):
+    descriptorPair (pairWord p)=ConePack.encode [encodeRoutine (routineAt p.1),encodeRoutine (routineAt p.2)]:=by
+  obtain ⟨h₀,h₁⟩:=stage_descriptor_exact p
+  simp [descriptorPair,packFields,h₀,h₁]
+
+#print axioms suffix_bound
+#print axioms state_payload_bound
+#print axioms descriptor_pair_rep
+#print axioms descriptor_pair_exact
+end
+end ATG.PaperII.BatchPhysical2459

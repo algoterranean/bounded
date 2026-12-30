@@ -1,0 +1,9 @@
+actual common a (0, 0) native q 240 first raw bit 0 second actual bit 1 pass mask True
+actual common a (0, 1) native q 240 first raw bit 0 second actual bit 1 pass mask True
+actual common a (1, 0) native q 360 first raw bit 0 second actual bit 1 pass mask True
+actual common a (1, 1) native q 120 first raw bit 0 second actual bit 1 pass mask False
+actual shared-fiber native Q 8 bits 418120 retained mask mass 3/4
+exact distinct-parameter heavy discovery controls 180
+actual candidate circuit joint Val cross checks 64 qualified codes 1
+actual finite code-Cook witness transport checks 808
+actual rare singleton Γ toy widths 4 all-parameter SAT checks 1360

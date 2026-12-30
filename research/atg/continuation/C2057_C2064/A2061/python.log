@@ -1,0 +1,16 @@
+physical sections 24 sat 15 steps 27015 DP tests 21
+categorical cap 4 bare rank 3 exact-one width 0 witnessbits 32
+categorical cap 8 bare rank 7 exact-one width 0 witnessbits 128
+coupled 3 10 34
+corrupt cycle rejected
+signed clique 4 global rank 3 conflicts 0 residual rank 0 normalized witness 24
+signed clique 4 global rank 3 conflicts 2 residual rank 0 normalized witness 24
+signed clique 8 global rank 7 conflicts 0 residual rank 0 normalized witness 112
+signed clique 8 global rank 7 conflicts 2 residual rank 0 normalized witness 112
+signed clique 12 global rank 11 conflicts 0 residual rank 0 normalized witness 264
+signed clique 12 global rank 11 conflicts 2 residual rank 0 normalized witness 264
+frozen failure not global UNSAT 1 0
+actual guarded source normalized steps 3839 3851 full outer packet bits 3404 3404 actual prior witness replay selected 12
+second global cap result reject 1
+physical normalization ancestry steps 357 2719 raw bits 70 604 witness 2 10 2
+release budget recovery ((1,), 2, 2) actual normalized assignment (0, 1, 0, 1, 1, 0, 0, 0)

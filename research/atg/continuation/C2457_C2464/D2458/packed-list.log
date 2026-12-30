@@ -1,0 +1,7 @@
+'ATG.PaperII.PackedList2458.actual_packed_length_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PackedList2458.actual_unary_lookup_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PackedList2458.indexUnary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PackedList2458.actual_packed_lookup_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PackedList2458.actual_packed_lookup_decoded_formed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

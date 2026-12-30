@@ -1,0 +1,131 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:121:97: warning: This simp argument is unused:
+  a
+
+Hint: Omit it from the simp argument list.
+  simp [a̵,̵b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:121:99: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  simp [a,̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.LocalSelectors2453.localPortTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:149:18: warning: This simp argument is unused:
+  hB
+
+Hint: Omit it from the simp argument list.
+  simp only [E.val, ̲hB̵,̵h̵f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:153:25: warning: This simp argument is unused:
+  zero_ne_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵z̵e̵r̵o̵_̵n̵e̵_̵o̵n̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:159:24: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp only [E.val,h̵m̵,̵ ̲E.truth, ̲List.range_succ, ̲List.foldr_append, ̲List.foldr_cons,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲List.foldr_nil, ̲List.range_zero, ̲hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:160:47: warning: This simp argument is unused:
+  E.val
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵E̵.̵v̵a̵l̵,̵E̵.̵t̵r̵u̵t̵h̵,̵h̵f̵]̵[̲h̲0̲,̲ ̲E̲.̲t̲r̲u̲t̲h̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:160:53: warning: This simp argument is unused:
+  E.truth
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵E̵.̵v̵a̵l̵,̵E̵.̵t̵r̵u̵t̵h̵,̵h̵f̵]̵[̲h̲0̲,̲ ̲E̲.̲v̲a̲l̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:160:61: warning: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  simp [h0, ̲E.val, ̲E.truth,̵h̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:161:24: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp only [E.val,h̵m̵,̵ ̲E.truth, ̲List.range_succ, ̲List.foldr_append, ̲List.foldr_cons,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲List.foldr_nil, ̲List.range_zero, ̲hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:162:47: warning: This simp argument is unused:
+  E.val
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵E̵.̵v̵a̵l̵,̵E̵.̵t̵r̵u̵t̵h̵,̵h̵f̵]̵[̲h̲0̲,̲ ̲E̲.̲t̲r̲u̲t̲h̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:162:53: warning: This simp argument is unused:
+  E.truth
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵E̵.̵v̵a̵l̵,̵E̵.̵t̵r̵u̵t̵h̵,̵h̵f̵]̵[̲h̲0̲,̲ ̲E̲.̲v̲a̲l̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:162:61: warning: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  simp [h0, ̲E.val, ̲E.truth,̵h̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:163:18: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵m̵,̵E.val, ̲hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:165:36: warning: This simp argument is unused:
+  zero_ne_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵z̵e̵r̵o̵_̵n̵e̵_̵o̵n̵e̵]̵[̲h̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:166:30: warning: This simp argument is unused:
+  index_val
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵a̵c̵k̵L̵e̵f̵t̵_̵v̵a̵l̵,̵i̵n̵d̵e̵x̵_̵v̵a̵l̵,̵s̵y̵m̵b̵o̵l̵_̵v̵a̵l̵,̵h̵B̵,̵h̵f̵]̵[̲s̲t̲a̲c̲k̲L̲e̲f̲t̲_̲v̲a̲l̲,̲ ̲s̲y̲m̲b̲o̲l̲_̲v̲a̲l̲,̲ ̲h̲B̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:166:40: warning: This simp argument is unused:
+  symbol_val
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵a̵c̵k̵L̵e̵f̵t̵_̵v̵a̵l̵,̵i̵n̵d̵e̵x̵_̵v̵a̵l̵,̵s̵y̵m̵b̵o̵l̵_̵v̵a̵l̵,̵h̵B̵,̵h̵f̵]̵[̲s̲t̲a̲c̲k̲L̲e̲f̲t̲_̲v̲a̲l̲,̲ ̲i̲n̲d̲e̲x̲_̲v̲a̲l̲,̲ ̲h̲B̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:168:13: warning: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  simp [hc̵,̵h̵m, ̲E.val, ̲E.truth, ̲index_val, ̲symbol_val, ̲hB, ̲hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2449_C2456/L2453/LocalSelectors2453.lean:168:16: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [hc,h̵m̵,̵ ̲E.val, ̲E.truth, ̲index_val, ̲symbol_val, ̲hB, ̲hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.LocalSelectors2453.actionExpr_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.LocalSelectors2453.localBitTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

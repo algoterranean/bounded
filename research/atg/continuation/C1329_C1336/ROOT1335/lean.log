@@ -1,0 +1,7 @@
+'ROOT1335.pair_index_bound' depends on axioms: [propext, Quot.sound]
+'ROOT1335.collision_same_pair' depends on axioms: [propext, Quot.sound]
+'ROOT1335.small_nodup_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.fresh_raw_key_new_index' depends on axioms: [propext, Quot.sound]
+'ROOT1335.patch_nodup' depends on axioms: [propext, Quot.sound]
+'ROOT1335.no_all_small_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1335.inverse_menu' depends on axioms: [propext, Quot.sound]

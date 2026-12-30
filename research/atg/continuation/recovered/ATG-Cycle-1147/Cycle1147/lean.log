@@ -1,0 +1,6 @@
+'Cycle1147.greedy_follows' depends on axioms: [propext]
+'Cycle1147.sound_coverage_follows' depends on axioms: [propext]
+'Cycle1147.complete_prefix_search' depends on axioms: [propext]
+'Cycle1147.protected_refutation_sound' does not depend on any axioms
+'Cycle1147.no_joint_amalgam' does not depend on any axioms
+'Cycle1147.terminal_sound' does not depend on any axioms

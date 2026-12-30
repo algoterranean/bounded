@@ -1,0 +1,48 @@
+===R2273
+NOTE.md: OK
+LinearMode.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+===D2274
+NOTE.md: OK
+Local.lean: OK
+localslice.py: OK
+check.py: OK
+replay.sh: OK
+lean.log: OK
+python.log: OK
+===Z2275
+NOTE.md: OK
+JointLeaf.lean: OK
+Lean.log: OK
+joint.py: OK
+closure_j.py: OK
+check.py: OK
+Python.log: OK
+replay.sh: OK
+Replay.log: OK
+===G2276
+NOTE.md: OK
+Mixed.lean: OK
+check.py: OK
+lean.log: OK
+control.log: OK
+===A2277
+NOTE.md: OK
+Checks.lean: OK
+check.py: OK
+lean.log: OK
+python.log: OK
+===L2278
+NOTE.md: OK
+Diagonal.lean: OK
+Lean.log: OK
+check.py: OK
+Python.log: OK
+===ROOT2279
+NOTE.md: OK
+Checks.lean: OK
+lean.log: OK
+control.py: OK
+control.log: OK

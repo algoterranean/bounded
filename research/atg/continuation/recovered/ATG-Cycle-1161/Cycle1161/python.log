@@ -1,0 +1,6 @@
+Exhaustive polarity checks: 131072
+Adaptive replay controls: 7200
+Observed genuine polarity reversals: 356
+Total controls: 138272
+Compressed-history branch-cover controls: 72000
+Grand total: 210272

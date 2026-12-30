@@ -1,0 +1,4 @@
+'A2045.single_coordinate_affine' depends on axioms: [propext]
+'A2045.left_inverse_injective' does not depend on any axioms
+'A2045.same_schedule_not_same_state' does not depend on any axioms
+'A2045.conditional_equal_steps' does not depend on any axioms

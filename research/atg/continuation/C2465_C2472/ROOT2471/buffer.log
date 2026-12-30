@@ -1,0 +1,3 @@
+'ATG.PaperII.SearchShadow2463.wrep_parse2471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.wrep_search_final2471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.wrep_shadow_first2471' depends on axioms: [propext, Classical.choice, Quot.sound]

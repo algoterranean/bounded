@@ -1,0 +1,5 @@
+'Carrier.later_nonce' depends on axioms: [propext, Quot.sound]
+'Carrier.no_carrier' depends on axioms: [propext, Quot.sound]
+'Carrier.raw_cap_failure' does not depend on any axioms
+'Carrier.key_fresh' depends on axioms: [propext, Quot.sound]
+'Carrier.threshold_count' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,55 @@
+REPLAY A1345/NegativeEscape.lean
+'elementary_record_obstruction' does not depend on any axioms
+'bounded_record_escape' does not depend on any axioms
+'hard_covered_negative_ambient' does not depend on any axioms
+'uncovered_by_bounded_images' does not depend on any axioms
+REPLAY G1347/ScaleSupport.lean
+'G1347.tagP_satisfied' depends on axioms: [propext, Quot.sound]
+'G1347.tagQ_satisfied' depends on axioms: [propext, Quot.sound]
+'G1347.distinct_tags' does not depend on any axioms
+'G1347.tag_raw_lengths' does not depend on any axioms
+'G1347.two_parameter_inverse' depends on axioms: [propext, Quot.sound]
+'G1347.square_envelope' does not depend on any axioms
+REPLAY L1346/ClosureEscape.lean
+'old_or_new_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_coverage_exclusions' does not depend on any axioms
+'honest_record_forces_negative_diagram_violation' does not depend on any axioms
+REPLAY ROOT1351/SafeFuel.lean
+'ROOT1351.bounded_pair_menu' depends on axioms: [propext, Quot.sound]
+'ROOT1351.violation_upward' depends on axioms: [propext, Quot.sound]
+'ROOT1351.finite_safe_family' does not depend on any axioms
+'ROOT1351.same_closure_same_safety' does not depend on any axioms
+REPLAY Z1350/NegativeBound.lean
+'negative_record_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'represented_alternative' does not depend on any axioms
+'certified_no_safe' does not depend on any axioms
+'constant_procedure_equivalence' does not depend on any axioms
+'changed_term_label_counterexample' depends on axioms: [propext, Quot.sound]
+REPLAY E1349/UnaryHalve.lean
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+true
+some 18
+'ATG.PaperII.UnaryHalve1349.halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_step' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mirror_halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.rounds_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halvingWork_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.widthFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.modeFromHalves_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.mode_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.code_legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.actual_rule' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.process_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.UnaryHalve1349.halve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+All six new checked source modules passed against Lean 4.26.0; pinned E1333 clean build supplied physical dependencies.

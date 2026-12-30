@@ -1,0 +1,2 @@
+{'actual_positive_checker_cases': 28, 'local_opcode_trace_rows': 11526, 'malformed_or_extra_row_rejects': 10, 'generic_opcodes': 19, 'schema_count': 12}
+254 distinct genuine EF reply/raw-key fixtures, 65260 actual local op rows; 2046 actual adaptive sensor coverage checks, 8 abstract raw keys; 450 paid cap checks

@@ -1,0 +1,4 @@
+'Z1738.one_chain' does not depend on any axioms
+'Z1738.width_guard' does not depend on any axioms
+'Z1738.chain_step' depends on axioms: [propext, Quot.sound]
+'Z1738.decode_with_fuel' does not depend on any axioms

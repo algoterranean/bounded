@@ -1,0 +1,3 @@
+actual historical raw Val checks 16
+actual V [[1, 1, 1, 0], [0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 1]] sigma 2 weight polynomials 315 residue-node profiles 1575 coherent perturbations 1575 good nodes 1301 tensor survivor checks 2602
+low-factor baseline controls 432

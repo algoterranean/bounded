@@ -1,0 +1,2 @@
+{'independent_tuples': 9, 'conditional_true': 2, 'exact_native_runs': 18, 'projections': 24, 'sections': 12, 'rejected_opaque_masks': 9}
+{'fresh_native_runs': 15, 'genuine_prefix_choices': 16, 'delayed_upgrades': 5, 'negative_payloads': 3, 'positive_provider_controls': 3}

@@ -1,0 +1,7 @@
+'ROOT1423.phase3_inverse' depends on axioms: [propext]
+'ROOT1423.phase4_inverse' does not depend on any axioms
+'ROOT1423.phase4_primitive' does not depend on any axioms
+'ROOT1423.phase_selector4' depends on axioms: [propext]
+'ROOT1423.selector_rank_bound' depends on axioms: [propext, Quot.sound]
+'ROOT1423.selector_rank_bound2' depends on axioms: [propext, Quot.sound]
+'ROOT1423.centroid_component' depends on axioms: [propext, Quot.sound]

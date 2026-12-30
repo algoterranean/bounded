@@ -1,0 +1,7 @@
+'L2389.shiftLiteral' does not depend on any axioms
+'L2389.dropLiteral' does not depend on any axioms
+'L2389.shiftClause' does not depend on any axioms
+'L2389.shiftCNF' does not depend on any axioms
+'L2389.exactWidth' depends on axioms: [propext]
+'L2389.rawExpansion' depends on axioms: [propext, Quot.sound]
+'L2389.baseExpansion' depends on axioms: [propext, Quot.sound]

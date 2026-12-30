@@ -1,0 +1,1 @@
+{'cases': 110, 'exhaustive_min': 110, 'early_tests': 330, 'early_success': 197, 'early_no': 133, 'visited': 873, 'split_checks': 276, 'depth_checks': 110, 'affine_min_checks': 870, 'root_lifts': 288, 'high_index_one_cell': 1, 'innovation_overlap': 1, 'priority_unknown': 0, 'acceptance_circuit': 2}

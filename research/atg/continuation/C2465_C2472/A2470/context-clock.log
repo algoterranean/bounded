@@ -1,0 +1,5 @@
+'ATG.PaperII.PaidClock2470.body_run_with' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaidClock2470.repeat_with' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaidClock2470.ctxProject_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaidClock2470.ctxIncrement_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaidClock2470.actual_context_clock_of_clean' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'ROOT2127.one_sided_region_mass' depends on axioms: [propext, Quot.sound]
+'ROOT2127.forward_valid' does not depend on any axioms
+'ROOT2127.backward_valid' does not depend on any axioms
+'ROOT2127.passing_iff' does not depend on any axioms
+'ROOT2127.win_iff' does not depend on any axioms
+'ROOT2127.guarded_redact' depends on axioms: [propext]
+'ROOT2127.conditional_congruence' does not depend on any axioms
+'ROOT2127.local_trace_barrier' does not depend on any axioms
+'ROOT2127.wrong_zero_predicts_true' depends on axioms: [propext]

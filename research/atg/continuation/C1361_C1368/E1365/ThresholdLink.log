@@ -1,0 +1,4 @@
+'ATG.PaperII.ThresholdLink1365.legal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.threshold_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdLink1365.negative' depends on axioms: [propext, Classical.choice, Quot.sound]

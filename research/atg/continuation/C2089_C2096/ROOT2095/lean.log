@@ -1,0 +1,11 @@
+'ROOT2095.card_mono' depends on axioms: [propext, Quot.sound]
+'ROOT2095.card_strict' depends on axioms: [propext, Quot.sound]
+'ROOT2095.reach_trans' does not depend on any axioms
+'ROOT2095.successorCone' does not depend on any axioms
+'ROOT2095.strictCone' does not depend on any axioms
+'ROOT2095.sameCone' does not depend on any axioms
+'ROOT2095.outsideImageNoReturn' does not depend on any axioms
+'ROOT2095.lexDrop_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2095.lexDrop_noCycle' depends on axioms: [propext, Quot.sound]
+'ROOT2095.portfolioPass' does not depend on any axioms
+'ROOT2095.localMatch' does not depend on any axioms

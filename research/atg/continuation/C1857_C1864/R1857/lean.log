@@ -1,0 +1,6 @@
+'R1857.maximumCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1857.adjacentBoundary' depends on axioms: [propext, Quot.sound]
+'R1857.aggregateNegative' does not depend on any axioms
+'R1857.aggregateLift' does not depend on any axioms
+'R1857.freshBatchImpossible' does not depend on any axioms
+'R1857.actualSearchPackImpossible' does not depend on any axioms

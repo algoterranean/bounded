@@ -1,0 +1,3 @@
+48 adaptive signed-pack optimizers, 366 passes, 8798 trial attempts, 318 positive rows, 66 genuine retained negative rows, 450 real signature verifications
+120 reverse-dominance guard checks, 48 conditional sample tail-bound checks
+Toy raw CNFs contain only 3 vars; actual optimizer may use arbitrary fixed feasible plans, and cryptographic/model arguments are external proofs.

@@ -1,0 +1,7 @@
+toy actual preimage raw witness bijection cells 64
+fresh actual q index 26 known keys after promotion 1 new q 80 raw preimage bits 54
+fresh actual q index 80 known keys after promotion 2 new q 129 raw preimage bits 54
+fresh actual q index 129 known keys after promotion 3 new q 163 raw preimage bits 54
+fresh actual q index 163 known keys after promotion 4 new q 197 raw preimage bits 54
+seed-blind toy dictionary+real periodic fallback counters [26, 80, 129, 163] actual packets 12 NO with valid challenge rejected 4 YES passing 8 bits 1232874
+actual canonical collision/preimage transport diagnostic valid lifts 8

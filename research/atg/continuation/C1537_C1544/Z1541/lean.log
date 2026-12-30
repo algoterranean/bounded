@@ -1,0 +1,6 @@
+'Z1541.slackAdd' depends on axioms: [propext, Quot.sound]
+'Z1541.annihilatorAdd' depends on axioms: [propext]
+'Z1541.annihilatorScale' depends on axioms: [propext]
+'Z1541.nonzeroSumHasBranch' depends on axioms: [propext]
+'Z1541.booleanSelect' depends on axioms: [propext]
+'Z1541.affineProduct' depends on axioms: [propext, Quot.sound]

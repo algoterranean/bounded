@@ -1,0 +1,19 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+A1401.1,1,A,X,Length-stratified sound negative proof system,"ROOT1391,L1394","hypothetical W, explicit shorter proof induction",Self-terminal proof omits final Phys only above own search cap,A1401/NOTE.md
+A1401.2,1,A,X,Exact near-threshold certificate minimum,"ROOT1391,L1394",actual search YES and terminal cert ≤L+1,"Minimum length L+1, stable budget repair unproved",A1401/NOTE.md
+L1402.1,1,L,X,Generic prefix decoder OWF obstruction,"ROOT1391,L1394","conditional winning W, short actual YES inversion prefix",Even some-prefix decoder or polynomial menu inverts ordinary OWF,L1402/NOTE.md
+L1402.2,1,L,X,Actual wrapper-domain decoder barrier,"ROOT1391,L1394",OWF and transparent reversible wrapper,"Hard prefix remains even on dispatched actual wrapper, not all normal forms",L1402/NOTE.md
+L1402.3,1,L,X,Conditional one-round negative recognizer elimination,"ROOT1391,L1394",absolute sound FP terminal coverage,Forward Lift enough; reverse may fail after negative repair,L1402/NOTE.md
+G1403.1,1,G,X,Canonical class decoder shortening,"ROOT1391,L1394",FP decoder reaches any genuine prefix in exact class,Reversible round elimination with class rather than raw key,G1403/NOTE.md
+G1403.2,1,G,X,Reachable pair selector,"ROOT1391,L1394",sound complete FP challenge-pair selector,Does not require prefix reconstruction; generic selector decides SAT on explicit source,G1403/NOTE.md
+G1403.3,1,G,X,Actual short tag decoder barriers,"ROOT1391,L1394",ordinary OWF or P≠NP,Class weaker than exact but generic decoder/selector not guaranteed,G1403/NOTE.md
+R1404.1,1,R,X,Prefix-minimal terminal decoder hardness,"ROOT1391,L1394","hypothetical W, hard input graft","Actual safe polynomial wrapper, fixed true UNSAT final F*, terminal reachability NP-complete",R1404/NOTE.md
+R1404.2,1,R,X,PH repair DAG coverage barrier,"ROOT1391,L1394",PH noncollapse via Yap,Polynomial-valued sound complete certificate DAG with advice would collapse PH,R1404/NOTE.md
+E1405.1,1,E,X,Lean actual binary pulse,,readable width plus true-origin aux register,"Real 2k+3 ripple pulse, fit/wrap semantics and cursor preservation",E1405/NOTE.md
+E1405.2,1,E,X,Lean overflow mode arithmetic,,q+3 mathematical increments,"Overflow iff width advance mode, actual repeated controller separate",E1405/NOTE.md
+Z1406.1,1,Z,X,Terminal decoder generic hardness,"ROOT1391,L1394",conditional W and NP⊄P/poly or OWF,Genuine short prefix reaching fixed terminal iff SAT/hard witness,Z1406/NOTE.md
+Z1406.2,1,Z,X,Public mixed-bucket and source erasure,"ROOT1391,L1394",NP⊄P/poly; fixed absolute negative recognition,Poly range hash mixed SAT/UNSAT; residual decoder only after sound NO priority yields one-round reduction,Z1406/NOTE.md
+ROOT1407.1,1,ROOT,X,Relativized two-round universal refuter,,oracle-gate SAT with actual explicit physical oracle traces,"Persistent marker/padded trace pointer construction, U_FP^O proves ¬D^O, P^O≠NP^O",ROOT1407/NOTE.md
+ROOT1407.2,1,ROOT,X,Ordinary uniform OWF-compatible oracle barrier,,"random permutation base, finite-stage lazy coupling",Uniform OWF^O and U_FP^O refutes D^O jointly; unrelativized PV1 not addressed,ROOT1407/NOTE.md
+ROOT1407.3,1,ROOT,X,Oracle hierarchy calibration,,single forced marker verdict bit,NP^O=EXP^O so PH collapse; no NP≠coNP or nonuniform lower-bound calibration,ROOT1407/NOTE.md
+X1408.1,1,X,X,Independent audit,,stated partial and oracle scopes,"Persistence/coupling and source theorem checks, conventional independence open",X1408/NOTE.md

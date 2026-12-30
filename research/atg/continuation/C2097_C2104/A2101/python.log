@@ -1,0 +1,8 @@
+dense chain 6 delta,h,width,opt,cuts,global (0, 2, 2, 2, 64, 7)
+dense chain 16 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 17)
+dense chain 64 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 65)
+dense star (0, 5, 5, 5, 64, 10)
+defect triangle (1, 0, 1, 1, 16, 3)
+random exact arbitrary cuts 2928 zero defect 62 positive defect 18 max additive gap 1
+canonical zero-cut partitions 4124
+disjoint defect triangles components 12 global defect 12 max local defect 1

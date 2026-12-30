@@ -1,0 +1,5 @@
+'ATG.PaperII.ExactPCM2442.actual_terminal_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactPCM2442.U1_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactPCM2442.U1_ious' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactPCM2442.I2_pcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ExactPCM2442.I2_ious' depends on axioms: [propext, Classical.choice, Quot.sound]

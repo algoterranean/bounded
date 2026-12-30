@@ -1,0 +1,3 @@
+actual lazy direct-inspection trie 2 promotions lex [0, 4, 6] append checks 6 stable full Q prefix checks 9
+final actual code requery checks 9 adaptive exact bit checks 1048 retained ghost states 1 read-created trie nodes 1 full packet bits 67680 final Q 3
+actual unowned terminal sign observation barrier 1 0

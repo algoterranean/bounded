@@ -1,0 +1,22 @@
+dense chain 6 delta,h,width,opt,cuts,global (0, 2, 2, 2, 64, 7)
+dense chain 16 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 17)
+dense chain 64 delta,h,width,opt,cuts,global (0, 2, 2, None, 0, 65)
+dense star (0, 5, 5, 5, 64, 10)
+defect triangle (1, 0, 1, 1, 16, 3)
+random exact arbitrary cuts 2928 zero defect 62 positive defect 18 max additive gap 1
+canonical zero-cut partitions 4124
+disjoint defect triangles components 12 global defect 12 max local defect 1
+defect-only contradiction 0 1 relaxed lift SAT True
+cheap lifted UNSAT 1 original clauses 4
+dense parity defect 16 SAT False h,delta,convolutions 0 1 16
+dense parity defect 16 SAT True h,delta,convolutions 0 1 16
+dense parity defect 64 SAT False h,delta,convolutions 0 1 64
+dense parity defect 64 SAT True h,delta,convolutions 0 1 64
+random syndrome controls 80 SAT 31 FWHT calls 327 max defect 3 lift verified all
+mixed 2 0 (0, 4, 2, [0, 25, 0, 7, 17, 0], 4)
+mixed 2 1 (None, 4, 2, [0, 0, 0, 7, 0, 0], 4)
+mixed 8 0 (0, 10, 2, [0, 61, 0, 25, 53, 0], 10)
+mixed 8 1 (None, 10, 2, [0, 0, 0, 25, 0, 0], 10)
+mixed 32 0 (0, 34, 2, [0, 205, 0, 97, 197, 0], 34)
+mixed 32 1 (None, 34, 2, [0, 0, 0, 97, 0, 0], 34)
+random [773, 577, 365, 138, 426, 3] [86, 31, 4]

@@ -1,0 +1,5 @@
+'timeoutLower' does not depend on any axioms
+'prefixPreserved' does not depend on any axioms
+'trialFailureTimeout' does not depend on any axioms
+'listFailure' does not depend on any axioms
+'yesPolar' depends on axioms: [propext]

@@ -1,0 +1,7 @@
+'Z2259.component_copy' does not depend on any axioms
+'Z2259.palette_exists' does not depend on any axioms
+'Z2259.relative_cart_leaf' does not depend on any axioms
+'Z2259.record_bound' depends on axioms: [propext, Quot.sound]
+'Z2259.common_paid_cap' depends on axioms: [propext, Quot.sound]
+generic actual Cartesian relative source transforms 6 old Q anchor packets 1 mutations 16 max raw 2211307
+compound CASE/PREFIX literal raw/cert 104755 326 105013 853 actual projections 2 old SYM compatibility PASS

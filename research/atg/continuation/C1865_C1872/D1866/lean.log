@@ -1,0 +1,6 @@
+'D1866.swap_involutive' depends on axioms: [propext]
+'D1866.swap_fixes' depends on axioms: [propext]
+'D1866.swap_injective' depends on axioms: [propext]
+'D1866.plant_preserves_old' depends on axioms: [propext]
+'D1866.plant_new' depends on axioms: [propext]
+'D1866.inversion_event' does not depend on any axioms

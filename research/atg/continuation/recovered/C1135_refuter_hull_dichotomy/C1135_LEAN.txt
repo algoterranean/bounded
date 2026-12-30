@@ -1,0 +1,17 @@
+'RefuterProfiles1135.block_length' does not depend on any axioms
+'RefuterProfiles1135.block_injective' depends on axioms: [propext]
+'RefuterProfiles1135.pads_length' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.take_block' depends on axioms: [propext]
+'RefuterProfiles1135.drop_block' depends on axioms: [propext]
+'RefuterProfiles1135.pads_injective' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.padded_length' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.padded_injective' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.satBlock_true' does not depend on any axioms
+'RefuterProfiles1135.all_pads_true' depends on axioms: [propext]
+'RefuterProfiles1135.pick_sound' depends on axioms: [propext]
+'RefuterProfiles1135.pick_complete' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.no_pick_iff' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.no_refuter_forces_length_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefuterProfiles1135.no_robust_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefuterProfiles1135.simulation_size_bound' depends on axioms: [propext, Quot.sound]
+'RefuterProfiles1135.failed_fiber' does not depend on any axioms

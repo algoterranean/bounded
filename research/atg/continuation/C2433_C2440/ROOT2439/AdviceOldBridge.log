@@ -1,0 +1,8 @@
+'ATG.AdviceNative2431.small_rep' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.small_add' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.small_mul' depends on axioms: [propext, Quot.sound]
+'ATG.AdviceNative2431.clockSeq_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.clockSeq_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.small_is_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.numOf_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AdviceNative2431.oldBridge' depends on axioms: [propext, Classical.choice, Quot.sound]

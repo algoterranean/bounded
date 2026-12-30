@@ -1,0 +1,11 @@
+IncidenceRank1109.lean:44:47: warning: This simp argument is unused:
+  Semiring.zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp [incidence, he, Semiring.mul_one, S̵e̵m̵i̵r̵i̵n̵g̵.̵z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵Semiring.mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RankFollowup.Incidence.missing_column_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.Incidence.incidence_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.Incidence.prodIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFollowup.Incidence.diagonal_tensor_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]

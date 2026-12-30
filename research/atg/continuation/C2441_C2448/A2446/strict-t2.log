@@ -1,0 +1,3 @@
+'ATG.PaperII.NativeT2Assembly2446.strict_from_native_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.U3_from_compiled_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.I4_from_compiled_source' depends on axioms: [propext, Classical.choice, Quot.sound]

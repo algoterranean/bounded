@@ -1,0 +1,4 @@
+'G2428.fullS2Models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.prefixRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.fullG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2428.fullBridge' depends on axioms: [propext, Classical.choice, Quot.sound]

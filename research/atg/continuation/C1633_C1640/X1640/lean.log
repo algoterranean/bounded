@@ -1,0 +1,36 @@
+=== A1637/Amalgam.lean
+'protected_nonamalgamation' does not depend on any axioms
+'projected_list_success' does not depend on any axioms
+'finite_complement_survives' depends on axioms: [propext]
+'fuel_relative_obstruction' does not depend on any axioms
+=== D1633/Recovery.lean
+'ATG.PaperII.Recovery1633.compatible_covered' does not depend on any axioms
+'ATG.PaperII.Recovery1633.roster_empty_route' does not depend on any axioms
+'ATG.PaperII.Recovery1633.joint_cover' does not depend on any axioms
+=== G1634/JointSection.lean
+'G1634.coherent_reply' does not depend on any axioms
+'G1634.missing_signed_cell' does not depend on any axioms
+'G1634.strict_count_lower' depends on axioms: [propext, Quot.sound]
+'G1634.not_all_fail' depends on axioms: [propext, Quot.sound]
+'G1634.section_refuted' does not depend on any axioms
+=== L1638/Portfolio.lean
+'padded_coverage_sound' does not depend on any axioms
+'portfolio_sound' does not depend on any axioms
+'inaccessible_variant' does not depend on any axioms
+'padded_mass_domination' does not depend on any axioms
+=== ROOT1639/HardSupport.lean
+'ROOT1639.hard_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1639.hard_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1639.relative_bad_yields_easy' does not depend on any axioms
+'ROOT1639.all_pass_contradicts' does not depend on any axioms
+=== Z1635/Isolation.lean
+'CycleZ1635.complete_constant_isolate' does not depend on any axioms
+'CycleZ1635.actual_trace_instance' does not depend on any axioms
+'CycleZ1635.negative_route' does not depend on any axioms
+'CycleZ1635.quasi_cap_exp' does not depend on any axioms
+'CycleZ1635.isolate_contradicts_access' does not depend on any axioms
+=== D1633 supplementary missing probe
+'ATG.PaperII.Recovery1633.compatible_covered' does not depend on any axioms
+'ATG.PaperII.Recovery1633.roster_empty_route' does not depend on any axioms
+'ATG.PaperII.Recovery1633.joint_cover' does not depend on any axioms
+'ATG.PaperII.Recovery1633.no_both' does not depend on any axioms

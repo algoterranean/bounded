@@ -1,0 +1,1 @@
+{'rank_reserves': 360, 'heavy_touched': 267, 'pivot_corrections': 360, 'unchanged_touched': 12703, 'native_traces': 21, 'native_steps': 1344, 'restricted_dictionaries': 12, 'adaptive_reads': 18432, 'dictionary_entries': 96, 'exact_replays': 6144, 'global_image': 32764, 'conditional_image': 52, 'raw_truth_checks': 18432}

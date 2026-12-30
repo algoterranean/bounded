@@ -1,0 +1,8 @@
+'G2012.lenRead_head' depends on axioms: [propext]
+'G2012.frame_roundtrip' depends on axioms: [propext]
+'G2012.frame_injective' depends on axioms: [propext]
+'G2012.no_challenge' does not depend on any axioms
+'G2012.yes_independent' does not depend on any axioms
+'G2012.malformed_guard' does not depend on any axioms
+'G2012.lift_no' does not depend on any axioms
+'G2012.lift_yes' does not depend on any axioms

@@ -1,0 +1,7 @@
+actual q 3 uniform density 1/9 bit alphabet density 1/16 bound 1/16 actual witness (1, 1, 0, 0)
+actual q 5 uniform density 1/25 bit alphabet density 1/64 bound 1/64 actual witness (1, 1, 0, 0)
+actual q 6 uniform density 1/4 bit alphabet density 1/4 bound 1/64 actual witness (1, 1, 0, 0)
+actual q 8 uniform density 1/4 bit alphabet density 1/4 bound 1/64 actual witness (1, 1, 0, 0)
+genuine historical Q 5 bits 8412 raw ring/bit-space Val comparisons 18642 exact amplification 4
+arbitrary finite-group weighted interaction density 448 biased product controls 448 surjective bit-block controls 448
+nonzero Boolean polynomial vanishing on subdimension lists 84

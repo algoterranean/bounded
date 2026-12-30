@@ -1,0 +1,4 @@
+'symbolic_prefix_negative' does not depend on any axioms
+'guarded_suffix_proof' depends on axioms: [propext]
+'sole_failure_not_deletable' does not depend on any axioms
+'sound_checker_excludes_contradiction' does not depend on any axioms

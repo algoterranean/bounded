@@ -1,0 +1,3 @@
+40 actual diagnostic reflection fixtures, 640 wrapper tag checks, 80 valid standard-negative receipts, 120 altered/underpaid/unsound receipt rejects
+119 exact positive counterexample lifts, 368 polynomial mask reparameterization checks
+Tiny truth-table compiler is diagnostic only, not full ordinary universal machine history or proof of MIRF/IO-US.

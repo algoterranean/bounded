@@ -1,0 +1,5 @@
+'D2186.archivePhysicalClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2186.exactPackIdentity' depends on axioms: [propext]
+'D2186.exactPhysicalPacket_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2186.physicalClock_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2186.physicalRectangle_source' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.PaperII.RecipeRoster2450.admissible_bound_at' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.ofFn_admissible' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.ofFn_getD_at' depends on axioms: [propext]
+'ATG.PaperII.RecipeRoster2450.raw_recipe_legal_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.guarded_recipe_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.guarded_roster_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.raw_represented_legal_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RecipeRoster2450.represented_to_rawRep' depends on axioms: [propext, Classical.choice, Quot.sound]

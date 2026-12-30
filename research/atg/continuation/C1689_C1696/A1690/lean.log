@@ -1,0 +1,4 @@
+'A1690.local_to_all' does not depend on any axioms
+'A1690.protected_disjoint' does not depend on any axioms
+'A1690.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A1690.extra_template_truth' does not depend on any axioms

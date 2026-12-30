@@ -1,0 +1,72 @@
+/tmp/R2153.lean:148:26: warning: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2153.lean:203:28: warning: This simp argument is unused:
+  evalTerm
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵a̵p̵V̵a̵l̵u̵e̵,̵e̵v̵a̵l̵C̵o̵d̵e̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵C̵0̵]̵[̲c̲a̲p̲V̲a̲l̲u̲e̲,̲ ̲e̲v̲a̲l̲C̲o̲d̲e̲,̲ ̲C̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2153.lean:203:37: warning: This simp argument is unused:
+  C0
+
+Hint: Omit it from the simp argument list.
+  simp [capValue, ̲evalCode, ̲evalTerm,̵C̵0̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2153.lean:262:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵o, ̲capValue, ̲evalCode, ̲evalTerm, ̲C0, ̲C1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/R2153.lean:269:32: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵0, ̲capValue, ̲evalCode, ̲evalTerm, ̲C1, ̲C0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2121.numericMarkedRoundtrip' depends on axioms: [propext, Quot.sound]
+'R2121.numericDrop' depends on axioms: [propext, Quot.sound]
+'R2121.trailFrame' depends on axioms: [propext, Quot.sound]
+'R2121.skipFrame' depends on axioms: [propext, Quot.sound]
+'R2121.stripMarked' depends on axioms: [propext, Quot.sound]
+'R2121.signProjection' depends on axioms: [propext, Quot.sound]
+'R2121.assignmentProjection' depends on axioms: [propext, Quot.sound]
+'R2121.numericRoundtrip' depends on axioms: [propext, Quot.sound]
+'R2121.publicFieldIndependence' depends on axioms: [propext, Quot.sound]
+'R2121.guardSign' depends on axioms: [propext, Quot.sound]
+'R2121.guardAssignment' depends on axioms: [propext, Quot.sound]
+/tmp/R2153.lean:669:20: warning: This simp argument is unused:
+  show 2 ^ k ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵s̵i̵z̵e̵,̵h̵e̵,̵s̵h̵o̵w̵ ̵2̵^̵k̵≠̵0̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵]̵[̲N̲a̲t̲.̲s̲i̲z̲e̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2153.le_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.paid_iter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.originalRowBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.allOne_exact' depends on axioms: [propext, Quot.sound]
+'R2153.degreeClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.degreeCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.degreeCode_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+(36, true)
+true
+19
+'R2153.not_exact' depends on axioms: [propext, Quot.sound]
+'R2153.choose_exact' depends on axioms: [propext, Quot.sound]
+'R2153.iter_eval' depends on axioms: [propext, Quot.sound]
+'R2153.clockAdd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.leStep_exact' depends on axioms: [propext, Quot.sound]
+'R2153.leStage_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.eq_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.rowBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2153.clockMul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

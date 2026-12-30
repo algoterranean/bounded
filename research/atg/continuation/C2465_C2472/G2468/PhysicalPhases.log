@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchDynamic2468.clock_clean' depends on axioms: [propext]
+'ATG.PaperII.BatchDynamic2468.actual_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

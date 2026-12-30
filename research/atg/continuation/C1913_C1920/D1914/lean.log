@@ -1,0 +1,5 @@
+'D1914.metadata_tautology' does not depend on any axioms
+'D1914.padded_acceptance' does not depend on any axioms
+'D1914.wildcard_history' depends on axioms: [propext]
+'D1914.alias_witness_transport' does not depend on any axioms
+'D1914.not_arbitrary_semantic_merge' does not depend on any axioms

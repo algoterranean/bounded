@@ -1,0 +1,2 @@
+'conflictPin' depends on axioms: [propext]
+'disclosureCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]

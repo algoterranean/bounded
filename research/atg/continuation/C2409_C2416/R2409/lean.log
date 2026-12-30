@@ -1,0 +1,7 @@
+'R2409.finite_cross' depends on axioms: [propext, Quot.sound]
+'R2409.cap_from_max' does not depend on any axioms
+'R2409.same_code_rigidity' does not depend on any axioms
+'R2409.scan_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2409.append_row' depends on axioms: [propext, Quot.sound]
+'R2409.reflect_cross' does not depend on any axioms
+'R2409.actual_cross_packet' does not depend on any axioms

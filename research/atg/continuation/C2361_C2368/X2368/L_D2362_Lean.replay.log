@@ -1,0 +1,6 @@
+'D2362.denseAccept' depends on axioms: [propext, Quot.sound]
+'D2362.acceptDense' depends on axioms: [propext, Quot.sound]
+'D2362.belowReject' depends on axioms: [propext, Quot.sound]
+'D2362.monotoneHeavy' depends on axioms: [propext, Quot.sound]
+'D2362.recordReject' depends on axioms: [propext, Quot.sound]
+'D2362.currentFalse' depends on axioms: [propext]

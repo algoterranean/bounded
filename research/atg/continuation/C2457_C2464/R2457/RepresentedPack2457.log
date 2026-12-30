@@ -1,0 +1,4 @@
+'ATG.PaperII.FixedPack2457.field_decoded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.fixed_stage_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.field_marked_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedPack2457.fixed_stage_represented_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

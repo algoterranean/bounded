@@ -1,0 +1,7 @@
+'Cycle1171.clock_length_dominates' depends on axioms: [propext, Quot.sound]
+'Cycle1171.lengthWord_correct' depends on axioms: [propext]
+'Cycle1171.magnitude_equiv' depends on axioms: [propext]
+'Cycle1171.truthful_no_survives' does not depend on any axioms
+'Cycle1171.fresh_local_no' does not depend on any axioms
+'Cycle1171.two_batches_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle1171.clock_floor' depends on axioms: [propext, Quot.sound]

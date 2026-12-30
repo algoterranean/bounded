@@ -1,0 +1,5 @@
+bounded-repro/research/atg/continuation/C1321_C1328/E1325/FlaggedWRepDraft.lean:1:0: error: unknown module prefix 'PaperIIControllerNormalizeTable1067'
+
+No directory 'PaperIIControllerNormalizeTable1067' or file 'PaperIIControllerNormalizeTable1067.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/e1308-build
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean

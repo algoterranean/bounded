@@ -1,0 +1,6 @@
+'ATGRoot1743.safe_transport' does not depend on any axioms
+'ATGRoot1743.complete_transport' does not depend on any axioms
+'ATGRoot1743.lower_population_margin' depends on axioms: [propext, Quot.sound]
+'ATGRoot1743.witness_population_margin' does not depend on any axioms
+'ATGRoot1743.signature_population_margin' does not depend on any axioms
+'ATGRoot1743.mixed_radix_step' depends on axioms: [propext, Quot.sound]

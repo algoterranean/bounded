@@ -1,0 +1,7 @@
+'CaseNeutralIndependence.weak_pcm_only' does not depend on any axioms
+'CaseNeutralIndependence.weaker_alternative_hypotheses' does not depend on any axioms
+'CaseNeutralIndependence.case_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CaseNeutralIndependence.family_case_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CaseNeutralIndependence.unconditional_if_inequality_branch_resolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

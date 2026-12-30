@@ -1,0 +1,5 @@
+'finiteStretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rootClosure' does not depend on any axioms
+'composeDecoded' does not depend on any axioms
+'missingContradiction' does not depend on any axioms
+'packedLength' does not depend on any axioms

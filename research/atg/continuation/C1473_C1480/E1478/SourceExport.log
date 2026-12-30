@@ -1,0 +1,7 @@
+[[0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 0, 125, 125, 125, 125],
+ [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 125, 125, 125, 125],
+ [1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 125, 125, 125, 125],
+ [1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 0, 125, 125, 125, 125]]
+'ATG.PaperII.PlacedSource1478.flattened_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PlacedSource1478.selectors_product' does not depend on any axioms
+'ATG.PaperII.PlacedSource1478.cache_eliminates' does not depend on any axioms

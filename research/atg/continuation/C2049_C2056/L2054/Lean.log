@@ -1,0 +1,5 @@
+'L2054.survival' depends on axioms: [propext, Quot.sound]
+'L2054.priorSign' does not depend on any axioms
+'L2054.stopOrContinue' depends on axioms: [propext]
+'L2054.positiveAfterTwo' depends on axioms: [propext, Quot.sound]
+'L2054.mixedTruth' does not depend on any axioms

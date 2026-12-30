@@ -1,0 +1,14 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+G1441.1,1,G,X,Actual mixed transcript cut,"R1436,ROOT1439",canonical source section and disequality block verifier,Unweighted field-equivalent Smith profiles and uniform 18/17 integral power gap,G1441/NOTE.md
+L1443.1,1,L,X,Exact succinct canonical history transport,"R1436,ROOT1439",actual Sec/Ret inverse on valid sources,All-label integral permutations preserve finite power costs and arbitrary FP weights,L1443/NOTE.md
+R1444.1,1,R,X,Trace-free prime-power split,"ROOT1439,G1418",public verified disjoint certificate and accessible prefix aggregate,Exact signed eval kills prefix without witness/count at each precision,R1444/NOTE.md
+R1444.2,1,R,X,Rank-only normalization barrier,"R1444.1",compact valid fixed contradiction product and rank1 prefix aggregate,Finding normalized functional decides prefix SAT without accessible chart,R1444/NOTE.md
+A1442.1,1,A,X,Natural whole-power certificate module,"A1435",fixed integral M and target t,Exact finite precision sum-power module criterion and torsion erosion,A1442/NOTE.md
+A1442.2,1,A,X,Proof-local annihilator projection,"ROOT1439,R1444",actual product certificate and faithful compact prefix chart,Terminal certificate extracted without explicit prefix witness,A1442/NOTE.md
+Z1445.1,1,Z,X,Compact same-degree replay drift,"Z1437,Z1428",hypothetical 3-round binary winner,Omega log d genuine new same-degree upgrade classes with actual replay,Z1445/NOTE.md
+Z1445.2,1,Z,X,Metadata exact descriptor repair,"Z1445.1",short exact witness-equivalent archive descriptors,Polynomial many distinct labels or descriptor-size escape,Z1445/NOTE.md
+E1446.1,1,E,X,Physical width/body serialization,"E1438",supplied oriented mode and legal raw width,Actual occupied aux preserved and widened body emitted after header,E1446/NOTE.md
+ROOT1447.1,1,ROOT,X,Actual two-prime source exclusivity,"R1427,ROOT1439",actual source negative certificate and SAT verifier,Bounded coefficient field-equivalent tensor gains at most one prime and exact global height budget,ROOT1447/NOTE.md
+ROOT1447.2,1,ROOT,X,Active-slot arithmetic witness transport,"ROOT1447.1",verified sparse or compatible tensor coefficient certificate,Prime-power gap yields actual SAT or negative prefix witness; neutral exclusion remains,ROOT1447/NOTE.md
+ROOT1447.3,1,ROOT,X,Global integer row lattice DP,"R1444,ROOT1431",public common-order integral matrix products,Polynomial actual label lattice generation and normalized prefix eval or Smith dual,ROOT1447/INTEGRAL_LATTICE_SPLIT.md
+X1448.1,1,X,X,Independent audit,,stated scoped results,57 current named Lean and all representative exact controls replayed,X1448/NOTE.md

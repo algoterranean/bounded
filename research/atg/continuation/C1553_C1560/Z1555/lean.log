@@ -1,0 +1,6 @@
+'Z1555.forbiddenGuess' does not depend on any axioms
+'Z1555.controllableResidual' does not depend on any axioms
+'Z1555.affineControl' depends on axioms: [propext]
+'Z1555.selectedPositive' does not depend on any axioms
+'Z1555.negativeProjection' does not depend on any axioms
+'Z1555.controlledFixture' does not depend on any axioms

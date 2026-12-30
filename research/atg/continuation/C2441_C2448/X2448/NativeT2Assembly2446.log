@@ -1,0 +1,9 @@
+'ATG.PaperII.NativeT2Assembly2446.verifier_closure_of_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.verifier_closure_of_actual_NPcoNP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.source_T2_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.U3_from_NPcoNP_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeT2Assembly2446.I4_from_NPcoNP_source' depends on axioms: [propext, Classical.choice, Quot.sound]

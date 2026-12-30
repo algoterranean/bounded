@@ -1,0 +1,51 @@
+'R2321.covered_forecast' does not depend on any axioms
+'R2321.sound_sparse_forecast' does not depend on any axioms
+'R2321.mon_mask_inside' depends on axioms: [propext, Quot.sound]
+'R2321.mon_mask_outside' depends on axioms: [propext, Quot.sound]
+'R2321.two_coordinate_mobius' depends on axioms: [propext, Quot.sound]
+'R2321.singleton_mobius' depends on axioms: [propext, Quot.sound]
+'R2321.zero_subtract' depends on axioms: [propext, Quot.sound]
+'R2321.four_forces' does not depend on any axioms
+'R2321.unique_false_aux' does not depend on any axioms
+'R2321.first_yes_stable' depends on axioms: [propext]
+'R2321.range_cost' does not depend on any axioms
+'D2322.prehit_catches_upgrade' does not depend on any axioms
+'D2322.decoder_list_catches_upgrade' does not depend on any axioms
+'D2322.product_channel_membership' depends on axioms: [propext, Quot.sound]
+'D2322.local_residue_zero' depends on axioms: [propext]
+'D2322.coordinate_budget' does not depend on any axioms
+'D2322.fixed_slots_paid' depends on axioms: [propext]
+'Z2323.recovered_no_impossible' depends on axioms: [propext]
+'Z2323.actual_prefix_recovery' depends on axioms: [propext]
+'Z2323.same_no_projection' does not depend on any axioms
+'Z2323.packed_trace_stride' depends on axioms: [propext, Quot.sound]
+'Z2323.prefix_row_address' depends on axioms: [propext, Quot.sound]
+'Z2323.bit_frame_length' depends on axioms: [propext, Quot.sound]
+'Z2323.no_future_row' depends on axioms: [propext, Quot.sound]
+'ATG.G2324.early_recovery' does not depend on any axioms
+'ATG.G2324.no_late_upgrade' does not depend on any axioms
+'ATG.G2324.moebius_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2324.product_ball_paid' does not depend on any axioms
+'ATG.G2324.split_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2324.low_weight_not_all_ones' depends on axioms: [propext, Quot.sound]
+'A2325.signed_cancel' does not depend on any axioms
+'A2325.all_true_implies_zero' does not depend on any axioms
+'A2325.signed_relaxation_retains' does not depend on any axioms
+'A2325.affine_restrict_retains' does not depend on any axioms
+'A2325.too_many_bad' depends on axioms: [propext, Quot.sound]
+'A2325.no_upgrade_if_retrieved' does not depend on any axioms
+'L2326.first_witness_stable' depends on axioms: [propext]
+'L2326.added_true_witness_hit' depends on axioms: [propext, Quot.sound]
+'L2326.lex_no_to_yes' depends on axioms: [propext, Quot.sound]
+'L2326.pair_mass_weak' depends on axioms: [propext, Quot.sound]
+'L2326.pair_mass_strict' depends on axioms: [propext, Quot.sound]
+'L2326.potential_step_bound' depends on axioms: [propext, Quot.sound]
+'L2326.actual_reply_safe' does not depend on any axioms
+'Root2327.paidSlack' depends on axioms: [propext, Quot.sound]
+'Root2327.budgetDecompose' depends on axioms: [propext, Quot.sound]
+'Root2327.increasingStage' does not depend on any axioms
+'Root2327.literalSearchExcludes' does not depend on any axioms
+'Root2327.firstOwnerNoCannotContainGood' does not depend on any axioms
+'Root2327.lowBranchExcludesRepeat' does not depend on any axioms
+'Root2327.capProduct' depends on axioms: [propext]
+'Root2327.costRelative' does not depend on any axioms

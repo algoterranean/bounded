@@ -1,0 +1,21 @@
+Forest.lean: OK
+Lean.log: OK
+NOTE.md: OK
+Python.log: OK
+Receipt.log: OK
+actual.py: OK
+mass.py: OK
+receipt.py: OK
+replay_receipt.sh: OK
+'Z2083.choose_child' depends on axioms: [propext, Quot.sound]
+'Z2083.count_partition' depends on axioms: [propext, Quot.sound]
+'Z2083.singleton_good' depends on axioms: [propext, Quot.sound]
+'Z2083.no_bad_clause' depends on axioms: [propext, Quot.sound]
+'Z2083.lowMass_zeroLeaf' depends on axioms: [propext, Quot.sound]
+'Z2083.cover_with_dead' does not depend on any axioms
+'Z2083.forest_nonempty_root' depends on axioms: [propext, Quot.sound]
+random exact affine forest mass and checked completions: 100
+large affine output rank 33 ordinary union mass 12884901888 forest mass 7247757312 capacity 8589934592 checked witness (1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+actual F1 14689 bits, width 96 actual F2 4180 bits, width 36
+actual source chart rank 33 plain mass 12884901888 forest mass 7247757312 capacity 8589934592 whole-image rank 96
+actual marked positive lifts and opposite dead branches 120 pairs; exact preimage units [((0, 1),), ((0, 0),)] PASS

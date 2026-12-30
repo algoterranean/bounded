@@ -1,0 +1,2 @@
+'ATG.PaperII.TailSpec1462.tail_exact' depends on axioms: [propext]
+'ATG.PaperII.TailSpec1462.full_mark_exact' depends on axioms: [propext, Quot.sound]

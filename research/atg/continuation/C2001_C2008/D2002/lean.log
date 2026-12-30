@@ -1,0 +1,14 @@
+Pipeline.lean:47:18: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Pipeline.lean:47:31: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2002.pair_append' depends on axioms: [propext]
+'D2002.pair_length' depends on axioms: [propext, Quot.sound]
+'D2002.framed_length' depends on axioms: [propext, Quot.sound]
+'D2002.origin_blank' does not depend on any axioms
+'D2002.regular_blank' does not depend on any axioms
+'D2002.erase_from_last' depends on axioms: [propext, Quot.sound]
+'D2002.composition_cost' depends on axioms: [propext, Quot.sound]
+'D2002.two_stage_degree' depends on axioms: [propext, Quot.sound]

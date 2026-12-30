@@ -1,0 +1,13 @@
+'D2226.gate_diagnostic_zero' does not depend on any axioms
+'D2226.gate_companion_exact' does not depend on any axioms
+'D2226.gate_compensated_support' does not depend on any axioms
+'D2226.inst_length' depends on axioms: [propext]
+'D2226.inst_const' depends on axioms: [propext]
+'D2226.frame_inst' depends on axioms: [propext]
+'D2226.packet_inst' depends on axioms: [propext]
+'D2226.branch_inst' depends on axioms: [propext, Quot.sound]
+'D2226.yes_packet_inst' depends on axioms: [propext, Quot.sound]
+'D2226.copy_at' depends on axioms: [propext]
+'D2226.constant_views' depends on axioms: [propext, Quot.sound]
+'D2226.affine_read_split' does not depend on any axioms
+'D2226.baseline_copy_is_val' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'L1926.old_checker' does not depend on any axioms
+'L1926.pind_reflect' does not depend on any axioms
+'L1926.machine_bridge' does not depend on any axioms
+'L1926.output_sound' depends on axioms: [propext]
+'L1926.finite_old_group' does not depend on any axioms

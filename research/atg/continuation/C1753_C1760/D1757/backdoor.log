@@ -1,0 +1,2 @@
+{'fresh_structured_cases': 18, 'actual_resolution_steps': 757, 'structured_horn_leaves': 96, 'random_SAT': 4, 'random_UNSAT': 96, 'large_minimal_core_chain_width': 128}
+{'fresh_onehot_source_cases': 4, 'onehot_resolution_steps': 290, 'max_selectors': 32}

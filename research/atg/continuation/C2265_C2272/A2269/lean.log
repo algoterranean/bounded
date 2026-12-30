@@ -1,0 +1,7 @@
+'A2269.completeness_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2269.absolute_omit' does not depend on any axioms
+'A2269.certified_sound' does not depend on any axioms
+'A2269.bounded_to_unbounded' does not depend on any axioms
+'A2269.variable_code_weakening' does not depend on any axioms
+'A2269.fixed_sound_from_counterexample' does not depend on any axioms
+'A2269.grammar_sound' depends on axioms: [propext]

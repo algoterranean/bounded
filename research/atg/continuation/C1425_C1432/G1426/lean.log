@@ -1,0 +1,4 @@
+'G1426.terminal_residual' does not depend on any axioms
+'G1426.minimum_excludes_cover' depends on axioms: [propext, Quot.sound]
+'G1426.split_gives_separator' does not depend on any axioms
+'G1426.separator_gives_split' does not depend on any axioms

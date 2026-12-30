@@ -1,0 +1,7 @@
+actual paid dead-metadata source width 1 identity rank 2 max E/F/Q bits 46660 16 244
+actual paid dead-metadata source width 2 identity rank 4 max E/F/Q bits 72905 34 334
+actual paid dead-metadata source width 3 identity rank 8 max E/F/Q bits 97206 55 428
+actual paid dead-metadata source width 4 identity rank 16 max E/F/Q bits 121507 79 534
+complete historical NO Q packets 30 packet bits 13792 unchanged literal Val cross checks 340
+dead state extension unchanged physical state/tapes/terminal comparisons 40
+deterministic rectangle protocol lower bound on literal identity through width 6

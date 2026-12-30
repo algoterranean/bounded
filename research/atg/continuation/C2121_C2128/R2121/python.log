@@ -1,0 +1,2 @@
+five-field projection/marker roundtrip 1000 private-field redactions 1000 numeric inverse tests 1000
+actual full native Q packets 18 genuine passing numeric local checks 45 guard checks 18 packet bit range 240 828

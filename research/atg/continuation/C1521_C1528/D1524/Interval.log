@@ -1,0 +1,6 @@
+bounded-repro/research/atg/continuation/C1521_C1528/D1524/Interval.lean:11:5: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.Interval1524.maximal_guard' does not depend on any axioms
+'ATG.PaperII.Interval1524.conditional_transport' does not depend on any axioms
+'ATG.PaperII.Interval1524.closed_sandwich' does not depend on any axioms

@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchDynamic2468.checkerInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.validInput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.output_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.output_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.actual_dynamic_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.stageData_guardStage' does not depend on any axioms

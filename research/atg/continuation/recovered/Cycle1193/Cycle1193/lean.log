@@ -1,0 +1,9 @@
+'C1193.nodupSubsetLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1193.mapNodupLocal' depends on axioms: [propext, Quot.sound]
+'C1193.coverPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1193.uniqueMinCouples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C1193.equalRemains' does not depend on any axioms
+'C1193.commonListBound' does not depend on any axioms
+'C1193.loserSound' does not depend on any axioms
+'C1193.hashIsolationCount' depends on axioms: [propext, Quot.sound]
+'C1193.goodCount' depends on axioms: [propext, Quot.sound]

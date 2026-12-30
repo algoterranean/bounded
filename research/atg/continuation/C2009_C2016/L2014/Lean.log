@@ -1,0 +1,5 @@
+'unionBound' does not depend on any axioms
+'touchedBound' does not depend on any axioms
+'densityHit' depends on axioms: [propext, Quot.sound]
+'paddingClock' does not depend on any axioms
+'candidateBound' does not depend on any axioms

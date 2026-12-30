@@ -1,0 +1,6 @@
+'CycleZ1603.step_double_bound' depends on axioms: [propext, Quot.sound]
+'CycleZ1603.step_factor' depends on axioms: [propext, Quot.sound]
+'CycleZ1603.invalid_NO_pass' does not depend on any axioms
+'CycleZ1603.valid_NO_fails' does not depend on any axioms
+'CycleZ1603.duplicate_raw_same_verdict' does not depend on any axioms
+'CycleZ1603.union_exception' depends on axioms: [propext, Quot.sound]

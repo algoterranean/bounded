@@ -1,0 +1,33 @@
+==== A1621/Window.lean
+'protected_fuel_ceiling' does not depend on any axioms
+'gap_blocks_full_table' does not depend on any axioms
+'complete_window_positive' does not depend on any axioms
+'complete_window_negative' does not depend on any axioms
+==== D1617/FiniteReplay.lean
+'ATG.PaperII.FiniteReplay1617.protected_table' does not depend on any axioms
+'ATG.PaperII.FiniteReplay1617.target_omitted' does not depend on any axioms
+'ATG.PaperII.FiniteReplay1617.obstruction' does not depend on any axioms
+'ATG.PaperII.FiniteReplay1617.prefix_preserved' does not depend on any axioms
+==== G1618/ModulesTree.lean
+'G1618.glue_assignments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G1618.separator_support' does not depend on any axioms
+'G1618.activation_support' depends on axioms: [propext]
+'G1618.boundary_parent' does not depend on any axioms
+'G1618.joint_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== L1622/Windows.lean
+'interval_subwindow' does not depend on any axioms
+'all_stage_exponent' depends on axioms: [propext, Quot.sound]
+'accepted_seed_hit' depends on axioms: [propext, Quot.sound]
+==== ROOT1623/Online.lean
+'ROOT1623.missing_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT1623.positive_only_sound' does not depend on any axioms
+'ROOT1623.insert_new' depends on axioms: [propext]
+'ROOT1623.grows' depends on axioms: [propext, Quot.sound]
+'ROOT1623.cannot_all_extend' depends on axioms: [propext, Quot.sound]
+==== Z1619/Collapse.lean
+'CycleZ1619.false_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1619.false_cong₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1619.false_conflict' does not depend on any axioms
+'CycleZ1619.false_completed_Q' depends on axioms: [propext]
+'CycleZ1619.cut_risk_impossible' depends on axioms: [propext, Quot.sound]
+'CycleZ1619.cut_zero_conflict' depends on axioms: [propext, Quot.sound]

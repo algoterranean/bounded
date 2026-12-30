@@ -1,0 +1,3 @@
+'ATG.PaperII.ReadableLive1430.readers_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ReadableLive1430.dispatch_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ReadableLive1430.live' depends on axioms: [propext, Classical.choice, Quot.sound]

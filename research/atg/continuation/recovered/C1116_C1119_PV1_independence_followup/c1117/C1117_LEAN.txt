@@ -1,0 +1,9 @@
+'Projection1117.project_forward' does not depend on any axioms
+'Projection1117.project_backward' does not depend on any axioms
+'Projection1117.exact_projection' does not depend on any axioms
+'Projection1117.closure_projection' does not depend on any axioms
+'Projection1117.escaping_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection1117.density_from_preservation' does not depend on any axioms
+'Projection1117.density_obstruction' does not depend on any axioms
+'Projection1117.exclude_finite' does not depend on any axioms
+'Projection1117.flipped_label_wrong' does not depend on any axioms

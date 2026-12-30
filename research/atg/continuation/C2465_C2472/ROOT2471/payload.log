@@ -1,0 +1,3 @@
+'ATG.PaperII.SearchShadow2463.out_cell_exact2471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.indexed_output2471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SearchShadow2463.grid_output2471' depends on axioms: [propext, Classical.choice, Quot.sound]

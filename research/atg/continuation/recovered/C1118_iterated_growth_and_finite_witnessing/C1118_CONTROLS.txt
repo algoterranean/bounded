@@ -1,0 +1,3 @@
+36 terminal polarity normal-form controls; 8 nonunique-record cases included
+7128 capped clock checks
+8000 finite growth/trace bound checks

@@ -1,0 +1,21 @@
+# T1218.3: stronger range-avoidance counterexample to literal WHUP
+
+This extension rules out the seemingly natural repair "allow only schemas avoiding injective, substantially stretching generators with exponentially many genuine teacher inputs." It remains a WHUP audit, not a positive SAT-independence result. The general proof in NOTE.md is sufficient for the latter's conclusion; this shows why a narrow repair must do more than impose injection and range avoidance.
+
+For n≥8 put m=floor(n/2), t=floor(n/4). Let base injection b:{0,1}^m→{0,1}^n send y to 0^(n−m)||y. Use marked words to avoid binary numeral length ambiguities. Reserve the first t seed indices (they exist since t≤2^m). Given an explicit sequence of ≤t proposed n-bit outputs, modify the base injection as follows:
+1. If a valid requested word is already in the current range, protect one seed representing it.
+2. If it is absent, choose an unprotected reserved seed, overwrite its output by the requested word and protect it.
+3. Skip malformed requests.
+
+Every overwritten seed remains protected. After fewer than t valid requests, fewer than t seeds are protected, so a reserved seed remains available if needed. Membership and inverse lookup in the current range are feasible: inspect the ≤t modified entries, then check whether the word is a base word whose unique original seed remains unmodified. Each overwrite replaces a value by a genuinely absent word, preserving injection. Protected seeds are never overwritten, so each processed legal request stays represented. The explicit table has only ≤t modifications, and a lookup at any seed is feasible.
+
+Let P_n be the program decoded from a self-delimiting prefix of bin(n). From run(P_n,bin(n),p) parse the first t fixed-width marked request blocks, ignoring missing or malformed blocks. Write G_(n,p) for the resulting injection computed by the above fixed polynomial-time table interpreter. Define
+
+    ψ(n,p,X,Y) := X is a marked n-bit word ∧
+       (Y is a marked m-bit seed → G_(n,p)(Y) ≠ X).
+
+The only occurrence of p, after the explicit definition of G is substituted, is the time argument in one run. All 2^m seeds are genuine possible teacher answers. VPV proves ∀n≥8∀p ∃X(|X|<n+2) ∀Y ψ: compute the explicit modified table by bounded iteration; choose X first bit 1 (outside the base range), and for each modified value indexed i<t choose data bit i+1 opposite its bit there. Fill unused data bits with zero and append the marker. This avoids every base or overwritten value. There are enough coordinates since t≤n−1. No global pigeonhole/surjectivity result is needed, and the witness bound is fixed. All fixed-c instances follow by p=n^c, with uniform proof line count.
+
+If literal WHUP gave F_1,…,F_r for infinitely many c, construct P_c with c in binary and these fixed algorithms. Given bin(n), it computes the student sequence one round at a time, applying the exact table update algorithm to each valid candidate and returning the resulting seed to the next student. For an invalid candidate select an arbitrary legal teacher seed and output a malformed request block, skipped by the parser. Save all requests in order and finally print the blocks and halt. For n with t≥r, the update always succeeds. Choose n whose program prefix is P_c, padded to make n≥max(c,4r+8). As in T1218.1, runtime poly(n,c) including U overhead is ≤n^K independent of c; for c>K run executes through halt. Therefore the final modified injection agrees with the simulated online table, and every valid student candidate stays represented at its chosen protected seed. Invalid candidates fail their explicit guard. Every disjunct fails, a contradiction. This is valid for the literal 4.14 and linecount 4.11 scope, not a refutation of an unstated hypothesis specifically limited to the exact fixed universal high-Kolmogorov schema or other tighter syntactic constraints.
+
+Lean 4.26.0 checked the one-point overwrite injection/preservation/receipt invariants and two escape facts in InjectionChecks.lean (five supporting declarations, no sorryAx). The whole explicit-update compiler and VPV proof remain mathematical, not end-to-end Lean verified. No claim of novelty or resolution of B8.

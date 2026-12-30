@@ -1,0 +1,5 @@
+'A2398.weightedCount' does not depend on any axioms
+'A2398.effectiveCount' depends on axioms: [propext]
+'A2398.profileInclusion' does not depend on any axioms
+'A2398.coverCount' does not depend on any axioms
+'A2398.noUniformDegree' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1 @@
+{'negative_proofs': 45, 'positive_controls': 56, 'trace_nodes': 158, 'affine_steps': 108, 'split_steps': 1, 'dead_leaves': 49, 'forged_reject': 4, 'er_lines': 5415, 'er_gates': 166, 'er_additions': 12, 'wide_parity': 3, 'budget_unknown': 3}

@@ -1,0 +1,6 @@
+'R1849.ownerJoin' depends on axioms: [propext]
+'R1849.parityXor' does not depend on any axioms
+'R1849.strictExpansion' does not depend on any axioms
+'R1849.trueLabelSurvives' does not depend on any axioms
+'R1849.learnedValid' does not depend on any axioms
+'R1849.actualNonlinearCycle' does not depend on any axioms

@@ -1,0 +1,2 @@
+'ATG.PaperII.BatchDynamic2468.actual_paidRunner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.actual_phases_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

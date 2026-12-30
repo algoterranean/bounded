@@ -1,0 +1,11 @@
+NOTE.md: OK
+Logged.lean: OK
+check.py: OK
+Lean.log: OK
+Python.log: OK
+'L2078.noNegative' does not depend on any axioms
+'L2078.terminalDomain' does not depend on any axioms
+'L2078.noNegativeOnGiven' does not depend on any axioms
+'L2078.liveBelowBound' does not depend on any axioms
+'L2078.supportFresh' does not depend on any axioms
+{'descriptors': 1884, 'runs': 11304, 'full_no': 7013, 'partial': 2356, 'yes': 1935, 'log_checks': 14598, 'fresh_valid_negative': 7013, 'contradiction_no': 1463, 'recursive': 12625}

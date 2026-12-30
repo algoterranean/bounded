@@ -1,0 +1,7 @@
+'Cycle1187.trace_quadratic' depends on axioms: [propext, Quot.sound]
+'Cycle1187.no_materialized_own_record' depends on axioms: [propext, Quot.sound]
+'Cycle1187.old_clock_too_long' depends on axioms: [propext, Quot.sound]
+'Cycle1187.cumulative_growth' depends on axioms: [propext, Quot.sound]
+'Cycle1187.taut_sat' depends on axioms: [propext]
+'Cycle1187.padBlock_sat' depends on axioms: [propext, Quot.sound]
+'Cycle1187.triple_block_length' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,28 @@
+=== A1661/ResolutionCore.lean
+'and_congruence' does not depend on any axioms
+'not_congruence' does not depend on any axioms
+'xnor_equivalence' does not depend on any axioms
+'coherence_outputs' does not depend on any axioms
+=== D1657/Split.lean
+'ATG.PaperII.Split1657.disjoint_refute' does not depend on any axioms
+'ATG.PaperII.Split1657.separator_refute' does not depend on any axioms
+'ATG.PaperII.Split1657.crossing_gate_true' does not depend on any axioms
+'ATG.PaperII.Split1657.crossing_gate_false' does not depend on any axioms
+=== L1662/ProofCut.lean
+'L1662.ax1' does not depend on any axioms
+'L1662.ax2' does not depend on any axioms
+'L1662.ax3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1662.alias_both' does not depend on any axioms
+'L1662.mp_unit' depends on axioms: [propext]
+'L1662.pure_inference_cut' depends on axioms: [propext]
+=== ROOT1663/SymbolicGuard.lean
+'ROOT1663.terminal_existence_negative' does not depend on any axioms
+'ROOT1663.prefix_guard_proof_sound' does not depend on any axioms
+'ROOT1663.portfolio_exclusion' depends on axioms: [propext, Quot.sound]
+'ROOT1663.fresh_after_pass' does not depend on any axioms
+=== Z1659/Transfer.lean
+'CycleZ1659.tagged_specialization' does not depend on any axioms
+'CycleZ1659.combo_transfer' depends on axioms: [Quot.sound]
+'CycleZ1659.adaptive_existential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleZ1659.fixed_combine_bound' does not depend on any axioms
+'CycleZ1659.nonproof_independent' does not depend on any axioms

@@ -1,0 +1,9 @@
+id,version,owner,reviewers,classification,dependencies,hypotheses,conclusion,record
+R2129,1,R,X,Dependent actual earlier-Q guard compiler,R2121 ROOT2127,actual five-field checker identity and certified prior query provenance,exact source-relative guard elimination and compact forecast,R2129/NOTE.md
+D2130,1,D,X,Original archived resolution and row assignment soundness,D2122 D2114 D2106,faithful printed-source calculus and actual original acceptance,exact global resolution assignment transport and row branch induction,D2130/NOTE.md
+Z2131,1,Z,X,Actual moment extended-resolution proof compiler,Z2123 A2125,explicit affine shell and low-degree separator,actual checked ER proof at degree-t moment bound,Z2131/NOTE.md
+G2132,1,G,X,Actual finite bit-mask packed DAG traversal,G2116 G2124,accepted original source packet,exact output acceptance and charged bit scan comparisons,G2132/NOTE.md
+A2133,1,A,X,Exact low-degree moment original polynomial coefficient transport,A2125 A2093,explicit affine relation decomposition and low-degree separator,deterministic coefficient DAG and original ideal certificate,A2133/NOTE.md
+L2134,1,L,X,PH-only fingerprint-only reserve and coefficient rank,ROOT2127 L2126 ROOT2119,verified forecast and untouched rank plus reserve probability,remove total touched cardinal restriction and replica circularity,L2134/NOTE.md
+ROOT2135,1,ROOT,X,Certificate-relational hidden fingerprint source exclusion,ROOT2127 L2134 R2129,PH noncollapse real sound certified compact relation and truthful path coverage,partial NP contract suffices without total deterministic forecast,ROOT2135/NOTE.md
+X2136,1,X,ROOT,Independent loop audit,R2129 D2130 Z2131 G2132 A2133 L2134 ROOT2135,recorded scoped artifacts,replay and limitations,X2136/AUDIT.md

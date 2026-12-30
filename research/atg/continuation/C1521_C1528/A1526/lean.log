@@ -1,0 +1,2 @@
+'maskCollapse' depends on axioms: [propext]
+'strictImage' does not depend on any axioms

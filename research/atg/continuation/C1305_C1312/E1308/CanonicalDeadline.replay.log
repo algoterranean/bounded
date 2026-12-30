@@ -1,0 +1,16 @@
+'ATG.PaperII.CanonicalDeadline1284.cutEvent_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.cutVerdict_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.cutVerdict_none_iff' depends on axioms: [propext]
+none
+none
+some true
+some false
+some false
+none
+some false
+none
+'ATG.PaperII.CanonicalDeadline1284.horizon_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.timeout_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.firstAt_exact_own_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.cutEvent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CanonicalDeadline1284.timeout_trace_not_term' depends on axioms: [propext, Classical.choice, Quot.sound]

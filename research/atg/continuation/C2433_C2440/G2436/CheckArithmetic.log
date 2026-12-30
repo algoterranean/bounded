@@ -1,0 +1,6 @@
+'G2436.eval_subst' depends on axioms: [propext, Quot.sound]
+'G2436.divTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.subTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.modTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.minTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2436.digitTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

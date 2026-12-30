@@ -1,0 +1,52 @@
+=== R2345 ===
+'R2345.projected_lengths_injective' does not depend on any axioms
+'R2345.capital_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2345.cold_bound' depends on axioms: [propext, Quot.sound]
+'R2345.owner_conflict' does not depend on any axioms
+'R2345.fixed_finder_excludes_negative' does not depend on any axioms
+'R2345.distinct_owner_hit' does not depend on any axioms
+'R2345.count_rank' depends on axioms: [propext, Quot.sound]
+'R2345.bounded_capacity' depends on axioms: [propext, Quot.sound]
+'R2345.finite_capacity_rank' depends on axioms: [propext, Quot.sound]
+=== D2346 ===
+'D2346.nested_success' does not depend on any axioms
+'D2346.nonempty_tail' does not depend on any axioms
+'D2346.local_negative_safe' does not depend on any axioms
+'D2346.early_fixed_prefix' does not depend on any axioms
+'D2346.count_majorant' depends on axioms: [propext]
+'D2346.finite_mask_step' does not depend on any axioms
+=== Z2347 ===
+'Z2347.resetDuration' depends on axioms: [propext, Quot.sound]
+'Z2347.stageStop' depends on axioms: [propext, Quot.sound]
+'Z2347.fixedIndexElapse' does not depend on any axioms
+'Z2347.positiveStop' depends on axioms: [propext]
+'Z2347.negativeNoConflict' does not depend on any axioms
+'Z2347.fixedWitnessProjection' does not depend on any axioms
+=== G2348 ===
+'ATG.G2348.heavy_subset' does not depend on any axioms
+'ATG.G2348.partial_converges' does not depend on any axioms
+'ATG.G2348.filtered_scan' does not depend on any axioms
+'ATG.G2348.seed_independent' depends on axioms: [propext]
+'ATG.G2348.effective_superset' does not depend on any axioms
+'ATG.G2348.finite_suite_bound' does not depend on any axioms
+=== A2349 ===
+'A2349.uniform_cutoff' does not depend on any axioms
+'A2349.conflict_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2349.pcm_count_charge' depends on axioms: [propext, Quot.sound]
+'A2349.decoded_cover' does not depend on any axioms
+'A2349.repeat_yes' does not depend on any axioms
+'A2349.exponent_budget' depends on axioms: [propext, Quot.sound]
+=== L2350 ===
+'L2350.hard_no_success' does not depend on any axioms
+'L2350.masked_horizon' does not depend on any axioms
+'L2350.strict_margin' does not depend on any axioms
+'L2350.masked_bound' does not depend on any axioms
+'L2350.candidate_projection' does not depend on any axioms
+=== ROOT2351 ===
+'Root2351.fairBet' depends on axioms: [propext, Quot.sound]
+'Root2351.tagInjective' does not depend on any axioms
+'Root2351.anyAdviceHit' does not depend on any axioms
+'Root2351.accountBound' does not depend on any axioms
+'Root2351.addExceptions' does not depend on any axioms
+'Root2351.labelBudget' depends on axioms: [propext, Quot.sound]
+'Root2351.projectionPreservesOmission' does not depend on any axioms

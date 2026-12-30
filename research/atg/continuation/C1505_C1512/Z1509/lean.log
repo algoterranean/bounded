@@ -1,0 +1,5 @@
+'Z1509.adjacentAdjust' depends on axioms: [propext, Quot.sound]
+'Z1509.adjacentAdjustOther' depends on axioms: [propext, Quot.sound]
+'Z1509.oddPathAdjust' depends on axioms: [propext, Quot.sound]
+'Z1509.dualPrimeSpan' depends on axioms: [propext]
+'Z1509.twoCutBlockCounts' depends on axioms: [propext, Quot.sound]

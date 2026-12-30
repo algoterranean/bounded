@@ -1,0 +1,6 @@
+'ResourceFollowup.UniversalChoice.prefix_agreement' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.first_halt_unique' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.halt_certifies_guard' depends on axioms: [propext, Quot.sound]
+'ResourceFollowup.UniversalChoice.nohalt_implies_guard' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.opposite_guards_nohalt' does not depend on any axioms
+'ResourceFollowup.UniversalChoice.disagree_profiles_nohalt' does not depend on any axioms

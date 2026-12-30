@@ -1,0 +1,6 @@
+'L2310.residual_cover_defeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L2310.unique_word_at_width' does not depend on any axioms
+'L2310.period_reuses_prefix' depends on axioms: [propext]
+'L2310.unequal_width_different_words' depends on axioms: [propext]
+'L2310.forced_prefix_bad' does not depend on any axioms
+'L2310.paid_descriptor_basis' depends on axioms: [propext, Quot.sound]

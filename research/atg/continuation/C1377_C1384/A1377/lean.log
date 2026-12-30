@@ -1,0 +1,3 @@
+'finite_monotone_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bool_flip_no_fixed' does not depend on any axioms
+'dual_negative_table_covers' does not depend on any axioms

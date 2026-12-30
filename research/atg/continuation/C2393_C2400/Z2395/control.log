@@ -1,0 +1,4 @@
+circuit arbitrary actual raw Val 1344 projections 86 forward reflections 168 gates 108
+subset sum cases 26 source assignments 136 genuine SAT projections 7 raw bits 2723994 max gates 154
+actual compiled circuit positive Q 402020 bits steps 104 raw length 102
+same actual native code negative circuit Q 26912 bits steps 19 raw length 66

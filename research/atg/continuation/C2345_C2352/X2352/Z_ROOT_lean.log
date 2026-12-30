@@ -1,0 +1,7 @@
+'Root2351.fairBet' depends on axioms: [propext, Quot.sound]
+'Root2351.tagInjective' does not depend on any axioms
+'Root2351.anyAdviceHit' does not depend on any axioms
+'Root2351.accountBound' does not depend on any axioms
+'Root2351.addExceptions' does not depend on any axioms
+'Root2351.labelBudget' depends on axioms: [propext, Quot.sound]
+'Root2351.projectionPreservesOmission' does not depend on any axioms

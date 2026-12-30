@@ -1,0 +1,13 @@
+'R2217.ecoeff_count' depends on axioms: [propext]
+'R2217.step2' does not depend on any axioms
+'R2217.step2one' does not depend on any axioms
+'R2217.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2217.odd_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2217.choose_one' depends on axioms: [propext, Quot.sound]
+'R2217.coeff_power_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2217.elementary_is_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2217.sameBits_correct' depends on axioms: [propext, Quot.sound]
+'R2217.anf_zero_eval' depends on axioms: [propext]
+'R2217.anf_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2217.monomial_repeat' does not depend on any axioms
+'R2217.coefficient_cancel' does not depend on any axioms

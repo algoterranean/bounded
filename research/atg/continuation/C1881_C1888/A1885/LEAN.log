@@ -1,0 +1,3 @@
+'A1885.prefixPartition' does not depend on any axioms
+'A1885.fallbackUnique' does not depend on any axioms
+'A1885.fallbackTransport' depends on axioms: [propext]
