@@ -1,0 +1,7 @@
+'ViewSource2691.fold_pin_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViewSource2691.pinned_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViewSource2691.semantic_pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViewSource2691.actual_marked_pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViewSource2691.actual_comp_views' depends on axioms: [propext, Quot.sound]
+'ViewSource2691.marked_observed_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViewSource2691.marked_views_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

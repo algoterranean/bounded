@@ -1,0 +1,3 @@
+actual marked Val checks 1516 pinned views 96 positive roster rows 48 negative actual ER rows 48 all original witnesses covered by same-view roster 82
+native ER records 1058 selected pinned EF bits 85396 full actual c=1 proof-code rejections 128
+two-stage exact view path controls 4 empty guard actual ER bits 1365 guard accepted EF bits 63753

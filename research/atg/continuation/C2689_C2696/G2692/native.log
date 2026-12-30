@@ -1,0 +1,2 @@
+'ATG.G2692.exact_rep' does not depend on any axioms
+'ATG.G2692.actual_repeat_product' depends on axioms: [propext, Classical.choice, Quot.sound]

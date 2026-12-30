@@ -1,0 +1,3 @@
+'R2689.witnessTest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.witness_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.witness_object' depends on axioms: [propext, Classical.choice, Quot.sound]

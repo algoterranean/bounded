@@ -1,0 +1,81 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:48:34: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [body, ̲impArg, ̲pArg, ̲arg, ̲Prod.f̵st̵,̵P̵r̵o̵d̵.̵s̵nd, ̲List.getElem?_cons_zero, ̲Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:48:43: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [body, ̲impArg, ̲pArg, ̲arg, ̲Prod.fst,P̵r̵o̵d̵.̵s̵n̵d̵,̵ ̲List.getElem?_cons_zero, ̲Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:49:2: warning: 'change ((prev[a]?).bind impParts).map contraS = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:57:34: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [body, ̲impArg, ̲pArg, ̲arg, ̲Prod.f̵st̵,̵P̵r̵o̵d̵.̵s̵nd, ̲List.getElem?_cons_zero, ̲List.getElem?_cons_succ,
+  ̲ ̲ ̲ ̲ ̲Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:57:43: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [body, ̲impArg, ̲pArg, ̲arg, ̲Prod.fst,P̵r̵o̵d̵.̵s̵n̵d̵,̵ ̲List.getElem?_cons_zero, ̲List.getElem?_cons_succ,
+  ̲ ̲ ̲ ̲ ̲Option.getD_some]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:65:29: warning: This simp argument is unused:
+  mpS
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵m̵p̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:58:2: warning: 'change bind2O mpS ((prev[a]?).bind impParts) (prev[b]?) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:75:32: warning: This simp argument is unused:
+  contra_body
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵l̵e̵,̵a̵r̵i̵t̵y̵,̵b̵o̵d̵y̵,̵c̵h̵e̵c̵k̵L̵i̵n̵e̵,̵f̵A̵r̵g̵,̵t̵A̵r̵g̵,̵p̵A̵r̵g̵,̵a̵r̵g̵,̵i̵d̵e̵n̵t̵S̵,̵k̵S̵,̵s̵S̵,̵d̵n̵S̵,̵d̵n̵i̵S̵,̵r̵e̵f̵l̵S̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵e̵q̵S̵u̵b̵S̵,̵a̵l̵l̵E̵l̵i̵m̵S̵,̵a̵l̵l̵D̵i̵s̵t̵S̵,̵a̵l̵l̵S̵h̵i̵f̵t̵S̵,̵e̵x̵I̵n̵t̵r̵o̵S̵,̵e̵x̵D̵u̵a̵l̵S̵,̵e̵x̵D̵u̵a̵l̵R̵e̵v̵S̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵a̵p̵O̵_̵d̵o̵,̵m̵a̵p̵2̵O̵_̵d̵o̵,̵m̵a̵p̵3̵O̵_̵d̵o̵,̵c̵o̵n̵t̵r̵a̵_̵b̵o̵d̵y̵,̵m̵p̵_̵b̵o̵d̵y̵]̵[̲r̲u̲l̲e̲,̲ ̲a̲r̲i̲t̲y̲,̲ ̲b̲o̲d̲y̲,̲ ̲c̲h̲e̲c̲k̲L̲i̲n̲e̲,̲ ̲f̲A̲r̲g̲,̲ ̲t̲A̲r̲g̲,̲ ̲p̲A̲r̲g̲,̲ ̲a̲r̲g̲,̲ ̲i̲d̲e̲n̲t̲S̲,̲ ̲k̲S̲,̲ ̲s̲S̲,̲ ̲d̲n̲S̲,̲ ̲d̲n̲i̲S̲,̲ ̲r̲e̲f̲l̲S̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲S̲u̲b̲S̲,̲ ̲a̲l̲l̲E̲l̲i̲m̲S̲,̲ ̲a̲l̲l̲D̲i̲s̲t̲S̲,̲ ̲a̲l̲l̲S̲h̲i̲f̲t̲S̲,̲ ̲e̲x̲I̲n̲t̲r̲o̲S̲,̲ ̲e̲x̲D̲u̲a̲l̲S̲,̲ ̲e̲x̲D̲u̲a̲l̲R̲e̲v̲S̲,̲ ̲m̲a̲p̲O̲_̲d̲o̲,̲ ̲m̲a̲p̲2̲O̲_̲d̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲3̲O̲_̲d̲o̲,̲ ̲m̲p̲_̲b̲o̲d̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:75:44: warning: This simp argument is unused:
+  mp_body
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵l̵e̵,̵a̵r̵i̵t̵y̵,̵b̵o̵d̵y̵,̵c̵h̵e̵c̵k̵L̵i̵n̵e̵,̵f̵A̵r̵g̵,̵t̵A̵r̵g̵,̵p̵A̵r̵g̵,̵a̵r̵g̵,̵i̵d̵e̵n̵t̵S̵,̵k̵S̵,̵s̵S̵,̵d̵n̵S̵,̵d̵n̵i̵S̵,̵r̵e̵f̵l̵S̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵e̵q̵S̵u̵b̵S̵,̵a̵l̵l̵E̵l̵i̵m̵S̵,̵a̵l̵l̵D̵i̵s̵t̵S̵,̵a̵l̵l̵S̵h̵i̵f̵t̵S̵,̵e̵x̵I̵n̵t̵r̵o̵S̵,̵e̵x̵D̵u̵a̵l̵S̵,̵e̵x̵D̵u̵a̵l̵R̵e̵v̵S̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵a̵p̵O̵_̵d̵o̵,̵m̵a̵p̵2̵O̵_̵d̵o̵,̵m̵a̵p̵3̵O̵_̵d̵o̵,̵c̵o̵n̵t̵r̵a̵_̵b̵o̵d̵y̵,̵m̵p̵_̵b̵o̵d̵y̵]̵[̲r̲u̲l̲e̲,̲ ̲a̲r̲i̲t̲y̲,̲ ̲b̲o̲d̲y̲,̲ ̲c̲h̲e̲c̲k̲L̲i̲n̲e̲,̲ ̲f̲A̲r̲g̲,̲ ̲t̲A̲r̲g̲,̲ ̲p̲A̲r̲g̲,̲ ̲a̲r̲g̲,̲ ̲i̲d̲e̲n̲t̲S̲,̲ ̲k̲S̲,̲ ̲s̲S̲,̲ ̲d̲n̲S̲,̲ ̲d̲n̲i̲S̲,̲ ̲r̲e̲f̲l̲S̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲S̲u̲b̲S̲,̲ ̲a̲l̲l̲E̲l̲i̲m̲S̲,̲ ̲a̲l̲l̲D̲i̲s̲t̲S̲,̲ ̲a̲l̲l̲S̲h̲i̲f̲t̲S̲,̲ ̲e̲x̲I̲n̲t̲r̲o̲S̲,̲ ̲e̲x̲D̲u̲a̲l̲S̲,̲ ̲e̲x̲D̲u̲a̲l̲R̲e̲v̲S̲,̲ ̲m̲a̲p̲O̲_̲d̲o̲,̲ ̲m̲a̲p̲2̲O̲_̲d̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲3̲O̲_̲d̲o̲,̲ ̲c̲o̲n̲t̲r̲a̲_̲b̲o̲d̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:76:2: warning: 'all_goals try rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:79:2: warning: 'all_goals try (split <;> rfl)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2689_C2696/L2693/Dispatcher2693.lean:79:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ATG.PAResearch.L2693.dispatch_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.rule_exact_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.checkLine_outside' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2693.dispatch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.checkLine_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.codeStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.numericProof_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

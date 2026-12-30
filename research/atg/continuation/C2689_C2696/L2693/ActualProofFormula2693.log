@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2693.accepted_numerals_all_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.rejected_numerals_all_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.checkerNat_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.checkerGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.checkD_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.proofD_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.rejectD_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.candidate_consistent_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

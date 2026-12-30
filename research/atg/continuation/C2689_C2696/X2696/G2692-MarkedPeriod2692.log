@@ -1,0 +1,2 @@
+'ATG.G2692.power_eventually' depends on axioms: [propext, Quot.sound]
+'ATG.G2692.marked_period' depends on axioms: [propext, Quot.sound]

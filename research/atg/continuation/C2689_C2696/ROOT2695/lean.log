@@ -1,0 +1,8 @@
+'Census2695.seed_receipt_safety' depends on axioms: [propext, Quot.sound]
+'Census2695.marked_match_transfer' depends on axioms: [propext, Quot.sound]
+'Census2695.duplicate_mask_coherence' depends on axioms: [propext, Quot.sound]
+'Census2695.subroster_all_matches' depends on axioms: [propext, Quot.sound]
+'Census2695.represented_boundary' depends on axioms: [propext, Quot.sound]
+'Census2695.census_count_bound' does not depend on any axioms
+'Census2695.fixed_scale_safety' does not depend on any axioms
+'Census2695.specialized_transport_safe' does not depend on any axioms

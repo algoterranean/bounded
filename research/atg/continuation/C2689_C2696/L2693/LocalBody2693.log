@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2693.arg_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.impArg_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.map2O_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.map3O_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.bind2O_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.body_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

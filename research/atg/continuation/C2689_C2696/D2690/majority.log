@@ -1,0 +1,38 @@
+PrefixMajority2690.lean:127:26: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  simp [Nat.size_zero,̵N̵a̵t̵.̵t̵w̵o̵_̵p̵o̵w̵_̵p̵o̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrefixMajority2690.lean:174:29: warning: This simp argument is unused:
+  decide_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵t̵r̵u̵e̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵]̵[̲h̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲ at hbound ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrefixMajority2690.lean:210:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrefixMajority2690.lean:289:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PrefixMajority2690.lean:289:64: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'D2690.majAcc_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majWord_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majWord_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majWord_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majorityCode_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.countT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.emitT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majAcc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2690.majorityCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

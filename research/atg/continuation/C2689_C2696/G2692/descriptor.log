@@ -1,0 +1,7 @@
+research/atg/continuation/C2689_C2696/G2692/Descriptor2692.lean:43:47: warning: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2692.midpoint_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.slope_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.denominator_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.intercept_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

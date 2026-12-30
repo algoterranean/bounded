@@ -1,0 +1,5 @@
+'PaidMenu2694.capped_mul' depends on axioms: [propext, Quot.sound]
+'PaidMenu2694.capProduct_exact' depends on axioms: [propext, Quot.sound]
+'PaidMenu2694.paid_count_exact' depends on axioms: [propext, Quot.sound]
+'PaidMenu2694.capped_radix' depends on axioms: [propext, Quot.sound]
+'PaidMenu2694.tuple_count' depends on axioms: [propext, Quot.sound]

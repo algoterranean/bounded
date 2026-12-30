@@ -1,0 +1,5 @@
+'ATG.G2692.closed_acc' depends on axioms: [propext, Quot.sound]
+'ATG.G2692.carry_acc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.floor_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2692.inner_jump' depends on axioms: [propext, Classical.choice, Quot.sound]

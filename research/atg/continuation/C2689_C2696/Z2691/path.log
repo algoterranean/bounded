@@ -1,0 +1,5 @@
+'PathFactor2691.independent_receipts' depends on axioms: [Classical.choice]
+'PathFactor2691.infeasible_path_has_empty_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathFactor2691.path_family_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathFactor2691.selector_contradiction' does not depend on any axioms
+'PathFactor2691.hard_path' depends on axioms: [propext, Classical.choice, Quot.sound]

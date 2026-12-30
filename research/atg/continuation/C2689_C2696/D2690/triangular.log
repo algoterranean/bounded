@@ -1,0 +1,4 @@
+'D2690.double_exact' depends on axioms: [propext]
+'D2690.pointwise_exact' depends on axioms: [propext]
+'D2690.pull_exact' depends on axioms: [propext]
+'D2690.compile_exact' depends on axioms: [propext]

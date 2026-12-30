@@ -1,0 +1,6 @@
+'ATG.PaperII.RawGuard2694.decodeCert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2694.raw_pair_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2694.raw_menu_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2694.raw_prefix_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2694.recipe_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawGuard2694.recipe_surj' depends on axioms: [propext, Classical.choice, Quot.sound]

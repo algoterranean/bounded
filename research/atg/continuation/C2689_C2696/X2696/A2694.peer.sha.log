@@ -1,0 +1,14 @@
+NOTE.md: OK
+RawGuard.lean: OK
+PaidMenu.lean: OK
+CrossCodec.lean: OK
+controls.py: OK
+cross_codec.py: OK
+raw.log: OK
+menu.log: OK
+cross-python.log: OK
+cross-lean.log: OK
+verified-controls.log: OK
+cross-code.bits: OK
+cross-input.bits: OK
+cross-cert.bits: OK

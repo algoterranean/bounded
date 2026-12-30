@@ -1,0 +1,3 @@
+'R2689.guardAt_spec' does not depend on any axioms
+'R2689.guard_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.guard_object' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'R2689.padTerm_spec' does not depend on any axioms
+'R2689.pad_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.pad_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.simple_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.count_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.clique_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.clique_pad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.has_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2689.witness_pad' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2693.graphAt_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2693.pairAt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.pairAt_sigma' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2693.leftGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.rightGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.compGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.pairGraph' depends on axioms: [propext, Classical.choice, Quot.sound]

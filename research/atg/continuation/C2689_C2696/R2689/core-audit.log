@@ -1,0 +1,5 @@
+pad.log: 9 principal checks
+board.log: 9 principal checks
+witness.log: 3 principal checks
+guard.log: 3 principal checks
+TOTAL: 24; axiom-free: 2; whitelist PASS

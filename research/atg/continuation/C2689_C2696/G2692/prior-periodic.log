@@ -1,0 +1,15 @@
+'ATG.G2684.carryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2684.quotient_full' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.pair_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2684.upper_irrelevant' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.periodic_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2681_C2688/G2684/Convolve2684.lean:49:37: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2684.addLists_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.counts_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.raw_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.pack_addLists' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.pack_scale' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.conv_product' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.raw_product' depends on axioms: [propext, Quot.sound]

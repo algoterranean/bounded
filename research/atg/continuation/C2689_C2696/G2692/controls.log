@@ -1,0 +1,3 @@
+signed affine accumulator steps 13264 tail descriptors 293 max correction prefix 7
+actual repeated product windows 4809 segment descriptors 55 direct prefix carry labels 767 per-window label bits 43010 example global descriptor bits 7234
+actual repeated-clock marked finite automata periodic checks 40

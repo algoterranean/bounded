@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2693.recD_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.recD_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.actual_rec_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.recD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.precGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2693.actual_PR_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

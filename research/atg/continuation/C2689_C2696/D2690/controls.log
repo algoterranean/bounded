@@ -1,0 +1,6 @@
+symbolic U3 range/prefix checks 411 max coefficient bitwidth 25
+actual full majority address table 16 12 significant size 120 gates 6996
+actual full majority address table 16 15 significant size 150 gates 7246
+actual full majority address table 24 26 significant size 312 gates 9842
+same G candidate 34412 65536
+same G actual unbounded prefix majority 34412 65536 physical samples total 73

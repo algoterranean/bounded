@@ -1,0 +1,22 @@
+research/atg/continuation/C2665_C2672/D2666/SpacedDigits2666.lean:89:39: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2666.repeat_address' depends on axioms: [propext, Quot.sound]
+'D2666.scale_space_bound' depends on axioms: [propext, Quot.sound]
+'D2666.space_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.scale_space_bit' depends on axioms: [propext, Quot.sound]
+'D2666.actual_run_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.space_bound' depends on axioms: [propext, Quot.sound]
+'D2666.scale_space_cons' depends on axioms: [propext]
+'D2666.scale_space_digit' depends on axioms: [propext, Quot.sound]
+'D2666.isolated_digits' depends on axioms: [propext, Quot.sound]
+'D2666.repStep_exact' depends on axioms: [propext, Quot.sound]
+'D2666.repeat_stage' depends on axioms: [propext, Quot.sound]
+'D2666.repeatCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.repeatCode_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.spStep_exact' depends on axioms: [propext, Quot.sound]
+'D2666.stage_exact' depends on axioms: [propext, Quot.sound]
+'D2666.spacedCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.proposal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.proposal_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2666.actual_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
