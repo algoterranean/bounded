@@ -1,0 +1,5 @@
+'R3057.complete_correct' does not depend on any axioms
+'R3057.complete_agrees' depends on axioms: [propext]
+'R3057.sat_output_is_witness' does not depend on any axioms
+'R3057.unsat_no_false_yes' does not depend on any axioms
+'R3057.add_risk_bound' depends on axioms: [propext, Quot.sound]

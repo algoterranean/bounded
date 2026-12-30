@@ -1,0 +1,3 @@
+actual raw IPS cases 4 extension point pairs 256 mutated identity rejects 256 SAT substitution/common zero controls 4 max packed certificate bits 4153
+SAT invalid IPS false-positive extension points 1 of 512
+mock adaptive runs 128 unique teacher queries 768 fresh actual extension tests 641 memo reuse 128 literal refuting points 128

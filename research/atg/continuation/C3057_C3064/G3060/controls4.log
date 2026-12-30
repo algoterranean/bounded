@@ -1,0 +1,20 @@
+one outputs 1 menu 1 proof DAG 26 pruned 2 restricted lines 22 actual raw U bits 678
+two-equal outputs 2 menu 2 proof DAG 133 pruned 4 restricted lines 135 actual raw U bits 5319
+three outputs 3 menu 3 proof DAG 179 pruned 1 restricted lines 31 actual raw U bits 8100
+two-proj-hidden outputs 2 menu 2 proof DAG 90 pruned 2 restricted lines 55 actual raw U bits 3960
+empty-valid outputs 0 menu 2 proof DAG 42 pruned 2 restricted lines 38 actual raw U bits 2484
+native raw checks 45 proof lines 470 pruned prefixes 11 checked restricted lines 281 raw U bits 20541
+actual exclusively pure onehot certificates 360 hints 3672
+actual orthogonal signature mixed ER raw/proof/records 12646 382809 1990
+pure resolution with extension axioms DAG 2649 actual mixed extension rows in ancestry 231
+actual decoder image unit basis 16 affine dimension 15 all-copy affine hull cube exponent 45
+all orthogonal boundary wires active in mixed final ancestry 51
+prefix [(False, False), (False, True), (True, False)] pure boundary 51 image sizes [10, 10, 10] branch counts {'derived': 1000, 'branches': 1000} forbidden sizes [5, 10, 5] prune 1
+prefix [(False, False), (True, False), (True, True)] pure boundary 51 image sizes [10, 10, 10] branch counts {'derived': 1000, 'branches': 1000} forbidden sizes [5, 10, 5] prune 1
+prefix [(False, False, False), (False, False, True), (True, True, False)] pure boundary 51 image sizes [6, 6, 6] branch counts {'derived': 216, 'branches': 216} forbidden sizes [3, 6, 3] prune 1
+prefix [(False, False, False), (True, True, False), (True, True, True)] pure boundary 51 image sizes [6, 6, 6] branch counts {'derived': 216, 'branches': 216} forbidden sizes [3, 6, 3] prune 1
+prefix [(False, False, False, False), (False, False, False, True), (True, True, True, False)] pure boundary 51 image sizes [1, 1, 1] branch counts {'derived': 1, 'branches': 1} forbidden sizes [0, 0, 1] prune 2
+prefix [(False, False, False, False), (False, False, False, True), (True, True, True, True)] pure boundary 51 image sizes [1, 1, 1] branch counts {'derived': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+prefix [(False, False, False, False, False), (False, False, False, False, True), (True, True, True, True, False)] pure boundary 51 image sizes [1, 1, 1] branch counts {'empty': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+prefix [(False, False, False, False, False), (True, True, True, True, False), (True, True, True, True, True)] pure boundary 51 image sizes [1, 1, 1] branch counts {'empty': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+exact full witness extraction 2 static orthogonal boundary 51 max branch labels 1000 vs raw 2251799813685248 {'derived': 2434, 'branches': 2436, 'empty': 2} actual orthogonality reference labels 90

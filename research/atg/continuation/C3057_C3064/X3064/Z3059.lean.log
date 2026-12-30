@@ -1,0 +1,4 @@
+'ATG.C3059.active_decode' does not depend on any axioms
+'ATG.C3059.active_literal' depends on axioms: [propext]
+'ATG.C3059.selected_clause' depends on axioms: [propext]
+'ATG.C3059.lift_unsat' depends on axioms: [propext]

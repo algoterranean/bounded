@@ -1,0 +1,5 @@
+'TensorIPS3063.factor_boolean' depends on axioms: [propext, Quot.sound]
+'TensorIPS3063.cubic_telescoping' depends on axioms: [propext, Quot.sound]
+'TensorIPS3063.select_telescoping' depends on axioms: [propext, Quot.sound]
+'TensorIPS3063.local_piece' depends on axioms: [propext, Quot.sound]
+'TensorIPS3063.no_common_zero' depends on axioms: [Quot.sound]

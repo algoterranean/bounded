@@ -1,0 +1,5 @@
+'ATG.Tail3058.private_tail_unread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tail3058.patch_preserves_probes' depends on axioms: [propext, Quot.sound]
+'ATG.Tail3058.patch_preserves_other_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tail3058.linear_reserve' does not depend on any axioms
+0

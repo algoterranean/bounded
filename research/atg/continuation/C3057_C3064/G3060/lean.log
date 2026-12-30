@@ -1,0 +1,5 @@
+'ATG.OneHot3060.all_false_replicate' depends on axioms: [propext]
+'ATG.OneHot3060.sparse_mem' depends on axioms: [propext, Quot.sound]
+'ATG.OneHot3060.menu_len' depends on axioms: [propext]
+'ATG.OneHot3060.sparse_replicate' depends on axioms: [propext, Quot.sound]
+'ATG.OneHot3060.menu_sound' depends on axioms: [propext, Quot.sound]

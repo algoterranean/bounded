@@ -1,0 +1,3 @@
+'A3062.root_index_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3062.root_index_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3062.polynomial_count_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

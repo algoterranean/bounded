@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3057_C3064/L3061/ScanShape3061.lean:24:4: warning: 'change A.add z (A.succ (A.succ A.zero)) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2781.scanShape3061' depends on axioms: [propext, Classical.choice, Quot.sound]

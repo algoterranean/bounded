@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.resetGrid3061' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

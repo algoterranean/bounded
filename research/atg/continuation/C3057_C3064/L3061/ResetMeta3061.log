@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.resetOriginMeta3061' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.resetLeftMeta3061' depends on axioms: [propext, Quot.sound]
