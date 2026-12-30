@@ -4,11 +4,11 @@ Whether P vs. NP is independent of ZFC is an open problem. In the process of exp
 
 We are sharing these results in the hope that others interested in the questions, and with perhaps more resources, will be able to use the results and tools developed to continue climbing the axiomatic hierarchy to stronger systems; it is our firm belief that P vs. NP is independent of ZFC. 
 
-The current audited formalization contains 16,378 named Lean theorem and lemma declarations across 2,226 research modules. These include supporting lemmas and alternative formulations, not 16,378 distinct research results. The manuscripts and verification ledger distinguish the kernel-checked claims from remaining paper-level arguments. 
+The December 25 audited formalization of the first four papers contains 16,378 named Lean theorem and lemma declarations across 2,226 research modules. These include supporting lemmas and alternative formulations, not 16,378 distinct research results. The manuscripts and verification ledger distinguish the kernel-checked claims from remaining paper-level arguments.
 
 Claims of novelty and significance are deferred to the judgement of the peer review process. 
 
-Generally speaking, the first three pre-prints concern independence using traditional techniques, while the fourth is focused specifically on exploring relationships between computational complexity and algebraic tensor geometry:
+Generally speaking, the first three pre-prints concern independence using traditional techniques, the fourth is focused specifically on exploring relationships between computational complexity and algebraic tensor geometry, and the fifth extends our conditional independence results to stronger systems of bounded arithmetic:
 
 1. **Natural Language Lower Bounds and Trace Independence in Bounded Arithmetic**\
    *We construct a problem for which no algorithm meets a specified fixed-time bound, yet several systems of arithmetic cannot prove that lower bound. We also identify familiar computational problems whose correct evaluation cannot be established in weaker systems.*
@@ -40,6 +40,16 @@ Generally speaking, the first three pre-prints concern independence using tradit
    4. <ins>Compact geometric descriptions do not guarantee efficient computation.</ins> Even testing whether one coefficient of an element in an explicitly specified compact extension tower is nonzero is ModₚP-complete in the ordinary complexity-theoretic proof. Uniformly across small primes, exact retrieval is #P-hard under polynomial-time Turing reductions; efficient general retrieval would imply P = NP. Lean checks the complete exact count-preserving native-verifier-to-geometric-query construction, the polynomial measured bit-pass emitter, and the field-oracle/CRT protocol. The full physical single-tape implementation remains a separate premise of the native complexity-class corollary; the ordinary complexity-theoretic statement is not asserted as unconditional native class completeness in Lean.
    5. <ins>Algebraic complexity can change between models of arithmetic.</ins> We construct an explicit efficiently computable binary sequence with infinite Hankel rank in standard mathematics, but whose literal unary- and binary-index stationary matrix representation sentences hold in a nonstandard model of V⁰ and TV⁰. The corresponding independence is kernel-checked for the precise literal statements; no PV₁ extension is claimed. A proposed change of formal-series relation ideal to that of a translated elliptic curve, u² + u = z³ over 𝔽₂, remains unfinished research, not an established result.
 
+5. **Conditional Independence and Unprovability of P vs. NP in Bounded Arithmetic**\
+   *We identify explicit conditions under which axiomatic systems of increasing strength cannot resolve P vs. NP. In particular, we develop a new method for constructing a model of bounded arithmetic with polynomial induction in which SAT has a deterministic total decision procedure, even if P ≠ NP in standard mathematics.*
+
+   1. <ins>Conditional independence throughout the proper weak trace hierarchies.</ins> If PCM holds (or IO-US, which implies PCM), the specified deterministic polynomial-time SAT total-decision sentence is independent throughout our proper bare V⁰-based and fixed-prime trace hierarchies, including their indicated unions. This does not require assuming P ≠ NP, and does not cover every theory below PV₁.
+   2. <ins>Conditional independence and unprovability in PV₁.</ins> If P ≠ NP and either PCM or IO-US holds, the specified SAT total-decision sentence is independent of PV₁, even when augmented by all true universally quantified quantifier-free statements in the language of polynomial-time functions. Under PCM or IO-US alone, the negation of that sentence is unprovable in the same theory. This extends the conditional result of Paper II to the true universal-open theory.
+   3. <ins>Conditional independence and unprovability under polynomial induction.</ins> We construct a single deterministic SAT decision procedure in a nonstandard model of S₂¹ (Buss's bounded arithmetic with Σ₁ᵇ polynomial induction), augmented by the same true universal-open axioms. The construction assumes the batch residual-certificate premise (BRCP), which supplies joint witness and safe negative certificate coverage. Under BRCP alone, the negation of the SAT total-decision sentence is unprovable; if additionally P ≠ NP, the sentence is independent. This is the principal new model construction of the paper.
+   4. <ins>Conditional independence and unprovability throughout the full Buss hierarchy.</ins> If IO-US and NP = coNP hold, the negated SAT total-decision sentence is unprovable in T₂ (the union of all finite levels of bounded successor induction), even with all true universally closed bounded binary formulas. Assuming additionally P ≠ NP yields independence in that theory. The additional class-collapse assumption NP = coNP is widely disbelieved.
+
+   The four independence claims and three one-sided unprovability corollaries have been checked in Lean in the specified presentations. The SAT total-decision sentence is equivalent to P = NP in standard mathematics; independence is established for the precise native formalization, not every standard-equivalent encoding. PCM, IO-US and BRCP remain unproved additional assumptions; IO-US also implies zero resource-bounded p-measure of NP. No unconditional independence result for P vs. NP in PV₁ or stronger systems is claimed.
+
 **Potential future work:**
 
 1. We identified a Pareto frontier within our constructed resource hierarchy under an explicitly imposed resource-budget constraint. Explore whether an intrinsic tradeoff exists beyond this illustrative constraint. In particular, investigate whether there is an inherent conservation relationship at play. Identify whether there are relationships between this and the No Free Lunch Theorem.
@@ -54,13 +64,14 @@ AI disclosure: Yes.
 
 ---
 
-## Repository and verification status (25 December 2026)
+## Repository and verification status
 
-The description above has been aligned with the scope of the latest checked manuscripts. For exact theorem scope, the audited declaration count, and outstanding proof bridges, please read [VERIFICATION_STATUS.md](VERIFICATION_STATUS.md). The [replication instructions](REPRODUCING.md) describe the pinned Lean verification and PDF rebuild process.
+The description above has been aligned with the scope of the checked manuscripts. For the first four papers, see the December 25 [verification status](VERIFICATION_STATUS.md) for exact theorem scope, audited declaration counts and outstanding proof bridges. The [replication instructions](REPRODUCING.md) describe the pinned Lean verification and PDF rebuild process. For Paper V, see its verification appendix and the [seven-theorem Lean acceptance module](research/atg/continuation/C2465_C2472/ROOT2471/SevenAccepted2471.lean), with [axiom report](research/atg/continuation/C2465_C2472/ROOT2471/seven.log). The December 25 declaration count does not include the subsequent Paper V continuation.
 
-### Four preprints
+### Five preprints
 
 - Paper I: Natural Language Lower Bounds and Trace Independence: [PDF](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_I_Trace_Independence_Rev1079_Expanded_Diagrams.tex)
 - Paper II: Conditional Independence of Conventional SAT Decision: [PDF](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_II_Conditional_SAT_Independence_Rev1079_Expanded_Diagrams.tex)
 - Paper III: Native Trace-Resource Hierarchies: [PDF](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.pdf) | [TeX](papers/PAPER_III_Trace_Resource_Hierarchies_Rev1080_Pareto_Diagram.tex)
 - Paper IV: Tensor Geometry, Computational Complexity and Independence: [PDF](papers/PAPER_IV_Tensor_Geometry_Rev1093_Expanded_Diagrams.pdf) | [TeX](papers/PAPER_IV_Tensor_Geometry_Rev1093_Expanded_Diagrams.tex)
+- Paper V: Conditional Independence and Unprovability of P vs. NP in Bounded Arithmetic: [PDF](papers/PAPER_V_Conditional_Independence_and_Unprovability.pdf) | [TeX](papers/PAPER_V_Conditional_Independence_and_Unprovability.tex)
