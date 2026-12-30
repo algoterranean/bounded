@@ -1,0 +1,3 @@
+'ATG.PaperII.NativeStateSix2949.symbolicRow3005' depends on axioms: [propext]
+'ATG.PaperII.NativeStateSix2949.indexBound3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeStateSix2949.rowExact3005' depends on axioms: [propext, Quot.sound]

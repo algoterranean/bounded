@@ -1,0 +1,4 @@
+'RootColor3004.visible_coloring' depends on axioms: [propext]
+'RootColor3004.bit_coloring_lift' depends on axioms: [propext]
+'RootColor3004.missed_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootColor3004.mixed_sign' depends on axioms: [propext]

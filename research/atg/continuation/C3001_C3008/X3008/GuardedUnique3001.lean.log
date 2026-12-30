@@ -1,0 +1,3 @@
+'R3001.bit_extract' depends on axioms: [propext]
+'R3001.visible_compensation' depends on axioms: [propext, Quot.sound]
+'R3001.outside_on_failed_menu' does not depend on any axioms

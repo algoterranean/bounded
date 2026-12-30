@@ -1,0 +1,2 @@
+factor fixture raw bits 528627 528627 width 185
+{'native_pairs': 63, 'valid_exact_width_assignments': 126, 'nonmember_fixed': 63, 'guard_fixed': 5, 'pad_identity': 9984}

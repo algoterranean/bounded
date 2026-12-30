@@ -1,0 +1,4 @@
+'A3006.signed_to_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3006.query_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3006.packed_to_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3006.packed_signed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

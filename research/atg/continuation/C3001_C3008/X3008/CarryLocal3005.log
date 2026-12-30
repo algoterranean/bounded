@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.scEq3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.inputActual3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryZeroRead3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.blankUpdate3005' depends on axioms: [propext, Classical.choice, Quot.sound]

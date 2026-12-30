@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.carryScanNumeral3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codeRowNumeral3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actionNumeral3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.embedPair3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryAction3005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryDestination3005' depends on axioms: [propext, Classical.choice, Quot.sound]

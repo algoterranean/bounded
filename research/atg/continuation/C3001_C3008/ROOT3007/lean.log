@@ -1,0 +1,4 @@
+'ATG.Involution3007.swap_involutive' depends on axioms: [propext]
+'ATG.Involution3007.swap_preserves_measure' depends on axioms: [propext]
+'ATG.Involution3007.swap_correct_iff_totality' depends on axioms: [propext, Quot.sound]
+'ATG.Involution3007.pad_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,60 @@
+===R3001
+NOTE.md: OK
+GuardedUnique3001.lean: OK
+lean.log: OK
+fixture.py: OK
+controls.log: OK
+===D3002
+NOTE.md: OK
+Advice3002.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===Z3003
+BadRectangle3003.lean: OK
+lean.log: OK
+NOTE.md: OK
+replay.sh: OK
+===G3004
+NOTE.md: OK
+RootColor3004.lean: OK
+Factor3004.lean: OK
+controls.py: OK
+controls.log: OK
+lean.log: OK
+factor.log: OK
+===L3005
+CarryGridStep3005.lean: OK
+CarryLocal3005.lean: OK
+CarryStep3005.lean: OK
+PhysicalTable3005.lean: OK
+RankRetained3005.lean: OK
+RowProjection3005.lean: OK
+CarryGridStep3005.log: OK
+CarryLocal3005.log: OK
+CarryStep3005.log: OK
+PhysicalTable3005.log: OK
+RankRetained3005.log: OK
+RowProjection3005.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+===A3006
+Signed3006.lean: OK
+Binary3006.lean: OK
+Packing3006.lean: OK
+PackTotal3006.lean: OK
+Final3006.lean: OK
+signed.log: OK
+binary.log: OK
+packing.log: OK
+packtotal.log: OK
+final.log: OK
+NOTE.md: OK
+replay.sh: OK
+===ROOT3007
+Involution3007.lean: OK
+controls.py: OK
+controls.log: OK
+lean.log: OK
+NOTE.md: OK

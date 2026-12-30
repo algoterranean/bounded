@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3001_C3008/L3005/CarryGridStep3005.lean:38:4: warning: 'change A.add z (A.succ (A.succ A.zero)) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2781.carrySegment3005' depends on axioms: [propext, Classical.choice, Quot.sound]

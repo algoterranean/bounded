@@ -1,0 +1,3 @@
+'RootColor3004.gcd_split' depends on axioms: [propext]
+'RootColor3004.root_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootColor3004.root_split' depends on axioms: [propext, Classical.choice, Quot.sound]
