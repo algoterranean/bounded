@@ -1,0 +1,9 @@
+NOTE.md: OK
+Residual3124.lean: OK
+Ledger3124.lean: OK
+controls.py: OK
+controls.log: OK
+lean.log: OK
+ledger.log: OK
+prior.log: OK
+replay.sh: OK

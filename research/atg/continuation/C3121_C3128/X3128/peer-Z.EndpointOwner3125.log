@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.boundaryOwner3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.openingOwner3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.afterOpenOwner3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.afterLiteralOwner3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.afterCloseOwner3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

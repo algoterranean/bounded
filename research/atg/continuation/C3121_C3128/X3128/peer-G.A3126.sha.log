@@ -1,0 +1,12 @@
+NOTE.md: OK
+Product3126.lean: OK
+Actual3126.lean: OK
+OneHotRaw3126.lean: OK
+product.log: OK
+actual.log: OK
+raw.log: OK
+controls.py: OK
+controls.log: OK
+prior-core.log: OK
+prior-fallback.log: OK
+replay.sh: OK

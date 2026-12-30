@@ -1,0 +1,3 @@
+controller n 4 trimmed states 14 accepted outputs 4 untrimmed 31
+controller n 9 trimmed states 54 accepted outputs 9 untrimmed overflow65
+actual legal histories 9 physical Q pass 18 invalid Q candidates 4 controller updates 41 menu Val 18 raw Val checks 17 max raw 956754

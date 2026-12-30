@@ -1,0 +1,7 @@
+'ATG.ClaimIndex3122.raw_none_step' depends on axioms: [propext, Quot.sound]
+'ATG.ClaimIndex3122.raw_claim_step' depends on axioms: [propext, Quot.sound]
+'ATG.ClaimIndex3122.gate_none_step' depends on axioms: [propext, Quot.sound]
+'ATG.ClaimIndex3122.gate_claim_step' depends on axioms: [propext, Quot.sound]
+'ATG.ClaimIndex3122.accepted_same_step' depends on axioms: [propext]
+'ATG.ClaimIndex3122.aggregate_collision' does not depend on any axioms
+'ATG.ClaimIndex3122.claim_summary_injective' does not depend on any axioms

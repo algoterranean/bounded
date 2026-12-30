@@ -1,0 +1,26 @@
+'Root3103.gate_clause' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_width' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_project' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_lift' depends on axioms: [propext, Quot.sound]
+'Root3103.marked_extension_iff' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.evalGate_valid' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.evalChain_valid' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.gate_width' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_width' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_project' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_lift' depends on axioms: [propext, Quot.sound]
+'ChainAlias3105.chain_marked_iff' depends on axioms: [propext, Quot.sound]
+research/atg/continuation/C3113_C3120/R3113/LocalProof3113.lean:72:29: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LocalProof3113.core_width' does not depend on any axioms
+'LocalProof3113.core_good' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.marked_framed_iff' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.output_claim' depends on axioms: [propext]
+'LocalProof3113.next_good' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.header_valid' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.extend_width' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.extend_valid' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.extend_project' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.framed_lift' depends on axioms: [propext, Quot.sound]
+'LocalProof3113.framed_project' depends on axioms: [propext, Quot.sound]

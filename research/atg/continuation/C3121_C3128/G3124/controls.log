@@ -1,0 +1,2 @@
+actual ER alias active chains 4 records [12, 16, 25, 49] physical width 4 max proof variable 18 raw lengths [12588, 16332, 26172, 54540] max proof bits 2219
+all-candidate retained factor checks 72 reasons {'core': 16, 'gate': 36, 'ok': 12} bad with valid canonical projection 36 truncated rejects 4 complete original Q 2

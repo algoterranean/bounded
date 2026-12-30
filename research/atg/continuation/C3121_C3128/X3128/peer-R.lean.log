@@ -1,0 +1,8 @@
+'ATG.C3123.complement_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.commutator_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.split_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.top_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.exact_kernel_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.commutator_two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.two_rect_minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3123.strassen_minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

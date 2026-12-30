@@ -1,0 +1,18 @@
+research/atg/continuation/C3121_C3128/G3124/Residual3124.lean:72:90: warning: This simp argument is unused:
+  List.getElem?_eq_getElem hj
+
+Hint: Omit it from the simp argument list.
+  simp_all [litTrue,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵ ̵h̵j̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3121_C3128/G3124/Residual3124.lean:73:88: warning: This simp argument is unused:
+  List.getElem?_eq_getElem hi
+
+Hint: Omit it from the simp argument list.
+  simp_all [litTrue,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵ ̵h̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3124.retained_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3124.retained_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3124.gate_body_iff' depends on axioms: [propext, Quot.sound]
+'G3124.gate_mismatch_bad' depends on axioms: [propext, Quot.sound]

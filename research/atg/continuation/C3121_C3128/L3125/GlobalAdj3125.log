@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.firstClause3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nextClause3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.closeHit3125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.firstPrefixFalse3125' depends on axioms: [propext, Classical.choice, Quot.sound]

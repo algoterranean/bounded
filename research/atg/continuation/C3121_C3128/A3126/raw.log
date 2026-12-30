@@ -1,0 +1,6 @@
+'A3126.pair_clause_mem' depends on axioms: [propext, Quot.sound]
+'A3126.oneHotCNF_width' depends on axioms: [propext, Quot.sound]
+'A3126.raw_onehot_unique' depends on axioms: [propext, Quot.sound]
+'A3126.ones_all_false' depends on axioms: [propext]
+'A3126.ones_unique' depends on axioms: [propext, Quot.sound]
+'A3126.raw_onehot_controller' depends on axioms: [propext, Classical.choice, Quot.sound]

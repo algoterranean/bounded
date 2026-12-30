@@ -1,0 +1,8 @@
+exact native framing controls 255
+actual packet basis transport (2, 2, 2) 1 boolean gate counts 1484 1539 1594 1649 packet bits 237105 267297 290897
+actual packet basis transport (1, 2, 2) 1 boolean gate counts 662 693 724 755 packet bits 98073 111025 120065
+actual packet basis transport (3, 3, 3) 2 det gate counts 229 425 634 830 packet bits 31153 61929 97201
+actual packet basis transport (2, 2, 2) 0 boolean gate counts 12 49 86 123 packet bits 997 5053 9805
+high-degree existing field reused 1572864 field degree 26 transport gates 144
+field identity/covariance/transport pairs 52 exact formal monomial identities 12 Boolean positive witness inverse checks 80 bad inputs rejected 8 max paid packet bits 306737
+exit=0
