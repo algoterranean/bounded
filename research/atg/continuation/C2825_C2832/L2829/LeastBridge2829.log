@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.standardPairExact2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.modelCodedStandard2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastFormulaStandard2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualLeastFormulaPR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualLeastTotalFromHilbert2829' depends on axioms: [propext, Classical.choice, Quot.sound]

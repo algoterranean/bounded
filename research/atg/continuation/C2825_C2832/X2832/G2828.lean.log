@@ -1,0 +1,13 @@
+research/atg/continuation/C2825_C2832/G2828/Laurent2828.lean:65:0: warning: automatically included section variable(s) unused in theorem `ATG.Laurent2828.constant_walk`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.Laurent2828.grad_add' depends on axioms: [propext]
+'ATG.Laurent2828.grad_cancel' depends on axioms: [propext]
+'ATG.Laurent2828.phase_add' depends on axioms: [propext, Quot.sound]
+'ATG.Laurent2828.support_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Laurent2828.transitive_threshold' depends on axioms: [propext]
+'ATG.Laurent2828.constant_walk' does not depend on any axioms
+'ATG.Laurent2828.zero_phase_connected' depends on axioms: [propext, Quot.sound]

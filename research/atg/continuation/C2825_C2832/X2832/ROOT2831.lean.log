@@ -1,0 +1,9 @@
+'AddressDepth2831.parity_append' depends on axioms: [propext]
+'AddressDepth2831.fill_sign' depends on axioms: [propext]
+'AddressDepth2831.fill_preserves_prefix' depends on axioms: [propext]
+'AddressDepth2831.fill_injective_on_length' depends on axioms: [propext]
+'AddressDepth2831.candidate_count_exceeds_deleted' depends on axioms: [propext, Quot.sound]
+'AddressDepth2831.giant_must_exist' depends on axioms: [propext, Quot.sound]
+'AddressDepth2831.giant_complement' does not depend on any axioms
+'AddressDepth2831.residual_expansion' depends on axioms: [propext, Quot.sound]
+'AddressDepth2831.candidate_outside_impossible' depends on axioms: [propext, Quot.sound]

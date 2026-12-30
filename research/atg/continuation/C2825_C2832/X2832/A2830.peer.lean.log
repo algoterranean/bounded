@@ -1,0 +1,7 @@
+'ATG.PaperII.ReadOnce2830.mergeNext_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ReadOnce2830.mergeNext_bound' depends on axioms: [propext]
+'ATG.PaperII.ReadOnce2830.follow_mem' depends on axioms: [propext]
+'ATG.PaperII.ReadOnce2830.mem_follow' depends on axioms: [propext]
+'ATG.PaperII.ReadOnce2830.reject_iff' depends on axioms: [propext]
+'ATG.PaperII.ReadOnce2830.native_reject_reachable' depends on axioms: [propext]
+'ATG.PaperII.ReadOnce2830.frontier_step' does not depend on any axioms

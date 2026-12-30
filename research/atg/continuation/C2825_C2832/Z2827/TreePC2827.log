@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2825_C2832/Z2827/TreePC2827.lean:46:2: warning: unused variable `k`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z2827.restrict_at_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2827.tree_encoding_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2827.checked_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2827.checker_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2827.checker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2827.checker_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.envQuad_PR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.genericMatrixPR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeMatrixPR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codedWitnessPR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastCodedWitnessPR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codedWitnessExists2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastCodedWitnessExists2829' depends on axioms: [propext, Classical.choice, Quot.sound]

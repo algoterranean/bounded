@@ -1,0 +1,4 @@
+'D2826.agree_clause' depends on axioms: [propext]
+'D2826.agree_formula' depends on axioms: [propext]
+'D2826.actual_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2826.articulation_glue' does not depend on any axioms

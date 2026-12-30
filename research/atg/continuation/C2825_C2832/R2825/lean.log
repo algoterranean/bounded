@@ -1,0 +1,7 @@
+'R2825.bits_count' depends on axioms: [propext]
+'R2825.trits_count' depends on axioms: [propext]
+'R2825.bits_complete' depends on axioms: [propext, Quot.sound]
+'R2825.trits_complete' depends on axioms: [propext, Quot.sound]
+'R2825.mixed_complete' depends on axioms: [propext, Quot.sound]
+'R2825.select_sound' depends on axioms: [propext]
+'R2825.select_complete' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.codedFormula_model2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.prefixFormula_model2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastFormula_model2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastModelExists2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastModelUnique2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeLeastTotalIff2829' depends on axioms: [propext, Classical.choice, Quot.sound]

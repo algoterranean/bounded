@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2825_C2832/L2829/BoundedPR2829.lean:29:44: warning: unused variable `hρ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.term_eval_PR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.push_eval_PR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literal_eval_PR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.bounded_eval_PR2829' depends on axioms: [propext, Classical.choice, Quot.sound]
