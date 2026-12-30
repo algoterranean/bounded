@@ -1,0 +1,14 @@
+research/atg/continuation/C2633_C2640/A2638/DegreeBudget.lean:129:22: warning: This simp argument is unused:
+  Good
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵G̵o̵o̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.Degree2638.degree_charge' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.mul_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.good_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.odd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.odd_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.even_good' depends on axioms: [propext, Classical.choice, Quot.sound]

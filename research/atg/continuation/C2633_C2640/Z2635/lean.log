@@ -1,0 +1,5 @@
+'MaxMask2635.max_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxMask2635.actual_max_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxMask2635.standard_max_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxMask2635.max_pack_from_boundary' depends on axioms: [propext]
+'MaxMask2635.actual_maximal_pack' depends on axioms: [propext, Classical.choice, Quot.sound]

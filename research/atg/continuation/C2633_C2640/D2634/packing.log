@@ -1,0 +1,5 @@
+research/atg/continuation/C2633_C2640/D2634/Packing2634.lean:50:40: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2634.flatten_pair' depends on axioms: [propext, Quot.sound]
+'D2634.packed_fields' depends on axioms: [propext, Quot.sound]

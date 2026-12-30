@@ -1,0 +1,139 @@
+'ATG.PAResearch.L2589.degreeGuard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.rowWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.all_failures_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.window_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.windowPrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.no_positive_iff_model_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_window_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2589.standard_not_covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_survivor_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_named_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_PneNP_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_positive_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.noWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_modelTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_covers_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.no_standard_escape_of_PneNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.old_escape_iff_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paidLeastWindow' does not depend on any axioms
+'ATG.PAResearch.L2597.positive_of_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.pair_of_PneNP_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.std_le' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2597.failure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_standard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paidMin' does not depend on any axioms
+'ATG.PAResearch.L2597.guard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.guarded_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_escape_guard_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.mk_eq' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.term_los' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.formula_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.lift_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.step_los' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.ultra_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.joinedTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.joinedMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.finite_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.guard_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_guards_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2633_C2640/L2637/Combined2637.lean:1189:53: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2633_C2640/L2637/Combined2637.lean:1255:48: warning: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L2613.assign_tail' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.assign_inner' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2613.allK_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.capEx_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.counter_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.universal_iff_noCounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.all_paid_universals_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.purePaid' does not depend on any axioms
+'ATG.PAResearch.L2613.actual_truePi1_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.actual_truePi1_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.coverage_body_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.coverage_sentence_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2613.paid_escape_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_satScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_terminalScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_bad_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_verdict_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_numericBad_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_numericGood_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.literalBadMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.literalLeastMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_least_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.actual_least_complement_sigma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.toPureBounded' does not depend on any axioms
+'ATG.PAResearch.L2621.universal_paid_to_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.purePi1_iff_paidUniversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.paid_escape_truePi1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2633_C2640/L2637/Combined2637.lean:1730:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  M.feval (windowEnv M B K) windowD
+in the target expression
+  M.feval (windowEnv M B K) f ∧ M.feval (closedPair M B K) (substF windowTail windowD).neg ↔
+    M.feval (windowEnv M B K) f ∧ ¬Covers M PM K B
+
+M : Arithmetic
+PM : ModelsPA M
+f : DFormula
+s : L2621.Sigma f
+B K : M.α
+⊢ M.feval (windowEnv M B K) f ∧ M.feval (closedPair M B K) (substF windowTail windowD).neg ↔
+    M.feval (windowEnv M B K) f ∧ ¬Covers M PM K B
+'ATG.PAResearch.L2629.badMajorant_eval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_transfer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_excludes_truePi1_positive' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2629.sigma_majorant_of_no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_no_sigma_majorant' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2629.shifted_total' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2629.standard_escape_iff_lt_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.eventual_majorant_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.noSigmaMajorant_iff_unbounded_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_unbounded_sigma_escape' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2629.purePi1_positive_iff_least_outruns' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2633_C2640/L2637/Combined2637.lean:2002:51: error: failed to synthesize
+  OfNat StandardNat.α 2
+numerals are polymorphic in Lean, but the numeral `2` cannot be used in a context where the expected type is
+  StandardNat.α
+due to the absence of the instance above
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2633_C2640/L2637/Combined2637.lean:2002:51: error: failed to synthesize
+  HPow StandardNat.α ℕ StandardNat.α
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'ATG.PAResearch.L2637.denseBound_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637.denseBound_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637.denseBound_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637.power_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637.denseBound_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637.dense_bound_excludes_truePi1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

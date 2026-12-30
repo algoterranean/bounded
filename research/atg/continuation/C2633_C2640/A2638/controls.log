@@ -1,0 +1,5 @@
+literal source extension checks 21168 single-gate tamper rejection 5834 exact fiber counts 1008 positive divisibility exponent 684 actual collision compiler comparisons 1440
+accepted actual arithmetic negative receipt 2 0 2 degree budget 2 raw bits 79 collision bits 2584 native ER proof bits 35
+accepted actual arithmetic negative receipt 5 0 1 degree budget 1 raw bits 3424 collision bits 15130 native ER proof bits 31847
+accepted actual arithmetic negative receipt 5 1 1 degree budget 1 raw bits 2584 collision bits 11821 native ER proof bits 4137
+actual accepted receipts 3 tampered rejected 12 total proof bits 36019 positive-source actual collision witness PASS

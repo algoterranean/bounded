@@ -1,0 +1,7 @@
+research/atg/continuation/C2633_C2640/ROOT2639/QueryUniverse2639.lean:31:45: warning: unused variable `hret`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'QueryUniverse2639.run_reachable' does not depend on any axioms
+'QueryUniverse2639.maximal_old_pack_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueryUniverse2639.covers_and_correct_run' does not depend on any axioms
+'QueryUniverse2639.output_from_local_pack' does not depend on any axioms

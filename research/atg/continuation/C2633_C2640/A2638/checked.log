@@ -1,0 +1,3 @@
+'ATG.Degree2638.Checked.degree_charge' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.Checked.sparse_count_zero' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.Checked.integer_budget_fiber' depends on axioms: [propext, Quot.sound]

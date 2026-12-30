@@ -1,0 +1,5 @@
+actual native Val checks 4096
+hypothetical adaptive histories 32768 steps 10
+distinct verified query rows 190 of 256 pool positions
+YES mask candidates 1984 exact reconstructed oracle runs 32
+strict underpaid query-cover counterexamples 32

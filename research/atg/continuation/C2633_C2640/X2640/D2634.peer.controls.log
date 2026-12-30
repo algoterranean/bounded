@@ -1,0 +1,9 @@
+compiled aligned-block patterns 134 physical row checks 4384
+adaptive actual-code-dependent rounds 4 paid gate cap 258 compact gates 256 total physical row checks 4640
+q 8 b 2 block bits 256 exact NAND cost 648
+q 12 b 2 block bits 4096 exact NAND cost 9292
+q 16 b 3 block bits 65536 exact NAND cost 74544
+q 20 b 3 block bits 1048576 exact NAND cost 1180468
+q 24 b 3 block bits 16777216 exact NAND cost 18875192
+q 32 b 4 block bits 4294967296 exact NAND cost 2416115808
+q 40 b 4 block bits 1099511627776 exact NAND cost 618475487336

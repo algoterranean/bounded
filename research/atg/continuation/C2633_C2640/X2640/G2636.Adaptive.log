@@ -1,0 +1,8 @@
+'ATG.G2636.supported_legal' does not depend on any axioms
+'ATG.G2636.sat_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2636.no_false_accept' does not depend on any axioms
+'ATG.G2636.explore_back' depends on axioms: [propext, Quot.sound]
+'ATG.G2636.explore_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2636.bounded_dictionary_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2636.pooled_span' does not depend on any axioms
+'ATG.G2636.pooled_accept' depends on axioms: [propext, Classical.choice, Quot.sound]

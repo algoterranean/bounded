@@ -1,0 +1,4 @@
+'ReceiptPump2639.growth_iterate' depends on axioms: [propext]
+'ReceiptPump2639.square_paid_of_fixed_growth' depends on axioms: [propext]
+'ReceiptPump2639.stable_growth' depends on axioms: [propext]
+'ReceiptPump2639.floor_root_powers' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'MaskReflection2635.reflected_minimum' does not depend on any axioms
+'MaskReflection2635.mask_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaskReflection2635.tail_reflect' does not depend on any axioms

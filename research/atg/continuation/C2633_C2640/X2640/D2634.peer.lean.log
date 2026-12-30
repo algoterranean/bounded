@@ -1,0 +1,24 @@
+SharedSelect2634.lean:46:48: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵e̵v̵a̵l̵G̵a̵t̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵]̵[̲r̲u̲n̲,̲ ̲e̲v̲a̲l̲G̲a̲t̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SharedSelect2634.lean:65:42: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2634.emitted_xor' depends on axioms: [propext, Quot.sound]
+'D2634.adaptive_paid' depends on axioms: [propext, Quot.sound]
+'D2634.run_length' depends on axioms: [propext, Quot.sound]
+'D2634.run_old' depends on axioms: [propext, Quot.sound]
+'D2634.emitted_nand' depends on axioms: [propext]
+'D2634.emitted_not' depends on axioms: [propext]
+'D2634.emitted_and' depends on axioms: [propext, Quot.sound]
+'D2634.emitted_or' depends on axioms: [propext, Quot.sound]
+'D2634.select_exact' depends on axioms: [propext, Quot.sound]
+Packing2634.lean:50:40: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2634.flatten_pair' depends on axioms: [propext, Quot.sound]
+'D2634.packed_fields' depends on axioms: [propext, Quot.sound]
