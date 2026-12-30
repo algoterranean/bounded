@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2593.matched_raw_clause_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.raw_root_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.decoded_historical_raw_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.decoded_historical_not_sat' depends on axioms: [propext, Classical.choice, Quot.sound]

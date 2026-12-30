@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2597.paidLeastWindow' does not depend on any axioms
+'ATG.PAResearch.L2597.positive_of_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.pair_of_PneNP_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]

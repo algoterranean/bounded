@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2593.fold_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.truthD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.foldInvariant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.actual_fold_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]

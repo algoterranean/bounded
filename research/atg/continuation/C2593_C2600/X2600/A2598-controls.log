@@ -1,0 +1,4 @@
+exact uniform-bijection transitions 768 nonneighbor label preservations 512
+pairwise-disjoint but jointly dependent obstruction PASS
+actual native local subpack attempts 300 verified positives 235 cutoff misses 0 resampling calls 62 all row hits [54, 64, 65, 52, 65]
+independent rank-4 units 1500 uniform density < 1.7341529915832614e-32 and affine-flat codimension >= 1500

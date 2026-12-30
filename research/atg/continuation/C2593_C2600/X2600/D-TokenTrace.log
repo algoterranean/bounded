@@ -1,0 +1,6 @@
+'D2594.scan_name' depends on axioms: [propext, Quot.sound]
+'D2594.scan_literal' depends on axioms: [propext, Quot.sound]
+'D2594.scan_literals' depends on axioms: [propext, Quot.sound]
+'D2594.scan_clause' depends on axioms: [propext, Quot.sound]
+'D2594.scan_db' depends on axioms: [propext, Quot.sound]
+'D2594.native_raw_scan' depends on axioms: [propext, Quot.sound]

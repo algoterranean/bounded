@@ -1,0 +1,2 @@
+'D2594.insert_or' depends on axioms: [propext, Quot.sound]
+'D2594.insert_clause' depends on axioms: [propext, Quot.sound]

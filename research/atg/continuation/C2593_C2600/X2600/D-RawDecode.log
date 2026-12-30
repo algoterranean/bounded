@@ -1,0 +1,4 @@
+'D2594.name_exact' depends on axioms: [propext, Quot.sound]
+'D2594.clause_exact' depends on axioms: [propext, Quot.sound]
+'D2594.formula_exact' depends on axioms: [propext, Quot.sound]
+'D2594.native_parse_tokens' depends on axioms: [propext, Quot.sound]

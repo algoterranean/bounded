@@ -1,0 +1,8 @@
+'ATG.AffineResample2598.add_cancel' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.add_zero' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.add_self' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.recover_of_resample' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.recovered_in_event' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.resample_of_recover' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.preserve_nonneighbor' depends on axioms: [Quot.sound]
+'ATG.AffineResample2598.joint_obstruction' does not depend on any axioms

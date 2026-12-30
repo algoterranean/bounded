@@ -1,0 +1,102 @@
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:30:14: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵T̵B̵o̵u̵n̵d̵,̵r̵e̵a̵d̵y̵,̵h̵p̵o̵s̵,̵h̵A̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲r̲e̲a̲d̲y̲,̲ ̲h̲p̲o̲s̲,̲ ̲h̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:32:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:32:22: warning: This simp argument is unused:
+  ht1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲2̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:34:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:34:24: warning: This simp argument is unused:
+  ht1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:34:28: warning: This simp argument is unused:
+  ht2
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:35:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵b̵a̵d̵o̵k̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:38:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:38:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:40:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:40:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:40:27: warning: This simp argument is unused:
+  ht4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:41:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵b̵a̵d̵o̵k̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/PaidBounds.lean:41:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵b̵a̵d̵o̵k̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2594.tbound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.invariant_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_formed_initial_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

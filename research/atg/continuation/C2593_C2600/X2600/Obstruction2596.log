@@ -1,0 +1,3 @@
+'ATG.G2596.two_pow_square' depends on axioms: [propext, Quot.sound]
+'ATG.G2596.linear_exceeds_log' depends on axioms: [propext, Quot.sound]
+'ATG.G2596.omitted_log' depends on axioms: [propext, Quot.sound]

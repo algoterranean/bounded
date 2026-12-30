@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2597.noWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_modelTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_covers_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.no_standard_escape_of_PneNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.old_escape_iff_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+research/atg/continuation/C2593_C2600/D2594/WordBinding.lean:44:18: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [boolNum,̵h̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/WordBinding.lean:46:18: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵o̵o̵l̵N̵u̵m̵,̵h̵x̵,̵h̵h̵]̵[̲b̲o̲o̲l̲N̲u̲m̲,̲ ̲h̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/WordBinding.lean:75:4: warning: 'change tokenStep (B s) (scan (B s) (ready 0 0 0) (ts.take j)) (wordToken x j) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'D2594.tokens_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.word_token_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.wordTrace_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_wordTrace' depends on axioms: [propext, Classical.choice, Quot.sound]

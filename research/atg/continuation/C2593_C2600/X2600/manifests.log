@@ -1,0 +1,79 @@
+==== R2593 / SHA256SUMS
+NOTE.md: OK
+Fold2593.lean: OK
+Raw2593.lean: OK
+Assignment2593.lean: OK
+Root2593.lean: OK
+Recognizer2593.lean: OK
+fold.log: OK
+raw.log: OK
+assignment.log: OK
+root.log: OK
+recognizer.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
+==== D2594 / SHA256SUMS.txt
+NOTE.md: OK
+FormedScan.lean: OK
+FormedToken.lean: OK
+MaskInsert.lean: OK
+PaidBounds.lean: OK
+PaidParser.lean: OK
+RawDecode.lean: OK
+TokenCount.lean: OK
+TokenTrace.lean: OK
+WordBinding.lean: OK
+bounds.log: OK
+controls.log: OK
+count.log: OK
+formed.log: OK
+mask.log: OK
+paid.log: OK
+raw.log: OK
+scan.log: OK
+trace.log: OK
+word.log: OK
+controls.py: OK
+==== Z2595 / SHA256SUMS
+NOTE.md: OK
+QPayment2595.lean: OK
+lean.log: OK
+==== G2596 / SHA256SUMS
+NOTE.md: OK
+CapTerm2596.lean: OK
+NativeFixture2596.lean: OK
+Obstruction2596.lean: OK
+controls.py: OK
+controls.log: OK
+fixture.log: OK
+lean.log: OK
+obstruction.log: OK
+prior.log: OK
+negative.er.bits: OK
+negative.raw.bits: OK
+positive.raw.bits: OK
+positive.witness.bits: OK
+==== L2597 / SHA256SUMS.txt
+GuardedTruth2597.lean: OK
+PaidEval2597.lean: OK
+PaidGraph2597.lean: OK
+Totalization2597.lean: OK
+eval.log: OK
+guard.log: OK
+paid.log: OK
+total.log: OK
+run.sh: OK
+NOTE.md: OK
+==== A2598 / SHA256SUMS
+NOTE.md: OK
+AffineResample.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+==== ROOT2599 / SHA256SUMS
+OracleDiagonal.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+NOTE.md: OK

@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2593.everyClause_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.accepted_raw_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.raw_count_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.accepted_exact_raw_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'D2594.countCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.rawInit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

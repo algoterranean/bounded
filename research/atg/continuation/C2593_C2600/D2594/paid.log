@@ -1,0 +1,4 @@
+'D2594.boundedStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.bounded_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.rawProducer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_formed_initial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.R2593.clause_only_raw' depends on axioms: [propext]
+'ATG.PAResearch.R2593.literal_only_raw' depends on axioms: [propext]
+'ATG.PAResearch.R2593.clause_assignment_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.literal_assignment_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2593.single_clause_binding' depends on axioms: [propext, Classical.choice, Quot.sound]

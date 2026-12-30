@@ -1,0 +1,5 @@
+'OracleDiagonal2599.QueryTree.replay' depends on axioms: [propext]
+'OracleDiagonal2599.QueryTree.fresh_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleDiagonal2599.QueryTree.preserve_prefix' depends on axioms: [propext, Quot.sound]
+'OracleDiagonal2599.eliminate_all' depends on axioms: [propext, Quot.sound]
+'OracleDiagonal2599.safe_excludes_min' does not depend on any axioms

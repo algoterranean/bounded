@@ -1,0 +1,71 @@
+# A2598 — Affine resampling oracles give actual per-row local subpack success despite exponentially sparse starting acceptance
+
+**Result:** Derive genuine ROOT2583 randomized local subpack coverage (RLSC) for a new explicit semantic sampler source class, with no inverse-polynomial density required under the original uniform assignment distribution. Use ROOT2591's affine conditioning and logarithmic-total-rank quadratic branching, then a constructive Lovász Local Lemma on the remaining affine forbidden flats. The new ingredient is an exact efficiently implementable *linear resampling oracle* relative to a collective row-space dependency condition. It yields inverse-polynomial probability of an actual verified row-containing local subpack on common good seeds. With the same original globally safe checker R, actual ROOT2583 aggregate checker R′ and LFIP-positive physical controller, and its external standard derandomization premise (PromiseBPP=P or hard-E hitting), this suffices for the existing positive BinaryTDec in specified S2PlusExtra, hence conditional independence with standard P≠NP. On this source class the initial success set can be exponentially sparse and have no logarithmic-codimension affine subset, so it goes beyond assuming the old density/spectral sufficient conditions on the original sampler. It does not prove all-source coverage or remove ROOT2583's standard derandomization premise for the *adaptive resampler*, or derive global R safety from usual complexity assumptions. No higher or negative weak-model claim.
+
+Primary source: [Harvey–Vondrák, An Algorithmic Proof of the Lovász Local Lemma via Resampling Oracles](https://www.cs.ubc.ca/~nickhar/papers/LLL/LLL-FOCS.pdf), §I-A1, Algorithm 1, Theorem I.2 (also [arXiv 1504.02044](https://arxiv.org/abs/1504.02044)). We specifically use their resampling-oracle theorem, not a variable-model witness tree bound on arbitrary dependent linear forms. The new contribution is the linear oracle setup, literal native coverage and paid source-specific transfer; no novelty claim for LLL or ordinary bounded-width SAT special cases.
+
+## 1. Actual sufficient source class and affine resampling
+
+After solving explicit affine constraints, parametrize x=z+Vt with free uniform t∈F₂^B. For actual verified source, suppose each remaining forbidden event is a nonempty proper affine flat
+
+    E_i={t:A_i t=b_i}, rank A_i=r_i,
+
+using full independent rows after normalizing, dropping inconsistent forbidden flats, and rejecting rank-zero consistent ones. Let U_i be its row space. Supply an undirected dependency graph G on the s forbidden events with
+
+    U_i ∩ span{U_j : j≠i and j not adjacent to i}=0.
+
+This collective intersection condition is checkable by Gaussian elimination on actual matrices and graph. It is stronger than pairwise trivial intersections, which do not suffice (example below). It holds if, in a latent independent-coordinate system, each event depends on a disjoint set from all its nonneighbors; a common invertible linear coordinate change preserves the structure even when literal forms become dense and use many overlapping original variables.
+
+For fixed i write M_i for stacked nonneighbor rows. Construct a linear L_i:F₂^{r_i}→F₂^B by solving one simultaneous linear system per basis vector e_k:
+
+    A_i L_i e_k=e_k,   M_i L_i e_k=0.
+
+This is feasible exactly under the stated collective row-space condition (full row rank A_i). To see it, restriction of A_i to ker M_i surjects onto F₂^{r_i} iff no nonzero linear functional of A_i vanishes on ker M_i; annihilator (ker M_i)^⊥ equals rowspace M_i. Equivalently no nonzero rowspace(A_i) vector is in rowspace M_i. All solves polynomial in explicit matrix sizes. Conversely any right inverse in ker M_i requires this condition. We only claim exactness for a linear **observation-preserving** resampling update, not all possible non-linear resampling oracles.
+
+The actual oracle is
+
+    t←t+L_i δ,   δ uniform independent in F₂^{r_i}.
+
+If t is uniform conditional on E_i then (t,δ) uniform on E_i×F₂^{r_i}; map to all t′ is a bijection. Explicit inverse is
+
+    δ=A_i t′+b_i,   t=t′+L_i δ.
+
+Indeed A_i t=b_i and both composite identities by field characteristic two. Thus output exactly uniform unconditional. Independently for every nonneighbor j, A_j t′=A_j t since A_j L_i=0; its event truth is unchanged on *each individual tape*, not merely in expectation. These are Harvey–Vondrák's two resampling-oracle conditions. Checking events and initial uniform sampling are ordinary paid polynomial operations. The dependency graph may be conservative (extra edges allowed, making LLL bound stronger).
+
+**Pairwise-obstruction calibration:** U₀=span(e₁), U₁=span(e₂), U₂=span(e₁+e₂) are pairwise disjoint, but U₀ lies in U₁+U₂. With all vertices nonadjacent no observation-preserving right inverse exists: preserving e₂ and e₁+e₂ also preserves e₁, contradicting its resampling. This rules out the tempting pairwise-intersection-only graph test. Actual controls and Lean generic obstruction check this.
+
+## 2. Actual polynomial random tape budget from an LLL promise
+
+Let Δ be maximum graph degree. A simple sufficient symmetric promise is
+
+    2^{−r_i} ≤ 1/[4(Δ+1)]  for each i.
+
+Each consistent flat has exact probability 2^{-r_i} under uniform free t. Set x_i=1/[2(Δ+1)] for every i. Then product of (1−x_j) over ≤Δ neighbors is at least 1−Δ/[2(Δ+1)]≥1/2 by Bernoulli inequality. Hence Pr[E_i]≤x_i∏_{neighbors}(1−x_j), the general LLL criterion used by the cited theorem. This includes Δ=0. Could use a supplied full asymmetric LLL certificate x_i with polynomial expected-resampling bound; the symmetric check avoids hidden real optimization. All conditions testable by integer ranks and graph degree.
+
+Run MaximalSetResample: within each round scan events by a fixed order, resample only occurring events outside the closed neighborhood of previously selected events this round; repeat rounds until no resample possible. Nonneighbor preservation proves correct independence interface. Theorem I.2 gives expected number of oracle calls
+
+    O((Σ_i x_i/(1−x_i))(Σ_i log(1/(1−x_i))))=O(s²)
+
+since x_i≤1/2. Choose one fixed large exterior constant C and truncate after C(s+1)^2 oracle calls; by Markov inequality successful termination probability at least 1/2. The constant from the theorem can be absorbed into exterior sampler code. Initial B bits plus one uniform fixed-width B-bit block per possible oracle call (only consume first r_i bits, ignore rest) is polynomial in explicit input and row m. All event scans, linear algebra, repeated round overhead and final actual Val/subpack checks are polynomial at the cap, even on malformed presentations or mismatched LLL assumptions. The routine is always total. It never falsely reports success: verify output against original raw inclusion predicate. Failure below promise is not a certificate of UNSAT, and a missing presentation cannot be treated as a negative.
+
+## 3. Incorporate low-rank quadratic branching and generate actual RLSC
+
+For each fixed actual legal roster generator G and infinite P neighborhood S, suppose one fixed FP source parser/producer supplies for every occurrence at infinitely many common m∈S one of the following actual data:
+- a verified complete subpack containing that occurrence (e.g. a fixed FP producer of actual negative singleton receipt checked by original R; positive witnesses allowed); or
+- explicit affine constraints and arbitrary low-total-polar-rank quadratic equations plus affine forbidden flats on a paid parameter word. An FP output map from parameter words satisfying all supplied equations and avoiding forbidden flats emits a genuinely verified subpack containing the occurrence. This includes literal generated marked CNF encodings with known XOR/AND auxiliaries; the complete actual output/receipt/occurrence check must hold, not just one desired witness bit. Require at least one consistent branch whose remaining forbidden flats have the collective graph and symmetric LLL condition above.
+
+Use ROOT2591's actual Gaussian/radical branch construction: total polar rank R=O(log m), enumerate 2^R assignments to row-space linear forms, solve original affine equations then resulting affine restrictions of all quadratics. A consistent branch has exact coset parameterization; restrict remaining forbidden flats to its free coordinates and normalize; rank-zero consistent event means branch is impossible, inconsistent event removed. For each branch check supplied (or computed) graph and rank LLL condition; if it passes, run resampler on that coset. Since at least one passes on each good source row, choose first passing branch (no unknown witness test needed). This is polynomial branching and per-branch linear algebra. Alternatively choose a random branch index (cost extra factor 2^R still inverse-poly). A branch satisfying the checked LLL conditions necessarily contains a valid parameter point; output map plus actual verification ensures genuine subpack. If no branch qualifies, fail safely. Quadratic branching may make original affine solution density or initial full predicate density exponentially small; we work in its conditional free coordinates, not the original ambient word.
+
+One fixed actual random subpack producer chooses an occurrence index uniformly from next-power-of-two row index range (out-of-range fails), then runs above branch/source producer for that row. At a good m with s₀ explicit roster occurrences, each valid row selected with probability ≥1/(2s₀). Its specified direct producer succeeds, or capped resampler succeeds with probability ≥1/2. Every occurrence thus has probability ≥1/(4s₀) of literal checked inclusion. Since s₀ polynomial in unary m for fixed roster, this is ROOT2583 RLSC with one exponent on the same common seeds. No uniform distribution on witnesses required; no assumption any one attempt covers all rows. This is a structural source premise, not a generic consequence of standard P≠NP. Negative rows still require actual receipt production or other actual accepted subpack; LLL proves existence, not negative completeness. In practice one may attempt both positive source parser and negative mechanism and test all outputs; selecting among a fixed finite number costs another constant factor.
+
+ROOT2583 repeats independent tapes polynomially many times, verifies all outputs, uses standard promise derandomization/hard-E hitting to find a covering list on cofinal good seeds. Positive-priority aggregate R′ checks raw literal occurrence, complete old R receipts and exact residual equality; any fixed first-hit conflict with represented Val witness transports to an old R conflict by actual paid native projection/lift and fixed unary scan. Original global safety excludes these local conflicts, yielding A2582 LFIP and the actual C2471 positive model. We have **not** independently derived derandomization for this adaptive resampler from small-bias: its acceptance event on entire tape of resampling random blocks may have complicated spectrum. Do not conflate the easy source-constraint spectra with the adaptive sampler's checked output event. Main unsolved tasks remain general source coverage and original safety under credible premises.
+
+## 4. Exponentially sparse source class genuinely outside old starting-density condition
+
+Independent s disjoint rank-r blocks (r≥2 fixed), each forbids exactly zero in its own block. Graph Δ=0, full collective condition and LLL probability bound hold. Uniform acceptance density (1−2^{−r})^s is exponentially small in s, although a solution exists and polynomial capped resampling succeeds with constant probability. Even allowing a common invertible linear coordinate mixing does not change density or codimension geometry.
+
+Moreover any affine flat L contained in acceptance must project to each block in a proper affine subspace (full block would include forbidden zero). Hence for each block some nonzero linear functional supported on that block is constant on L. Their supports are disjoint and the functionals independent. Therefore codim L≥s. This excludes logarithmic-codimension subflat conditions when s grows polynomially, and the exponential density itself excludes an inverse-poly-mean pointwise minorant g≤1_accept. The Fourier norm of the full acceptance indicator is [2(1−2^{−r})]^s by independent products, exponential too. This is a concrete reason the new dynamic sampler can supply RLSC even where earlier spectral/dense algorithms are not justified by their original tape conditions (not a hardness claim against those methods when one changes the source parameterization). For independent disjoint blocks direct witness selection also easy; overlapping chain of events in latent coordinates and dense invertible mix fixtures demonstrate actual resampling beyond literal disjoint supports.
+
+## 5. Verification and limitations
+
+AffineResample.lean eight audited Std lemmas (one axiom-free): exact Boolean-XOR translation, conditioned-source×random-delta inverse identities, recovered point in selected event, nonneighbor preservation, and collective obstruction to right-inverse with all nonneighbor observations fixed. The finite uniformity consequence follows from checked explicit bijection; row-space linear duality, cited algorithmic LLL theorem and asymptotic/model assembly are external mathematical arguments. Native controls construct dense invertible mixing, check actual affine kernel/rank/right-inverse systems, exhaustive conditioned-uniform bijections, actual native Q.val XOR auxiliary encoding of affine forbidden clauses. Capped local sampler branches to actual known contradictory singleton R receipt for one row. Verified 768 exact uniform-bijection transitions, 512 pointwise nonneighbor observations, pairwise-vs-collective counterexample, 300 local subpack attempts (235 marked positive witnesses, 65 genuine simple negative receipts, zero cutoff misses, 62 resample calls, every occurrence hit), 1,500 independent rank-4 units exact exponential density bound and proved codimension obstruction. Finite controls calibrate source, not evidence every actual roster has such presentation. No push.

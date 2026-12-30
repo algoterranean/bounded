@@ -1,0 +1,80 @@
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:55:12: warning: This simp argument is unused:
+  Nat.max_eq_right h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵N̵a̵t̵.̵m̵a̵x̵_̵e̵q̵_̵r̵i̵g̵h̵t̵ ̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:152:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:152:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:155:20: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:155:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:155:29: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:157:20: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:157:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:157:29: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:158:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2593_C2600/D2594/FormedToken.lean:158:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2594.packTerms_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.insertT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.tokenCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+'ATG.QPayment2595.core_gap_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.core_gap_exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.standard_paid_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.standard_paid_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.standard_guard_noPay_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.higher_paid_Q_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.paidCap_formula_exact' depends on axioms: [propext]
+'ATG.QPayment2595.paidQ_formula_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.emb_length' does not depend on any axioms
+'ATG.QPayment2595.emb_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.cofinal_cap_exact' does not depend on any axioms
+'ATG.QPayment2595.cofinal_Q_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.cofinal_Q_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.mono_formula_sem' depends on axioms: [propext]
+'ATG.QPayment2595.mono_actual_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.QPayment2595.Q_standard' depends on axioms: [propext, Quot.sound]
