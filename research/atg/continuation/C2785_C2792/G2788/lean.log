@@ -1,0 +1,7 @@
+'ATG.PaperII.Edge2788.scan_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.boundary_or_timeout' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.raw_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.marked_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.bad_impossible' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.scan_miss' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.boundary' depends on axioms: [propext, Quot.sound]

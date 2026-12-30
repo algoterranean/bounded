@@ -1,0 +1,9 @@
+'Z2787.tails_to_domains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.finite_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.nonprincipal_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.all_hulls_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.universal_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.finite_simConstraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.translator_iff_ultrahulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.countermodel_not_principal' depends on axioms: [propext, Quot.sound]
+exit=0

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.order_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normal_bound_order_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.order_transfer_boundAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.order_transfer_boundEx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.order_transfer_negAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.order_transfer_negEx' depends on axioms: [propext, Classical.choice, Quot.sound]

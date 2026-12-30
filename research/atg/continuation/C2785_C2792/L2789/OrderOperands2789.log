@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.order_operand_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.arbitrary_order_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

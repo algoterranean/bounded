@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.arbitrary_ex_intro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.exists_bounded_truth_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normMatrixBound2789' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normProv_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.norm_positive_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normHBL3_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

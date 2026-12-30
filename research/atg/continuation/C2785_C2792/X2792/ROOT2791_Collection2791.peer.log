@@ -1,0 +1,5 @@
+'Collection2791.wrong_first_impossible' does not depend on any axioms
+'Collection2791.no_trace_collection' does not depend on any axioms
+'Collection2791.physical_bound_fails' depends on axioms: [propext, Quot.sound]
+'Collection2791.correct_total_forces_timeout' does not depend on any axioms
+exit=0

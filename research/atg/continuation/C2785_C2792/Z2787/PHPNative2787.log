@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2785_C2792/Z2787/PHPNative2787.lean:83:44: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵php_semantic_unsat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z2787.pigeon_clause_mem' depends on axioms: [propext]
+'Z2787.collision_clause_mem' depends on axioms: [propext, Quot.sound]
+'Z2787.php_semantic_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.php_raw_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.php_raw_legal' depends on axioms: [propext, Quot.sound]
+'Z2787.phpReceipt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.plusProof_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2787.oldProof_transport' does not depend on any axioms
+'Z2787.explicit_php_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]

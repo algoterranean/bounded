@@ -1,0 +1,2 @@
+'R2785.recap_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2785.canonicalDec_size' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'A2790.exact_special' depends on axioms: [propext]
+'A2790.outside_exact' depends on axioms: [propext]
+'A2790.preserve_positive' depends on axioms: [propext]
+'A2790.standard_disjoint' does not depend on any axioms
+'A2790.preserve_standard' depends on axioms: [propext]

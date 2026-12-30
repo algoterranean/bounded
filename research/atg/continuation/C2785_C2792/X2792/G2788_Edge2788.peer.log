@@ -1,0 +1,10 @@
+'ATG.PaperII.Edge2788.scan_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.boundary_or_timeout' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.raw_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.marked_delete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.bad_impossible' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.scan_miss' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Edge2788.boundary' depends on axioms: [propext, Quot.sound]
+exit=0
+126 actual raw width-truncating witness projections; native code 446167 bits, two genuine first terminals 17/17, trace bits 5604/5874; actual wrong NO/valid child YES, five selector negative controls + first edge index; 1093 exhaustive timeout/sign paths.
+controls exit=0

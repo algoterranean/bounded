@@ -1,0 +1,4 @@
+'R2785.signed_race_correct' depends on axioms: [propext]
+'R2785.internally_complete_has_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2785.omitted_forces_ambient_unsound' does not depend on any axioms
+exit=0

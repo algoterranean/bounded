@@ -1,0 +1,7 @@
+research/atg/continuation/C2785_C2792/D2786/Timeout2786.lean:21:24: warning: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2786.no_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2786.no_early_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2786.planted_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
