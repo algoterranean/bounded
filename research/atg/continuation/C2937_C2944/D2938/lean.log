@@ -1,0 +1,6 @@
+'ATG.SafePortfolio2938.orbit_mono' does not depend on any axioms
+'ATG.SafePortfolio2938.orbit_add' depends on axioms: [propext]
+'ATG.SafePortfolio2938.compare_orbits' depends on axioms: [propext]
+'ATG.SafePortfolio2938.absorb_clock' depends on axioms: [propext, Quot.sound]
+'ATG.SafePortfolio2938.nand_clauses' does not depend on any axioms
+'ATG.SafePortfolio2938.greedy_viable' does not depend on any axioms

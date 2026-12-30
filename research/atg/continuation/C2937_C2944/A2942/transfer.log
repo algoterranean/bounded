@@ -1,0 +1,5 @@
+research/atg/continuation/C2937_C2944/A2942/GlobalTransfer2942.lean:17:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A2942.quadratic_clock' depends on axioms: [propext, Quot.sound]
+'A2942.global_transport' does not depend on any axioms

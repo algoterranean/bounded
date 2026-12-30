@@ -1,0 +1,5 @@
+'R2937.chosen_yes' depends on axioms: [propext]
+'R2937.no_batch_valid' depends on axioms: [propext, Quot.sound]
+'R2937.first_valid' depends on axioms: [propext, Quot.sound]
+'R2937.repeated_failure' depends on axioms: [propext, Quot.sound]
+'R2937.timeout_width' depends on axioms: [propext, Quot.sound]

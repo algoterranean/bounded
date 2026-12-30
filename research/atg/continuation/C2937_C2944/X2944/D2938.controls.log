@@ -1,0 +1,4 @@
+actual native sound partial candidate 4 input length 0 round 4 elapsed 2 trace bits 219 sign True
+actual native sound partial candidate 7 input length 6 round 8 elapsed 8 trace bits 1431 sign False
+out-of-window legal formula all three partial codes timeout
+actual native XOR inversion 8 NAND gates 2048 gate-assignment checks 192 prefix lift/projections, max raw bits 1587 8 exactly recovered

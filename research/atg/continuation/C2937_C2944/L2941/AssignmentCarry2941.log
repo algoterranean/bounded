@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.markedAssignmentRange2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.assignmentIndex2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.assignmentAdvance2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryZeroBits2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryOneBits2941' depends on axioms: [propext, Classical.choice, Quot.sound]

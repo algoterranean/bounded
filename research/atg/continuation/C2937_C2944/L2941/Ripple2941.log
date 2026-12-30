@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.prependCases2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.lowerOnes_step2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rippleEval2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualRipple2941' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+{'F_assignments': 1024, 'forward': 8, 'G_assignments': 8192, 'reverse': 8, 'genuine_initial_Q': 32, 'NO_first_third_fails': 8, 'native_negative_checks': 9216, 'YES_first_second_fails': 8}
+physical nonlinear inverse block 3 gates, copied f gate block 4 gates, distinct raw keys, both orientations

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.markedUnaryExists2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.physicalQFields2941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.physicalQWindow2941' depends on axioms: [propext, Classical.choice, Quot.sound]
