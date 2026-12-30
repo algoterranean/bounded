@@ -1,0 +1,15 @@
+'ATG.PAResearch.NativeBinder3189.termRename3189' depends on axioms: [propext]
+'ATG.PAResearch.NativeBinder3189.formulaRename3189' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.NativeBinder3189.bindShape3189' does not depend on any axioms
+'ATG.PAResearch.NativeBinder3189.bindStep3189' does not depend on any axioms
+'ATG.PAResearch.L2781.terminalShape3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3185_C3192/L3189/Horizon3189.lean:17:52: warning: unused variable `hZ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.headCrop3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.headRetain3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boundShapeExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boundStepExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.bodyExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.staticTransport3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.recordExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]

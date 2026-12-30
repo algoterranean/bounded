@@ -1,0 +1,5 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3185_C3192/L3189/Horizon3189.lean:17:52: warning: unused variable `hZ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.headCrop3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.headRetain3189' depends on axioms: [propext, Classical.choice, Quot.sound]

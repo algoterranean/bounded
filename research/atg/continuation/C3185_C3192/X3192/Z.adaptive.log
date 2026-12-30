@@ -1,0 +1,4 @@
+adaptive inverse exact partitions 11731 n=1..26
+n 100 prime-power marginals 35 min/max adaptive samples 36 47 full prefix baseline 99
+n 1000 prime-power marginals 193 min/max adaptive samples 360 415 full prefix baseline 999
+n 10000 prime-power marginals 1280 min/max adaptive samples 2721 2986 full prefix baseline 9999

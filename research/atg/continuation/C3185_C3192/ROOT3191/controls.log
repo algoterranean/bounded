@@ -1,0 +1,12 @@
+actual odd-field forced common basis exchange (1, 2) 1
+p,blocks 3 1 n 13 exact ranks base/ext 17 14 detector 7 restriction rows 2743
+generic unguarded basis/ratio/detector (6, 6, 6, 0)
+p,blocks 3 2 n 26 exact ranks base/ext 34 28 detector 14 restriction rows 19760
+generic unguarded basis/ratio/detector (12, 12, 12, 0)
+p,blocks 3 3 n 39 exact ranks base/ext 51 42 detector 21 restriction rows 64233
+generic unguarded basis/ratio/detector (18, 18, 18, 0)
+p,blocks 5 1 n 19 exact ranks base/ext 25 20 detector 11 restriction rows 7999
+generic unguarded basis/ratio/detector (10, 10, 10, 0)
+p,blocks 5 2 n 38 exact ranks base/ext 50 40 detector 22 restriction rows 59432
+generic unguarded basis/ratio/detector (20, 20, 20, 0)
+high nonbase ratio general certificate n22,k23 (20, 20, 20, 0)

@@ -1,0 +1,4 @@
+two-round actual Q checks 534
+candidate states 7 dense code bits 176913 elapsed 7 header bits 24
+actual raw families 42 SAT/UNSAT 28 14 actual physical histories 84
+alias Val projections 372 actual outer Q checks 2736 winning branch/challenge pairs 152 max packet bits 4722

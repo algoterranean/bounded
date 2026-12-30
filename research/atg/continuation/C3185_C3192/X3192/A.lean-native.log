@@ -1,0 +1,8 @@
+'A3190.actual_yes_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3190.last_yes_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual yes fiber raw 81 assign width 2 valid assignments 1 old trace 239 clock 5 bridge gates 5 actual resolution lines 17 bridge raw bits 802 ER bits 687
+actual yes fiber raw 30 assign width 1 valid assignments 0 old trace 137 clock 5 bridge gates 1 actual resolution lines 5 bridge raw bits 139 ER bits 139
+actual yes fiber raw 108 assign width 2 valid assignments 0 old trace 293 clock 5 bridge gates 7 actual resolution lines 23 bridge raw bits 1216 ER bits 981
+actual yes fiber raw 105 assign width 3 valid assignments 2 old trace 287 clock 5 bridge gates 6 actual resolution lines 20 bridge raw bits 1126 ER bits 895
+actual yes fiber raw 132 assign width 4 valid assignments 4 old trace 341 clock 5 bridge gates 7 actual resolution lines 23 bridge raw bits 1492 ER bits 1037
+actual old Q fiber checks 68 actual Val circuit checks 34 proof miter 5

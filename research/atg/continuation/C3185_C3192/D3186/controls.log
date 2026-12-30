@@ -1,0 +1,7 @@
+actual anti split raw 0 source equations 5 normalized 16 shape (48, 48, 49) threshold 80 invertible binary slice count 23 square+padded (52, 52, 52) mask 26 F2 SAT True
+actual anti split raw 6 source equations 8 normalized 26 shape (78, 78, 80) threshold 131 invertible binary slice count 40 square+padded (83, 83, 83) mask 43 F2 SAT False
+actual anti split raw 15 source equations 10 normalized 34 shape (102, 102, 106) threshold 173 invertible binary slice count 51 square+padded (109, 109, 109) mask 54 F2 SAT True
+actual anti split raw 30 source equations 14 normalized 48 shape (144, 144, 150) threshold 245 invertible binary slice count 73 square+padded (153, 153, 153) mask 76 F2 SAT False
+actual anti split raw 45 source equations 16 normalized 56 shape (168, 168, 176) threshold 287 invertible binary slice count 87 square+padded (179, 179, 179) mask 90 F2 SAT True
+actual anti split raw 33 source equations 11 normalized 38 shape (114, 114, 120) threshold 195 invertible binary slice count 59 square+padded (123, 123, 123) mask 62 F2 SAT True
+actual binary source checks 24 all-false normalized equations 218 actual invertible blocks 218 supplied GF4 6 F2 positive 4 standard F2 negative 2 actual padded invertible/witness 12 max dense bits 5735339

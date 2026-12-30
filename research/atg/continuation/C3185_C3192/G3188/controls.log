@@ -1,0 +1,3 @@
+original F3 packet 2 2 {'gates': 335, 'degree': 29, 'field': 6, 'minor': 1, 'rows': [1], 'cols': [0]} bits 9320 actual F9 common zero
+original F3 packet 6 7 {'gates': 13599, 'degree': 462, 'field': 9, 'minor': 6, 'rows': [0, 1, 2, 3, 4, 5], 'cols': [0, 1, 2, 3, 4, 5]} bits 674348 actual F9 common zero
+actual extension identity points 3 actual supplied F9 common zero 2 quadratic irreducibility checks 9 max packet bits 674348

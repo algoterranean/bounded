@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.boundShapeExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boundStepExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.bodyExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]

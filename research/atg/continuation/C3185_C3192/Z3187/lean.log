@@ -1,0 +1,6 @@
+'ATG.Collision3187.minor_zero' depends on axioms: [propext, Quot.sound]
+'ATG.Collision3187.b_no_rankOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Collision3187.a_rankOne_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Collision3187.a_scalar_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Collision3187.pos_down' depends on axioms: [propext]
+'ATG.Collision3187.positive_edge' depends on axioms: [propext]

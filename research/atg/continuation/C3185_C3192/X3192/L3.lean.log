@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.readyInit3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyIndExact3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boundedReadyInduction3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyAttach3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyAdvance3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.prefixFailedInduction3189' depends on axioms: [propext, Classical.choice, Quot.sound]

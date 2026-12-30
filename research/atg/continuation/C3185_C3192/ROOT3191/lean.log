@@ -1,0 +1,7 @@
+'ATG.OddPrime3191.odd_telescope_three' depends on axioms: [propext]
+'ATG.OddPrime3191.odd_telescope_five' depends on axioms: [propext]
+'ATG.OddPrime3191.karatsuba' depends on axioms: [propext, Quot.sound]
+'ATG.OddPrime3191.split_plus' depends on axioms: [propext, Quot.sound]
+'ATG.OddPrime3191.split_minus' depends on axioms: [propext, Quot.sound]
+'ATG.OddPrime3191.generic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OddPrime3191.restricted_degree_gap' depends on axioms: [propext, Quot.sound]

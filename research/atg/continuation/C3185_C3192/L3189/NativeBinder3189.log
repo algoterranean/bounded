@@ -1,0 +1,4 @@
+'ATG.PAResearch.NativeBinder3189.termRename3189' depends on axioms: [propext]
+'ATG.PAResearch.NativeBinder3189.formulaRename3189' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.NativeBinder3189.bindShape3189' does not depend on any axioms
+'ATG.PAResearch.NativeBinder3189.bindStep3189' does not depend on any axioms

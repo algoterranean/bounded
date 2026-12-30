@@ -1,0 +1,7 @@
+'TwoSigns3185.restricted_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSigns3185.choose_sign_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSigns3185.winning_NO_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSigns3185.winning_YES_unsat' depends on axioms: [propext]
+'TwoSigns3185.strategies_decide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSigns3185.two_round_certificate' depends on axioms: [propext]
+'TwoSigns3185.restriction_counterexample' does not depend on any axioms

@@ -1,0 +1,6 @@
+degree 1 actual rank-one slice lines A [(0, 0, 1), (1, 0, 0)] B []
+degree 2 actual rank-one slice lines A [(0, 0, 1), (1, 0, 0)] B []
+degree 3 actual rank-one slice lines A [(0, 0, 1), (1, 0, 0)] B []
+degree 4 actual rank-one slice lines A [(0, 0, 1), (1, 0, 0)] B []
+degree 5 actual rank-one slice lines A [(0, 0, 1), (1, 0, 0)] B []
+literal rank4 collision binary coordinates A 100000000000001010000010000 B 011111111111101111111111110 exact projective slice rank controls 2862

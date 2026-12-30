@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.acceptPrefix3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.terminalAccept3189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.terminalReject3189' depends on axioms: [propext, Classical.choice, Quot.sound]

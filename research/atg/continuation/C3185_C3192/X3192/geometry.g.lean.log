@@ -1,0 +1,8 @@
+research/atg/continuation/C3185_C3192/G3188/OddCorrection3188.lean:6:52: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.OddCorrection3188.inverse_correction' depends on axioms: [propext]
+'ATG.OddCorrection3188.telescope' depends on axioms: [propext]
+'ATG.OddCorrection3188.diagonal_product' depends on axioms: [propext]
+'ATG.OddCorrection3188.diagonal_correction' depends on axioms: [propext]
+'ATG.OddCorrection3188.assembly' depends on axioms: [propext]

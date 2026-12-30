@@ -1,0 +1,1 @@
+actual exact rank family F3/F9 13 14 detector rank 7 native packet {'gates': 192226, 'degree': 966, 'field': 10, 'minor': 6, 'rows': [0, 1, 2, 3, 4, 5], 'cols': [0, 1, 2, 3, 4, 5]} bits 12456984 actual GF9 common zero, one paid large field evaluation and packet roundtrip PASS

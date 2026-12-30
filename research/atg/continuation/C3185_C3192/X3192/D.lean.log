@@ -1,0 +1,7 @@
+'ATG.Anti3186.real_gate' depends on axioms: [propext]
+'ATG.Anti3186.anti_gate' does not depend on any axioms
+'ATG.Anti3186.anti_link' does not depend on any axioms
+'ATG.Anti3186.add_bad_residual' depends on axioms: [propext]
+'ATG.Anti3186.mul_bad_residual' depends on axioms: [propext]
+'ATG.Anti3186.eq_bad_residual' depends on axioms: [propext]
+'ATG.Anti3186.cancel_offblock' does not depend on any axioms
