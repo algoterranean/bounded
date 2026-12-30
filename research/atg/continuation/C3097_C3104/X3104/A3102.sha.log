@@ -1,0 +1,14 @@
+NOTE.md: OK
+Affine3102.lean: OK
+Matrix3102.lean: OK
+Source3102.lean: OK
+affine.log: OK
+matrix.log: OK
+source.log: OK
+controls.py: OK
+controls.log: OK
+prior-paperii.log: OK
+prior-rank.log: OK
+prior-core.log: OK
+prior-fallback.log: OK
+replay.sh: OK

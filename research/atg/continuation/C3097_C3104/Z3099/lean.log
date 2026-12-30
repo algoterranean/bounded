@@ -1,0 +1,4 @@
+'ATG.C3099.pad_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3099.rect_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3099.cert_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3099.cert_minor' depends on axioms: [propext, Classical.choice, Quot.sound]

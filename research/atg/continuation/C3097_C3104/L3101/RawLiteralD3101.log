@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.rawTokenAppExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.windowAppExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalDExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalAppExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]

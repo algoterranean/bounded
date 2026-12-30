@@ -1,0 +1,2 @@
+'G3100.actual_alias_lift_retract' depends on axioms: [propext, Quot.sound]
+'G3100.actual_alias_invalid_core' depends on axioms: [propext, Quot.sound]

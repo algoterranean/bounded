@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.prefixHitDExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.prefixHitAppExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

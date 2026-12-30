@@ -1,0 +1,6 @@
+'Alias3097.width_append' depends on axioms: [propext]
+'Alias3097.header_width' depends on axioms: [propext]
+'Alias3097.literal_bound' depends on axioms: [propext, Quot.sound]
+'Alias3097.clause_bound' depends on axioms: [propext, Quot.sound]
+'Alias3097.project_header' depends on axioms: [propext, Quot.sound]
+'Alias3097.lift_header' depends on axioms: [propext, Quot.sound]

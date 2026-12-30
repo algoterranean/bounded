@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.chronoDExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.chronoAppExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

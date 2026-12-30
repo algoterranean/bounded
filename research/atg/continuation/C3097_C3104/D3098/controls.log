@@ -1,0 +1,1 @@
+actual alias native states 233 header bits 24 lex candidate signs [(0, 0), (1, 0), (1, 1)] Q-validity [(False, False), (True, False), (True, True)] prior raw alias and physical packet change True frozen-old-packet canonical query wrong True native Q checks 9 allocation fibers [6, 6, 6, 6, 6, 6]

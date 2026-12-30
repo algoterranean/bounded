@@ -1,0 +1,3 @@
+actual native semantic-strip states 748 raw→canonical checks 247 literal Val projection/lift checks 358 max prep elapsed 136 header bits 24
+actual composed alias replay states 831 native Q checks 15 canonical sequence invariant True actual sign growth [0, 0, 0] [1, 1, 0] [1, 1, 1]
+first raw lengths 63 87 111 135 first real elapsed 123 147 168 192 final original Q checks all pass; earlier actual raw/history deliberately changed

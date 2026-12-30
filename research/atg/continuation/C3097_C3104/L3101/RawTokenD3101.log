@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.nTermEval3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codeBitDExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawTokenDExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.phaseRowExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tokenRowExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.threePhaseExact3101' depends on axioms: [propext, Classical.choice, Quot.sound]

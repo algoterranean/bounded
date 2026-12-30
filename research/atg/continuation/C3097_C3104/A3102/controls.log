@@ -1,0 +1,1 @@
+native affine menu evaluations 24 actual adaptive updates 486 exact map/point tests 96 rejected affine updates 2 native Q 12 raw Val checks 18 history descriptors 6 max raw 869847 positive [(1, 1), (2, 1)] SAT/no affine hit [(1, 2), (1, 3), (2, 2), (2, 3)]

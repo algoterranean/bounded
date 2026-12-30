@@ -1,0 +1,8 @@
+'ATG.Replay3098.composed_signs' does not depend on any axioms
+'ATG.Replay3098.composed_key_prefix_signs' depends on axioms: [propext]
+'ATG.Replay3098.patch_first_key' depends on axioms: [propext]
+'ATG.Replay3098.value_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Replay3098.value_prefix_lt' depends on axioms: [propext, Quot.sound]
+'ATG.Replay3098.first_increase_rank' depends on axioms: [propext, Quot.sound]
+'ATG.Replay3098.witness_lift' does not depend on any axioms
+0

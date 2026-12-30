@@ -1,0 +1,5 @@
+'Root3103.gate_clause' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_width' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_project' depends on axioms: [propext, Quot.sound]
+'Root3103.extension_lift' depends on axioms: [propext, Quot.sound]
+'Root3103.marked_extension_iff' depends on axioms: [propext, Quot.sound]

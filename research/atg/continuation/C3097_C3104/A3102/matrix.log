@@ -1,0 +1,17 @@
+research/atg/continuation/C3097_C3104/A3102/Matrix3102.lean:23:12: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [hx̵,̵h̵y]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3097_C3104/A3102/Matrix3102.lean:23:15: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  simp [hx,̵h̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3102.columnEval_zero' depends on axioms: [propext, Quot.sound]
+'A3102.columnEval_xor' depends on axioms: [propext, Quot.sound]
+'A3102.matrix_update_preserves' depends on axioms: [propext, Quot.sound]
