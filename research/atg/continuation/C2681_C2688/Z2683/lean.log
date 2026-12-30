@@ -1,0 +1,13 @@
+'AffineWidth2683.syndrome_factor_equal' does not depend on any axioms
+'AffineWidth2683.quotient_glue' depends on axioms: [Classical.choice]
+'AffineWidth2683.quotient_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineWidth2683.pivot_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineWidth2683.ordinary_resolvent_sound' does not depend on any axioms
+'AffineWidth2683.ternary_length' depends on axioms: [propext, Quot.sound]
+'AffineWidth2683.ternary_cover' depends on axioms: [propext, Quot.sound]
+'AffineWidth2683.par_append' depends on axioms: [propext]
+'AffineWidth2683.par_perm' depends on axioms: [propext]
+'AffineWidth2683.pair_zero' depends on axioms: [propext]
+'AffineWidth2683.combine_rows' depends on axioms: [propext]
+'AffineWidth2683.affine_certificate_unsat' depends on axioms: [propext]
+'AffineWidth2683.glue' depends on axioms: [propext, Classical.choice, Quot.sound]

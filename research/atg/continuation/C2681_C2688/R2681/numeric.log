@@ -1,0 +1,5 @@
+'R2673.wire_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.op_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.net_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.circuit_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.numeric_clique' depends on axioms: [propext, Classical.choice, Quot.sound]

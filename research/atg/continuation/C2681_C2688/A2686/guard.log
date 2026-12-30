@@ -1,0 +1,6 @@
+'ATG.PaperII.IndexedGuard2686.pair_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IndexedGuard2686.menu_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.IndexedGuard2686.menu_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IndexedGuard2686.guard_paid_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IndexedGuard2686.verified_clock' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.IndexedGuard2686.recipeGuard_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

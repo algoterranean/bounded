@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2685.tagU_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.tagB_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.lookup_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.map2_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.branch2_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.termStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.canonTerm_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

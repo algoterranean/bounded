@@ -1,0 +1,17 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/FormulaPR2685.lean:43:52: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/FormulaPR2685.lean:43:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/FormulaPR2685.lean:51:50: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/FormulaPR2685.lean:51:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ATG.PAResearch.L2685.eqStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.formStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.canonForm_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.termPrimcodable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.formulaPrimcodable' depends on axioms: [propext, Classical.choice, Quot.sound]

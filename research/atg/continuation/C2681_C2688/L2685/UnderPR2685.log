@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2685.liftN_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.instAny_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.nextSub_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.liftFormula_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

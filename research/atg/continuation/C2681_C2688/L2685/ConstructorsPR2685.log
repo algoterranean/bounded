@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2685.term_decode_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.form_decode_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.var_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.add_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.eq_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.imp_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.all_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

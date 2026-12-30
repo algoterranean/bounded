@@ -1,0 +1,8 @@
+research/atg/continuation/C2681_C2688/L2685/TermSubExact2685.lean:36:40: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  simp [h̵v̵,̵substT, ̲gnumTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2685.termSubStep_exact' depends on axioms: [propext, Quot.sound]

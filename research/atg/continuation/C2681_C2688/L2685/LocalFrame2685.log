@@ -1,0 +1,17 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/LocalFrame2685.lean:30:45: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵O̵p̵t̵i̵o̵n̵.̵b̵i̵n̵d̵_̵s̵o̵m̵e̵,̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲O̲p̲t̲i̲o̲n̲.̲b̲i̲n̲d̲_̲s̲o̲m̲e̲,̲ ̲P̲r̲o̲d̲.̲s̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/L2685/LocalFrame2685.lean:30:54: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [̵O̵p̵t̵i̵o̵n̵.̵b̵i̵n̵d̵_̵s̵o̵m̵e̵,̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲O̲p̲t̲i̲o̲n̲.̲b̲i̲n̲d̲_̲s̲o̲m̲e̲,̲ ̲P̲r̲o̲d̲.̲f̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2685.decodeCons_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.decodePrev_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.codeStep_PR_of_line' depends on axioms: [propext, Classical.choice, Quot.sound]

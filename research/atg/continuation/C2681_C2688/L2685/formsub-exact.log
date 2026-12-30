@@ -1,0 +1,44 @@
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:90:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [children, ̲h1̵,̵h̵2, ̲lookup]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:95:25: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵i̵l̵d̵r̵e̵n̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵l̵o̵o̵k̵u̵p̵,̵h̵s̵]̵[̲c̲h̲i̲l̲d̲r̲e̲n̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:95:28: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵i̵l̵d̵r̵e̵n̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵l̵o̵o̵k̵u̵p̵,̵h̵s̵]̵[̲c̲h̲i̲l̲d̲r̲e̲n̲,̲ ̲h̲1̲,̲ ̲h̲3̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:100:27: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵i̵l̵d̵r̵e̵n̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵l̵o̵o̵k̵u̵p̵,̵h̵s̵]̵[̲c̲h̲i̲l̲d̲r̲e̲n̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:100:30: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵i̵l̵d̵r̵e̵n̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵l̵o̵o̵k̵u̵p̵,̵h̵s̵]̵[̲c̲h̲i̲l̲d̲r̲e̲n̲,̲ ̲h̲1̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/FormSubExact2685.lean:100:33: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵i̵l̵d̵r̵e̵n̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵l̵o̵o̵k̵u̵p̵,̵h̵s̵]̵[̲c̲h̲i̲l̲d̲r̲e̲n̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲l̲o̲o̲k̲u̲p̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2685.child_decreases' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2685.formSubStep_exact' depends on axioms: [propext, Quot.sound]

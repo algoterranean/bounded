@@ -1,0 +1,13 @@
+#!/bin/bash
+set -e
+B=$PWD; D=$B/research/atg/continuation/C2681_C2688/L2685
+H=$B/../recovered-cache/unpacked/seven-2417/olean
+C=$B/research/atg/continuation/C2641_C2648/L2645
+U=$B/research/atg/continuation/C2673_C2680/L2677
+L=$B/research/atg/continuation/C2665_C2672/L2669
+MP=$(find "$B/.replication/mathlib4/.lake" -path '*/build/lib/lean' -type d | paste -sd:)
+export LEAN_PATH="$D:$U:$L:$C:$H:$MP"
+for n in "$@"; do
+  "$B/../toolchains/lean-4.26.0-linux/bin/lean" -j1 -o "$D/$n.olean" "$D/$n.lean" > "$D/$n.log" 2>&1 || { grep -E 'error:|depends on axioms' "$D/$n.log"; exit 1; }
+  grep -E 'error:|depends on axioms' "$D/$n.log"
+done

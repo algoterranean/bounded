@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2685.termSubStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.substTermNum_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.substTerm_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

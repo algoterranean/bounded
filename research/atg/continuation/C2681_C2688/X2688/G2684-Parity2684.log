@@ -1,0 +1,4 @@
+'ATG.G2684.scan_inverse' depends on axioms: [propext]
+'ATG.G2684.inverse_scan' depends on axioms: [propext]
+'ATG.G2684.scan_linear' depends on axioms: [propext]
+'ATG.G2684.leading_zero_inert' does not depend on any axioms

@@ -1,0 +1,10 @@
+variable-upper monoid exact range controls 288
+reverse OR parity states 3 complete table 16 12 compact gates 14847
+forward/back parity states 6 complete table 16 12 compact gates 65228
+forward/back reset flip states 10 complete table 16 12 compact gates 211424
+reverse OR parity states 3 complete table 16 15 compact gates 15666
+forward/back parity states 6 complete table 16 15 compact gates 72108
+forward/back reset flip states 10 complete table 16 15 compact gates 235790
+same G candidate 166652 262144
+actual same G three responses 166652 262144
+complete marked tables 6 sampled physical checks 96

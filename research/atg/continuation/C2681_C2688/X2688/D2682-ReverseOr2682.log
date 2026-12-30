@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/D2682/ReverseOr2682.lean:1:0: error: unknown module prefix 'Mathlib'
+
+No directory 'Mathlib' or file 'Mathlib.olean' in the search path entries:
+/tmp/tmp.ZV5nEFG3LB
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean

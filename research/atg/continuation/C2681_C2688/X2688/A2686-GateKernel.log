@@ -1,0 +1,24 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/A2686/GateKernel.lean:24:83: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵x̵,̵h̵y̵,̵h̵s̵]̵[̲h̲y̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/A2686/GateKernel.lean:24:86: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵x̵,̵h̵y̵,̵h̵s̵]̵[̲h̲x̲,̲ ̲h̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2681_C2688/A2686/GateKernel.lean:24:89: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵x̵,̵h̵y̵,̵h̵s̵]̵[̲h̲x̲,̲ ̲h̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PaidGate2686.flip_eval' does not depend on any axioms
+'ATG.PaperII.PaidGate2686.and_gate_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaidGate2686.selected_row_exact' depends on axioms: [propext, Quot.sound]

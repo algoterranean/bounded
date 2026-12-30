@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2685.inductionSentence_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.equalitySub_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.allShift_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.allElim_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.exIntro_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

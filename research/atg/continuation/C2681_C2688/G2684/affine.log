@@ -1,0 +1,5 @@
+'ATG.G2684.second_exact' does not depend on any axioms
+'ATG.G2684.affine_forces_polar' depends on axioms: [propext]
+'ATG.G2684.mixed_polar' depends on axioms: [propext, Quot.sound]
+'ATG.G2684.affine_space_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2684.outer_nonzero_injective' depends on axioms: [propext, Quot.sound]

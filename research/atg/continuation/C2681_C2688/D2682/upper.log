@@ -1,0 +1,5 @@
+'D2682.prod_append' does not depend on any axioms
+'D2682.block_exact' depends on axioms: [propext]
+'D2682.leBlock_exact' depends on axioms: [propext]
+'D2682.marked_split' does not depend on any axioms
+'D2682.cascade_exact' does not depend on any axioms

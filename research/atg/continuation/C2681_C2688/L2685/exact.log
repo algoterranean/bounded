@@ -1,0 +1,387 @@
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:35:15: warning: This simp argument is unused:
+  List.getElem?_eq_getElem
+
+Hint: Omit it from the simp argument list.
+  simp [lookup,L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵,̵ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:60:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵tagU, ̲gnumTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:64:14: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:64:16: warning: This simp argument is unused:
+  h'
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵'̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:65:40: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  simp [h̵v̵,̵gnumTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:69:21: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵', ̲h'', ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:69:23: warning: This simp argument is unused:
+  h'
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h',̵h̵''̵, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:69:26: warning: This simp argument is unused:
+  h''
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h',h̵'̵'̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:69:30: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:69:39: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:23: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵', ̲h'', ̲h3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:25: warning: This simp argument is unused:
+  h'
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h',̵h̵''̵, ̲h3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:28: warning: This simp argument is unused:
+  h''
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h', ̲h'̵'̵,̵h̵3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:32: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h', ̲h'',h̵3̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:35: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:75:44: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:25: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵', ̲h'', ̲h3, ̲h4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:27: warning: This simp argument is unused:
+  h'
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h',̵h̵''̵, ̲h3, ̲h4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:30: warning: This simp argument is unused:
+  h''
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:34: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h', ̲h'', ̲h3̵,̵h̵4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:37: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h', ̲h'', ̲h3,h̵4̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:40: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:87:49: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:97:20: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵]̵[̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:97:22: warning: This simp argument is unused:
+  h'
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:97:25: warning: This simp argument is unused:
+  h''
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:97:29: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:97:32: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵'̵,̵h̵'̵'̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲'̲,̲ ̲h̲'̲'̲,̲ ̲h̲3̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:132:17: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵1, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:132:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp only [h,h̵1̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:132:22: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:132:31: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:144:19: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵1, ̲h2, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:144:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1̵,̵h̵2, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:144:24: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1,h̵2̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:144:27: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:144:36: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:21: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵1, ̲h2, ̲h3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1̵,̵h̵2, ̲h3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:26: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1, ̲h2̵,̵h̵3, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:29: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1, ̲h2,h̵3̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:32: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:150:41: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:23: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵h̵1, ̲h2, ̲h3, ̲h4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:25: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1̵,̵h̵2, ̲h3, ̲h4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:28: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1, ̲h2̵,̵h̵3, ̲h4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:31: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1, ̲h2, ̲h3̵,̵h̵4, ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:34: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp only [h, ̲h1, ̲h2, ̲h3,h̵4̵,̵ ̲if_false, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:37: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:156:46: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:160:18: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:160:20: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲2̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:160:23: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲3̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:160:26: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/L2685/CanonicalExact2685.lean:160:29: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵,̵h̵3̵,̵h̵4̵]̵[̲h̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲3̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2685.termStep_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2685.formStep_exact' depends on axioms: [propext, Quot.sound]

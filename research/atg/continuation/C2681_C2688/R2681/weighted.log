@@ -1,0 +1,7 @@
+'R2681.maskTerm_spec' depends on axioms: [propext, Quot.sound]
+'R2681.mask_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2681.mask_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2681.mask_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2681.goodBank_spec' depends on axioms: [propext, Quot.sound]
+'R2681.weighted_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2681.weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

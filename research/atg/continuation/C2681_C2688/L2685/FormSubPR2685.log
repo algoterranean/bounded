@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2685.children_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.formSubEq_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.formSubStep_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.formSubNum_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2685.substForm_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

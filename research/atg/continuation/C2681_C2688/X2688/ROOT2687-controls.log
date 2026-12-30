@@ -1,0 +1,4 @@
+alias/constant actual proof 463 restricted 296 all extension cases [2, 1, 2, 1, 1, 1] weakens 1 relative proof 189 bad raw bits 871 relative records 4
+actual refutations 48 input bits 61740 restricted bits 27229 extension case counts [472, 77, 160, 27, 27, 101] weakening 25
+relative transport proof bits 15456 actual bad raw bits 108552 relative resolution records 288
+ambient-positive anchored row proof 187 bad raw bits 865 records 4

@@ -1,0 +1,3 @@
+actual raw Val assignments 3284 DP cases 67 DP unsat 28 actual resolution records 251 native ER bits 9360
+actual DP EF conversions and truncated rejections 5 total selected converted EF bits 35969
+actual affine instances 24 GF2 zero-row/one-rhs certificates 11 literal backdoor/affine-tree interfaces 5

@@ -1,0 +1,26 @@
+research/atg/continuation/C2681_C2688/ROOT2687/Restriction2687.lean:70:35: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [h̵m̵,̵evalAtom, ̲evalReduced]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/ROOT2687/Restriction2687.lean:72:39: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [hm̵,̵h̵r, ̲evalAtom, ̲evalReduced, ̲evalClause]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2681_C2688/ROOT2687/Restriction2687.lean:72:42: warning: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  simp [hm,h̵r̵,̵ ̲evalAtom, ̲evalReduced, ̲evalClause]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Restriction2687.literal_commutes' depends on axioms: [propext]
+'Restriction2687.reduce_correct' depends on axioms: [propext]
+'Restriction2687.emitted_record_bound' depends on axioms: [propext, Quot.sound]
+'Restriction2687.folded_extension_correct' depends on axioms: [propext]
+'Restriction2687.anchored_satisfiability_iff' does not depend on any axioms

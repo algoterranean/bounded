@@ -1,0 +1,4 @@
+'R2673.ordinary_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.derives_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.ordinary_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2673.arithmetic_clique' depends on axioms: [propext, Classical.choice, Quot.sound]

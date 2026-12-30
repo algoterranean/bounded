@@ -1,0 +1,5 @@
+weighted.log: 7 principal checks
+object.log: 4 principal checks
+ordinary.log: 4 principal checks
+numeric.log: 5 principal checks
+TOTAL: 20; axiom-free: 0; whitelist PASS
