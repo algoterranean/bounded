@@ -1,0 +1,18 @@
+# L2581 — complete finite numerical bounds and deterministic search for historical native SAT Bad
+
+The objective is arbitrary-model PA equivalence, not standard truth alone. Prior L2573 gave total numeric Boolean graphs for each actual historical bounded local checker. This cycle bounds their remaining witness searches.
+
+## Verified core
+- NumericLength2581 proves x<2^k iff its k-step halving quotient is zero in arbitrary genuine PA, by literal induction, using the independent arithmetic power graph and quotient/remainder arithmetic. Hence length≤k implies x<2^k. Previous L2573 assignment length bound gives exact numerical assignment search below 2^(input marked length+2).
+- RecordBounds2581 extracts q,b≤marked decision code length and n=marked input length minus one, plus the exact physical trace bit length: the actual rank prefix plus (t+1) times the fixed native decision row size, plus marker. Derives monotonicity. These are actual firstRecord/static formula consequences, not assumed external bounds.
+- TerminalFinite2581 proves actual NumericTerminal equivalent to finite arithmetic search over state count q, rank width b, elapsed t and marked record Z, with q,b≤|code|, t≤T=(n+2)^d, Z<2^traceSize(|code|,|code|,n,T). The paid original clock witness is eliminated/reconstructed via L2549. Existence of a truthful terminal on marked one implies separate static validity, so valid-code witness need not be searched in the universal no-Bad sentence.
+- SatScan2581 constructs actual literal deterministic arithmetic Boolean scan of all numerical assignment candidates under the independent exponent bound and proves total and unique exact SAT truth graph in arbitrary PA.
+- TerminalScan2581 constructs four nested deterministic Boolean scans over the exact finite q,b,t,Z ranges, using the actual compiled firstRecord graph. The scans are independent arithmetic recursion, not an existential truth oracle.
+
+- TerminalTotal2581 supplies all metadata to the four nested scans using actual literal arithmetic length and power graphs, discharges invalid zero, and proves exact total Boolean graph for each YES or NO terminal.
+- BadGraph2581 combines actual marker, SAT, YES-terminal and NO-terminal Boolean graphs, proves exact semantic equivalence to NumericBad, uniquely determines the output in every genuine PA model, and proves literal arithmetic PA_NoBad (some code and positive degree have no marked bad input) equivalent to the historical PA_TDec. Separate static validity is derivable, not assumed. The seven modules give an exact internal finite deterministic arithmetic evaluation of the historic native bad-input relation.
+
+## Verification and scope
+All prior relevant modules rebuilt on restored pinned archive and Mathlib (43 replay receipts, including overlapping paths). All seven new modules passed Lean 4.26.0 with 20 explicitly audited declarations; none depends on sorryAx. Replay in order via run.sh: NumericLength2581, RecordBounds2581, TerminalFinite2581, SatScan2581, TerminalScan2581, TerminalTotal2581, BadGraph2581. replay-prior.sh rebuilds required earlier modules; run it first as applicable. The graph is defined by composition of primitive-recursive arithmetic operations and internally finite scans; a separate universal coding of the PR schema or conventional TM compiler is not asserted. New graph uses actual internal power, length and finite linear scans; these bounds may be extremely large, and no polynomial-time decision algorithm is claimed. Historical native decision machine grammar is retained. Independent conventional Turing machine simulation/equivalence remains a separate task. No PA-positive model, opposite PA models, or PA independence is established.
+
+Local outputs only; no commit or push.

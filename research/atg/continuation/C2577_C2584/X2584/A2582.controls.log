@@ -1,0 +1,3 @@
+Native first-match verdict checks 112 negative literal Val conflicts excluded 84
+Global-safety violations and prefix-stability checks 14
+Whole-roster equality unavailable while finite prefix covers all rows 19

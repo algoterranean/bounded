@@ -1,0 +1,6 @@
+'DenseTape2583.select_left' depends on axioms: [propext, Quot.sound]
+'DenseTape2583.select_right' depends on axioms: [propext, Quot.sound]
+'DenseTape2583.accumulated_margin' depends on axioms: [propext, Quot.sound]
+'DenseTape2583.positive_leaf' depends on axioms: [propext, Quot.sound]
+'DenseTape2583.common_seed' depends on axioms: [propext, Quot.sound]
+'DenseTape2583.accepted_output' depends on axioms: [propext, Quot.sound]

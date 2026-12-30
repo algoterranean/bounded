@@ -1,0 +1,3 @@
+'Subpack2583.aggregate_missing_covered' does not depend on any axioms
+'Subpack2583.aggregate_conflict' does not depend on any axioms
+'Subpack2583.row_union_budget' depends on axioms: [propext, Quot.sound]

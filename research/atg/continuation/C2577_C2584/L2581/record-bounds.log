@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2581.actual_code_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_terminal_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

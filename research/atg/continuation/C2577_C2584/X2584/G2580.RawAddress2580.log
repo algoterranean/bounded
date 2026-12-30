@@ -1,0 +1,4 @@
+'ATG.G2580.Raw.literal_len' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.Raw.literal_stream_len' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.Raw.clause_len' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.Raw.boundary_bit' depends on axioms: [propext, Quot.sound]

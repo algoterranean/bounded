@@ -1,0 +1,3 @@
+'ATG.G2580.DFS.dfs_full_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.DFS.dfs_none' depends on axioms: [propext]
+'ATG.G2580.DFS.first_left_dfs' depends on axioms: [propext, Quot.sound]

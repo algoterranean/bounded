@@ -1,0 +1,5 @@
+'D2578.rangeCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.tripleCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.foldCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.weakCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.tautCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

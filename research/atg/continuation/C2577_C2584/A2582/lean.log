@@ -1,0 +1,7 @@
+'ATG.LocalFirstHit2582.firstHit_extends' depends on axioms: [propext]
+'ATG.LocalFirstHit2582.firstHit_observed' depends on axioms: [propext]
+'ATG.LocalFirstHit2582.firstHit_exists' depends on axioms: [propext]
+'ATG.LocalFirstHit2582.finite_pick' depends on axioms: [propext, Quot.sound]
+'ATG.LocalFirstHit2582.covered_fixed_stage' depends on axioms: [propext, Quot.sound]
+'ATG.LocalFirstHit2582.first_negative_safe' does not depend on any axioms
+'ATG.LocalFirstHit2582.relaxed_stage_truth' does not depend on any axioms

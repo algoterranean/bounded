@@ -1,0 +1,2 @@
+'D2578.packedWeak_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.packedTaut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

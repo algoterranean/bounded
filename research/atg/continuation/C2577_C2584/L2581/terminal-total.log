@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2581.traceSizeT_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminalScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

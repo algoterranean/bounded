@@ -1,0 +1,5 @@
+'D2578.formed_weakening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.formed_tautology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.formed_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.literalOKT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.extCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

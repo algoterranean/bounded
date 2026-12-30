@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/G2580/LocalReceipt2580.lean:88:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/G2580/LocalReceipt2580.lean:97:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.G2580.unit_resolve' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.res_step_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.local_parent_resolve' depends on axioms: [propext, Quot.sound]
+'ATG.G2580.fourReceipt_exact' depends on axioms: [propext, Quot.sound]
