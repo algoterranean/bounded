@@ -1,0 +1,5 @@
+'Z2899.lookup_mem' depends on axioms: [propext]
+'Z2899.extension_valid' depends on axioms: [propext]
+'Z2899.extension_agrees' depends on axioms: [propext]
+'Z2899.replay_agrees' depends on axioms: [propext]
+'Z2899.herbrand_valid_selection' depends on axioms: [propext]

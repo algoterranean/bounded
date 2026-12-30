@@ -1,0 +1,10 @@
+actual Boolean wrong-first attack 4/4; true derivative2, fake0
+native SAT Boolean-only n 2 false-claim accept 3 of 4
+native SAT Boolean-only n 3 false-claim accept 7 of 8
+native SAT Boolean-only n 4 false-claim accept 15 of 16
+native SAT Boolean-only n 5 false-claim accept 31 of 32
+native SAT Boolean-only n 6 false-claim accept 63 of 64
+native SAT reused uniform field challenge accepts 11 of 11
+optimal adaptive fresh physical attack UNSAT wrong first max 112 of 256 union bound 128
+optimal adaptive fresh physical attack SAT max 112 of 256 union bound 128
+nonzero degree≤2 root mass checks 1330

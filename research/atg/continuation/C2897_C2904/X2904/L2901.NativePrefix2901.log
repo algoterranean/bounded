@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.rawFailureExists2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.finiteRawPatch2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawMajorantToNative2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.infiniteRawWindows2901' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.stagePR2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawWindowPR2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.stageCofinal2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.uniformBudget2901' depends on axioms: [propext]
+'ATG.PAResearch.L2781.uniformFailureMajorant2901' depends on axioms: [propext, Classical.choice, Quot.sound]

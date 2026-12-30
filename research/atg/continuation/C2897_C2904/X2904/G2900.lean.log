@@ -1,0 +1,20 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2897_C2904/G2900/Seed2900.lean:5:37: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2897_C2904/G2900/Seed2900.lean:14:35: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2897_C2904/G2900/Seed2900.lean:14:45: warning: unused variable `hN`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2897_C2904/G2900/Seed2900.lean:15:5: warning: unused variable `hx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2897_C2904/G2900/Seed2900.lean:15:16: warning: unused variable `hy`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Seed2900.residue_class' depends on axioms: [propext, Quot.sound]
+'ATG.Seed2900.preimages' depends on axioms: [propext, Quot.sound]
+'ATG.Seed2900.bad_children' depends on axioms: [propext, Quot.sound]
+'ATG.Seed2900.step_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Seed2900.margin' depends on axioms: [propext, Quot.sound]

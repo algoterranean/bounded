@@ -1,0 +1,5 @@
+honest gates 7765 circuit bits 361510 seed bits 9 P_exact 1 Boolean-only acceptance=2/2
+zero gates 5408 circuit bits 241981 seed bits 9 P_exact 31/256 Boolean-only acceptance=2/2
+wrong gates 8307 circuit bits 389166 seed bits 9 P_exact 31/256 Boolean-only acceptance=2/2
+false zero-root on satisfiable native CNF rejects all seeds
+adaptive two round physical circuit 6021 gates 270872 bits 64 exact bit seeds, 2 malformed rejected

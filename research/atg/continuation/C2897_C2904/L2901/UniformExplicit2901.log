@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.uniformExplicitRaw2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.patchedWindowPR2901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.explicitNativeGuard2901' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'Z2899.score_balanced' depends on axioms: [propext, Quot.sound]
+'Z2899.score_terminal' depends on axioms: [propext]
+'Z2899.greedy_actual_finite' depends on axioms: [propext, Quot.sound]
+'Z2899.greedy_step' depends on axioms: [propext, Quot.sound]
+'Z2899.greedy_length' depends on axioms: [propext, Quot.sound]
+'Z2899.greedy_bound' depends on axioms: [propext, Quot.sound]
+'Z2899.greedy_bound_bounded' depends on axioms: [propext, Quot.sound]
+'Z2899.positive_seed' depends on axioms: [propext, Quot.sound]

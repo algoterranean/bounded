@@ -1,0 +1,7 @@
+'R2897.grid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2897.grid_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2897.coherent_extend' depends on axioms: [propext]
+'R2897.public_samples_accept' depends on axioms: [propext]
+'R2897.bank_bad_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2897.scale_step' depends on axioms: [propext]
+'R2897.scale_slack' depends on axioms: [propext, Quot.sound]

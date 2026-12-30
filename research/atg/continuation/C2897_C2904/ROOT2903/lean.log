@@ -1,0 +1,5 @@
+'ATG.Approx2903.gridApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Approx2903.selectChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Approx2903.selectChildOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Approx2903.greedyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Approx2903.terminalSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]

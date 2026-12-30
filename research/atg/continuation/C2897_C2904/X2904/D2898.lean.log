@@ -1,0 +1,4 @@
+'ATG.HighSuccess2898.approximate_separates' depends on axioms: [propext, Quot.sound]
+'ATG.HighSuccess2898.honest_separates' depends on axioms: [propext, Quot.sound]
+'ATG.HighSuccess2898.per_residue_bound' depends on axioms: [propext, Quot.sound]
+'ATG.HighSuccess2898.union_count' depends on axioms: [propext, Quot.sound]

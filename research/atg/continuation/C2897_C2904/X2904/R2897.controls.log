@@ -1,0 +1,5 @@
+exact dyadic CAPP grid/adversarial ambiguous comparator checks 3805
+public bank n 4 literal code bits 446167 NAND gates 40 true/empirical 1/4 1
+public bank n 5 literal code bits 682372 NAND gates 62 true/empirical 1/8 1
+public bank n 6 literal code bits 1170333 NAND gates 119 true/empirical 7/64 1
+actual native sample-bank code bits 2298872 literal NAND wire bits 3014 truth checks 112 Q checks 3
