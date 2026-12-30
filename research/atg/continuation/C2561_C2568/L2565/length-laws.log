@@ -1,0 +1,5 @@
+research/atg/continuation/C2561_C2568/L2565/LengthLaws2565.lean:54:2: warning: 'change _ ∧ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2565.len_half_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.smash_step' depends on axioms: [propext, Classical.choice, Quot.sound]

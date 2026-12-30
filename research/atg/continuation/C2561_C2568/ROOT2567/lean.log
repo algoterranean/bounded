@@ -1,0 +1,6 @@
+'Compact2567.truth_cnf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact2567.local_tableau_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact2567.terminal_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact2567.projection_obstruction' depends on axioms: [Quot.sound]
+'Compact2567.finite_max_bound' depends on axioms: [propext, Quot.sound]
+'Compact2567.joint_range_omission' does not depend on any axioms

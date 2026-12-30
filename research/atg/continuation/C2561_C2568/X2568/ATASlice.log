@@ -1,0 +1,3 @@
+'ATASlice2567.shifted_residue_distinguishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATASlice2567.same_prime_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATASlice2567.decoded_slice' depends on axioms: [propext]

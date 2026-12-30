@@ -1,0 +1,4 @@
+Actual epsilon-NFA distinct limited-output checks: 3600
+Total visited prefix nodes: 10936
+Actual raw marked candidate rank checks: 8191
+Weighted advice-space-rank paid checks: 4608

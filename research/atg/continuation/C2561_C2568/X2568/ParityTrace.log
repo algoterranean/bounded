@@ -1,0 +1,5 @@
+'ATG.ParityTrace2566.xorCNF_exact' does not depend on any axioms
+'ATG.ParityTrace2566.forced_chain_accept' depends on axioms: [propext]
+'ATG.ParityTrace2566.accepted_chain_parity' depends on axioms: [propext]
+'ATG.ParityTrace2566.parity_iff_chain' depends on axioms: [propext]
+'ATG.ParityTrace2566.terminal_projection' does not depend on any axioms

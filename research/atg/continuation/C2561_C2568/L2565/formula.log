@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2565.binaryD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.binary_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.binary_strong_induction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.PA2564.root_mem' depends on axioms: [propext]
+'ATG.PA2564.full_mem' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.full_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2564.limited_nonempty' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.limited_calls' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.limited_calls_cap' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.monitor_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.limited_exact' depends on axioms: [propext, Quot.sound]

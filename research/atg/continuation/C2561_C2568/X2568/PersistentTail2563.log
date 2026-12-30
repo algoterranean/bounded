@@ -1,0 +1,6 @@
+'Z2563.noPairExtension' does not depend on any axioms
+'Z2563.tailFromComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2563.unionCoverage' does not depend on any axioms
+'Z2563.universalConservativity' does not depend on any axioms
+'Z2563.stableMixed' does not depend on any axioms
+'Z2563.negativeCanDisappear' depends on axioms: [propext, Quot.sound]

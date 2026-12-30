@@ -1,0 +1,4 @@
+Actual rectangular CNF clauses: 2318
+Exact indexed encoding bit comparisons: 1767032
+Terminal projection positions: 62
+Single-bit wrong-output witness rejections: 62

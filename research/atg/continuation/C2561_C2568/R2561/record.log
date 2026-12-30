@@ -1,0 +1,3 @@
+'EFNative2545.branch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.recordStep_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.recordLoop_ok' depends on axioms: [propext, Classical.choice, Quot.sound]

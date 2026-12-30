@@ -1,0 +1,4 @@
+'ATG.PA2564.Raw.units_width' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.Raw.units_unique' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.Raw.marked_unique' depends on axioms: [propext, Quot.sound]
+'ATG.PA2564.Raw.unique_valid_guess' depends on axioms: [propext, Quot.sound]

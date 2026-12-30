@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2565.power_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.msp_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.msp_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2565.term_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2565.notation_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
