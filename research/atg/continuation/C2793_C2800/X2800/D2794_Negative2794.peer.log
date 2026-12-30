@@ -1,0 +1,4 @@
+'D2794.checked_negative_excludes_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2794.cr_negative_sound' does not depend on any axioms
+'D2794.cofinite_positive_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

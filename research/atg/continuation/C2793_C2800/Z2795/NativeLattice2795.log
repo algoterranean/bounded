@@ -1,0 +1,24 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2793_C2800/Z2795/NativeLattice2795.lean:27:44: warning: This simp argument is unused:
+  List.take_append
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵a̵i̵r̵P̵r̵o̵o̵f̵,̵u̵n̵p̵a̵i̵r̵P̵r̵o̵o̵f̵,̵u̵n̵p̵a̵i̵r̵_̵p̵r̵e̵f̵i̵x̵,̵L̵i̵s̵t̵.̵t̵a̵k̵e̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵d̵r̵o̵p̵_̵a̵p̵p̵e̵n̵d̵]̵[̲p̲a̲i̲r̲P̲r̲o̲o̲f̲,̲ ̲u̲n̲p̲a̲i̲r̲P̲r̲o̲o̲f̲,̲ ̲u̲n̲p̲a̲i̲r̲_̲p̲r̲e̲f̲i̲x̲,̲ ̲L̲i̲s̲t̲.̲d̲r̲o̲p̲_̲a̲p̲p̲e̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2793_C2800/Z2795/NativeLattice2795.lean:27:61: warning: This simp argument is unused:
+  List.drop_append
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵a̵i̵r̵P̵r̵o̵o̵f̵,̵u̵n̵p̵a̵i̵r̵P̵r̵o̵o̵f̵,̵u̵n̵p̵a̵i̵r̵_̵p̵r̵e̵f̵i̵x̵,̵L̵i̵s̵t̵.̵t̵a̵k̵e̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵d̵r̵o̵p̵_̵a̵p̵p̵e̵n̵d̵]̵[̲p̲a̲i̲r̲P̲r̲o̲o̲f̲,̲ ̲u̲n̲p̲a̲i̲r̲P̲r̲o̲o̲f̲,̲ ̲u̲n̲p̲a̲i̲r̲_̲p̲r̲e̲f̲i̲x̲,̲ ̲L̲i̲s̲t̲.̲t̲a̲k̲e̲_̲a̲p̲p̲e̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z2795.pair_roundtrip' depends on axioms: [propext, Quot.sound]
+'Z2795.pair_length' depends on axioms: [propext, Quot.sound]
+'Z2795.meet_correct' depends on axioms: [propext, Quot.sound]
+'Z2795.meet_accepts' depends on axioms: [propext, Quot.sound]
+'Z2795.join_accepts' depends on axioms: [propext]
+'Z2795.meet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2795.join_sound' depends on axioms: [propext]
+'Z2795.meet_complete' depends on axioms: [propext, Quot.sound]
+'Z2795.join_complete' depends on axioms: [propext]
+'Z2795.domain_distrib' depends on axioms: [propext, Quot.sound]

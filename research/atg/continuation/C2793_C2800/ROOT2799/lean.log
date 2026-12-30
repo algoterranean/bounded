@@ -1,0 +1,4 @@
+'ATG.PaperII.SourceInfo2799.choose_sound' depends on axioms: [propext]
+'ATG.PaperII.SourceInfo2799.no_valid_if_none' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceInfo2799.every_listed_query_passes' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.SourceInfo2799.clock_budget' depends on axioms: [propext, Quot.sound]

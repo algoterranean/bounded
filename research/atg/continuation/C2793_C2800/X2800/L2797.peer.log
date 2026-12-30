@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.normAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normCode_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normHBL3_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normHBL2_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normOf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normOf_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normHBL1_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

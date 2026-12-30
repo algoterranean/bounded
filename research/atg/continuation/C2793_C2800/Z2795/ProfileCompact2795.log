@@ -1,0 +1,6 @@
+'Z2795.finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2795.profile_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2795.meet_domain' depends on axioms: [Classical.choice]
+'Z2795.join_domain' does not depend on any axioms
+'Z2795.finite_pattern_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2795.chain_cut_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

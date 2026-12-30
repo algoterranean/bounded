@@ -1,0 +1,4 @@
+'Z2795.simultaneous_ambient_negative_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2795.omission_nonprincipal' depends on axioms: [propext, Quot.sound]
+'Z2795.absence_decisive_iff_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

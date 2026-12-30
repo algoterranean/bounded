@@ -1,0 +1,2 @@
+'Z2795.dist_forward_correct' depends on axioms: [propext, Quot.sound]
+'Z2795.dist_backward_correct' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,10 @@
+DistributiveCompiler2795.lean: OK
+NativeLattice2795.lean: OK
+Omission2795.lean: OK
+ProfileCompact2795.lean: OK
+DistributiveCompiler2795.log: OK
+NativeLattice2795.log: OK
+Omission2795.log: OK
+ProfileCompact2795.log: OK
+NOTE.md: OK
+replay.sh: OK

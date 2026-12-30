@@ -1,0 +1,1 @@
+'ATG.PAResearch.L2781.normHBL3_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

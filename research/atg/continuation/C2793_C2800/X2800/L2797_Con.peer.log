@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.normHBL2_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normCon_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normCon_not_refutable' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

@@ -1,0 +1,4 @@
+'R2793.one_stage_horizon' depends on axioms: [propext]
+'R2793.envelope_recursion' depends on axioms: [propext]
+'R2793.no_win_on_correct_play' does not depend on any axioms
+'R2793.overlong_candidate_fails' does not depend on any axioms
