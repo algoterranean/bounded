@@ -1,0 +1,18 @@
+one outputs 1 menu 1 proof DAG 26 pruned 2 restricted lines 22 actual raw U bits 678
+two-equal outputs 2 menu 2 proof DAG 133 pruned 4 restricted lines 135 actual raw U bits 5319
+three outputs 3 menu 3 proof DAG 179 pruned 1 restricted lines 31 actual raw U bits 8100
+two-proj-hidden outputs 2 menu 2 proof DAG 90 pruned 2 restricted lines 55 actual raw U bits 3960
+empty-valid outputs 0 menu 2 proof DAG 42 pruned 2 restricted lines 38 actual raw U bits 2484
+native raw checks 45 proof lines 470 pruned prefixes 11 checked restricted lines 281 raw U bits 20541
+actual affine signature mixed ER raw/proof/records 12646 312115 1135
+pure resolution with extension axioms DAG 1776 actual mixed extension rows in ancestry 237
+all affine boundary wires active in mixed final ancestry 45
+prefix [(False, False), (False, True), (True, False)] pure boundary 45 image sizes [4, 4, 4] branch counts {'derived': 64, 'branches': 64} forbidden sizes [3, 4, 2] prune 1
+prefix [(False, False), (True, False), (True, True)] pure boundary 45 image sizes [4, 4, 4] branch counts {'derived': 64, 'branches': 64} forbidden sizes [3, 4, 2] prune 1
+prefix [(False, False, False), (False, False, True), (True, True, False)] pure boundary 45 image sizes [2, 2, 2] branch counts {'derived': 8, 'branches': 8} forbidden sizes [1, 2, 1] prune 1
+prefix [(False, False, False), (True, True, False), (True, True, True)] pure boundary 45 image sizes [2, 2, 2] branch counts {'derived': 8, 'branches': 8} forbidden sizes [1, 2, 1] prune 1
+prefix [(False, False, False, False), (False, False, False, True), (True, True, True, False)] pure boundary 45 image sizes [1, 1, 1] branch counts {'derived': 1, 'branches': 1} forbidden sizes [0, 0, 1] prune 2
+prefix [(False, False, False, False), (False, False, False, True), (True, True, True, True)] pure boundary 45 image sizes [1, 1, 1] branch counts {'derived': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+prefix [(False, False, False, False, False), (False, False, False, False, True), (True, True, True, True, False)] pure boundary 45 image sizes [1, 1, 1] branch counts {'empty': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+prefix [(False, False, False, False, False), (True, True, True, True, False), (True, True, True, True, True)] pure boundary 45 image sizes [1, 1, 1] branch counts {'empty': 1, 'branches': 1} forbidden sizes [0, 1, 0] prune 1
+exact full witness extraction 2 static affine boundary 45 max branch labels 64 vs raw 35184372088832 {'derived': 146, 'branches': 148, 'empty': 2} actual affine reference labels 90

@@ -1,0 +1,15 @@
+1 0 raw bits 132 masks 4
+1 1 raw bits 159 masks 4
+1 2 raw bits 186 masks 4
+1 3 raw bits 213 masks 4
+2 0 raw bits 2796 masks 16
+2 2 raw bits 2916 masks 16
+2 4 raw bits 3096 masks 16
+2 5 raw bits 3216 masks 16
+2 6 raw bits 3336 masks 16
+3 0 raw bits 23016 masks 256
+3 9 raw bits 27066 masks 256
+3 17 raw bits 40512 masks 256
+3 18 raw bits 42618 masks 256
+3 19 raw bits 44886 masks 256
+actual threshold Val checks 1376 valid projections 39 exact mass implies all true rows 3

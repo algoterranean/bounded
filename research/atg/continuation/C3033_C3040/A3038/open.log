@@ -1,0 +1,10 @@
+research/atg/continuation/C3033_C3040/A3038/OpenFlatten3038.lean:71:29: warning: unused variable `k`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3033_C3040/A3038/OpenFlatten3038.lean:75:29: warning: unused variable `k`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3038.eq_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.le_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.open_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.all_valid_open' depends on axioms: [propext, Classical.choice, Quot.sound]

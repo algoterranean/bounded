@@ -1,0 +1,3 @@
+'A3038.demand_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.base_function_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.term_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'R3033.positive_triple_not_leaf' depends on axioms: [propext]
+'R3033.residual_one_pair' depends on axioms: [propext]
+'R3033.allowed_leaf_edges_fixed' depends on axioms: [propext]
+'R3033.compiled_leaf_local' depends on axioms: [propext]

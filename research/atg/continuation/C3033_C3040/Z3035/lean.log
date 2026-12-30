@@ -1,0 +1,5 @@
+'ATG.Layered3035.extend_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Layered3035.finite_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Layered3035.no_possible_mono' does not depend on any axioms
+'ATG.Layered3035.relative_strict_iff' does not depend on any axioms
+'ATG.Layered3035.bh_reflect' does not depend on any axioms

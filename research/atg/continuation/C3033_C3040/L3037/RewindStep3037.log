@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.rewindCore3037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rewindLeft3037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rewindExit3037' depends on axioms: [propext, Classical.choice, Quot.sound]

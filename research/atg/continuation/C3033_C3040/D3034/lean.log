@@ -1,0 +1,3 @@
+'ATG.Beta3034.collected_caps' does not depend on any axioms
+'ATG.Beta3034.one_common_cap' does not depend on any axioms
+'ATG.Beta3034.beta_value' depends on axioms: [propext, Quot.sound]

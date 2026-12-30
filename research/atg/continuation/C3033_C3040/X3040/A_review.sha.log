@@ -1,0 +1,12 @@
+FiniteDemand3038.lean: OK
+TermFlatten3038.lean: OK
+OpenFlatten3038.lean: OK
+ActualSelectors3038.lean: OK
+finite.log: OK
+term.log: OK
+open.log: OK
+actual.log: OK
+controls.py: OK
+controls.log: OK
+NOTE.md: OK
+replay.sh: OK

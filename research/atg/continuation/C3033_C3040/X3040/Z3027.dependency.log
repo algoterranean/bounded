@@ -1,0 +1,7 @@
+'ATG.SelectorUnion3027.join_functional' does not depend on any axioms
+'ATG.SelectorUnion3027.join_valid' does not depend on any axioms
+'ATG.SelectorUnion3027.join_extends' does not depend on any axioms
+'ATG.SelectorUnion3027.union_functional' does not depend on any axioms
+'ATG.SelectorUnion3027.union_valid' does not depend on any axioms
+'ATG.SelectorUnion3027.selector_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SelectorUnion3027.scheduled_selector' depends on axioms: [propext, Classical.choice, Quot.sound]

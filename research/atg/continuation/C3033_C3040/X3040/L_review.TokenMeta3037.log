@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.tokenFirstMeta3037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tokenSecondMeta3037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tokenThirdMeta3037' depends on axioms: [propext, Classical.choice, Quot.sound]

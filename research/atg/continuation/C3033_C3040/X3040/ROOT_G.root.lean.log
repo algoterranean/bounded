@@ -1,0 +1,6 @@
+'Census3039.partition' depends on axioms: [propext, Quot.sound]
+'Census3039.approximate' depends on axioms: [propext, Quot.sound]
+'Census3039.exact_census' depends on axioms: [propext, Quot.sound]
+'Census3039.positive_coordinate' depends on axioms: [propext, Quot.sound]
+'Census3039.missed_append' depends on axioms: [propext]
+'Census3039.common_error' depends on axioms: [propext, Classical.choice, Quot.sound]

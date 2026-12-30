@@ -1,0 +1,4 @@
+'A3038.reflected_valid_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.actual_selector_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.pair_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3038.finite_demands_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
