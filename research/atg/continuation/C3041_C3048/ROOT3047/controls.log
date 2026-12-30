@@ -1,0 +1,3 @@
+native rows 6 positive 3 negative 3
+stages 32 literal duplicate lookups 146 issued 134 stripped 131 actual verify checks 422
+valid alternate tokens on old negative formula (all private) 61 retained unique tokens 3

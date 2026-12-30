@@ -1,0 +1,3 @@
+# Root scope clarifications after peer review
+A3046 NOTE only: narrowed the theorem's indexing to ordinary efficiently self-specializing raw machine encodings, gave the explicit s(e,e) construction as independently suggested in A_review.md. Neither Lean nor native controls changed. All role manifest hashes freshly regenerated and checked after this textual restriction.
+ROOT3047 NOTE only: explicit stateless signing with fresh tapes and perfect or uniformly negligible correctness under adaptive honest signing; no reliance on merely average fixed-message correctness. Correctness of source theorem is conditional on standard SUF primitives as explained in ROOT_review.md. No change to code or native controls. Current role manifest independently verified after clarification.

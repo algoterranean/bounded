@@ -1,0 +1,3 @@
+'ATG.Extensional3042.extensional_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Extensional3042.bits_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Extensional3042.flip_increases' depends on axioms: [propext, Quot.sound]

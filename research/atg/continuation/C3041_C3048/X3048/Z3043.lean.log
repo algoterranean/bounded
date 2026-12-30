@@ -1,0 +1,19 @@
+research/atg/continuation/C3041_C3048/Z3043/SparseTransfer3043.lean:34:22: warning: This simp argument is unused:
+  ho
+
+Hint: Omit it from the simp argument list.
+  simp [lookup, hn,̵ ̵h̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3041_C3048/Z3043/SparseTransfer3043.lean:37:22: warning: This simp argument is unused:
+  ho
+
+Hint: Omit it from the simp argument list.
+  simp [lookup, hy,̵ ̵h̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.SparseTransfer3043.hintBudget_sq' depends on axioms: [propext, Quot.sound]
+'ATG.SparseTransfer3043.sparse_count' depends on axioms: [propext, Quot.sound]
+'ATG.SparseTransfer3043.lookup_exact' depends on axioms: [propext]
+'ATG.SparseTransfer3043.exact_advice_simulation' depends on axioms: [propext]
+'ATG.SparseTransfer3043.security_transfer' does not depend on any axioms

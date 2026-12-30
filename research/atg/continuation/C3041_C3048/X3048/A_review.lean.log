@@ -1,0 +1,2 @@
+'A3046.cofinal_table' depends on axioms: [propext, Quot.sound]
+'A3046.row_exceeds_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Unique3047.append_fresh' depends on axioms: [propext]
+'Unique3047.unique_accepted' does not depend on any axioms
+'Unique3047.unique_history_projection' does not depend on any axioms
+'Unique3047.replay_old' does not depend on any axioms
