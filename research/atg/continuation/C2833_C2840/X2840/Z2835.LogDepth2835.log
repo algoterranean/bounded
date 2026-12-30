@@ -1,0 +1,14 @@
+research/atg/continuation/C2833_C2840/Z2835/LogDepth2835.lean:41:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Z2835.names_iff' depends on axioms: [propext, Quot.sound]
+'Z2835.names_nodup' depends on axioms: [propext, Quot.sound]
+'Z2835.names_bound' depends on axioms: [propext, Quot.sound]
+'Z2835.varCount_le_occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.support_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.capChecker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.capChecker_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.capChecker_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.capChecker_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.capChecker_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.log_minus_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

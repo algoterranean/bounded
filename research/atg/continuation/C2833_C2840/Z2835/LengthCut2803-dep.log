@@ -1,0 +1,4 @@
+'Z2803.cut_downward' depends on axioms: [propext, Quot.sound]
+'Z2803.cut_two_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2803.cut_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2803.small_proof_retained' depends on axioms: [propext, Classical.choice, Quot.sound]

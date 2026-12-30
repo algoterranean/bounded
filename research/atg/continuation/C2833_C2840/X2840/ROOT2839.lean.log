@@ -1,0 +1,6 @@
+'Pruning2839.small_removed' depends on axioms: [propext, Quot.sound]
+'Pruning2839.cannot_cross' depends on axioms: [propext, Quot.sound]
+'Pruning2839.crossing_size_bound' depends on axioms: [propext, Quot.sound]
+'Pruning2839.no_damage_if_small' depends on axioms: [propext, Quot.sound]
+'Pruning2839.two_power_dominates' depends on axioms: [propext, Quot.sound]
+'Pruning2839.cap_candidate_surplus' depends on axioms: [propext, Quot.sound]

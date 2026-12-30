@@ -1,0 +1,11 @@
+CapArithmetic2835.lean: OK
+Controls2835.lean: OK
+LogCut2835.lean: OK
+LogDepth2835.lean: OK
+CapArithmetic2835.log: OK
+Controls2835.log: OK
+LengthCut2803-dep.log: OK
+LogCut2835.log: OK
+LogDepth2835.log: OK
+NOTE.md: OK
+replay.sh: OK

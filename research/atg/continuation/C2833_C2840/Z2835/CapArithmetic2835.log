@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2833_C2840/Z2835/CapArithmetic2835.lean:45:41: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2833_C2840/Z2835/CapArithmetic2835.lean:47:5: warning: unused variable `hcross`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z2835.exact_count_of_names' depends on axioms: [propext, Quot.sound]
+'Z2835.exact_logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.exact_minusCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.cap_count_bounds' depends on axioms: [propext, Quot.sound]
+'Z2835.actual_log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.pruning_no_cross' depends on axioms: [propext, Quot.sound]

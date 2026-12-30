@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.termBoundEnv2837' does not depend on any axioms
+'ATG.PAResearch.L2781.formulaBoundEnv2837' does not depend on any axioms
+'ATG.PAResearch.L2781.closedEnv2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.originalEnv2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.exactProofTotal2837' depends on axioms: [propext, Classical.choice, Quot.sound]

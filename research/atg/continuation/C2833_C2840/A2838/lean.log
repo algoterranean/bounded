@@ -1,0 +1,5 @@
+'ATG.PaperII.GateLower2838.gateRows_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.GateLower2838.native_rows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GateLower2838.native_gate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.GateLower2838.satAt_append' depends on axioms: [propext]
+'ATG.PaperII.GateLower2838.force_output' depends on axioms: [propext, Quot.sound]

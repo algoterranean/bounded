@@ -1,0 +1,7 @@
+'R2833.hit_pair_bound' depends on axioms: [propext, Quot.sound]
+'R2833.sum_hit_pair_bound' depends on axioms: [propext, Quot.sound]
+'R2833.two_outputs_line' depends on axioms: [propext, Quot.sound]
+'R2833.gated_full' depends on axioms: [propext]
+'R2833.gated_zero' depends on axioms: [propext]
+'R2833.select_sound' depends on axioms: [propext]
+'R2833.select_complete' depends on axioms: [propext, Quot.sound]

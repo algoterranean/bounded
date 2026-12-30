@@ -1,0 +1,20 @@
+address leaf 2 (0, 0) 0 2 (19, 43, 2)
+address leaf 2 (0, 1) 2 3 (2471, 16532, 6)
+address leaf 2 (1, 0) 1 3 (2471, 16533, 6)
+address leaf 2 (1, 1) 3 2 (19, 41, 2)
+address 2 n 4 raw length 13309 vars 30 branches 4 path restrictions 66 damaged 28
+address leaf 3 (0, 0, 0) 0 2 (19, 43, 2)
+address leaf 3 (0, 0, 1) 0 3 (2471, 16533, 6)
+address leaf 3 (0, 1, 0) 2 3 (2471, 16532, 6)
+address leaf 3 (0, 1, 1) 2 2 (19, 42, 2)
+address leaf 3 (1, 0, 0) 1 3 (2471, 16533, 6)
+address leaf 3 (1, 0, 1) 1 2 (19, 43, 2)
+address leaf 3 (1, 1, 0) 3 2 (19, 41, 2)
+address leaf 3 (1, 1, 1) 3 3 (2471, 16531, 6)
+address 3 n 4 raw length 19249 vars 31 branches 8 path restrictions 1186 damaged 670
+exact pruning [] removed [] core 13
+exact pruning [0] removed [] core 13
+exact pruning [67] removed [] core 13
+exact pruning [67, 66] removed [12] core 12
+exact pruning [0, 1] removed [] core 13
+exact pruning [0, 67] removed [] core 13

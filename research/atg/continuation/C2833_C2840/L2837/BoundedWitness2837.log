@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.sq_ge2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.pair_ge2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codedBounded2837' does not depend on any axioms
+'ATG.PAResearch.L2781.boundedCodedModel2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.successBelowBound2837' does not depend on any axioms
+'ATG.PAResearch.L2781.successBelowModel2837' depends on axioms: [propext, Classical.choice, Quot.sound]

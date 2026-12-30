@@ -1,0 +1,4 @@
+'D2834.onehot_exact' depends on axioms: [propext, Quot.sound]
+'D2834.residual_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2834.lift_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2834.onehot_false_not_unique' depends on axioms: [propext]

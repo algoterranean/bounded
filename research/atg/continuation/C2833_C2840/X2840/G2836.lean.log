@@ -1,0 +1,9 @@
+research/atg/continuation/C2833_C2840/G2836/Prune2836.lean:18:39: warning: unused variable `hH`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Prune2836.small_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Prune2836.no_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Prune2836.remain_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Prune2836.no_damage' depends on axioms: [propext, Quot.sound]
+'ATG.Prune2836.cap_lower' does not depend on any axioms
+'ATG.Prune2836.cap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.majorantBounded2837' does not depend on any axioms
+'ATG.PAResearch.L2781.majorantGuardModel2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.majorantGuardImpliesNegative2837' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.majorantGuardStandard2837' depends on axioms: [propext, Classical.choice, Quot.sound]

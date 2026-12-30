@@ -1,0 +1,5 @@
+'Z2835.sparse_counts' depends on axioms: [propext, Quot.sound]
+'Z2835.sparse_log2_accept' depends on axioms: [propext, Quot.sound]
+'Z2835.sparse_minus_reject' depends on axioms: [propext, Quot.sound]
+'Z2835.sparse_minus_accept' depends on axioms: [propext, Quot.sound]
+'Z2835.sparse_hole_reject' depends on axioms: [propext, Quot.sound]

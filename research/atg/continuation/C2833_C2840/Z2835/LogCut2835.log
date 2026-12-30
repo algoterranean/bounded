@@ -1,0 +1,2 @@
+'Z2835.log_cut_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2835.smaller_cap_omits' depends on axioms: [propext, Classical.choice, Quot.sound]

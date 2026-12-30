@@ -1,0 +1,4 @@
+3 False Val comparisons 16 range 8 gates 13 width 4 steps 105 raw/ER/EF 4705 0 0
+3 True Val comparisons 16 range 8 gates 13 width 4 steps 111 raw/ER/EF 4705 8467 576458
+4 False Val comparisons 32 range 16 gates 18 width 5 steps 163 raw/ER/EF 8251 0 0
+4 True Val comparisons 32 range 16 gates 18 width 5 steps 169 raw/ER/EF 8251 14681 1002091
