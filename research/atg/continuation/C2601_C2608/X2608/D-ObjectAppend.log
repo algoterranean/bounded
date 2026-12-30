@@ -1,0 +1,3 @@
+'D2602.guardTable_sem' depends on axioms: [propext, Quot.sound]
+'D2602.actual_chain_append' depends on axioms: [propext]
+'D2602.guarded_step' depends on axioms: [propext, Classical.choice, Quot.sound]

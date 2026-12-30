@@ -1,0 +1,5 @@
+'D2602.raw_final_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.initialRow_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.initialRowCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.initialRowCode_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.sourceStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

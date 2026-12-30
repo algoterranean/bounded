@@ -1,0 +1,22 @@
+research/atg/continuation/C2601_C2608/L2605/ActualBad2605.lean:118:14: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp_all [̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵B̵o̵o̵l̵.̵o̵r̵_̵e̵q̵_̵t̵r̵u̵e̵,̵[̲B̲o̲o̲l̲.̲o̲r̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ StandardNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2601_C2608/L2605/ActualBad2605.lean:118:32: warning: This simp argument is unused:
+  Bool.or_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp_all [Bool.and_eq_true, B̵o̵o̵l̵.̵o̵r̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵StandardNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2605.raw_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.sat_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.trace_size_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.record_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.terminal_scan_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.terminal_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bad_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.actual_paid_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

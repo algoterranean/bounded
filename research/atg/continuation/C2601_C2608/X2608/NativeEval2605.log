@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2605.term_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.form_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2605.nat_pow_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.log2_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.length_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bit_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bounded_any_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bounded_all_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

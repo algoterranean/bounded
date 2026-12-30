@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2605.listEnv_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.numEval_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.formEval_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

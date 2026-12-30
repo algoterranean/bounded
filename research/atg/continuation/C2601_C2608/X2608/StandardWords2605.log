@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2605.half_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.rem_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.div_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.power_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.length_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bit_std' depends on axioms: [propext, Classical.choice, Quot.sound]

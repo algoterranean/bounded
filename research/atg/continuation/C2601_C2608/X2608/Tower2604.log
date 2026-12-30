@@ -1,0 +1,5 @@
+'ATG.G2604.tower_strict' depends on axioms: [propext, Quot.sound]
+'ATG.G2604.tower_pair' depends on axioms: [propext, Quot.sound]
+'ATG.G2604.core_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.term_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.no_all_towers_bound' depends on axioms: [propext, Quot.sound]

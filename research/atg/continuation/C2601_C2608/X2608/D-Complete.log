@@ -1,0 +1,1 @@
+'D2602.source_chain_literal_completion' depends on axioms: [propext, Classical.choice, Quot.sound]

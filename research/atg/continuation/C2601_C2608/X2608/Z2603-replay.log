@@ -1,0 +1,37 @@
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.clause_eval' depends on axioms: [propext, Quot.sound]
+'EFNative2545.cnf_eval' depends on axioms: [propext, Quot.sound]
+'EFNative2545.literal_refutation_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.rules_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.schema_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.extension_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.derivation_target_sound' depends on axioms: [propext, Quot.sound]
+'EFNative2545.stepD_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.runD_preserves' depends on axioms: [propext, Quot.sound]
+'EFNative2545.checked_decoded_refutation' depends on axioms: [propext, Quot.sound]
+'SelectorModel2603.witness_reflection' does not depend on any axioms
+'SelectorModel2603.boundary_closed_PIND' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorModel2603.tail_iff_ambient_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectorModel2603.paid_search_excludes_hard' does not depend on any axioms
+'LiteralScan2603.first_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.first_some' depends on axioms: [propext]
+'LiteralScan2603.sat_scan_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.proof_scan_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.accepted_witness' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.hard_exact' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.window_search_none' depends on axioms: [propext, Quot.sound]
+true
+false
+none
+none
+true
+true
+some 0
+false
