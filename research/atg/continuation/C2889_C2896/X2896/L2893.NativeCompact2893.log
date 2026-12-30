@@ -1,0 +1,11 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2889_C2896/L2893/NativeCompact2893.lean:17:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2889_C2896/L2893/NativeCompact2893.lean:27:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.compactTruth2893' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.genericTransfer2893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.genericObstruction2893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeFailureExact2893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.pairedNegativeExact2893' depends on axioms: [propext, Classical.choice, Quot.sound]

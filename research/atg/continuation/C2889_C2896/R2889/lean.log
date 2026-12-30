@@ -1,0 +1,5 @@
+'R2889.odd_local_coeff' depends on axioms: [propext, Quot.sound]
+'R2889.even_local_coeff' depends on axioms: [propext, Quot.sound]
+'R2889.fold_pair' depends on axioms: [propext]
+'R2889.incidence_cancel' depends on axioms: [propext]
+'R2889.bad_side' depends on axioms: [propext]

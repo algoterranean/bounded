@@ -1,0 +1,7 @@
+'Z2891.vclauses_count' does not depend on any axioms
+'Z2891.vclauses_width' depends on axioms: [propext]
+'Z2891.vclauses_names' depends on axioms: [propext]
+'Z2891.vclauses_exact' depends on axioms: [propext, Quot.sound]
+'Z2891.literal_cost' depends on axioms: [propext, Quot.sound]
+'Z2891.clause3_cost' depends on axioms: [propext, Quot.sound]
+'Z2891.vertex_wire_cost' depends on axioms: [propext, Quot.sound]

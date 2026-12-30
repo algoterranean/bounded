@@ -1,0 +1,5 @@
+'Z2891.WitnessReject.range_step' depends on axioms: [propext, Quot.sound]
+'Z2891.WitnessReject.zero_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2891.WitnessReject.range_path_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2891.WitnessReject.zero_path_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2891.WitnessReject.witness_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

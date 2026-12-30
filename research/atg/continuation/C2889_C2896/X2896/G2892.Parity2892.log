@@ -1,0 +1,18 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2889_C2896/G2892/Parity2892.lean:36:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2889_C2896/G2892/Parity2892.lean:44:69: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2889_C2896/G2892/Parity2892.lean:44:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ATG.Parity2892.initial_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Parity2892.one_fixed' depends on axioms: [propext]
+'ATG.Parity2892.two_fixed' depends on axioms: [propext, Quot.sound]
+'ATG.Parity2892.swap01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Parity2892.swap12' depends on axioms: [propext]
+'ATG.Parity2892.swap23' depends on axioms: [propext, Quot.sound]
+'ATG.Parity2892.row_swap12' depends on axioms: [propext, Quot.sound]
+'ATG.Parity2892.row_swap23' depends on axioms: [propext, Quot.sound]
+'ATG.Parity2892.leaf_step' does not depend on any axioms

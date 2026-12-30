@@ -1,0 +1,5 @@
+K4 E=6 raw bits=889 clauses=16 real Val checks=64 field coefficient eval checks=288 recurrence=72
+prism E=9 raw bits=1657 clauses=24 real Val checks=512 field coefficient eval checks=360 recurrence=90
+K3,3 E=9 raw bits=1657 clauses=24 real Val checks=512 field coefficient eval checks=288 recurrence=72
+K4 explicit arithmetic strategy DAG 671 canonical gates, 54 coefficient outputs, 12 full field-seed validations
+prism explicit arithmetic strategy DAG 1080 canonical gates, 81 coefficient outputs, 12 full field-seed validations

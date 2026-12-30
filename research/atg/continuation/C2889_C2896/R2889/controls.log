@@ -1,0 +1,3 @@
+cubic graph 6 raw F/U 1176 4119 PC lines 75 monomial records 245 support split [(False, 650, 24), (True, 153, 24)]
+cubic graph 9 raw F/U 2088 7605 PC lines 107 monomial records 359 support split [(False, 1659, 35), (True, 301, 35)]
+new old native checks 8 PC lines 182 monomial records 604 raw bits 14988 saturation records 2763

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.transportBoundTotal2893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualWitnessTransferBarrier2893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualProofTransferBarrier2893' depends on axioms: [propext, Classical.choice, Quot.sound]

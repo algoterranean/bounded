@@ -1,0 +1,5 @@
+'D2890.ev_plus' depends on axioms: [propext, Quot.sound]
+'D2890.ev_scale' depends on axioms: [propext, Quot.sound]
+'D2890.ev_times' depends on axioms: [propext, Quot.sound]
+'D2890.plus_length' depends on axioms: [propext]
+'D2890.times_length_upper' depends on axioms: [propext, Quot.sound]

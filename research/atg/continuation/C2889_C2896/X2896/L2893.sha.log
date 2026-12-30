@@ -1,0 +1,9 @@
+HardTransfer2893.lean: OK
+NativeCompact2893.lean: OK
+SymbolTransfer2893.lean: OK
+HardTransfer2893.log: OK
+NativeCompact2893.log: OK
+SymbolTransfer2893.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK

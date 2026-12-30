@@ -1,0 +1,7 @@
+'ATG.Contraction2892.parity_expansion' depends on axioms: [propext, Quot.sound]
+'ATG.Contraction2892.bridge' depends on axioms: [propext, Quot.sound]
+'ATG.Contraction2892.double_swap' depends on axioms: [propext, Quot.sound]
+'ATG.Contraction2892.single_swap' depends on axioms: [propext, Quot.sound]
+'ATG.Contraction2892.nonbridge' depends on axioms: [propext]
+'ATG.Contraction2892.isolate' depends on axioms: [propext, Quot.sound]
+'ATG.Contraction2892.odd_root_zero' depends on axioms: [propext]
