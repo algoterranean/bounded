@@ -1,0 +1,4 @@
+'ATG.Fiber3066.even_fiber_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fiber3066.nonzero_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fiber3066.private_change_keeps_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+0

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.strokeShape3069' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

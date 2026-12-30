@@ -1,0 +1,13 @@
+# L3069 — arbitrarily long actual unary-name token strokes in PA
+
+The previous loop verified complete initialization to parser base0 and actual local three-bit token transitions, but not an unbounded number of parser tokens. This loop verifies an actual arbitrary internal unary-variable-name stroke run. The historical stroke token is 100: in literal modes 4≤m<8, it advances the work head one cell, advances input by three bits, preserves assignment, and returns to parser state base m. We use actual native tokenFinish metadata, not a new abstract parser.
+
+**Literal physical grid.** StrokeFormula3069 defines each row via an actual internal numerical witness j (stroke counter) and one of three phases r=0,1,2, local physical row 3j+r. Exact PA formula evaluation gives state base m, first m 1, second m 2 respectively; input head h0+3j+r, work head p0+j, represented assignment unchanged (cursor0). StrokeGrid3069 establishes uniqueness of j,r via original PA row quotient/remainder arithmetic and builds ONE actual marked W with original static checker, actual rank prefix and every stroke-phase physical frame, at any internal j and physical row within T. It is not a standard finite iteration or host-generated collection of W witnesses.
+
+**Repeated native transitions.** StrokeStep3069 proves actual single 100 token in the original dynStep grammar. StrokeRun3069 then uses the one W grid to verify all three consecutive original dynStep rows for EVERY internal stroke index k<N, where N may be nonstandard. Hypotheses specify actual raw bit triples 100 at indices j0+3k, explicit input/head room per k, and overall physical room start+3N≤T. The endpoint returns the same W's exact physical frame at local row 3N, state base m, input head succ j0+3N, work head p0+N, same represented assignment. All actual phase successor and next-stroke index equalities checked over PA models.
+
+StrokeShape3069 separately proves historical dynShape for each actual stroke phase with natural bounds on elapsed row/input/work heads and full real assignment tape trits. It is not a single overall dynamicFormula trace acceptance theorem yet. 
+
+This is an actual unbounded repeated-token source class (unary name strokes), not arbitrary multi-token parser validation: sign read, clause start/end/terminator branching and literal truth/update rewind still need composite physical grids/fusion with the prelude. No full Val correctness, PA W, or conventional P vs NP theorem.
+
+12 clean principal Lean checks, 0 axiom-free, no sorryAx. Replay StrokeFormula3069 StrokeGrid3069 StrokeStep3069 StrokeShape3069 StrokeRun3069.

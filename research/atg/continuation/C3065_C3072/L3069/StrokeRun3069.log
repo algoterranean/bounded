@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.strokeFinish3069' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.phaseSucc3069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.phaseNext3069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.threeBase3069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.strokeRun3069' depends on axioms: [propext, Classical.choice, Quot.sound]

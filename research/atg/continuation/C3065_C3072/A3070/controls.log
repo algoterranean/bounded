@@ -1,0 +1,1 @@
+actual two-round Q checks 12 cross-tag Val checks 54 matrix residual hits [[4], [7], [3]] paid tensor matrix comparisons 128 reached branches [(3, 2), (4, 1), (5, 2), (6, 1), (7, 2), (8, 1)]

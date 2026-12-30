@@ -1,0 +1,5 @@
+'R3065.mismatch_of_no_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3065.reduce_later_query' does not depend on any axioms
+'R3065.reduction_final' does not depend on any axioms
+'R3065.genuine_legal_solver_wins' does not depend on any axioms
+'R3065.bounded_strategy_defeats' does not depend on any axioms

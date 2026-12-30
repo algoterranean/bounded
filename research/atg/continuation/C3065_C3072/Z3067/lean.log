@@ -1,0 +1,4 @@
+'ATG.C3067.mixed_true' depends on axioms: [propext]
+'ATG.C3067.mixed_false' depends on axioms: [propext]
+'ATG.C3067.mixed_unsat' depends on axioms: [propext]
+'ATG.C3067.mixed_only' does not depend on any axioms
