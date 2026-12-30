@@ -1,0 +1,3 @@
+'ATG.C2931.bank_never_false_yes' does not depend on any axioms
+'ATG.C2931.bank_complete_good' does not depend on any axioms
+'ATG.C2931.combine_correct' depends on axioms: [propext]

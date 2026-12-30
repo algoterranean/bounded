@@ -1,0 +1,18 @@
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 48
+VERIFIED EXPANDED expanded.json records 117 clauses 196
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 48
+VERIFIED EXPANDED expanded.json records 117 clauses 196
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 48
+VERIFIED EXPANDED expanded.json records 117 clauses 196
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 48
+VERIFIED EXPANDED expanded.json records 117 clauses 196
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 49
+VERIFIED EXPANDED expanded.json records 118 clauses 197
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 49
+VERIFIED EXPANDED expanded.json records 118 clauses 197
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 49
+VERIFIED EXPANDED expanded.json records 118 clauses 197
+VERIFIED RUP proof.json records 69 extensions 0 rup 69 taut 0 explicit binary resolutions 69 weakenings 49
+VERIFIED EXPANDED expanded.json records 118 clauses 197
+{'first_actual_NO': 8, 'proof_steps': 552, 'raw_proof_formula_bits': 67968, 'old_actual_YES': 256, 'wrong_key_witness_rejected': 224, 'repeat_NO_rejected': 32, 'orbit_normalizations': 32}
+physical parameterized code bits 252732 same 7-step terminal, dead-row payload decoded from literal table

@@ -1,0 +1,8 @@
+'ATG.PaperII.R2929.merge_left' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2929.merge_right' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2929.sat_agree' depends on axioms: [propext]
+'ATG.PaperII.R2929.sat_append' depends on axioms: [propext]
+'ATG.PaperII.R2929.join_clause' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2929.flag_merge' does not depend on any axioms
+'ATG.PaperII.R2929.raw_hit' depends on axioms: [propext]
+'ATG.PaperII.R2929.raw_sat' depends on axioms: [propext]

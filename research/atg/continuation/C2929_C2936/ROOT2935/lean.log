@@ -1,0 +1,6 @@
+'ROOT2935.cut_initial' does not depend on any axioms
+'ROOT2935.cut_closed' does not depend on any axioms
+'ROOT2935.cut_add' depends on axioms: [propext, Quot.sound]
+'ROOT2935.get_clock' does not depend on any axioms
+'ROOT2935.orbit_closed' does not depend on any axioms
+'ROOT2935.bank_no_false_yes' does not depend on any axioms

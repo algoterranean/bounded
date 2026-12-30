@@ -1,0 +1,2 @@
+literal capped length comparisons 12771 plus 15 immediate branch controls
+actual padded Search-SAT const/NAND circuit 68 gates 5 actual legal native raw formulas checked 3 SAT

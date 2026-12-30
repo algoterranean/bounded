@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.rowLowerExact2933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.powerLower2933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.powerGraphLower2933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.unclockedToClocked2933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.clockedToUnclocked2933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.correctUnclockedIff2933' depends on axioms: [propext, Classical.choice, Quot.sound]

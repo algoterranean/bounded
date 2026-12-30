@@ -1,0 +1,5 @@
+'ATG.InternalDegree2930.clip_step' depends on axioms: [propext, Quot.sound]
+'ATG.InternalDegree2930.clipped_exact' depends on axioms: [propext, Quot.sound]
+'ATG.InternalDegree2930.capped_accept' depends on axioms: [propext, Quot.sound]
+'ATG.InternalDegree2930.immediate_branch' depends on axioms: [propext, Quot.sound]
+'ATG.InternalDegree2930.defeats_prefix' does not depend on any axioms

@@ -1,0 +1,7 @@
+'A2934.widen_eq_pad' does not depend on any axioms
+'A2934.grow_own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2934.grow_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2934.grow_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2934.iterate_row' depends on axioms: [propext, Quot.sound]
+'A2934.grow_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2934.sweepCost_bound' depends on axioms: [propext, Quot.sound]
