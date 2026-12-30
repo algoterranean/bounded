@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2765.depthVar_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthTermLocal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthTermTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthTermSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthTermAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2765.witness_proof_append_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witness_provRel_MP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witness_provRel_Gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witness_provRel_Contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witness_trace_HBL2_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witness_trace_Gen_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]

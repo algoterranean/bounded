@@ -1,0 +1,9 @@
+'Z2763.iterate_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2763.unchanged_noncanonical' depends on axioms: [propext]
+'Z2763.remap_noncanonical' does not depend on any axioms
+'Z2763.no_base_preimage' depends on axioms: [propext]
+'Z2763.canonical_exact' does not depend on any axioms
+'Z2763.canonical_missing' does not depend on any axioms
+'Z2763.abstract_mixed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2763.pure_empty_of_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2763.reserved_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]

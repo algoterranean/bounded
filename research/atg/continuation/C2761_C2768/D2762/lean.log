@@ -1,0 +1,7 @@
+'D2762.base_ge_index' depends on axioms: [propext, Quot.sound]
+'D2762.square_le_exp_from' depends on axioms: [propext, Quot.sound]
+'D2762.base_pow_le_exp' depends on axioms: [propext, Quot.sound]
+'D2762.growth_pow' depends on axioms: [propext, Quot.sound]
+'D2762.timely_clock' depends on axioms: [propext, Quot.sound]
+'D2762.capped_exact' depends on axioms: [propext, Quot.sound]
+'D2762.actual_capped_terminal' depends on axioms: [propext, Quot.sound]

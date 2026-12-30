@@ -1,0 +1,15 @@
+NOTE.md: OK
+LocalChain2766.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+'ATG.PaperII.LocalChain2766.slot_width' depends on axioms: [propext]
+'ATG.PaperII.LocalChain2766.slot_size' depends on axioms: [propext]
+'ATG.PaperII.LocalChain2766.slot_none_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalChain2766.slot_some_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalChain2766.states_size' depends on axioms: [propext]
+'ATG.PaperII.LocalChain2766.propagate' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.LocalChain2766.sound_local' depends on axioms: [propext, Quot.sound]
+LEAN_EXIT 0
+256 actual native raw fixed-length prefix-slot valuation checks, 8 chains of 4 equal-sized states.
+CONTROL_EXIT 0

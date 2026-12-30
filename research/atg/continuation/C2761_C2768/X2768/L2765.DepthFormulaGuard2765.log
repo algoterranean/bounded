@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2765.tripleRead_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthFormLocal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthFormTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthFormSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthFormAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Growth2767.paid_iff_growth' depends on axioms: [propext, Quot.sound]
+'Growth2767.failure_descends' does not depend on any axioms
+'Growth2767.padded_degree_pays' depends on axioms: [propext, Quot.sound]
+5740 exact exhaustive clock comparisons
+432 exact finite full-cut length bounds
+1023 finite one-hot exponentiation from doubled paid carrier

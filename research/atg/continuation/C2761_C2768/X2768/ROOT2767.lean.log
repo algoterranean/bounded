@@ -1,0 +1,3 @@
+'Growth2767.paid_iff_growth' depends on axioms: [propext, Quot.sound]
+'Growth2767.failure_descends' does not depend on any axioms
+'Growth2767.padded_degree_pays' depends on axioms: [propext, Quot.sound]

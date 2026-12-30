@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2765.actual_bounded_exists_intro' depends on axioms: [propext]
+'ATG.PAResearch.L2765.actual_bounded_forall_false' depends on axioms: [propext]
+'ATG.PAResearch.L2765.witnessLeaves_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.witnessLeaf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

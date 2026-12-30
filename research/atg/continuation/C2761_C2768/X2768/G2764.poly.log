@@ -1,0 +1,4 @@
+'ATG.G2764.Poly.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2764.Poly.relation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2764.Poly.row_comb_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2764.Poly.dependence_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2765.triple_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_copy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.depthForm_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

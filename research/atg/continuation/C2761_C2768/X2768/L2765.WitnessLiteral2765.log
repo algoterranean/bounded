@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2765.pos_ex_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2765.neg_all_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

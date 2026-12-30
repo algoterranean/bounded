@@ -1,0 +1,13 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2761_C2768/R2761/ExpEquiv2761.lean:34:11: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [bl,h̵p̵,̵ ̲Nat.log2_two_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2761.bl_upper' depends on axioms: [propext]
+'R2761.bl_double' depends on axioms: [propext, Quot.sound]
+'R2761.nested_length_pays' depends on axioms: [propext, Quot.sound]
+'R2761.bl_pow2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2761.reverse_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2761.paid_forces_total' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+PASS 807 actual packed capped clocks (8201 bits at d=1024,tau=7); max small-case full-clock/layout ratio 30303030303030; 28508 symbolic growth comparisons.
