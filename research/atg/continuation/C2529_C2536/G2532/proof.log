@@ -1,0 +1,13 @@
+'ATG.PA2532.active_if_no_proof' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.active_off_after_proof' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.guarded_same' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.guarded_cutoff' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.wordsOf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.wordsThrough_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.table_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.fold_dead' does not depend on any axioms
+'ATG.PA2532.fold_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.tableRun_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.guarded_table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.guard_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.target_guard_no_refutation' does not depend on any axioms

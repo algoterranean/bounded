@@ -1,0 +1,6 @@
+'ATG.PA2532.Raw.pair_encoding' depends on axioms: [propext]
+'ATG.PA2532.Raw.pair_semantics_same' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.Raw.pair_semantics_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.Raw.pair_same_not_sat' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.Raw.pair_diff_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.Raw.distinct_prefix_states' depends on axioms: [propext, Classical.choice, Quot.sound]

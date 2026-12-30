@@ -1,0 +1,7 @@
+'Z2531.persistentReflection' does not depend on any axioms
+'Z2531.predecessorClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2531.gapLocation' depends on axioms: [propext, Quot.sound]
+'Z2531.finitePredecessors' does not depend on any axioms
+'Z2531.capEscape' depends on axioms: [propext, Quot.sound]
+'Z2531.totalizedPredecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2531.gapNotOld' does not depend on any axioms

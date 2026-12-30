@@ -1,0 +1,11 @@
+research/atg/continuation/C2529_C2536/L2533/NativeCollection2533.lean:61:57: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵r̵a̵w̵I̵n̵p̵u̵t̵s̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵h̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲r̲a̲w̲I̲n̲p̲u̲t̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_full_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_native_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.assignmentP_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_SAT_assignment_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

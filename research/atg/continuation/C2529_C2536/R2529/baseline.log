@@ -1,0 +1,6 @@
+VERIFIED RUP baseline_m3.er.json records 2013 extensions 310 rup 1697 taut 6 explicit binary resolutions 3786 weakenings 931
+VERIFIED EXPANDED baseline_m3.er.json.expanded records 5033 clauses 5810
+direct equality proof bytes 366220 records 2013
+VERIFIED RUP baseline_m8.er.json records 5338 extensions 805 rup 4517 taut 16 explicit binary resolutions 10096 weakenings 2481
+VERIFIED EXPANDED baseline_m8.er.json.expanded records 13398 clauses 15425
+direct equality proof bytes 2008861 records 5338

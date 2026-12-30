@@ -1,0 +1,115 @@
+=== A2534/PersistentTeacher.lean ===
+'ATG.PersistentTeacher2534.eval_append' does not depend on any axioms
+'ATG.PersistentTeacher2534.eval_extends' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.read_append_old' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.old_output_stable' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.xor_residual' does not depend on any axioms
+'ATG.PersistentTeacher2534.xor_gate_template' does not depend on any axioms
+'ATG.PersistentTeacher2534.all_rounds_refuted' does not depend on any axioms
+=== D2530/PrefixTable.lean ===
+'PrefixTable.restricted_interface' does not depend on any axioms
+'PrefixTable.zero_parent_pair' does not depend on any axioms
+'PrefixTable.zero_exclusion' does not depend on any axioms
+'PrefixTable.prefix_negative' does not depend on any axioms
+'PrefixTable.failed_row' does not depend on any axioms
+'PrefixTable.bit_eliminate' does not depend on any axioms
+=== Z2531/Persistent2531.lean ===
+'Z2531.persistentReflection' does not depend on any axioms
+'Z2531.predecessorClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2531.gapLocation' depends on axioms: [propext, Quot.sound]
+'Z2531.finitePredecessors' does not depend on any axioms
+'Z2531.capEscape' depends on axioms: [propext, Quot.sound]
+'Z2531.totalizedPredecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2531.gapNotOld' does not depend on any axioms
+=== ROOT2535/HullBarrier.lean ===
+'Hull2535.cofinal_hard_family' does not depend on any axioms
+'Hull2535.complete_family_nonLB' does not depend on any axioms
+'Hull2535.signed_complete' does not depend on any axioms
+'Hull2535.hard_family_blocks_complete' does not depend on any axioms
+'Hull2535.finite_menu_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hull2535.every_finite_prefix' does not depend on any axioms
+'Hull2535.no_fixed_producer' depends on axioms: [propext, Quot.sound]
+=== G2532/GuardedSAT2532.lean ===
+'ATG.PA2532.active_if_no_proof' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.active_off_after_proof' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.guarded_same' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.guarded_cutoff' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.wordsOf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.wordsThrough_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.table_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.fold_dead' does not depend on any axioms
+'ATG.PA2532.fold_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.tableRun_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.guarded_table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.guard_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.target_guard_no_refutation' does not depend on any axioms
+=== G2532/RawNonregular2532.lean ===
+'ATG.PA2532.Raw.pair_encoding' depends on axioms: [propext]
+'ATG.PA2532.Raw.pair_semantics_same' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.Raw.pair_semantics_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.Raw.pair_same_not_sat' depends on axioms: [propext, Quot.sound]
+'ATG.PA2532.Raw.pair_diff_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2532.Raw.distinct_prefix_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2533/FiniteChoice2533.lean ===
+'ATG.PAResearch.L2533.collectD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.collect_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2533/NativePA2533.lean ===
+L2533/NativePA2533.lean:18:72: warning: This simp argument is unused:
+  mval_lenI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵r̵k̵e̵d̵F̵o̵r̵m̵u̵l̵a̵,̵M̵a̵r̵k̵e̵d̵I̵,̵e̵v̵a̵l̵_̵e̵x̵,̵e̵v̵a̵l̵_̵c̵o̵n̵j̵,̵e̵v̵a̵l̵_̵e̵q̵E̵,̵e̵v̵a̵l̵_̵b̵i̵t̵E̵,̵m̵v̵a̵l̵_̵l̵e̵n̵I̵,̵m̵v̵a̵l̵_̵s̵u̵c̵c̵,̵v̵a̵l̵_̵b̵o̵u̵n̵d̵V̵a̵r̵]̵[̲m̲a̲r̲k̲e̲d̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲M̲a̲r̲k̲e̲d̲I̲,̲ ̲e̲v̲a̲l̲_̲e̲x̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲n̲j̲,̲ ̲e̲v̲a̲l̲_̲e̲q̲E̲,̲ ̲e̲v̲a̲l̲_̲b̲i̲t̲E̲,̲ ̲m̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲a̲l̲_̲b̲o̲u̲n̲d̲V̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_marker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2533/MarkerPA2533.lean ===
+'ATG.PAResearch.L2533.actual_last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_marked_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2533/NativeCollection2533.lean ===
+L2533/NativeCollection2533.lean:61:57: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵r̵a̵w̵I̵n̵p̵u̵t̵s̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵h̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲r̲a̲w̲I̲n̲p̲u̲t̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_full_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_native_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.assignmentP_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_SAT_assignment_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== L2533/ClockRoster2533.lean ===
+L2533/ClockRoster2533.lean:39:38: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [subNEnv, ̲evalTerm, ̲push, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L2533/ClockRoster2533.lean:44:22: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L2533/ClockRoster2533.lean:45:42: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵,̵h̵1̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲,̲ ̲h̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L2533/ClockRoster2533.lean:51:39: warning: This simp argument is unused:
+  ATGPaperIIIModEntail.evalNatTerm_generic
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵N̵E̵n̵v̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵h̵0̵,̵A̵T̵G̵P̵a̵p̵e̵r̵I̵I̵I̵M̵o̵d̵E̵n̵t̵a̵i̵l̵.̵e̵v̵a̵l̵N̵a̵t̵T̵e̵r̵m̵_̵g̵e̵n̵e̵r̵i̵c̵]̵[̲s̲u̲b̲N̲E̲n̲v̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.clockWith_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.clockTruth_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_TDec_clock_rosters' depends on axioms: [propext, Classical.choice, Quot.sound]

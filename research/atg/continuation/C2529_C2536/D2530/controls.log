@@ -1,0 +1,2 @@
+PASS 709 literal prefixes (343 actual marked Val witnesses, 366 actual zero table receipts without count recheck), 589 inherited width checks, tampered case deletion rejected; shared dense parity 4-clause actual row, first zero prefix 4, paid B=4, literal raw bytes=6205.
+Checked proof records: {'leaf parity': 1706, 'inconsistent': 1127136, 'mismatch': 146695, 'left': 5462, 'right': 2084}

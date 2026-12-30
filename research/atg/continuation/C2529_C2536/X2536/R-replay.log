@@ -1,0 +1,24 @@
+PASS core SAT, projected cycle UNSAT, consistent control count 64 and actual Val; m 3 free 8 B 8
+PASS core SAT, projected cycle UNSAT, consistent control count 64 and actual Val; m 4 free 9 B 4
+PASS core SAT, projected cycle UNSAT, consistent control count 64 and actual Val; m 8 free 13 B 4
+PASS core SAT, projected cycle UNSAT, consistent control count 64 and actual Val; m 16 free 21 B 4
+PASS independent marked raw decode/canonical clause equality /tmp/tmp.HU5Lv98Unr/m3.json clauses 157 width 50 rawbits 34699
+VERIFIED RUP /tmp/tmp.HU5Lv98Unr/m3.json records 2407 extensions 340 rup 1886 taut 181 explicit binary resolutions 4121 weakenings 1070
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/m3.fresh.expanded records 5712 clauses 6549
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/m3.expanded records 5712 clauses 6549
+PASS independent marked raw decode/canonical clause equality /tmp/tmp.HU5Lv98Unr/m8.json clauses 417 width 125 rawbits 203089
+VERIFIED RUP /tmp/tmp.HU5Lv98Unr/m8.json records 6320 extensions 919 rup 5087 taut 314 explicit binary resolutions 11987 weakenings 2829
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/m8.fresh.expanded records 16049 clauses 18304
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/m8.expanded records 16049 clauses 18304
+PASS independent marked raw decode/canonical clause equality /tmp/tmp.HU5Lv98Unr/residual.json clauses 369 width 67 rawbits 211867
+VERIFIED RUP /tmp/tmp.HU5Lv98Unr/residual.json records 5428 extensions 790 rup 4331 taut 307 explicit binary resolutions 9392 weakenings 2456
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/residual.fresh.expanded records 12945 clauses 14894
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/residual.expanded records 12945 clauses 14894
+PASS independent marked raw decode/canonical clause equality /tmp/tmp.HU5Lv98Unr/baseline_m3.json clauses 157 width 50 rawbits 34699
+VERIFIED RUP /tmp/tmp.HU5Lv98Unr/baseline_m3.json records 2013 extensions 310 rup 1697 taut 6 explicit binary resolutions 3786 weakenings 931
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/baseline_m3.fresh.expanded records 5033 clauses 5810
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/baseline_m3.expanded records 5033 clauses 5810
+PASS independent marked raw decode/canonical clause equality /tmp/tmp.HU5Lv98Unr/baseline_m8.json clauses 417 width 125 rawbits 203089
+VERIFIED RUP /tmp/tmp.HU5Lv98Unr/baseline_m8.json records 5338 extensions 805 rup 4517 taut 16 explicit binary resolutions 10096 weakenings 2481
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/baseline_m8.fresh.expanded records 13398 clauses 15425
+VERIFIED EXPANDED /tmp/tmp.HU5Lv98Unr/baseline_m8.expanded records 13398 clauses 15425

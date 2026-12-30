@@ -1,0 +1,7 @@
+'ATG.PersistentTeacher2534.eval_append' does not depend on any axioms
+'ATG.PersistentTeacher2534.eval_extends' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.read_append_old' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.old_output_stable' depends on axioms: [propext]
+'ATG.PersistentTeacher2534.xor_residual' does not depend on any axioms
+'ATG.PersistentTeacher2534.xor_gate_template' does not depend on any axioms
+'ATG.PersistentTeacher2534.all_rounds_refuted' does not depend on any axioms

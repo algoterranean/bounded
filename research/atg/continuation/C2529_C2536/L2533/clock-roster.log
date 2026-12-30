@@ -1,0 +1,31 @@
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:39:38: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [subNEnv, ̲evalTerm, ̲push, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:44:22: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:45:42: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵,̵h̵1̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲,̲ ̲h̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:51:39: warning: This simp argument is unused:
+  ATGPaperIIIModEntail.evalNatTerm_generic
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵N̵E̵n̵v̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵h̵0̵,̵A̵T̵G̵P̵a̵p̵e̵r̵I̵I̵I̵M̵o̵d̵E̵n̵t̵a̵i̵l̵.̵e̵v̵a̵l̵N̵a̵t̵T̵e̵r̵m̵_̵g̵e̵n̵e̵r̵i̵c̵]̵[̲s̲u̲b̲N̲E̲n̲v̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.clockWith_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.clockTruth_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_TDec_clock_rosters' depends on axioms: [propext, Classical.choice, Quot.sound]

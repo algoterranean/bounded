@@ -1,0 +1,4 @@
+proved separator 16 core clauses 13 free bits 4 table cap 203089 literal raw bits 6320 proof records
+row 417 125 2280731 defaultdict(<class 'int'>, {'extensions': 919, 'rup': 5087, 'hints': 371916, 'tautologies': 314})
+VERIFIED RUP m8.er.json records 6320 extensions 919 rup 5087 taut 314 explicit binary resolutions 11987 weakenings 2829
+VERIFIED EXPANDED m8.er.json.expanded records 16049 clauses 18304

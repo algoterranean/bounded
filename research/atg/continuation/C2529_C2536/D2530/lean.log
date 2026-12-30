@@ -1,0 +1,6 @@
+'PrefixTable.restricted_interface' does not depend on any axioms
+'PrefixTable.zero_parent_pair' does not depend on any axioms
+'PrefixTable.zero_exclusion' does not depend on any axioms
+'PrefixTable.prefix_negative' does not depend on any axioms
+'PrefixTable.failed_row' does not depend on any axioms
+'PrefixTable.bit_eliminate' does not depend on any axioms

@@ -1,0 +1,8 @@
+'Hull2535.cofinal_hard_family' does not depend on any axioms
+'Hull2535.complete_family_nonLB' does not depend on any axioms
+'Hull2535.signed_complete' does not depend on any axioms
+'Hull2535.hard_family_blocks_complete' does not depend on any axioms
+'Hull2535.countermodel_forces_escape' does not depend on any axioms
+'Hull2535.finite_menu_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hull2535.every_finite_prefix' does not depend on any axioms
+'Hull2535.no_fixed_producer' depends on axioms: [propext, Quot.sound]

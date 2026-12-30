@@ -1,0 +1,65 @@
+===R2529
+NOTE.md: OK
+affine_er.py: OK
+bind_raw.py: OK
+controls.py: OK
+baseline.py: OK
+baseline.log: OK
+m8.log: OK
+replay.sh: OK
+replay.log: OK
+baseline_m3.er.json.expanded.gz: OK
+baseline_m3.er.json.gz: OK
+baseline_m8.er.json.expanded.gz: OK
+baseline_m8.er.json.gz: OK
+m3.er.json.expanded.gz: OK
+m3.er.json.gz: OK
+m8.er.json.expanded.gz: OK
+m8.er.json.gz: OK
+residual.er.json.expanded.gz: OK
+residual.er.json.gz: OK
+===D2530
+NOTE.md: OK
+PrefixTable.lean: OK
+lean.log: OK
+signed_prefix.py: OK
+controls.log: OK
+===Z2531
+NOTE.md: OK
+Persistent2531.lean: OK
+lean.log: OK
+===G2532
+NOTE.md: OK
+GuardedSAT2532.lean: OK
+proof.log: OK
+RawNonregular2532.lean: OK
+raw.log: OK
+paperII.log: OK
+controls.py: OK
+controls.log: OK
+check.sh: OK
+===L2533
+ClockRoster2533.lean: OK
+FiniteChoice2533.lean: OK
+MarkerPA2533.lean: OK
+NativeCollection2533.lean: OK
+NativePA2533.lean: OK
+clock-roster.log: OK
+collection.log: OK
+marker.log: OK
+native-collection.log: OK
+native.log: OK
+run.sh: OK
+NOTE.md: OK
+===A2534
+NOTE.md: OK
+PersistentTeacher.lean: OK
+PersistentTeacher.log: OK
+controls.py: OK
+controls.log: OK
+===ROOT2535
+NOTE.md: OK
+HullBarrier.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
