@@ -1,0 +1,6 @@
+'ATG.PaperII.Elim2804.good_append' depends on axioms: [propext]
+'ATG.PaperII.Elim2804.res_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Elim2804.one_bit_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Elim2804.good_set_other' depends on axioms: [propext]
+'ATG.PaperII.Elim2804.pivot_good' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Elim2804.bucket_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

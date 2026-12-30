@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2781.hilbert_sound2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_unprovable2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_standard_true2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_not_refutable2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_independent2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.norm_con_implies_godel2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.norm_con_unprovable2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.norm_con_independent2805' depends on axioms: [propext, Classical.choice, Quot.sound]

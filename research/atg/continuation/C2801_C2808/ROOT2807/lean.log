@@ -1,0 +1,6 @@
+'Transfer2807.transfer_iff_total' depends on axioms: [propext]
+'Transfer2807.extract_selector' depends on axioms: [propext]
+'Transfer2807.selector_translates' does not depend on any axioms
+'Transfer2807.subset_translates' depends on axioms: [propext]
+'Transfer2807.missing_index_selector' depends on axioms: [propext]
+'Transfer2807.switched_bound' depends on axioms: [propext]

@@ -1,0 +1,23 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2801_C2808/Z2803/TaggedTFNP2803.lean:66:66: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [semanticVerify, ̲tagCNF,̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2801_C2808/Z2803/TaggedTFNP2803.lean:120:17: warning: unused variable `old`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z2803.tag_encoded_length' depends on axioms: [propext, Quot.sound]
+'Z2803.tag_roundtrip' depends on axioms: [propext, Quot.sound]
+'Z2803.tag_sound' depends on axioms: [propext]
+'Z2803.tag_unsat' depends on axioms: [propext, Quot.sound]
+'Z2803.tag_injective' depends on axioms: [propext, Quot.sound]
+'Z2803.P_sound' depends on axioms: [propext, Quot.sound]
+'Z2803.Q_sound' depends on axioms: [propext, Quot.sound]
+'Z2803.P_complete' depends on axioms: [propext]
+'Z2803.Q_complete' does not depend on any axioms
+'Z2803.P_tag' depends on axioms: [propext, Quot.sound]
+'Z2803.transfer_extract' depends on axioms: [propext, Quot.sound]
+'Z2803.transfer_from_search' depends on axioms: [propext]
+'Z2803.transfer_length' depends on axioms: [propext]

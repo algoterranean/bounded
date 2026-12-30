@@ -1,0 +1,5 @@
+'R2801.no_early_overflow' depends on axioms: [propext]
+'R2801.wrap_exact' depends on axioms: [propext]
+'R2801.schedule_elapsed' depends on axioms: [propext]
+'R2801.canonical_size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

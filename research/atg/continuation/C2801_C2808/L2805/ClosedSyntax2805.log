@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.substF_bound2805' does not depend on any axioms
+'ATG.PAResearch.L2781.substF_allbound2805' does not depend on any axioms
+'ATG.PAResearch.L2781.template_bound2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_closed2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.normCon_closed2805' depends on axioms: [propext, Classical.choice, Quot.sound]

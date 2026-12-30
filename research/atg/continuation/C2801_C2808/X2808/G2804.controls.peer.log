@@ -1,0 +1,16 @@
+fixture 4 width 2 resolution additions 3 count 2 ER/EF bits (0, 0)
+fixture 4 width 2 resolution additions 7 count 0 ER/EF bits (349, 22031)
+fixture 6 width 2 resolution additions 7 count 2 ER/EF bits (0, 0)
+fixture 6 width 2 resolution additions 11 count 0 ER/EF bits (573, 34625)
+fixture 8 width 2 resolution additions 11 count 2 ER/EF bits (0, 0)
+fixture 8 width 2 resolution additions 15 count 0 ER/EF bits (835, 47253)
+fixture 5 width 2 resolution additions 10 count 1 ER/EF bits (0, 0)
+fixture 5 width 2 resolution additions 12 count 0 ER/EF bits (689, 34853)
+fixture 7 width 2 resolution additions 18 count 1 ER/EF bits (0, 0)
+fixture 7 width 2 resolution additions 20 count 0 ER/EF bits (1219, 59910)
+fixture 6 width 3 resolution additions 27 count 1 ER/EF bits (0, 0)
+fixture 6 width 3 resolution additions 29 count 0 ER/EF bits (2558, 113268)
+fixture 8 width 3 resolution additions 49 count 1 ER/EF bits (0, 0)
+fixture 8 width 3 resolution additions 51 count 0 ER/EF bits (4786, 205743)
+1632 original raw Val checks, 1618 DP support vs integer contraction boundary checks, 6472 modular transitions, 7 actual ER+EF refutations / truncation rejects.
+exit=0

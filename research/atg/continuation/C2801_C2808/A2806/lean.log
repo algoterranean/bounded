@@ -1,0 +1,7 @@
+'ATG.PaperII.Advice2806.words_count' depends on axioms: [propext]
+'ATG.PaperII.Advice2806.words_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Advice2806.unit_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Advice2806.unit_cost' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Advice2806.one_child' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Advice2806.select_sound' depends on axioms: [propext]
+'ATG.PaperII.Advice2806.select_complete' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.numeral_PR2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.diagCode_PR2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.diagCode_exact2805' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.diagGraph_total2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.graph_numeral_unique2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.template_value2805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.godel_fixed2805' depends on axioms: [propext, Classical.choice, Quot.sound]

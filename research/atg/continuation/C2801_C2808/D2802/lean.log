@@ -1,0 +1,4 @@
+'D2802.generated_sound' depends on axioms: [propext, Quot.sound]
+'D2802.offered_negative_sound' depends on axioms: [propext, Quot.sound]
+'D2802.negative_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2802.ignored_query' does not depend on any axioms

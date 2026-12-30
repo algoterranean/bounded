@@ -1,0 +1,4 @@
+'Z2803.discharge_universals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2803.true_branch' does not depend on any axioms
+'Z2803.true_projection' does not depend on any axioms
+'Z2803.minimum_is_local' does not depend on any axioms

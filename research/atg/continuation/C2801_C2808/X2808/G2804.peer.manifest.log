@@ -1,0 +1,11 @@
+NOTE.md: OK
+Elim2804.lean: OK
+Cut2804.lean: OK
+Width2804.lean: OK
+elim.log: OK
+cut.log: OK
+width.log: OK
+prior.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
