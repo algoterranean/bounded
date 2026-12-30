@@ -1,0 +1,13 @@
+NOTE.md: OK
+Specialize.lean: OK
+GuardedSource.lean: OK
+PaidBound.lean: OK
+controls.py: OK
+specialize.log: OK
+guarded.log: OK
+paid.log: OK
+controls.log: OK
+late-2694-diagnostic.diff: OK
+BatchAdvice.replay.log: OK
+BatchResidual.replay.log: OK
+BatchCoverage.replay.log: OK

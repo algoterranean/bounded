@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2701.precGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.actual_PR_total_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

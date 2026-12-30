@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2701.totalCheckerGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalAccept_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalReject_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalAccept_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalAccept_numerals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.TotalReject_numerals' depends on axioms: [propext, Classical.choice, Quot.sound]

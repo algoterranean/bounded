@@ -1,0 +1,7 @@
+unitriangular prefix cancellation checks 448
+actual two-code U3 full table 16 12 compact gates 101024
+actual two-code U3 full table 16 15 compact gates 111637
+actual two-code U3 full table 24 26 compact gates 149055
+same G candidate 128 3 1953446 2097152
+actual same-G third U3 reply 1953446 2097152 physical samples total 40
+counted physical samples 40

@@ -1,0 +1,7 @@
+'ATG.PaperII.CensusSpecialize2702.rowDecode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.rowsDecode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.packDecode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.validB_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.firstRow_sound' depends on axioms: [propext]
+'ATG.PaperII.CensusSpecialize2702.projectRows_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.subPack_transport' depends on axioms: [propext, Quot.sound]

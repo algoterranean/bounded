@@ -1,0 +1,6 @@
+prefix.log: 3 principal checks
+adaptive.log: 6 principal checks
+swap.log: 9 principal checks
+swapgraph.log: 11 principal checks
+swapobject.log: 4 principal checks
+TOTAL: 33; axiom-free: 5; whitelist PASS

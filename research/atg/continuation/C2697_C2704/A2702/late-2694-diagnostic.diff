@@ -1,0 +1,15 @@
+diff --git a/research/atg/continuation/C2689_C2696/A2694/controls-fast.log b/research/atg/continuation/C2689_C2696/A2694/controls-fast.log
+index c6a5f19d..8fbf4eda 100644
+--- a/research/atg/continuation/C2689_C2696/A2694/controls-fast.log
++++ b/research/atg/continuation/C2689_C2696/A2694/controls-fast.log
+@@ -1 +1,2 @@
+ canonical corrected bad query compiled, bits 149177443 clock 225
++packed complete prefix bits 71316725
+diff --git a/research/atg/continuation/C2689_C2696/A2694/controls.log b/research/atg/continuation/C2689_C2696/A2694/controls.log
+index e69de29b..b2e533af 100644
+--- a/research/atg/continuation/C2689_C2696/A2694/controls.log
++++ b/research/atg/continuation/C2689_C2696/A2694/controls.log
+@@ -0,0 +1,3 @@
++genuine DP eliminant source width 2 anchor width 3 literal bad bits 149177443 native ER bits 47795 variable degree 2 clock 225 full paid guard bits 71316725
++two indexed recipes, five actual advice executions, ten actual full native history certificates, 4 genuine decoder comparisons; real conflicting witness guard rejected; five omitted/tampered/unpaid guard rejects
++actual paired routine ordinal default and roundtrip checks 23

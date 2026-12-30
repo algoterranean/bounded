@@ -1,0 +1,6 @@
+'R2697.pBase_match' does not depend on any axioms
+'R2697.qBase_match' does not depend on any axioms
+'R2697.pGuard_match' does not depend on any axioms
+'R2697.qGuard_match' depends on axioms: [propext]
+'R2697.guard_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.guarded_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

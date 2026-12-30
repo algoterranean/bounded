@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2697_C2704/L2701/GraphModelRec2701.lean:96:6: warning: 'change betaM A P r s (A.succ i) = g' (pairVal A z (pairVal A i (betaM A P r s i)))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2701.recD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.recTotalD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.rec_seq_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.rec_seq_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.rec_rel_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

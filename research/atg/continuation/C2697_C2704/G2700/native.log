@@ -1,0 +1,7 @@
+research/atg/continuation/C2697_C2704/G2700/ActualTriple2700.lean:34:35: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2700.conv_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2700.triple_counts_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2700.raw_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2700.actual_triple_product' depends on axioms: [propext, Classical.choice, Quot.sound]

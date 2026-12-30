@@ -1,0 +1,40 @@
+Swap2697.lean:28:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Swap2697.lean:29:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Swap2697.lean:31:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Swap2697.lean:32:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Swap2697.lean:52:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Swap2697.lean:52:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Swap2697.lean:117:37: warning: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [set_bit, hb, swap, h, hA, hB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2697.swapTerm_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapSetTerm_spec' does not depend on any axioms
+'R2697.set_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.clear_bit' depends on axioms: [propext]
+'R2697.swap_set_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_count' depends on axioms: [propext, Classical.choice, Quot.sound]

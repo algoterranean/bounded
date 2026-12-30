@@ -1,0 +1,7 @@
+'ProofPadding2699.push_fresh_var' depends on axioms: [propext, Quot.sound]
+'ProofPadding2699.push_keeps_old_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofPadding2699.push_keeps_old_sz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofPadding2699.push_keeps_old_mv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofPadding2699.two_distinct_labels' depends on axioms: [propext, Quot.sound]
+'ProofPadding2699.label_view' depends on axioms: [propext]
+'ProofPadding2699.decoration_paid' depends on axioms: [propext, Quot.sound]

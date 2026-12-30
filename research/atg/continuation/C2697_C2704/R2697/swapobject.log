@@ -1,0 +1,4 @@
+'R2697.oldWitness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.newWitness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_witness_object' depends on axioms: [propext, Classical.choice, Quot.sound]

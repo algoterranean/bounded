@@ -1,0 +1,5 @@
+'ATG.PaperII.CensusSpecialize2702.field_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.rawCert_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.failedMenu_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.failedPrefix_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.fixed_degree_prefix_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

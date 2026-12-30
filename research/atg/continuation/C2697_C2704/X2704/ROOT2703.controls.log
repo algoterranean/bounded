@@ -1,0 +1,7 @@
+actual finite-front census rows 48 physical raw bits 948 literal matches 6 unmarked actual rows 12 residual raw bits 9079 native ER bits 2333
+duplicate pair checks 2304 full code enumeration cases 508 actual threshold packed proof of witness 43 threshold raw bits 15988
+literal projected subroster witnesses lifted to census residual 2 census raw bits 829 subroster raw bits 829
+actual literal mask profiles 16 actual missed-row residual lift/projection 32
+uniform support finite scan selected 2048 tests 2096128 first selected [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+uniform support finite scan selected 12 tests 4083 first selected [0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047]
+uniform support finite scan selected 2 tests 3070 first selected [0, 1]

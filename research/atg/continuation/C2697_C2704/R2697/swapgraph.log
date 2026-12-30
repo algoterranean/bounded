@@ -1,0 +1,11 @@
+'R2697.swapGraphTerm_spec' does not depend on any axioms
+'R2697.graph_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.simple_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swap_set_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.clique_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.has_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapSource_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapSource_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapSource_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapBoard_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2697.swapBoard_support' depends on axioms: [propext, Classical.choice, Quot.sound]

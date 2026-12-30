@@ -1,0 +1,9 @@
+'Saturation2703.counter_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.counter_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.selected_avoids' depends on axioms: [propext, Quot.sound]
+'Saturation2703.counter_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.selected_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.selected_eventually_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.finite_cofinite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation2703.saturation_from_safe' does not depend on any axioms
+'Saturation2703.residual_safe_from_saturation' does not depend on any axioms

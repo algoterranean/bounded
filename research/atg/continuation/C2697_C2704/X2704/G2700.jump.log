@@ -1,0 +1,4 @@
+'ATG.G2700.binom2_delta' depends on axioms: [propext, Quot.sound]
+'ATG.G2700.newton_quad_diff' depends on axioms: [propext, Quot.sound]
+'ATG.G2700.polynomial_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2700.polynomial_inner' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2697_C2704/L2701/GraphModelBase2701.lean:12:22: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2701.pair_unpairVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.unpair_pairVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.graphAt_model' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2701.leftGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.rightGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.compGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2701.pairGraph_total' depends on axioms: [propext, Classical.choice, Quot.sound]

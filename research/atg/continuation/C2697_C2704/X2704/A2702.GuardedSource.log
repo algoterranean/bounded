@@ -1,0 +1,4 @@
+'ATG.PaperII.CensusSpecialize2702.failedMenu_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.failedPrefix_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.sourcePayload_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusSpecialize2702.guardedSource_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

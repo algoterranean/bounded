@@ -1,0 +1,19 @@
+NativeOrder2698.lean:185:35: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵,̵p̵,̵b̵a̵s̵e̵,̵N̵a̵t̵.̵s̵i̵z̵e̵_̵z̵e̵r̵o̵,̵N̵a̵t̵.̵t̵w̵o̵_̵p̵o̵w̵_̵p̵o̵s̵]̵[̲a̲,̲ ̲p̲,̲ ̲b̲a̲s̲e̲,̲ ̲N̲a̲t̲.̲s̲i̲z̲e̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2698.output_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.multiOrderSource_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.orLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.fullClock_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.multiOrderSource_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.pack_div' depends on axioms: [propext]
+'D2698.pack_low' depends on axioms: [propext]
+'D2698.state_bounds' depends on axioms: [propext, Quot.sound]
+'D2698.acc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.loop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2698.orderCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
