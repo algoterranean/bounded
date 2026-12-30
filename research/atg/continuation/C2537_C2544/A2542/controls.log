@@ -1,0 +1,14 @@
+adaptive local term n 10 L 32 round 1 literal gates 10 code bits 816
+adaptive local term n 10 L 32 round 2 literal gates 27 code bits 2040
+adaptive local term n 10 L 32 round 3 literal gates 55 code bits 4056
+adaptive local term n 10 L 32 round 4 literal gates 27 code bits 2040
+adaptive local term n 16 L 64 round 1 literal gates 10 code bits 816
+adaptive local term n 16 L 64 round 2 literal gates 45 code bits 3336
+adaptive local term n 16 L 64 round 3 literal gates 69 code bits 5064
+adaptive local term n 16 L 64 round 4 literal gates 45 code bits 3336
+adaptive local term n 19 L 128 round 1 literal gates 10 code bits 816
+adaptive local term n 19 L 128 round 2 literal gates 83 code bits 6072
+adaptive local term n 19 L 128 round 3 literal gates 151 code bits 10968
+adaptive local term n 19 L 128 round 4 literal gates 83 code bits 6072
+actual local source/preimage entries 896 memoized repeated word replies 3
+actual regular padded code bit/output checks 18440

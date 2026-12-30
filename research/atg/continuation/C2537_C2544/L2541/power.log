@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2541.powD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_pow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_graph_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,43 @@
+# R2537 — concrete marked-bit signed prefix producer and universal-open ER soundness
+
+## New result
+
+R2529's actual proof-producing separator tables now return a **marked binary ER proof word** for every negative literal shared-affine prefix, and an actual native marked Val witness for every positive prefix, within the previously defined bounded separator domain. This is the first physical proof object in this track that has a directly executable bit-level Lean verifier and a kernel-checked universal soundness theorem for that verifier, beyond abstract parity/ER syntax. It does not translate to the archived named EF checker, and does not yet establish internal LPV/PV₁ representability in the named historical modules.
+
+The public entry point `prefix_er(C,rows,n,h,t,i,B)` returns `(raw,tag,w)`, with tag 0 real marked assignment and tag 1 marked ER proof, with no files or JSON. It keeps every original indexed clause occurrence for the common tree (duplicates, contained flats, tautologies), restricts the tree before any table computation for prefix i, checks the full original width against B before allocating a table, and retains all shared affine rows/fresh gate layout. Positive witnesses are constructed by exact D2522 private affine lift, validated against historical marked Val. Negative tables are converted by R2529 and D2530 to derivations using only actual prefix clauses, source-bound parity equalities and paid boundary splits. A zero-variable direct empty-clause case is supported. The current entry point assumes nonempty full core, consistent affine projection, syntactically valid input and paid B; rejects invalid via exceptions. D2538 supplies the separate total checked boundary wrapper. No claim of a universal SAT algorithm.
+
+## Actual native proof format and independent checker
+
+Word is a sequence of literal bits ending in unique final 1 marker, exactly the same marker convention as the raw source and assignments.
+
+- Natural field: k one bits, one zero bit, then k little-endian value bits, canonical last value bit =1 if k>0. Zero takes one zero bit. Signed literal: positive natural index then sign bit.
+- Clause: canonical counted sequence of literals, no duplicates; input literal historical raw clauses remain in original order.
+- Stream: counted records (count must fit remaining physical word length), then terminal input/derived clause index, then marker.
+- Record tag 0 extension (fresh z=n+1 and signed existing a,b); appends exact three AND definition clauses. Tag 1 a bounded tautology. Tag 2 binary resolution with two previous db indices, actual pivot and exactly resolvent clause (set equality). Tag 3 weakening from one previous clause to a bounded superset. Terminal must point to empty clause. All variable and clause references checked before lookup.
+- Historical raw: exact marked 3-bit tokens, signs 2/3, unary names 4 repeated at least once then 5, clause open/close 0/1. Width = maximum one-based name. Both Python and Lean independently parse this grammar. The Lean rawVal checks marked assignment length exactly width and every literal via its actual zero-based bit index.
+- Python producer explicitly rechecks all compact RUP hints and converts them into actual resolution and weakening before encoding. No RUP axiom or proof macro is trusted by the checker; parser rejects partial/noncanonical counts, references not yet available, duplicate clauses fields, unknown tags, false extension freshness, invalid terminal and trailing bits.
+
+Record and field count decoding first checks against physical remainder to prevent malformed enormous binary count loops; source names are unary. The maximal variable index is paid by actual raw length plus number of extension records. Each clause comparison/check, parser scan and DB traversal is polynomial in raw/proof bit lengths; therefore the bit checker is an ordinary FP function. This is an external algorithmic complexity argument, not a Lean cost-machine proof. From R2529/D2530 external polynomial bounds in source size and paid unary B, proof bit serialization adds at most polynomial count overhead. Given one fixed family/source/layout and a polynomial cap containing that paid source, every ambient index of the eligible prefix range has a standard uniformly computable signed output and one exterior polynomial size bound. It is significant that the width promise is checked on one full tree and inherited by every restricted prefix, not verified only at externally standard indices.
+
+## Kernel proof of exact checker soundness
+
+`NativeERSound2537.lean` implements the above grammar (marked raw token decoder, marked proof natural/literal/count decoder, exact record validation, extension freshness and literal checks, run and actual marked raw assignment evaluator). It proves:
+
+```lean
+theorem native_open_sound (raw proof marked : Word)
+    (hc : checkRaw raw proof = true) : rawVal raw marked = false
+```
+
+The proof is not a wrapper around an assumed soundness hypothesis. For each successful record, the Lean theorem proves preservation of database boundedness and satisfiability. For extension, update valuation at the fresh variable and prove satisfaction of its three definition clauses, preserving all old clauses by literal-bound/freshness. Tautology derives a true literal; resolution uses two genuine parent clauses under the same valuation and cannot make both opposite pivots true; weakening derives satisfaction from inclusion. Induct on exact checked record list. Terminal empty clause yields no satisfying valuation of the parsed formula. A marked raw assignment accepted by executable rawVal induces a satisfying valuation by direct lookup. Their conjunction is therefore impossible. Seven audited theorems clean, no sorryAx; ordinary Lean axioms propext/Quot.sound and Classical.choice for main proof. The Lean checker, not Python, independently accepted the actual 64,015-bit proof emitted for the literal 6,205-bit raw prefix. Marker truncation rejected by both.
+
+## Model transfer, precise scope
+
+The new soundness theorem is a genuine universally quantified **open Boolean implication** for the two concrete word functions. Once they are interpreted as FP symbols in the true universal-open LPV theory (with literal word-to-number marker translation), their soundness can be included there as true universal-open axioms:
+
+    ∀F,p,w  [ER(F,p)=1 ⇒ Val(F,w)=0].
+
+This permits use at nonstandard code/index values in a model of that extension. No appeal to standard-index testing or external proof existence is needed for the soundness law itself. The all-index signed producer correctness and polynomial length bound similarly become true universal-open laws when an actual total paid source function and checker are expressed as FP symbols, and source guard holds for all relevant ambient index values. D2538 develops the total wrapper. This yields the desired signed cap for structured prefix families, **on the additional genuine internal source/representation/guard hypothesis**, with ER in this exact grammar. It does not imply a cap in arbitrary S2¹ models not satisfying those true-open laws. Nor does the project currently supply a native translation into the archived actual EF syntax/checker, a PV₁ proof of that translation, or the universal source-recognition premise for arbitrary PIND formulas. Thus Oliveira 5.15 and unrestricted BRCP remain open. The exact Lean proof concerns our byte-level implementation and raw Val mirror, not claimed byte-identical import of archived RawParser Lean. Standard raw grammar compatibility follows directly from matching historical token/marker/length conventions, and actual positive checks also invoke original historical `outer.val`.
+
+## Controls, reproducibility
+
+Dense D2530 common affine parity instance with six ordered literal clauses (including later duplicate and tautology): prefixes 0..3 produce actual length-24 marked witnesses; prefixes 4..6 produce valid explicit marked ER proofs of 64,015/64,445/64,465 bits. Exact raw sizes 6,091..6,268 bits. A later duplicate or tautology never erases an early original literal occurrence. Small independent exhaustive controls and dense fixture: 64 positive prefixes, 39 actual native negative proofs. Corrupted/truncated proof and transplant to a positive prefix rejected. The exact stored prefix4 raw/proof streams use one byte per bit for file I/O only; their lengths reported in logical bits. `replay.sh` regenerates deterministic fixtures, reruns Lean audit and executes Lean decoder/checker on actual generated proof, then checks truncated proof rejection. No push/commit.

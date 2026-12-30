@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2541.rowD_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.extract_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.paid_clock_extract' depends on axioms: [propext, Classical.choice, Quot.sound]

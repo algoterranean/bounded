@@ -1,0 +1,34 @@
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:64: warning: This simp argument is unused:
+  (C0).mul0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲ ̲(̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:88: warning: This simp argument is unused:
+  (C0).add0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:98: warning: This simp argument is unused:
+  zero_add A C0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵ ̵A̵ ̵C0, (̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2541.clockFormula_actual_PA' depends on axioms: [propext, Classical.choice, Quot.sound]

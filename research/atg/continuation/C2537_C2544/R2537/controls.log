@@ -1,0 +1,8 @@
+prefix 0 tag 0 raw bits 6091 witness/proof bits 24
+prefix 1 tag 0 raw bits 6118 witness/proof bits 24
+prefix 2 tag 0 raw bits 6145 witness/proof bits 24
+prefix 3 tag 0 raw bits 6175 witness/proof bits 24
+prefix 4 tag 1 raw bits 6205 witness/proof bits 64015
+prefix 5 tag 1 raw bits 6232 witness/proof bits 64445
+prefix 6 tag 1 raw bits 6268 witness/proof bits 64465
+PASS 64 positive signed prefixes 39 native ER negative prefixes

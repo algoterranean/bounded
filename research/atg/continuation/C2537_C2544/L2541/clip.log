@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2541.clip_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_implies_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

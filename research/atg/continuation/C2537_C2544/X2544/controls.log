@@ -1,0 +1,28 @@
+===D2538
+PASS random literal unary-wire signed producer 10 actual Val 20 actual EF proof; all independent exhaustive truth comparisons; malformed proof rejected.
+PASS stored actual marked EF fixture, raw bits 34699 proof bits 38978222 formula DAG nodes 132706 Frege lines 206513 extensions 340 paid ordinary expanded formula size 64845150 terminal 206512
+===Z2539
+integer cap bounds 78 successive polynomial domination 45 synthetic hard-spike/low-window 57
+===G2540
+Actual marked padding witness checks: 12726
+Arbitrary local menu output soundness/coverage checks: 9216
+Paid bit-menu arithmetic checks: 1800
+===A2542
+adaptive local term n 10 L 32 round 1 literal gates 10 code bits 816
+adaptive local term n 10 L 32 round 2 literal gates 27 code bits 2040
+adaptive local term n 10 L 32 round 3 literal gates 55 code bits 4056
+adaptive local term n 10 L 32 round 4 literal gates 27 code bits 2040
+adaptive local term n 16 L 64 round 1 literal gates 10 code bits 816
+adaptive local term n 16 L 64 round 2 literal gates 45 code bits 3336
+adaptive local term n 16 L 64 round 3 literal gates 69 code bits 5064
+adaptive local term n 16 L 64 round 4 literal gates 45 code bits 3336
+adaptive local term n 19 L 128 round 1 literal gates 10 code bits 816
+adaptive local term n 19 L 128 round 2 literal gates 83 code bits 6072
+adaptive local term n 19 L 128 round 3 literal gates 151 code bits 10968
+adaptive local term n 19 L 128 round 4 literal gates 83 code bits 6072
+actual local source/preimage entries 896 memoized repeated word replies 3
+actual regular padded code bit/output checks 18440
+===ROOT2543
+synthetic exact safe-window and quasi-cap-escape arithmetic: 84 controls
+fixed-polynomial closure under square step: 216 controls
+finite synthetic cumulative exact-length gap controls: 500

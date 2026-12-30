@@ -1,0 +1,5 @@
+'Z2539.coneComplete' does not depend on any axioms
+'Z2539.tailProof' does not depend on any axioms
+'Z2539.nonprincipal' does not depend on any axioms
+'Z2539.saturatedCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2539.cofinalHard' does not depend on any axioms

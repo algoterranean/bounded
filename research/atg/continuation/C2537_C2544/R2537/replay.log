@@ -1,0 +1,31 @@
+prefix 0 tag 0 raw bits 6091 witness/proof bits 24
+prefix 1 tag 0 raw bits 6118 witness/proof bits 24
+prefix 2 tag 0 raw bits 6145 witness/proof bits 24
+prefix 3 tag 0 raw bits 6175 witness/proof bits 24
+prefix 4 tag 1 raw bits 6205 witness/proof bits 64015
+prefix 5 tag 1 raw bits 6232 witness/proof bits 64445
+prefix 6 tag 1 raw bits 6268 witness/proof bits 64465
+PASS 64 positive signed prefixes 39 native ER negative prefixes
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean literal marked raw ER check true; raw 6205, proof 64015
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean literal marked raw ER check false; raw 6205, proof 64014

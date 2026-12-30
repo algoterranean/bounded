@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2541.capRowD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_bound_implies_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_iff_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

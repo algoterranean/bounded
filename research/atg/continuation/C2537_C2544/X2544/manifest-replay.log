@@ -1,0 +1,67 @@
+===R2537
+NOTE.md: OK
+NativeERSound2537.lean: OK
+native_prefix.py: OK
+controls.py: OK
+controls.log: OK
+cross.log: OK
+replay.sh: OK
+replay.log: OK
+prefix4.raw.bits: OK
+prefix4.er.bits: OK
+===D2538
+NOTE.md: OK
+EFTransfer.lean: OK
+lean.log: OK
+ef_signed.py: OK
+controls.log: OK
+random_controls.py: OK
+random.log: OK
+check_fixture.py: OK
+fixture.log: OK
+reindex.log: OK
+m3-full.raw.gz: OK
+m3-full.ef.gz: OK
+===Z2539
+NOTE.md: OK
+Cone2539.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===G2540
+NOTE.md: OK
+PaddedMenu2540.lean: OK
+proof.log: OK
+MenuCost2540.lean: OK
+cost.log: OK
+paperII.log: OK
+controls.py: OK
+controls.log: OK
+check.sh: OK
+===L2541
+CapExists2541.lean: OK
+ClipPower2541.lean: OK
+ClockExtract2541.lean: OK
+ClockLocal2541.lean: OK
+NamedPower2541.lean: OK
+Power2541.lean: OK
+cap-exists.log: OK
+clip.log: OK
+extract.log: OK
+local.log: OK
+named.log: OK
+power.log: OK
+run.sh: OK
+NOTE.md: OK
+===A2542
+NOTE.md: OK
+LocalHerbrand.lean: OK
+LocalHerbrand.log: OK
+controls.py: OK
+controls.log: OK
+===ROOT2543
+NOTE.md: OK
+GapCut.lean: OK
+lean.log: OK
+profiles.py: OK
+controls.log: OK

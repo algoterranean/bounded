@@ -1,0 +1,7 @@
+'ATG.LocalHerbrand2542.local_cost_compose' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.paddedBit_tail' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.paddedBit_prefix' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.memo_preserve' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.memo_new' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.memo_sound' depends on axioms: [propext]
+'ATG.LocalHerbrand2542.finite_negated_matrix' does not depend on any axioms

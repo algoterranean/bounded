@@ -1,0 +1,6 @@
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

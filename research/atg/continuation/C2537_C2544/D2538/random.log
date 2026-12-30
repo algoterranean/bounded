@@ -1,0 +1,1 @@
+PASS random literal unary-wire signed producer 10 actual Val 20 actual EF proof; all independent exhaustive truth comparisons; malformed proof rejected.
