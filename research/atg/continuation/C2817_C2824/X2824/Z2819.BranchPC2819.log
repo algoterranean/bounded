@@ -1,0 +1,6 @@
+'Z2819.restrict_lit_mem' depends on axioms: [propext, Quot.sound]
+'Z2819.restrict_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.restrict_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.restrict_two_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.mixed_branch' depends on axioms: [propext]
+'Z2819.mixed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Z2819.wire_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.wire_length' depends on axioms: [propext, Quot.sound]
+'Z2819.mixedChecker_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.mixedChecker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.mixedChecker_complete' does not depend on any axioms

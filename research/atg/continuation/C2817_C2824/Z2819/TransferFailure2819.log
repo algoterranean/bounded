@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2817_C2824/Z2819/TransferFailure2819.lean:39:5: warning: unused variable `hF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Z2819.join_payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.join_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.common_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.uniform_omission' depends on axioms: [propext, Classical.choice, Quot.sound]

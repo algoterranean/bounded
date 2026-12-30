@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.failedInstanceProof2821' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.notGoodPairProof2821' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativePairOmega2821' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.noStandardPairInPositive2821' depends on axioms: [propext, Classical.choice, Quot.sound]

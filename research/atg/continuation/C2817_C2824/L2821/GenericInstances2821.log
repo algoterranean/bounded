@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.twoInstance_eq_subst2821' does not depend on any axioms
+'ATG.PAResearch.L2781.twoInstanceClosed2821' does not depend on any axioms
+'ATG.PAResearch.L2781.twoInstanceStandard2821' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.twoInstanceProof2821' depends on axioms: [propext, Classical.choice, Quot.sound]

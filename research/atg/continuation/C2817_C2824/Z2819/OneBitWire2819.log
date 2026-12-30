@@ -1,0 +1,7 @@
+'Z2819.restrict_one_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.one_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.wireTwo_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.wireTwo_length' depends on axioms: [propext, Quot.sound]
+'Z2819.oneChecker_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.oneChecker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2819.oneChecker_complete' does not depend on any axioms

@@ -1,0 +1,4 @@
+'ATG.PaperII.PrefixFrontier2822.boundary_specialize' does not depend on any axioms
+'ATG.PaperII.PrefixFrontier2822.boundary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PrefixFrontier2822.final_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PrefixFrontier2822.raw_window_negative' does not depend on any axioms

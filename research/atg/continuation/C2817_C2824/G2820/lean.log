@@ -1,0 +1,5 @@
+'ATG.Projection2820.map_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projection2820.map_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projection2820.mapPC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projection2820.product_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projection2820.scale_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

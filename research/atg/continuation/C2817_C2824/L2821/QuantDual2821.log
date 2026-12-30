@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.exNegToNegAll2821' depends on axioms: [propext]
+'ATG.PAResearch.L2781.allToNegExNeg2821' depends on axioms: [propext]
+'ATG.PAResearch.L2781.twoExNegToTwoNegAll2821' depends on axioms: [propext]
+'ATG.PAResearch.L2781.twoInstanceNegUniversal2821' depends on axioms: [propext]

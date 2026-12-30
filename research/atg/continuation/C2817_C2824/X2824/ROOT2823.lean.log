@@ -1,0 +1,6 @@
+'MixedDepth2823.parity_append' depends on axioms: [propext]
+'MixedDepth2823.free_selector' depends on axioms: [propext]
+'MixedDepth2823.blowup_bound' depends on axioms: [propext, Quot.sound]
+'MixedDepth2823.robust_boundary' depends on axioms: [propext, Quot.sound]
+'MixedDepth2823.clique_cut' depends on axioms: [propext, Quot.sound]
+'MixedDepth2823.product_nonzero' depends on axioms: [Quot.sound]

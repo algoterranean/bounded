@@ -1,0 +1,11 @@
+GenericInstances2821.lean: OK
+NativeInstances2821.lean: OK
+NativeOmega2821.lean: OK
+QuantDual2821.lean: OK
+GenericInstances2821.log: OK
+NativeInstances2821.log: OK
+NativeOmega2821.log: OK
+QuantDual2821.log: OK
+replay.sh: OK
+NOTE.md: OK
+object-hashes.txt: OK

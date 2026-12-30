@@ -1,0 +1,5 @@
+'R2817.elapsed_append' depends on axioms: [propext, Quot.sound]
+'R2817.elapsed_strict' depends on axioms: [propext, Quot.sound]
+'R2817.exact_phase_sum' depends on axioms: [propext]
+'R2817.exact_raw_length_delta' depends on axioms: [propext, Quot.sound]
+'R2817.clock_shape_independent' depends on axioms: [propext, Quot.sound]
