@@ -1,0 +1,4 @@
+'Z2859.height_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.proof_height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.hard_exp_omit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.hard_family_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

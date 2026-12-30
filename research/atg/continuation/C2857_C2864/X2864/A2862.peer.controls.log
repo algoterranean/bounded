@@ -1,0 +1,3 @@
+actual Q valid/failing chronology with satisfiable raw F 14 14
+actual Q valid/failing chronology with unsatisfiable raw F 2 2
+packet checks 32 max raw/code/trace/clock bits (54, 23331, 185, 5)

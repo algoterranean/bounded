@@ -1,0 +1,7 @@
+'Z2859.family_accept' depends on axioms: [propext, Quot.sound]
+'Z2859.family_length' depends on axioms: [propext]
+'Z2859.family_sound' depends on axioms: [propext]
+'Z2859.family_complete' does not depend on any axioms
+'Z2859.property_sound' depends on axioms: [propext]
+'Z2859.property_complete' does not depend on any axioms
+'Z2859.hard_property' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'Z2859.qp_downward' depends on axioms: [propext, Quot.sound]
+'Z2859.qp_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.qp_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.qp_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2859.qp_transfer_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

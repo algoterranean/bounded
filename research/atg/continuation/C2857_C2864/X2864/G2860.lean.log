@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2857_C2864/G2860/Prism2860.lean:26:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2857_C2864/G2860/Prism2860.lean:26:44: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2857_C2864/G2860/Prism2860.lean:32:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.Prism2860.endpoint' depends on axioms: [propext]
+'ATG.Prism2860.opposite_endpoints' depends on axioms: [propext, Quot.sound]
+'ATG.Prism2860.fiber_contraction' depends on axioms: [propext, Quot.sound]
+'ATG.Prism2860.quotient_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Prism2860.recovered_count' depends on axioms: [propext, Quot.sound]

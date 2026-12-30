@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.logSchedulePR2861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.lengthSchedulePR2861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawCutPR2861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scheduleLength2861' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.schedulePowerStrict2861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standardRawCutoff2861' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Encoding2863.syntactic_left_inverse' depends on axioms: [propext, Quot.sound]
+'Encoding2863.forward_always' depends on axioms: [propext, Quot.sound]
+'Encoding2863.false_clause' depends on axioms: [propext, Quot.sound]
+'Encoding2863.reverse_iff_unsat' depends on axioms: [propext, Quot.sound]
+'Encoding2863.family_reverse_iff' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+native prism proof 9 width 5 additions 71 records 86 raw/ER/EF 1792 6288 499968
+every first edge 9 chords 4 count 12 Boolean Val 512 completion checks 2304 poly checks 9369
+native prism proof 9 width 5 additions 71 records 90 raw/ER/EF 1873 6620 532486
+every first edge 9 chords 4 count 11 Boolean Val 512 completion checks 2304 poly checks 9369
+native prism proof 12 width 5 additions 111 records 125 raw/ER/EF 2905 10287 848368
+every first edge 12 chords 5 count 21 Boolean Val 4096 completion checks 24576 poly checks 98508

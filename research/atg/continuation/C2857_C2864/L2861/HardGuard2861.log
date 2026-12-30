@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.rawCorrectToMajorant2861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.hardCircuitGuard2861' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PaperII.Enhance2862.fail_cert' does not depend on any axioms
+'ATG.PaperII.Enhance2862.no_small_failure' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Enhance2862.hard_family_transfer' does not depend on any axioms
+'ATG.PaperII.Enhance2862.tagged_hard' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Enhance2862.failure_wrong_polarity' does not depend on any axioms

@@ -1,0 +1,4 @@
+'D2858.genuine_positive_project' depends on axioms: [propext, Quot.sound]
+'D2858.genuine_wrong_no_transport' depends on axioms: [propext, Quot.sound]
+'D2858.hard_disj_unsat' depends on axioms: [propext, Quot.sound]
+'D2858.proof_size_transport' does not depend on any axioms
