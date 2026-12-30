@@ -1,0 +1,4 @@
+'TwoRound3055.pass_iff_second' does not depend on any axioms
+'TwoRound3055.second_yes_iff' does not depend on any axioms
+'TwoRound3055.monotone_pow_bound' does not depend on any axioms
+'TwoRound3055.twice_power' depends on axioms: [propext]

@@ -1,0 +1,4 @@
+'ANF3052.generator_mem' depends on axioms: [propext, Quot.sound]
+'ANF3052.span_preserve' depends on axioms: [propext, Quot.sound]
+'ANF3052.pair_inverse' depends on axioms: [propext, Quot.sound]
+'ANF3052.mobius_pair_span' depends on axioms: [propext, Quot.sound]

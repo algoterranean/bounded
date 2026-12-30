@@ -1,0 +1,4 @@
+'ATG.Probes3050.rank_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Probes3050.terminal_flip' depends on axioms: [propext, Quot.sound]
+'ATG.Probes3050.unchanged_reply' depends on axioms: [propext, Quot.sound]
+'ATG.Probes3050.reserve_budget' does not depend on any axioms

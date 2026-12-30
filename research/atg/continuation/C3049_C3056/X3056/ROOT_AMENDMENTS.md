@@ -1,0 +1,1 @@
+ROOT3055 NOTE-only editorial clarification after peer review: maximum example elapsed time was 35; total literal trace size across fixtures 604,724 bits. Lean/Python code and logs unchanged, final role hash manifest rechecked by root/peer. No mathematical change.

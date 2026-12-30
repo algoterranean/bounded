@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.scanFrameOneHot3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scanFrameCtl3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scanTapeSlot3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scanFrameSlot3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scanFrameTape3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scanFrameBlank3053' depends on axioms: [propext, Classical.choice, Quot.sound]

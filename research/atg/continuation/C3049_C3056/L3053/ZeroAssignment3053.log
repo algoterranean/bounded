@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.zeroAssignment3053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.fullScanFromLinked3053' depends on axioms: [propext, Classical.choice, Quot.sound]

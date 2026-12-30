@@ -1,0 +1,5 @@
+'RankBoundary3036.span_length' depends on axioms: [propext]
+'RankBoundary3036.span_zero' depends on axioms: [propext, Quot.sound]
+'RankBoundary3036.span_xor' depends on axioms: [propext, Quot.sound]
+'RankBoundary3036.sum_in_span' depends on axioms: [propext, Quot.sound]
+'RankBoundary3036.offset_cover' depends on axioms: [propext, Quot.sound]
