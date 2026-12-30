@@ -1,0 +1,12 @@
+research/atg/continuation/C3201_C3208/A3206/Repair3206.lean:40:0: warning: automatically included section variable(s) unused in theorem `A3206.impossible_selected_leaf`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'A3206.small_preserved' depends on axioms: [propext]
+'A3206.large_child' depends on axioms: [propext]
+'A3206.repair_split' depends on axioms: [propext]
+'A3206.impossible_selected_split' depends on axioms: [propext]
+'A3206.impossible_selected_leaf' depends on axioms: [propext]
+'A3206.pow_chain' depends on axioms: [propext]

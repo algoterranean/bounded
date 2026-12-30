@@ -1,0 +1,7 @@
+'ATG.Parity3202.bool_guard' does not depend on any axioms
+'ATG.Parity3202.anti_gate' does not depend on any axioms
+'ATG.Parity3202.pow_two_mod_three' depends on axioms: [propext, Quot.sound]
+'ATG.Parity3202.order_three_divides' depends on axioms: [propext, Quot.sound]
+'ATG.Parity3202.parity_derivative_gap' depends on axioms: [propext, Quot.sound]
+'ATG.Parity3202.mode_order' depends on axioms: [propext, Quot.sound]
+'ATG.Parity3202.defect_lower' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3205.literalPAV03205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.actualGrammar3205' depends on axioms: [propext, Classical.choice, Quot.sound]

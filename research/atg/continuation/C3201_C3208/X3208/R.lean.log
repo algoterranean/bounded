@@ -1,0 +1,3 @@
+'Sync3201.folded_collision' depends on axioms: [propext]
+'Sync3201.permutation_collision' depends on axioms: [propext]
+'Sync3201.differing_bit_unopened' depends on axioms: [propext]

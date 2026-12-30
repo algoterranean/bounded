@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3205.zeroAfter3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.divZeroLength3205' depends on axioms: [propext, Classical.choice, Quot.sound]

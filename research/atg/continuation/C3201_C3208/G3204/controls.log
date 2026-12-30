@@ -1,0 +1,4 @@
+exact clow determinants + cofactors 1920
+actual depth-reduced tight IPS {'gates': 4476, 'wide_gates': 3431, 'wide_wires': 7743, 'wide_depth': 35, 'degree': 172, 'field': 8, 'minor': 4, 'rows': [0, 1, 2, 3], 'cols': [0, 1, 2, 3]} packet bits 189501
+actual wide packet bits 174738 exact lowering and original paid evaluation; two rejects
+actual uniform-depth p5 tight IPS {'gates': 64243, 'wide_gates': 29632, 'wide_wires': 122029, 'wide_depth': 36, 'degree': 654, 'field': 7, 'minor': 6, 'rows': [0, 1, 2, 3, 4, 5], 'cols': [0, 1, 2, 3, 4, 5]} wide bits 3331294 binary bits 3784646

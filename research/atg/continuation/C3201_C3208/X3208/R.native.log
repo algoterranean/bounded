@@ -1,0 +1,5 @@
+same-n quotient complete target-collision controls 5332
+toy stateless tree n 2 node words 7 hash input bits 32
+toy stateless tree n 3 node words 16 hash input bits 128
+toy stateless tree n 4 node words 27 hash input bits 384
+genuine toy deterministic tree packets 15 repeat exact and wrong-length rejects 15

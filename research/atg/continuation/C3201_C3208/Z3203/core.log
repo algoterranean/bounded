@@ -1,0 +1,3 @@
+'ATG.Cyclic3203.cyclic_injective' depends on axioms: [Quot.sound]
+'ATG.Cyclic3203.cyclic_closed' depends on axioms: [Quot.sound]
+'ATG.Cyclic3203.cyclic_regular' depends on axioms: [Quot.sound]

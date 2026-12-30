@@ -1,0 +1,9 @@
+literal all-field rank5 collision T_A 100010001010001000001000000 T_B 100010001010000000001000000 same symbolic determinant {(0, 0, 0)} ten exact CP checks
+n 3 radical filtration (3, 2, 1, 0) six transformed original tensors
+n 3 radical filtration (3, 2, 0) six transformed original tensors
+n 4 radical filtration (4, 2, 0) six transformed original tensors
+n 5 radical filtration (5, 4, 3, 2, 1, 0) six transformed original tensors
+n 6 radical filtration (6, 5, 0) six transformed original tensors
+n 3 radical filtration (3, 0) six transformed original tensors
+n 6 radical filtration (6, 3, 0) six transformed original tensors
+actual recognition cases 42 original coordinate transport checks 4212 noncommuting and noncyclic guards rejected

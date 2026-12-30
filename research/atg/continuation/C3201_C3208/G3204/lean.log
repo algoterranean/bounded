@@ -1,0 +1,5 @@
+'ATG.Block3204.sum_append' depends on axioms: [propext]
+'ATG.Block3204.sum_scale' depends on axioms: [propext]
+'ATG.Block3204.cart_sum' depends on axioms: [propext]
+'ATG.Block3204.paths_sum' depends on axioms: [propext]
+'ATG.Block3204.group_boundaries' depends on axioms: [propext]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3205.nameExact3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.nameUpperExact3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.noUpperExact3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.maxName3205' depends on axioms: [propext, Classical.choice, Quot.sound]

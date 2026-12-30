@@ -1,0 +1,6 @@
+actual parity ST raw 0 n 0 shape (48, 48, 49) threshold 80 defect 32 2m 32 known A mask 23 GF8 rank k True GF16 rank k True padded square 51
+actual parity ST raw 6 n 0 shape (78, 78, 80) threshold 131 defect 53 2m 52 known A mask 40 GF8 rank k False GF16 rank k True padded square 82
+actual parity ST raw 15 n 1 shape (156, 156, 163) threshold 266 defect 110 2m 104 known A mask 80 GF8 rank k True GF16 rank k True padded square 165
+actual parity ST raw 30 n 1 shape (198, 198, 206) threshold 337 defect 139 2m 132 known A mask 101 GF8 rank k False GF16 rank k True padded square 208
+actual parity ST raw 45 n 2 shape (276, 276, 289) threshold 472 defect 196 2m 184 known A mask 144 GF8 rank k True GF16 rank k True padded square 291
+actual all-field source assignment checks 5420 GF4 CP 5 GF8 CP 3 GF16 CP 5 all-false normalized equations 252 actual square+padded W4/A 5 extension order arithmetic64

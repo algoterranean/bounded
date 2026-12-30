@@ -1,0 +1,17 @@
+research/atg/continuation/C3201_C3208/Z3203/Cyclic3203.lean:27:0: warning: automatically included section variable(s) unused in theorem `ATG.Cyclic3203.radical_squarezero`:
+  [CharP R 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP R 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/atg/continuation/C3201_C3208/Z3203/Cyclic3203.lean:29:0: warning: automatically included section variable(s) unused in theorem `ATG.Cyclic3203.radical_trunc_nonzero`:
+  [CharP R 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP R 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.Cyclic3203.signed_five' depends on axioms: [propext, Quot.sound]
+'ATG.Cyclic3203.squarezero_five' depends on axioms: [propext, Quot.sound]
+'ATG.Cyclic3203.radical_squarezero' depends on axioms: [propext]
+'ATG.Cyclic3203.radical_trunc_nonzero' depends on axioms: [propext]
+'ATG.Cyclic3203.frob_add' depends on axioms: [propext, Classical.choice, Quot.sound]

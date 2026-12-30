@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3205.rawSatTransfer3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.emptyGrammarSat3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.actualValFromRaw3205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3205.rawFromActualVal3205' depends on axioms: [propext, Classical.choice, Quot.sound]
