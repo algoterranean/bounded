@@ -1,0 +1,4 @@
+'A2910.capEval_of_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2910.marked_witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2910.finite_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2910.roster_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

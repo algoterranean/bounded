@@ -1,0 +1,8 @@
+'R2905.xor_equal' depends on axioms: [propext]
+'R2905.selector_zero' depends on axioms: [propext]
+'R2905.or_chain_zero' depends on axioms: [propext]
+'R2905.recover_exact' depends on axioms: [propext, Quot.sound]
+'R2905.projection_functional' depends on axioms: [propext, Quot.sound]
+'R2905.candidate_inverse' depends on axioms: [propext, Quot.sound]
+'R2905.menu_complete' depends on axioms: [propext, Quot.sound]
+'R2905.menu_length' depends on axioms: [propext]

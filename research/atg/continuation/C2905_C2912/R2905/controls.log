@@ -1,0 +1,7 @@
+cubic graph 6 raw F/U 1176 4119 PC lines 75 monomial records 245 support split [(False, 650, 24), (True, 153, 24)]
+cubic graph 9 raw F/U 2088 7605 PC lines 107 monomial records 359 support split [(False, 1659, 35), (True, 301, 35)]
+new old native checks 8 PC lines 182 monomial records 604 raw bits 14988 saturation records 2763
+global n,h,g 3 0 1 raw U bits 6216 PC lines 128 monomials 358 fixed public restrictions 8 side derivation records 2166 native Val checks 16 actual Q 1
+global n,h,g 4 1 2 raw U bits 11073 PC lines 169 monomials 464 fixed public restrictions 16 side derivation records 9744 native Val checks 32 actual Q 1
+global n,h,g 5 2 1 raw U bits 14934 PC lines 206 monomials 562 fixed public restrictions 32 side derivation records 26312 native Val checks 64 actual Q 1
+new totals raw bits, global PC lines, monomials, public fibers, projected side records, native raw checks [32223, 503, 1384, 56, 38222, 115] actual Q 3

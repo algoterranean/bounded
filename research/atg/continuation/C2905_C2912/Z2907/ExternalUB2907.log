@@ -1,0 +1,8 @@
+'Z2907.good_exists_iff' depends on axioms: [propext]
+'Z2907.choose_sound' depends on axioms: [propext]
+'Z2907.choose_complete' depends on axioms: [propext, Quot.sound]
+'Z2907.classify_correct' depends on axioms: [propext, Quot.sound]
+'Z2907.mem_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2907.mem_upto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2907.finite_complete_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2907.finite_refutes_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

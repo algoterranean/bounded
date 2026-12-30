@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2905_C2912/G2908/Valuation2908.lean:45:82: warning: This simp argument is unused:
+  Nat.add_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵N̵a̵t̵.̵m̵u̵l̵_̵a̵d̵d̵,̵N̵a̵t̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.Valuation2908.shifted' depends on axioms: [propext, Quot.sound]
+'ATG.Valuation2908.low_digit_test' depends on axioms: [propext, Quot.sound]
+'ATG.Valuation2908.residue_step' depends on axioms: [propext, Quot.sound]
+'ATG.Valuation2908.pad_zero' depends on axioms: [propext]
+'ATG.Valuation2908.tensor_zero' depends on axioms: [propext, Quot.sound]

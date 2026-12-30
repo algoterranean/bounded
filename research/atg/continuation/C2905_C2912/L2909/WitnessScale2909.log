@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.graphWitnessModel2909' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.graphWitnessTotal2909' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.graphCompactShort2909' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.compactOutputExact2909' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.onesValue2909' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.expPR2909' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.expWitnessScale2909' depends on axioms: [propext, Classical.choice, Quot.sound]

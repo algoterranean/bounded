@@ -1,0 +1,10 @@
+actual same projection {(0, 1): 2, (1, 0): 6, (1, 1): 6} padding factors 2 3 raw length 309
+actual same projection {(0, 1): 4, (1, 0): 8, (1, 1): 8} padding factors 4 4 raw length 633
+actual same projection {(0, 1): 12, (1, 0): 24, (1, 1): 24} padding factors 12 12 raw length 855
+actual same projection {(0, 1): 6, (1, 0): 18, (1, 1): 18} padding factors 6 9 raw length 771
+singleton projection #SAT bit recovery 2 iterations 3
+singleton projection #SAT bit recovery 0 iterations 2
+singleton projection #SAT bit recovery 4 iterations 3
+singleton projection #SAT bit recovery 3 iterations 3
+physical same-key valid Q 136 invalid source assignments 216 canonical extensions 20
+shift raw count/Val checks 528 valuation bit recoveries 11 actual default Q 11

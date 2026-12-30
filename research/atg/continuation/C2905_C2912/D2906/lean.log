@@ -1,0 +1,5 @@
+'ATG.External2906.classical_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.External2906.true_flag_impossible' does not depend on any axioms
+'ATG.External2906.false_flag_total' does not depend on any axioms
+'ATG.External2906.menu_decides' depends on axioms: [propext]
+'ATG.External2906.omitted_key_excludes' does not depend on any axioms
