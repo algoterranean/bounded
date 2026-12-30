@@ -1,0 +1,11 @@
+research/atg/continuation/C2673_C2680/G2676/Blocks2676.lean:52:26: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2676.product_blocks' depends on axioms: [propext]
+'ATG.G2676.blocks_index' depends on axioms: [propext]
+'ATG.G2676.exact_outer_bit' depends on axioms: [propext, Quot.sound]
+'ATG.G2676.fiber_count' depends on axioms: [propext]

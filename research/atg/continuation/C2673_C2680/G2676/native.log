@@ -1,0 +1,3 @@
+'ATG.G2676.nativeMultiplier_eq' depends on axioms: [propext, Quot.sound]
+'ATG.G2676.dependent_descriptor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2676.actual_dense_outer' depends on axioms: [propext, Quot.sound]

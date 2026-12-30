@@ -1,0 +1,4 @@
+'D2674.prod_append' does not depend on any axioms
+'D2674.block_exact' depends on axioms: [propext]
+'D2674.geBlock_exact' depends on axioms: [propext]
+'D2674.then_assoc' does not depend on any axioms

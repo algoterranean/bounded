@@ -1,0 +1,4 @@
+'ATG.DP2678.holds_update' depends on axioms: [propext]
+'ATG.DP2678.resolvent_left' depends on axioms: [propext, Quot.sound]
+'ATG.DP2678.dp_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.DP2678.dp_forward' depends on axioms: [propext, Quot.sound]

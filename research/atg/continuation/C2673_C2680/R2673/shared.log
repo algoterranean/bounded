@@ -1,0 +1,23 @@
+SharedSupport2665.lean:199:7: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SharedSupport2665.lean:199:55: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2665.flagsTerm_spec' does not depend on any axioms
+'R2665.flag_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.projected_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.projected_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.arith_bits' depends on axioms: [propext]
+'R2665.arith_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.clipped_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.open_relation' does not depend on any axioms
+'R2665.all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.out_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.paid_row' depends on axioms: [propext, Classical.choice, Quot.sound]

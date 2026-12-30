@@ -1,0 +1,10 @@
+NOTE.md: OK
+MonoidBlocks2674.lean: OK
+ParityBoundary2674.lean: OK
+PrefixParity2674.lean: OK
+finite_state.py: OK
+controls.py: OK
+parity.log: OK
+monoid.log: OK
+boundary.log: OK
+controls.log: OK

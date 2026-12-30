@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2677.pair_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.intSqrt_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.unpair_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

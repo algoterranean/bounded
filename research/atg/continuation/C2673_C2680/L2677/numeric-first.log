@@ -1,0 +1,75 @@
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:18:16: error: unsolved goals
+case cons
+f : DFormula
+fs : List DFormula
+ih : List.mapM.loop decodeDF (List.map gnumDF fs) [] = some fs
+⊢ List.mapM.loop decodeDF (gnumDF f :: List.map gnumDF fs) [] = some (f :: fs)
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:18:45: warning: This simp argument is unused:
+  decodeDF_gnumDF
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵e̵c̵o̵d̵e̵P̵r̵e̵v̵,̵L̵i̵s̵t̵.̵m̵a̵p̵M̵,̵d̵e̵c̵o̵d̵e̵D̵F̵_̵g̵n̵u̵m̵D̵F̵]̵[̲d̲e̲c̲o̲d̲e̲P̲r̲e̲v̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲M̲]̲ at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:19:19: error: unexpected identifier; expected command
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:41:4: error: `simp` made no progress
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:65:4: error: Tactic `rfl` failed: The left-hand side
+  finalCheck c (Option.map (List.map gnumDF) (runLines [] ls))
+is not definitionally equal to the right-hand side
+  decide (gnumDF f✝ = c)
+
+case h_1
+ls : List Line
+c : ℕ
+x✝ : Option (List DFormula)
+f✝ : DFormula
+tail✝ : List DFormula
+heq✝ : runLines [] ls = some (f✝ :: tail✝)
+⊢ finalCheck c (Option.map (List.map gnumDF) (runLines [] ls)) = decide (gnumDF f✝ = c)
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:68:12: error: Tactic `rfl` failed: The left-hand side
+  finalCheck c (Option.map (List.map gnumDF) (runLines [] ls))
+is not definitionally equal to the right-hand side
+  false
+
+case h_2.none
+ls : List Line
+c : ℕ
+h : ∀ (f : DFormula) (tail : List DFormula), runLines [] ls = some (f :: tail) → False
+⊢ finalCheck c (Option.map (List.map gnumDF) (runLines [] ls)) = false
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:71:13: error: Tactic `rfl` failed: The left-hand side
+  finalCheck c (Option.map (List.map gnumDF) (runLines [] ls))
+is not definitionally equal to the right-hand side
+  false
+
+case h_2.some.nil
+ls : List Line
+c : ℕ
+h : ∀ (f : DFormula) (tail : List DFormula), runLines [] ls = some (f :: tail) → False
+⊢ finalCheck c (Option.map (List.map gnumDF) (runLines [] ls)) = false
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:72:41: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.121 = ?m.121
+but is expected to have type
+  runLines [] ls = some (f :: fs)
+in the application
+  h f fs rfl
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:90:53: warning: This simp argument is unused:
+  Encodable.encodek
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵u̵m̵e̵r̵i̵c̵P̵r̵o̵o̵f̵,̵E̵n̵c̵o̵d̵a̵b̵l̵e̵.̵e̵n̵c̵o̵d̵e̵k̵,̵c̵h̵e̵c̵k̵N̵u̵m̵e̵r̵i̵c̵_̵e̵x̵a̵c̵t̵,̵h̵l̵]̵[̲n̲u̲m̲e̲r̲i̲c̲P̲r̲o̲o̲f̲,̲ ̲c̲h̲e̲c̲k̲N̲u̲m̲e̲r̲i̲c̲_̲e̲x̲a̲c̲t̲,̲ ̲h̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:97:2: error: Type mismatch: After simplification, term
+  option_bind fst
+    (to₂ (option_map (Primrec₂.comp H snd (comp snd fst)) (to₂ (Primrec₂.comp list_cons snd (comp snd fst)))))
+ has type
+  Primrec fun a => a.1.bind fun a_1 => Option.map (fun b => b :: a_1) (codeStep a_1 a.2)
+but is expected to have type
+  Primrec fun p => p.1.bind fun prev => (codeStep prev p.2).bind fun r => some (r :: prev)
+'ATG.PAResearch.L2677.codeStep_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'ATG.PAResearch.L2677.runNumeric_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'ATG.PAResearch.L2677.numericProof_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.numericAdvance_PR' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.runNumeric_PR' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,72 @@
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:11:39: error(lean.unknownIdentifier): Unknown constant `PUnit.imp`
+
+Note: Inferred this name from the expected resulting type of `.imp`:
+  PUnit
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:12:61: error(lean.unknownIdentifier): Unknown constant `PUnit.imp`
+
+Note: Inferred this name from the expected resulting type of `.imp`:
+  PUnit
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:10:2: error: Missing cases:
+(Prod.mk (Nat.succ (Nat.succ (Nat.succ _))) _)
+(Prod.mk (Nat.succ (Nat.succ Nat.zero)) (List.cons _ (List.cons _ (List.cons _ (List.cons _ _)))))
+(Prod.mk (Nat.succ (Nat.succ Nat.zero)) (List.cons _ (List.cons _ [])))
+(Prod.mk (Nat.succ (Nat.succ Nat.zero)) (List.cons _ []))
+(Prod.mk (Nat.succ (Nat.succ Nat.zero)) [])
+(Prod.mk (Nat.succ Nat.zero) (List.cons _ (List.cons _ (List.cons _ _))))
+(Prod.mk (Nat.succ Nat.zero) (List.cons _ []))
+(Prod.mk (Nat.succ Nat.zero) [])
+(Prod.mk Nat.zero (List.cons _ (List.cons _ _)))
+(Prod.mk Nat.zero [])
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:33: error(lean.unknownIdentifier): Unknown identifier `f`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:41: error(lean.unknownIdentifier): Unknown identifier `g`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:43: error(lean.unknownIdentifier): Unknown identifier `h`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:59: error(lean.unknownIdentifier): Unknown identifier `f`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:61: error(lean.unknownIdentifier): Unknown identifier `g`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:70: error(lean.unknownIdentifier): Unknown identifier `f`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:14:72: error(lean.unknownIdentifier): Unknown identifier `h`
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:15:2: error: unexpected token '|'; expected command
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:41:46: error: typeclass instance problem is stuck
+  GetElem? (List DFormula) ?m.1 DFormula (?m.11 i f)
+
+Note: Lean will not try to resolve this typeclass instance problem because the second type argument to `GetElem?` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:42:52: error: typeclass instance problem is stuck
+  GetElem? (List DFormula) ?m.2 DFormula ?m.7
+
+Note: Lean will not try to resolve this typeclass instance problem because the second type argument to `GetElem?` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:58:2: error: No goals to be solved
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:127:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+out : List DFormula
+l : Line
+ls : List Line
+ih : ∀ {prev : List DFormula}, checked prev → runLines prev ls = some out → checked out
+prev : List DFormula
+h : checked prev
+f : DFormula
+he : checkLine prev l = some f
+hr : runLines (f :: prev) ls = some out
+⊢ checked (f :: prev)
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:147:10: error: Function expected at
+  runLines_sound ?m.89 he
+but this term has type
+  checked (f :: gs)
+
+Note: Expected a function because this term is being applied to the argument
+  0
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:147:37: error: unsolved goals
+ls : List Line
+f : DFormula
+out : Option (List DFormula)
+gs : List DFormula
+he : runLines [] ls = some (f :: gs)
+h : decide (gnumDF f = gnumDF f) = true
+hg : gnumDF f = gnumDF f
+⊢ sorry []
+research/atg/continuation/C2673_C2680/L2677/ProofCode2677.lean:147:46: warning: declaration uses 'sorry'
+'ATG.PAResearch.L2677.checkLine_sound' depends on axioms: [propext, sorryAx, Quot.sound]
+'ATG.PAResearch.L2677.runLines_sound' depends on axioms: [propext, sorryAx, Quot.sound]
+'ATG.PAResearch.L2677.checkProof_sound' depends on axioms: [propext, sorryAx, Quot.sound]

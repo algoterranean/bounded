@@ -1,0 +1,12 @@
+research/atg/continuation/C2673_C2680/L2677/NumericChecker2677.lean:88:53: warning: This simp argument is unused:
+  Encodable.encodek
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵u̵m̵e̵r̵i̵c̵P̵r̵o̵o̵f̵,̵E̵n̵c̵o̵d̵a̵b̵l̵e̵.̵e̵n̵c̵o̵d̵e̵k̵,̵c̵h̵e̵c̵k̵N̵u̵m̵e̵r̵i̵c̵_̵e̵x̵a̵c̵t̵,̵h̵l̵]̵[̲n̲u̲m̲e̲r̲i̲c̲P̲r̲o̲o̲f̲,̲ ̲c̲h̲e̲c̲k̲N̲u̲m̲e̲r̲i̲c̲_̲e̲x̲a̲c̲t̲,̲ ̲h̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2677.codeStep_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2677.runNumeric_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2677.numericProof_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.numericAdvance_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.runNumeric_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

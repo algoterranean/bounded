@@ -1,0 +1,29 @@
+research/atg/continuation/C2673_C2680/L2677/ProofComplete2677.lean:65:49: error: Application type mismatch: The argument
+  List.mem_iff_getElem.mp h
+has type
+  Exists.{1} fun i => ∃ h, PeanoAxioms[i] = f
+but is expected to have type
+  Exists.{0} fun h => ?m.453[?m.451] = ?m.452
+in the application
+  List.getElem?_eq_some_iff.mpr (List.mem_iff_getElem.mp h)
+research/atg/continuation/C2673_C2680/L2677/ProofComplete2677.lean:65:11: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some ?m.452 = List.get?Internal ?m.453 ?m.451
+at case `Eq.refl`
+research/atg/continuation/C2673_C2680/L2677/ProofComplete2677.lean:52:12: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2673_C2680/L2677/ProofComplete2677.lean:54:22: warning: This simp argument is unused:
+  hidx
+
+Hint: Omit it from the simp argument list.
+  simp [checkLine,̵h̵i̵d̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2677.run_append' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2677.complete_proof' depends on axioms: [propext, sorryAx, Quot.sound]
+'ATG.PAResearch.L2677.checkProof_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

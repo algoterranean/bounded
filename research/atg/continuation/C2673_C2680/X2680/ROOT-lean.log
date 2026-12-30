@@ -1,0 +1,7 @@
+'ScaleSafety2679.scan_detect' depends on axioms: [propext, Quot.sound]
+'ScaleSafety2679.adaptive_scale_global_safety' depends on axioms: [propext, Quot.sound]
+'ScaleSafety2679.scan_cutoff_excludes' depends on axioms: [propext, Quot.sound]
+'ScaleSafety2679.inverse_seed_bound' depends on axioms: [propext, Quot.sound]
+'ScaleSafety2679.no_finite_transport' does not depend on any axioms
+'DecoderLibrary2679.finite_prefix_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecoderLibrary2679.indexed_global_safety' depends on axioms: [propext, Classical.choice, Quot.sound]

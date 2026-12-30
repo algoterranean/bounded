@@ -1,0 +1,12 @@
+ProofCode2677.lean: OK
+ProofComplete2677.lean: OK
+NumericChecker2677.lean: OK
+PairPR2677.lean: OK
+SubstitutionDepth2677.lean: OK
+proofcode.log: OK
+complete.log: OK
+numeric.log: OK
+pairpr.log: OK
+depth.log: OK
+NOTE.md: OK
+replay.sh: OK

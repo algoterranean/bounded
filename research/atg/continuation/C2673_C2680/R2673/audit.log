@@ -1,0 +1,4 @@
+shared.log: 11 principal checks
+object.log: 8 principal checks
+graph.log: 8 principal checks
+TOTAL: 27; axiom-free: 4; whitelist PASS

@@ -1,0 +1,6 @@
+'ATG.DP2678.read_wordOf' depends on axioms: [propext]
+'ATG.DP2678.compact_holds' depends on axioms: [propext]
+'ATG.DP2678.compact_body' depends on axioms: [propext, Quot.sound]
+'ATG.DP2678.actual_body' depends on axioms: [propext, Quot.sound]
+'ATG.DP2678.actual_wordOf' depends on axioms: [propext, Quot.sound]
+'ATG.DP2678.compact_native_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

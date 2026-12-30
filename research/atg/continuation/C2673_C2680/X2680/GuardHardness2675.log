@@ -1,0 +1,6 @@
+'GuardHardness2675.guard_certificate_sound' depends on axioms: [propext]
+'GuardHardness2675.guard_certificate_cofinal' does not depend on any axioms
+'GuardHardness2675.roster_absence' does not depend on any axioms
+'GuardHardness2675.roster_hard_certificate' does not depend on any axioms
+'GuardHardness2675.decoder_roster_complete' depends on axioms: [propext, Quot.sound]
+'GuardHardness2675.reachable_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.G2676.base_compatible' depends on axioms: [propext]
+'ATG.G2676.off_compatible' depends on axioms: [propext]
+'ATG.G2676.no_unary_literal' depends on axioms: [propext]
+'ATG.G2676.one_side_fixed' depends on axioms: [propext, Quot.sound]

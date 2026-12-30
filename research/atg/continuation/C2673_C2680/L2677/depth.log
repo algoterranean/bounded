@@ -1,0 +1,19 @@
+research/atg/continuation/C2673_C2680/L2677/SubstitutionDepth2677.lean:49:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [hn,h̵e̵,̵ ̲instMap, ̲liftN_var, ̲Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2673_C2680/L2677/SubstitutionDepth2677.lean:68:20: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [nextMap,h̵e̵,̵ ̲liftN_var, ̲Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2677.underN_below' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2677.underN_at' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2677.instMap_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.nextMap_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2677.shiftMap_depth' depends on axioms: [propext, Quot.sound]

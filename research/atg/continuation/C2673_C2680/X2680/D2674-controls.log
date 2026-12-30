@@ -1,0 +1,12 @@
+finite monoid range products 288
+small exact table 16 12 2 gates 3089
+small exact table 16 12 2 gates 3184
+small exact table 16 12 3 gates 10187
+small exact table 16 15 2 gates 3160
+small exact table 16 15 2 gates 3906
+small exact table 16 15 3 gates 12005
+same-budget candidate compact 13956 G 65536
+same budget actual noninvertible 13956 physical samples 38
+same-budget candidate compact 12211 G 65536
+same budget actual prefix parity 12211 physical samples 38
+total range and physical checks 418

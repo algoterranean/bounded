@@ -1,0 +1,8 @@
+'R2665.arithTrace_spec' depends on axioms: [propext, Quot.sound]
+'R2665.flagLeft_spec' does not depend on any axioms
+'R2665.flagRight_spec' does not depend on any axioms
+'R2665.boolTrace_spec' depends on axioms: [propext, Quot.sound]
+'R2665.a_spec' depends on axioms: [propext, Quot.sound]
+'R2665.b_spec' depends on axioms: [propext, Quot.sound]
+'R2665.internal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2665.object_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
