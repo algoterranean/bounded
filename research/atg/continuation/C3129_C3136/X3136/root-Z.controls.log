@@ -1,0 +1,8 @@
+actual raw IPS cases 4 extension point pairs 256 mutated identity rejects 256 SAT substitution/common zero controls 4 max packed certificate bits 4153
+rank query (1, 1, 1) 0 factor variables 0 honest IPS gates 5 m 6 formal degree bound 3 paid bits 397
+rank query (1, 2, 2) 1 factor variables 5 honest IPS gates 662 m 8 formal degree bound 21 paid bits 98073
+rank query (2, 2, 2) 1 factor variables 6 honest IPS gates 1484 m 8 formal degree bound 24 paid bits 237105
+new tensor IPS cases 3 exact Boolean rows 97 extension identity pairs 96 mutated rejects 96 SAT common zero 3 max packet bits 237105
+new diagonal Berkowitz full IPS cases 5 extension test pairs 60 mutated rejects 60 independent determinant controls 120 (d,k,gates,m,D,bits) [(1, 0, 13, 6, 3, 1093), (2, 1, 71, 8, 18, 7961), (3, 2, 229, 8, 27, 31153), (4, 3, 563, 9, 36, 88075), (5, 4, 1173, 9, 45, 204059)]
+tiny d2 k1 explicit sparse PCR lines 12 distinct monomials 12 literal packed proof bits 3013 truncation reject
+new extension Strassen exact 8 binary slices singular GF4 detA 1 selected H 3 3 2 normalized inverse 3 binary gates 48969 degree 18 test field 9 packet bits 12250819 identity pairs 15 mutated rejects 15 structure constants checks 340

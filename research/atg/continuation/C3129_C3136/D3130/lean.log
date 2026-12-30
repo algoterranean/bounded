@@ -1,0 +1,6 @@
+'ATG.WideIndex3130.literal_run_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.WideIndex3130.declaration_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.WideIndex3130.clause_cons_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.WideIndex3130.suffix_none_step' depends on axioms: [propext, Quot.sound]
+'ATG.WideIndex3130.suffix_time_step' depends on axioms: [propext, Quot.sound]
+'ATG.WideIndex3130.indexed_summary_injective' does not depend on any axioms

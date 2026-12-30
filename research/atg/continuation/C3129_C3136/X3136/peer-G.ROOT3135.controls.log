@@ -1,0 +1,9 @@
+actual kernel proof (2, 2, 2) core (2, 2, 2) gates 1818 field 9 bits 302299
+actual kernel proof (4, 3, 5) core (2, 2, 2) gates 1977 field 9 bits 346491
+actual kernel proof (2, 2, 2) core (2, 2, 2) gates 2034 field 9 bits 359539
+actual kernel proof (2, 2, 2) core (2, 2, 2) gates 1795 field 9 bits 304747
+actual kernel proof (8, 7, 6) core (2, 2, 2) gates 2324 field 9 bits 419379
+actual kernel proof (2, 2, 2) core (2, 2, 2) gates 2429 field 9 bits 433139
+direct flatten branch gates 93 bits 10673
+exact rectangular/core proof identities 38 positive inverse controls 24 random positive branches 16 bad map/wire rejects 4 exact symbolic core identities 4 max paid bits 433139
+exit=0

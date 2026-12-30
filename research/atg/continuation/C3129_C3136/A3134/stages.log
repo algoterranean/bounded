@@ -1,0 +1,4 @@
+'A3134.complete_mem' depends on axioms: [propext]
+'A3134.chain_membership' depends on axioms: [propext, Quot.sound]
+'A3134.flatMap_bound' depends on axioms: [propext, Quot.sound]
+'A3134.stage_menu_bound' depends on axioms: [propext, Quot.sound]

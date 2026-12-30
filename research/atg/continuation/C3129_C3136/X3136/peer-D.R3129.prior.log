@@ -1,0 +1,6 @@
+'WideProof3121.retained_width' depends on axioms: [propext, Quot.sound]
+'WideProof3121.counted_width' depends on axioms: [propext, Quot.sound]
+'WideProof3121.counted_iff' depends on axioms: [propext, Quot.sound]
+'WideProof3121.wide_lift' depends on axioms: [propext, Quot.sound]
+'WideProof3121.wide_project' depends on axioms: [propext, Quot.sound]
+'WideProof3121.wide_marked' depends on axioms: [propext, Quot.sound]

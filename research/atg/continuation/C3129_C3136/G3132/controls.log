@@ -1,0 +1,3 @@
+actual private native rows 3 bits 5 source CNF clauses 38 source guards 8 native ER records 37
+source valuation checks 32 actual prior Q 32 passing fiber 16 false retained clause 16 distinct submitted words 2 full exact output rank 5 projection rank 1 raw prior bits 26172
+actual one-round restricted NO source 32 distinct retained keys 32 singleton key fiber 1 necessary no-passage raw ER records 12 proof bits 573

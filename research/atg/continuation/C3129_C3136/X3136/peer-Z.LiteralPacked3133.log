@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.litRelativeFrame3133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalHeadEnd3133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalEndShift3133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalPacked3133' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

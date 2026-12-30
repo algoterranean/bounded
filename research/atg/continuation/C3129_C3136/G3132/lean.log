@@ -1,0 +1,3 @@
+'G3132.projected_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3132.projected_guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3132.projected_bad_clause' depends on axioms: [propext, Classical.choice, Quot.sound]

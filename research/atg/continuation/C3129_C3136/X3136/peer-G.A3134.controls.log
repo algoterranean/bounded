@@ -1,0 +1,3 @@
+native two-stage product sizes (n,first,second union,final) [(4, 14, 45, 6), (5, 20, 84, 10)] boundary seeds 9 physical Q pass 45 invalid selected Q 9 controller updates 189 final menu Val 32 raw Val 40 max raw 1162749
+missing boundary: same first local output 1 actual histories 16 physical Q pass 32 distinct final valid outputs fixed raw generator 16
+exit=0

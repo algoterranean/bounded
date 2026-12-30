@@ -1,0 +1,9 @@
+'SourceFrontier3129.bodyFrom_injective' depends on axioms: [propext]
+'SourceFrontier3129.key_injective' depends on axioms: [propext, Quot.sound]
+'SourceFrontier3129.key_factor' does not depend on any axioms
+'SourceFrontier3129.full_key_injective' depends on axioms: [propext, Quot.sound]
+'SourceFrontier3129.and_simplify' does not depend on any axioms
+'SourceFrontier3129.aux_unique' does not depend on any axioms
+'SourceFrontier3129.affine_tail' depends on axioms: [propext, Quot.sound]
+'SourceFrontier3129.source_sign_factor' does not depend on any axioms
+'SourceFrontier3129.mismatch_contradiction' does not depend on any axioms

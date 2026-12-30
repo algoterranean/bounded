@@ -1,0 +1,9 @@
+'A3134.complete_mem' depends on axioms: [propext]
+'A3134.chain_membership' depends on axioms: [propext, Quot.sound]
+'A3134.flatMap_bound' depends on axioms: [propext, Quot.sound]
+'A3134.stage_menu_bound' depends on axioms: [propext, Quot.sound]
+'A3134.exact_stage_dp' depends on axioms: [propext]
+'A3134.local_certified' depends on axioms: [propext]
+'A3134.missing_boundary_counterexample' depends on axioms: [propext, Quot.sound]
+'A3134.staged_fallback_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

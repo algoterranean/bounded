@@ -1,0 +1,31 @@
+research/atg/continuation/C3081_C3088/A3086/Core3086.lean:120:5: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3086.shifted_literal' depends on axioms: [propext]
+'A3086.wrapped_width' depends on axioms: [propext, Quot.sound]
+'A3086.wrapped_extract' depends on axioms: [propext, Quot.sound]
+'A3086.wrapped_inject' depends on axioms: [propext, Quot.sound]
+'A3086.literal_raw_wrapped_iff' depends on axioms: [propext, Quot.sound]
+'A3086.marked_raw_split' depends on axioms: [propext, Quot.sound]
+'A3086.prefix_unit_binding' depends on axioms: [propext, Quot.sound]
+'A3086.graft_count_transfer' depends on axioms: [propext, Quot.sound]
+research/atg/continuation/C3089_C3096/A3094/Fallback3094.lean:15:8: warning: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  simp [L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3094.key_header_stop' depends on axioms: [propext]
+'A3094.key_header_stroke' depends on axioms: [propext]
+'A3094.key_header_inj' depends on axioms: [propext]
+'A3094.accepted_key_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3094.menu_found_valid' depends on axioms: [propext]
+'A3094.menu_hit' depends on axioms: [propext, Quot.sound]
+'A3094.fallback_or_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3126.oneHot_run_exact' depends on axioms: [propext, Quot.sound]
+'A3126.oneHot_accept_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3126.run_projection' depends on axioms: [propext]
+'A3126.accepting_trim_preserves' depends on axioms: [propext]
+'A3126.closed_run' depends on axioms: [propext]
+'A3126.accepted_product_membership' depends on axioms: [propext]
