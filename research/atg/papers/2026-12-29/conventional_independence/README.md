@@ -7,4 +7,4 @@ The document builds with Tectonic 0.17.0:
 tectonic conventional_independence.tex
 ```
 
-The PDF was rendered and inspected across all 22 pages. References are clickable; the PDF and TeX source are paired. No new full Lean replay was attempted for this manuscript. Earlier source proofs, audit logs and mathematical argument scopes are identified in Appendix B. This is a working manuscript, not a claim of completed kernel verification or independent publication acceptance. No public push.
+The PDF and TeX source are paired; references are clickable. All seven manuscript headline statements now have kernel-checked Lean proofs under the original external hypotheses. The final acceptance module and independent replay are recorded in Appendix B and in research/atg/continuation/C2465_C2472/ROOT2471/SevenAccepted2471.lean. No sorryAx or extra implementation axioms occur in the seven headline dependency sets. This is not an unconditional P vs NP result, a clean whole-repository rebuild, or a claim of peer-review acceptance. No public push.
