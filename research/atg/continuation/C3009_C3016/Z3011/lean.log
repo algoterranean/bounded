@@ -1,0 +1,5 @@
+'GeneralRoots3011.root_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralRoots3011.three_not_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralRoots3011.split_quotient' depends on axioms: [propext, Quot.sound]
+'GeneralRoots3011.neg_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralRoots3011.four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

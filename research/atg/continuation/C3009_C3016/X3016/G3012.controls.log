@@ -1,0 +1,4 @@
+full native triangle + visible guards raw/ER/records/resolution/weaken (20461396, 9095, 65, 65, 0)
+actual full unguarded mixed-root Val passes; guarded Val fails
+three projected visible copies raw/ER/records/resolution/weaken (1948339, 38625, 197, 197, 0)
+{'root': 1206, 'factor': 612, 'even_factor': 428}

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.falseFinishBit3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.falseRead3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.blankReadOverflow3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.falseTritElse3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.falseWrite3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.overflowWrite3013' depends on axioms: [propext, Classical.choice, Quot.sound]

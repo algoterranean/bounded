@@ -1,0 +1,5 @@
+'R3009.extend_count' depends on axioms: [propext, Quot.sound]
+'R3009.expand_cover' depends on axioms: [propext, Quot.sound]
+'R3009.remove_safe' depends on axioms: [propext, Quot.sound]
+'R3009.full_cover_exact' depends on axioms: [propext, Quot.sound]
+'R3009.prune_budget' depends on axioms: [propext, Quot.sound]

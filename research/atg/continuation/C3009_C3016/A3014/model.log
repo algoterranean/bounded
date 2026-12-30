@@ -1,0 +1,4 @@
+'A3014.one_q_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3014.nonzero_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3014.numeric_model_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3014.cobham_Q_model' depends on axioms: [propext, Classical.choice, Quot.sound]

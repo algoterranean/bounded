@@ -1,0 +1,6 @@
+'ATG.Status3010.status_yes_pass' does not depend on any axioms
+'ATG.Status3010.status_no_pass' does not depend on any axioms
+'ATG.Status3010.matching_status_pass' does not depend on any axioms
+'ATG.Status3010.fail_forces_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Status3010.actual_status_change' does not depend on any axioms
+'ATG.Status3010.same_status_all_pass' does not depend on any axioms

@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.freeControlExact3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.freeControlSupport3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.freeStateCtl3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.freeInputCtl3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.freeHeadCtl3013' depends on axioms: [propext, Classical.choice, Quot.sound]

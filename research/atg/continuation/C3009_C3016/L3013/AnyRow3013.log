@@ -1,0 +1,5 @@
+'ATG.PaperII.NativeStateSix2949.anyRowBound3013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeStateSix2949.anyRowExact3013' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.NativeStateSix2949.rewindBlank3013' does not depend on any axioms
+'ATG.PaperII.NativeStateSix2949.rewindFalse3013' does not depend on any axioms
+'ATG.PaperII.NativeStateSix2949.rewindTrue3013' does not depend on any axioms

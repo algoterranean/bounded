@@ -1,0 +1,3 @@
+'A3014.allCobham_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3014.alias_true_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3014.cn_all_Cobham' depends on axioms: [propext, Classical.choice, Quot.sound]

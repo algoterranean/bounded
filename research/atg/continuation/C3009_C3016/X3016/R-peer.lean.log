@@ -1,0 +1,5 @@
+'ATG.Collection3015.all_elapsed_from_dummy' does not depend on any axioms
+'ATG.Collection3015.clipped_uniform' depends on axioms: [propext]
+'ATG.Collection3015.no_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Collection3015.cap_clip' depends on axioms: [propext]
+'ATG.Collection3015.code_cap' depends on axioms: [propext]
