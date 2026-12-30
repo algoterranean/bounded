@@ -1,0 +1,2 @@
+'ATG.PAResearch.NativeDynamic2957.evalNumeral' does not depend on any axioms
+'ATG.PAResearch.NativeDynamic2957.dynNextWorkExact' depends on axioms: [propext, Quot.sound]

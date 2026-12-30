@@ -1,0 +1,4 @@
+'ROOT2959.unmarked_exists' does not depend on any axioms
+'ROOT2959.unmarked_internal_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2959.firstUnmarked_some' depends on axioms: [propext]
+'ROOT2959.internal_injection' depends on axioms: [propext, Classical.choice, Quot.sound]

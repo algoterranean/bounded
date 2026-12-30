@@ -1,0 +1,2 @@
+'ATG.PAResearch.NativeControl2957.dynNextStateExact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.NativeControl2957.dynNextInputExact' depends on axioms: [propext, Quot.sound]

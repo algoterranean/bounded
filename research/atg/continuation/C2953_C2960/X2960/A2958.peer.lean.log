@@ -1,0 +1,53 @@
+== Index2958 ==
+'A2958.decode_old' depends on axioms: [propext, Quot.sound]
+'A2958.decode_grow' depends on axioms: [propext, Quot.sound]
+== GenericDispatcher2958 ==
+'A2958.combine_old' depends on axioms: [propext, Quot.sound]
+'A2958.combine_enter' depends on axioms: [propext, Quot.sound]
+'A2958.combine_growth' depends on axioms: [propext, Quot.sound]
+'A2958.combine_growth_run' depends on axioms: [propext, Quot.sound]
+== NativeGeneric2958 ==
+research/atg/continuation/C2953_C2960/A2958/NativeGeneric2958.lean:12:9: warning: unused variable `m`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/NativeGeneric2958.lean:12:11: warning: unused variable `o`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/NativeGeneric2958.lean:12:13: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/NativeGeneric2958.lean:12:15: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/NativeGeneric2958.lean:12:17: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2958.nativeExit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.nativeCaller_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.nativeCaller_enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Sweeps2958 ==
+'A2958.dyn_read_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_back_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_forward_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_backward_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Boundaries2958 ==
+'A2958.dyn_right_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_left_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_right_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_left_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PhysicalResume2958 ==
+'A2958.physical_resume' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Row2958 ==
+'A2958.dyn_row_start_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Online2958 ==
+research/atg/continuation/C2953_C2960/A2958/Online2958.lean:105:9: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/Online2958.lean:106:45: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2958.actual_dynamic_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.costSum_bound' depends on axioms: [propext, Quot.sound]
+'A2958.online_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.online_one' depends on axioms: [propext, Classical.choice, Quot.sound]

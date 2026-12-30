@@ -1,0 +1,4 @@
+'A2958.dyn_read_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_back_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_forward_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_backward_embed' depends on axioms: [propext, Classical.choice, Quot.sound]

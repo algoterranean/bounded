@@ -1,0 +1,6 @@
+'ATG.Probability2954.small_gap_trials' depends on axioms: [propext, Quot.sound]
+'ATG.Probability2954.exponent_shift' depends on axioms: [propext]
+'ATG.Probability2954.bernoulli_lower' depends on axioms: [propext, Quot.sound]
+'ATG.Probability2954.repeated_miss_half' depends on axioms: [propext, Quot.sound]
+'ATG.Probability2954.unmarked_missing' does not depend on any axioms
+'ATG.Probability2954.rare_zero_allowed' does not depend on any axioms

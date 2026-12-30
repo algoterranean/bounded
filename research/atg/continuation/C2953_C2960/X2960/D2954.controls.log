@@ -1,0 +1,12 @@
+small-gap a,b,t 2 3 16 exact fail<=1/2, raw bit draw space 4
+small-gap a,b,t 3 4 16 exact fail<=1/2, raw bit draw space 4
+small-gap a,b,t 7 9 24 exact fail<=1/2, raw bit draw space 16
+small-gap a,b,t 16 19 40 exact fail<=1/2, raw bit draw space 32
+small-gap a,b,t 31 37 40 exact fail<=1/2, raw bit draw space 64
+small-gap a,b,t 127 145 56 exact fail<=1/2, raw bit draw space 256
+small-gap a,b,t 256 284 72 exact fail<=1/2, raw bit draw space 512
+small-gap a,b,t 1024 1117 88 exact fail<=1/2, raw bit draw space 2048
+small-gap a,b,t 4096 4411 104 exact fail<=1/2, raw bit draw space 8192
+unconditioned toy packets 450 ambient good 439 visible scan sound 439
+7 fixed-exponent amplification controls
+4 rare-single-counterexample zero-answer controls

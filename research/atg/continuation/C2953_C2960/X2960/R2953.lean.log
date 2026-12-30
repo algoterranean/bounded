@@ -1,0 +1,6 @@
+'R2953.prune_sound' depends on axioms: [propext]
+'R2953.expand_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2953.complete_front' depends on axioms: [propext, Quot.sound]
+'R2953.choose_sound' depends on axioms: [propext]
+'R2953.choose_complete' depends on axioms: [propext, Quot.sound]
+'R2953.no_short_annotation' depends on axioms: [propext, Quot.sound]

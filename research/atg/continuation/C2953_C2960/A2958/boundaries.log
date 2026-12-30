@@ -1,0 +1,5 @@
+'A2958.dyn_right_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_left_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_right_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_left_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.dyn_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

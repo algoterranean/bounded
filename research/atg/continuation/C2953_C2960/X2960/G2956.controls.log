@@ -1,0 +1,3 @@
+add shared label False retained labels [(0, (0, 0)), (0, (0, 1)), (1, (1, 0)), (1, (1, 1))] signs [True, True, False] native support [8, 8, 16]
+add shared label True retained labels [(0, (0, 0)), (0, (0, 1)), (1, (0, 1)), (1, (1, 0)), (1, (1, 1)), (2, (0, 1))] signs [True, True, True] native support [8, 8, 16]
+{'raw_Val': 352, 'join_checks': 128, 'exact_projection': 64, 'source_Q': 22, 'closure_join_Q': 10, 'outside_label_breaks': 1}

@@ -1,0 +1,10 @@
+research/atg/continuation/C2953_C2960/A2958/Online2958.lean:105:9: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2953_C2960/A2958/Online2958.lean:106:45: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A2958.actual_dynamic_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.costSum_bound' depends on axioms: [propext, Quot.sound]
+'A2958.online_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2958.online_one' depends on axioms: [propext, Classical.choice, Quot.sound]

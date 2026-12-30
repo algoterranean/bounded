@@ -1,0 +1,4 @@
+'A2958.combine_old' depends on axioms: [propext, Quot.sound]
+'A2958.combine_enter' depends on axioms: [propext, Quot.sound]
+'A2958.combine_growth' depends on axioms: [propext, Quot.sound]
+'A2958.combine_growth_run' depends on axioms: [propext, Quot.sound]
