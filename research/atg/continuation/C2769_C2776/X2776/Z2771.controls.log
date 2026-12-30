@@ -1,0 +1,3 @@
+exact finite complete-separator descents 2048 {'reject': 64, 'hard': 544, 'witness': 1440}
+native actual Val comparisons 12 historical cap rejected 128
+adjacent boundary exhaustive chains 127

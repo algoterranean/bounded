@@ -1,0 +1,6 @@
+'ATG.G2772.copied_len' depends on axioms: [propext]
+'ATG.G2772.run_old' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.append_lookup_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.reduce_length' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.cost_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.exponent_product' depends on axioms: [propext]

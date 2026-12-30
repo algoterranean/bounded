@@ -1,0 +1,8 @@
+'ATG.PaperII.OrderProof2774.and_exact' does not depend on any axioms
+'ATG.PaperII.OrderProof2774.or_exact' does not depend on any axioms
+'ATG.PaperII.OrderProof2774.and_order' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.or_order' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.and_raw' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrderProof2774.or_raw' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrderProof2774.mono_eval' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.accepted_child_parent' depends on axioms: [propext]

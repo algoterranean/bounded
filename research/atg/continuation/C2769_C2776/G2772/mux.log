@@ -1,0 +1,4 @@
+'ATG.G2772.Mux.addr_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.Mux.pair_read' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.Mux.mux_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.Mux.node_exact' depends on axioms: [propext, Quot.sound]

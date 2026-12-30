@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2773.form_standard' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2773.nested_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

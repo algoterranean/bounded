@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2773.formGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genDexPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genDallNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.growState_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_negEx' depends on axioms: [propext, Classical.choice, Quot.sound]

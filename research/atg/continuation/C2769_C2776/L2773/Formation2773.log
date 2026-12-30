@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2773.form_eval' does not depend on any axioms
+'ATG.PAResearch.L2773.formTerm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.form_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.form_same' depends on axioms: [propext, Classical.choice, Quot.sound]

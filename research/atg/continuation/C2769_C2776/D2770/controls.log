@@ -1,0 +1,3 @@
+YES first paid stage 4, certificate 5 bits, literal verifier calls 1, stratum budget prefix 129.
+NO first paid stage 16, certificate 12519 bits, literal verifier calls 14, stratum budget prefix 2097153.
+PASS 1326 arithmetic schedule checks, actual positive Val and native EF negative proofs; cross-target candidates rejected.

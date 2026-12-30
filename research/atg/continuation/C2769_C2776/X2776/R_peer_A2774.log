@@ -1,0 +1,23 @@
+NOTE.md: OK
+OrderProof2774.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+/workspace/scratch/b5b7365c2bdb/bounded-repro
+'ATG.PaperII.OrderProof2774.and_exact' does not depend on any axioms
+'ATG.PaperII.OrderProof2774.or_exact' does not depend on any axioms
+'ATG.PaperII.OrderProof2774.and_order' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.or_order' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.and_raw' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrderProof2774.or_raw' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OrderProof2774.mono_eval' depends on axioms: [propext]
+'ATG.PaperII.OrderProof2774.accepted_child_parent' depends on axioms: [propext]
+lean exit=0
+1053 literal monotone circuit ordered input comparisons; 27 actual native ER/EF monotonicity certificates and tamper rejects.
+Actual synchronous unit-conflict circuit 23 gates; verified native order proof raw 29881, ER 8131 bits/96 records, EF 478391 bits; all full assignment signs exact.
+Actual terminal local no-conflict certificate (symbolic satisfying assignment): raw 9418, ER 4979 bits/71 records, EF 284964 bits.
+Explicit four binary clauses UNSAT yet root detector accepts (all assignment flags absent).
+Original 2-variable unit-chain refutation, actual fresh ER extensions: raw 61, ER 609 bits/23 records, EF 26957 bits; original raw checker accepts.
+Original 3-variable unit-chain refutation, actual fresh ER extensions: raw 97, ER 1633 bits/46 records, EF 88967 bits; original raw checker accepts.
+Original 5-variable unit-chain refutation, actual fresh ER extensions: raw 187, ER 5755 bits/124 records, EF 327250 bits; original raw checker accepts.
+controls exit=0

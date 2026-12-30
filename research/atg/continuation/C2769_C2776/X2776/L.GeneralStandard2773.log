@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2773.witnessProv_embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_trace_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_standard_trace_numeric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_standard_trace_hilbert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

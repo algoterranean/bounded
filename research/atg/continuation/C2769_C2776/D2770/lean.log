@@ -1,0 +1,5 @@
+'D2770.stratum_budget' depends on axioms: [propext, Quot.sound]
+'D2770.own_stage_paid' depends on axioms: [propext, Quot.sound]
+'D2770.timely_correct_refutes' depends on axioms: [propext]
+'D2770.winning_requires_untimely' depends on axioms: [propext]
+'D2770.winning_excludes_paid_program' does not depend on any axioms

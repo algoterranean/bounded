@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2773.genProp_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genQuant_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genWitness_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.generalLeaf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

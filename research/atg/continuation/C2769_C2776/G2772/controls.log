@@ -1,0 +1,4 @@
+same G actual adaptive round2 128 16384 raw lookup 2782 source gates 5579 queries 2 physical samples 18
+same G actual adaptive round2 512 262144 raw lookup 4082 source gates 8179 queries 2 physical samples 18
+round3 actual raw lookup2 227166 source3 gates 231259 budget 262144
+same G actual adaptive round3 paid 18 queries 2

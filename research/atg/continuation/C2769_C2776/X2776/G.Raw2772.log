@@ -1,0 +1,3 @@
+'ATG.G2772.Raw.field_bit' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.Raw.low_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.G2772.Raw.tail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

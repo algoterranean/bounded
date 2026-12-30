@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2773.genEqSub_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genEqSubSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genEqSub_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.genEqSub_context' depends on axioms: [propext, Classical.choice, Quot.sound]

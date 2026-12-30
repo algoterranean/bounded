@@ -1,0 +1,7 @@
+research/atg/continuation/C2769_C2776/R2769/RefutePlant2769.lean:9:5: warning: unused variable `hplant`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2769.solve_all_inverts' does not depend on any axioms
+'R2769.inversion_failure_refutes' does not depend on any axioms
+'R2769.select_sound' depends on axioms: [propext]
+'R2769.select_complete' depends on axioms: [propext, Quot.sound]

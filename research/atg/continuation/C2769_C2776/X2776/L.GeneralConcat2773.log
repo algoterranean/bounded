@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2773.general_proof_local_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2773.general_proof_copy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

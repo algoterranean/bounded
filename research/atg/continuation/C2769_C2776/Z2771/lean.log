@@ -1,0 +1,7 @@
+'Z2771.reject_sound' does not depend on any axioms
+'Z2771.search' depends on axioms: [propext]
+'Z2771.cert_valid' depends on axioms: [propext]
+'Z2771.cannot_reject_true' does not depend on any axioms
+'Z2771.adjacent_boundary' depends on axioms: [propext, Quot.sound]
+'Z2771.enumerate_image' does not depend on any axioms
+'Z2771.sparse_block_enumerator' depends on axioms: [propext]
