@@ -43,11 +43,19 @@ theorem terminalD_eval (G:ArenaTables A)(K w b u count la lc root:A.α):
     change (∃j,feval E (push j (push i ρ)) (dand _ _))↔_
     have hg(j:A.α):TableTerms A P (push j (push i ρ)) G (fun k=>.var (k+10)):=by
       exact ⟨rfl,rfl,rfl,rfl,rfl,rfl,rfl,rfl⟩
-    simp only [Arithmetic.dand_eval,Arithmetic.dbeta_eval E H,keyLookupD_eval A P _ G _ _ _ _ _ _ _ (hg _),numT_eval A P]
+    simp only [Arithmetic.dand_eval,Arithmetic.dbeta_eval E H]
+    have hk(j:A.α):=keyLookupD_eval A P (push j (push i ρ)) G (fun k=>.var (k+10))
+      (.var 9) (.var 0) (numT 3) (.succ (.var 8)) .zero .zero (hg j)
     constructor
-    · rintro ⟨j,hj,hk⟩
-      exact hj ▸ hk
-    · intro hk;exact ⟨_,rfl,hk⟩
+    · rintro ⟨j,hj,hrow⟩
+      have hr:=hk j
+      rw [numT_eval A P] at hr
+      have heq:j=lineAt A P la lc i:=hj
+      exact heq ▸ hr.mp hrow
+    · intro hrow
+      have hr:=hk (lineAt A P la lc i)
+      rw [numT_eval A P] at hr
+      exact ⟨_,rfl,hr.mpr hrow⟩
   simp only [Arithmetic.dand_eval,natAt_eval A P,Arithmetic.dlt_eval E H,he]
   rfl
 

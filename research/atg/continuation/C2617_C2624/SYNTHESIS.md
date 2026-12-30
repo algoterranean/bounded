@@ -15,3 +15,5 @@ R2617: actual ordinary proof-wire and inference parsing refinement, explicit phy
 X2624 independently replays new modules, checks native controls and manifests; refer to X2624/NOTE.md for final counts and exact scope.
 
 User-facing decision: Oliveira 5.3 most strategic via BKO/dWPHP, 4.4 likely most attainable by candidate re-audit, 5.15 reframe away from global proof payment, 5.8 ATA proof-source lift. Reviewed all nine against original paper; 4.3 prior art already solved. See OLIVEIRA_REVIEW.md and NEXT_LOOP.md. BRCP and PA remain priorities. No new unrestricted conventional independence, no claim of completion of an original Oliveira open problem. Nothing publicly pushed.
+
+Post-audit completion: R2617 sealed 25 principal printed declarations, including both terminal checks now clean (no sorryAx). X's independent checkpoint remains 127 checks; the two terminal checks were role-replayed, not independently included. See R2617/NOTE.md and X2624/AUDIT.md.
