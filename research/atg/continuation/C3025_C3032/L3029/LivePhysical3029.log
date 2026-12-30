@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.liveScanNumeral3029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.liveAction3029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.liveDestination3029' depends on axioms: [propext, Classical.choice, Quot.sound]

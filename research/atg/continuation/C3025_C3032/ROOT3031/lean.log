@@ -1,0 +1,6 @@
+'ATG.BatchCalibration3031.full_table_correct' does not depend on any axioms
+'ATG.BatchCalibration3031.full_search_batch' depends on axioms: [Classical.choice]
+'ATG.BatchCalibration3031.table_projects' does not depend on any axioms
+'ATG.BatchCalibration3031.one_missing_forces_failure' does not depend on any axioms
+'ATG.BatchCalibration3031.radix_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BatchCalibration3031.radix_injective' depends on axioms: [propext, Quot.sound]

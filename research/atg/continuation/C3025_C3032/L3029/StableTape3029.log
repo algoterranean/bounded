@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3025_C3032/L3029/StableTape3029.lean:18:5: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.stableTapeWrite3029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rewindOrigin3029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rewindDigit3029' depends on axioms: [propext, Classical.choice, Quot.sound]

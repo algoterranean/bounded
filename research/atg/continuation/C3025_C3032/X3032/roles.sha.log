@@ -1,0 +1,59 @@
+==R3025
+NOTE.md: OK
+SharedAnd3025.lean: OK
+lean.log: OK
+decomp.py: OK
+controls.log: OK
+==D3026
+NOTE.md: OK
+End3026.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+==Z3027
+SelectorUnion3027.lean: OK
+lean.log: OK
+NOTE.md: OK
+==G3028
+Product3028.lean: OK
+lean.log: OK
+NOTE.md: OK
+controls.py: OK
+controls.log: OK
+crt_fixture.py: OK
+crt.log: OK
+==L3029
+Freeze3029.lean: OK
+Initial3029.lean: OK
+LivePhysical3029.lean: OK
+LiveStep3029.lean: OK
+OverflowPiece3029.lean: OK
+RewindMeta3029.lean: OK
+StableTape3029.lean: OK
+Freeze3029.log: OK
+Initial3029.log: OK
+LivePhysical3029.log: OK
+LiveStep3029.log: OK
+OverflowPiece3029.log: OK
+RewindMeta3029.log: OK
+StableTape3029.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+==A3030
+Reflection3030.lean: OK
+AliasStrict3030.lean: OK
+SVLanguage3030.lean: OK
+Expansion3030.lean: OK
+reflection.log: OK
+alias.log: OK
+sv.log: OK
+expansion.log: OK
+NOTE.md: OK
+replay.sh: OK
+==ROOT3031
+BatchCalibration3031.lean: OK
+NOTE.md: OK
+controls.py: OK
+controls.log: OK
+lean.log: OK

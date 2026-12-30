@@ -1,0 +1,5 @@
+k 1 DAG nodes 5 visible multiplicity 2 hidden 4
+k 2 DAG nodes 8 visible multiplicity 4 hidden 16
+k 3 DAG nodes 11 visible multiplicity 8 hidden 64
+k 4 DAG nodes 14 visible multiplicity 16 hidden 256
+ER records/bits/EF bits [90, 4790, 273788] actual raw Val 1360 DAG nodes 38 evaluation visits 76 actual Q 8

@@ -1,0 +1,5 @@
+'A3030.strict_tfnp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.bh_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.strict_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_graph_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.ious_positive_TFNP' depends on axioms: [propext, Classical.choice, Quot.sound]

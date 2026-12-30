@@ -1,0 +1,10 @@
+Reflection3030.lean: OK
+AliasStrict3030.lean: OK
+SVLanguage3030.lean: OK
+Expansion3030.lean: OK
+reflection.log: OK
+alias.log: OK
+sv.log: OK
+expansion.log: OK
+NOTE.md: OK
+replay.sh: OK

@@ -1,0 +1,4 @@
+'ATG.End3026.reflected_old_sign' does not depend on any axioms
+'ATG.End3026.length_dominates' depends on axioms: [propext, Quot.sound]
+'ATG.End3026.old_stage_bounded' does not depend on any axioms
+'ATG.End3026.local_extension_impossible' does not depend on any axioms

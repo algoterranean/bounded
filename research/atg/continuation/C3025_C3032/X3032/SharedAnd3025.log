@@ -1,0 +1,3 @@
+'R3025.merge_disjoint' depends on axioms: [propext]
+'R3025.and_exact' depends on axioms: [propext]
+'R3025.or_exact' does not depend on any axioms

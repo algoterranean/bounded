@@ -1,0 +1,3 @@
+'Boundary3028.forbidden_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary3028.all_labels_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary3028.label_conflict' does not depend on any axioms

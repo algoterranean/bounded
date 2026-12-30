@@ -1,0 +1,6 @@
+1 actual rows 2 bitwidth 2 raw bits 33
+2 actual rows 4 bitwidth 12 raw bits 1560
+3 actual rows 8 bitwidth 40 raw bits 15132
+4 actual rows 16 bitwidth 112 raw bits 114144
+5 actual rows 32 bitwidth 288 raw bits 750768
+row projections 62 batch corruption rejects 62 radix roundtrips 62

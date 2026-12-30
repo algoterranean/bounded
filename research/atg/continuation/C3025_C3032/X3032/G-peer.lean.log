@@ -1,0 +1,21 @@
+'A3030.strict_tfnp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.bh_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.strict_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_graph_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.ious_positive_TFNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.alias_atom_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.alias_bh_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.alias_bh_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.alias_tfnp_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3025_C3032/A3030/SVLanguage3030.lean:67:11: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3030.cobhamSV_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_func_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_func_matches_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_term_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_value_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_open_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_universal_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.sv_model_D_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3030.ious_positive_all_sv' depends on axioms: [propext, Classical.choice, Quot.sound]

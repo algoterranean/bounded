@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.rewindMetaBlank3029' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.rewindMetaNonblank3029' depends on axioms: [propext, Quot.sound]
