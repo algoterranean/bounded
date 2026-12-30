@@ -1,0 +1,2 @@
+'RootStructural2575.forced_endpoint_nat' depends on axioms: [propext, Quot.sound]
+'RootStructural2575.finite_candidate_selector' depends on axioms: [propext, Quot.sound]

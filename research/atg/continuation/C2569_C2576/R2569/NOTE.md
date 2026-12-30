@@ -1,0 +1,32 @@
+# R2569 — kernel-verified original EF soundness against actual archived historical raw Val
+
+## Result
+
+Fifteen new freshly checked theorem audits. This closes the historical raw Val transport remaining in R2561. It does not merely compare two independent controls or assume that the new parser and archived RawParser have the same semantics. We import the unchanged actual PaperII RawParser, its verified encoding/marked verifier theorems, and the R2561 original executable EF checker soundness. We prove that any accepted EF proof for the literal marked historical Boolean formula excludes every assignment accepted by the actual archived RawParser.verify.
+
+Explicit main Boolean law:
+
+    def historicEF (F : ATG.PaperII.Word) (proof : ByteArray) : Bool :=
+      (checkEF (wordBytes F) proof).isSome
+
+    theorem historical_open_sound (F a : ATG.PaperII.Word) (proof : ByteArray)
+        (h : historicEF F proof=true) : RawParser.verify F a=false
+
+wordBytes is the literal representation map from historical List Bool to one byte 0 or 1 per bit, preserving terminal marker exactly. No semantic soundness premise, no special source class, no bound on standard sizes other than actual finite checker acceptance, and no replacement raw verifier. The theorem original_EF_excludes_historicalVal proves the more explicit accepted checker result form. This is genuine open Boolean soundness against the actual older Val on exactly its historical Word domain.
+
+## Proof reconstruction
+
+1. token_rest, nameLoop_scan: exact physical tokenizer token indices correspond to historical 3-bit token words, and original accepted unary-name loop preserves the actual archived scan on the token suffix while incrementing stroke count. The old scanner is not reimplemented as a stand-in.
+2. rawCStep_scan, rawCLoop_scan: original R2561-factored literal clause loop preserves the original archived scan state (inside, unary name, outside on close). A source literal one-based index is exactly historical zeroBasedName+1, with historical positive bit. Original closed-clause flag is respected, and old accumulator order reversed at precisely the historical close transition. The loop theorem uses original ForIn iteration and successful branches, not just a hand-written parser assumed equivalent. rawCLoop_positive proves all generated literal names are positive. scan_preserves_old is proved by the actual archived scanner's functional recursion: any earlier accumulated clause remains in the scanner's successful output.
+3. sortedClause_keep/sat: explicit merge-sort membership theorem and induction through the actual eraseDupsBy loop prove every original literal occurrence has a representative after canonicalizing; exact positive name-to-historical mapping preserves truth. Thus sorting/dedup cannot delete the satisfying literal of an actual original clause. rawFLoop_sat uses an invariant with the actual historical scan result and original successful clause accumulator, plus satisfaction of every output canonical clause. Every accepted raw formula iteration extends the satisfaction invariant using the real clause loop, and the historical scanner keeps that clause in the final original formula.
+4. tokLoop_word/tokenizer_rebuild: actual tokenizer loop on wordBytes input reconstructs every triple of historical bits. The theorem proves tokenBits of each actual decoded token recovers the original triple, pays exact count by literal bit-word length, and reconstructs final marker from actual successful parser guard. This closes the byte→old token word connection rather than assuming the byte and list parsers equal.
+5. parser_historic_sat: success of actual original parseRaw (via R2561 exact factoring equality) plus successful original archived scanner and historical satisfaction yields satisfaction of the exact canonical CNF that original EF checker targets. Only the logically necessary direction, old satisfying assignment implies new canonical satisfaction, is proved; full two-way parser completeness is not claimed.
+6. semanticVerify_historic: actual archived marked checker implies satisfaction under valuation given by its exact list lookup at one-based index minus one. Use actual verified PaperII.RawParser.verify_iff to obtain original marked assignment, original formula and encode equality, then actual scan_encoding to obtain scanner success of the same raw formula. Compose with parser_historic_sat and R2561 checkEF_accepted_unsat to contradict any real accepted old Val assignment. historical_open_sound reduces Boolean accepted-proof predicate directly to that theorem.
+
+## Meaning for bounded-model work
+
+This closes a concrete physical compatibility/soundness prerequisite for the EF-negative branch in the historical SAT witness models. When these standard FP functions are interpreted by their actual word encodings in a model of U_FP, the true universal-open Boolean implication can now be justified directly by this checked theorem, including on nonstandard indices in such a model. No assumption of a standard-only witness or form equality is needed. The theorem also validates embedding these exact raw CNF refutations into the earlier historical Val proof transport work, subject to the separate standard EF syntax representation and proof mapping requirements. This still does NOT establish bare PV1/S2 object-level proof of checker soundness; arbitrary strict-PIND source compiler, all-index certificate supply outside structured class, EFD/BRCP, and Oliveira 5.15 remain unresolved. It does not identify this chosen EF numbering with an unrelated archived calculus. True universal-open transfer requires actual FP symbol representation in the target language and correct proof-code/word convention; not automatic for a bare S2 model.
+
+## Verification
+
+Pinned Lean 4.26.0, restored archive PaperII.olean (unchanged). Fifteen audited theorems clean, no sorryAx; ordinary axioms propext, Quot.sound, Classical.choice as applicable. Actual concrete prior R2561 31-bit literal historical raw and 5,323-bit native EF proof: exact byte conversion equals original physical raw, historicEF passes, actual archived RawParser.verify rejects both possible assignments. A separate literal positive duplicate-clause/tautology case accepted by archived Val and actual byte parser returns expected deduplicated clause widths. replay.sh recompiles previous source chain into temp, checks exact new file + controls using archive cache. No huge prior artifact replay required; underlying accepted checker unchanged. No push/commit.

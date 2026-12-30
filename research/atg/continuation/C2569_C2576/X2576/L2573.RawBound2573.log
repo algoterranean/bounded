@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2573.ordinary_assignment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numeric_sat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

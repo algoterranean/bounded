@@ -1,0 +1,8 @@
+'ATG.PA2572.top_fixed_parts' depends on axioms: [propext, Quot.sound]
+'ATG.PA2572.top_restrict' does not depend on any axioms
+'ATG.PA2572.before_append_iff' depends on axioms: [propext]
+'ATG.PA2572.equal_append_pair' does not depend on any axioms
+'ATG.PA2572.top_components' depends on axioms: [propext]
+'ATG.PA2572.path_append' does not depend on any axioms
+'ATG.PA2572.top_path_parts' depends on axioms: [propext]
+'ATG.PA2572.read_correct' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'Root2575.extend_earlier' depends on axioms: [propext, Quot.sound]
+'Root2575.extend_prefix' depends on axioms: [propext, Quot.sound]
+'Root2575.represented_successor' depends on axioms: [propext, Quot.sound]
+'Root2575.ambient_yes_equiv' does not depend on any axioms
+'Root2575.no_internal_boundary' depends on axioms: [propext, Quot.sound]
+'Root2575.guarded_actual_decider_impossible' depends on axioms: [propext, Quot.sound]
+'Root2575.paired_literal_sound' does not depend on any axioms
+'Root2575.paired_token_length' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+Exact distinct top-K NFA path checks: 1994
+Huge periodic indexed bits: 3000 DAG nodes: 720
+Huge rank-indexed all-guess bits: 1920 DAG nodes: 15103
+Compressed position-dependent schedule reads: 2000 DAG nodes: 105
+Actual ROOT rectangular CNF witness/terminal indexed checks: 406
+Actual ATA residue distinguishing-bit checks: 600

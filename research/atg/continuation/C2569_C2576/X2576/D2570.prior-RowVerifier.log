@@ -1,0 +1,8 @@
+'D2562.field_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.frame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.parent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.packedResolution_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.formed_resolution_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.oppositeT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.erase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.resCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

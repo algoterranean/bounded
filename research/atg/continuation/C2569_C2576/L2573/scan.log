@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2573.scanBody_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

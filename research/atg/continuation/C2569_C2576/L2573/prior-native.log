@@ -1,0 +1,10 @@
+research/atg/continuation/C2529_C2536/L2533/NativePA2533.lean:18:72: warning: This simp argument is unused:
+  mval_lenI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵r̵k̵e̵d̵F̵o̵r̵m̵u̵l̵a̵,̵M̵a̵r̵k̵e̵d̵I̵,̵e̵v̵a̵l̵_̵e̵x̵,̵e̵v̵a̵l̵_̵c̵o̵n̵j̵,̵e̵v̵a̵l̵_̵e̵q̵E̵,̵e̵v̵a̵l̵_̵b̵i̵t̵E̵,̵m̵v̵a̵l̵_̵l̵e̵n̵I̵,̵m̵v̵a̵l̵_̵s̵u̵c̵c̵,̵v̵a̵l̵_̵b̵o̵u̵n̵d̵V̵a̵r̵]̵[̲m̲a̲r̲k̲e̲d̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲M̲a̲r̲k̲e̲d̲I̲,̲ ̲e̲v̲a̲l̲_̲e̲x̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲n̲j̲,̲ ̲e̲v̲a̲l̲_̲e̲q̲E̲,̲ ̲e̲v̲a̲l̲_̲b̲i̲t̲E̲,̲ ̲m̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲a̲l̲_̲b̲o̲u̲n̲d̲V̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_marker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]

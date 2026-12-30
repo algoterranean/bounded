@@ -1,0 +1,2 @@
+'EFNative2545.original_checkEF_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.checkEF_accepted_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]

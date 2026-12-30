@@ -1,0 +1,4 @@
+'Z2571.uniformCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2571.frontierBlocks' does not depend on any axioms
+'Z2571.additiveBound' depends on axioms: [propext, Quot.sound]
+'Z2571.terminalConflict' depends on axioms: [propext, Quot.sound]

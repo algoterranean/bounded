@@ -1,0 +1,8 @@
+'D2570.dense_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2570.pack_digit' depends on axioms: [propext, Quot.sound]
+'D2570.pack_bound' depends on axioms: [propext, Quot.sound]
+'D2570.pack_append' depends on axioms: [propext]
+'D2570.encodeRow_bound' depends on axioms: [propext, Quot.sound]
+'D2570.dense_init' depends on axioms: [propext, Quot.sound]
+'D2570.dense_lookup' depends on axioms: [propext, Quot.sound]
+'D2570.dense_append' depends on axioms: [propext, Classical.choice, Quot.sound]

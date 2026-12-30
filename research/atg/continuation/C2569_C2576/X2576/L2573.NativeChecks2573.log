@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2573.rawCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.staticCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.terminalCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.clockCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numericD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

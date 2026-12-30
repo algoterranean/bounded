@@ -1,0 +1,5 @@
+'EFNative2545.parseRaw_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.rawCStep_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.rawFStep_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.parseRaw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFNative2545.actual_raw_width' depends on axioms: [propext, Classical.choice, Quot.sound]

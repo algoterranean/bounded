@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/G2572/BitRead2572.lean:49:12: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PA2572.BitRead.differing_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PA2572.BitRead.one_bit_decoder' depends on axioms: [propext, Quot.sound]
+'ATG.PA2572.BitRead.residue_bit_decoder' depends on axioms: [propext, Quot.sound]
