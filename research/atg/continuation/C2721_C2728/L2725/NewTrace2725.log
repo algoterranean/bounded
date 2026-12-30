@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2725.newLeafAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.newLocalD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.newTraceD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.NewProvTrace_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.NewProvTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]

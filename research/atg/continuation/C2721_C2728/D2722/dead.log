@@ -1,0 +1,6 @@
+'D2722.deadRows_fieldcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadKey_decode_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadRows_length' depends on axioms: [propext, Quot.sound]
+'D2722.deadKey_decode' depends on axioms: [propext, Quot.sound]
+'D2722.zeros_from_one' depends on axioms: [propext, Quot.sound]
+'D2722.deadRows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

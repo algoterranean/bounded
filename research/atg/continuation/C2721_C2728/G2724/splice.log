@@ -1,0 +1,8 @@
+'ATG.G2724.Splice.mask_exact' does not depend on any axioms
+'ATG.G2724.Splice.chain_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Splice.chain_parent' depends on axioms: [propext]
+'ATG.G2724.Splice.remap_input' depends on axioms: [propext]
+'ATG.G2724.Splice.remap_live' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.remap_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.tail_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.tail_live' depends on axioms: [propext]

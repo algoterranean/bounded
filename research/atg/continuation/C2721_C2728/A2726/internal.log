@@ -1,0 +1,3 @@
+'ATG.PaperII.ThresholdPad2726.add_le_raw_power' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.paid_to_internal' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.padded_checker_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

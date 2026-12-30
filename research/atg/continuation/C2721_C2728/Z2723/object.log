@@ -1,0 +1,4 @@
+'DisjunctiveObject2723.both_from_not_or' depends on axioms: [propext]
+'DisjunctiveObject2723.not_both_disjunctive' depends on axioms: [propext]
+'DisjunctiveObject2723.two_witness_exclusion' depends on axioms: [propext, Quot.sound]
+'DisjunctiveObject2723.certified_pair' depends on axioms: [propext, Quot.sound]

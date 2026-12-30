@@ -1,0 +1,32 @@
+'ATG.G2724.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.state_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.state_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.scan_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.inner_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.table_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.table_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.live_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.table_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.actual_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Splice.mask_exact' does not depend on any axioms
+'ATG.G2724.Splice.chain_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Splice.chain_parent' depends on axioms: [propext]
+'ATG.G2724.Splice.remap_input' depends on axioms: [propext]
+'ATG.G2724.Splice.remap_live' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.remap_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.tail_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2724.Splice.tail_live' depends on axioms: [propext]
+'ATG.G2724.Syntax.paid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.paid_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.actual_kpt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.actual_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Extensional.all_range_refuted' depends on axioms: [propext]
+'ATG.G2724.Extensional.winning_has_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Extensional.observation_identity' depends on axioms: [propext, Quot.sound]
+actual all-live rows 64 raw compact address gates 1844 input H 896 output cap 64 NP queries 4 accepting 2
+actual all-live rows 128 raw compact address gates 2232 input H 2048 output cap 128 NP queries 4 accepting 2
+actual all-live rows 256 raw compact address gates 2916 input H 4608 output cap 256 NP queries 8 accepting 4
+actual all-live rows 16384 raw compact address gates 5025 input H 491520 output cap 16384 NP queries 16 accepting 8
+literal raw addresses 3346 literal nested scan transistor transitions 86016 NP queries 32
+all-live actual splice preserves nonconstant y and hard-table reads 16 prefix gates 5 compact raw gates 8247 all live 16384

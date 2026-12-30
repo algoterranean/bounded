@@ -1,0 +1,7 @@
+'ATG.PaperII.ThresholdPad2726.record_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.accepts_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.input_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.record_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.padded_unsat' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.padded_checker_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.padded_checker_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

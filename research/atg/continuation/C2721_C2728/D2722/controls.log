@@ -1,0 +1,4 @@
+Toy keyed compiler: 9 legal full packed prefixes, 73728 actual truth-value comparisons, 135 scalar physical checks; 137 compact gates/256 paid.
+Adaptive first zero replies: 9 actual full zero prefixes (73728 bit checks), 135 scalar physical checks, 9 exact selector keys recovered.
+Exhaustive tiny native map: 64 all codes, 7 distinct all-code outputs, 7 legal-code outputs, 256 output-recognition checks.
+PASS (toy arithmetic controls only; no PRF security experiment).

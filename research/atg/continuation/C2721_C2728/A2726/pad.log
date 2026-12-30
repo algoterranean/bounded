@@ -1,0 +1,19 @@
+research/atg/continuation/C2721_C2728/A2726/ThresholdPad.lean:26:61: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [List.replicate_succ, ̲List.flatten_cons,i̵h̵,̵ ̲tauBits, ̲Nat.mul_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.ThresholdPad2726.tauWidth' does not depend on any axioms
+'ATG.PaperII.ThresholdPad2726.tauBits' does not depend on any axioms
+'ATG.PaperII.ThresholdPad2726.fold_tau' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.pad_width' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.pad_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.rawPad_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.rawPad_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.lift_len' depends on axioms: [propext]
+'ATG.PaperII.ThresholdPad2726.pad_lift' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.pad_project' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.rawPad_lift' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.rawPad_project' depends on axioms: [propext, Quot.sound]

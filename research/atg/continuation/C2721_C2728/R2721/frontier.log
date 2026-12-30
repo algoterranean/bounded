@@ -1,0 +1,2 @@
+'R2721.frontier_subset' depends on axioms: [propext]
+'R2721.frontier_exists' depends on axioms: [propext, Quot.sound]

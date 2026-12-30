@@ -1,0 +1,4 @@
+'ATG.G2724.Syntax.paid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.paid_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.actual_kpt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Syntax.actual_query' depends on axioms: [propext, Classical.choice, Quot.sound]

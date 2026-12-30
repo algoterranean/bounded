@@ -1,0 +1,13 @@
+'PaidEF2727.factor_anchor' depends on axioms: [propext, Quot.sound]
+'PaidEF2727.factor_coefficient' depends on axioms: [propext, Quot.sound]
+'PaidEF2727.eventual_to_coeff' depends on axioms: [propext, Quot.sound]
+'PaidEF2727.proof_bound_certs' does not depend on any axioms
+'PaidEF2727.no_coefficient' does not depend on any axioms
+'PaidEF2727.internal_coefficient_nonstandard' does not depend on any axioms
+actual historical local projection/MP schema instances 126 literal finite semantics 504
+exact arbitrary-size coefficient factor checks 240
+NOTE.md: OK
+PaidEF2727.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK

@@ -1,0 +1,19 @@
+'D2722.deadRows_fieldcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadKey_decode_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadRows_length' depends on axioms: [propext, Quot.sound]
+'D2722.deadKey_decode' depends on axioms: [propext, Quot.sound]
+'D2722.zeros_from_one' depends on axioms: [propext, Quot.sound]
+'D2722.deadRows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZeroNative2722.lean:107:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'D2722.actual_first_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_actual_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_actual_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.gate_old_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.literal_zero_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+Toy keyed compiler: 9 legal full packed prefixes, 73728 actual truth-value comparisons, 135 scalar physical checks; 137 compact gates/256 paid.
+Adaptive first zero replies: 9 actual full zero prefixes (73728 bit checks), 135 scalar physical checks, 9 exact selector keys recovered.
+Exhaustive tiny native map: 64 all codes, 7 distinct all-code outputs, 7 legal-code outputs, 256 output-recognition checks.
+PASS (toy arithmetic controls only; no PRF security experiment).

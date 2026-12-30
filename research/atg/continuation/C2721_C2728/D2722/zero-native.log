@@ -1,0 +1,9 @@
+ZeroNative2722.lean:107:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'D2722.actual_first_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_actual_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.deadCode_actual_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.gate_old_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2722.literal_zero_output' depends on axioms: [propext, Classical.choice, Quot.sound]

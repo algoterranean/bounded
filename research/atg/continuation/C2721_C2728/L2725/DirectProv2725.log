@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2725.direct_leaf_prov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.direct_arith_prov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_numeral_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_add_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_add_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_mul_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_succ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.numeral_reflexivity_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]

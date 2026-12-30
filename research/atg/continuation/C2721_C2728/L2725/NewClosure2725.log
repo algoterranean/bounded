@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2725.new_append_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.new_provRel_MP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.new_provRel_Gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.new_provRel_Contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.new_trace_HBL2_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.new_trace_Gen_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]

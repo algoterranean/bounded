@@ -1,0 +1,7 @@
+'ATG.PaperII.ThresholdPad2726.pb_const' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.pb_add' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.pb_mul' depends on axioms: [propext]
+'ATG.PaperII.ThresholdPad2726.pb_pow' depends on axioms: [propext]
+'ATG.PaperII.ThresholdPad2726.pb_certBudget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.exteriorBudget_poly' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ThresholdPad2726.fixed_exterior_record' depends on axioms: [propext, Classical.choice, Quot.sound]

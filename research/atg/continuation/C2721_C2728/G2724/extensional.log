@@ -1,0 +1,3 @@
+'ATG.G2724.Extensional.all_range_refuted' depends on axioms: [propext]
+'ATG.G2724.Extensional.winning_has_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2724.Extensional.observation_identity' depends on axioms: [propext, Quot.sound]

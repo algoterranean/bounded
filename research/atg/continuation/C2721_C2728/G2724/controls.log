@@ -1,0 +1,6 @@
+actual all-live rows 64 raw compact address gates 1844 input H 896 output cap 64 NP queries 4 accepting 2
+actual all-live rows 128 raw compact address gates 2232 input H 2048 output cap 128 NP queries 4 accepting 2
+actual all-live rows 256 raw compact address gates 2916 input H 4608 output cap 256 NP queries 8 accepting 4
+actual all-live rows 16384 raw compact address gates 5025 input H 491520 output cap 16384 NP queries 16 accepting 8
+literal raw addresses 3346 literal nested scan transistor transitions 86016 NP queries 32
+all-live actual splice preserves nonconstant y and hard-table reads 16 prefix gates 5 compact raw gates 8247 all live 16384

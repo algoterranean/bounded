@@ -1,0 +1,4 @@
+'R2721.bucket_count_mono' depends on axioms: [propext, Quot.sound]
+'R2721.covered_capacity' depends on axioms: [propext, Quot.sound]
+'R2721.max_bucket' depends on axioms: [propext, Quot.sound]
+'R2721.select_bucket' depends on axioms: [propext, Quot.sound]

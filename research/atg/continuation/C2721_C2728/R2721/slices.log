@@ -1,0 +1,7 @@
+'R2721.count_split' depends on axioms: [propext, Quot.sound]
+'R2721.count_mono' depends on axioms: [propext, Quot.sound]
+'R2721.survive_third' depends on axioms: [propext, Quot.sound]
+'R2721.score_identity' depends on axioms: [propext, Quot.sound]
+'R2721.hybrid_advantage' depends on axioms: [propext, Quot.sound]
+'R2721.hybrid_advantage_twoThird' depends on axioms: [propext, Quot.sound]
+'R2721.distinct_pairs' does not depend on any axioms

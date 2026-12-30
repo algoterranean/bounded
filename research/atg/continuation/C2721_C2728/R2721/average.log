@@ -1,0 +1,4 @@
+'R2721.count_append' depends on axioms: [propext]
+'R2721.total_bound' depends on axioms: [propext, Quot.sound]
+'R2721.max_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2721.choose_slice' depends on axioms: [propext, Classical.choice, Quot.sound]

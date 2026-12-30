@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2721_C2728/L2725/Distinct2725.lean:60:37: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2721_C2728/L2725/Distinct2725.lean:60:39: warning: unused variable `u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2721_C2728/L2725/Distinct2725.lean:60:41: warning: unused variable `v`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2725.orderedNeqD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.internal_ordered_neq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2725.ordered_neq_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]

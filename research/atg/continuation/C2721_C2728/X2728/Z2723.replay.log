@@ -1,0 +1,15 @@
+'PairImmunity2723.mixed_maximal' does not depend on any axioms
+'PairImmunity2723.mixed_pure' does not depend on any axioms
+'PairImmunity2723.mixed_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairImmunity2723.tag_reduction' does not depend on any axioms
+'PairImmunity2723.tagged_gap' depends on axioms: [propext]
+'PairImmunity2723.tagged_not_mixed' depends on axioms: [propext]
+'PairImmunity2723.io_not_all' depends on axioms: [propext, Quot.sound]
+'PairImmunity2723.generator_sound_requires_all' does not depend on any axioms
+'PairImmunity2723.cap_barrier' depends on axioms: [propext, Quot.sound]
+'DisjunctiveObject2723.both_from_not_or' depends on axioms: [propext]
+'DisjunctiveObject2723.not_both_disjunctive' depends on axioms: [propext]
+'DisjunctiveObject2723.two_witness_exclusion' depends on axioms: [propext, Quot.sound]
+'DisjunctiveObject2723.certified_pair' depends on axioms: [propext, Quot.sound]
+tag promise reductions 3072 reserved finite gap members 1536
+actual historical capped proof rejections 128 actual native guard assignment rejects 128 row proof cap 7 guard raw precision bits 16897 selected accepted row proof bits 239
