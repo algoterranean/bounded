@@ -1,0 +1,6 @@
+'RebuiltMixed2491.infeasible_sum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.joint_good_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.trueAdjacent_iff_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.tuples_length' depends on axioms: [propext, Quot.sound]
+'RebuiltMixed2491.pureTuples_length' depends on axioms: [propext]
+'RebuiltMixed2491.mixed_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

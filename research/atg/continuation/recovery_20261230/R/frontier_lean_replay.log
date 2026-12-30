@@ -1,0 +1,9 @@
+'ATG.Frontier2481.jump_trans_right' does not depend on any axioms
+'ATG.Frontier2481.no_jump_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.not_eventual_iff_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.not_plateau_has_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.no_plateau_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.bounded_ladder_stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.bounded_ladder_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier2481.density_repair_obstruction' does not depend on any axioms
+'ATG.Frontier2481.distinct_jump_rows' does not depend on any axioms

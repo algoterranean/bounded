@@ -1,0 +1,7 @@
+{
+  "target": "PaperIIBinarySATFinal1071",
+  "closure": 1767,
+  "validated_recovered_receipts": 1767,
+  "invalid_or_missing": [],
+  "scope": "Recovered prior replay receipts; NOT new source compilation. Official external Mathlib dependencies must be restored before importing."
+}

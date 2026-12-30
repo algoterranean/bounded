@@ -1,0 +1,16 @@
+'DRecovery.eventually_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DRecovery.saturated_residual_no_positive' does not depend on any axioms
+'DRecovery.untouched_block_divides' depends on axioms: [propext, Quot.sound]
+'DRecovery.power_collision' depends on axioms: [propext, Quot.sound]
+'DRecovery.residual_zero' depends on axioms: [propext, Quot.sound]
+'DRecovery.indistinct_zero' depends on axioms: [propext]
+'DRecovery.rank_one_from_refutation' depends on axioms: [propext]
+'DRecovery.actual_two_by_two' depends on axioms: [propext]
+'DRecovery.duplicate_columns_kernel' does not depend on any axioms
+'DRecovery.rank_one_identity_impossible' depends on axioms: [propext]
+'DRecovery.weaken' does not depend on any axioms
+'DRecovery.resolve_sound' depends on axioms: [propext]
+'DRecovery.nogood_excludes' depends on axioms: [propext, Quot.sound]
+'DRecovery.branch_refutation' depends on axioms: [propext]
+'DRecovery.chain_bound' depends on axioms: [propext]
+'DRecovery.negative_residual' does not depend on any axioms

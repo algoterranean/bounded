@@ -1,0 +1,4 @@
+'ATG.PAResearch.Recovery.repeat_raw_exact' depends on axioms: [propext]
+'ATG.PAResearch.Recovery.repeat_legal_actual' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.repeat_verifies_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Recovery.actual_raw_defeat' depends on axioms: [propext, Classical.choice, Quot.sound]

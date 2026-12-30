@@ -1,0 +1,8 @@
+'ATG.PAResearch.Recovery.allTypes_length' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.weightSum_all' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.retained_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.retained_strict' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.diagonalCoeff_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.discarded_div_two' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.discarded_div_three' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.precision_strict' depends on axioms: [propext, Quot.sound]

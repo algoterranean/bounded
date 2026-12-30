@@ -1,0 +1,15 @@
+Independent literal triangle source clauses match R/direct_n3.recovered.er.json: 45
+Independent literal triangle source clauses match R/amplified_row2_n3.recovered.er.json: 45
+Independent literal triangle source clauses match /tmp/tmp.mLr0SlQHT9/full.json: 45
+VERIFIED RUP R/direct_n3.recovered.er.json records 2089 extensions 612 rup 1341 taut 136 explicit binary resolutions 8437 weakenings 690
+VERIFIED EXPANDED /tmp/tmp.mLr0SlQHT9/direct.regenerated.json records 9875 clauses 11144
+VERIFIED EXPANDED R/direct_n3.recovered.expanded.er.json records 9875 clauses 11144
+VERIFIED RUP R/amplified_row2_n3.recovered.er.json records 528 extensions 204 rup 306 taut 18 explicit binary resolutions 1130 weakenings 233
+VERIFIED EXPANDED /tmp/tmp.mLr0SlQHT9/branch.regenerated.json records 1585 clauses 2038
+VERIFIED EXPANDED R/amplified_row2_n3.recovered.expanded.er.json records 1585 clauses 2038
+VERIFIED RUP /tmp/tmp.mLr0SlQHT9/full.json records 9710 extensions 2404 rup 7181 taut 125 explicit binary resolutions 72874 weakenings 4544
+VERIFIED EXPANDED /tmp/tmp.mLr0SlQHT9/full.regenerated.json records 79947 clauses 84800
+VERIFIED EXPANDED /tmp/tmp.mLr0SlQHT9/full.expanded.json records 79947 clauses 84800
+direct expanded object matches recovered file; terminal target []
+branch expanded object matches recovered file; terminal target [1]
+full expanded object matches recovered file; terminal target []

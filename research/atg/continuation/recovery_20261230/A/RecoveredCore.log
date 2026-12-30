@@ -1,0 +1,32 @@
+'ATG.RecoveryA2478.remove_true_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RecoveryA2478.true_guard_majorant' does not depend on any axioms
+'ATG.RecoveryA2478.length_to_time' does not depend on any axioms
+'ATG.RecoveryA2478.time_to_length' does not depend on any axioms
+'ATG.RecoveryA2486.firstVerified_sound' depends on axioms: [propext]
+'ATG.RecoveryA2486.firstVerified_complete' depends on axioms: [propext]
+'ATG.RecoveryA2486.tower_strict' does not depend on any axioms
+'ATG.RecoveryA2486.tower_ge' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2486.query_window_bound' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2494.span_trans' does not depend on any axioms
+'ATG.RecoveryA2494.span_map' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2494.remove_redundant' depends on axioms: [propext]
+'ATG.RecoveryA2494.zero_on_span' does not depend on any axioms
+'ATG.RecoveryA2494.nonzero_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RecoveryA2494.next_mem' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2494.eval_append' does not depend on any axioms
+'ATG.RecoveryA2494.extend_span' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2494.actual_witness_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RecoveryA2502.pair_complement' depends on axioms: [propext]
+'ATG.RecoveryA2502.subsetBits_refl' depends on axioms: [propext]
+'ATG.RecoveryA2502.subsetBits_weight' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2502.subsetBits_eq' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2502.identity_minor' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2502.actual_column_required' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2510.full_adder' does not depend on any axioms
+'ATG.RecoveryA2510.full_comm' does not depend on any axioms
+'ATG.RecoveryA2510.doubling_bit' does not depend on any axioms
+'ATG.RecoveryA2510.assoc_bit' does not depend on any axioms
+'ATG.RecoveryA2510.certificate_transfer' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2510.certificate_final_zero' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2510.checked_negative' depends on axioms: [propext, Quot.sound]
+'ATG.RecoveryA2510.zero_support_sound' does not depend on any axioms

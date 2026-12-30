@@ -1,0 +1,16 @@
+=== research/atg/continuation/recovery_20261230/ROOT/EFModelKernel_rebuilt.lean ===
+'EFModelKernel.dichotomy_completes' does not depend on any axioms
+'EFModelKernel.bounded_complete' does not depend on any axioms
+'EFModelKernel.no_cofinal_hardness' does not depend on any axioms
+'EFModelKernel.external_degree_budget' does not depend on any axioms
+=== research/atg/continuation/recovery_20261230/ROOT/EFPropagation_rebuilt.lean ===
+'EFPropagation.additive_bound' depends on axioms: [propext, Quot.sound]
+'EFPropagation.paid_history_bound' depends on axioms: [propext, Quot.sound]
+'EFPropagation.propagate_with_cap' depends on axioms: [propext, Quot.sound]
+'EFPropagation.contradiction_of_paid_propagation' depends on axioms: [propext, Quot.sound]
+=== research/atg/continuation/recovery_20261230/ROOT/GradeBudget_rebuilt.lean ===
+'GradeBudget.slack_cons' depends on axioms: [propext, Quot.sound]
+'GradeBudget.tail_room' depends on axioms: [propext, Quot.sound]
+'GradeBudget.room_after_increase' depends on axioms: [propext, Quot.sound]
+'GradeBudget.split_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GradeBudget.paid_rule_chain' depends on axioms: [propext, Quot.sound]

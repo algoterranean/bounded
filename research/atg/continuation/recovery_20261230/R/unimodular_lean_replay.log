@@ -1,0 +1,6 @@
+research/atg/continuation/recovery_20261230/R/UnimodularReceipt2489.recovered.lean:21:44: warning: unused variable `hm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.UnimodularReceipt2489.scalar_dot_mod_zero' depends on axioms: [propext, Quot.sound]
+'ATG.UnimodularReceipt2489.unimodular_annihilator' depends on axioms: [propext, Quot.sound]
+'ATG.UnimodularReceipt2489.verified_residue_conflict' depends on axioms: [propext, Quot.sound]

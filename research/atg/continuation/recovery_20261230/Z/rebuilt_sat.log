@@ -1,0 +1,5 @@
+'RebuiltSaturated2507.total_reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltSaturated2507.finite_nested' depends on axioms: [propext, Quot.sound]
+'RebuiltSaturated2507.completed_boundary' does not depend on any axioms
+'RebuiltSaturated2507.monotone_stabilized' does not depend on any axioms
+'RebuiltSaturated2507.no_relative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'RebuiltThreshold2475.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltThreshold2475.threshold_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltThreshold2475.adjacent_threshold_iff_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+GradedTruth2484.lean:119:13: warning: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GradedTruth2484.lean:119:24: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.GradedTruth2484.fresh_length' depends on axioms: [propext]
+'ATG.GradedTruth2484.fresh_increasing' depends on axioms: [propext, Quot.sound]
+'ATG.GradedTruth2484.graded_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.GradedTruth2484.inductive_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2500.finite_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2500.finite_homogeneous_of_collection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2492.support_extract' does not depend on any axioms
+'ATG.PA2492.power_nonzero_iff' does not depend on any axioms
+'ATG.PA2492.paid_exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2492.paid_exponent_input_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2492.positive_gap_necessary' depends on axioms: [propext, Quot.sound]
+'ATG.PA2492.gap_amplifies_fixed_error' depends on axioms: [propext, Quot.sound]
+'ATG.PA2492.budgeted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PA2508.block_rank_plateau' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.rank_cap' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.rank_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.equal_rank_of_monotone' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.strict_accum' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.rank_plateau' depends on axioms: [propext, Quot.sound]
+'ATG.PA2508.adjacent_truth_plateau' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+row2 done 528
+n 3 k 2 amplified True records 9710 clauses 14563 variables 2414 bytes 7699647 sec 57.85 {'extensions': 2404, 'rup': 7181, 'hints': 1451640, 'tautologies': 125}

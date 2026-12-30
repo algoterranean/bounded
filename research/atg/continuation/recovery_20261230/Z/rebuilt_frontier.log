@@ -1,0 +1,5 @@
+'RebuiltFrontier2499.bounded_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.finite_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.cap_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.proof_jump' depends on axioms: [propext, Quot.sound]
+'RebuiltFrontier2499.persistent_boundary' does not depend on any axioms

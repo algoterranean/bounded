@@ -1,0 +1,6 @@
+'RebuiltBoundary2483.same_checker_receipt' does not depend on any axioms
+'RebuiltBoundary2483.pind_forces_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltBoundary2483.covered_negative' does not depend on any axioms
+'RebuiltBoundary2483.record_injective' depends on axioms: [propext, Quot.sound]
+'RebuiltBoundary2483.bounded_successor' depends on axioms: [propext, Quot.sound]
+'RebuiltBoundary2483.identity_unbounded' does not depend on any axioms

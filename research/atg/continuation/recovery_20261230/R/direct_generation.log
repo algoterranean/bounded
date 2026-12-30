@@ -1,0 +1,2 @@
+row2 done 237
+n 3 k 2 amplified False records 2089 clauses 3358 variables 622 bytes 443112 sec 1.51 {'extensions': 612, 'rup': 1341, 'hints': 86017, 'tautologies': 136}

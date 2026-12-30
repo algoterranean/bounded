@@ -1,0 +1,6 @@
+# G recovery ledger
+Reconstruction from retained context (not original bytes): G2476 PA obstruction, G2484 explicit graded Ramsey cut, G2492 diagonal growth and ATA paid materialization, G2500 bare PA finite weak-consistency indicators, G2508 first indicators and reparameterization. Original verification counts retained only as historical; current scratch reinstall has not been replayed. No remote action. 
+
+Recovered kernel sources in kernels/: GradedTruth2484, FiniteReflection2500, Amplification2492, Plateau2508 and check.sh. These are reconstructed proof bodies from retained visible context, not byte-identical originals. No current replay yet; if toolchain available run kernels/check.sh with LEAN_BIN pinned 4.26.0. LazyPortfolio2484 and PAObstruction2476 not reconstructed in Lean; their mathematical content is preserved.
+
+Fresh replay subsequently performed with restored pinned Lean 4.26.0: all four reconstructed modules passed (24 theorem declarations total: 6 graded truth + 2 finite reflection + 8 amplification + 8 plateau; 20 printed axiom reports, standard mathematical axioms only, no sorryAx). Two preexisting unused-variable warnings from graded induction interface. See kernels/replay.log. This is a fresh check of reconstructed (not original byte) code, not a full PA metatheory proof.

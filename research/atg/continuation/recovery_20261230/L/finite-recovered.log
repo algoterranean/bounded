@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/recovery_20261230/L/FiniteRosterRecovered.lean:66:17: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.Recovery.repeat_parse' does not depend on any axioms
+'ATG.PAResearch.Recovery.repeat_length' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.defeating_not_present' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.defeating_legal_fragment' does not depend on any axioms
+'ATG.PAResearch.Recovery.repeatedUnit_true' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.same_controller_obstruction' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.history_no_violation' depends on axioms: [propext, Classical.choice, Quot.sound]

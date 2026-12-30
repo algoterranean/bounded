@@ -1,0 +1,30 @@
+=== Z/RebuiltBoundary2483.lean ===
+'RebuiltBoundary2483.same_checker_receipt' does not depend on any axioms
+'RebuiltBoundary2483.pind_forces_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltBoundary2483.covered_negative' does not depend on any axioms
+'RebuiltBoundary2483.record_injective' depends on axioms: [propext, Quot.sound]
+'RebuiltBoundary2483.bounded_successor' depends on axioms: [propext, Quot.sound]
+'RebuiltBoundary2483.identity_unbounded' does not depend on any axioms
+=== Z/RebuiltFrontier2499.lean ===
+'RebuiltFrontier2499.bounded_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.finite_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.cap_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltFrontier2499.proof_jump' depends on axioms: [propext, Quot.sound]
+'RebuiltFrontier2499.persistent_boundary' does not depend on any axioms
+=== Z/RebuiltMixed2491.lean ===
+'RebuiltMixed2491.infeasible_sum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.joint_good_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.trueAdjacent_iff_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltMixed2491.tuples_length' depends on axioms: [propext, Quot.sound]
+'RebuiltMixed2491.pureTuples_length' depends on axioms: [propext]
+'RebuiltMixed2491.mixed_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Z/RebuiltSaturated2507.lean ===
+'RebuiltSaturated2507.total_reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltSaturated2507.finite_nested' depends on axioms: [propext, Quot.sound]
+'RebuiltSaturated2507.completed_boundary' does not depend on any axioms
+'RebuiltSaturated2507.monotone_stabilized' does not depend on any axioms
+'RebuiltSaturated2507.no_relative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Z/RebuiltThreshold2475.lean ===
+'RebuiltThreshold2475.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltThreshold2475.threshold_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RebuiltThreshold2475.adjacent_threshold_iff_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

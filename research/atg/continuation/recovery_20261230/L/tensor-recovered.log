@@ -1,0 +1,6 @@
+'ATG.PAResearch.Recovery.retained_both_equal' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.two_site_strict_gap' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.diagTensor_count' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.diagTensor_entry_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.trunc2_cong' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Recovery.trunc3_cong' depends on axioms: [propext, Quot.sound]
