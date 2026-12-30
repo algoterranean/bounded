@@ -1,0 +1,4 @@
+actual uniform odd-prime packet 3 6 7 {'gates': 13550, 'degree': 462, 'field': 9, 'minor': 6, 'rows': [0, 1, 2, 3, 4, 5], 'cols': [0, 1, 2, 3, 4, 5]} bits 662293 supplied extension common zero
+actual uniform odd-prime packet 5 5 5 {'gates': 6650, 'degree': 135, 'field': 6, 'minor': 1, 'rows': [1], 'cols': [0]} bits 296887 supplied extension common zero
+actual uniform odd-prime packet 5 10 11 {'gates': 88931, 'degree': 2550, 'field': 8, 'minor': 10, 'rows': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], 'cols': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]} bits 5324091 supplied extension common zero
+uniform actual point identities 4, supplied extension common zeros 3, direct quadratic Rabin checks 83 max packet bits 5324091

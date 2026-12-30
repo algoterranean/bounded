@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.cropPair3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropShape3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropLive3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropInit3197' depends on axioms: [propext, Classical.choice, Quot.sound]

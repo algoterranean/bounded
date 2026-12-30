@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.headWithin3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropRead3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropWork3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropNextState3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropNextInput3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropLiveStep3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropStep3197' depends on axioms: [propext, Classical.choice, Quot.sound]

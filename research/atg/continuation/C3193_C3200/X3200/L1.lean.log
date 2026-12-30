@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2781.cropExact3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.offsetHeadBound3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.offsetHeadInject3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.offsetCellInject3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropCtrl3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropHead3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropCell3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cropGrid3197' depends on axioms: [propext, Classical.choice, Quot.sound]

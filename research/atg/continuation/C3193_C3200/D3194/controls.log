@@ -1,0 +1,7 @@
+actual ST pencil raw 0 m 16 N 48 defect 32 invertible mask count 4 pair detector tests 48 max detector rank 16 bound 32 actual padded side 64 dense bits 262144
+actual ST pencil raw 6 m 26 N 78 defect 53 invertible mask count 4 pair detector tests 48 max detector rank 24 bound 52 actual padded side 106 dense bits 1191016
+actual ST pencil raw 15 m 34 N 102 defect 71 invertible mask count 4 pair detector tests 48 max detector rank 31 bound 68 actual padded side 109 dense bits 1295029
+actual ST pencil raw 30 m 48 N 144 defect 101 invertible mask count 4 pair detector tests 48 max detector rank 46 bound 96 actual padded side 153 dense bits 3581577
+actual ST pencil raw 45 m 56 N 168 defect 119 invertible mask count 4 pair detector tests 48 max detector rank 52 bound 112 actual padded side 179 dense bits 5735339
+actual ST pencil raw 33 m 38 N 114 defect 81 invertible mask count 4 pair detector tests 48 max detector rank 35 bound 76 actual padded side 123 dense bits 1860867
+actual ST detector pairs 288 actual dense padded mask/CP checks 6 easy same fingerprint 2 max padded bits 5735339 abstract all m1 pencil pairs 1024

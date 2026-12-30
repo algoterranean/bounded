@@ -1,0 +1,4 @@
+prime2 exact family q,n,R2,R4,detector,remaining slots 1 10 13 11 5 2
+compile start 2 10 11
+actual extension common zero, uniform packet compiled 2 10 11 5 {'gates': 69683, 'degree': 192, 'field': 13, 'minor': 3, 'rows': [0, 1, 2], 'cols': [0, 1, 2]} bits 4024115
+actual uniform paid point and packet roundtrip PASS 2

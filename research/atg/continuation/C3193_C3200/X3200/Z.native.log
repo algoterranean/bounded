@@ -1,0 +1,9 @@
+e 3 components ((2, 2),) rank 7 dense bits 64 paid bits 253
+e 4 components ((3, 2),) rank 11 dense bits 216 paid bits 793
+e 2 components ((2, 2),) rank 6 dense bits 64 paid bits 145
+e 3 components ((1, 3), (2, 2)) rank 12 dense bits 343 paid bits 757
+e 4 components ((2, 3), (3, 2)) rank 21 dense bits 1728 paid bits 3025
+e 3 components ((1, 2), (3, 1)) rank 6 dense bits 125 paid bits 271
+e 2 components ((1, 3), (1, 1)) rank 6 dense bits 64 paid bits 145
+all-field rank6 collision det A [(0, 0, 0, 3)] det B [(0, 0, 2, 2)] 10 actual CP checks; degree2 length3 exact determinant [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (0, 0, 0, 1, 1, 1), (0, 1, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)]
+CRT-interpolation fixtures 7 dense coordinate checks 2604 max paid bits 3025

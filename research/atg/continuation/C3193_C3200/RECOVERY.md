@@ -1,0 +1,8 @@
+# Private recovery C3200
+Public base 2f081fc81de5ba320e460931657e0c70fee87d78, historical private branch brcp-pa-research (BRCP paused; no public push). New bundle uploaded after commit; ID/SHA in successor automation.
+Consolidated checked cache through L3181: ATG-checked-oleans-recovery-3181.tar file_00000000bc289212abe3c4ee0fc5304f SHA c2a483d63e54b3d31336063dfc54daeb5272f90392f25392dcb6f24fdb41d31b (84 archives + inner ATG-checked-oleans-RECOVERY-3181.sha256).
+L3189-checked-oleans.tar.zst file_00000000e0a49212a12fe4b66b5829c8 SHA1f28aa5fe48bfb1f0b9bcc79113c2f97846b90c15d053f8c294c7e4650ecd227.
+L3197-checked-oleans.tar.zst file_000000006c509212a2c4889c8a75fbbe SHA5ec8fb9edd36c4abef872ca2371823d66265ee068f357555df0ac54201d34420.
+Historical lean-seven-replay-2441-complete.tar.gz file_00000000fb209212acc924f7f473f3f2 SHA622b08526f21d845d026ca72a43cde7543b28be7bc035aba6699c22a06a2a79a.
+Mathlib426_Official_SourceAndCache.tar.zst file_000000000ae891f582246b712a55732a SHA12f68e18f00e93d43f964af2ede244babed972892c0e2bb8323d14a46c2b721f.
+C3200 warm. Cold clone public base and Lean4.26 release concurrently with exact materialization. Verify hashes, fetch incremental bundle ref after clone checkout, warm delegate on HEAD. Extract consolidated inner tar+SHA check then L objects only (tar --zstd -tf "$z"|grep -E '\.(olean|ilean)(\.(private|server))?$'|tar --zstd -xf "$z" -T -), A archives full separate. Avoid stale source. Historical into recovered-cache/unpacked. Mathlib tar bounded-repro/.replication, copy cache/*.ltar .mathlib-cache/mathlib, set XDG_CACHE_HOME and PATH; cd .replication/mathlib4 lake exe cache unpack (about 91s cold). Notify agents mathlib ready. Do not print signed URLs.

@@ -1,0 +1,5 @@
+actual tight pc packet 3 4 5 {'gates': 3840, 'degree': 172, 'field': 8, 'minor': 4, 'rows': [0, 1, 2, 3], 'cols': [0, 1, 2, 3]} bits 157641
+actual tight pc packet 5 6 7 {'gates': 17617, 'degree': 654, 'field': 7, 'minor': 6, 'rows': [0, 1, 2, 3, 4, 5], 'cols': [0, 1, 2, 3, 4, 5]} bits 886586
+tight detector field identity pairs 2 and actual supplied extension common zeros 2
+tight nonidentity odd A determinant2 actual packet 157672 bits 3841 gates
+generic tight p2 actual packet 120785 bits 3025 gates

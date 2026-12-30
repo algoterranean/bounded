@@ -1,0 +1,6 @@
+'Subsequence3193.mixture_bound' depends on axioms: [propext]
+'Subsequence3193.subseq_good' depends on axioms: [Classical.choice]
+'Subsequence3193.subseq_step' depends on axioms: [Classical.choice]
+'Subsequence3193.eventual_on_subseq' depends on axioms: [Classical.choice]
+'Subsequence3193.subseq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subsequence3193.restrict_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

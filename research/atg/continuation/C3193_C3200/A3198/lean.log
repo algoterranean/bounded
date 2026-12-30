@@ -1,0 +1,9 @@
+research/atg/continuation/C3193_C3200/A3198/Local3198.lean:25:12: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3193_C3200/A3198/Local3198.lean:26:10: warning: unused variable `l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3198.local_triple' depends on axioms: [propext]
+'A3198.greedy_correct' depends on axioms: [propext, Quot.sound]
+'A3198.finite_teacher' depends on axioms: [propext, Classical.choice, Quot.sound]

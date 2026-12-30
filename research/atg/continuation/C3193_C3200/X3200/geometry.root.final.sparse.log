@@ -1,0 +1,4 @@
+uniform paid sparse 2 2 ordinary bits 216 complement NS bits 503 actual 21 coefficient monomials, malformed rejects PASS
+uniform paid sparse 3 3 ordinary bits 240 complement NS bits 571 actual 21 coefficient monomials, malformed rejects PASS
+uniform paid sparse 5 5 ordinary bits 262 complement NS bits 641 actual 21 coefficient monomials, malformed rejects PASS
+uniform paid sparse 7 7 ordinary bits 298 complement NS bits 713 actual 21 coefficient monomials, malformed rejects PASS

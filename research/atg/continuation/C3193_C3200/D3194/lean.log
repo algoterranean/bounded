@@ -1,0 +1,7 @@
+'ATG.Pencil3194.derivative_gap' depends on axioms: [propext, Quot.sound]
+'ATG.Pencil3194.mode_order' depends on axioms: [propext, Quot.sound]
+'ATG.Pencil3194.defect_lower' depends on axioms: [propext, Quot.sound]
+'ATG.Pencil3194.border_partition' depends on axioms: [propext]
+'ATG.Pencil3194.corner_cancel' does not depend on any axioms
+'ATG.Pencil3194.scalar_detector' does not depend on any axioms
+'ATG.Pencil3194.padded_defect' depends on axioms: [propext, Quot.sound]

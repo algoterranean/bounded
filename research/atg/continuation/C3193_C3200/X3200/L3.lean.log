@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.cropRecord3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.terminalPos3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.firstAccept3197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.firstReject3197' depends on axioms: [propext, Classical.choice, Quot.sound]
