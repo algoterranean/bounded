@@ -1,0 +1,4 @@
+'A3022.actual_source_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3022.source_exact_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3022.pcm_positive_allFP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3022.ious_positive_allFP' depends on axioms: [propext, Classical.choice, Quot.sound]

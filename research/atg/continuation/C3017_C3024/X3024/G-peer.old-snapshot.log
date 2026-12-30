@@ -1,0 +1,21 @@
+'ATG.PaperII.IOUSNative2421.canonical_tail_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.source_ambient_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.exists_source_ambient_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.literal_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.candidate_model_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.IOUSNative2421.actual_ious_model_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2417_C2424/D2418/PaperIIBinarySourceSharpSlim2418.lean:108:24: warning: This simp argument is unused:
+  all_sem
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵h̵a̵r̵p̵B̵,̵a̵l̵l̵_̵s̵e̵m̵,̵s̵o̵m̵e̵_̵s̵e̵m̵,̵b̵E̵m̵b̵e̵d̵,̵H̵o̵l̵d̵s̵]̵[̲s̲h̲a̲r̲p̲B̲,̲ ̲s̲o̲m̲e̲_̲s̲e̲m̲,̲ ̲b̲E̲m̲b̲e̲d̲,̲ ̲H̲o̲l̲d̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2417_C2424/D2418/PaperIIBinarySourceSharpSlim2418.lean:108:32: warning: This simp argument is unused:
+  some_sem
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵h̵a̵r̵p̵B̵,̵a̵l̵l̵_̵s̵e̵m̵,̵s̵o̵m̵e̵_̵s̵e̵m̵,̵b̵E̵m̵b̵e̵d̵,̵H̵o̵l̵d̵s̵]̵[̲s̲h̲a̲r̲p̲B̲,̲ ̲a̲l̲l̲_̲s̲e̲m̲,̲ ̲b̲E̲m̲b̲e̲d̲,̲ ̲H̲o̲l̲d̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.BinarySourceSharpSlim2418.sharp_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]

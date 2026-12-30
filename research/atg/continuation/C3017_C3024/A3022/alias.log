@@ -1,0 +1,2 @@
+'A3022.bounded_translate_holds' depends on axioms: [propext, Quot.sound]
+'A3022.all_alias_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

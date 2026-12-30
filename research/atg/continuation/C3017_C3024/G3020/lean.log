@@ -1,0 +1,4 @@
+'RootColor3020.quotient_unique' depends on axioms: [propext, Quot.sound]
+'RootColor3020.odd_toggle_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootColor3020.unique_trace' does not depend on any axioms
+'RootColor3020.full_assignment_unique' depends on axioms: [propext, Quot.sound]

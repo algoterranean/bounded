@@ -1,0 +1,4 @@
+'ATG.HardWindows3019.noCollect_at_hard_stage' does not depend on any axioms
+'ATG.HardWindows3019.cofinality_or_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HardWindows3019.elapsed_cofinal_at_all_hard_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HardWindows3019.total_collection_blocks_solver' does not depend on any axioms

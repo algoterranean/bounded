@@ -1,0 +1,4 @@
+research/atg/continuation/C3017_C3024/A3022/IOUS3022.lean:22:34: warning: unused variable `cl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3022.ious_positive_allFP_T2' depends on axioms: [propext, Classical.choice, Quot.sound]

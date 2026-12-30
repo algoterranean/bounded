@@ -1,0 +1,6 @@
+'ATG.Prefix3018.prefix_zero' does not depend on any axioms
+'ATG.Prefix3018.prefix_down' does not depend on any axioms
+'ATG.Prefix3018.prefix_succ' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3018.leastFail_mono' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3018.leastFail_advance' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3018.no_collection_all_caps_fail' does not depend on any axioms

@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3017_C3024/L3021/FrameShape3021.lean:21:4: warning: 'change A.add z (A.succ (A.succ A.zero)) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2781.frameShape3021' depends on axioms: [propext, Classical.choice, Quot.sound]

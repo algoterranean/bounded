@@ -1,0 +1,60 @@
+==R3017
+NOTE.md: OK
+Cover3017.lean: OK
+lean.log: OK
+fixture.py: OK
+controls.log: OK
+==D3018
+NOTE.md: OK
+Prefix3018.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+==Z3019
+HardWindows3019.lean: OK
+lean.log: OK
+NOTE.md: OK
+==G3020
+Full3020.lean: OK
+lean.log: OK
+NOTE.md: OK
+controls.py: OK
+controls.log: OK
+selector.py: OK
+selector.log: OK
+==L3021
+FalsePiece3021.lean: OK
+FinishFields3021.lean: OK
+FrameExtract3021.lean: OK
+FrameShape3021.lean: OK
+PieceFormula3021.lean: OK
+PieceGrid3021.lean: OK
+FalsePiece3021.log: OK
+FinishFields3021.log: OK
+FrameExtract3021.log: OK
+FrameShape3021.log: OK
+PieceFormula3021.log: OK
+PieceGrid3021.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+==A3022
+PCM3022.lean: OK
+AliasBounded3022.lean: OK
+IOUS3022.lean: OK
+pcm.log: OK
+alias.log: OK
+ious.log: OK
+IOUSNativeCore2445.log: OK
+IOUSLiteral2445.log: OK
+IOUSActualModel2445.log: OK
+sharp.log: OK
+bounded.log: OK
+cook.log: OK
+NOTE.md: OK
+env.sh: OK
+replay.sh: OK
+==ROOT3023
+StrictExpansion3023.lean: OK
+lean.log: OK
+NOTE.md: OK

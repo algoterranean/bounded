@@ -1,0 +1,5 @@
+'ATG.StrictExpansion3023.totality_descends' does not depend on any axioms
+'ATG.StrictExpansion3023.unique_output_closure' does not depend on any axioms
+'ATG.StrictExpansion3023.boolean_agreement' does not depend on any axioms
+'ATG.StrictExpansion3023.total_transfer' does not depend on any axioms
+'ATG.StrictExpansion3023.two_polarity_induction' depends on axioms: [propext, Classical.choice, Quot.sound]

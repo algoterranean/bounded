@@ -1,0 +1,8 @@
+one outputs 1 menu 1 proof DAG 26 pruned 2 restricted lines 22 actual raw U bits 678
+two-equal outputs 2 menu 2 proof DAG 133 pruned 4 restricted lines 135 actual raw U bits 5319
+three outputs 3 menu 3 proof DAG 179 pruned 1 restricted lines 31 actual raw U bits 8100
+two-proj-hidden outputs 2 menu 2 proof DAG 90 pruned 2 restricted lines 55 actual raw U bits 3960
+empty-valid outputs 0 menu 2 proof DAG 42 pruned 2 restricted lines 38 actual raw U bits 2484
+native raw checks 45 proof lines 470 pruned prefixes 11 checked restricted lines 281 raw U bits 20541
+orientation selector full raw/proof/records 5730328 6684691 2831
+actual R3009 full-prefix extraction W 104 DAG 5285 all witnesses 2 {'direct_empty': 202, 'derived': 4}

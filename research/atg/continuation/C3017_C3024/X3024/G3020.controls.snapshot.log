@@ -1,0 +1,5 @@
+one-copy q conditional RUP 15 2 16 hints 3708
+full three-copy built 3 2 W 209 raw 20098027 proof 13022639 RUP q 24 all hints 12083
+actual full-copy checker PASS/truncation reject 3 2 records 4463 resolution 4463 weakening 0
+two concrete visible full witnesses verified 3 2
+full three-copy built 15 1 W 382 raw 67644649 proof 43148753 RUP q 24 all hints 19609
