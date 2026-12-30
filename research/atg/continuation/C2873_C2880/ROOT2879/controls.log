@@ -1,0 +1,4 @@
+exhaustive full-literal derivative checks 8 suffix assignments 1024
+width3 chain exhaustive derivative checks 4, suffix assignments 262144
+large native raw/ER/records 322747 40187 477 clauses 478 all essential 478 native Val checks 18
+arbitrary first variable exact radix extraction 289 count 2 blocks 96 r 12

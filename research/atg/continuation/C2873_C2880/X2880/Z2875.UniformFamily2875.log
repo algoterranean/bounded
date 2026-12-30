@@ -1,0 +1,3 @@
+'Z2875.one_proof_per_length' does not depend on any axioms
+'Z2875.advice_sequence' depends on axioms: [Classical.choice]
+'Z2875.all_prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

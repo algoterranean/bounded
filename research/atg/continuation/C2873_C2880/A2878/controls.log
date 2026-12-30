@@ -1,0 +1,4 @@
+native twin 2 gates each 2 ER records 24 raw/ER/EF 883 1345 92202 Val 8
+native twin 3 gates each 3 ER records 39 raw/ER/EF 1615 2457 162475 Val 16
+native twin 5 gates each 5 ER records 68 raw/ER/EF 3727 4903 316961 Val 64
+list-halving controls 500

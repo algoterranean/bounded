@@ -1,0 +1,6 @@
+deleted-clause expected/verified fibre assignments 84/84
+N=2 gates=3 vars=14 clauses=41 all essential=41 ER steps=60 raw/ER bits=3052/4031
+deleted-clause expected/verified fibre assignments 288/288
+N=3 gates=4 vars=24 clauses=123 all essential=123 ER steps=246 raw/ER bits=16120/21463
+deleted-clause expected/verified fibre assignments 672/672
+N=4 gates=5 vars=32 clauses=173 all essential=173 ER steps=478 raw/ER bits=27487/48255

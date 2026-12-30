@@ -1,0 +1,17 @@
+#!/bin/bash
+set -e
+B=$PWD; D=$B/research/atg/continuation/C2873_C2880/L2877
+H=$B/../recovered-cache/unpacked/seven-2417/olean
+C=$B/research/atg/continuation/C2641_C2648/L2645
+U=$B/research/atg/continuation/C2673_C2680/L2677
+L=$B/research/atg/continuation/C2665_C2672/L2669
+P=$B/research/atg/continuation/C2681_C2688/L2685
+Q=$B/research/atg/continuation/C2689_C2696/L2693
+R=$B/research/atg/continuation/C2697_C2704/L2701
+S=$B/research/atg/continuation/C2705_C2712/L2709
+MP=$(find "$B/.replication/mathlib4/.lake" -path '*/build/lib/lean' -type d | paste -sd:)
+export LEAN_PATH="$D:$B/research/atg/continuation/C2865_C2872/L2869:$B/research/atg/continuation/C2857_C2864/L2861:$B/research/atg/continuation/C2849_C2856/L2853:$B/research/atg/continuation/C2841_C2848/L2845:$B/research/atg/continuation/C2833_C2840/L2837:$B/research/atg/continuation/C2825_C2832/L2829:$B/research/atg/continuation/C2817_C2824/L2821:$B/research/atg/continuation/C2809_C2816/L2813:$B/research/atg/continuation/C2801_C2808/L2805:$B/research/atg/continuation/C2793_C2800/L2797:$B/research/atg/continuation/C2785_C2792/L2789:$B/research/atg/continuation/C2777_C2784/L2781:$B/research/atg/continuation/C2769_C2776/L2773:$B/research/atg/continuation/C2761_C2768/L2765:$B/research/atg/continuation/C2753_C2760/L2757:$B/research/atg/continuation/C2745_C2752/L2749:$B/research/atg/continuation/C2737_C2744/L2741:$B/research/atg/continuation/C2729_C2736/L2733:$B/research/atg/continuation/C2721_C2728/L2725:$B/research/atg/continuation/C2713_C2720/L2717:$S:$R:$Q:$B/research/atg/continuation/C2649_C2656/L2653:$P:$U:$L:$C:$H:$MP"
+for n in "$@"; do
+  "$B/../toolchains/lean-4.26.0-linux/bin/lean" -j1 -o "$D/$n.olean" "$D/$n.lean" > "$D/$n.log" 2>&1 || { cat "$D/$n.log"; exit 1; }
+  grep -E 'error:|depends on axioms' "$D/$n.log"
+done

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.guardProofPR2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.guardProofExact2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.guardProofTotalIff2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boxedProofTotalIff2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastGuardProofPR2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastGuardProofTotal2877' depends on axioms: [propext, Classical.choice, Quot.sound]

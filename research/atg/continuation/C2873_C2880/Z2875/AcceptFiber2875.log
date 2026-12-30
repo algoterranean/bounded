@@ -1,0 +1,5 @@
+'Z2875.accept_truth' depends on axioms: [propext, Quot.sound]
+'Z2875.accepted_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2875.accept_unique_on_wires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2875.accept_seed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2875.contradiction_units' depends on axioms: [propext, Quot.sound]

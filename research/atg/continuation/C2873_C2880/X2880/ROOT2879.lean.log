@@ -1,0 +1,17 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2873_C2880/ROOT2879/Core2879.lean:20:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2873_C2880/ROOT2879/Core2879.lean:25:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2873_C2880/ROOT2879/Core2879.lean:25:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.Core2879.chosenFactor' depends on axioms: [propext]
+'ATG.Core2879.twoZeros' depends on axioms: [propext]
+'ATG.Core2879.selectedBlock' depends on axioms: [propext, Quot.sound]
+'ATG.Core2879.removeReplica' depends on axioms: [propext]
+'ATG.Core2879.constantOne' depends on axioms: [propext]
+'ATG.Core2879.oneCritical' depends on axioms: [propext]
+'ATG.Core2879.countRatio' depends on axioms: [propext, Quot.sound]
+'ATG.Core2879.indexInjective' depends on axioms: [propext, Quot.sound]

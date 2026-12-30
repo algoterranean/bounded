@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.boxFree2877' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.guardInstanceTruth2877' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.guardInstanceProof2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.guardCodePR2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualBoxInstanceProvable2877' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+PigeonSub2873.lean:43:70: warning: This simp argument is unused:
+  implyRight
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵e̵a̵n̵,̵i̵m̵p̵l̵y̵L̵e̵f̵t̵,̵i̵m̵p̵l̵y̵R̵i̵g̵h̵t̵,̵s̵u̵b̵]̵[̲c̲l̲e̲a̲n̲,̲ ̲i̲m̲p̲l̲y̲L̲e̲f̲t̲,̲ ̲s̲u̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PigeonSub2873.lean:45:61: warning: This simp argument is unused:
+  implyLeft
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵e̵a̵n̵,̵i̵m̵p̵l̵y̵L̵e̵f̵t̵,̵i̵m̵p̵l̵y̵R̵i̵g̵h̵t̵,̵s̵u̵b̵]̵[̲c̲l̲e̲a̲n̲,̲ ̲i̲m̲p̲l̲y̲R̲i̲g̲h̲t̲,̲ ̲s̲u̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2873.selector_or_to_pigeon' depends on axioms: [propext]
+'R2873.selected_left_taut' does not depend on any axioms
+'R2873.selected_right_collision' does not depend on any axioms
+'R2873.inactive_left_top' depends on axioms: [propext]
+'R2873.inactive_right_top' depends on axioms: [propext]
+'R2873.pigeon_row_fixed' depends on axioms: [propext]
+'R2873.at_most_fixed' does not depend on any axioms

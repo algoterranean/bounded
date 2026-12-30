@@ -1,0 +1,5 @@
+3CNF minimal native fixture 19 vars 28 clauses 28 deletion Val witnesses ER/EF 1899 108019
+actual dual coefficient + base-digit recovery 109 first variables incl 33 chain auxiliaries, count 3
+actual dual coefficient + base-digit recovery 337 first variables incl 109 chain auxiliaries, count 2
+strict3 distinct minimal 37 vars 46 clauses 46 all native deletion witnesses, ER/EF 3929 231138
+strict3 new-padding first normalized exact derivatives 108 count 3

@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2873_C2880/L2877/BareMajorant2877.lean:20:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.negativeTotal2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.canonicalGuardAll2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.bareMajorantCriterion2877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualGuardIndependent2877' depends on axioms: [propext, Classical.choice, Quot.sound]

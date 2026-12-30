@@ -1,0 +1,7 @@
+'ATG.PaperII.ListPredict2878.partition_count' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ListPredict2878.keep_mem' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ListPredict2878.wrong_halves' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ListPredict2878.keep_length' depends on axioms: [propext]
+'ATG.PaperII.ListPredict2878.survives' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ListPredict2878.halving' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.ListPredict2878.mistake_bound' depends on axioms: [propext, Quot.sound]

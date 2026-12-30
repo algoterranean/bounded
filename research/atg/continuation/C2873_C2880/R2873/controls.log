@@ -1,0 +1,12 @@
+one outputs 1 menu 1 proof DAG 26 pruned 2 restricted lines 22 actual raw U bits 678
+two-equal outputs 2 menu 2 proof DAG 133 pruned 4 restricted lines 135 actual raw U bits 5319
+three outputs 3 menu 3 proof DAG 179 pruned 1 restricted lines 31 actual raw U bits 8100
+two-proj-hidden outputs 2 menu 2 proof DAG 90 pruned 2 restricted lines 55 actual raw U bits 3960
+empty-valid outputs 0 menu 2 proof DAG 42 pruned 2 restricted lines 38 actual raw U bits 2484
+native raw checks 45 proof lines 470 pruned prefixes 11 checked restricted lines 281 raw U bits 20541
+PHP fixture K 1 U/FPHP raw bits 204 60 original/projected lines 12 6
+PHP fixture K 2 U/FPHP raw bits 2358 468 original/projected lines 78 25
+PHP fixture K 3 U/FPHP raw bits 13848 2040 original/projected lines 290 83
+real first-repeat K 2 native E/F/G bits 1524154 54 78 F/G elapsed 56 56 Q controls 9
+real first-repeat K 3 native E/F/G bits 3907576 132 156 F/G elapsed 134 134 Q controls 17
+new literal raw checks 6 U/FPHP raw bits 18978 original/projected proof lines 380 114 real Q checks 26
