@@ -1,0 +1,6 @@
+'HardWindow2662.infinite_verdict_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardWindow2662.biimmune_obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardWindow2662.eventual_fail_obstruct' does not depend on any axioms
+'HardWindow2662.window_hard_obstruct' does not depend on any axioms
+'HardWindow2662.parity_disagreement' depends on axioms: [propext, Quot.sound]
+'HardWindow2662.combined_paid_bound' depends on axioms: [propext, Quot.sound]

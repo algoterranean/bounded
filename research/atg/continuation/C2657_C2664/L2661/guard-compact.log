@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2661.finite_guard_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.all_guard_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.truePi1_countermodel_of_each_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.sufficient_single_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

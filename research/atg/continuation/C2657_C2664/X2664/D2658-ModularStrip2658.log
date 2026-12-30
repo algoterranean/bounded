@@ -1,0 +1,2 @@
+'D2658.inv_strip' depends on axioms: [propext]
+'D2658.invert_two' depends on axioms: [propext, Quot.sound]

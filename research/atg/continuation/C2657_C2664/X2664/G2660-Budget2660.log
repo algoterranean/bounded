@@ -1,0 +1,2 @@
+'ATG.G2660.BudgetTree.bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.BudgetTree.true_path' depends on axioms: [propext, Quot.sound]

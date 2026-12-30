@@ -1,0 +1,12 @@
+'ATG.PAResearch.L2661.bare_positive_of_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.bare_independence_of_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.strong_positive_of_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.standard_majorant_blocks_strong_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2661.dense_actual_coverage_blocks_strong_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2661.strong_separator_forces_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.strong_separator_forces_least_outruns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2661.true_literalPi1_has_no_strong_countermodel' does not depend on any axioms

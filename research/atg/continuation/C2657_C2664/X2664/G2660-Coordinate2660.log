@@ -1,0 +1,25 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/G2660/Coordinate2660.lean:99:31: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [assignments,h̵,̵ ̲List.mem_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/G2660/Coordinate2660.lean:102:31: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp only [assignments,h̵,̵ ̲List.mem_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2660.flip_val' depends on axioms: [propext]
+'ATG.G2660.fill_compatible' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.unique_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.support_covers' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.image_eq' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.assignments_complete' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.assignments_size' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.outputs_size' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.outputs_contains' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.accept_if_covered' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.accept_verify' depends on axioms: [propext, Quot.sound]

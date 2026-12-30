@@ -1,0 +1,20 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:40:19: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:41:18: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:42:18: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:43:18: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:44:18: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2657_C2664/D2658/NativeStraight2658.lean:45:20: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2658.straight_preserves' depends on axioms: [propext, Quot.sound]
+'D2658.straightTerm_preserves' depends on axioms: [propext, Quot.sound]

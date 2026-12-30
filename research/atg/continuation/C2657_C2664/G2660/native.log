@@ -1,0 +1,7 @@
+'ATG.G2660.Native.actual_identity' depends on axioms: [propext]
+'ATG.G2660.Native.succ_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2660.Native.msp_rep' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.Native.pow_mul_rep' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.Native.len_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2660.Native.smash_known' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.Native.short_high_branches' depends on axioms: [propext, Classical.choice, Quot.sound]

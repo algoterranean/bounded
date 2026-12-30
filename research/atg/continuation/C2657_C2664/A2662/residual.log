@@ -1,0 +1,5 @@
+'ATG.HardWindow2662.component_index' depends on axioms: [propext]
+'ATG.HardWindow2662.actual_family_lift' depends on axioms: [propext, Quot.sound]
+'ATG.HardWindow2662.actual_component_lift' depends on axioms: [propext, Quot.sound]
+'ATG.HardWindow2662.member_certificate_sound' depends on axioms: [propext, Quot.sound]
+'ATG.HardWindow2662.negative_forces_no' does not depend on any axioms

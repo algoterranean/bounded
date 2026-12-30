@@ -1,0 +1,4 @@
+'D2658.geometric_staircase' depends on axioms: [propext, Quot.sound]
+'D2658.multiply_pair' depends on axioms: [propext]
+'D2658.sum_fraction' depends on axioms: [propext]
+'D2658.mul_fraction' depends on axioms: [propext]

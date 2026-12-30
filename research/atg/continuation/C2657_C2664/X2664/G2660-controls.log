@@ -1,0 +1,5 @@
+actual first-demand rows 204 direct verified witnesses 84 positive demands 15 negative demands 105 actual C/D gate checks 13088 literal first-demand reply checks 7680 dictionary size 6
+exact width-ledger arithmetic controls 857
+exact native arithmetic symbolic cases 191 whole-input checks 25740 actual branch paths 2957
+actual raw rows 204 valid original witnesses 540 slice succeeds on some genuine z 456 some-witness changed hidden 245 physical gate checks on independently enumerated outputs 12444
+tautological verified witnesses 16; exact len image [0, 1, 2, 3, 4] rank=0 each branch; same-hidden recovery impossible

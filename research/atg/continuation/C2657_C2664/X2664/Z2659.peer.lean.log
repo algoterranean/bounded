@@ -1,0 +1,7 @@
+'Gap2659.joint_bad' depends on axioms: [Classical.choice]
+'Gap2659.failed_append' depends on axioms: [propext, Quot.sound]
+'Gap2659.roster_parallel_exact' depends on axioms: [propext]
+'Gap2659.hard_row_accepted' does not depend on any axioms
+'Gap2659.gap_impossible' does not depend on any axioms
+'Gap2659.padded_hard' does not depend on any axioms
+'Gap2659.recurrent_gaps_no_generator' does not depend on any axioms

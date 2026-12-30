@@ -1,0 +1,4 @@
+signed-gap sparse controls 200
+actual product numerator bits 340 denom bits 40 runs 42 gates 771428 byte-packed samples 8
+actual quadratic expression numerator bits 401 denom bits 100 runs 87 gates 4687830 byte-packed samples 8
+full actual expression tables 2 total physical checks 51

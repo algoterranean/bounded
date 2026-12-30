@@ -1,0 +1,5 @@
+'D2658.odd_subtract_bit' depends on axioms: [propext, Quot.sound]
+'D2658.shifted_quotient' depends on axioms: [propext]
+'D2658.quotient_low_bit' depends on axioms: [propext, Quot.sound]
+'D2658.shifted_odd_bit' depends on axioms: [propext, Quot.sound]
+'D2658.zero_gap_stable' does not depend on any axioms

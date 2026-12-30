@@ -1,0 +1,7 @@
+'AnchorClosure2663.holds_monotone' depends on axioms: [propext, Quot.sound]
+'AnchorClosure2663.new_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorClosure2663.advance_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorClosure2663.advance_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorClosure2663.chain_card' depends on axioms: [propext, Quot.sound]
+'AnchorClosure2663.finite_rank_rounds' depends on axioms: [propext, Quot.sound]
+'AnchorClosure2663.learned_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

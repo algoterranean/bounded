@@ -1,0 +1,5 @@
+'ATG.G2660.candidate_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.candidate_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.combined_budget' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.solve_from_real_path' depends on axioms: [propext, Quot.sound]
+'ATG.G2660.some_witness_noninjective' depends on axioms: [propext, Quot.sound]
