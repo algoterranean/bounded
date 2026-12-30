@@ -1,0 +1,4 @@
+exact profile inversion partitions 28628 n=1..30 minimal prefix sample counts [0, 1, 1, 2, 3, 3, 4, 4, 5, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 13, 15, 15, 15, 15, 19, 19, 19]
+prime-power sample collision (10, 3, 3, 2) (6, 6, 5, 1) tested 61 exponents; e=p*6 distinguishes 26 22
+polynomial-degree collision n 1000 samples 10 unhit primes 32 pair A (313, 347) pair B (311, 349) ones 340 rank 1658
+adaptive common-sum bank n 2000 pair count 21 sum 1470 queries survived 19 two survivors [(719, 751), (727, 743)]

@@ -1,0 +1,5 @@
+'ATG.Fingerprint3179.gcd_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fingerprint3179.divisor_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fingerprint3179.last_from_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fingerprint3179.unhit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Fingerprint3179.hit_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

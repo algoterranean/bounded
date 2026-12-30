@@ -1,0 +1,7 @@
+'ATG.Ambiguity3178.dimensional_gap' depends on axioms: [propext, Quot.sound]
+'ATG.Ambiguity3178.nullity_row' depends on axioms: [propext, Quot.sound]
+'ATG.Ambiguity3178.nullity_third' depends on axioms: [propext, Quot.sound]
+'ATG.Ambiguity3178.pad_nullity' depends on axioms: [propext, Quot.sound]
+'ATG.Ambiguity3178.tag_value_inj' depends on axioms: [propext]
+'ATG.Ambiguity3178.different_tags' depends on axioms: [propext]
+'ATG.Ambiguity3178.derivative_term_ambiguity' does not depend on any axioms

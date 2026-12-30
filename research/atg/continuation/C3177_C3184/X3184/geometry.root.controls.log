@@ -1,0 +1,15 @@
+actual shortest exchange path forced on two linear matroids (1, 2) 1
+defect1 12 4 paired selected,diag rank,detector rank (8, 8, 8) Kruskal [12, 12, 12]
+reordered scaled 12 actual detector rank 8
+defect1 20 5 paired selected,diag rank,detector rank (10, 10, 10) Kruskal [20, 20, 20]
+reordered scaled 20 actual detector rank 10
+defect1 24 5 paired selected,diag rank,detector rank (10, 10, 10) Kruskal [24, 24, 24]
+reordered scaled 24 actual detector rank 10
+defect1 24 6 paired selected,diag rank,detector rank (12, 12, 12) Kruskal [24, 24, 24]
+reordered scaled 24 actual detector rank 12
+defect1 28 7 paired selected,diag rank,detector rank (14, 14, 14) Kruskal [28, 28, 28]
+reordered scaled 28 actual detector rank 14
+defect1 32 8 paired selected,diag rank,detector rank (16, 16, 16) Kruskal [32, 32, 32]
+reordered scaled 32 actual detector rank 16
+orbitcode2 13 paired,sel,diag,detector (6, 12, 12, 12)
+actual full tensor controls 13

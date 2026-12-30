@@ -1,0 +1,27 @@
+'ATG.PAResearch.L2781.sumMono3181' depends on axioms: [propext]
+'ATG.PAResearch.L2781.succMono3181' depends on axioms: [propext]
+'ATG.PAResearch.L2781.phaseRange3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalHeadEnd3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.frameLive3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.liveAgree3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalRange3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.delimRange3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.parserShapeLive3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.parserTransfer3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3177_C3184/L3181/ScanShape3181.lean:19:44: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3177_C3184/L3181/ScanShape3181.lean:25:4: warning: 'change A.add z (A.succ (A.succ A.zero)) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2781.scanShapeLive3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.frameGood3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.carryGood3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rewindGood3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.resetGood3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.preludeShape3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.goodTransfer3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.goodAppend3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.shapeLiveExact3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.goodPrefixExact3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.readyGoodExact3181' depends on axioms: [propext, Classical.choice, Quot.sound]

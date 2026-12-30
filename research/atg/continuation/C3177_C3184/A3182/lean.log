@@ -1,0 +1,7 @@
+'A3182.first_simultaneous_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3182.max_attained' depends on axioms: [propext, Quot.sound]
+'A3182.min_le_all' depends on axioms: [propext]
+'A3182.one_component_all_large' depends on axioms: [propext, Quot.sound]
+'A3182.one_component_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3182.hybrid_le_fixed' depends on axioms: [propext, Quot.sound]
+'A3182.first_component_escape' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Prune3177.run_add' depends on axioms: [propext]
+'Prune3177.run_none' depends on axioms: [propext]
+'Prune3177.after_halt' depends on axioms: [propext]
+'Prune3177.beyond_threshold' depends on axioms: [propext]
+'Prune3177.prefix_removable' depends on axioms: [propext]
+'Prune3177.prefix_redundancy_iff_nonhalt' depends on axioms: [propext]
+'Prune3177.retained_subset_iff' depends on axioms: [propext]

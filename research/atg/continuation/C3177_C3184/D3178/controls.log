@@ -1,0 +1,7 @@
+actual ST raw 0 rank threshold 80 nullities (32, 32, 31) Kruskal dimension gap 17 observed exact Kruskal [(2, 1, 1)] distinct actual GF4 CP 2 padded side 51 padded defect 32
+actual ST raw 6 rank threshold 117 nullities (48, 48, 45) Kruskal dimension gap 26 observed exact Kruskal [(2, 1, 1)] distinct actual GF4 CP 2 padded side 74 padded defect 48
+actual ST raw 15 rank threshold 159 nullities (66, 66, 61) Kruskal dimension gap 36 observed exact Kruskal [(1, 1, 1), (2, 1, 1)] distinct actual GF4 CP 8 padded side 100 padded defect 66
+actual ST raw 30 rank threshold 216 nullities (90, 90, 83) Kruskal dimension gap 49 observed exact Kruskal [(1, 1, 1), (2, 1, 1)] distinct actual GF4 CP 8 padded side 135 padded defect 90
+actual ST raw 45 rank threshold 258 nullities (108, 108, 99) Kruskal dimension gap 59 observed exact Kruskal [(1, 1, 1), (2, 1, 1)] distinct actual GF4 CP 32 padded side 161 padded defect 108
+actual ST raw 33 rank threshold 181 nullities (76, 76, 69) Kruskal dimension gap 42 observed exact Kruskal [(1, 1, 1), (2, 1, 1)] distinct actual GF4 CP 8 padded side 114 padded defect 76
+actual CP checks 60 unique rank-k term multisets 60 literal derivative tags 8014 actual padded CP checks 12 max dense padded bits 4173281 global pivot block checked per source 6

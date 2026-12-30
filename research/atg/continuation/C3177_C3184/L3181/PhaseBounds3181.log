@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.sumMono3181' depends on axioms: [propext]
+'ATG.PAResearch.L2781.succMono3181' depends on axioms: [propext]
+'ATG.PAResearch.L2781.phaseRange3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalHeadEnd3181' depends on axioms: [propext, Classical.choice, Quot.sound]

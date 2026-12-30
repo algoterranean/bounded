@@ -1,0 +1,4 @@
+blocks 1 n 8 exact GF4/F2 rank 9 11 commutator/detector rank 2 6 literal restriction rows 728 remaining diagonal slots 2
+blocks 2 n 16 exact GF4/F2 rank 18 22 commutator/detector rank 4 12 literal restriction rows 4960 remaining diagonal slots 4
+blocks 3 n 24 exact GF4/F2 rank 27 33 commutator/detector rank 6 18 literal restriction rows 15768 remaining diagonal slots 6
+blocks 4 n 32 exact GF4/F2 rank 36 44 commutator/detector rank 8 24 literal restriction rows 36224 remaining diagonal slots 8

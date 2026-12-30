@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.frameLive3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.liveAgree3181' depends on axioms: [propext, Classical.choice, Quot.sound]

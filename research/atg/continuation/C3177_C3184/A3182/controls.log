@@ -1,0 +1,6 @@
+actual raw portfolio cases 1650 positive 755 negative 895 old Val witnesses 755
+actual mixed independent components raw bits 47892 stats {'width': 3, 'global': 15, 'whole': {'frontier': 15, 'horn': 27, 'dual': 27, 'two': 26}, 'component': [{'frontier': 15, 'horn': 0, 'dual': 12, 'two': 12}, {'frontier': 3, 'horn': 27, 'dual': 27, 'two': 26}], 'choices': ['horn', 'frontier'], 'work': 933}
+actual dense 2-CNF raw bits 16200 stats {'width': 0, 'global': 0, 'whole': {'frontier': 12, 'horn': 10, 'dual': 10, 'two': 0}, 'component': [{'frontier': 12, 'horn': 10, 'dual': 10, 'two': 0}], 'choices': ['two'], 'work': 1}
+actual dense dual-Horn raw bits 33306 stats {'width': 0, 'global': 0, 'whole': {'frontier': 15, 'horn': 12, 'dual': 0, 'two': 12}, 'component': [{'frontier': 15, 'horn': 12, 'dual': 0, 'two': 12}], 'choices': ['dual'], 'work': 1}
+actual odd cycle raw bits 6264 stats {'width': 0, 'global': 0, 'whole': {'frontier': 3, 'horn': 28, 'dual': 28, 'two': 0}, 'component': [{'frontier': 3, 'horn': 28, 'dual': 28, 'two': 0}], 'choices': ['two'], 'work': 1}
+hybrid cost tables 200 same component escape checks 4000

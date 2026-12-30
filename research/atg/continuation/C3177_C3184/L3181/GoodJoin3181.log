@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.goodTransfer3181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.goodAppend3181' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+actual activator 1 native code bits 23331 prefix critical on tested degrees 10
+actual activator 2 native code bits 46660 prefix critical on tested degrees 10
+actual activator 3 native code bits 72905 prefix critical on tested degrees 10
+actual activator 4 native code bits 97206 prefix critical on tested degrees 9
+actual activator 5 native code bits 121507 prefix critical on tested degrees 8
+actual activator 6 native code bits 145808 prefix critical on tested degrees 7
+actual activator 7 native code bits 176913 prefix critical on tested degrees 6
+actual activator 8 native code bits 202186 prefix critical on tested degrees 5
+actual activator None native code bits 23331 prefix critical on tested degrees 0
+actual candidate states 1 dense bits 23331 unit raw bits 15 actual elapsed 1
+actual bounded native activations 108 outer Q checks 650 retained-subset controls 1728

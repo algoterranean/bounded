@@ -1,0 +1,4 @@
+actual branch-free defect IPS 5 6 gates 5880 degree 99 field 12 minor 3 packet bits 1328009
+actual branch-free defect IPS 6 7 gates 10896 degree 117 field 12 minor 3 packet bits 2612753
+actual branch-free defect IPS 6 8 gates 12229 degree 195 field 13 minor 5 packet bits 2968707
+actual original identities 12 supplied GF4 common zero checks 3 malformed/failed guards 2

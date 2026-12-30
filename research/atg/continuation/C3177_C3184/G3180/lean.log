@@ -1,0 +1,4 @@
+'ATG.Projector3180.correction' depends on axioms: [propext]
+'ATG.Projector3180.projector_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projector3180.projector_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Projector3180.ips_assembly' depends on axioms: [propext]

@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3177_C3184/L3181/ScanShape3181.lean:19:44: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3177_C3184/L3181/ScanShape3181.lean:25:4: warning: 'change A.add z (A.succ (A.succ A.zero)) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.L2781.scanShapeLive3181' depends on axioms: [propext, Classical.choice, Quot.sound]
