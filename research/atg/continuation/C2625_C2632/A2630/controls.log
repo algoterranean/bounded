@@ -1,0 +1,8 @@
+places [(2, 2)] common C 2 degree 2 period bits 3 witness bits 4 support 2 raw marked bits 262
+places [(2, 3), (3, 2)] common C 6 degree 25 period bits 8 witness bits 10 support 36 raw marked bits 27907
+places [(2, 4), (5, 2)] common C 4 degree 21 period bits 8 witness bits 10 support 16 raw marked bits 14371
+places [(2, 2), (3, 3), (6, 6)] common C 6 degree 55 period bits 9 witness bits 11 support 108 raw marked bits 88921
+places [(2, 3), (3, 3), (5, 3), (6, 3), (10, 3), (15, 3)] common C 3 degree 82 period bits 12 witness bits 13 support 96 raw marked bits 143566
+actual native checks 5120 zero cyclic places 14 raw marked bits 275027
+honest direct modular receipts 5 rounds 44 enumerated extendible prefixes 622 field coefficient cells 358
+exact incidence budgets 528 nontrivial budgets 251

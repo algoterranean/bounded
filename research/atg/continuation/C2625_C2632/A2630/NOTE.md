@@ -1,0 +1,75 @@
+# A2630 — Exact adelic collision budget for literal SAT witnesses, and efficient mixed cyclic cancellation
+
+## Result and scope
+
+A2622 gave a large-field ideal-hash construction and a characteristic-two cancellation attack on shared public weight vectors. Here the weight coordinates are **deterministic actual exponent contractions**, not random hash values: use binary witness addresses and cyclic group rings at several arithmetic/counting places. There is an exact collision budget giving **negative-certificate soundness on genuinely bounded-support sources**, deterministic positive witness extraction when actual syndrome-count evaluation is available, and a complementary actual native adversary defeating unguarded shared polynomial place families, including mixed primes/precisions and bounded-width joint tensor contractions. The adversary has polynomial-size witness list despite a potentially exponentially large numerical period, because coefficients are reduced *before* multiplicity realization.
+
+This is an actual witness-source theorem and method limitation. It does not solve arbitrary SAT / BRCP coverage or supply an ordinary public-key cryptographic soundness instantiation. No unconditional Oliveira 5.3/5.8 result. No hypothesis that every source is sparsely satisfiable.
+
+## 1. Literal exponent contraction and incidence budget
+
+For a legal historical marked raw CNF F with n dense witness bits, let W⊂[0,2^n) be exactly the native accepted binary witness addresses: E(a)=Σ_i 2^i a_i. Distinct native assignments give distinct E. For integer address modulus q≥2 and counting modulus C≥1 (e.g. an arithmetic place C=p^k), form
+
+    A_{q,C}(F)= Σ_{w∈W} X^w mod (C, X^q−1).
+
+This is the actual weighted witness polynomial evaluated with weight Z_i=X^(2^i mod q) in (Z/C)[X]/(X^q−1). Its coefficient at residue j counts actual witness addresses congruent to j mod q, reduced mod C. The word length n is actual physical witness width, not the magnitude of the code. Each weight is constructible by FP repeated doubling mod q. If q and log C are polynomially paid, dense coefficient vector and cyclic ring operations are polynomial cost. This is a representation statement, not an assertion that its actual sum can be computed in FP.
+
+Let q_j≥2 be pairwise coprime address moduli (distinct primes suffice), C_j≥1 actual counting moduli, and suppose every A_{q_j,C_j}(F)=0. If W nonempty, choose an *actual* witness address a∈W. At place j its own residue bucket contains at least C_j addresses, since its positive cardinality is divisible by C_j. Thus there are at least C_j−1 distinct other b∈W with q_j | |b−a|. For each fixed other b, pairwise coprimality yields
+
+    ∏_{j:q_j | |b−a|} q_j  divides  |b−a| ≤ 2^n−1.
+
+Multiplying all these actual incidence inequalities and swapping finite products gives the exact integer bound
+
+    ∏_j q_j^(C_j−1) ≤ (2^n−1)^(|W|−1).
+
+Equivalently for |W|>1, Σ_j (C_j−1) log₂(q_j) < n(|W|−1). The integer form also covers singleton support (if some C_j>1, zero is then impossible). This is a genuine arithmetic-place budget: collisions consume address-height resource and divisibility precision increases required neighboring witnesses at each place. It uses only real accepted witness addresses, not a proposed low-rank representation. CollisionBudget.lean proves exact coprime products, difference divisibility, bucket cardinality, double-product bound and sparse soundness.
+
+**Sparse-source consequence.** If actual W has certified/external cardinal upper bound s, and
+
+    ∏_j q_j^(C_j−1) > (2^n−1)^(s−1),
+
+then all-zero actual contracted vectors prove W=∅. Choose C_j=2 and t=ns+1 distinct small primes, for example, to exceed this bound; first t primes have polynomial numeric sizes and ordinary trial division suffices to enumerate them in time polynomial t (standard nth-prime bound). Thus for polynomial s, all individual place descriptions and all dense vectors are polynomial in paid raw F and s. This can use one **fixed small counting characteristic** for every source scale; no exponential characteristic required, despite many witnesses canceling mod p at each isolated place. Stronger p-adic precision can reduce number of required distinct places. It is not enough to pick arbitrary public moduli without a certified support bound.
+
+If a uniform ordinary FP procedure supplies exact actual A for these places on a bounded-ambiguity native CNF family and its literal unit-prefix restrictions, we obtain deterministic witness search: find one nonzero coordinate for SAT by bound; fixing next witness bit 0 or 1 gives two actual coefficient values at the same place/residue summing to the old nonzero value (preserve original width and all weights, append unit clause). At least one remains nonzero; continue to full dense assignment and run actual verifier. Unsat yields all zeros. For promised support≤poly(input), an FP evaluator behaving correctly within this promise suffices since restrictions preserve bound; outside promise candidates can be rejected using actual Val. Standard randomized parsimonious isolation reductions to unique-SAT would therefore make such a universal promise evaluator powerful (e.g. NP=RP if actual evaluator and reduction pay all syntax), not presumed. This is a concrete conditional computational consequence, not a claim about unconditionally efficient syndrome computation.
+
+For BRCP/RLSC this gives a precise restricted route to ambient safety: **sound certificates for actual modular counts + valid support upper bound for the final literal residual + the displayed place budget** imply the negative receipt is sound. A positive witness can transfer by the old exact selector lift; the support condition must hold on the actual completed residual including selector/padding variables, not just each input row in isolation. Receiving modular-zero certificates without either support condition or another soundness mechanism is insufficient. No proof of arbitrary per-row receipt generation, and no uniform source-normalization/all-h result required by Oliveira 5.3/5.8. The support promise is substantial and not known for general PV-generated residuals.
+
+## 2. Polynomial actual mixed-place cancellation on a public family
+
+Fix public list (Q_j,C_j) before choosing source F; Q_j may be an address modulus of a simultaneous joint tensor contraction (CRT products of several pairwise coprime individual moduli), not necessarily pairwise coprime across this list. Assume the number of places, **numeric** Q_j, and a common positive **numeric** C≥2 with every C_j|C, are polynomially bounded in unary m. A common count modulus of polynomial *bitlength* but exponentially large value is NOT sufficient for this construction. Under bounded fixed primes and bounded numeric precision, or polynomial common count modulus, these hypotheses are natural.
+
+Compute the ordinary finite polynomial
+
+    P(X)= ∏_j (1+X^{Q_j}+...+X^{(C−1)Q_j})   modulo C.
+
+Its explicit degree D=(C−1)Σ_j Q_j is polynomial; coefficient multiplication/reduction by dynamic programming costs poly(D,C,t,log C). Write coefficient representatives c_e∈[0,C−1]. Constant coefficient c_0=1. In every place ring (Z/C_j)[X]/(X^{Q_j}−1), factor j becomes C=0 and whole product projects to zero. This works for composite C_j, mixed characteristic and prime-power precision alike.
+
+Now **realize** residues as actual 0/1 witness multiplicities:
+choose L=(D+1)·lcm_j Q_j>D, a common multiple. Numerical L can be huge, but log L≤log(D+1)+Σ log Q_j polynomial in the paid public list. Form actual support
+
+    W={e+rL : 0≤e≤D, 0≤r<c_e}.
+
+This list is distinct (reduce address modulo L to identify e, then r), has polynomial cardinal ≤(D+1)(C−1), contains actual address0, and all addresses<C L. Each residue at every Q_j aggregates exactly the polynomial coefficient residues because X^L=1. Hence actual contracted weighted witness sum of W is zero simultaneously at every chosen counting place. There is no exponential support expansion: reduce entire coefficient product mod C FIRST, then use at most C−1 actual addresses per coefficient. The CRT period costs its binary length, not its numerical magnitude. Multiplicity.lean checks injectivity and bound of the lifted address, exact evaluation at each cyclic coordinate, mixed factor vanishing and coefficient multiplicity evaluation.
+
+**Actual raw CNF without auxiliary variables:** choose n large enough that all W fit n-bit addresses (n≥ceil(log₂(C L)); can add one extra bit). Construct its ordered binary trie. For each prefix absent from the trie whose parent prefix is present, append a clause forbidding precisely that prefix (literal i has sign complement of the forbidden bit). There are ≤2s n such clauses of width≤n; unary native names cost ≤O(n) bits per literal, so raw length polynomial in s,n (safe O(s n³)). Add a harmless tautological clause naming the last variable to make physical witness width exactly n. Every allowed assignment is accepted and any other assignment has a first absent prefix violating one clause. No existential auxiliary variable multiplicity or re-encoding of an original native witness. Actual witness of satisfiability is the zero address (all-zero dense bits). Source F and witness list can be generated deterministically in ordinary FP from the public place list, and query a subset of prescribed dimensions.
+
+This attacks any fixed shared place family of the indicated size if its selection is independent of the adaptive source and its permitted source domain admits the required address width. Joint contractions of any fixed bounded number of pairwise-coprime polynomial address moduli are also polynomial dimension, so can include every such joint contraction in the list. It is not an attack on an adaptive formula-dependent choice of places, a source-specific verified sparsity guard followed by enough fresh places, superpolynomial numeric common modulus or contraction dimension, or schemes with t/dim chosen as a function of final source width so n may never be allowed to exceed log(C L). If counting modulus is exponential and only its bitlength is paid, explicit coefficient multiplicity may be enormous. The scope distinction is essential.
+
+### Actual direct honest weighted sum-check receipts remain polynomial here
+
+The constructed support is explicitly known. For direct raw cyclic weighting use the literal clause product in the ring and factor ∏_i[(1−x_i)+x_i X^(2^i mod Q_j)]. Run sum-check in **reverse trie variable order** (last bit first). At any stage the already assigned coordinates are a suffix, possibly off-Boolean. The still Boolean unassigned prefix must be an extendible trie prefix; if absent, a forbidden-prefix clause entirely contained in those unassigned bits has indicator zero independent of assigned suffix or current univariate coordinate. Thus true partial sum needs at most |W| distinct prefix choices, not all 2^n. For each choice, evaluate the remaining actual raw expression as a univariate polynomial in the current coordinate by exact symbolic coefficient addition/multiplication over the paid cyclic ring. Clause/weight product degree bounded by paid occurrence count. No interpolation inverses or field assumption needed. Add these ≤|W| polynomials to obtain the exact true round message, receive actual next challenge, and continue. The honest prover is polynomial on this adversarial formula, and every transcript proves the actual *true* modular zero. Actual verifier equations and final raw field/ring evaluation pass even when challenge is fresh after current message. Therefore the inference modular-zero→UNSAT fails even with sound direct sum-check; not a forgery of the weighted count itself. Universal auxiliary-gate parsers would need a separate efficient honest prover argument; this proof concerns actual direct raw product, not that different protocol.
+
+## 3. Tensor powers: exact precision normalization, not a free cure
+
+For one base residue coefficient array w_i∈Nat, independent-copy tensor contraction on replica-specific residue labels has coefficient at tuple (i_1,...,i_r) equal to ∏_j w_{i_j}. For prime p and r>0,
+
+    all tensor coefficients vanish modulo p^(a r)
+       ⇔ all original coefficients vanish modulo p^a.
+
+Forward uses constant tuple i repeated r times: p^(a r)|w_i^r iff p^a|w_i (prime factorization, including zero separately). Reverse multiply the base divisibility inequalities. TensorPrecision.lean verifies exact iff, not merely valuation inequality. More generally precision b_r on all r-copy coefficients requires each original positive coefficient valuation ≥ceil(b_r/r); all-zero coefficients harmless. Thus a diverging exterior replica number alone cannot remove the original modular cancellation with fixed precision-per-copy; arithmetic divisibility amplifies at exactly the same linear rate. Increasing normalized precision or using address moduli that impose additional independent collisions is a real extra resource. The mixed-place construction persists under such normalized tensor repetition at all original cancelled count places (for C_j=p^a, independent-copy zero mod p^{a r}), even when the external replica count grows. This is not a statement that all tensor degenerations, joint address contractions or more complicated ATA operations fail. No internal bare-PV exponent/divergence transfer claimed.
+
+The actual native source consequence is clear: disjoint copies of the explicit satisfiable F above yield a satisfiable product relation with positive witness tuple, and corresponding counted cyclic tensors that are zero at normalized precision in every selected place. More places / precision can eliminate this on a genuinely bounded-support source by §1, but unguarded publicly fixed contractions alone cannot yield sound general negative receipts.
+
+## 4. Verification
+
+CollisionBudget.lean 9 principal outputs: exact finite place inequality using actual integer addresses and cardinal buckets, with sparse soundness. Multiplicity.lean 9: injective paid binary address lifting, geometric annihilation, actual multiplicity evaluation, prefix nonzero selection, tensor content. TensorPrecision.lean 2: prime-power diagonal cancellation iff and exact tensor normalized precision. Total 20 clean principal Lean 4.26.0 checks (one axiom-free; others only ordinary axioms); no sorryAx. Native finite controls: five various mixed-place public families (including joint products Q=6,10,15), supports 2,36,16,108,96 respectively, explicit actual historical marked raw formula widths 4..13; 5,120 actual marked Val checks, 14 genuine zero cyclic places and 275,027 total raw bits. Five direct genuine honest modular sum-check receipts, 44 accepted rounds, 622 enumerated extendible prefixes, 358 paid ring coefficient cells (checks include replay and final raw expression). 528 exact incidence budgets including 251 nontrivial. Complexity of coefficient DP, trie construction, arithmetic place selection and honest prover are external explicit algorithms; tests not evidence for arbitrary source coverage. No commit/push.

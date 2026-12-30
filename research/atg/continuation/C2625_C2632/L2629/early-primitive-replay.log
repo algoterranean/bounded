@@ -1,0 +1,34 @@
+'ATG.PAResearch.L2621.sigma_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_divBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_powGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2617_C2624/L2621/SigmaDual2621.lean:17:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.cmpFlip_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_cmp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.bitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.termBitNo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_termBit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2617_C2624/L2621/SigmaChecker2621.lean:46:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C2617_C2624/L2621/SigmaChecker2621.lean:46:13: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.sigma_scanGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_quantD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_checkerGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2617_C2624/L2621/DeltaClosure2621.lean:15:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.delta_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.delta_dex' depends on axioms: [propext, Classical.choice, Quot.sound]

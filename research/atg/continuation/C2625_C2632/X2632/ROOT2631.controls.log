@@ -1,0 +1,4 @@
+physical recurrence matches 6072
+arbitrary/malformed code high-zero restrictions 6072
+2/3 NAND exact padding and wire-renaming 30360
+actual parameter n=32, k=1, output 1024, fixed code bits 448 : 1024 verified rows

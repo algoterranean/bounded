@@ -1,0 +1,137 @@
+REPLAY MarkedPA2517
+'ATG.PAResearch.L2517.markedLengthD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY SubPA2517
+'ATG.PAResearch.L2517.substF_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.lenD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.bitD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FullPA2517
+'ATG.PAResearch.L2517.termD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ModelPA2517
+'ATG.PAResearch.L2517.Arithmetic.dbeta_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.Arithmetic.substF_eval' depends on axioms: [propext, Quot.sound]
+REPLAY MarkedModel2517
+'ATG.PAResearch.L2517.divBody_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedLengthD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FullModel2517
+'ATG.PAResearch.L2517.termD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY CanonicalPA2517
+'ATG.PAResearch.L2517.decode_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_len' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_surj' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.full_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY LengthModel2517
+'ATG.PAResearch.L2517.div_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_no_one_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY LengthUnique2517
+'ATG.PAResearch.L2517.div_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_zero_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.lengthRel_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model_actual_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NamedNativePA2517
+'ATG.PAResearch.L2517.actual_canonical_same' does not depend on any axioms
+'ATG.PAResearch.L2517.actual_PA_TDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_PA_BinaryTDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_named_native_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAAlgebra2525
+'ATG.PAResearch.L2525.core_of_literal_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2525.add_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.add_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.add_cancel_right' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_add' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_assoc' does not depend on any axioms
+REPLAY PAOrder2525
+'ATG.PAResearch.L2525.zero_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.lt_succ_le' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_le_lt' does not depend on any axioms
+'ATG.PAResearch.L2525.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.positive_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_lt_mono_left' does not depend on any axioms
+REPLAY PADivision2525
+'ATG.PAResearch.L2525.divisionD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.intended_div_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAExpansion2525
+'ATG.PAResearch.L2525.feval_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PACong2525
+'ATG.PAResearch.L2525.cong_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.rem_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAChinese2525
+'ATG.PAResearch.L2525.inverse_of_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.crt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.moduli_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PABetaCommon2525
+'ATG.PAResearch.L2525.copD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.commonD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.modAt_gt' does not depend on any axioms
+REPLAY PABetaFinal2525
+'ATG.PAResearch.L2525.rosterD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.finite_crt_old_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PANative2525
+'ATG.PAResearch.L2525.actual_all_fullFormula_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_named_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NativePA2533
+research/atg/continuation/C2529_C2536/L2533/NativePA2533.lean:18:72: warning: This simp argument is unused:
+  mval_lenI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵r̵k̵e̵d̵F̵o̵r̵m̵u̵l̵a̵,̵M̵a̵r̵k̵e̵d̵I̵,̵e̵v̵a̵l̵_̵e̵x̵,̵e̵v̵a̵l̵_̵c̵o̵n̵j̵,̵e̵v̵a̵l̵_̵e̵q̵E̵,̵e̵v̵a̵l̵_̵b̵i̵t̵E̵,̵m̵v̵a̵l̵_̵l̵e̵n̵I̵,̵m̵v̵a̵l̵_̵s̵u̵c̵c̵,̵v̵a̵l̵_̵b̵o̵u̵n̵d̵V̵a̵r̵]̵[̲m̲a̲r̲k̲e̲d̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲M̲a̲r̲k̲e̲d̲I̲,̲ ̲e̲v̲a̲l̲_̲e̲x̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲n̲j̲,̲ ̲e̲v̲a̲l̲_̲e̲q̲E̲,̲ ̲e̲v̲a̲l̲_̲b̲i̲t̲E̲,̲ ̲m̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲a̲l̲_̲b̲o̲u̲n̲d̲V̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_marker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.half_lt_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_lt_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.length_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_sat_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_code_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_terminal_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminal_finite_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_terminal_invalid_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numericD_no_separate_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.satScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.satScan_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.scanAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.termScanChild_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.scanQ_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSizeT_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminalScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.badD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.badD_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_PA_noBad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.failure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.prefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.least_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_least_total' depends on axioms: [propext, Classical.choice, Quot.sound]

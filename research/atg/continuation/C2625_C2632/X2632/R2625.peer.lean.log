@@ -1,0 +1,14 @@
+ExactPetals2625.lean:111:38: warning: unused variable `hg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ExactPetals2625.lean:128:52: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Clique.R2625.choices_card' depends on axioms: [propext]
+'ATG.Clique.R2625.split_factor' depends on axioms: [propext, Quot.sound]
+'ATG.Clique.R2625.fiber_count' depends on axioms: [propext, Quot.sound]
+'ATG.Clique.R2625.cheapest_step' depends on axioms: [propext, Quot.sound]
+'ATG.Clique.R2625.preserve_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Clique.R2625.terminal_zero' depends on axioms: [propext, Quot.sound]
+'ATG.Clique.R2625.fixed_scale_choose' depends on axioms: [propext, Quot.sound]
+'ATG.Clique.R2625.fixed_scale_terminal' depends on axioms: [propext, Quot.sound]

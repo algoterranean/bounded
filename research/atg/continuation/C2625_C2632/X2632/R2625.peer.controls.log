@@ -1,0 +1,4 @@
+exact partial weights 1200 branch identities 882 fixed-scale identities 882
+sunflower instances 1024
+DAG positive checks 3150 DAG color checks 295245 compressed replacements 1788 truncation events 2408 certified random refuters 45 YES 7 NO 41
+PASS

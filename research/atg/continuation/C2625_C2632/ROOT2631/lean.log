@@ -1,0 +1,8 @@
+'RangeHull2631.surjective_iff_ambient' does not depend on any axioms
+'RangeHull2631.avoid_closed_contradiction' does not depend on any axioms
+'RangeHull2631.selector_no_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RangeHull2631.two_buffer' does not depend on any axioms
+'RangeHull2631.three_buffer' does not depend on any axioms
+'RangeHull2631.zero_from_three' does not depend on any axioms
+'RangeHull2631.exact_padding' depends on axioms: [propext, Quot.sound]
+'RangeHull2631.high_zero' depends on axioms: [propext]

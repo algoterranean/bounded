@@ -1,0 +1,4 @@
+'D2626.actual_missing_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.coordinate_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.partial_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.gate_wire_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]

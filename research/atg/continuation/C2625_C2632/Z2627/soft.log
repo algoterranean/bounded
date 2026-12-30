@@ -1,0 +1,4 @@
+'SoftFrontier2627.restrict_eval' depends on axioms: [propext]
+'SoftFrontier2627.restriction_taut' depends on axioms: [propext]
+'SoftFrontier2627.shannon_taut' depends on axioms: [propext, Quot.sound]
+'SoftFrontier2627.middle_value' depends on axioms: [propext, Quot.sound]

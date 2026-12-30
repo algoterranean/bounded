@@ -1,0 +1,3 @@
+'ATG.G2628.cover_by_generators' does not depend on any axioms
+'ATG.G2628.scaled_diagonal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2628.history_cover' does not depend on any axioms

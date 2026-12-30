@@ -1,0 +1,11 @@
+NOTE.md: OK
+CircuitCounting2626.lean: OK
+CutBlock2626.lean: OK
+PaidCircuit2626.lean: OK
+PaidPrefix2626.lean: OK
+circuit.log: OK
+controls.log: OK
+count.log: OK
+cut.log: OK
+prefix.log: OK
+controls.py: OK

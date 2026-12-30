@@ -1,0 +1,9 @@
+'ATG.Cyclic2630.addr_mod' depends on axioms: [propext]
+'ATG.Cyclic2630.addr_inj' depends on axioms: [propext, Quot.sound]
+'ATG.Cyclic2630.addr_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Cyclic2630.addr_eval' does not depend on any axioms
+'ATG.Cyclic2630.geom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.mixed_geom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.multiplicity_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.prefix_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.tensor_content' depends on axioms: [propext, Classical.choice, Quot.sound]

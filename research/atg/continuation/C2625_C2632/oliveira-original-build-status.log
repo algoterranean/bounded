@@ -1,0 +1,14 @@
+Original candidate pinned HEAD: 9dcae6190db06a0a02c00733ce833d3fbb44f746
+Pinned frontier HEAD: 1e4bcb30415dea45b425c312ac264677369a52ea
+Pinned mathlib HEAD: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Lean 4.37.0 binary: Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Exact transitive Mathlib modules requested: 107
+Mathlib cache: 1952 downloaded and decompressed successfully. Actual candidate build launched, not completed.
+✔ [4113/5044] Built CslibFrontier.Foundations.Data.BitString.Threshold (9.6s)
+✔ [4115/5044] Built CslibFrontier.Foundations.Combinatorics.MajorityVote (18s)
+✔ [4117/5044] Built CslibFrontier.Foundations.Data.Nat.PolynomialBound.Exponential (7.2s)
+✔ [4119/5044] Built CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Degree (5.8s)
+✔ [4121/5044] Built FeasibleLowerBounds.Circuit (7.4s)
+✔ [4123/5044] Built CslibFrontier.Foundations.Data.BitString.WeightedEnumeration (4.0s)
+✔ [4125/5044] Built Cslib.Computability.Machines.Turing.MultiTape.Deterministic (11s)
+✔ [4127/5044] Built FeasibleLowerBounds.SparseBlocks (8.8s)

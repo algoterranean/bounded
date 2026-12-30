@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2625_C2632/A2630/CollisionBudget.lean:54:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Cyclic2630.pairwise_prod_dvd' depends on axioms: [propext, Quot.sound]
+'ATG.Cyclic2630.mod_dist_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.positive_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.fiber_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.neighbor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.row_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.col_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cyclic2630.sparse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

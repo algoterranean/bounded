@@ -1,0 +1,18 @@
+research/atg/continuation/C2625_C2632/G2628/Native2628.lean:44:26: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2625_C2632/G2628/Native2628.lean:92:35: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2628.Native.width' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.Native.first_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.Native.second_false' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.Native.first_exact_all' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.Native.second_false_all' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.Native.arbitrary_row_teacher' depends on axioms: [propext]
+'ATG.G2628.Native.arbitrary_row_positive' depends on axioms: [propext]
+'ATG.G2628.Native.arbitrary_reply_paid' depends on axioms: [propext, Quot.sound]

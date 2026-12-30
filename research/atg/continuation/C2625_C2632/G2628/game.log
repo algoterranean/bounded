@@ -1,0 +1,7 @@
+research/atg/continuation/C2625_C2632/G2628/Game2628.lean:72:5: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.G2628.actual_two_round' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.thin_diagonal' depends on axioms: [propext]
+'ATG.G2628.pointwise_equiv' depends on axioms: [propext, Quot.sound]
+'ATG.G2628.canonical_reply' depends on axioms: [propext]

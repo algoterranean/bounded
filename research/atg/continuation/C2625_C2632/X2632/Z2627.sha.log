@@ -1,0 +1,11 @@
+NOTE.md: OK
+MinReceipt2627.lean: OK
+Collection2627.lean: OK
+SoftFrontier2627.lean: OK
+controls.py: OK
+controls.log: OK
+lean.log: OK
+collection.log: OK
+soft.log: OK
+prior.log: OK
+replay.sh: OK

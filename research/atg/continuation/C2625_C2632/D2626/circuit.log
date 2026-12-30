@@ -1,0 +1,4 @@
+'D2626.update_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.state_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.gateLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2626.circuitValue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

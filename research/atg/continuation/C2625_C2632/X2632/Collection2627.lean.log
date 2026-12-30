@@ -1,0 +1,2 @@
+'Collection2627.omitted_bounded_type' depends on axioms: [propext, Quot.sound]
+'Collection2627.min_cofinal' does not depend on any axioms

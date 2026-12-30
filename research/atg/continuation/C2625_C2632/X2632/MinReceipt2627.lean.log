@@ -1,0 +1,6 @@
+'MinReceipt2627.standard_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinReceipt2627.budget_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinReceipt2627.pind_sem' depends on axioms: [propext, Quot.sound]
+'MinReceipt2627.actual_budget_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinReceipt2627.minimum_from_boundary' depends on axioms: [propext]
+'MinReceipt2627.actual_minimum_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
