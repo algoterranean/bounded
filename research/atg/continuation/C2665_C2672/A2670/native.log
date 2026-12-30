@@ -1,0 +1,7 @@
+'AnchorTag2670.forced_header' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.required_entailment_tagged' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.extraction_lit' depends on axioms: [propext]
+'AnchorTag2670.remapped_anchor' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.family_prefix_project' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.tagged_decode' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.mixed_family_decode' depends on axioms: [propext, Quot.sound]

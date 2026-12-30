@@ -1,0 +1,4 @@
+'ATG.G2668.inverse_lift' depends on axioms: [propext, Quot.sound]
+'ATG.G2668.inverse_exists' depends on axioms: [propext, Quot.sound]
+'ATG.G2668.sub_residue' depends on axioms: [propext, Quot.sound]
+'ATG.G2668.recover_residue' depends on axioms: [propext, Quot.sound]

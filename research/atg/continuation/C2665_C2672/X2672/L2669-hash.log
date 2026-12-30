@@ -1,0 +1,15 @@
+FullPAKernel2669.lean: OK
+KernelScope2669.lean: OK
+UnsatAnchor2669.lean: OK
+AnchorAppend2669.lean.inc: OK
+make_anchor.py: OK
+run_anchor.sh: OK
+NOTE.md: OK
+kernel-prior.log: OK
+kernel.log: OK
+fullkernel.log: OK
+anchor-manual.log: OK
+source-inputs.txt: OK
+object-hashes.txt: OK
+kernel-source-hashes.txt: OK
+kernel-object-hashes.txt: OK

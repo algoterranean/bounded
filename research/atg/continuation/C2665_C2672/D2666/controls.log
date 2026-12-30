@@ -1,0 +1,9 @@
+small calibration only 4 1 compact 11 G 4
+small calibration only 8 1 compact 14 G 8
+small calibration only 16 1 compact 17 G 16
+same paid actual native reply 32 1 gates compact 20 G 32
+same paid actual native reply 64 1 gates compact 23 G 64
+same paid actual native reply 8 2 gates compact 14 G 64
+same paid actual native reply 16 2 gates compact 17 G 256
+isolated scaled digits 4440 run controls 70 padded physical sampled rows 72
+arbitrary repeated block forms 9 same-G sampled physical rows 108

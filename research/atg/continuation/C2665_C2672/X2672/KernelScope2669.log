@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2669.noAll_subst' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2669.actual_kernel_noAll_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.actual_kernel_no_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.actual_checker_no_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.universalIdentity_true' does not depend on any axioms
+'ATG.PAResearch.L2669.universalIdentity_not_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

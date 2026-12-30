@@ -1,0 +1,58 @@
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:53:6: error(lean.unknownIdentifier): Unknown identifier `std_le`
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:49:43: error: unsolved goals
+case h
+z : ℕ
+⊢ leP S (2 * (z / 2)) z ∧ ltP S z (2 * (z / 2) + 2)
+'ATG.PAResearch.L2605.half_std' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.rem_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.div_std' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.power_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.length_std' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.bit_std' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:172:36: error(lean.unknownIdentifier): Unknown identifier `std_le`
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:195:77: error(lean.unknownIdentifier): Unknown identifier `std_le`
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:197:39: error(lean.unknownIdentifier): Unknown identifier `std_le`
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:204:16: error(lean.unknownIdentifier): Unknown identifier `std_le`
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:206:55: error(lean.unknownIdentifier): Unknown identifier `std_le`
+'ATG.PAResearch.L2605.term_eval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.form_eval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.raw_bool_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.sat_bool_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:263:22: error: Ambiguous term
+  Word
+Possible interpretations:
+  PaperII.Word : Type
+  
+  L2517.Word : Type
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:266:8: warning: declaration uses 'sorry'
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:268:8: warning: declaration uses 'sorry'
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:275:44: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+research/atg/continuation/C2665_C2672/L2669/UnsatAnchor2669.lean:296:9: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (expanded A ⋯).feval (push ?v fun x => ?z) satScanD
+in the target expression
+  (expanded A C).feval (push A.zero fun x => z) satScanD ↔ ¬NumericSat A P z
+
+A : Arithmetic
+P : ModelsPA A
+z : A.α
+C : Core A := core_of_literal_PA A P
+E : Arithmetic := expanded A C
+he : (E.envT (fun x => z) fun i => if i = 0 then PATerm.zero else PATerm.var 0) = push A.zero fun x => z
+⊢ (expanded A C).feval (push A.zero fun x => z) satScanD ↔ ¬NumericSat A P z
+'ATG.PAResearch.L2669.emptyClause_valid' depends on axioms: [sorryAx]
+'ATG.PAResearch.L2669.emptyClause_code_exact' depends on axioms: [sorryAx]
+'ATG.PAResearch.L2669.emptyClause_standard_unsat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.noSatSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.noSat_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.emptyClause_unsat_all_PA' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.trap_equivalence_forces_guard' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.trap_anchor_transport_forces_guard' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ATG.PAResearch.L2669.trap_compiler_backward_projection_forces_guard' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

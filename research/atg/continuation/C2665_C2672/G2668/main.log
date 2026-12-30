@@ -1,0 +1,2 @@
+'ATG.G2668.highWindows_exact' depends on axioms: [propext]
+'ATG.G2668.full_local_window' depends on axioms: [propext, Classical.choice, Quot.sound]

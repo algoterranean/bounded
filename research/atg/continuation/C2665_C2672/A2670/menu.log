@@ -1,0 +1,5 @@
+research/atg/continuation/C2665_C2672/A2670/MenuSafety.lean:15:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'AnchorTag2670.find_good' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.witness_menu_safety' depends on axioms: [propext, Quot.sound]

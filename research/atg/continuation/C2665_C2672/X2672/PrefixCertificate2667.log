@@ -1,0 +1,7 @@
+'PrefixCertificate2667.cofinal_or_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixCertificate2667.terminal_no_reply' depends on axioms: [propext]
+'PrefixCertificate2667.terminal_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixCertificate2667.terminal_cofinal' depends on axioms: [propext, Quot.sound]
+'PrefixCertificate2667.mixed_boundary' depends on axioms: [propext, Quot.sound]
+'PrefixCertificate2667.meta_receipt_blocks_row' does not depend on any axioms
+'PrefixCertificate2667.mixed_paid_witness_or_hard' depends on axioms: [propext, Quot.sound]

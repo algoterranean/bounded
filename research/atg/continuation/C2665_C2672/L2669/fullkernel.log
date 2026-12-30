@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2669.instAny_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2669.inductionSentence_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.paProof_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2669.universal_identity_in_full' does not depend on any axioms

@@ -1,0 +1,5 @@
+'AnchorTag2670.header_read' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.extract_append' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.decoded_layout' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.decoder_prefix_stable' depends on axioms: [propext, Quot.sound]
+'AnchorTag2670.readPositions_length' depends on axioms: [propext]

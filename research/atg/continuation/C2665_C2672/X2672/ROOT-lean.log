@@ -1,0 +1,5 @@
+'WindowSafety2671.window_in_candidates' depends on axioms: [propext, Quot.sound]
+'WindowSafety2671.candidates_paid' depends on axioms: [propext]
+'WindowSafety2671.window_prefix_stable' depends on axioms: [propext, Quot.sound]
+'WindowSafety2671.decode_complete' depends on axioms: [propext, Quot.sound]
+'WindowSafety2671.global_safety_transfer' depends on axioms: [propext, Quot.sound]
