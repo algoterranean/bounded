@@ -1,0 +1,2 @@
+'ATG.G2588.Raw.shift_len' depends on axioms: [propext, Quot.sound]
+'ATG.G2588.Raw.lift_bound' depends on axioms: [propext, Quot.sound]

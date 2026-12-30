@@ -1,0 +1,7 @@
+'D2586.state_encode_exact' depends on axioms: [propext, Quot.sound]
+'D2586.initialized_state_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.initializedStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stateWidth_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stateFrame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.prev_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stepCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.SmallBias2590.affine_sum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.SmallBias2590.character_xor' does not depend on any axioms
+'ATG.SmallBias2590.signed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SmallBias2590.accumulated_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SmallBias2590.signal_survives' depends on axioms: [propext, Quot.sound]
+'ATG.SmallBias2590.positive_sum_has_member' depends on axioms: [propext, Quot.sound]
+'ATG.SmallBias2590.minorant_hit' depends on axioms: [propext, Quot.sound]

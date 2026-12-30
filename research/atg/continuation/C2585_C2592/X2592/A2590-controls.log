@@ -1,0 +1,3 @@
+exact field seeds 65536 q 256 B 7 nonzero Fourier bias bounds 127
+actual historical marked subpack/affine equivalence 128 per-row successful seed counts [8064, 3968, 4160, 16384]
+rank-two arbitrary affine cosets hit 32004

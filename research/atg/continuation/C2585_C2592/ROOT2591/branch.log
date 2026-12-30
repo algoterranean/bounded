@@ -1,0 +1,3 @@
+'RadicalBranch2591.affine_coset_difference' depends on axioms: [propext]
+'RadicalBranch2591.branch_cover_negative' does not depend on any axioms
+'RadicalBranch2591.selected_clause_cover' does not depend on any axioms

@@ -1,0 +1,5 @@
+'FourierKernel2591.weighted_tail' depends on axioms: [propext]
+'FourierKernel2591.positive_margin' depends on axioms: [propext, Quot.sound]
+'FourierKernel2591.affine_indicator_norm' does not depend on any axioms
+'FourierKernel2591.clause_norm_bound' depends on axioms: [propext, Quot.sound]
+'FourierKernel2591.combined_rank_cost' depends on axioms: [propext]

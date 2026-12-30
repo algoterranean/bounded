@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/D2586/Dispatcher.lean:279:2: warning: 'change commonOK s k q K r u v ∧ evalTerm disp e = 1 ↔ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'D2586.dispatcher_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.andList_exact' depends on axioms: [propext, Quot.sound]
+'D2586.addRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

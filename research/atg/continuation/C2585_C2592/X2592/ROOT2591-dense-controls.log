@@ -1,0 +1,11 @@
+quadratic polar rank/Walsh identity tests 48
+actual historical marked subpack checks 1440
+actual success spectral norm checks 48
+explicit finite field nonzero character root checks 116
+deterministic actual accepted subpack hits 12
+actual source rank-branch solver instances 60 SAT 51 UNSAT 9
+enumerated active branches 139 remaining affine cosets 62 paid small-bias candidate tapes 70
+historical raw Val checks of solved/negative cases 115
+dense affine-flat solver instances 125 guaranteed density 101 hits 103
+recursion nodes 226 strict restricted flat rank drops 30 low-density prunes 12
+actual historical marked raw hit checks 103

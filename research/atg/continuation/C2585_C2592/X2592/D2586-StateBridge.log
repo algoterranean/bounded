@@ -1,0 +1,6 @@
+'D2586.sourceInitial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.initial_represents' depends on axioms: [propext, Quot.sound]
+'D2586.append_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.extension_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.state_lookup' depends on axioms: [propext, Quot.sound]
+'D2586.state_bound' depends on axioms: [propext, Quot.sound]

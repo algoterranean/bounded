@@ -1,0 +1,3 @@
+'ATG.PAResearch.R2585.native_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.match_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.all_native_rules_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

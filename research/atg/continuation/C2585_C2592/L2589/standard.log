@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2589.standard_not_covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_survivor_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_named_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_PneNP_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_positive_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.R2585.native_extension_line_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.native_rule_row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.linePrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.all_line_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.actual_paid_line_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2585.decoded_terminal_false' depends on axioms: [propext, Classical.choice, Quot.sound]

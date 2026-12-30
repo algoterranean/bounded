@@ -1,0 +1,4 @@
+resolution,weakening,tautology,extension [496, 320, 45, 94]
+final DB count 1191 fresh variable bound 117 terminal 1190 paid field width 2920
+corrupted transitions rejected 4730
+small actual native raw init + outer adjacent state fixture PASS; initial and transitioned forgery rejected

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2589.failure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.prefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.least_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_least_total' depends on axioms: [propext, Classical.choice, Quot.sound]

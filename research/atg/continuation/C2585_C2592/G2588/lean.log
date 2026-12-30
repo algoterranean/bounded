@@ -1,0 +1,4 @@
+'ATG.G2588.lift_sat' depends on axioms: [propext, Quot.sound]
+'ATG.G2588.residual_equiv' depends on axioms: [propext, Quot.sound]
+'ATG.G2588.forced_receipt' depends on axioms: [propext, Quot.sound]
+'ATG.G2588.budget_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

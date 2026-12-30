@@ -1,0 +1,33 @@
+REPLAY BoolScan2573
+'ATG.PAResearch.L2573.scanBody_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ScanMeaning2573
+'ATG.PAResearch.L2573.scanGraphD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_graph_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.scan_boolean' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY BoolGraph2573
+'ATG.PAResearch.L2573.scan_bool_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY BoundedChecker2573
+research/atg/continuation/C2569_C2576/L2573/BoundedChecker2573.lean:45:59: warning: This simp argument is unused:
+  spec
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.dand_eval, ̲Arithmetic.substF_eval, ̲h,s̵p̵e̵c̵,̵ ̲boolD_eval A P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2573.negChild_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.quantD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY CheckExact2573
+'ATG.PAResearch.L2573.checker_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.checker_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NativeChecks2573
+'ATG.PAResearch.L2573.rawCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.staticCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.terminalCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.clockCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numericD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY RawBound2573
+'ATG.PAResearch.L2573.ordinary_assignment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2573.numeric_sat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

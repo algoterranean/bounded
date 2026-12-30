@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2589.degreeGuard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.rowWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.all_failures_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

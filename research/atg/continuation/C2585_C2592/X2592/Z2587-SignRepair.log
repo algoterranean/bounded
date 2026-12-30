@@ -1,0 +1,6 @@
+'Z2587.forcedPositive' does not depend on any axioms
+'Z2587.negativeExtensionIff' does not depend on any axioms
+'Z2587.boundaryRefuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2587.refutedNoProof' does not depend on any axioms
+'Z2587.allCapRefutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2587.qWindowTail' does not depend on any axioms

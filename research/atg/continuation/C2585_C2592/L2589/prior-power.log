@@ -1,0 +1,133 @@
+REPLAY MarkerPA2533
+'ATG.PAResearch.L2533.actual_last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_marked_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FiniteChoice2533
+'ATG.PAResearch.L2533.collectD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.collect_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NativeCollection2533
+research/atg/continuation/C2529_C2536/L2533/NativeCollection2533.lean:61:57: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵r̵a̵w̵I̵n̵p̵u̵t̵s̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵h̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲r̲a̲w̲I̲n̲p̲u̲t̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_full_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_native_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.assignmentP_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_SAT_assignment_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ClockRoster2533
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:39:38: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [subNEnv, ̲evalTerm, ̲push, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:44:22: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:45:42: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵S̵E̵n̵v̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵u̵s̵h̵,̵h̵0̵,̵h̵1̵]̵[̲s̲u̲b̲S̲E̲n̲v̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲,̲ ̲h̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2529_C2536/L2533/ClockRoster2533.lean:51:39: warning: This simp argument is unused:
+  ATGPaperIIIModEntail.evalNatTerm_generic
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵N̵E̵n̵v̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵h̵0̵,̵A̵T̵G̵P̵a̵p̵e̵r̵I̵I̵I̵M̵o̵d̵E̵n̵t̵a̵i̵l̵.̵e̵v̵a̵l̵N̵a̵t̵T̵e̵r̵m̵_̵g̵e̵n̵e̵r̵i̵c̵]̵[̲s̲u̲b̲N̲E̲n̲v̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.clockWith_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.clockTruth_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_TDec_clock_rosters' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ClockLocal2541
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:64: warning: This simp argument is unused:
+  (C0).mul0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲ ̲(̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:88: warning: This simp argument is unused:
+  (C0).add0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵C̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲ A C0, ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2537_C2544/L2541/ClockLocal2541.lean:58:98: warning: This simp argument is unused:
+  zero_add A C0
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵l̵o̵c̵k̵F̵o̵r̵m̵u̵l̵a̵,̵e̵n̵v̵C̵l̵o̵c̵k̵,̵C̵l̵o̵c̵k̵L̵o̵c̵a̵l̵E̵x̵a̵c̵t̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵p̵u̵s̵h̵,̵a̵l̵l̵,̵e̵x̵i̵s̵t̵s̵N̵,̵r̵o̵w̵A̵d̵d̵r̵,̵f̵r̵e̵e̵,̵l̵e̵n̵,̵e̵q̵,̵l̵e̵,̵l̵t̵,̵b̵i̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵i̵m̵p̵,̵i̵f̵f̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵a̵c̵t̵u̵a̵l̵_̵P̵A̵_̵w̵o̵r̵d̵s̵,̵w̵o̵r̵d̵M̵o̵d̵e̵l̵,̵e̵x̵p̵a̵n̵d̵e̵d̵,̵h̵a̵,̵(̵C̵0̵)̵.̵m̵u̵l̵0̵,̵z̵e̵r̵o̵_̵m̵u̵l̵[̲c̲l̲o̲c̲k̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲e̲n̲v̲C̲l̲o̲c̲k̲,̲ ̲C̲l̲o̲c̲k̲L̲o̲c̲a̲l̲E̲x̲a̲c̲t̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲p̲u̲s̲h̲,̲ ̲a̲l̲l̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲r̲o̲w̲A̲d̲d̲r̲,̲ ̲f̲r̲e̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲e̲n̲,̲ ̲e̲q̲,̲ ̲l̲e̲,̲ ̲l̲t̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲i̲m̲p̲,̲ ̲i̲f̲f̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲c̲t̲u̲a̲l̲_̲P̲A̲_̲w̲o̲r̲d̲s̲,̲ ̲w̲o̲r̲d̲M̲o̲d̲e̲l̲,̲ ̲e̲x̲p̲a̲n̲d̲e̲d̲,̲ ̲h̲a̲,̲ ̲(̲C̲0̲)̲.̲m̲u̲l̲0̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲ A C̵0̵,̵(̵C̵0̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵ ̵A̵ ̵C0, (̲C̲0̲)̲.̲a̲d̲d̲0̲,̲
+  ̲ ̲ ̲ ̲ ̲ATG.PAResearch.L2541.min_relation A P̵,̵l̵t̵_̵f̵o̵r̵m̵P̲,̲ ̲l̲t̲_̲f̲o̲r̲m̲ A P̵,̵a̵n̵d̵_̵i̵m̵p̵,̵o̵n̵e̵A̵]̵P̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲,̲ ̲o̲n̲e̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2541.clockFormula_actual_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ClockExtract2541
+'ATG.PAResearch.L2541.rowD_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.extract_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.paid_clock_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY Power2541
+'ATG.PAResearch.L2541.powD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_pow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_graph_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ClipPower2541
+'ATG.PAResearch.L2541.clip_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_implies_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NamedPower2541
+'ATG.PAResearch.L2541.actual_clock_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_terminal_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_named_PA_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY CapExists2541
+'ATG.PAResearch.L2541.capRowD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_bound_implies_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.cap_iff_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY HalfShift2549
+'ATG.PAResearch.L2549.divAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.div_at_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.half_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY AppendBit2549
+'ATG.PAResearch.L2549.prepend_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_bit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.prepend_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY Comprehension2549
+'ATG.PAResearch.L2549.prefixD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_marked_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ClockPack2549
+'ATG.PAResearch.L2549.cellD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.addr_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.pack_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.paid_clock_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NamedEquiv2549
+'ATG.PAResearch.L2549.actual_record_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_power_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_named_PA_exponent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY AlternativeD2549
+'ATG.PAResearch.L2549.powGraphD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.powAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.altTerminalD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.actual_PA_power_sentence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
