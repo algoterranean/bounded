@@ -1,0 +1,4 @@
+11 exact finite parity arity bounds
+113 analytic calibration controls; geometric tail <= 2^-17
+actual bounded fan-in two-NAND vs parity 900 exhaustive circuit skeletons
+actual fixed-bank prefix/consistency 4 controls; 128 sampled size16 circuits full table agreement<=9/16 (not exhaustive hard test)

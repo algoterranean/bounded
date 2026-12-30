@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.linkedCarryGridFull2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.widthExact2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.physicalAddr2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.physicalAddrLow2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tapeOffsetBound2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tapeLocalExact2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.linkedCarryGrid2965' depends on axioms: [propext, Classical.choice, Quot.sound]

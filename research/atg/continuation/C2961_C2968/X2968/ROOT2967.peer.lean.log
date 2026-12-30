@@ -1,0 +1,7 @@
+'SemanticBoundary2967.exact_guess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticBoundary2967.successes_bounded_by_collision_and_codomain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemanticBoundary2967.outside_range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticBoundary2967.all_bad_seeds_inside_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticBoundary2967.certified_totality_separation' does not depend on any axioms

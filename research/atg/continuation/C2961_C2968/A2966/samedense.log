@@ -1,0 +1,2 @@
+'A2966.sameDense' depends on axioms: [propext]
+'A2966.serialize_length' depends on axioms: [propext, Quot.sound]

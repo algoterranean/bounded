@@ -1,0 +1,3 @@
+'ATG.Transition2964.label_menu' does not depend on any axioms
+'ATG.Transition2964.relational_transition' does not depend on any axioms
+'ATG.Transition2964.catalogue_cover' depends on axioms: [propext, Quot.sound]

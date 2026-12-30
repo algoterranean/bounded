@@ -1,0 +1,6 @@
+'ATG.HardBank2962.dependency_bound' depends on axioms: [propext, Quot.sound]
+'ATG.HardBank2962.parity_pair' does not depend on any axioms
+'ATG.HardBank2962.small_arities' does not depend on any axioms
+'ATG.HardBank2962.two_power_large' depends on axioms: [propext, Quot.sound]
+'ATG.HardBank2962.tail_exponent' depends on axioms: [propext, Quot.sound]
+'ATG.HardBank2962.mass_shift' depends on axioms: [propext]

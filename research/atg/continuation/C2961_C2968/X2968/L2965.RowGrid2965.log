@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.rowAddrBound2965' depends on axioms: [propext]
+'ATG.PAResearch.L2781.rowAddrInject2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rowGridExact2965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.markedRowGrid2965' depends on axioms: [propext, Classical.choice, Quot.sound]

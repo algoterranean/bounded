@@ -1,0 +1,4 @@
+'SampledAvoid2963.avoid_candidate' does not depend on any axioms
+'SampledAvoid2963.inversion_split' does not depend on any axioms
+'SampledAvoid2963.exact_recovery_injective' does not depend on any axioms
+'SampledAvoid2963.selected_unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]

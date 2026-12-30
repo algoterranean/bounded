@@ -1,0 +1,5 @@
+raw one-hot source r 2 actual valid A 4 constant input label output labels 2 PC rows 22 required join reached
+raw one-hot source r 4 actual valid A 8 constant input label output labels 4 PC rows 435 required join reached
+raw one-hot source r 6 actual valid A 12 constant input label output labels 6 PC rows 2221 required join reached
+raw one-hot source r 8 actual valid A 16 constant input label output labels 8 PC rows 8041 required join reached
+{'Val_A': 1360, 'actual_transported_Q': 40, 'join_Q': 8, 'label_lifts': 20, 'PC_rows': 10719, 'PC_tests': 387, 'PC_prunes': 70, 'physical_Q': 16}

@@ -1,0 +1,19 @@
+cubic graph 6 raw F/U 1176 4119 PC lines 75 monomial records 245 support split [(False, 650, 24), (True, 153, 24)]
+cubic graph 9 raw F/U 2088 7605 PC lines 107 monomial records 359 support split [(False, 1659, 35), (True, 301, 35)]
+new old native checks 8 PC lines 182 monomial records 604 raw bits 14988 saturation records 2763
+xor degree2 no 11 11 degree3 yes 242 59 side records 50 actual raw bits 603 Val 4 Q 1
+and degree2 no 11 11 degree3 yes 239 59 side records 51 actual raw bits 603 Val 4 Q 1
+or degree2 no 11 11 degree3 yes 231 59 side records 49 actual raw bits 603 Val 4 Q 1
+new totals lower degree rows / successful proof rows / side rows / raw bits / Val / Q [33, 712, 150, 1809, 12, 3]
+r,h,K 2 0 2 seeds 1 closure records 22 tests 4 prunes 2 actual Horn lifts 2 raw bits 198 Q 1
+r,h,K 4 0 4 seeds 1 closure records 435 tests 32 prunes 8 actual Horn lifts 4 raw bits 528 Q 1
+r,h,K 4 2 2 seeds 4 closure records 68 tests 14 prunes 8 actual Horn lifts 4 raw bits 528 Q 1
+r,h,K 6 4 2 seeds 16 closure records 132 tests 42 prunes 32 actual Horn lifts 6 raw bits 1122 Q 1
+r,h,K 8 6 2 seeds 64 closure records 268 tests 142 prunes 128 actual Horn lifts 8 raw bits 2052 Q 1
+new totals seed fibers / local degree rows / tests / prunes / lifts / raw bits / Q [86, 925, 234, 178, 24, 4428, 5]
+label bits 2 states 6 recovery calls 5 valid new 4 infeasible ignored 1
+label bits 8 states 6 recovery calls 5 valid new 4 infeasible ignored 1
+label bits 16 states 6 recovery calls 5 valid new 4 infeasible ignored 1
+label bits 32 states 6 recovery calls 5 valid new 4 infeasible ignored 1
+label bits 64 states 6 recovery calls 5 valid new 4 infeasible ignored 1
+new totals actual Q 30 local PC records 350 tests 50 valid regens 20 infeasible ignored 5

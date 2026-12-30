@@ -1,0 +1,14 @@
+research/atg/continuation/C2961_C2968/A2966/Trace2966.lean:89:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/continuation/C2961_C2968/A2966/Trace2966.lean:111:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/continuation/C2961_C2968/A2966/Trace2966.lean:113:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A2966.checkLoop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2966.checkHistory_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2966.tapeMove_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2966.stepSize_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2966.iterationSize_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

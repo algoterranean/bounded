@@ -1,0 +1,4 @@
+'A2966.checkOrdinaryQ_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2966.actual_first_exists' depends on axioms: [propext, Quot.sound]
+'A2966.ordinary_packet_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
