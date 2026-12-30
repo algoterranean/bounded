@@ -1,0 +1,7 @@
+'ATG.PaperII.SignedPLS2815.bounded_transcript' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SignedPLS2815.complete_iff_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.SignedPLS2815.signed_decides' depends on axioms: [propext]
+'ATG.PaperII.SignedPLS2815.negative_sound' depends on axioms: [propext]
+'ATG.PaperII.SignedPLS2815.negative_complete' depends on axioms: [propext]
+'ATG.PaperII.SignedPLS2815.same_phase_decrease' depends on axioms: [propext]
+'ATG.PaperII.SignedPLS2815.next_phase_decrease' depends on axioms: [propext, Quot.sound]

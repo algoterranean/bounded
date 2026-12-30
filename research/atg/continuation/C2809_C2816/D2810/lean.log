@@ -1,0 +1,7 @@
+'D2810.first_preserved' depends on axioms: [propext, Quot.sound]
+'D2810.first_at_new' depends on axioms: [propext, Quot.sound]
+'D2810.chosen_valid' depends on axioms: [propext]
+'D2810.none_invalid' depends on axioms: [propext]
+'D2810.first_submitted_mem' depends on axioms: [propext]
+'D2810.exact_reply_passes' depends on axioms: [propext, Quot.sound]
+'D2810.clock_budget' depends on axioms: [propext, Quot.sound]

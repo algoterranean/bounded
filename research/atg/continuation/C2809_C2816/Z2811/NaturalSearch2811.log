@@ -1,0 +1,8 @@
+'Z2811.clamp_monotone' does not depend on any axioms
+'Z2811.clamp_preserves' depends on axioms: [propext, Quot.sound]
+'Z2811.iter_standard_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.iter_local_solves' depends on axioms: [propext, Quot.sound]
+'Z2811.iter_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.out_in_equiv' does not depend on any axioms
+'Z2811.eol_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.eol_total' depends on axioms: [propext, Classical.choice, Quot.sound]

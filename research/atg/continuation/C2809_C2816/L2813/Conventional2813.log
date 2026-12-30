@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2781.matrixBound2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sigma2MatrixClosed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.pureSigma2Closed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.purePi2Closed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actual_PA_pureSigma2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actual_PA_purePi2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standard_Sigma2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standard_Pi2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]

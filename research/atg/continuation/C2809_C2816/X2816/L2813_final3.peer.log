@@ -1,0 +1,22 @@
+'ATG.PAResearch.L2781.substF_fixes_bound2813' does not depend on any axioms
+'ATG.PAResearch.L2781.form_closed_standard2813' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.exBounded_truth_proof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.exBounded_standard_complete2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.matrixBound2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sigma2MatrixClosed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.pureSigma2Closed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.purePi2Closed2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actual_PA_pureSigma2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actual_PA_purePi2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standard_Sigma2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.standard_Pi2_2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.positive_proof_equiv2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.negative_proof_equiv2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.PneqNP_positive_nonproof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.PeqNP_negative_nonproof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.ordinary_indep_iff_positive_model2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.ordinary_indep_iff_negative_model2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final three modules emitted temporary independent .olean objects; later obsolete optional draft had been removed, excluded. Separate ProofBridge replay also exit0.
+Conventional2813.olean
+ProofBridge2813.olean
+SigmaCompleteness2813.olean

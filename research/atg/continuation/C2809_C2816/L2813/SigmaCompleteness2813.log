@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.substF_fixes_bound2813' does not depend on any axioms
+'ATG.PAResearch.L2781.form_closed_standard2813' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.exBounded_truth_proof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.exBounded_standard_complete2813' depends on axioms: [propext, Classical.choice, Quot.sound]

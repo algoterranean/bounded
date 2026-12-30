@@ -1,0 +1,15 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2809_C2816/L2813/ProofBridge2813.lean:11:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2809_C2816/L2813/ProofBridge2813.lean:52:24: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2809_C2816/L2813/ProofBridge2813.lean:63:24: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.positive_proof_equiv2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.negative_proof_equiv2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.PneqNP_positive_nonproof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.PeqNP_negative_nonproof2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.ordinary_indep_iff_positive_model2813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.ordinary_indep_iff_negative_model2813' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Z2811.pair_init_feasible' does not depend on any axioms
+'Z2811.pair_next_feasible' does not depend on any axioms
+'Z2811.lex_descent' depends on axioms: [propext, Quot.sound]
+'Z2811.pair_descent' depends on axioms: [propext, Quot.sound]
+'Z2811.pair_local_exact' does not depend on any axioms
+'Z2811.compose_reduction' depends on axioms: [propext, Quot.sound]

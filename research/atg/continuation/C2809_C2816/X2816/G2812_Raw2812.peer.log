@@ -1,0 +1,3 @@
+'ATG.PaperII.Raw2812.exact_forbidden' depends on axioms: [propext]
+'ATG.PaperII.Raw2812.two_place' does not depend on any axioms
+exit=0

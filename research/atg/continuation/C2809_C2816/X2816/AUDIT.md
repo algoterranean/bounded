@@ -1,0 +1,31 @@
+# X2816 independent audit
+
+Fresh pinned Lean 4.26 replays against actual historical/later checked dependencies. Dependent Z and L modules compiled to independent temporary objects. A2814 is auditor's own role, independent R peer replay and mathematical review.
+
+| Role | Independent principal prints | Axiom-free |
+|---|---:|---:|
+| R2809 | 7 | 4 |
+| D2810 | 7 | 0 |
+| Z2811 | 22 | 5 |
+| G2812 | 4 | 1 |
+| L2813 | 18 | 1 |
+| A2814 | 4 | 2 |
+| ROOT2815 | 7 | 0 |
+| Total | 69 | 13 |
+
+All final counted outputs clean ordinary Lean axioms only; no sorryAx. G's first draft Linear failure corrected and independently rerun. L's final three modules all independently compiled, with all 18 clean reports and independent temporary .olean outputs; the later optional draft was deliberately removed by author, resulting in missing-file diagnostics after the three final modules. Only final three counted, separate ProofBridge replay exit0. Audit log L2813_final3.peer.log records selected final 18, raw stale optional-file diagnostics uncounted.
+
+Independent actual controls: R 288 genuine old same-shape YES/NO challenge-packet tests; G 74 exact formal coefficient sums over F2/F3, degree≤6, four restricted constant-one contradictions; separate completed actual fast fixture 24 raw component assignment checks, four saturating interface rows, original raw 1162 bits, actual ER 151839/1565 records and EF 8668057 bits accepted, tamper rejected. Larger triangle end-to-end run is not counted, consistent with author scope.
+
+## Mathematical scope
+
+- R: actual finite DAG backward root cone pruning preserves all retained term values by causal induction; cuts through exact numeric binary length metadata and certified small-output content projections produce explicit decoder on hypothetical summaries. No guarantee every winning source meets cut. Exact semantic dependence undecidability reduction uses bounded-stop TM simulation and genuine same-shaped replies; semantic deletion reduction for fixed e_NO valid, unrestricted deletion conditional on existence of an actual global winning source. No inference general proof nonexistence.
+- D: actual first-context repeat witness descent sufficient; new formula selection can inspect full old histories. Replay recursively only earlier first-match stages, so genuine finite well-founded construction. Sublinear summaries times finite source polynomial overhead fit degree d; repeated positive challenges would violate first list invalidity. Explicit restriction not derived for arbitrary proofs, no ambient global UNSAT or independent ordinary D model.
+- Z: PLS transfer preorder via actual two-stage local cost composition and known Turing closure. ITER/EOL finite natural search kernels valid under actual function interface; hardness ITER∉FP, EOL∉PLS explicit not inferred P≠NP. Two-coordinate switched native systems exact reverse subset p-simulation in A and B; PLS only B, size equivalence all; prior Messner lattice not claimed new. Higher Π_k-PLS converse over true universal-open U needs genuine bounded quantified validity proof not automatic.
+- G: disjoint private field variables range over entire residues (invalid binary patterns forbidden), Boolean common interface. Left-null linear combinations yield exact affine projection; nonzero coefficient constant after incompatible interface restriction is actual same-characteristic low-degree PC refutation. Different assignments can use different primes; combining interface clauses is ordinary ER/EF, not one cross-field PC derivation. Actual coefficient interpolation identity valid multilinear polynomial identity, no modular cancellation assumption. No arbitrary Gaussian→EF object compiler or single-field transfer lower bound claimed.
+- L: literal closed normal form Σ₂ ordinary PA_TDec and Π₂ negation with exact all-PA-model equivalence and standard P=NP/P≠NP. Verified Σ₁ completeness actual Hilbert syntax for closed existential block over literal bounded matrix, proof bridge conditional named HilbertComplete2805. One-sided soundness nonproof of false polarity and opposite-truth model characterization, no such model constructed. Fixed standard code/degree true failure provable under P≠NP via verified Σ₁ completeness/external specialization, not new checked aggregate endpoint or uniform PA theorem. Three clean modules only.
+- A: CK Definition6.7/Theorem6.8 exact prefix-advice EF extension, not plain EF or arbitrary advised pps. Polynomial-advice native assertion implies circuit correctness given stipulated object operational interfaces. No such CK advised system pbounded is stronger assumption than plain EF nonpbound. KPT minimal prefix actual assignment specialization and polynomial EF proof-size transfer diagnose necessary hard strict prefixes if EF nonpbound and hypothetical native proof. Diagonal log-summary circuit factorization with explicit EF proofs suffices to eliminate candidate dependence; no general factorization. Independent R peer verifies four actual checks, scopes.
+- ROOT: exact ordinary Comp_P iff pbounded+P=NP (U/S₂¹+U), pbounded+SAT≤dec PLS (T₂¹+U), pbounded only (U_b). Pointwise pbounded entails NP=coNP. SAT≤dec PLS means all locally optimal solutions have truthful sign, not ordinary P computation. PLS closure gives actual SAT-assisted prefix witness/proof reconstruction; forward finite true universal axioms discharged before external Parikh/Buss–Krajíček. New higher bounded T threshold reviewed: T standard-sound all axioms bounded, extends T₂¹+U; Parikh gives object polynomial bound on signed SAT solutions and Σ₁ᵇ induction on explicit polynomial-size query transcript, final valid transcript→R witness true-open axiom for each true TFNP relation. Thus T proves Comp_P iff P pbounded and T proves all TFNP totalities; some proved Comp_P iff NP=coNP and that theory condition. Does not apply to PA or arbitrary full unbounded axioms; no actual D inference.
+
+All statements remain restricted to their exact verifier/coding/interface; no new unrestricted ordinary P vs NP independence. No BRCP/paid marker, no public push.
+All seven source manifests passed (R5 D3 Z8 G10 L9 A3 ROOT3). Distinct principal counts 69 /13 free. Uncounted mutable larger G run and obsolete optional L tail diagnostics excluded from sealed audit.

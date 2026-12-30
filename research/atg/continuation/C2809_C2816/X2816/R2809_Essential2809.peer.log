@@ -1,0 +1,8 @@
+'R2809.true_two_witnesses' does not depend on any axioms
+'R2809.actual_sat_and_unsat' does not depend on any axioms
+'R2809.actual_distinct' does not depend on any axioms
+'R2809.dependence_iff' depends on axioms: [propext]
+'R2809.all_d_independent_iff' depends on axioms: [propext]
+'R2809.deletion_iff' depends on axioms: [propext]
+'R2809.prune_cone' does not depend on any axioms
+exit=0

@@ -1,0 +1,23 @@
+'Z2811.pair_init_feasible' does not depend on any axioms
+'Z2811.pair_next_feasible' does not depend on any axioms
+'Z2811.lex_descent' depends on axioms: [propext, Quot.sound]
+'Z2811.pair_descent' depends on axioms: [propext, Quot.sound]
+'Z2811.pair_local_exact' does not depend on any axioms
+'Z2811.compose_reduction' depends on axioms: [propext, Quot.sound]
+'Z2811.clamp_monotone' does not depend on any axioms
+'Z2811.clamp_preserves' depends on axioms: [propext, Quot.sound]
+'Z2811.iter_standard_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.iter_local_solves' depends on axioms: [propext, Quot.sound]
+'Z2811.iter_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.out_in_equiv' does not depend on any axioms
+'Z2811.eol_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.eol_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2811.request_roundtrip' depends on axioms: [propext, Quot.sound]
+'Z2811.special_input' depends on axioms: [propext, Quot.sound]
+'Z2811.switch_sound' depends on axioms: [propext, Quot.sound]
+'Z2811.switch_complete' depends on axioms: [propext]
+'Z2811.subset_transfer' depends on axioms: [propext]
+'Z2811.missing_first_extract' depends on axioms: [propext, Quot.sound]
+'Z2811.missing_second_extract' depends on axioms: [propext, Quot.sound]
+'Z2811.first_search_transfer' depends on axioms: [propext]
+exit=0

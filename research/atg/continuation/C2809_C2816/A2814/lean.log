@@ -1,0 +1,4 @@
+'ATG.PaperII.KPTPrefix2814.prefix_specialize' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.KPTPrefix2814.diagonal_select' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.KPTPrefix2814.all_decoded_invalid' does not depend on any axioms
+'ATG.PaperII.KPTPrefix2814.diagonal_negative' does not depend on any axioms
