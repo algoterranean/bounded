@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.controlRankExact2997' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rankAreaI2997' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rankHeaderExact2997' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.controlRankIrrelevant2997' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.completeShiftGrid2997' depends on axioms: [propext, Classical.choice, Quot.sound]

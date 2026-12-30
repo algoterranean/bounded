@@ -1,0 +1,5 @@
+'A2998.degree_length' depends on axioms: [propext]
+'A2998.reverseDegree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.reverse_raw_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.forward_raw_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

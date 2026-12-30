@@ -1,0 +1,4 @@
+'A2998.reply_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.nativeQ_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.nativeQ_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.nativeQ_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

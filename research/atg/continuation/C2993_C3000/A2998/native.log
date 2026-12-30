@@ -1,0 +1,5 @@
+'A2998.checked_rows_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.rows_to_trace' depends on axioms: [propext, Quot.sound]
+'A2998.signedNative_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.packed_recode' depends on axioms: [propext, Quot.sound]
+'A2998.signedNative_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

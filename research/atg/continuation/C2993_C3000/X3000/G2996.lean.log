@@ -1,0 +1,4 @@
+'ATG.IndependentComp2996.compensation_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.IndependentComp2996.no_lift_forces_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.IndependentComp2996.accepted_in_union' does not depend on any axioms
+'ATG.IndependentComp2996.count_bound' depends on axioms: [propext, Quot.sound]

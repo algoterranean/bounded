@@ -1,0 +1,40 @@
+import NativeStateSix2949
+import PaperINativeSATCode
+namespace ATG.PaperII.NativeStateSix2949
+open PaperI.NativeSATCode PaperI.Native ATG.PaperII.PCMDecisionCounter
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 40000
+
+def carryRow2997(a:Nat):Nat:=6*972+(a*243+2*81)
+
+-- All four actual input symbols, all eleven native action columns.
+theorem carryRowBound2997(a:Nat)(ha:a<4):
+    carryRow2997 a<nativeCode.rows.length:=by
+  change carryRow2997 a<((List.range (spec.q*972)).map _).length
+  rw [List.length_map,List.length_range]
+  change carryRow2997 a<66*972
+  unfold carryRow2997
+  omega
+
+theorem carryRowExact2997(a:Nat)(ha:a<4):
+    nativeCode.rows.getD (carryRow2997 a) (defaultRow nativeCode.q)=
+      ⟨6,[1,0,0,0,0,1,2,1,1,1,1]⟩:=by
+  change ((List.range (spec.q*972)).map
+      (fun j=>row spec (j/972) (j%972/243) (j%972%243/81))).getD (carryRow2997 a) _=_
+  have hb:carryRow2997 a<spec.q*972:=by
+    change carryRow2997 a<66*972
+    unfold carryRow2997
+    omega
+  rw [List.getD_eq_getElem?_getD,List.getElem?_map,List.getElem?_range hb]
+  simp only [Option.map_some,Option.getD_some]
+  have h1:carryRow2997 a/972=6:=by unfold carryRow2997;omega
+  have h2:carryRow2997 a%972/243=a:=by unfold carryRow2997;omega
+  have h3:carryRow2997 a%972%243/81=2:=by unfold carryRow2997;omega
+  rw [h1,h2,h3]
+  unfold row
+  change (let r:=action 6 a 2; ⟨r.dest,[r.write,0,0,0,0,r.inputMove,r.workMove,1,1,1,1]⟩)=_
+  rw [state6True2949]
+
+#print axioms carryRowBound2997
+#print axioms carryRowExact2997
+end ATG.PaperII.NativeStateSix2949

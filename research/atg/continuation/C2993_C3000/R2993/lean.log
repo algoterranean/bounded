@@ -1,0 +1,4 @@
+'R2993.either_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2993.joint_count' depends on axioms: [propext, Quot.sound]
+'R2993.one_half' depends on axioms: [propext, Quot.sound]
+'R2993.randomized_choice_bound' depends on axioms: [propext, Quot.sound]

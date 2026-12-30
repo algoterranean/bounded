@@ -1,0 +1,8 @@
+research/atg/continuation/C2993_C3000/A2998/RawFields2998.lean:19:80: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵h̵]̵ ̵at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A2990.raw_accepted_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.Pass2994.timely_valid_sign' does not depend on any axioms
+'ATG.Pass2994.timeout_fails' does not depend on any axioms
+'ATG.Pass2994.negative_dummy_timely' does not depend on any axioms
+'ATG.Pass2994.unary_cap_min' depends on axioms: [propext, Quot.sound]

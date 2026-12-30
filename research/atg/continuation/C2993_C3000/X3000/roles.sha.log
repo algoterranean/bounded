@@ -1,0 +1,54 @@
+===R2993
+NOTE.md: OK
+IndependentSplit2993.lean: OK
+lean.log: OK
+split_fixture.py: OK
+controls.log: OK
+===D2994
+NOTE.md: OK
+Pass2994.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===Z2995
+FiniteWitness2995.lean: OK
+lean.log: OK
+NOTE.md: OK
+replay.sh: OK
+===G2996
+IndependentComp2996.lean: OK
+controls.py: OK
+NOTE.md: OK
+lean.log: OK
+controls.log: OK
+===L2997
+RankGrid2997.lean: OK
+Shape2997.lean: OK
+ShiftWhole2997.lean: OK
+RankGrid2997.log: OK
+Shape2997.log: OK
+ShiftWhole2997.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+===A2998
+HullBridge2998.lean: OK
+NOTE.md: OK
+NativeFields2998.lean: OK
+NativeOuter2998.lean: OK
+OldField2998.lean: OK
+RawFields2998.lean: OK
+Recode2998.lean: OK
+hull.log: OK
+native.log: OK
+old.log: OK
+outer.log: OK
+raw.log: OK
+recode.log: OK
+replay.sh: OK
+===ROOT2999
+NOTE.md: OK
+FixedDegree2999.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK

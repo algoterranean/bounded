@@ -1,0 +1,13 @@
+research/atg/continuation/C2993_C3000/ROOT2999/FixedDegree2999.lean:23:68: warning: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵,̵N̵a̵t̵.̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FixedDegree2999.physical_bound' depends on axioms: [propext, Quot.sound]
+'FixedDegree2999.fixed_cap_size' depends on axioms: [propext, Quot.sound]
+'FixedDegree2999.always_yes_reduction' does not depend on any axioms
+'FixedDegree2999.genuine_w_sign_only' depends on axioms: [propext]
+'FixedDegree2999.always_false_refuter' depends on axioms: [propext]
+exit=0

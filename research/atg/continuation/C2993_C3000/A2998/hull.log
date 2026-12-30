@@ -1,0 +1,2 @@
+'A2998.old_to_typed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2998.old_typed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

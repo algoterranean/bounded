@@ -1,0 +1,4 @@
+VERIFIED RUP proof.json records 750 extensions 0 rup 750 taut 0 explicit binary resolutions 1498 weakenings 0
+VERIFIED EXPANDED expanded.json records 1498 clauses 4007
+target raw bits 530841 actual physical elapsed 7 7 gate vars 185
+{'target_factor': 1, 'hidden_factor': 1, 'bad_law': 1, 'constant_lift_proof_records': 750, 'actual_NO_dummy': 1, 'actual_YES': 1, 'repeat_NO_failure': 1}

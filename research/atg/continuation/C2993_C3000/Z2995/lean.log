@@ -1,0 +1,4 @@
+'FiniteWitness2995.unique_bit' does not depend on any axioms
+'FiniteWitness2995.vacuous_bits' does not depend on any axioms
+'FiniteWitness2995.reconstruct' does not depend on any axioms
+'FiniteWitness2995.finite_good_implies_success' depends on axioms: [propext, Classical.choice, Quot.sound]

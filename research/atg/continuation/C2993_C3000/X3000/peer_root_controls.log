@@ -1,0 +1,7 @@
+clauses=0 raw_bits=0 counter_values=1 time=4 trace_bits=485 actual_Q=pass
+clauses=1 raw_bits=24 counter_values=2 time=32 trace_bits=17601 actual_Q=pass
+clauses=2 raw_bits=48 counter_values=4 time=64 trace_bits=67385 actual_Q=pass
+clauses=3 raw_bits=72 counter_values=8 time=104 trace_bits=174345 actual_Q=pass
+clauses=4 raw_bits=96 counter_values=16 time=160 trace_bits=406409 actual_Q=pass
+fixed physical native states 9 literal code bits 227459
+exit=0
