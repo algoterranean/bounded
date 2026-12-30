@@ -1,0 +1,2 @@
+'A3174.old_literal_edge' depends on axioms: [propext]
+'A3174.old_clause_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.Pad3170.pad_row_shape' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.pad_slice_shape' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.matrix_unit_capacity' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.equalize_row_defect' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.equalize_slice_defect' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.equalized_defect' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.diagonal_defect' depends on axioms: [propext, Quot.sound]
+'ATG.Pad3170.integer_relative_bound' does not depend on any axioms

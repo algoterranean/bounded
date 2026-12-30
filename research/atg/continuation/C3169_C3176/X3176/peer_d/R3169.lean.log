@@ -1,0 +1,7 @@
+'Latch3169.length_latch' depends on axioms: [propext]
+'Latch3169.false_count_latch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latch3169.unique_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latch3169.allpass_latch' depends on axioms: [propext, Quot.sound]
+'Latch3169.latch_critical' depends on axioms: [propext]
+'Latch3169.splice_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latch3169.critical_others_pass' depends on axioms: [propext]

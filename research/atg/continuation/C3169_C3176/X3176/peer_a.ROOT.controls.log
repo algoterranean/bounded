@@ -1,0 +1,23 @@
+n 4 rank threshold 5 pair orbits 1 binary lower 6 binary explicit upper 6 remaining diagonal slots 1 literal polynomial restriction rows 124
+n 5 rank threshold 6 pair orbits 1 binary lower 7 binary explicit upper 7 remaining diagonal slots 2 literal polynomial restriction rows 215
+n 6 rank threshold 7 pair orbits 1 binary lower 8 binary explicit upper 8 remaining diagonal slots 3 literal polynomial restriction rows 342
+n 7 rank threshold 8 pair orbits 1 binary lower 9 binary explicit upper 9 remaining diagonal slots 4 literal polynomial restriction rows 511
+n 8 rank threshold 9 pair orbits 1 binary lower 10 binary explicit upper 10 remaining diagonal slots 5 literal polynomial restriction rows 728
+n 8 rank threshold 9 pair orbits 2 binary lower 10 binary explicit upper 11 remaining diagonal slots 2 literal polynomial restriction rows 728
+n 9 rank threshold 10 pair orbits 1 binary lower 11 binary explicit upper 11 remaining diagonal slots 6 literal polynomial restriction rows 999
+n 9 rank threshold 10 pair orbits 2 binary lower 11 binary explicit upper 12 remaining diagonal slots 3 literal polynomial restriction rows 999
+n 10 rank threshold 11 pair orbits 1 binary lower 12 binary explicit upper 12 remaining diagonal slots 7 literal polynomial restriction rows 1330
+n 10 rank threshold 11 pair orbits 2 binary lower 12 binary explicit upper 13 remaining diagonal slots 4 literal polynomial restriction rows 1330
+n 11 rank threshold 12 pair orbits 1 binary lower 13 binary explicit upper 13 remaining diagonal slots 8 literal polynomial restriction rows 1727
+n 11 rank threshold 12 pair orbits 2 binary lower 13 binary explicit upper 14 remaining diagonal slots 5 literal polynomial restriction rows 1727
+n 12 rank threshold 13 pair orbits 1 binary lower 14 binary explicit upper 14 remaining diagonal slots 9 literal polynomial restriction rows 2196
+n 12 rank threshold 13 pair orbits 3 binary lower 14 binary explicit upper 16 remaining diagonal slots 3 literal polynomial restriction rows 2196
+n 13 rank threshold 14 pair orbits 1 binary lower 15 binary explicit upper 15 remaining diagonal slots 10 literal polynomial restriction rows 2743
+n 13 rank threshold 14 pair orbits 3 binary lower 15 binary explicit upper 17 remaining diagonal slots 4 literal polynomial restriction rows 2743
+n 14 rank threshold 15 pair orbits 1 binary lower 16 binary explicit upper 16 remaining diagonal slots 11 literal polynomial restriction rows 3374
+n 14 rank threshold 15 pair orbits 3 binary lower 16 binary explicit upper 18 remaining diagonal slots 5 literal polynomial restriction rows 3374
+n 15 rank threshold 16 pair orbits 1 binary lower 17 binary explicit upper 17 remaining diagonal slots 12 literal polynomial restriction rows 4095
+n 15 rank threshold 16 pair orbits 3 binary lower 17 binary explicit upper 19 remaining diagonal slots 6 literal polynomial restriction rows 4095
+n 16 rank threshold 17 pair orbits 1 binary lower 18 binary explicit upper 18 remaining diagonal slots 13 literal polynomial restriction rows 4912
+n 16 rank threshold 17 pair orbits 4 binary lower 19 binary explicit upper 21 remaining diagonal slots 4 literal polynomial restriction rows 4912
+actual positive/negative defect-one tensors 35 binary mode/rescale permutation controls 35 all paid Kruskal minorizations 2418 max paid extension bits 1633

@@ -1,0 +1,4 @@
+'ATG.Defect3172.interp_product' depends on axioms: [propext, Quot.sound]
+'ATG.Defect3172.tree_identity' depends on axioms: [propext]
+'ATG.Defect3172.active_block' depends on axioms: [propext]
+'ATG.Defect3172.assembly' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+actual SAT split raw 0 old (48, 48, 49) 80 square 50 82 padded 132 164 abs defect 32 dense bits 2299968 relative quarter True F2 SAT True
+actual SAT split raw 6 old (69, 69, 72) 117 square 73 121 padded 194 242 abs defect 48 dense bits 7301384 relative quarter True F2 SAT False
+actual SAT split raw 15 old (93, 93, 98) 159 square 99 165 padded 101 167 abs defect 66 dense bits 1030301 relative quarter False F2 SAT True
+actual SAT split raw 30 old (126, 126, 133) 216 square 134 224 padded 136 226 abs defect 90 dense bits 2515456 relative quarter False F2 SAT False
+actual SAT split raw 45 old (150, 150, 159) 258 square 160 268 padded 162 270 abs defect 108 dense bits 4251528 relative quarter False F2 SAT True
+square equalization GF4 transports 5 F2 positive 3 standard F2 negative 2 mixed pivot corrections 10 opposite shape actual (6, 6, 6) max dense bits 7301384 relative metric arithmetic only 60

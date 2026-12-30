@@ -1,0 +1,8 @@
+'ATG.Identifiable3175.full_support_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Identifiable3175.omitted_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Identifiable3175.omitted_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Identifiable3175.normalized_term_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Identifiable3175.orbit_pair' depends on axioms: [propext, Quot.sound]
+'ATG.Identifiable3175.trace_binary_pair' depends on axioms: [propext, Quot.sound]
+'ATG.Identifiable3175.diagonal_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Identifiable3175.kruskal_circuit_budget' depends on axioms: [propext, Quot.sound]

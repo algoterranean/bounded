@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.firstRecordExact3173' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.terminalEarlierObstruction3173' depends on axioms: [propext, Classical.choice, Quot.sound]

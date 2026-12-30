@@ -1,0 +1,9 @@
+exact rank detector 6 1 GF4 rank 7 binary rank 8 block rank 10
+exact rank detector 8 2 GF4 rank 9 binary rank 11 block rank 14
+exact rank detector 10 3 GF4 rank 11 binary rank 14 block rank 18
+exact rank detector 12 4 GF4 rank 13 binary rank 17 block rank 22
+exact rank detector 14 5 GF4 rank 15 binary rank 20 block rank 26
+exact rank detector 16 6 GF4 rank 17 binary rank 23 block rank 30
+exact rank detector 18 7 GF4 rank 19 binary rank 26 block rank 34
+exact rank detector 20 8 GF4 rank 21 binary rank 29 block rank 38
+exact block rank lower/upper controls 36

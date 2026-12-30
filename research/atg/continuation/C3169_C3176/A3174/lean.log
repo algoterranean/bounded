@@ -1,0 +1,6 @@
+'A3174.seen_append' depends on axioms: [propext]
+'A3174.paste_left' depends on axioms: [propext, Quot.sound]
+'A3174.paste_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3174.unseen_false' depends on axioms: [propext, Quot.sound]
+'A3174.active_flags_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3174.frontier_merge' depends on axioms: [propext, Classical.choice, Quot.sound]

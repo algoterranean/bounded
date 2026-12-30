@@ -1,0 +1,13 @@
+actual raw bounded comparisons 700 positive 316 negative 384 actual Val witnesses 316 malformed 4 max chosen width 4
+path 15 raw bits 1848 SAT True stats ('frontier', 2, 2, 2, 168, 3)
+cycle 15 raw bits 1980 SAT False stats ('frontier', 3, 3, 4, 174, 3)
+path 40 raw bits 10998 SAT True stats ('frontier', 2, 2, 2, 468, 3)
+cycle 40 raw bits 11280 SAT True stats ('frontier', 3, 3, 4, 476, 3)
+path 81 raw bits 42240 SAT True stats ('frontier', 2, 2, 2, 960, 3)
+cycle 81 raw bits 42768 SAT False stats ('frontier', 3, 3, 4, 966, 3)
+dual 12 raw bits 624 SAT True stats ('frontier', 3, 12, 3, 121, 5)
+dual 64 raw bits 13260 SAT True stats ('frontier', 3, 64, 3, 693, 5)
+dual 128 raw bits 51084 SAT True stats ('frontier', 3, 128, 3, 1397, 5)
+components 12 raw bits 684 SAT True stats ('frontier', 2, 12, 2, 72, 3)
+components 44 raw bits 6732 SAT True stats ('frontier', 2, 44, 2, 264, 3)
+preprocess-conflict 100 raw bits 32106 SAT False stats ('unit-conflict', 0, 0, 0, 0)

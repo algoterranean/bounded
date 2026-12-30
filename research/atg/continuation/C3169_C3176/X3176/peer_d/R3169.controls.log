@@ -1,0 +1,9 @@
+literal critical prefix 1 raw 15 elapsed 109 outer bits 392448
+literal critical prefix 2 raw 15 elapsed 109 outer bits 392448
+literal critical prefix 1 raw 15 elapsed 70 outer bits 170694
+literal critical prefix 2 raw 15 elapsed 70 outer bits 170694
+literal critical prefix 1 raw 27 elapsed 121 outer bits 481968
+literal critical prefix 2 raw 27 elapsed 121 outer bits 481968
+literal critical prefix 1 raw 33 elapsed 305 outer bits 2899724
+literal critical prefix 2 raw 33 elapsed 305 outer bits 2899724
+actual outer Q checks 108 exact latch controls 1023

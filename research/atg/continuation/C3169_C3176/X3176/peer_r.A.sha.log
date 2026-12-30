@@ -1,0 +1,11 @@
+NOTE.md: OK
+Frontier3174.lean: OK
+Actual3174.lean: OK
+Clock3174.lean: OK
+frontier.py: OK
+controls.py: OK
+replay.sh: OK
+lean.log: OK
+actual.log: OK
+clock.log: OK
+controls.log: OK

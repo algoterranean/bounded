@@ -1,0 +1,7 @@
+orbit check code nullity 2 columns 15 mode 13 exact Kruskal 11 kernel words 15 paired orbits 6
+actual orbit-code binary dense bits 2197 supplied GF4 word bits 1171 three-mode kernel-word checks 45
+orbit check code nullity 3 columns 63 mode 60 exact Kruskal 47 kernel words 63 paired orbits 28
+actual defect-one kernel certificate 4 1 (4, 4, 4) 9
+actual defect-one kernel certificate 8 2 (8, 8, 8) 9
+actual defect-one kernel certificate 12 3 (12, 12, 12) 9
+actual defect-one kernel certificate 16 4 (16, 16, 16) 9

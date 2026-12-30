@@ -1,0 +1,10 @@
+e 2 field degrees (3,) relative degrees [3] rank 5 dense bits 27 paid factor bits 91
+e 3 field degrees (5,) relative degrees [5] rank 9 dense bits 125 paid factor bits 406
+e 3 field degrees (4,) relative degrees [4] rank 7 dense bits 64 paid factor bits 253
+e 4 field degrees (6,) relative degrees [3] rank 10 dense bits 216 paid factor bits 721
+e 3 field degrees (2, 3, 4) relative degrees [2, 1, 4] rank 13 dense bits 729 paid factor bits 1054
+e 2 field degrees (1, 2, 3, 6) relative degrees [1, 1, 3, 3] rank 18 dense bits 1728 paid factor bits 1297
+e 2 field degrees (3, 3) relative degrees [3, 3] rank 10 dense bits 216 paid factor bits 361
+e 5 field degrees (6, 4) relative degrees [6, 4] rank 18 dense bits 1000 paid factor bits 2701
+e 3 field degrees (1, 5) relative degrees [1, 5] rank 10 dense bits 216 paid factor bits 541
+exact CRT+interpolation cases 9 binary-coordinate rank controls 8642 actual CP checks 18 max packet bits 2701
