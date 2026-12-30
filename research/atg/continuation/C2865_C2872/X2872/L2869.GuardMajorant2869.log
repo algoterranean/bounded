@@ -1,0 +1,19 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/GuardMajorant2869.lean:26:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/GuardMajorant2869.lean:49:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/GuardMajorant2869.lean:52:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/GuardMajorant2869.lean:59:27: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/GuardMajorant2869.lean:67:29: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.leastGraphModel2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastTotalRel2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.leastGraphTotal2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.guardExtract2869' depends on axioms: [propext, Classical.choice, Quot.sound]

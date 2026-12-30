@@ -1,0 +1,7 @@
+native prism proof 9 width 5 additions 71 records 86 raw/ER/EF 1792 6288 499968
+prism 3 macrosteps 45 max distinct support 58 max temporary multiplicity 8 final count 1
+native prism proof 9 width 5 additions 71 records 90 raw/ER/EF 1873 6620 532486
+prism 3 macrosteps 45 max distinct support 58 max temporary multiplicity 8 final count 1
+native prism proof 12 width 5 additions 111 records 125 raw/ER/EF 2905 10287 848368
+prism 4 macrosteps 78 max distinct support 66 max temporary multiplicity 8 final count 1
+backwards commutation comparisons 8064 and 40 arbitrary-order exact final-singleton controls

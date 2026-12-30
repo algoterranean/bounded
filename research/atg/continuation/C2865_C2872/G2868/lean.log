@@ -1,0 +1,8 @@
+'ATG.DP2868.resolution_gamma' depends on axioms: [propext, Quot.sound]
+'ATG.DP2868.sum_resolution' depends on axioms: [propext, Quot.sound]
+'ATG.DP2868.cleanup_positive' depends on axioms: [propext, Quot.sound]
+'ATG.DP2868.cleanup_negative' depends on axioms: [propext]
+'ATG.DP2868.cleanup_taut' depends on axioms: [propext, Quot.sound]
+'ATG.DP2868.cleanup_linear' depends on axioms: [propext]
+'ATG.DP2868.pair_unique' does not depend on any axioms
+'ATG.DP2868.projected_forbidden' depends on axioms: [propext]

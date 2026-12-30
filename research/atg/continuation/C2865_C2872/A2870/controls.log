@@ -1,0 +1,6 @@
+symbolic obligation skeleton 2 ER records 12 raw/ER/EF bits 589 519 22105
+symbolic obligation skeleton 4 ER records 22 raw/ER/EF bits 1573 1095 44921
+symbolic obligation skeleton 8 ER records 42 raw/ER/EF bits 4909 2399 94685
+actual gate CNF False root count 2 prefix values 31 raw Val checks 80
+actual gate CNF True root count 0 prefix values 31 raw Val checks 80
+single Boolean prefix tampering probability 1 101

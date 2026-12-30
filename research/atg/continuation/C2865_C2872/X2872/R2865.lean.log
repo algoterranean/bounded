@@ -1,0 +1,15 @@
+'R2865.resolution_sound' depends on axioms: [propext, Quot.sound]
+'R2865.derivation_sound' depends on axioms: [propext, Quot.sound]
+'R2865.some_side_unsat' depends on axioms: [propext, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/R2865/ListSplit2865.lean:145:7: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2865.shrink_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2865.resolve_side' depends on axioms: [propext]
+'R2865.pivot_side' does not depend on any axioms
+'R2865.isolate_deriv' depends on axioms: [propext]
+'R2865.isolate_empty' depends on axioms: [propext]
+'R2865.erase_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2865.expand_cover' depends on axioms: [propext, Quot.sound]
+'R2865.initial_cover' depends on axioms: [propext]
+'R2865.final_cover' depends on axioms: [propext]

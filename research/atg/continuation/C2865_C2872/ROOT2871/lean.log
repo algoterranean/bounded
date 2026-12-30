@@ -1,0 +1,4 @@
+'ATG.Perfect2871.exact' does not depend on any axioms
+'ATG.Perfect2871.exactResponse' does not depend on any axioms
+'ATG.Perfect2871.exactAlong' depends on axioms: [propext]
+'ATG.Perfect2871.countZeroCertificate' does not depend on any axioms

@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2865_C2872/L2869/BoxGuard2869.lean:69:26: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2781.boxModel2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.boxAll2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.guardEquivBox2869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalFiniteGuardCriterion2869' depends on axioms: [propext, Classical.choice, Quot.sound]

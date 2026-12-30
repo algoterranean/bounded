@@ -1,0 +1,3 @@
+'Z2867.seed_agree' depends on axioms: [propext, Quot.sound]
+'Z2867.rejecting_seed_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.perfect_accept_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

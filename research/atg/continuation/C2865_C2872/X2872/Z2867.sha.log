@@ -1,0 +1,10 @@
+CountCertificate2867.lean: OK
+FiniteSeed2867.lean: OK
+RejectDAG2867.lean: OK
+CountCertificate2867.log: OK
+FiniteSeed2867.log: OK
+RejectDAG2867.log: OK
+controls.log: OK
+controls.py: OK
+NOTE.md: OK
+replay.sh: OK

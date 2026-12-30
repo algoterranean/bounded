@@ -1,0 +1,6 @@
+'Z2867.eval_preserve' depends on axioms: [propext, Quot.sound]
+'Z2867.value_congr' depends on axioms: [propext, Quot.sound]
+'Z2867.eval_satisfies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.eval_fixed_of_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.reject_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.reject_raw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

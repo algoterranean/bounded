@@ -1,0 +1,8 @@
+'Z2867.graph_sound' depends on axioms: [propext, Quot.sound]
+'Z2867.lower_sound' depends on axioms: [propext]
+'Z2867.upper_sound' depends on axioms: [propext]
+'Z2867.graph_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.threshold_size' depends on axioms: [propext]
+'Z2867.count_graph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2867.threshold_ge_iff' depends on axioms: [propext]
+'Z2867.threshold_lt_iff' depends on axioms: [propext]
