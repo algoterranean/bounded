@@ -1,0 +1,7 @@
+actual strict H projection 145 vars 190 clauses 141 R macros final distinct 16 maximum support 189 max multiplicity bits 24 Boolean checks 16 minus1 eval 16777216 low square 0
+actual strict H projection 579 vars 766 clauses 573 R macros final distinct 64 maximum support 765 max multiplicity bits 96 Boolean checks 64 minus1 eval 79150800701934784097130872836 low square 4
+weighted-square interpolation 2 vertices 5 distinct points, #IS 3
+weighted-square interpolation 3 vertices 7 distinct points, #IS 5
+matching selector-first cleaned support 1 edges per copy 16 distinct expected 16
+matching selector-first cleaned support 2 edges per copy 256 distinct expected 256
+matching selector-first cleaned support 3 edges per copy 4096 distinct expected 4096

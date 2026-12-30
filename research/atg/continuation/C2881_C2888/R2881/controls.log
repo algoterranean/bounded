@@ -1,0 +1,18 @@
+one outputs 1 menu 1 proof DAG 26 pruned 2 restricted lines 22 actual raw U bits 678
+two-equal outputs 2 menu 2 proof DAG 133 pruned 4 restricted lines 135 actual raw U bits 5319
+three outputs 3 menu 3 proof DAG 179 pruned 1 restricted lines 31 actual raw U bits 8100
+two-proj-hidden outputs 2 menu 2 proof DAG 90 pruned 2 restricted lines 55 actual raw U bits 3960
+empty-valid outputs 0 menu 2 proof DAG 42 pruned 2 restricted lines 38 actual raw U bits 2484
+native raw checks 45 proof lines 470 pruned prefixes 11 checked restricted lines 281 raw U bits 20541
+PHP fixture K 1 U/FPHP raw bits 204 60 original/projected lines 12 6
+PHP fixture K 2 U/FPHP raw bits 2358 468 original/projected lines 78 25
+PHP fixture K 3 U/FPHP raw bits 13848 2040 original/projected lines 290 83
+real first-repeat K 2 native E/F/G bits 1524154 54 78 F/G elapsed 56 56 Q controls 9
+real first-repeat K 3 native E/F/G bits 3907576 132 156 F/G elapsed 134 134 Q controls 17
+new literal raw checks 6 U/FPHP raw bits 18978 original/projected proof lines 380 114 real Q checks 26
+K 2 seed width 1 U_seed actual raw bits 798 proof DAG 35 menu size 2 restricted lines 44
+K 3 seed width 2 U_seed actual raw bits 1962 proof DAG 69 menu size 4 restricted lines 264
+K 4 seed width 2 U_seed actual raw bits 3270 proof DAG 107 menu size 4 restricted lines 536
+K 5 seed width 3 U_seed actual raw bits 5793 proof DAG 163 menu size 8 restricted lines 2090
+K 8 seed width 3 U_seed actual raw bits 14514 proof DAG 355 menu size 8 restricted lines 7072
+new raw checks 31 U_seed bits 26337 proof lines 729 restricted lines 10006 actual extracted-menu Q checks 14

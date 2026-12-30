@@ -1,0 +1,5 @@
+'ATG.PaperII.Range2886.lift_sum' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Range2886.range_of_verified' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Range2886.sum_of_verified' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Range2886.zero_along' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Range2886.verified_rejects_raw' depends on axioms: [propext, Quot.sound]

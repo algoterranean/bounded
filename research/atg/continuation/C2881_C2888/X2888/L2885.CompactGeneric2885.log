@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.compactProofSize2885' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.genericLinear2885' depends on axioms: [propext, Quot.sound]

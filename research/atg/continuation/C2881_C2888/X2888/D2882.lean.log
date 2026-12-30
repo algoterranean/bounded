@@ -1,0 +1,5 @@
+'D2882.descendant_bound' does not depend on any axioms
+'D2882.total_descendant_bound' depends on axioms: [propext, Quot.sound]
+'D2882.unique_singleton_path' depends on axioms: [propext]
+'D2882.nonunit_taut' depends on axioms: [propext, Quot.sound]
+'D2882.unit_resolvent' depends on axioms: [propext]

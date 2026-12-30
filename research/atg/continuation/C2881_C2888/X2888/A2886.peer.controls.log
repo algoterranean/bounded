@@ -1,0 +1,7 @@
+native raw 15 n 1 root 1 prefix states 3
+native raw 15 n 1 root 1 prefix states 3
+native raw 30 n 1 root 0 prefix states 3
+native raw 54 n 2 root 2 prefix states 7
+native raw 81 n 3 root 1 prefix states 15
+native satisfiable wrap counterexample with p=2, n=1: leaves1,1 root0
+native leaf Val checks 18

@@ -1,0 +1,2 @@
+base brute-force 19 variables 28 all critical clause counts exact
+strict3 all-deletion count and radix recovery 2146 repairs over 3 families PASS

@@ -1,0 +1,4 @@
+'ATG.ModRange2887.localRange' depends on axioms: [propext, Quot.sound]
+'ATG.ModRange2887.backwardBounds' depends on axioms: [propext, Quot.sound]
+'ATG.ModRange2887.zeroEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ModRange2887.allZero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2881_C2888/R2881/Seed2881.lean:62:5: warning: unused variable `h1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2881_C2888/R2881/Seed2881.lean:66:15: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵s̵o̵l̵v̵,̵h̵1̵,̵h̵2̵,̵h̵3̵]̵[̲r̲e̲s̲o̲l̲v̲,̲ ̲h̲2̲,̲ ̲h̲3̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R2881.onehot_seed_unique' depends on axioms: [propext, Quot.sound]
+'R2881.seed_menu_cover' depends on axioms: [propext, Quot.sound]
+'R2881.actual_select_from_seed' depends on axioms: [propext, Quot.sound]
+'R2881.cross_resolve' depends on axioms: [propext, Quot.sound]
+'R2881.eliminate_diff_selector' depends on axioms: [propext, Quot.sound]
+'R2881.singleton_fiber' does not depend on any axioms

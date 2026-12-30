@@ -1,0 +1,5 @@
+n=2 m=1 r=1 K=3 raw=2185 clauses=22 multiset peak=22 distinct max=22 negative=9/9 max clause multiplicity=6 phases=[('pad', 13, 13, 21), ('chain', 13, 13, 0), ('t', 10, 10, 12), ('data', 5, 10, 10)]
+n=2 m=1 r=3 K=9 raw=13561 clauses=70 multiset peak=244 distinct max=70 negative=243/243 max clause multiplicity=6 phases=[('pad', 43, 43, 69), ('chain', 37, 37, 42), ('t', 28, 28, 36), ('data', 49, 244, 244)]
+n=3 m=2 r=2 K=16 raw=40399 clauses=126 multiset peak=897 distinct max=313 negative=896/896 max clause multiplicity=6 phases=[('pad', 78, 78, 125), ('chain', 65, 65, 77), ('t', 49, 49, 64), ('data', 313, 897, 897)]
+n=3 m=3 r=2 K=30 raw=127513 clauses=228 multiset peak=3257 distinct max=1564 negative=3256/3256 max clause multiplicity=6 phases=[('pad', 138, 138, 227), ('chain', 111, 111, 137), ('t', 81, 81, 110), ('data', 1564, 3257, 3257)]
+n=3 m=3 r=3 K=45 raw=278422 clauses=358 multiset peak=21061 distinct max=7936 negative=21060/21060 max clause multiplicity=6 phases=[('pad', 223, 223, 357), ('chain', 181, 181, 222), ('t', 136, 136, 180), ('data', 7936, 21061, 21061)]

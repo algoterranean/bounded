@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.bitsTermSize2885' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.bitsTermValue2885' depends on axioms: [propext]
+'ATG.PAResearch.L2781.liftSize2885' depends on axioms: [propext]
+'ATG.PAResearch.L2781.substTermSize2885' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.substFormulaSize2885' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.compactInstanceSize2885' depends on axioms: [propext, Quot.sound]

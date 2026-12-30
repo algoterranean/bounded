@@ -1,0 +1,7 @@
+'Z2883.critical_iff' depends on axioms: [propext, Quot.sound]
+'Z2883.pad_equiv' depends on axioms: [propext, Quot.sound]
+'Z2883.pad_positive_retained' depends on axioms: [propext, Quot.sound]
+'Z2883.pad_negative_retained' depends on axioms: [propext, Quot.sound]
+'Z2883.erase_A' depends on axioms: [propext, Quot.sound]
+'Z2883.erase_B' depends on axioms: [propext, Quot.sound]
+'Z2883.erase_D' depends on axioms: [propext, Quot.sound]

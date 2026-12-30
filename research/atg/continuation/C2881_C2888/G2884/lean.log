@@ -1,0 +1,7 @@
+research/atg/continuation/C2881_C2888/G2884/Place2884.lean:41:32: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Place2884.local_place' does not depend on any axioms
+'ATG.Place2884.tensor_place' depends on axioms: [propext]
+'ATG.Place2884.low_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Place2884.clone_weight' depends on axioms: [propext, Quot.sound]
