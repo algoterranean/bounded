@@ -1,0 +1,86 @@
+GradeForcing2516.lean:138:6: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PA2516.H_ge_square' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_ge_self' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_ge2' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_growth' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_tail_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_alt_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_succ' depends on axioms: [propext]
+'ATG.PA2516.H_mono' does not depend on any axioms
+'ATG.PA2516.forced_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.double_jump' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.altEval_iff' does not depend on any axioms
+'ATG.PA2516.final_jump' does not depend on any axioms
+'ATG.PA2516.iterate_lower' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.all_jumps' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.exact_grade_lower' depends on axioms: [propext, Quot.sound]
+=== current G2524 ===
+'ATG.PA2524.levels_sq_next' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.polynomial_bits_fit' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.one_more_grade' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.robust_admission' does not depend on any axioms
+'ATG.PA2524.syndetic_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current ROOT2527 ===
+'Avoid2527.support_eval_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.range_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.coefficient_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.sparse_range_full_feature_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.replicated_no_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.coefficient_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PAAlgebra2525.lean ===
+'ATG.PAResearch.L2525.core_of_literal_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2525.add_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.add_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.add_cancel_right' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_add' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_assoc' does not depend on any axioms
+=== current L2525/PAOrder2525.lean ===
+'ATG.PAResearch.L2525.zero_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.lt_succ_le' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_le_lt' does not depend on any axioms
+'ATG.PAResearch.L2525.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.positive_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_lt_mono_left' does not depend on any axioms
+=== current L2525/PADivision2525.lean ===
+'ATG.PAResearch.L2525.divisionD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.intended_div_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PAExpansion2525.lean ===
+'ATG.PAResearch.L2525.feval_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PACong2525.lean ===
+'ATG.PAResearch.L2525.cong_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.rem_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PAChinese2525.lean ===
+'ATG.PAResearch.L2525.inverse_of_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.crt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.moduli_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PABetaCommon2525.lean ===
+'ATG.PAResearch.L2525.copD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.commonD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.modAt_gt' does not depend on any axioms
+=== current L2525/PABetaFinal2525.lean ===
+'ATG.PAResearch.L2525.rosterD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.finite_crt_old_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== current L2525/PANative2525.lean ===
+'ATG.PAResearch.L2525.actual_all_fullFormula_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_named_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]

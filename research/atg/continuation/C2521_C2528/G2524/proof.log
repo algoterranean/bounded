@@ -1,0 +1,5 @@
+'ATG.PA2524.levels_sq_next' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.polynomial_bits_fit' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.one_more_grade' depends on axioms: [propext, Quot.sound]
+'ATG.PA2524.robust_admission' does not depend on any axioms
+'ATG.PA2524.syndetic_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Avoid2527.support_eval_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.range_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.coefficient_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.sparse_range_full_feature_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.replicated_no_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Avoid2527.coefficient_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

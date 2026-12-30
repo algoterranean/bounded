@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2525.rosterD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.finite_crt_old_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, Classical.choice, Quot.sound]

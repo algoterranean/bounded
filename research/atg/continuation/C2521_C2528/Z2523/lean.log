@@ -1,0 +1,10 @@
+'Z2523.capObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.saturatedMissing' does not depend on any axioms
+'Z2523.missingIsNew' does not depend on any axioms
+'Z2523.midpoint_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.midpoint_left_shrink' depends on axioms: [propext, Quot.sound]
+'Z2523.midpoint_right_shrink' depends on axioms: [propext, Quot.sound]
+'Z2523.signedStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.terminalBoundary' does not depend on any axioms
+'Z2523.signedFromBoundary' depends on axioms: [propext, Quot.sound]
+'Z2523.finiteBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]

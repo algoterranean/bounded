@@ -1,0 +1,19 @@
+GradeForcing2516.lean:138:6: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PA2516.H_ge_square' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_ge_self' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_ge2' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_mono' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.levels_growth' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_tail_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.chosen_alt_true' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.H_succ' depends on axioms: [propext]
+'ATG.PA2516.H_mono' does not depend on any axioms
+'ATG.PA2516.forced_threshold' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.double_jump' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.altEval_iff' does not depend on any axioms
+'ATG.PA2516.final_jump' does not depend on any axioms
+'ATG.PA2516.iterate_lower' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.all_jumps' depends on axioms: [propext, Quot.sound]
+'ATG.PA2516.exact_grade_lower' depends on axioms: [propext, Quot.sound]

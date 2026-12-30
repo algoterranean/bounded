@@ -1,0 +1,7 @@
+pair map n=10 m=45 p=2: first d2 dependency at 55 rows, rank=54, avoiding weight=2, d1 full rank
+pair map n=10 m=45 p=3: first d2 dependency at 55 rows, rank=54, avoiding weight=2, d1 full rank
+pair map n=10 m=45 p=5: first d2 dependency at 55 rows, rank=54, avoiding weight=2, d1 full rank
+high degree=120, outputs=45, pivot rank=54, avoiding weight=2
+high degree=152, outputs=45, pivot rank=54, avoiding weight=2
+high degree=312, outputs=45, pivot rank=54, avoiding weight=2
+nine prime-power coefficient-kernel lifts checked

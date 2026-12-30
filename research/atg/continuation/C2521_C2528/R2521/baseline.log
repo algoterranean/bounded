@@ -1,0 +1,4 @@
+exact literal gated CNF matches recovered R2505 direct graph proof: 45 clauses, 10 input vars
+unit propagation under selector -1 no contradiction, forced vars 0
+unit propagation under selector 1 no contradiction, forced vars 0
+direct graph ordinary proof historical+fresh recovery: RUP records 2089, bytes443112, expanded 9875 records /11144 clauses

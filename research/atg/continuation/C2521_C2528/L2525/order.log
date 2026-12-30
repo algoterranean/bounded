@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2525.zero_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.lt_succ_le' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_le_lt' does not depend on any axioms
+'ATG.PAResearch.L2525.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.positive_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_lt_mono_left' does not depend on any axioms

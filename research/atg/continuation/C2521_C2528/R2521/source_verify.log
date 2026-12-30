@@ -1,0 +1,5 @@
+PASS p2_charge.er.json.ring.json source lines 2293 used 2293 DAG 31 actual CNF clauses 45 power deps [1879, 2043] no literal row-zero equation
+PASS p2_n4_source.ring.json source lines 6014 used 6014 DAG 50 actual CNF clauses 236 power deps [5524, 5764] no literal row-zero equation
+PASS p3_charge.er.json.ring.json source lines 4731 used 4731 DAG 31 actual CNF clauses 45 power deps [4367, 4531] no literal row-zero equation
+PASS p3_low_charge.er.json.ring.json source lines 4731 used 4731 DAG 31 actual CNF clauses 45 power deps [4367, 4531] no literal row-zero equation
+PASS p3_n4_source.ring.json source lines 27140 used 27140 DAG 50 actual CNF clauses 236 power deps [26700, 26940] no literal row-zero equation

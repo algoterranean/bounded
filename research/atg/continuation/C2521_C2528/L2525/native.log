@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2525.actual_all_fullFormula_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_named_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]

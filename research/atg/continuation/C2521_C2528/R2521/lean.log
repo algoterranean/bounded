@@ -1,0 +1,6 @@
+'ATG.AffineDivisibility2521.lift_local' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.weighted_local_sum' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.affine_divisibility' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.idem_pow' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.amplify_divisibility' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.amplified_weight_zero' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+PASS 300 actual subspace-intersection controls, 300 exhaustive small count comparisons, 74 literal marked Val witnesses, 226 actual raw negative checker receipts; dense K128 overlap with separator width 1, d=129, raw bytes=28633, witness bits=129; literal negative receipt and unpaid interface rejection.
+PASS dense shared parity affine raw source: 12 pairwise overlapping forbidden rank-9 flats, separator width 1, 112 free bits, 42361660 literal raw bytes, 1857 witness bits; exact integer factor count.

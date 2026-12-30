@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2525.divisionD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.intended_div_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]

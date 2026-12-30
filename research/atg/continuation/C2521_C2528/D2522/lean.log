@@ -1,0 +1,4 @@
+'LinearInterface.split_eq' depends on axioms: [propext, Quot.sound]
+'LinearInterface.parent_interface' depends on axioms: [Quot.sound]
+'LinearInterface.glue_value' depends on axioms: [propext, Quot.sound]
+'LinearInterface.positive_sum_pair' depends on axioms: [propext, Quot.sound]

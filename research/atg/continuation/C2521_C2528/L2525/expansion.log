@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2525.feval_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

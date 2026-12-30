@@ -1,0 +1,73 @@
+===R2521
+NOTE.md: OK
+AffineDivisibility2521.lean: OK
+charge_primitive.py: OK
+canonical_translate.py: OK
+replay.sh: OK
+baseline.log: OK
+lean.log: OK
+p2_verify.log: OK
+p3_canonical_generation.log: OK
+p3_generation.log: OK
+p3_low_generation.log: OK
+source_verify.log: OK
+p2_charge.er.json.ring.json: OK
+p3_charge.er.json.ring.json: OK
+p3_low_charge.er.json.ring.json: OK
+p2_charge.er.json.gz: OK
+p2_charge.expanded.er.json.gz: OK
+p2_n4_source.ring.json.gz: OK
+p3_n4_source.ring.json.gz: OK
+===D2522
+NOTE.md: OK
+LinearInterface.lean: OK
+lean.log: OK
+separator.py: OK
+controls.log: OK
+===Z2523
+NOTE.md: OK
+BinaryBoundary2523.lean: OK
+lean.log: OK
+===G2524
+NOTE.md: OK
+WindowTransport2524.lean: OK
+prior.log: OK
+proof.log: OK
+controls.py: OK
+controls.log: OK
+check.sh: OK
+===L2525
+NOTE.md: OK
+PAAlgebra2525.lean: OK
+PABetaCommon2525.lean: OK
+PABetaFinal2525.lean: OK
+PAChinese2525.lean: OK
+PACong2525.lean: OK
+PADivision2525.lean: OK
+PAExpansion2525.lean: OK
+PANative2525.lean: OK
+PAOrder2525.lean: OK
+algebra.log: OK
+beta-common.log: OK
+beta-final.log: OK
+chinese.log: OK
+cong.log: OK
+division.log: OK
+expansion.log: OK
+native.log: OK
+order.log: OK
+replay.sh: OK
+===A2526
+NOTE.md: OK
+PivotCommittee.lean: OK
+PivotCommittee.log: OK
+controls.py: OK
+controls.log: OK
+===ROOT2527
+NOTE.md: OK
+Avoid.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+annihilator.py: OK
+annihilator.log: OK

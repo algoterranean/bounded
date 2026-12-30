@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2525.cong_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.rem_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

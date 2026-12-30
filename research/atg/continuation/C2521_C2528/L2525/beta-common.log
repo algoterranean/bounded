@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2525.copD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.commonD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.modAt_gt' does not depend on any axioms

@@ -1,0 +1,78 @@
+# G2524 — robust entire-length approximation and representation transport for PA windows
+
+## Main results
+
+1. **Stronger necessary consequence of the classical PA+trueΠ1 independence criterion.** A single fixed uniformly near-polynomial-time sound SAT finder, and for each FP function one fixed uniformly near-polynomial inverter, must succeed at **every length** of arbitrarily broad intervals, not only at isolated infinitely-often lengths. In fact for every PA-provably total endpoint function J(L)≥L, it succeeds on [B(s),J(B(s))] for arbitrarily large s (B an explicit tower). This strengthens the earlier G/A i.o. calibration without assuming ETH or any hardness premise.
+2. Consequently a weaker hardness assumption than eventual hardness at every length suffices to rule out PA+trueΠ1 independence: a PA-provably total bound on the next hard length for the fixed near-poly inverter. In particular polynomial-syndetic near-polynomial worst-case inversion hardness gives a primitive-recursive bound, refuting conventional P=NP in IΣ1+trueΠ1 too. This is **not** ordinary PPT-only one-wayness and does not prove bare PA refutation. Distinguish the actual true Π1 finite-security law from external hardness.
+3. The huge actual alternate-grade windows from G2516 are robust under ordinary polynomial SAT coding changes when we consider unbounded indicator heights (one extra double-exponential iteration absorbs the fixed polynomial input compiler and elementary-sized code specialization). A **single** fixed E_k can still depend on numerical machine numbering, but an unbounded-height window family cannot be rendered trivial by switching from binary to unary names or other polynomial padding.
+
+Five new Lean lemmas, all five axiom reports clean (one axiom-free), verify the finite robust candidate admission/failure transfer and arithmetic input-window transport, not the full native machine or metatheory. No positive solution to actual E2, no proof of IΣ1 nonrefutability of arbitrary E_k, and no claim any result resolves bare PA independence.
+
+## 1. Exact setting and roster
+
+Use the A2478 recovered classical criterion (Ben-David–Halevi, *On the Independence of P versus NP*, Technion report CS0714, revised 1992, Theorem 4, [primary preprint](https://janos.cs.technion.ac.il/COURSES/238900-13/Papers/Ben-David-Halevi.pdf)). Fix sound ordinary arithmetic T⊇IΣ1, T⁺=T+all true Π1, and assume P≠NP externally. Candidate descriptors include legal ordinary deterministic machine code and unary paid clock degree, with description bit length and degree ≤s in the size-s menu. Let λ_e be the length of the first input on which the actual candidate fails a correct SAT decision or its clock. Let λ(s) be the maximum of λ_e over the finite size-s menu (empty menu harmless default). By P≠NP each is finite. A2478's criterion says independence of conventional D=P=NP from T⁺ holds iff λ has no T-provably-total majorant as a function of s; equivalently for each such total majorant candidate f there are arbitrarily large s with λ(s)>f(s) (otherwise finite exceptions could be absorbed by a constant). This is the classical barrier relevant to initial cuts, not a criterion for bare PA.
+
+Let B(0)=2, B(s+1)=2^{B(s)}, and h(n)=max{s:B(s)≤n} (default 0 for n<2). B is primitive recursive, h monotone, h(B(s))=s, h(n)=O(log* n), h(n)≤log₂ n for n≥2. Compute h by capped exponentiation in time polynomial in input length n (we count n, not its bit length). This is the same explicit tower budget A2486 used.
+
+Construct the single fixed sound partial SAT finder U as follows on actual raw F length n. Enumerate all syntactically valid ordinary clocked descriptors of length ≤h(n), degrees ≤h(n). Try each using universal paid simulation on the at most n+1 standard SAT-to-search residual queries after successive prefix choices. Historical raw unary names give polynomial overhead in n; use q(n) a fixed nondecreasing polynomial bound on all residual lengths (and original formula). Verify every attempted full assignment with the original actual checker; return first valid witness; otherwise return failure. No false witness possible. If even one enumerated candidate is correct on every input through q(n), then its self-reduction succeeds on every satisfiable raw F of length n. The same proof works for ordinary binary names. Enumerated menu size ≤2^{h(n)+1}=poly(n). Each candidate has clock (q(n)+2)^d, d≤h(n); fixed universal simulation adds polynomial overhead in physical tape steps, code length and q(n). Total cost (n+2)^{C(1+h(n))} for fixed C. Because h(n)=O(log* n), this is **uniform near-polynomial time**. No candidate-specific advice to U. On unsatisfiable F it correctly returns no witness; on satisfiable F outside covered windows it is allowed to fail. The full native physical new portfolio compiler is not separately Lean-checked here (prior paid interpreter and actual witness checker exist; A2486 records mathematical simulation argument).
+
+For arbitrary fixed FP f, construct U_f analogously by ordinary Cook reduction of “there is length-n preimage of y with prefix u”, ≤n+1 queries, all q_f(n) for fixed nondecreasing polynomial q_f depending on f/output encoding. For malformed y reject; independently verify f(z)=y and |z|=n before accepting. If one candidate correct through q_f(n), every y∈f({0,1}^n) gets a valid preimage. Runtime same form n^{O(1+log* n)}, constant may depend on f.
+
+## 2. Arbitrarily robust approximation: exact quantifiers
+
+**Theorem.** If D is independent of T⁺ and external P≠NP, then for every T-provably total J:ℕ→ℕ with J(L)≥L, there exist arbitrarily large s such that:
+
+    for every n∈[B(s),J(B(s))],
+    U finds a witness on every satisfiable raw SAT input of length n.
+
+For each fixed FP f the same statement holds with U_f, every image element at each length, though the subsequence of s may depend on f and J. J is an endpoint as a function of the initial length, not a bound on the runtime of U itself.
+
+Proof: q(J(B(s))) is T-provably total (J total, B and polynomial compositions PR). By the classical criterion choose arbitrarily large s with λ(s)>q(J(B(s))). By definition of maximum a single candidate e in size-s menu is correct on **all** SAT words of lengths ≤q(J(B(s))). For each n in the entire interval, n≥B(s) implies h(n)≥s and e is actually enumerated. Its every residual query is ≤q(n)≤q(J(B(s))), so every satisfiable input yields a valid witness. This is the same e for all lengths in the interval; U need not know which candidate worked. Inversion uses q_f instead and repeats exactly. The finite core `robust_admission` checked in Lean captures candidate inclusion + monotonic query bound; actual physical algorithm and classical metatheory are the external steps.
+
+In particular choose J(L)=L^j, any fixed j, to obtain arbitrarily broad robust windows. More strongly choose the size-dependent outer PR bound directly q(B(s)^s); then λ(s)>q(B(s)^s) infinitely often gives intervals [B(s),B(s)^s] whose power ratio tends to infinity with s. This is a robust whole-length property in the spirit of Fortnow–Santhanam robust simulations (see [arXiv:1012.2034](https://arxiv.org/abs/1012.2034)), but our payoff is fixed near-polynomial uniform finders from the arithmetic approximation-rate criterion. Do not confuse this with proof of polynomial-time SAT, i.o. arbitrary single inputs, or standard robustly-often polynomial-time classes.
+
+## 3. Weaker gap-hardness obstruction
+
+A hard length for U_f means at least one actual genuine image element y=f(x), |x|=n with no independently verified length-n preimage returned by U_f. Assume for one fixed f that **some T-provably total J(L)≥L bounds the next hard length**: for all sufficiently large L there is such n∈[L,J(L)]. Then the theorem in §2 contradicts T⁺ independence.
+
+Direct bound without relying on its phrasing: for each large s take hard n between B(s) and J(B(s)). If any size-s candidate had λ_e>q_f(J(B(s))), it would be included in U_f's menu at n, correctly decide every actual residual query and invert every image. Contradiction. Thus λ(s)≤q_f(J(B(s))) eventually, and finite small exceptions can be covered by an external constant (standard P≠NP ensures each finite menu has finite least failures). The resulting majorant T-provably total. A2478/Ben-David–Halevi imply T⁺ proves ¬D. Lean `syndetic_failure` verifies finite witness contraposition; its hard-length premise is a genuine explicit failure guarantee, not an assumed proof result.
+
+**Polynomial-syndetic special case:** ∃fixed j≥1, for every sufficiently large L there is a hard length in [L,L^j]. Then B(s)^j and q_f(B(s)^j) are PR, so IΣ1+trueΠ1 and PA+trueΠ1 refute conventional D. This is strictly weaker as a hardness *requirement* than hard at every sufficiently large n, which A2486 used. It allows infinitely many individually easy lengths, but not arbitrary robust easy windows. We do not claim strict logical separation of the corresponding complexity classes, or that standard OWF security implies the near-poly gap-hardness premise. Ordinary PPT-only OWF does not imply hardness against n^{O(log* n)} algorithms. No ETH assumption used.
+
+For the polynomial-syndetic variant the finite insecurity law is an actual PR predicate
+
+    ∀L≥L0 ∃ n≤L^j [L≤n ∧ Fail_{U_f}(n)],
+
+hence expressible as a true Π1 arithmetic sentence using its PR bounded-search graph. Fail_{U_f}(n) itself is decidable by finite exhaustive image x enumeration and actual clocked simulations. It is available in T⁺ if true. D provably implies eventual complete inversion by U_f in ordinary PA via its one internal candidate entering all rosters beyond B(size(e)); the same Cook/self-reduction proof can be formalized in PA (A2486 external argument). Hence bare PA+D would have to disagree with this true finite gap-security law at nonstandard L. It cannot be obtained as an initial cut of true arithmetic satisfying the law. **This does not prove bare PA refutes D**, since ordinary PA may fail exactly such true Π1 sentences. No new nonrefutability or actual positive model of bare PA is obtained.
+
+The value of this route is to state a quantitatively sharper and more credible *obstruction* to the true-Π1-preserving PA route: polynomially bounded intermittent near-poly hardness is enough; one does not need hardness at every length. It still does not provide a widely accepted hypothesis for bare PA positive consistency.
+
+## 4. Representation transport of the exact G2516 restricted windows
+
+Use H(c)=2^(2^c), L_k(a)=H^k(a) as G2516. Define Win_A(k,a) if some valid ordinary candidate for SAT encoding A has numerical code e≤a, positive clock degree d≤a, and correct all numerical input codes F≤L_k(a). This is exactly the restricted {Φ,θ,R} indicator's correctness target for k≥3 under polynomial grade growth. (E2 differs by final G jump.) We consider standard natural parameters in this section; a full object-PA compiler theorem would need explicit arithmetization of the adopted encodings.
+
+Suppose ordinary reasonable encoding B has an actual fixed polynomial-time many-one SAT reduction p to encoding A, with polynomial nondecreasing padded bit-length bound q(n)≤(n+2)^C, including consistent malformed rejection. The original historical unary-name and ordinary binary-name CNF codes admit such mutual reductions (parse, distinct-name renumber, explicit unary names at most polynomial total occurrence cost; convert syntax in reverse with fixed polynomial bound). For the theorem it is enough to fix one direction. Given source e,d, form the ordinary machine e' on B input which validates B, computes p, simulates e with ordinary fixed universal interpreter, and returns same verdict. Fixed overhead yields degree d'≤C'(d+|e|+1) for sufficiently large fixed C'. A standard physical encoding of this constant wrapper hardwiring e's binary description uses at most polynomially many code bits in |e| (even if e' is emitted as finite state table), so numerical e'≤2^{poly(log(a+2))}. These standard fixed compiler bounds are explicit hypotheses about the machine coding if using a different unusual numbering; no claim all arbitrary encodings have them. They hold for standard effective finite-table representations by hardwiring short source bits into start transitions and fixed universal interpreter. This is not a new native kernel implementation.
+
+Choose a'≥max(a,e',d',1), a'≤H(a−1) for sufficiently large a (the stated compiler bounds are vastly below H(a−1)). If a≥3, k≥1 and a large relative to fixed C, then the maximum target input length for Win_B(k,a') is at most 1+2^{L_{k−1}(a')} (ordinary self-delimiting marker overhead can enlarge fixed C). By definition of a',
+
+    L_{k−1}(a')≤L_k(a−1).
+
+Also for k≥1 and a−1≥2,
+
+    L_k(a) ≥ L_k(a−1)^2.
+
+For k=1 equality since H(c+1)=H(c)^2. Induction uses x²≥x+1 for x≥2, monotonic H and the same recurrence. Put x=L_k(a−1), y=L_k(a). For x≥2C, (2^x+3)^C≤2^y: bound 2^x+3≤2^{x+2}, C(x+2)≤x²≤y. These exact arithmetic estimates and their composition `one_more_grade` are Lean-verified.
+
+Therefore every target numerical code F≤L_k(a') maps to A raw length ≤2^{L_k(a)}=log₂ L_{k+1}(a), and hence numerical source code ≤L_{k+1}(a) (fix any marker constant by increasing C and slack). If Win_A(k+1,a) holds then e correctly decides p(F) within source clock, and the translated e' within the new paid degree d'. Thus
+
+    Win_A(k+1,a) ⇒ Win_B(k,a')
+
+for sufficiently large a, with a'≥a and ≤H(a−1). This is a real correctness-preserving source transformation under fixed standard compiler bounds, not an abstract proof of equivalence of all encoding sentences.
+
+Consequently the property “for every k≥3 some a≥k with Win_A(k,a)” is invariant under mutual ordinary polynomial encoding reductions. To see cofinality needed for transport, for fixed target k take original witnesses with arbitrarily larger source heights K≥k+1; their a≥K tends to infinity, and source correctness through L_K(a) implies through L_{k+1}(a). Apply transport, obtain target witnesses with a'≥a. Reverse using the other reduction. Individual E_k may still change with numerical coding (e.g. E1 unary distinct-variable bound vs binary). This theorem concerns the precise unbounded-height restricted-window property, not the entire syntactic A_k family or arbitrary PA sentence formalizations. It is a more quantitative standard-code calibration than mere P-time equivalence: no fixed polynomial padding/renumbering can evade one extra H-step burden.
+
+## 5. Boundary and verification
+
+A naive way to make any finite indicator standard true is to allow e,d only at its last grade instead of at a fixed earlier anchor: choose a fixed brute-force TM and d large enough for the finite maximum input length. But as k varies this does not force d to belong to the eventual grade union; one compactness model can have d above every standard grade. This cannot construct positive D in a PA cut until some fixed grade bound on the common e,d is retained. G2516 shows delaying solver admission at any fixed exterior grade still leaves unbounded H jumps later. We do not use this vacuous trick as progress.
+
+Pinned Lean 4.26.0: 5 new named declarations, 5 clean axioms prints (one axiom-free, others standard-only). Imported G2516 numeric kernel replayed. Finite controls test bounded menu/length transport and arithmetic tower inequalities; no actual long-window algorithm success assumed. External mathematical proof of robust approximation, physical compiler runtime, and arithmetic metatheory not fully kernel checked. No novelty claim without further comparison to classical indicator/robust simulation literature. No commit/push.

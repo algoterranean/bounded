@@ -1,0 +1,5 @@
+'ATG.PivotCommittee2526.combo_zero' depends on axioms: [propext]
+'ATG.PivotCommittee2526.rowCombo_zero' depends on axioms: [propext]
+'ATG.PivotCommittee2526.residual_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PivotCommittee2526.committee_from_reconstruction' depends on axioms: [propext]
+'ATG.PivotCommittee2526.omitted_target' does not depend on any axioms

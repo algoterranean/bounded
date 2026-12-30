@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2525.core_of_literal_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2525.add_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.add_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.add_cancel_right' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_add' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_assoc' does not depend on any axioms

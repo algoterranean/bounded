@@ -1,0 +1,39 @@
+=== D2522/LinearInterface.lean
+'LinearInterface.split_eq' depends on axioms: [propext, Quot.sound]
+'LinearInterface.parent_interface' depends on axioms: [Quot.sound]
+'LinearInterface.glue_value' depends on axioms: [propext, Quot.sound]
+'LinearInterface.positive_sum_pair' depends on axioms: [propext, Quot.sound]
+=== Z2523/BinaryBoundary2523.lean
+'Z2523.capObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.saturatedMissing' does not depend on any axioms
+'Z2523.missingIsNew' does not depend on any axioms
+'Z2523.midpoint_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.midpoint_left_shrink' depends on axioms: [propext, Quot.sound]
+'Z2523.midpoint_right_shrink' depends on axioms: [propext, Quot.sound]
+'Z2523.signedStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2523.terminalBoundary' does not depend on any axioms
+'Z2523.signedFromBoundary' depends on axioms: [propext, Quot.sound]
+'Z2523.finiteBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ROOT2527/Avoid.lean
+ROOT2527/Avoid.lean:1:0: error: unknown module prefix 'Mathlib'
+
+No directory 'Mathlib' or file 'Mathlib.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+=== R2521/AffineDivisibility2521.lean
+'ATG.AffineDivisibility2521.lift_local' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.weighted_local_sum' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.affine_divisibility' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.idem_pow' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.amplify_divisibility' depends on axioms: [propext, Quot.sound]
+'ATG.AffineDivisibility2521.amplified_weight_zero' depends on axioms: [propext, Quot.sound]
+=== G2524/WindowTransport2524.lean
+G2524/WindowTransport2524.lean:1:0: error: unknown module prefix 'GradeForcing2516'
+
+No directory 'GradeForcing2516' or file 'GradeForcing2516.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+=== A2526/PivotCommittee.lean
+'ATG.PivotCommittee2526.combo_zero' depends on axioms: [propext]
+'ATG.PivotCommittee2526.rowCombo_zero' depends on axioms: [propext]
+'ATG.PivotCommittee2526.residual_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PivotCommittee2526.committee_from_reconstruction' depends on axioms: [propext]
+'ATG.PivotCommittee2526.omitted_target' does not depend on any axioms
