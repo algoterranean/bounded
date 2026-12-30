@@ -1,0 +1,25 @@
+AlgebraicReplay.lean:20:0: warning: automatically included section variable(s) unused in theorem `AlgebraicReplay2607.mixed_block`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+AlgebraicReplay.lean:38:0: warning: automatically included section variable(s) unused in theorem `AlgebraicReplay2607.recover_from_pool`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+AlgebraicReplay.lean:46:0: warning: automatically included section variable(s) unused in theorem `AlgebraicReplay2607.amplification_no_new_measurement`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AlgebraicReplay2607.linear_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicReplay2607.mixed_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicReplay2607.recover_from_pool' depends on axioms: [propext, Quot.sound]
+'AlgebraicReplay2607.amplification_no_new_measurement' depends on axioms: [propext]
+'AlgebraicReplay2607.multiplicative_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicReplay2607.full_precision' depends on axioms: [propext]
+'AlgebraicReplay2607.full_precision_distinguishes' depends on axioms: [propext]

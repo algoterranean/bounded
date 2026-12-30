@@ -1,0 +1,2 @@
+'ATG.G2604.lenCore_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2604.normalize_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

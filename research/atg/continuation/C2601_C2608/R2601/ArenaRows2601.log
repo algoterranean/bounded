@@ -1,0 +1,4 @@
+'ATG.PAResearch.R2601.arenaRow_normalized_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.arenaRow_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.parsed_arena_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.parsed_arena_cursor_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'D2602.quota_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.append_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.standard_radix_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

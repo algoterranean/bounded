@@ -1,0 +1,65 @@
+REPLAY SatScan2581
+'ATG.PAResearch.L2581.satScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.satScan_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY TerminalScan2581
+'ATG.PAResearch.L2581.scanAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.termScanChild_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.scanQ_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY TerminalTotal2581
+'ATG.PAResearch.L2581.traceSizeT_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.terminalScanD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY BadGraph2581
+'ATG.PAResearch.L2581.badD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.badD_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_PA_noBad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FirstFailure2589
+'ATG.PAResearch.L2589.failure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.prefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.least_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.firstFailure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_least_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FailureWindows2589
+'ATG.PAResearch.L2589.degreeGuard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.rowWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.all_failures_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY WindowGrowth2589
+'ATG.PAResearch.L2589.window_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.windowPrefix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.negative_iff_leastWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.no_positive_iff_model_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_window_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY StandardEscape2589
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2589.standard_not_covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.positive_of_survivor_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_named_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_PneNP_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_positive_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2589.standard_pair_of_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY Totalization2597
+'ATG.PAResearch.L2597.noWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_modelTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.totalWindow_covers_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.no_standard_escape_of_PneNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.old_escape_iff_PeqNP' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PaidGraph2597
+'ATG.PAResearch.L2597.paidLeastWindow' does not depend on any axioms
+'ATG.PAResearch.L2597.positive_of_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.pair_of_PneNP_paid_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PaidEval2597
+'ATG.PAResearch.L2597.std_le' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2597.failure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_standard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY GuardedTruth2597
+'ATG.PAResearch.L2597.paidMin' does not depend on any axioms
+'ATG.PAResearch.L2597.guard_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.guarded_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.min_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2597.paid_escape_guard_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.R2601.uniquePayload_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.actual_payload_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.payload_minimal_length' depends on axioms: [propext, Classical.choice, Quot.sound]

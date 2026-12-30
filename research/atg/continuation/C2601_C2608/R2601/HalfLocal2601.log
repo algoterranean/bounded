@@ -1,0 +1,3 @@
+'ATG.PAResearch.R2601.divAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.div_at_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.half_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

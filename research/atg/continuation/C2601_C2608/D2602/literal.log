@@ -1,0 +1,3 @@
+'D2602.literal_radix_are_open' depends on axioms: [propext]
+'D2602.standard_literal_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2602.literal_to_semantic' depends on axioms: [propext, Quot.sound]

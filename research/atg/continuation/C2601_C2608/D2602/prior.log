@@ -1,0 +1,330 @@
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2570.clauseMask_bit' depends on axioms: [propext, Quot.sound]
+'D2570.mask_literal' depends on axioms: [propext, Quot.sound]
+'D2570.index_flip' depends on axioms: [propext]
+'D2570.mask_same' depends on axioms: [propext, Quot.sound]
+'D2570.mask_resolve' depends on axioms: [propext, Quot.sound]
+'D2570.mask_subset' depends on axioms: [propext, Quot.sound]
+'D2570.mask_taut' depends on axioms: [propext, Quot.sound]
+'D2570.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2570.native_resolution_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2570.dense_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2570.pack_digit' depends on axioms: [propext, Quot.sound]
+'D2570.pack_bound' depends on axioms: [propext, Quot.sound]
+'D2570.pack_append' depends on axioms: [propext]
+'D2570.encodeRow_bound' depends on axioms: [propext, Quot.sound]
+'D2570.dense_init' depends on axioms: [propext, Quot.sound]
+'D2570.dense_lookup' depends on axioms: [propext, Quot.sound]
+'D2570.dense_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.literalOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.bounded_mask_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.native_extension_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.sourceInitial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.initial_represents' depends on axioms: [propext, Quot.sound]
+'D2586.append_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.extension_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.state_lookup' depends on axioms: [propext, Quot.sound]
+'D2586.state_bound' depends on axioms: [propext, Quot.sound]
+'G2420.bits_half' depends on axioms: [propext, Quot.sound]
+'G2420.prefix_parent' depends on axioms: [propext, Quot.sound]
+'G2420.Hull.Solver.sign_agreement' does not depend on any axioms
+'G2420.Hull.Strict.holds_iff_raw' does not depend on any axioms
+'G2420.Hull.strict_PIND' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2420.append_bound' depends on axioms: [propext, Quot.sound]
+'G2420.append_digit_old' depends on axioms: [propext, Quot.sound]
+'G2420.append_digit_last' depends on axioms: [propext]
+'G2420.pack_extend' depends on axioms: [propext, Quot.sound]
+'G2420.sharply_bounded_collection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G2420.pack_rows_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.append_prior' depends on axioms: [propext, Quot.sound]
+'D2554.chain_extend' depends on axioms: [propext, Quot.sound]
+'D2554.chain_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.sharply_bounded_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FormedPack.lean:1:0: error: unknown module prefix 'Mathlib'
+
+No directory 'Mathlib' or file 'Mathlib.olean' in the search path entries:
+/tmp/d2602-olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+FormedPack.lean:158:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'D2554.Formed.clippedClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.priorIndex_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.digitIndex_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.quota_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.appendCell_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.priorCell_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.digitCell_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Formed.formed_chain_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.field_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.frame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.parent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.packedResolution_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.formed_resolution_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.oppositeT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.erase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2562.resCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.rangeCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.tripleCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.foldCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.weakCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.tautCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.formed_weakening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.formed_tautology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.formed_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.literalOKT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.extCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.packedWeak_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2578.packedTaut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Dispatcher.lean:279:2: warning: 'change commonOK s k q K r u v ∧ evalTerm disp e = 1 ↔ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'D2586.dispatcher_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.andList_exact' depends on axioms: [propext, Quot.sound]
+'D2586.addRow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.state_encode_exact' depends on axioms: [propext, Quot.sound]
+'D2586.initialized_state_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.initializedStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stateWidth_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stateFrame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.prev_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2586.stepCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.insert_or' depends on axioms: [propext, Quot.sound]
+'D2594.insert_clause' depends on axioms: [propext, Quot.sound]
+'D2594.name_exact' depends on axioms: [propext, Quot.sound]
+'D2594.clause_exact' depends on axioms: [propext, Quot.sound]
+'D2594.formula_exact' depends on axioms: [propext, Quot.sound]
+'D2594.native_parse_tokens' depends on axioms: [propext, Quot.sound]
+'D2594.scan_name' depends on axioms: [propext, Quot.sound]
+'D2594.scan_literal' depends on axioms: [propext, Quot.sound]
+'D2594.scan_literals' depends on axioms: [propext, Quot.sound]
+'D2594.scan_clause' depends on axioms: [propext, Quot.sound]
+'D2594.scan_db' depends on axioms: [propext, Quot.sound]
+'D2594.native_raw_scan' depends on axioms: [propext, Quot.sound]
+FormedToken.lean:55:12: warning: This simp argument is unused:
+  Nat.max_eq_right h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵N̵a̵t̵.̵m̵a̵x̵_̵e̵q̵_̵r̵i̵g̵h̵t̵ ̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:152:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:152:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:155:20: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:155:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:155:29: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲5̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:157:20: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:157:23: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:157:29: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵,̵h̵z̵,̵h̵n̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲5̲,̲ ̲h̲z̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:158:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FormedToken.lean:158:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵4̵,̵h̵5̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲4̲,̲ ̲h̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2594.packTerms_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.insertT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.tokenCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.stateField_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.packedToken_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.wordTokenT_exact' depends on axioms: [propext, Quot.sound]
+'D2594.parserStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.stateCap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.parser_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+WordBinding.lean:44:18: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [boolNum,̵h̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WordBinding.lean:46:18: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵o̵o̵l̵N̵u̵m̵,̵h̵x̵,̵h̵h̵]̵[̲b̲o̲o̲l̲N̲u̲m̲,̲ ̲h̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WordBinding.lean:75:4: warning: 'change tokenStep (B s) (scan (B s) (ready 0 0 0) (ts.take j)) (wordToken x j) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'D2594.tokens_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.word_token_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.wordTrace_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_wordTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.boundedStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.bounded_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.rawProducer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_formed_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaidBounds.lean:30:14: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵T̵B̵o̵u̵n̵d̵,̵r̵e̵a̵d̵y̵,̵h̵p̵o̵s̵,̵h̵A̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲r̲e̲a̲d̲y̲,̲ ̲h̲p̲o̲s̲,̲ ̲h̲A̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:32:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:32:22: warning: This simp argument is unused:
+  ht1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲2̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:34:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:34:24: warning: This simp argument is unused:
+  ht1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:34:28: warning: This simp argument is unused:
+  ht2
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲3̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:35:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵t̵1̵,̵h̵t̵2̵,̵h̵t̵3̵,̵b̵a̵d̵o̵k̵]̵[̲h̲1̲,̲ ̲h̲t̲1̲,̲ ̲h̲t̲2̲,̲ ̲h̲t̲3̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:38:16: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:38:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵T̵B̵o̵u̵n̵d̵,̵n̵a̵m̵i̵n̵g̵,̵h̵m̵2̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲n̲a̲m̲i̲n̲g̲,̲ ̲h̲m̲2̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:40:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:40:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:40:27: warning: This simp argument is unused:
+  ht4
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵T̵B̵o̵u̵n̵d̵,̵i̵n̵s̵i̵d̵e̵,̵h̵B̵,̵h̵q̵]̵[̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲5̲,̲ ̲T̲B̲o̲u̲n̲d̲,̲ ̲i̲n̲s̲i̲d̲e̲,̲ ̲h̲B̲,̲ ̲h̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:41:18: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵b̵a̵d̵o̵k̵]̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaidBounds.lean:41:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵h̵1̵,̵h̵2̵,̵h̵t̵4̵,̵h̵t̵5̵,̵b̵a̵d̵o̵k̵]̵[̲h̲0̲,̲ ̲h̲2̲,̲ ̲h̲t̲4̲,̲ ̲h̲t̲5̲,̲ ̲b̲a̲d̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2594.tbound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.invariant_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.native_formed_initial_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.countCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2594.rawInit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2554.Literal.goodAt_sem' depends on axioms: [propext, Quot.sound]
+'D2554.Literal.table_sem' depends on axioms: [propext, Quot.sound]
+'D2554.Literal.table_from_local' depends on axioms: [propext, Quot.sound]

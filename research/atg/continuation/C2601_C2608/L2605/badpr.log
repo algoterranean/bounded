@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2605.rawBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.satBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.traceSize_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.record_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.terminalScan_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.terminalBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.badBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.R2601.field_total_on_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.nat_field_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.nat_field_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.field_cursor_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.natFieldD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.R2601.body_reads_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

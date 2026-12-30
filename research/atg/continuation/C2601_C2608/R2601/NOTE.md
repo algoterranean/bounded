@@ -1,0 +1,28 @@
+# R2601 — actual model-internal EF wire natural/literal decoder and counted field histories
+
+## Exact contribution
+
+Given arbitrary genuine models of literal PA, derive the actual *numeric field parsing layer* of original D2538/R2545 EF wire syntax over the historical numeric bit relation. Input is an actual numeric marked word and its body-end address b (the marker address), and all cursors/counts may be nonstandard internal numbers. The physical word representation has the same semantics as R2593: dictionary-independent bits; no external list indexing.
+
+- **Payload2601, PayloadUnique2601**: literal PA induction gives a numeric unmarked payload matching an arbitrary arithmetically specified internal k-bit field, with k-step halving quotient zero. A second literal PA induction using actual half and remainder gives uniqueness of such a k-bit value from its bits. Minimality (k=0 or highest bit one) yields actual numeric length exactly k.
+- **WireNat2601**: exact physical field shape: k consecutive one bits, zero delimiter, k little-endian payload bits, high payload bit one unless k=0, and actual endpoint r=u+2k+1 at most b. For every shape there exists a unique value and successful cursor (including nonstandard k), the returned value has actual length k, and all queried prefix/delimiter/payload addresses lie strictly before b. The graph `natFieldD` is an explicit pure arithmetic DFormula; `natFieldD_eval` establishes its exact semantics. Header uniqueness follows from the delimiter at the first zero; payload existence/uniqueness from the prior actual PA theorem. This is not a new encoding.
+- **WireLit2601**: literal field adds a nonzero native variable number and one signed bit; the literal cursor strictly fits within the body. The actual `litFieldD` graph is exact and unique. No assumption of an externally standard sign or name is required.
+- **Counted2601**: total deterministic single-step parser returns zero value and holds cursor fixed on malformed field (a failure sentinel). It succeeds exactly when cursor advances; failure is sticky because subsequent input cursor is unchanged. Two beta-coded histories (cursor and value) are constructed by literal PA induction on the internally counted number of fields. Unique values/cursors on every index are proved by a second literal PA induction. A successful counted history obeys exactly the original paid count restriction u+k≤b: every successful field consumes at least one bit, and the final address remains at most b. Thus the physical `manyNat` iteration/paid-count layer is available internally without an assumed history axiom.
+- **ArenaRows2601**: actual arena wire row arity and reference fragment (0/1 no arguments, 2 nonzero variable number, 3 one prior node, 4–7 two prior nodes). The physical field sequence with original opcode values produces exact normalized child references succ(raw ID), dummy zero otherwise. Given the row extraction at each actual internal index in supplied tables, `parsed_arena_ok` discharges R2585's actual structural arena condition, and `parsed_arena_cursor_paid` gives the physical bounds. This is a bridge on the exact row relation, not a theorem that arbitrary accepted proof bytes have all such extracted rows; expanded size/maxvar/hash uniqueness checks and row-table construction remain.
+
+### Prior replay adjustment
+
+The archived L2549 module import hit a SIGBUS during concurrent cold Mathlib restoration. HalfLocal2601 and BitLocal2601 faithfully recheck the exact prior HalfShift2549 and AppendBit2549 source with a minimal PANative2525 dependency (namespaced copies, no mathematics changed). All new modules then compile cleanly without importing the damaged unrelated dependency chain. This permits independent replay. The two local copies are counted separately as replayed prior declarations, not new mathematics.
+
+## Limits and next steps
+
+The full internally accepted EF wire code→R2593 source-bound decoded descriptor theorem remains open. The proven primitive readNat/readLit/paid numeric-list layer removes one key obstacle. Actual arena counted *variable-arity row* schedule needs literal state-body parsing, size/maxvar and hash uniqueness; actual fixed-syntax pattern/record checking and raw source occurrence decoder still have to produce their corresponding paid descriptor relations. The pure arithmetic field graph uses PA induction/comprehension and beta histories without polynomial size guarantees; no PV₁ or S₂¹ closed proof, no Oliveira 5.15 theorem, no EF proof supply and no independence claim.
+
+## Reproduction and physical controls
+
+Use pinned Lean 4.26.0, recovered old archive and Mathlib, source-local L2517/L2525 objects (L2573/replay-prior.sh applicable). replay.sh compiles into fresh temporary objects, including the two unchanged prerequisite R2577/R2585 valuation modules. Lean audit logs contain no sorryAx.
+
+Executable control compares the independent field shape relation against exactly D2538's original Decode implementation: exhaustive all binary strings up to 10 body bits, every cursor and native natural/literal read, plus sticky-failure 3-step controls, 102,405 checks. Full original tiny proof (70 nodes, 73 lines) parses 660 natural and 2 literal fields. Full stored affine proof (132,706 nodes, 206,513 lines) parses 1,730,647 natural and 680 literal fields. Each value and endpoint matches exactly; total 1,834,394 comparisons. This is a physical ordinary control, not proof of all internally accepted proof bytes decoding.
+
+
+Counts: 39 new theorem declarations; 27 new audit directives; two local copies replay 12 prior declarations, seven prior audit directives. All ordinary axioms only.

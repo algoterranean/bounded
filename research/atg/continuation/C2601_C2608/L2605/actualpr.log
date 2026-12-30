@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2605.actual_Bad_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.cover_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.least_bool_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.coverBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.leastBool_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2605.actual_least_graph_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]

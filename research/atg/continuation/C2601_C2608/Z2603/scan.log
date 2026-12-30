@@ -1,0 +1,7 @@
+'LiteralScan2603.first_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.first_some' depends on axioms: [propext]
+'LiteralScan2603.sat_scan_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.proof_scan_none' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.accepted_witness' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.hard_exact' depends on axioms: [propext, Quot.sound]
+'LiteralScan2603.window_search_none' depends on axioms: [propext, Quot.sound]

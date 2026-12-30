@@ -1,0 +1,389 @@
+REPLAY MarkedPA2517
+'ATG.PAResearch.L2517.markedLengthD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY SubPA2517
+'ATG.PAResearch.L2517.substF_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.lenD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.bitD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FullPA2517
+'ATG.PAResearch.L2517.termD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY ModelPA2517
+'ATG.PAResearch.L2517.Arithmetic.dbeta_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.Arithmetic.substF_eval' depends on axioms: [propext, Quot.sound]
+REPLAY MarkedModel2517
+'ATG.PAResearch.L2517.divBody_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedLengthD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.markedBitD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY FullModel2517
+'ATG.PAResearch.L2517.termD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.boundedD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY CanonicalPA2517
+'ATG.PAResearch.L2517.decode_bit' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_len' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.decode_surj' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2517.full_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY LengthModel2517
+'ATG.PAResearch.L2517.div_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_no_one_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY LengthUnique2517
+'ATG.PAResearch.L2517.div_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.div_zero_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.highest_internal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.lengthRel_total_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.fullD_model_actual_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.arithSentence_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NamedNativePA2517
+'ATG.PAResearch.L2517.actual_canonical_same' does not depend on any axioms
+'ATG.PAResearch.L2517.actual_PA_TDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_PA_BinaryTDec_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.actual_named_native_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAAlgebra2525
+'ATG.PAResearch.L2525.core_of_literal_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2525.add_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.add_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.add_cancel_right' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_add' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_assoc' does not depend on any axioms
+REPLAY PAOrder2525
+'ATG.PAResearch.L2525.zero_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.lt_succ_le' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_le_lt' does not depend on any axioms
+'ATG.PAResearch.L2525.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.positive_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_lt_mono_left' does not depend on any axioms
+REPLAY PADivision2525
+'ATG.PAResearch.L2525.divisionD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.intended_div_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAExpansion2525
+'ATG.PAResearch.L2525.feval_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_length_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PACong2525
+'ATG.PAResearch.L2525.cong_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.rem_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PAChinese2525
+'ATG.PAResearch.L2525.inverse_of_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.crt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.moduli_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PABetaCommon2525
+'ATG.PAResearch.L2525.copD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.commonD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.modAt_gt' does not depend on any axioms
+REPLAY PABetaFinal2525
+'ATG.PAResearch.L2525.rosterD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.finite_crt_old_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY PANative2525
+'ATG.PAResearch.L2525.actual_all_fullFormula_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.actual_named_PA_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NativePA2533
+research/atg/continuation/C2529_C2536/L2533/NativePA2533.lean:18:72: warning: This simp argument is unused:
+  mval_lenI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵r̵k̵e̵d̵F̵o̵r̵m̵u̵l̵a̵,̵M̵a̵r̵k̵e̵d̵I̵,̵e̵v̵a̵l̵_̵e̵x̵,̵e̵v̵a̵l̵_̵c̵o̵n̵j̵,̵e̵v̵a̵l̵_̵e̵q̵E̵,̵e̵v̵a̵l̵_̵b̵i̵t̵E̵,̵m̵v̵a̵l̵_̵l̵e̵n̵I̵,̵m̵v̵a̵l̵_̵s̵u̵c̵c̵,̵v̵a̵l̵_̵b̵o̵u̵n̵d̵V̵a̵r̵]̵[̲m̲a̲r̲k̲e̲d̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲M̲a̲r̲k̲e̲d̲I̲,̲ ̲e̲v̲a̲l̲_̲e̲x̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲n̲j̲,̲ ̲e̲v̲a̲l̲_̲e̲q̲E̲,̲ ̲e̲v̲a̲l̲_̲b̲i̲t̲E̲,̲ ̲m̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲a̲l̲_̲b̲o̲u̲n̲d̲V̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2533.actual_marker_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_named_PA_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY NumericLength2581
+'ATG.PAResearch.L2581.half_lt_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_lt_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.length_numeric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.numeric_sat_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY RecordBounds2581
+'ATG.PAResearch.L2581.actual_code_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.actual_terminal_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2581.traceSize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY TerminalFinite2581
+research/atg/continuation/C2577_C2584/L2581/TerminalFinite2581.lean:1:0: error: failed to read file '/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean/Mathlib/Order/Interval/Set/LinearOrder.olean.private', invalid header
+REPLAY SatScan2581
+research/atg/continuation/C2577_C2584/L2581/run.sh: line 6:   511 Bus error               ../toolchains/lean-4.26.0-linux/bin/lean -o "$D/$1.olean" "$D/$1.lean"
+REPLAY TerminalScan2581
+research/atg/continuation/C2577_C2584/L2581/TerminalScan2581.lean:1:0: error: unknown module prefix 'TerminalFinite2581'
+
+No directory 'TerminalFinite2581' or file 'TerminalFinite2581.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY TerminalTotal2581
+research/atg/continuation/C2577_C2584/L2581/TerminalTotal2581.lean:1:0: error: unknown module prefix 'TerminalScan2581'
+
+No directory 'TerminalScan2581' or file 'TerminalScan2581.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY BadGraph2581
+research/atg/continuation/C2577_C2584/L2581/BadGraph2581.lean:1:0: error: unknown module prefix 'TerminalTotal2581'
+
+No directory 'TerminalTotal2581' or file 'TerminalTotal2581.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY FirstFailure2589
+research/atg/continuation/C2585_C2592/L2589/FirstFailure2589.lean:1:0: error: unknown module prefix 'BadGraph2581'
+
+No directory 'BadGraph2581' or file 'BadGraph2581.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY FailureWindows2589
+research/atg/continuation/C2585_C2592/L2589/FailureWindows2589.lean:1:0: error: unknown module prefix 'FirstFailure2589'
+
+No directory 'FirstFailure2589' or file 'FirstFailure2589.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY WindowGrowth2589
+research/atg/continuation/C2585_C2592/L2589/WindowGrowth2589.lean:1:0: error: unknown module prefix 'FailureWindows2589'
+
+No directory 'FailureWindows2589' or file 'FailureWindows2589.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY StandardEscape2589
+research/atg/continuation/C2585_C2592/L2589/StandardEscape2589.lean:1:0: error: unknown module prefix 'WindowGrowth2589'
+
+No directory 'WindowGrowth2589' or file 'WindowGrowth2589.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY Totalization2597
+research/atg/continuation/C2593_C2600/L2597/Totalization2597.lean:1:0: error: unknown module prefix 'StandardEscape2589'
+
+No directory 'StandardEscape2589' or file 'StandardEscape2589.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2593_C2600/L2597
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY PaidGraph2597
+research/atg/continuation/C2593_C2600/L2597/PaidGraph2597.lean:1:0: error: unknown module prefix 'Totalization2597'
+
+No directory 'Totalization2597' or file 'Totalization2597.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2593_C2600/L2597
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY PaidEval2597
+research/atg/continuation/C2593_C2600/L2597/PaidEval2597.lean:1:0: error: unknown module prefix 'PaidGraph2597'
+
+No directory 'PaidGraph2597' or file 'PaidGraph2597.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2593_C2600/L2597
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+REPLAY GuardedTruth2597
+research/atg/continuation/C2593_C2600/L2597/GuardedTruth2597.lean:1:0: error: unknown module prefix 'PaidEval2597'
+
+No directory 'PaidEval2597' or file 'PaidEval2597.olean' in the search path entries:
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2593_C2600/L2597
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2585_C2592/L2589
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2577_C2584/L2581
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2569_C2576/L2573
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2545_C2552/L2549
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2537_C2544/L2541
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2529_C2536/L2533
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2521_C2528/L2525
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2513_C2520/L2517
+/workspace/scratch/b5b7365c2bdb/bounded-repro/../recovered-cache/unpacked/seven-2417/olean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/bounded-repro/.replication/mathlib4/.lake/build/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
+/workspace/scratch/b5b7365c2bdb/toolchains/lean-4.26.0-linux/lib/lean
