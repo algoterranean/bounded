@@ -1,4 +1,4 @@
-# Conditional Independence and Unprovability of Conventional P versus NP in Bounded Arithmetic
+# Conditional Independence and Unprovability of P vs. NP in Bounded Arithmetic
 
 Draft synthesizing the four independence theorems (I1–I4) and three one-sided nonprovability corollaries (U1–U3) Patrick requested on December 29, 2026. See the precise hypothesis/model ledger, actual native sentence, constructive mathematical proofs, verification and limitations in the manuscript.
 
