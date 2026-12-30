@@ -1,0 +1,7 @@
+'ATG.KeyOrbit2924.key_transport' depends on axioms: [propext]
+'ATG.KeyOrbit2924.one_candidate' does not depend on any axioms
+'ATG.KeyOrbit2924.menu_first_hit' depends on axioms: [propext, Quot.sound]
+'ATG.KeyOrbit2924.global_roster_image' depends on axioms: [propext, Quot.sound]
+'ATG.KeyOrbit2924.identity_support' depends on axioms: [propext]
+'ATG.KeyOrbit2924.canonical_syn' does not depend on any axioms
+'ATG.KeyOrbit2924.flip_syn' does not depend on any axioms

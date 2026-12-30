@@ -1,0 +1,4 @@
+'ATG.NativeCost2922.pow_ge_time' depends on axioms: [propext, Quot.sound]
+'ATG.NativeCost2922.common_clock_cost' depends on axioms: [propext, Quot.sound]
+'ATG.NativeCost2922.trace_cost' depends on axioms: [propext, Quot.sound]
+'ATG.NativeCost2922.code_cost' depends on axioms: [propext, Quot.sound]

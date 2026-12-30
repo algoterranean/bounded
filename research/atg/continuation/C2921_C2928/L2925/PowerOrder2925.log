@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.rowMonoModel2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.powerRowMono2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.powerGraphMono2925' depends on axioms: [propext, Classical.choice, Quot.sound]

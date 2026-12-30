@@ -1,0 +1,4 @@
+seed width 3 row rank 1 actual raw keys 2 identity support rank per key 4 candidate roster per key 1 genuine old packets 16 actual target packets 8 canonical candidate packets 2
+seed width 6 row rank 2 actual raw keys 4 identity support rank per key 16 candidate roster per key 1 genuine old packets 128 actual target packets 64 canonical candidate packets 4
+seed width 7 row rank 4 actual raw keys 16 identity support rank per key 8 candidate roster per key 1 genuine old packets 256 actual target packets 128 canonical candidate packets 16
+malformed raw key rejected; source-aware canonical seed selected before future repeated witness

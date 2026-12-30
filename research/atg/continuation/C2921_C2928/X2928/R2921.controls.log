@@ -1,0 +1,11 @@
+native support instances 135 truth checks 270 raw bits 72432 maxr 9
+binary degree bits 1 old clock bits 5 constant trace bits 107
+binary degree bits 2 old clock bits 7 constant trace bits 107
+binary degree bits 3 old clock bits 11 constant trace bits 107
+binary degree bits 4 old clock bits 19 constant trace bits 107
+binary degree bits 5 old clock bits 35 constant trace bits 107
+binary degree bits 6 old clock bits 67 constant trace bits 107
+binary degree bits 8 old clock bits 259 constant trace bits 107
+binary degree bits 11 old clock bits 2051 constant trace bits 107
+binary degree bits 14 old clock bits 16387 constant trace bits 107
+old Q physical checks 9

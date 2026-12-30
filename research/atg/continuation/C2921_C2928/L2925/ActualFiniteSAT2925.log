@@ -1,0 +1,3 @@
+'ATG.PaperII.ActualFiniteSAT2925.realRowExists2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualFiniteSAT2925.finiteRowBound2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.ActualFiniteSAT2925.windowCertificate2925' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PaperII.R2921.literal_cost' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2921.formula_cost' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2921.sublist_sum' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2921.support_sum' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2921.lower_from' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.R2921.support_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.R2921.raw_support_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

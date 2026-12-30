@@ -1,0 +1,2 @@
+'ATG.C2923.cofinal_log_bound' depends on axioms: [propext, Quot.sound]
+'ATG.C2923.global_code_exclusion' depends on axioms: [propext, Quot.sound]

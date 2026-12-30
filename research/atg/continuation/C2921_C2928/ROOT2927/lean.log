@@ -1,0 +1,4 @@
+'ROOT2927.bank_bridge' does not depend on any axioms
+'ROOT2927.adjacent_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT2927.no_extension_at_plateau' depends on axioms: [propext, Quot.sound]
+'ROOT2927.soundness_transcript' depends on axioms: [propext, Quot.sound]

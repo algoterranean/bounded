@@ -1,0 +1,3 @@
+actual compiled NAND dispatch 99 states 2790713 code bits 15 exhaustive inputs, max physical time 31
+actual raw length 0 sign True physical time 7 code bits 2396067 trace bits 2282 clock bits 697 degree 86
+actual raw length 6 sign False physical time 25 code bits 2396067 trace bits 13220 clock bits 2263 degree 86

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.nativeTerminalMono2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeGoodMono2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.degreeGoodModel2925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeFiniteDegree2925' depends on axioms: [propext, Classical.choice, Quot.sound]

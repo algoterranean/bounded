@@ -1,0 +1,8 @@
+'A2926.compiled_width' depends on axioms: [propext, Quot.sound]
+'A2926.denseCharge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2926.native_serial_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2926.native_serial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2926.clock_slack' depends on axioms: [propext, Quot.sound]
+'A2926.denseSource_length' depends on axioms: [propext, Quot.sound]
+'A2926.actual_compilation_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2926.denseRow_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
