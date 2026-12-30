@@ -1,0 +1,5 @@
+actual spectrum [2, 3] raw 0 SAT True e1..6 [1, 1, 1, 1, 1, 1] shape (132, 132, 140) threshold 227 defect 95 square side 141 chosen field degree 2
+actual spectrum [2, 3] raw 30 SAT False e1..6 [0, 1, 1, 1, 0, 1] shape (282, 282, 297) threshold 484 defect 202 square side 298 chosen field degree 2
+actual spectrum [3, 4] raw 6 SAT False e1..6 [0, 0, 1, 1, 0, 1] shape (186, 186, 197) threshold 320 defect 134 square side 198 chosen field degree 3
+actual spectrum [3, 4] raw 15 SAT True e1..6 [1, 1, 1, 1, 1, 1] shape (264, 264, 280) threshold 455 defect 191 square side 281 chosen field degree 3
+actual source tests 11172 field element root tests 504 rank threshold cases 24 actual CP 19 paid chosen extension word 4 known A 4 small irreducibility 127 upward arithmetic 500

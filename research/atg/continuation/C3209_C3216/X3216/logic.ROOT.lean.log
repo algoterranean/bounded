@@ -1,0 +1,6 @@
+'FixedClock3215.noFaultTotal' does not depend on any axioms
+'FixedClock3215.noTimeout' does not depend on any axioms
+'FixedClock3215.signCorrect' does not depend on any axioms
+'FixedClock3215.noBadLeaf' depends on axioms: [propext, Quot.sound]
+'FixedClock3215.noBadSplit' depends on axioms: [propext, Quot.sound]
+EXIT=0

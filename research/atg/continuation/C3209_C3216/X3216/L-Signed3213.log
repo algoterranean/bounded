@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3209_C3216/L3213/Signed3213.lean:45:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L3213.markedPowerInterval3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.markedOffset3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.realTerminal3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.actualSignedTerminal3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.actualPhysicalQWindow3213' depends on axioms: [propext, Classical.choice, Quot.sound]

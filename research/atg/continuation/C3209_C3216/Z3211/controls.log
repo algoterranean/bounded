@@ -1,0 +1,9 @@
+regular dimension 3 top dimensions (1, 1) generator steps [1, 1, 1, 1, 1] radical filtration (3, 2, 1, 0)
+regular dimension 3 top dimensions (1, 1) generator steps [1, 1, 1, 1, 1] radical filtration (3, 2, 0)
+regular dimension 6 top dimensions (2, 2) generator steps [1, 1, 1, 1, 1] radical filtration (6, 4, 2, 0)
+regular dimension 3 top dimensions (3, 3) generator steps [1, 1, 1, 1, 1] radical filtration (3, 0)
+regular dimension 5 top dimensions (1, 1) generator steps [1, 1, 1, 1, 1] radical filtration (5, 4, 3, 2, 1, 0)
+regular dimension 6 top dimensions (1, 1) generator steps [1, 1, 1, 1, 1] radical filtration (6, 5, 0)
+regular dimension 8 top dimensions (8, 8) generator steps [4, 2, 3, 5, 5] radical filtration (8, 0)
+regular dimension 5 top dimensions (3, 3) generator steps [3, 1, 2, 3, 2] radical filtration (5, 2, 0)
+exact regular recognition 40 coordinate transports 6375 max complement iterations 5 nonregular faithful rejects 5 exhaustive cyclic rejects 40

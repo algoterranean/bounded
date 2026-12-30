@@ -1,0 +1,4 @@
+'ATG.Top3211.multiplicity_one' depends on axioms: [propext, Quot.sound]
+'ATG.Top3211.nilpotent_fixed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top3211.nilpotent_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top3211.complement_add' depends on axioms: [propext]

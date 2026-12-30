@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3213.unaryExact3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.fieldsExact3213' depends on axioms: [propext, Classical.choice, Quot.sound]

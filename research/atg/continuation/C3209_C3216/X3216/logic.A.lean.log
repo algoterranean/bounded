@@ -1,0 +1,5 @@
+'A3214.yes_withheld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3214.no_revealed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3214.no_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3214.clock_excludes' depends on axioms: [propext, Quot.sound]
+EXIT=0

@@ -1,0 +1,6 @@
+'ATG.SyncGrid3209.prefix_weight' does not depend on any axioms
+'ATG.SyncGrid3209.uniform_grid' depends on axioms: [propext, Quot.sound]
+'ATG.SyncGrid3209.grid_collision' does not depend on any axioms
+'ATG.SyncGrid3209.pad_extract' does not depend on any axioms
+'ATG.SyncGrid3209.unopened_preimage' does not depend on any axioms
+EXIT=0

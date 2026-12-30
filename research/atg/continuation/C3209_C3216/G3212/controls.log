@@ -1,0 +1,6 @@
+generic signed shared/repeated-child finite-difference transport 60
+actual linear-placeholder tight IPS 3 4 5 {'old_depth': 35, 'coeff_nodes': 5590, 'coeff_wires': 13670, 'coeff_depth': 46, 'wide_depth': 48, 'wide_gates': 5799, 'wide_wires': 13922, 'degree': 178, 'field': 8, 'nonzero_syntax': 84, 'binary_gates': 8188, 'bits': 312699} binary bits 372465
+actual linear-placeholder tight IPS 5 6 7 {'old_depth': 36, 'coeff_nodes': 45069, 'coeff_wires': 160608, 'coeff_depth': 53, 'wide_depth': 55, 'wide_gates': 45670, 'wide_wires': 161382, 'degree': 674, 'field': 7, 'nonzero_syntax': 258, 'binary_gates': 91282, 'bits': 4575795} binary bits 5607497
+formal polynomial signed identity and total placeholder degree1 2 20 10
+formal polynomial signed identity and total placeholder degree1 3 48 38
+formal polynomial signed identity and total placeholder degree1 5 64 46

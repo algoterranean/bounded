@@ -1,0 +1,6 @@
+'ATG.Linear3212.total_scale' depends on axioms: [propext]
+'ATG.Linear3212.product_difference' depends on axioms: [propext, Quot.sound]
+'ATG.Linear3212.reverse_product_step' depends on axioms: [propext, Quot.sound]
+'ATG.Linear3212.total_append' depends on axioms: [propext]
+'ATG.Linear3212.pending_replace' depends on axioms: [propext]
+'ATG.Linear3212.coefficient_split' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+# X3216 — independent final audit
+
+**38 principal Lean checks, 7 axiom-free, no sorryAx**. Geometry peer D3210/Z3211/G3212 =17 (0 free), logic peer R3209/A3214/ROOT3215=14 (7 free), independent L3213=7 (0 free). Geometry and logic source manifests verified 17+16, L 7 = 40 sealed source/log/manifest entries and two L checked object hashes. All native controls independently reproduced byte-for-byte. Source manifests are listed in each role and independent checks recorded in GEOMETRY_AUDIT.md / LOGIC_PEER.md. ROOT replay after the final added U_b criterion also matched its controls and 5 prints. L fresh standalone Signed3213 and TypedQ3213, with TypedQ importing the freshly emitted Signed3213 object, both exit 0 against existing checked historical/mathlib dependencies; warnings only. No whole-archive rebuild claimed.
+
+## Main scope conclusions
+- Same-length strong general io-OWF reduction accepted within stated polynomialized common-subsequence and external cryptographic constructions. Not a claim exact primitive equivalence mechanized in Lean. R3209 consequence is the actual NCO_* S2¹+U_FP independence assuming NP≠coNP. No deterministic D implication.
+- A3214 fair nonce diagonal accepted conditional on inherited R1929/R3193 model/precision machinery, only implication countermodel NCO_*∧¬D, not independence of D.
+- ROOT3215 exact criteria accepted using fixed exterior simulation, actual true-open passing-Q or local-fault constructive alternative, true bounded upper-bound sentence, and cut absoluteness. Malformed marked raw still needs checked record. No claim every exterior clock result unifies internally; absence of a polynomial-size fault bound is not currently a credible standard assumption. No claim of novelty of classical KPT/Parikh/fault-search elements. 
+- L3213 actual signed terminal PA and common original typed Q window are now verified. Closed arithmetic syntax development excluded from commit as draft. Standard semantic local W, not global D or PA independence.
+- Geometry: conditional rank-threshold spectra, known-invertible-slice regular recognition and exact constant-depth linear IPS bound checked in respective scopes. No arbitrary arithmetic proof-existence result, generic EF lower or conventional complexity-class independence. 
+No public push.

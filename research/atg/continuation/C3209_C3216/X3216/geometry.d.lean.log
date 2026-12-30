@@ -1,0 +1,7 @@
+'ATG.Spectrum3210.upward' depends on axioms: [propext]
+'ATG.Spectrum3210.all_or_union_upward' depends on axioms: [propext]
+'ATG.Spectrum3210.singleton' depends on axioms: [propext, Quot.sound]
+'ATG.Spectrum3210.union' depends on axioms: [propext]
+'ATG.Spectrum3210.g_gap' depends on axioms: [propext, Quot.sound]
+'ATG.Spectrum3210.mode_order' depends on axioms: [propext, Quot.sound]
+'ATG.Spectrum3210.detector_defect' depends on axioms: [propext, Quot.sound]
