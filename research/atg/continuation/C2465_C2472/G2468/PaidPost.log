@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchDynamic2468.secondDone_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.result1_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.result1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.finalArg_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.finalArg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.actual_paid_post' depends on axioms: [propext, Classical.choice, Quot.sound]

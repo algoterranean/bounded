@@ -1,0 +1,5 @@
+'ATG.PaperII.BatchState2465.liveEntry_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.liveEntry_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.actual_post' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.entryLegal_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchState2465.entryLegal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

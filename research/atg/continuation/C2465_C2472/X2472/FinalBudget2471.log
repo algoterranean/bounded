@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2471.live_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.bad_budget_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.actual_body_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

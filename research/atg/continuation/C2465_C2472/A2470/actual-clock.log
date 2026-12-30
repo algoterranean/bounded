@@ -1,0 +1,2 @@
+'ATG.PaperII.PaidClock2470.actual_context_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaidClock2470.actual_paid_clock' depends on axioms: [propext, Classical.choice, Quot.sound]

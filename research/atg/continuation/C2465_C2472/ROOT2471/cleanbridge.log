@@ -1,0 +1,2 @@
+'ATG.PaperII.SearchShadow2463.gridWidth_poly2471' depends on axioms: [propext]
+'ATG.PaperII.SearchShadow2463.wrep_clean_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

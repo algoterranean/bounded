@@ -1,0 +1,15 @@
+GridCompact2469.lean:31:73: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵m̵i̵t̵,̵b̵i̵t̵s̵,̵f̵r̵a̵m̵e̵,̵w̵r̵i̵t̵t̵e̵n̵,̵b̵i̵t̵T̵o̵S̵y̵m̵b̵o̵l̵,̵L̵i̵s̵t̵.̵r̵e̵v̵e̵r̵s̵e̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲e̲m̲i̲t̲,̲ ̲b̲i̲t̲s̲,̲ ̲f̲r̲a̲m̲e̲,̲ ̲w̲r̲i̲t̲t̲e̲n̲,̲ ̲b̲i̲t̲T̲o̲S̲y̲m̲b̲o̲l̲,̲ ̲L̲i̲s̲t̲.̲r̲e̲v̲e̲r̲s̲e̲_̲a̲p̲p̲e̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GridCompact2469.lean:33:73: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵m̵i̵t̵,̵b̵i̵t̵s̵,̵f̵r̵a̵m̵e̵,̵w̵r̵i̵t̵t̵e̵n̵,̵b̵i̵t̵T̵o̵S̵y̵m̵b̵o̵l̵,̵L̵i̵s̵t̵.̵r̵e̵v̵e̵r̵s̵e̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲e̲m̲i̲t̲,̲ ̲b̲i̲t̲s̲,̲ ̲f̲r̲a̲m̲e̲,̲ ̲w̲r̲i̲t̲t̲e̲n̲,̲ ̲b̲i̲t̲T̲o̲S̲y̲m̲b̲o̲l̲,̲ ̲L̲i̲s̲t̲.̲r̲e̲v̲e̲r̲s̲e̲_̲a̲p̲p̲e̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.GridExtract2469.append_run' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PaperII.BatchPhysical2471.phase_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.phaseCap_dom' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.BatchPhysical2471.paid_clock_cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

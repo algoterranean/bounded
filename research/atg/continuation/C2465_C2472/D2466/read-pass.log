@@ -1,0 +1,3 @@
+'ATG.PaperII.NativeShadowRead2466.readBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeShadowRead2466.readOutput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.NativeShadowRead2466.readOutput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

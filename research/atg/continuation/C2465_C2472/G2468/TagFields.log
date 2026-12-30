@@ -1,0 +1,6 @@
+'ATG.PaperII.BatchDynamic2468.resultArg_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.resultArg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.hit_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.answer_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.continuation_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.BatchDynamic2468.tagOutput_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
