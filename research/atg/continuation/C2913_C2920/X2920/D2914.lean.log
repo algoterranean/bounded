@@ -1,0 +1,5 @@
+'ATG.MaxPrefix2914.bounded_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MaxPrefix2914.update_score_less' depends on axioms: [propext, Quot.sound]
+'ATG.MaxPrefix2914.pointwise_of_max' depends on axioms: [propext, Quot.sound]
+'ATG.MaxPrefix2914.zero_bad' does not depend on any axioms
+'ATG.MaxPrefix2914.one_bad' does not depend on any axioms

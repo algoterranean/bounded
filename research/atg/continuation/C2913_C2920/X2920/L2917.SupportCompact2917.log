@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.supportSpecialize2917' depends on axioms: [propext]
+'ATG.PAResearch.L2781.stepsSpecialize2917' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.fixedSupportCompact2917' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.fixedSupportObstruction2917' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2781.fixedSupportStepObstruction2917' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'R2913.walk_spec' depends on axioms: [propext, Quot.sound]
+'R2913.search_spec' depends on axioms: [propext, Quot.sound]
+'R2913.defeat_two' depends on axioms: [propext]
+'R2913.roster_defeat' depends on axioms: [propext, Quot.sound]

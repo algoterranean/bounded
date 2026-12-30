@@ -1,0 +1,3 @@
+'ROOT2919.bad_caps_finite' depends on axioms: [propext]
+'ROOT2919.omitted_window' does not depend on any axioms
+'ROOT2919.finite_degree' depends on axioms: [propext, Quot.sound]

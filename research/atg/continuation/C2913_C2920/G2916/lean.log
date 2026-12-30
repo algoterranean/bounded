@@ -1,0 +1,5 @@
+'ATG.Support2916.transport' depends on axioms: [propext]
+'ATG.Support2916.quotient_cover' depends on axioms: [propext, Quot.sound]
+'ATG.Support2916.identity_minor' does not depend on any axioms
+'ATG.Support2916.kernel_flip' does not depend on any axioms
+'ATG.Support2916.canonical_syndrome' depends on axioms: [propext]

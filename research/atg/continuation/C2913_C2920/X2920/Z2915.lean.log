@@ -1,0 +1,8 @@
+'Z2915.marked_addBit' depends on axioms: [propext, Quot.sound]
+'Z2915.child_error_with_witness' depends on axioms: [propext, Quot.sound]
+'Z2915.addBit_width' depends on axioms: [propext, Quot.sound]
+'Z2915.addBit_verify' depends on axioms: [propext, Quot.sound]
+'Z2915.rawSat_encode' depends on axioms: [propext, Quot.sound]
+'Z2915.child_cover' depends on axioms: [propext, Quot.sound]
+'Z2915.three_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2915.triple_count' does not depend on any axioms

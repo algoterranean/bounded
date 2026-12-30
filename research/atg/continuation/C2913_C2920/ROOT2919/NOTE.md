@@ -1,0 +1,50 @@
+# ROOT2919 — exact finite-window provability classification, including full bounded arithmetic and approximation theories
+
+This is a conditional independence theorem for a **standard-true local SAT-decision window principle**, not independence of conventional global P vs. NP. Its mathematical truth does not depend on P vs NP; its provability does. No additional complexity conjecture is needed for independence. The actual historical predicate Q is unchanged: legal physical first-terminal code and trace, actual unary/paid clock, YES has a genuine Val witness, NO rejects submitted witness; use L1668/ROOT2799, A2910 actual replay and A2918 native prefix cost. No BRCP, no added exponentiation axiom, no global code externalization.
+
+## Fixed sentence W and exact theorem
+
+Use unary stage N (a represented word of length N, with a fixed dummy convention at zero). Define one explicit, uniformly FP-enumerated roster E_N consisting of a reserved actual fixed ordinary exhaustive SAT decision code e0 plus every physically legal historical marked deterministic decision code of length at most floor(log2(N+2)), with invalid indices mapped to e0. A fixed exterior constant multiplier on log is optional, not needed. There are O(N) candidates (up to harmless encoding-factor powers). Query F and submitted witness w have physical marked lengths at most N, including dummy challenge, valid inputs only. Roster indices have an explicit fixed polynomial length/value bound. Set
+
+    W := forall stages N, exists i,u [i legal roster index and positive unary u
+          and forall legal F,w with physical |F|,|w| <= N,
+                       exists physical record z Q(E_N(i),u,F,w,z)].
+
+Time exponent u may vary with stage; the selected code and exponent are common within its stage. Complete record z contains actual elapsed physical first terminal and positive witness when needed. The genuine historical Val bound ensures actual marked assignments fit the same window. For very small N with no legal F,w use a vacuous guard; the marker overhead does not change any polynomial argument.
+
+Let U be true universal-open LPV, U_b all true universal closures of bounded LPV formulas in the standard structure. In compatible ordinary bounded-theory presentations,
+
+    U proves W   iff   U_b proves W   iff   P=NP.
+    If P≠NP, W and not-W are both unprovable in U_b, hence also in
+    PV1, S2^1+U, every finite T2^i and their union T2 (even augmented
+    by all true universal bounded LPV axioms).
+
+In particular W is *independent iff P≠NP* over U and U_b. W is true in the standard structure unconditionally: e0 is a genuine exhaustive decider, a finite window has finitely many F,w and finite maximum physical running time t; choose a common finite d>=t+1 (base |raw F|+2>=2), which bounds every run, and actual YES evidence exists. No standard uniform clock is required. PA with the ordinary arithmetized native construction proves W unconditionally (exhaustive SAT loop primitive recursive; PA proves its totality and takes the finite maximum; ordinary exponentiation total in PA and actual record can be encoded). This PA comparison uses the usual verified/externally correct native arithmetic representation, not a new fully serialized PA proof.
+
+## Direct countermodel under P≠NP, stronger than proof-level extraction
+
+For each exterior fixed k and standard N, call a roster code cap-good if for every allowed F,w some actual Q reply has physical bitlength <= B_k(N)=(N+2)^k with some positive unary u of bitlength <=B_k(N). (We can include u in the packed physical reply to avoid an unbounded hidden field.) If every sufficiently large standard N has some cap-good code at this fixed k, ordinary FP deterministic SAT follows: enumerate O(N) actual roster codes, simulate each for B_k(N) physical steps (no prior totality), use capEval_of_decision to recover the sign; for a good code the full window signs are correct because actual YES supplies witness and NO cannot validate an actual positive witness. On n-bit F choose N=16(n+2)^2 containing actual literal-prefix restrictions; run greedy self-reduction per code, check actual Val, return first verified assignment. Malformed and timeout are treated as unsuccessful. This takes fixed polynomial time (physical step interpreter polynomial in actual code, horizon and input), and finite initially exceptional n can be hardwired. The good index need not be determined. A2918 checked the actual prefix size, full prefix and portfolio identities; R2913 and D2914 give independent alternative proof-level extraction.
+
+Assume P≠NP. For every fixed k infinitely many arbitrarily large N have no cap-good code. Choose N_j increasing with bad N_j at cap B_j (hence all k<=j). Form a nonprincipal ultrapower of standard arithmetic with all FP functions, and take countably saturated elementary extension M of it, with stage a=[1^{N_j}] and N=|a|. For every exterior k, M satisfies:
+
+    for all legal roster i at N, exists allowed pair F,w of lengths<=N
+    such that NO packed (u,z) of lengths<=B_k(N) passes Q.
+
+This is ordinary first-order transfer for each fixed k, including all internally represented indices (not merely standard ones). Choose an arbitrary internal i in the finite stage roster. For that fixed i the countable type of a single allowed pair (F*,w*) defeating every exterior cap B_k is finitely satisfiable, by nesting of the caps and the last displayed statement. Countable saturation realizes it. Define the external full, downward polynomial bitlength cut
+
+    K = { x in M : |x| <= (N+2)^k for some standard k }.
+
+K is closed under each fixed standard FP function by a fixed polynomial output length majorant; since numeric order is initial, bounded LPV formulas are absolute. Thus K satisfies U_b and standard full bounded arithmetic universally closed bounded induction etc. (C1139 §2 gives the general nested bounding model argument). Stage a and all allowed challenge pairs and roster indices are in K. For each legal i in K, the above F*,w* is inside K, but there is no represented packed (u,z) passing Q, since every such pair fits a sufficiently large exterior cap. Therefore K cannot satisfy W at a. The negation of W is consistent with U_b, witnessed by an actual saturated length-cut model of the same native statement; the standard model witnesses W. This proof does not require induction or collection to produce one counterexample for every i inside K, only external saturation separately for a selected i. In particular neither BRCP nor uniform ETH windows nor conventional global D is inserted.
+
+## Converse P=NP and approximation expansion
+
+If standard P=NP, choose an actual compiled fixed standard polynomial SAT solver e with genuine actual terminal/clock producer and YES witness producer. It belongs to the roster for all N above a fixed finite threshold N0. The appropriate stage-specific index is FP and for sufficiently large N the degree can be one fixed exterior d. For finitely many small N below N0 use e0, choose a fixed finite maximum degree, and hardwire the complete actual replies over all allowed F,w (finite, enormous allowed). Consequently there are actual standard polynomial-time terms for i,u and z at each stage, with universally true open verification and legality identities. Those identities are U axioms, implying exact W by first-order logic. U_b contains U. The proof of P=NP -> U proves W uses no bound on old brute-force code e0 beyond finitely many stages, and does not require bare PV to prove correctness of an arbitrary true solver.
+
+Same direct negative model works in the exact-standard approximation expansion considered C2896/C2904, provided every oracle symbol has fixed polynomial output bitlength bound (exact count of 2^m assignments has O(m) bits; exact rational fraction also poly-bit). Start with a nonprincipal ultrapower of the exact standard expansion, take saturation there, same K is closed under every term and bounded absoluteness. Thus W is independent under P≠NP also of APX_1 plus all true universally closed bounded axioms of that exact expansion, and hence APX^all (all true universal-open axioms across valid approximators). Under P=NP APX^all contains ordinary U, so APX^all proves W iff P=NP. This strengthens the distinction from C2904, where arbitrary qfree totality in APX^all is characterized by TFZPP: here a deterministic enumerated polynomial roster and capped physical history let us eliminate randomized witness *selection*. Not claiming all arbitrary APX_1 provability collapses to deterministic. Check exact oracle fixed output bound and bounded axiom presentation from Chen–Li–Oliveira–Williams arXiv:2602.09302v2 §§2.3–2.8 / prior C2896; no assumption prBPP=prP needed for this special W.
+
+## Meaning and limits
+
+This establishes a fixed ordinary SAT-related sentence with conditional independence under P≠NP alone all the way through full bounded arithmetic (indeed its full true universal bounded extension), with a genuinely standard-truth positive model and genuine negative model. Stronger than bare PV local-window nonproof, but cannot announce P vs NP independence: W is standard true in both worlds and permits stage-specific arbitrarily large degree, while conventional D requires one common code and degree for every stage. This is a natural feasibility principle, not arbitrary encoding of P≠NP or artificially slowed singleton (which already causes unconditional unprovability). No additional premise. W may be provable in PA; extension to PA conventional independence is still open.
+
+Three clean Std Lean logical kernels (finite compatibility of nested caps, omission at all represented sizes, and finite degree bound). Full saturation, complexity contradiction and theory-preservation are external standard arguments with exact physical replay and native prefix kernels in companion roles, not mechanized first-order model theory. Novelty review still required; classical Parikh and bounded initial cuts are prior art, specific fixed SAT window classification/roster application is candidate new result.
+

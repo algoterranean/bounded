@@ -1,0 +1,4 @@
+native roster 3 max score 2 prefix paths [(0, 0), (1, 1), (1, 1)] all scoped row challenges fail
+native roster 6 max score 4 prefix paths [(0, 0), (1, 1), (1, 1)] all scoped row challenges fail
+native roster 12 max score 8 prefix paths [(0, 0), (1, 1), (1, 1)] all scoped row challenges fail
+actual checked terminal/clock/Val rejection or timeout 343
