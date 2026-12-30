@@ -1,0 +1,16 @@
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.reduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Presentation.internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Erase.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.loop_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.OliveiraAudit2633.sourceModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OliveiraAudit2633.pv_model_binary_error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+native parsimonious extension checks 1404
+sharp count 6 actual 6-copy collision witness verified; coupled count 216 divisor 12
+actual mixed sparse ER receipt 107749 source bits 3568879 collision bits 5099 ER proof bits
+three tampered receipts rejected; both individual divisors <= 5, product divisor 6

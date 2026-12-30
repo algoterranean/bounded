@@ -1,0 +1,7 @@
+n 3 capacity 2 k 1 labels 12 raw 53188 collision 176239 proof 80743 local RUP 55 native records 611 negative True
+n 3 capacity 2 k 1 labels 9 raw 105268 collision 371812 proof 558200 local RUP 174 native records 2361 negative True
+n 4 capacity 3 k 1 labels 24 raw 231418 collision 771535 proof 281989 local RUP 89 native records 1552 negative True
+n 3 capacity 4 k 0 labels 18 raw 418786 collision 1491841 proof 2588273 local RUP 319 native records 9012 negative False
+n 2 capacity 2 k 0 labels 8 raw 22522 collision 73048 proof 32005 local RUP 37 native records 296 negative False
+verified structured receipts 3 SAT-positive functional sources 2 actual raw bits 831182 collision bits 2884475 proof bits 3541210 local RUP 674 actual resolution records 13832 unit scans 2596011
+actual historical negative roster receipt PASS 3 rows 1341325 raw bits mixed positive selector lift 198 bits, wrong negative rejected 2280016 raw bits

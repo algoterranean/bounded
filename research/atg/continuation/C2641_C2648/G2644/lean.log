@@ -1,0 +1,8 @@
+'ATG.G2644.firstC_some' depends on axioms: [propext]
+'ATG.G2644.firstC_none' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.run_spec' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.no_exhaustion' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.demand_refutes_iff' depends on axioms: [propext]
+'ATG.G2644.actual_partition' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.advice_sound' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.advice_complete' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,13 @@
+research/atg/continuation/C2641_C2648/D2642/BitArith2642.lean:24:12: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  simp [hk,̵h̵k̵']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2642.successor_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.predecessor_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.right_shift_address' depends on axioms: [propext, Quot.sound]
+'D2642.left_shift_address' depends on axioms: [propext, Quot.sound]
+'D2642.exact_field_bit' depends on axioms: [propext, Quot.sound]
+'D2642.addition_split' depends on axioms: [propext, Quot.sound]

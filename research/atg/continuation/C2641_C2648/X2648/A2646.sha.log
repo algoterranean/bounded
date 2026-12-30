@@ -1,0 +1,15 @@
+NOTE.md: OK
+CoverFunction.lean: OK
+CubeCharge.lean: OK
+DegreeBudget.lean: OK
+RosterSound.lean: OK
+SourceSound.lean: OK
+SparseReceipt.lean: OK
+controls.log: OK
+cover.log: OK
+cube.log: OK
+degree.log: OK
+roster.log: OK
+sound.log: OK
+sparse.log: OK
+cover_receipts.py: OK

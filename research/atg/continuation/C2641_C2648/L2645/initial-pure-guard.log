@@ -1,0 +1,46 @@
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:28:62: error: unsolved goals
+f c : DFormula
+sf : L2621.Sigma f
+sc : L2621.Sigma c.neg
+A : Arithmetic
+P : ModelsPA A
+B K : A.α
+⊢ A.feval (graphEnv A B K) f ∧ A.feval (closedPair A B K) (substF pairTail c).neg ↔
+    A.feval (graphEnv A B K) f ∧ ¬A.feval (graphEnv A B K) c
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:54:5: error: unknown tactic
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:53:2: error: unsolved goals
+case mp
+f c : DFormula
+sf : L2621.Sigma f
+sc : L2621.Sigma c.neg
+A : Arithmetic
+P : ModelsPA A
+h : ∀ (k b w : A.α), ¬A.feval (push w (closedPair A b k)) (failedGraph sf sc).matrix
+K B : A.α
+hg : A.feval (graphEnv A B K) f
+⊢ A.feval (graphEnv A B K) c
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:49:66: error: unsolved goals
+case mpr
+f c : DFormula
+sf : L2621.Sigma f
+sc : L2621.Sigma c.neg
+A : Arithmetic
+P : ModelsPA A
+⊢ (∀ (K B : A.α), A.feval (graphEnv A B K) f → A.feval (graphEnv A B K) c) →
+    ∀ (k b w : A.α), ¬A.feval (push w (closedPair A b k)) (failedGraph sf sc).matrix
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:74:66: error: failed to synthesize
+  OfNat StandardNat.α 2
+numerals are polymorphic in Lean, but the numeral `2` cannot be used in a context where the expected type is
+  StandardNat.α
+due to the absence of the instance above
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/atg/continuation/C2641_C2648/L2645/PureGuard2645.lean:74:66: error: failed to synthesize
+  HPow StandardNat.α Nat StandardNat.α
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'ATG.PAResearch.L2645.failedGraph_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.guardLiteral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.guard_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.dense_guard_forced_failure' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.dense_guard_standard_true' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

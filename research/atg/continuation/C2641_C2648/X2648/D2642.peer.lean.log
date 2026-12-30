@@ -1,0 +1,49 @@
+research/atg/continuation/C2633_C2640/D2634/SharedSelect2634.lean:46:48: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵u̵n̵,̵e̵v̵a̵l̵G̵a̵t̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵]̵[̲r̲u̲n̲,̲ ̲e̲v̲a̲l̲G̲a̲t̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2633_C2640/D2634/SharedSelect2634.lean:65:42: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2634.emitted_xor' depends on axioms: [propext, Quot.sound]
+'D2634.adaptive_paid' depends on axioms: [propext, Quot.sound]
+'D2634.run_length' depends on axioms: [propext, Quot.sound]
+'D2634.run_old' depends on axioms: [propext, Quot.sound]
+'D2634.emitted_nand' depends on axioms: [propext]
+'D2634.emitted_not' depends on axioms: [propext]
+'D2634.emitted_and' depends on axioms: [propext, Quot.sound]
+'D2634.emitted_or' depends on axioms: [propext, Quot.sound]
+'D2634.select_exact' depends on axioms: [propext, Quot.sound]
+research/atg/continuation/C2633_C2640/D2634/Packing2634.lean:50:40: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'D2634.flatten_pair' depends on axioms: [propext, Quot.sound]
+'D2634.packed_fields' depends on axioms: [propext, Quot.sound]
+research/atg/continuation/C2641_C2648/D2642/BitArith2642.lean:24:12: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  simp [hk,̵h̵k̵']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'D2642.successor_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.predecessor_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.right_shift_address' depends on axioms: [propext, Quot.sound]
+'D2642.left_shift_address' depends on axioms: [propext, Quot.sound]
+'D2642.exact_field_bit' depends on axioms: [propext, Quot.sound]
+'D2642.addition_split' depends on axioms: [propext, Quot.sound]
+'D2642.successor_shape' depends on axioms: [propext, Quot.sound]
+'D2642.eligible_successor_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.actual_padded_parent_bit' depends on axioms: [propext, Quot.sound]
+'D2642.actual_padded_high_zero' depends on axioms: [propext, Quot.sound]
+'D2642.restoring_step' depends on axioms: [propext, Quot.sound]
+'D2642.native_eligible_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_succ_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_msp_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_mul_pow_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_smash_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_len_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_add_split' depends on axioms: [propext, Quot.sound]

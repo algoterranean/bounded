@@ -1,0 +1,7 @@
+actual reply code table 8 9 w 5 irregular rows 7 physical code bits 90 compiled gates 1023
+actual reply code table 8 10 w 5 irregular rows 4 physical code bits 100 compiled gates 879
+actual reply code table 16 20 w 6 irregular rows 4 physical code bits 240 compiled gates 959
+actual reply code table 16 21 w 6 irregular rows 7 physical code bits 252 compiled gates 1103
+actual reply code table 16 32 w 6 irregular rows 4 physical code bits 384 compiled gates 1042
+arithmetic/actual code transforms 345 physical row checks 3701
+actual two-round same-gate source 16384 reply1 compact 3 reply2 compact 2867 physical sampled checks 52 total physical 3753

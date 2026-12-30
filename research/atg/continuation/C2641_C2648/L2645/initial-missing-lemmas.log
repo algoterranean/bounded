@@ -1,0 +1,71 @@
+'ATG.PAResearch.L2517.Arithmetic.dbeta_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2517.Arithmetic.substF_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2525.core_of_literal_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2525.add_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.add_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.add_cancel_right' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_comm' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_add' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_assoc' does not depend on any axioms
+'ATG.PAResearch.L2525.zero_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.lt_succ_le' does not depend on any axioms
+'ATG.PAResearch.L2525.succ_le_lt' does not depend on any axioms
+'ATG.PAResearch.L2525.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.positive_mul' does not depend on any axioms
+'ATG.PAResearch.L2525.mul_lt_mono_left' does not depend on any axioms
+'ATG.PAResearch.L2525.divisionD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.div_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.intended_div_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cong_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.rem_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C2641_C2648/L2645/Narrow2645.lean:1042:3: error(lean.unknownIdentifier): Unknown identifier `add_one`
+research/atg/continuation/C2641_C2648/L2645/Narrow2645.lean:1079:29: error(lean.unknownIdentifier): Unknown identifier `one_le_of_pos`
+'ATG.PAResearch.L2525.inverse_of_cop' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_of_inverse' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.cop_mul' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.crt2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.moduli_cop' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/atg/continuation/C2641_C2648/L2645/Narrow2645.lean:1272:56: error(lean.unknownIdentifier): Unknown identifier `one_le_of_pos`
+research/atg/continuation/C2641_C2648/L2645/Narrow2645.lean:1284:52: error(lean.unknownIdentifier): Unknown identifier `one_le_of_pos`
+'ATG.PAResearch.L2525.copD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.commonD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.common_multiple' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.modAt_gt' depends on axioms: [sorryAx]
+'ATG.PAResearch.L2525.rosterD_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.finite_crt_old_rows' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.collectD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.collect_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2533.actual_PA_collect' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.powD_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.actual_pow_total' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2541.pow_graph_total_unique' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/atg/continuation/C2641_C2648/L2645/Narrow2645.lean:1785:31: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L2621.pure_dex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.pure_dall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_of_bounded' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2621.sigma_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_dex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_dall' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_subst' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraphSigma' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraph_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraph_total' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2525.expanded_beta' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2549.powAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2621.sigma_powAt' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraphSigma' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraph_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2637Core.denseGraph_total' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.G2644.residual_width' depends on axioms: [propext, Quot.sound]
+'ATG.G2644.residual_half_width' depends on axioms: [propext, Quot.sound]

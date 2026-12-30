@@ -1,0 +1,3 @@
+'ATG.Degree2638.no_collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.sparse_count_zero' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.fiber_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

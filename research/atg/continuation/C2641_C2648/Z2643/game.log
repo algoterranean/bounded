@@ -1,0 +1,3 @@
+'FiniteGame2643.teacher_run_totalization' depends on axioms: [propext]
+'FiniteGame2643.capped_teacher_failure' depends on axioms: [propext, Quot.sound]
+'FiniteGame2643.round_growth' depends on axioms: [propext, Quot.sound]

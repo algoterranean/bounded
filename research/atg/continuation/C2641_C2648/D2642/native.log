@@ -1,0 +1,7 @@
+'D2642.native_eligible_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_succ_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_msp_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_mul_pow_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_smash_address' depends on axioms: [propext, Quot.sound]
+'D2642.native_len_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2642.native_add_split' depends on axioms: [propext, Quot.sound]

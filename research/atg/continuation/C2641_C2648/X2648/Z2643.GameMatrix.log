@@ -1,0 +1,6 @@
+'GameMatrix2643.matrix_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GameMatrix2643.small_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GameMatrix2643.falsifier_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GameMatrix2643.proof_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GameMatrix2643.polynomial_cap_le_Q' depends on axioms: [propext, Quot.sound]
+'GameMatrix2643.bounded_proof_response' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.G2644.Native.genuine_local_win' depends on axioms: [propext]
+'ATG.G2644.Native.native_local_wins' depends on axioms: [propext]
+'ATG.G2644.Native.native_demand_exact' depends on axioms: [propext]
+'ATG.G2644.Native.native_demand_reply' depends on axioms: [propext]

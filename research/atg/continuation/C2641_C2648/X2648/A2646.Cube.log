@@ -1,0 +1,16 @@
+research/atg/continuation/C2641_C2648/A2646/CubeCharge.lean:114:44: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C2641_C2648/A2646/CubeCharge.lean:114:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ATG.Degree2638.xor_bit_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.system_indicator' depends on axioms: [propext, Quot.sound]
+'ATG.Degree2638.actual_fiber_count_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.val_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.piece_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.piece_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.expansion_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.system_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.system_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Degree2638.actual_boolean_system_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]

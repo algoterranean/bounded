@@ -1,0 +1,3 @@
+'MixedPower2647.mixed_product' depends on axioms: [propext]
+'MixedPower2647.mixed_powers' depends on axioms: [propext]
+'MixedPower2647.mixed_powers_zero' depends on axioms: [propext]

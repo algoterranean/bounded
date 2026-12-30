@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2645.failedGraph_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.guardLiteral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.guard_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.dense_guard_forced_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.dense_guard_standard_true' depends on axioms: [propext, Classical.choice, Quot.sound]

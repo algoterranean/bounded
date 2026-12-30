@@ -1,0 +1,2 @@
+'ATG.Cover2646.actual_family_negative' depends on axioms: [propext, Quot.sound]
+'ATG.Cover2646.actual_roster_negative' depends on axioms: [propext, Quot.sound]

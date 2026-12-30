@@ -1,0 +1,8 @@
+'MixedFibers2647.low_degree_coordinate' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.powerSum_low' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.charge_zero_mod3' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.low_degree_charge' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.divisible_row_sum' depends on axioms: [propext]
+'MixedFibers2647.mixed_six' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.mixed_sparse_zero' depends on axioms: [propext, Quot.sound]
+'MixedFibers2647.sharp_individual' depends on axioms: [propext]

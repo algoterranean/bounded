@@ -1,0 +1,27 @@
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.explicit_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.powers_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.fragment_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.finite_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.oliveira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FeasibleLowerBounds.Internal.Word.Bootstrap.Jerabek.zero_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

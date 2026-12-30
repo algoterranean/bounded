@@ -1,0 +1,2 @@
+'D2642.successor_shape' depends on axioms: [propext, Quot.sound]
+'D2642.eligible_successor_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+# C2641–2648 synthesis
+
+**Original Oliveira 4.4 (R2641):** major step. Original JerabekProof.oliveira compiled: literal Proves PV1 assertion for explicit fixed-exponent binary refuter plus every genuine PV1-model error incl nonstandard inputs. Independent actual reduct, standard consistency, transfer/fragment finite support checks. Final graph-existential and wide/fanin endpoint compilation pending; do not claim independent complete 4.4 resolution prematurely.
+
+**BRCP/ATA (A2646):** actual structured capacitated selector-cover collision proof producer via local RUP→native ER, not direct global source contradiction; same producer works on satisfiable functional positive controls, which degree guard rejects. Genuine structured negative roster composed via actual historical Selector.family, including 3 negative rows and mixed positive witness lift. Connects arithmetic receipts to actual BRCP bytes, not all menus. Previous missing CubeCharge/SparseReceipt assembly verified per role.
+
+**Mixed arithmetic places (ROOT2647):** common solution set with binary and ternary hidden blocks, opposite-field constraints interpolated per fixed slice. Binary slice divisible by dyadic degree budget, ternary slice by ternary budget, sum to SAME witness count; coprime product true divisibility. Actual raw compiler, sharp positive count6, coupled count216 divisible by12, mixed negative receipt with cap5 product6 (individual place factors insufficient). m-bit injective tag via only two copies certifies count≤2^m; nonempty fiber needs m≥ceil(log₂(product divisor)); gap gives UNSAT. Native compressed tag fixture reduced collision size 3,568,879→381,166 bits, source fixed, both literal ER proofs pass. Deliberately first-copy contradictory fixtures, not proof-size advantage or all BRCP coverage. Combine A's genuine producer with mixed tags next.
+
+**5.15 (Z2643):** bare S2 Herbrand extraction, not assuming Q-paying/non-Q model. Hypothetical proof of exact original sentence implies fixed finite oracle game yielding actual eventual hard-tautology generator, hardness/runtime tradeoff approaching polynomial NP-oracle time. Concrete conditional bare unprovability criteria if eventual generators excluded; premises not established/consensus.
+
+**5.3 (D2642):** fixed-round actual arithmetic term fragment normalized on reply code integers (not merely truth tables), including regular identity-pad tail, compact prefix, shifts/successor/short addition. Actual code-input sample same 16,384 gate budget. Restricted inversion obstruction, not arbitrary PV.
+
+**5.8 (G2644):** canonical first-demand partition actual proof exploration, no arbitrary supported-history assumption. Until genuine D-side demand, enumerate C-side refutations at specified subexp cost; residual positive inputs require real witnesses. Under fixed infinitely-often strong NP nonuniform hardness and parameter choice, exponential distinct witness demand and common modular width regardless precision. Conditional structural constraint, not actual 5.8 unprovability without source-width bridge.
+
+**PA (L2645):** exact narrow historical arithmetic chain rebuilt; 11 new clean endpoints for actual double-exponential majorant, literal Σ1, every-model unique totality and pure Π1 correctness guard semantics/violation. Exact historical SAT-window substitution kernel pending; preserve checked objects and native replay.
+
+See role manifests and independent X2648 actual counts; no new unconditional independence or confirmed final Oliveira problem resolution. No public push.

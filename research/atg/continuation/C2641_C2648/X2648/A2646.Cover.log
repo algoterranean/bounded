@@ -1,0 +1,5 @@
+'ATG.Cover2646.agree_factor' depends on axioms: [propext, Quot.sound]
+'ATG.Cover2646.mismatch_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cover2646.selected_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cover2646.cover_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cover2646.cover_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

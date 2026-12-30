@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2621.subst_lift' depends on axioms: [propext]
+'ATG.PAResearch.L2621.substLiteral' depends on axioms: [propext]
+'ATG.PAResearch.L2621.normalizeBounded' depends on axioms: [propext]
+'ATG.PAResearch.L2589.StandardNat_PA' depends on axioms: [propext]
+'ATG.PAResearch.L2637.power_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.denseGraph_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.denseGraphLiteral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2645.denseGraph_literal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
