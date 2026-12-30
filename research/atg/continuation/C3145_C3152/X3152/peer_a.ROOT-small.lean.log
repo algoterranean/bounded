@@ -1,0 +1,3 @@
+'ATG.Small3151.binary_rank2_excluded' depends on axioms: [propext]
+'ATG.Small3151.binary_rank3_witness' depends on axioms: [propext]
+'ATG.Small3151.nonbinary_error' depends on axioms: [propext, Classical.choice, Quot.sound]

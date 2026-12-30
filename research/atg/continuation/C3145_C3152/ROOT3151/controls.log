@@ -1,0 +1,10 @@
+binary multiplication rank-one support 28 two-sum support 190 actual rank-three binary factors (0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1)
+d 2 rank threshold 4 dense bits 64 actual GF4 bits 97 equations specialized 112
+d 3 rank threshold 5 dense bits 125 actual GF4 bits 151 equations specialized 200
+d 4 rank threshold 6 dense bits 216 actual GF4 bits 217 equations specialized 324
+d 5 rank threshold 7 dense bits 343 actual GF4 bits 295 equations specialized 490
+d 6 rank threshold 8 dense bits 512 actual GF4 bits 385 equations specialized 704
+d 7 rank threshold 9 dense bits 729 actual GF4 bits 487 equations specialized 972
+d 8 rank threshold 10 dense bits 1000 actual GF4 bits 601 equations specialized 1300
+exact sparse polynomial specialization checks 4102 max GF4 packet 601
+false actual full IPS 11 gates 991 packet bits GF4 nonbinary decomposition passes 8 binary decomposition rejects 1 actual paid field rejects at binary point

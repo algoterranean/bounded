@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2781.readAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nextStateAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nextInputAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.workUpdateAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.workAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.liveAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeStepAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,13 @@
+research/atg/continuation/C3145_C3152/R3145/MissedFamily3145.lean:29:29: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵c̵o̵n̵s̵.̵i̵n̵j̵E̵q̵,̵t̵r̵u̵e̵_̵a̵n̵d̵,̵a̵n̵d̵_̵t̵r̵u̵e̵]̵[̲L̲i̲s̲t̲.̲c̲o̲n̲s̲.̲i̲n̲j̲E̲q̲,̲ ̲a̲n̲d̲_̲t̲r̲u̲e̲]̲ at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MissedFamily3145.litmap_injective' depends on axioms: [propext]
+'MissedFamily3145.raw_injective' depends on axioms: [propext, Quot.sound]
+'MissedFamily3145.target_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissedFamily3145.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissedFamily3145.support_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissedFamily3145.one_round_no_nonzero' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+actual sparse NS rank3/F2 rank2/GF4 tensor 22723 packet bits 473 coefficient monomials 3796 paid exponent units explicit PC lines 4287 PC monomial variable units 916142
+actual GF4 common zero Boolean lane essential; Boolean-only forged identity 4096 Boolean checks rejected formally; malformed/repeat/range rejects 18 PC mutant reject 1 rank-zero/positive branches 3

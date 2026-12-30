@@ -1,0 +1,16 @@
+# C3145–3152 synthesis
+
+## Main result
+ROOT3151 establishes unconditional independence of deterministic sparse Nullstellensatz and PCR completeness for genuine field-split tensor rank instances, even with an explicit GF4 decomposition supplied. The family T_d=D_d⊕S has actual rank d+3 in F2 and d+2 in GF4, threshold d+2, and concise flattenings all d+2. A constant restriction keeping d−1 diagonal slots and three fixed S rank-one terms gives the exact published hard diagonal rank system (LICS26 Thm25), so explicit PCR/NS refutations have exponential physical size. A full polynomial length cut refutes completeness while standard arithmetic satisfies it. This applies up to U_b/full T₂ without any complexity assumption. Rank inequality itself is NOT independent, and neither ordinary P vs NP nor arbitrary circuit IPS lower bounds follow. 10 checked Lean results, 4102 symbolic specialization controls, seven actual extension words, 11-gate false full IPS counterexample passing all eight nonbinary extension decompositions of a positive tensor.
+
+G3148 supplies actual sparse NS packet and deterministic exact validator (repeated variables explicit). Actual rank3/2 split example certificate 22,723 bits, 473 coefficient monomials, expands to 4,287 verified PC lines; 4,096 Boolean-point-only forged identity passes but verifier rejects; 18 malformed/1 PC mutation, seven Lean checks.
+
+Z3147 realizes arbitrary finite divisibility-consistent extension-field rank profiles: for finite fixed root-degree set, UNSAT is positive iff some degree divides field degree, SAT positive for all through Boolean gating. Explicit GF4/GF8 supplied witnesses; F2/GF32 absent for UNSAT. Selective full IPS completeness independent with NP≠RP at S₂¹+U, coNP⊄MA at U_b/T₂. Nine Lean checks, six actual GF4/GF8 words, six mutations, two F2/GF32 positive words, 102 UNSAT selector exclusions, 6.82M max actual dense bits. No unbounded reflection.
+
+## Main direct research tracks
+- R3145: actual uniquely faulty exact finite native SAT program family, all winning r-round literal transcript fibers ≤r, so certified Warning lower support forces 2^(h−charge)≤r. For r=1, charge≥h. Exponential finite trie paid; no global EF compression. 6 Lean, 1200 runs/24 Q.
+- D3146: genuine exact dynamic read address normalization, false equality preserved by fixing one differing affine bit (sufficient not exact entire fiber), actual OR lookup singleton rules out cost-by-read-count. 5 Lean/1free,16 raw/clock/trace,1 Q.
+- A3150: computed coarsest observation-respecting finite bisimulation with every-fiber legal output lifts; 40 actual state descriptors,24 Q lift rechecks,40 pass/40 reject; 11→18 classes,9 Lean/1free. Paid descriptor scan, not arbitrary compressed source.
+- L3149: 27 Lean verified actual complete prior-prefix update from assignment x to x+1, with actual failed parser/carry/rewind/reset and next parser entry in same W; dynamic transfer across both splices, earlier rows preserved. Repaired L3141 TrialChoice draft. Internal induction and global terminal proof still required.
+
+All new role files in corresponding cycle subdirectories. No public push. Next loop continues exact conventional independence research and strengthens genuinely arithmetic/tensor-power connections; BRCP/PaidEscape paused.

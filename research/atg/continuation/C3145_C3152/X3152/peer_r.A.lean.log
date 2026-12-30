@@ -1,0 +1,6 @@
+'A3150.has_iff' depends on axioms: [propext, Quot.sound]
+'A3150.key_exact' depends on axioms: [propext, Quot.sound]
+'A3150.key_lift' depends on axioms: [propext, Quot.sound]
+'A3150.key_coarsest' depends on axioms: [propext, Quot.sound]
+'A3150.keeps_old' does not depend on any axioms
+'A3150.representative_exact' depends on axioms: [propext, Quot.sound]

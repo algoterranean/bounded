@@ -1,0 +1,8 @@
+'ATG.PAResearch.L2781.rankAgreeFixed3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.sameFrameAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.stateAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.inputAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.headAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cellAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rankBitAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cellPairAgree3149' depends on axioms: [propext, Classical.choice, Quot.sound]

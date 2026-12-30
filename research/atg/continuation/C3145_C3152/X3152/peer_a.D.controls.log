@@ -1,0 +1,2 @@
+actual wide proof parser states 1438 full code states 1567 dense bits 50264661 rows verified 1523124
+address-normal exact states 1567 router first run 43 (1438, 1, 1, 1) native aliases 16 genuine Q 1 actual raw/trace/clock 16 16 16 baseline full fiber 6 one mismatch affine fiber 4 isolated OR lookup [0, 1, 1, 1, 1, 1, 1, 1]

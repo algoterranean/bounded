@@ -1,0 +1,4 @@
+actual finite game states 692 dense bits 21524662 legal raws 150 SAT raws 73 switch bits 3
+actual exhaustive legal raw runs 1200 malformed sample rejects 995 unique failed raws 8 native Q 24 max elapsed 84
+actual one-round source decode switch→raw→Val 8 zero equality fiber 1 literal differing positions [5, 14, 23]
+finite selected-source cover controls 4680

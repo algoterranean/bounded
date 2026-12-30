@@ -1,0 +1,27 @@
+research/atg/continuation/C3145_C3152/ROOT3151/SplitHard3151.lean:21:0: warning: automatically included section variable(s) unused in theorem `ATG.SplitHard3151.diagonal_span`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/atg/continuation/C3145_C3152/ROOT3151/SplitHard3151.lean:46:0: warning: automatically included section variable(s) unused in theorem `ATG.SplitHard3151.kill_pivots`:
+  [DecidableEq D]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq D] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/atg/continuation/C3145_C3152/ROOT3151/SplitHard3151.lean:67:0: warning: automatically included section variable(s) unused in theorem `ATG.SplitHard3151.project_old`:
+  [Fintype D]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.SplitHard3151.disjoint_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SplitHard3151.falseIPS_zero' depends on axioms: [propext, Quot.sound]
+'ATG.SplitHard3151.falseIPS_at_error_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SplitHard3151.diagonal_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SplitHard3151.kill_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SplitHard3151.project_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.SplitHard3151.diagonal_additive_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.Addr3146.raw_sign_split' depends on axioms: [propext, Quot.sound]
+'ATG.Addr3146.trace_address_split' depends on axioms: [propext, Quot.sound]
+'ATG.Addr3146.affine_run_eq' depends on axioms: [propext, Quot.sound]
+'ATG.Addr3146.differing_coordinate' does not depend on any axioms
+'ATG.Addr3146.one_bit_witness' depends on axioms: [propext]

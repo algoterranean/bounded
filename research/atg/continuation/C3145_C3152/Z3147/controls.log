@@ -1,0 +1,1 @@
+actual root counts {1: 0, 2: 2, 3: 3, 4: 2, 5: 0, 6: 5} GF4/GF8 known CP words 6 mutated reject 6 F2/GF32 SAT CP words 2 UNSAT selector/Boolean assignments excluded 102 max dense bits 6815412 max paid positive word bits 546241

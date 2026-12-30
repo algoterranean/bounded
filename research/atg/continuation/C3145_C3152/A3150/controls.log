@@ -1,0 +1,3 @@
+literal Q descriptor 40 states 16 live 24 terminal actual legal edges 24 Q pass 40 Q reject 40 every-fiber Q recheck 24 all free padding Val 288
+refinement rounds [11, 18] live classes 8 terminal menu 10 distinct raw lengths per live class [1, 1, 1, 1, 2, 2, 2, 2] actual menu Val 20 actual known Val 2 max raw 338037
+cyclic descriptor coarsest tests 90 all adequate partitions 97

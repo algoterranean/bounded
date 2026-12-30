@@ -1,0 +1,7 @@
+'ATG.Sparse3148.mon_mul' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.toggle_val' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.xorList_val' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.products_val' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.accumulate_val' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.exact_sparse_sound' depends on axioms: [propext, Quot.sound]
+'ATG.Sparse3148.common_zero_reject' depends on axioms: [propext, Quot.sound]
