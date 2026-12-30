@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2841_C2848/Z2843/CertifiedSim2843.lean:63:56: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵a̵i̵l̵e̵d̵S̵e̵a̵r̵c̵h̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵e̵q̵_̵t̵r̵u̵e̵]̵[̲f̲a̲i̲l̲e̲d̲S̲e̲a̲r̲c̲h̲,̲ ̲B̲o̲o̲l̲.̲a̲n̲d̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲]̲ at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z2843.transfer_sound' does not depend on any axioms
+'Z2843.guard_tail_iff' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_transfer_iff' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_size_transfer' depends on axioms: [propext, Quot.sound]
+'Z2843.failed_search_sound_iff' depends on axioms: [propext, Quot.sound]
+'Z2843.failed_search_complete' depends on axioms: [propext, Quot.sound]
+'Z2843.failed_search_length' depends on axioms: [propext, Quot.sound]

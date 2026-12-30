@@ -1,0 +1,4 @@
+'ATG.Saturation2846.saturated_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Saturation2846.saturated_no_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Saturation2846.combine_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Saturation2846.strict_rank_steps' depends on axioms: [propext, Quot.sound]

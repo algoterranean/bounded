@@ -1,0 +1,8 @@
+'R2841.resolve_side' depends on axioms: [propext]
+'R2841.same_side_of_pivot' does not depend on any axioms
+'R2841.separate_derivation' depends on axioms: [propext]
+'R2841.separate_refutation' depends on axioms: [propext]
+'R2841.resolve_sound' depends on axioms: [propext, Quot.sound]
+'R2841.derivation_sound' depends on axioms: [propext, Quot.sound]
+'R2841.empty_unsat' depends on axioms: [propext, Quot.sound]
+'R2841.bit_from_bad_branch' depends on axioms: [propext, Quot.sound]

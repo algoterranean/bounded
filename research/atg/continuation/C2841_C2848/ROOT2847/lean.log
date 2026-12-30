@@ -1,0 +1,5 @@
+'Runtime2847.iter_step' does not depend on any axioms
+'Runtime2847.iter_monotone' depends on axioms: [propext, Quot.sound]
+'Runtime2847.stage_account' depends on axioms: [propext, Quot.sound]
+'Runtime2847.clock_of_small_elapsed' depends on axioms: [propext, Quot.sound]
+'Runtime2847.all_rounds_clocked' depends on axioms: [propext, Quot.sound]

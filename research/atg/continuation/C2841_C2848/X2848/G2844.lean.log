@@ -1,0 +1,7 @@
+research/atg/continuation/C2841_C2848/G2844/Cancel2844.lean:30:18: warning: unused variable `hpos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Cancel2844.syndrome_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cancel2844.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cancel2844.forced_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cancel2844.precision_off' depends on axioms: [propext, Classical.choice, Quot.sound]

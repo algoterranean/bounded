@@ -1,0 +1,6 @@
+Columns (6, 3, 2, 5, 7, 4); all balanced cuts min common dimension 2, 20 cuts / 3584 field-minor comparisons; 128 actual raw A/B witness projections; 27 gates per copy, original raw 33220 bits, genuine ER 13747 bits/167 records, EF 768028 bits; tamper rejected.
+exact multi-cut rectangle bound: 1370720 rectangles, N 8 M 2
+actual varying-cut modular source p 3 terms 8 positive incidences 64 negative incidences 448 canceled distinct negatives 56
+actual varying-cut modular source p 5 terms 8 positive incidences 64 negative incidences 448 canceled distinct negatives 56
+actual varying-cut modular source p 7 terms 8 positive incidences 64 negative incidences 448 canceled distinct negatives 56
+prime-power exact valuation partition 7680 source-aligned points, multiple occupied valuation rectangles 105

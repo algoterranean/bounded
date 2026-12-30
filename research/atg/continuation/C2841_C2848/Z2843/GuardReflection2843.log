@@ -1,0 +1,11 @@
+'Z2843.bad_target_sat' depends on axioms: [propext, Quot.sound]
+'Z2843.bad_target_parse' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_tag' does not depend on any axioms
+'Z2843.guard_sound_iff' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_complete' does not depend on any axioms
+'Z2843.guard_extensional' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_forward' does not depend on any axioms
+'Z2843.guard_reverse' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_bounded_exact' depends on axioms: [propext, Quot.sound]
+'Z2843.guard_poison_exact' depends on axioms: [propext]
+'Z2843.single_fault_witness' depends on axioms: [propext, Quot.sound]

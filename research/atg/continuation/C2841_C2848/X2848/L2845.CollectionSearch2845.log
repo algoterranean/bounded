@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2781.minBounded2845' does not depend on any axioms
+'ATG.PAResearch.L2781.minPrefixModel2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.minModel2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.minExistsUnique2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.collectLeastBounded2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.nativeCollectLeastTotal2845' depends on axioms: [propext, Classical.choice, Quot.sound]

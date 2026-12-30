@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2841_C2848/L2845/NativeCertificateBound2845.lean:63:0: warning: automatically included section variable(s) unused in theorem `ATG.PAResearch.L2781.counterexampleExact2845`:
+  P
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit P in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.PAResearch.L2781.eitherBounded2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.badCertExact2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.goodCertExact2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.bothSignTotal2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.counterexampleExact2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawBadCertBound2845' depends on axioms: [propext, Classical.choice, Quot.sound]

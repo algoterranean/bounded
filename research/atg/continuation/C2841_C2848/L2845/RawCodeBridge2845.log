@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.pairUpper2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawBoundToCodeBound2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codeBoundToRawBound2845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawCodeUniform2845' depends on axioms: [propext, Classical.choice, Quot.sound]

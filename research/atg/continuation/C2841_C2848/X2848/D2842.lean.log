@@ -1,0 +1,5 @@
+'D2842.width_append_mono' depends on axioms: [propext, Quot.sound]
+'D2842.padding_project' depends on axioms: [propext, Quot.sound]
+'D2842.fresh_positive_true' depends on axioms: [propext, Quot.sound]
+'D2842.padding_extend' depends on axioms: [propext, Quot.sound]
+'D2842.dummy_prefix' does not depend on any axioms
