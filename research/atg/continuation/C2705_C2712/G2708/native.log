@@ -1,0 +1,16 @@
+research/atg/continuation/C2705_C2712/G2708/Native2708.lean:126:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C2705_C2712/G2708/Native2708.lean:124:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/atg/continuation/C2705_C2712/G2708/Native2708.lean:126:25: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.G2708.Native.exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2708.Native.even_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.Native.odd_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.Native.expandCode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2708.Native.expStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2708.Native.actual_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2708.Native.actualSource' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2709.generalizeCode_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.generalizeCode_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenTransform2709 exit=0

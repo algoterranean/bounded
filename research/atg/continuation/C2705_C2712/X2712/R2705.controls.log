@@ -1,0 +1,2 @@
+PASS 20193 exact finite allocations, 550 graph transports, 6600 source ports
+exit=0

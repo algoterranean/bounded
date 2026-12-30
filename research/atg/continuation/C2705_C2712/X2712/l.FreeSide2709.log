@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2709.drop_raise_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.drop_raise_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.exact_sidecondition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.standard_shift_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+FreeSide2709 exit=0

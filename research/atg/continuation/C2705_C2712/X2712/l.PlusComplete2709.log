@@ -1,0 +1,18 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2705_C2712/L2709/PlusComplete2709.lean:54:12: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2705_C2712/L2709/PlusComplete2709.lean:56:36: warning: This simp argument is unused:
+  hidx
+
+Hint: Omit it from the simp argument list.
+  simp [checkLinePlus, ̲checkLine,̵h̵i̵d̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2709.runPlus_append' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2709.complete_plus_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.checkProofPlus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlusComplete2709 exit=0

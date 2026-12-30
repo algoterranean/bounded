@@ -1,0 +1,9 @@
+D2706 8
+NOTE.md: OK
+GuardedInverse2706.lean: OK
+DomainTransport2706.lean: OK
+guarded.py: OK
+controls.py: OK
+guard.log: OK
+domain.log: OK
+controls.log: OK

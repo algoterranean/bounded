@@ -1,0 +1,8 @@
+actual finite-front census rows 48 physical raw bits 948 literal matches 6 unmarked actual rows 12 residual raw bits 9079 native ER bits 2333
+duplicate pair checks 2304 full code enumeration cases 508 actual threshold packed proof of witness 43 threshold raw bits 15988
+literal projected subroster witnesses lifted to census residual 2 census raw bits 829 subroster raw bits 829
+actual square-shell unary pairing, successor, cutoff checks 16384
+actual native distinct missed-to-success padding boundary witnesses 240
+timeout-aware greedy supports selected 63 timeouts 4033 queries 172642
+timeout-aware greedy supports selected 12 timeouts 15 queries 40949
+timeout-aware greedy supports selected 2 timeouts 6 queries 8185

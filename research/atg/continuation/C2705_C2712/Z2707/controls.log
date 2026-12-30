@@ -1,0 +1,4 @@
+native path rosters 61 receipt CNF rows 99 guards 42 actual injection controls 26 actual project controls 691 exhaustive global candidates 3027
+actual historical c=1 proof codes rejected 128 literal blocker clauses 128 actual proof-existence guard raw bits 21835
+actual local-refutation guard compositions 3 native ER records 12 native ER wire bits 533 selected converted actual EF bits 1994
+independent-slot name collision: naive conjunction rejects, actual shifted compiler accepts

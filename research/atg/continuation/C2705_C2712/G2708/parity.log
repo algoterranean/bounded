@@ -1,0 +1,15 @@
+research/atg/continuation/C2705_C2712/G2708/ParityCarry2708.lean:115:33: warning: This simp argument is unused:
+  carryAt
+
+Hint: Omit it from the simp argument list.
+  simp only [List.getElem_ofFn,̵c̵a̵r̵r̵y̵A̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.G2708.scan_head' does not depend on any axioms
+'ATG.G2708.flips_exact' does not depend on any axioms
+'ATG.G2708.expanded_low' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.raw_mul' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.radix_step' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.carries_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.actual_quotient' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.carry_profile' depends on axioms: [propext, Quot.sound]

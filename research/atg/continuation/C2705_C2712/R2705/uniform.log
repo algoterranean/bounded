@@ -1,0 +1,2 @@
+'R2705.finite_prefix_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.query_refute_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

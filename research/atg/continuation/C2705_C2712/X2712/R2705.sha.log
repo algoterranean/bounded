@@ -1,0 +1,11 @@
+R2705 10
+FiniteSwap2705.lean: OK
+Allocate2705.lean: OK
+Uniform2705.lean: OK
+finite.log: OK
+allocate.log: OK
+uniform.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
+NOTE.md: OK

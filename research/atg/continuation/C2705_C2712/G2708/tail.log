@@ -1,0 +1,6 @@
+'ATG.G2708.ones_append' depends on axioms: [propext]
+'ATG.G2708.one_member' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.nonzero_has_one' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.positive_field' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.doubled_ones' depends on axioms: [propext, Quot.sound]
+'ATG.G2708.actual_tail_flips' depends on axioms: [propext, Quot.sound]

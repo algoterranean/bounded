@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2709.paProofPlus_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.oldProof_embeds' does not depend on any axioms
+PlusKernel2709 exit=0

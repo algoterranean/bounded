@@ -1,0 +1,9 @@
+small native same source full table 12 10 compact gates 2323 carry flips 40 tail rows 2
+small native same source full table 16 15 compact gates 2151 carry flips 76 tail rows 10
+small native same source full table 24 32 compact gates 3014 carry flips 194 tail rows 24
+large compact before padding 9490 G 16384
+common G actual physical source and output samples 24 input ones 229614 carry flips 229613 H 491520
+small exhaustive actual parity-expansion product digits 45058
+actual first-demand rows 204 direct verified witnesses 84 positive demands 15 negative demands 105 actual C/D gate checks 13088 literal first-demand reply checks 7680 dictionary size 6
+exact width-ledger arithmetic controls 857
+actual tautological marked some-witness outputs 16 changed hidden 15

@@ -1,0 +1,13 @@
+'R2705.forward_D' does not depend on any axioms
+'R2705.clique_congr' does not depend on any axioms
+'R2705.source_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.board_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.reverse_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.back_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.finite_prefix_refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.image_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.forward_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.back_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.back_has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2705.back_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

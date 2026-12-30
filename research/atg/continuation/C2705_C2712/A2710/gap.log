@@ -1,0 +1,3 @@
+'CensusSupportGap2710.orbit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CensusSupportGap2710.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CensusSupportGap2710.no_total_support_miss' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'D2706.constants_signal' depends on axioms: [propext, Quot.sound]
+'D2706.selector_run' depends on axioms: [propext, Quot.sound]
+'D2706.selector_field' depends on axioms: [propext, Quot.sound]
+'D2706.decode_encode' depends on axioms: [propext, Quot.sound]
+'D2706.guard_encode' depends on axioms: [propext, Quot.sound]
+'D2706.guard_exact' depends on axioms: [propext]
+'D2706.selector_signal' does not depend on any axioms
+exit=0

@@ -1,0 +1,5 @@
+'ATG.PaperII.CensusESCov2710.sourceMask_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusESCov2710.guardedCatalogue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusESCov2710.sourceLift_missed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusESCov2710.saturation_transfer' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusESCov2710.original_pack_to_mask' depends on axioms: [propext, Classical.choice, Quot.sound]

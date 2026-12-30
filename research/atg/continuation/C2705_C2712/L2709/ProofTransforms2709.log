@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2705_C2712/L2709/ProofTransforms2709.lean:67:32: warning: This simp argument is unused:
+  Option.bind_some
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵u̵n̵L̵i̵n̵e̵s̵P̵l̵u̵s̵,̵h̵e̵'̵,̵O̵p̵t̵i̵o̵n̵.̵b̵i̵n̵d̵_̵s̵o̵m̵e̵]̵[̲r̲u̲n̲L̲i̲n̲e̲s̲P̲l̲u̲s̲,̲ ̲h̲e̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L2709.plusLine_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2709.runPlus_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L2709.mergeLines_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.mergeCodes_PR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.mergeCodes_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2709.lift_sidecondition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.drop_lift_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FreeSideExact2709 exit=0

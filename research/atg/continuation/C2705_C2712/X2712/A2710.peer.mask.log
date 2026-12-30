@@ -1,0 +1,35 @@
+research/atg/continuation/C2705_C2712/A2710/PositiveMask.lean:31:47: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵]̵ ̵at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2705_C2712/A2710/PositiveMask.lean:32:47: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp [hb,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2705_C2712/A2710/PositiveMask.lean:38:20: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  simp [hl r hr,̵h̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2705_C2712/A2710/PositiveMask.lean:39:20: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  simp [hl r hr, ̲hb̵,̵h̵w r hr hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.CensusESCov2710.mask_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusESCov2710.positiveValid_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusESCov2710.activeMask_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CensusESCov2710.locateNeg_sound' depends on axioms: [propext]
+'ATG.PaperII.CensusESCov2710.locateNeg_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusESCov2710.fromResidual_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CensusESCov2710.toResidual_exact' depends on axioms: [propext, Quot.sound]

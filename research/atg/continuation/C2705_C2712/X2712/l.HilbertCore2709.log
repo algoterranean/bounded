@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2709.discharge' depends on axioms: [propext]
+'ATG.PAResearch.L2709.hilbert_dn' depends on axioms: [propext]
+'ATG.PAResearch.L2709.hilbert_contra' depends on axioms: [propext]
+'ATG.PAResearch.L2709.hilbert_ex_intro' depends on axioms: [propext]
+'ATG.PAResearch.L2709.plus_hilbert_iff' depends on axioms: [propext]
+HilbertCore2709 exit=0

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2709.numeral_MP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.numeral_Gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+NumeralProofTransforms2709 exit=0

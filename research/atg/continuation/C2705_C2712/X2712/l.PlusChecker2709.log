@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2709.checkLinePlus_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.runLinesPlus_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2709.checkProofPlus_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlusChecker2709 exit=0
