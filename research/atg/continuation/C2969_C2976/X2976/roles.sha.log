@@ -1,0 +1,54 @@
+===R2969
+NOTE.md: OK
+DisjointCover2969.lean: OK
+disjoint.py: OK
+lean.log: OK
+controls.log: OK
+===D2970
+NOTE.md: OK
+Skolem2970.lean: OK
+lean.log: OK
+controls.py: OK
+controls.log: OK
+===Z2971
+ProductWeak2971.lean: OK
+lean.log: OK
+NOTE.md: OK
+replay.sh: OK
+===G2972
+Isolation2972.lean: OK
+controls.py: OK
+NOTE.md: OK
+lean.log: OK
+controls.log: OK
+===L2973
+CarryControl2973.lean: OK
+EmbeddedCode2973.lean: OK
+FiniteCodeIndex2973.lean: OK
+JointGrid2973.lean: OK
+OtherTapes2973.lean: OK
+CarryControl2973.log: OK
+EmbeddedCode2973.log: OK
+FiniteCodeIndex2973.log: OK
+JointGrid2973.log: OK
+OtherTapes2973.log: OK
+NOTE.md: OK
+replay.sh: OK
+object-hashes.txt: OK
+===A2974
+ArchiveFrame2974.lean: OK
+Codec2974.lean: OK
+Frame2974.lean.draft: OK
+NOTE.md: OK
+Reverse2974.lean: OK
+archiveframe.log: OK
+codec.log: OK
+controls.log: OK
+controls.py: OK
+replay.sh: OK
+replay_full_draft.sh: OK
+reverse.log: OK
+===ROOT2975
+NOTE.md: OK
+WorstCase2975.lean: OK
+lean.log: OK

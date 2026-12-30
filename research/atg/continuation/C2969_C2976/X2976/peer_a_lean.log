@@ -1,0 +1,10 @@
+'A2974.PaidCodec.decode_complete' depends on axioms: [propext, Quot.sound]
+'A2974.PaidCodec.decode_sound' depends on axioms: [propext]
+'A2974.PaidCodec.packet_exact' depends on axioms: [propext, Quot.sound]
+'A2974.PaidCodec.packet_size' depends on axioms: [propext, Quot.sound]
+'A2974.frame_encode_exact' does not depend on any axioms
+'A2974.frame_decode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2974.reverse_first_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A2974.reverse_budget' depends on axioms: [propext, Quot.sound]
+'A2974.reverse_actual_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

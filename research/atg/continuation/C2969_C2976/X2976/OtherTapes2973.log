@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2781.cellIndexBound2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.cellOffsetBound2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.allCellAddr2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.allCellAddrLow2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.otherSpecBlank2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.wholeCarryGrid2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.otherTapeBlank2973' depends on axioms: [propext, Classical.choice, Quot.sound]

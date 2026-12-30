@@ -1,0 +1,3 @@
+'ProductWeak2971.tall_incidence_lower' depends on axioms: [propext, Quot.sound]
+'ProductWeak2971.omitted_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductWeak2971.planted_inversion' does not depend on any axioms

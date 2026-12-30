@@ -1,0 +1,2 @@
+'A2974.frame_encode_exact' does not depend on any axioms
+'A2974.frame_decode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+affine pairwise output cells 504 all subset isolation masses 15 minimum 15/64
+{'gate_Val': 960, 'samples': 120, 'isolated': 32, 'local_source_repeats': 32, 'actual_Q': 96, 'PC_rows': 14775, 'PC_tests': 300, 'PC_prunes': 193}

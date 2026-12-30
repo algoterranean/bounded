@@ -1,0 +1,4 @@
+'ATG.Isolation2972.unique_full' does not depend on any axioms
+'ATG.Isolation2972.success_on_good' does not depend on any axioms
+'ATG.Isolation2972.conditional_count' depends on axioms: [propext]
+'ATG.Isolation2972.isolation_arithmetic' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.Skolem2970.bounded_exists' does not depend on any axioms
+'ATG.Skolem2970.bounded_forall' does not depend on any axioms
+'ATG.Skolem2970.function_unique' does not depend on any axioms
+'ATG.Skolem2970.coherent_refutes' does not depend on any axioms
+'ATG.Skolem2970.grid_margin' depends on axioms: [propext, Quot.sound]

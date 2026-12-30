@@ -1,0 +1,4 @@
+'A2974.PaidCodec.decode_complete' depends on axioms: [propext, Quot.sound]
+'A2974.PaidCodec.decode_sound' depends on axioms: [propext]
+'A2974.PaidCodec.packet_exact' depends on axioms: [propext, Quot.sound]
+'A2974.PaidCodec.packet_size' depends on axioms: [propext, Quot.sound]

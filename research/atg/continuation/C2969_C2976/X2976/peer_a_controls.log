@@ -1,0 +1,3 @@
+ordinary dense code exact and full signed packets 6 rows 24 physical bits 906 tamper/late halt rejects 30
+raw-framed actual signed packets 6 literal certificate bits 3486 reject malformed/tamper 30 framing controls 1024
+exit=0

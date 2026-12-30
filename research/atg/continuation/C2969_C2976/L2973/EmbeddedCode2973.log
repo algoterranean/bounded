@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.zeroBit2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.embedWordBit2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.embedMarkedLength2973' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.embeddedNativeCodeBit2973' depends on axioms: [propext, Classical.choice, Quot.sound]

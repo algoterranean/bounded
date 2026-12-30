@@ -1,0 +1,4 @@
+'R2969.single_label' does not depend on any axioms
+'R2969.separator_correct' depends on axioms: [propext]
+'R2969.wrong_side_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2969.local_two_prefix_cover' does not depend on any axioms
