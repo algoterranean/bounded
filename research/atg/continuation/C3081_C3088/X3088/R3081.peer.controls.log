@@ -1,0 +1,2 @@
+actual two-layer router states 185 target nodes per layer 2 switches per target 4 layer assignments F0 (1,0) F1 (0,1) even fibers [6, 6, 6, 6, 6, 6] native Q checks 9 full earlier actual F0 packet preserved across each allocation and repair
+active repeated target switch patterns [(0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1)]

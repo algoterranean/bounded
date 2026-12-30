@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.scheduleEval3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scheduleRankExact3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.scheduleGrid3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

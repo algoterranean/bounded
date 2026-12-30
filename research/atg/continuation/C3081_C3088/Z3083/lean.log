@@ -1,0 +1,3 @@
+'ATG.C3083.polar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3083.constant_rectangle_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3083.color_zero_count_remainder' depends on axioms: [propext, Quot.sound]

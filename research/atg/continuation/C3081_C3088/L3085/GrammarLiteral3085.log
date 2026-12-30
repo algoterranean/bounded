@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.rawStrokeAddress3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalSpelling3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalRunFromGrammar3085' depends on axioms: [propext, Classical.choice, Quot.sound]

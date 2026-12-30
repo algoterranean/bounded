@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.strictPA3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.codeBitNum3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.rawTokenPhysical3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.tokenAdvance3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

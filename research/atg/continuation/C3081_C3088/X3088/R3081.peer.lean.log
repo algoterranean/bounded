@@ -1,0 +1,5 @@
+'LayerPool3081.exists_free_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPool3081.repeated_target' depends on axioms: [propext, Quot.sound]
+'LayerPool3081.layer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPool3081.local_affine_budget' depends on axioms: [propext, Quot.sound]
+'LayerPool3081.disjoint_preserve' depends on axioms: [propext, Classical.choice, Quot.sound]

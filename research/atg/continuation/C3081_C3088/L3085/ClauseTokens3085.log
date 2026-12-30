@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2781.openMeta3085' depends on axioms: [propext]
+'ATG.PAResearch.L2781.closeMeta3085' does not depend on any axioms
+'ATG.PAResearch.L2781.openClauseFrames3085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.closeClauseFrames3085' depends on axioms: [propext, Classical.choice, Quot.sound]

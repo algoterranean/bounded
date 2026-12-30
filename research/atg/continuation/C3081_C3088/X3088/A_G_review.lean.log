@@ -1,0 +1,4 @@
+'G3084.gate_congr' depends on axioms: [propext]
+'G3084.preserve_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3084.constant_factor' does not depend on any axioms
+'G3084.xor_cut_redundancy' does not depend on any axioms

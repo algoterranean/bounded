@@ -1,0 +1,2 @@
+'G3084.term_cut_actual' depends on axioms: [Quot.sound]
+'G3084.formula_cut_actual' depends on axioms: [propext, Quot.sound]

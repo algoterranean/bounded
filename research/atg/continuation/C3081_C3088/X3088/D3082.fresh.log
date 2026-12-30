@@ -1,0 +1,8 @@
+'ATG.Address3082.reachable_palette' depends on axioms: [propext, Quot.sound]
+'ATG.Address3082.pow_two_even' depends on axioms: [propext]
+'ATG.Address3082.first_bit_parity' depends on axioms: [propext]
+'ATG.Address3082.odd_product' depends on axioms: [propext]
+'ATG.Address3082.budget_lower' depends on axioms: [propext, Quot.sound]
+'ATG.Address3082.prefix_latch' does not depend on any axioms
+'ATG.Address3082.firstMask_length' depends on axioms: [propext]
+0
