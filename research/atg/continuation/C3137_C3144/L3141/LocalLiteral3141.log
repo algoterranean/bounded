@@ -1,0 +1,2 @@
+'ATG.PAResearch.L2781.litRelativeFrame3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.literalPacked3141' depends on axioms: [propext, Classical.choice, Quot.sound]

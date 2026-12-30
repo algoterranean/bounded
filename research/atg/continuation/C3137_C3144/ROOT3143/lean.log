@@ -1,0 +1,9 @@
+'ATG.Split3143.binary_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Split3143.fal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Split3143.guarded_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Split3143.gf4_selector' depends on axioms: [propext, Quot.sound]
+'ATG.Split3143.gf4_alpha_nonbinary' depends on axioms: [propext, Quot.sound]
+'ATG.Split3143.gf4_switches_off' depends on axioms: [propext, Quot.sound]
+'ATG.Split3143.extension_selector' does not depend on any axioms
+'ATG.Split3143.tensor_slice_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Split3143.no_boolean_free' depends on axioms: [Quot.sound]

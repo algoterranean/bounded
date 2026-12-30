@@ -1,0 +1,10 @@
+NOTE.md: OK
+Quotient3142.lean: OK
+RawSummary3142.lean: OK
+Actual3142.lean: OK
+quotient.log: OK
+raw.log: OK
+actual.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK

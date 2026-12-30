@@ -1,0 +1,2 @@
+actual ST positive CP tuples 20 total rank terms 1560 dense tensor coordinates 1984500 structural offblock zero pairs 8400 exact GF2 matrix assignments 528 mutated reject 20
+actual raw closure SAT witness (114, 114, 118) 193 dense bits 1533528 factor bits 66778 F2 reverse raw Val true; UNSAT actual (78, 78, 79) 130 both assignments rejected

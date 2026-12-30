@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2781.clauseEndBound3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.activeClauseStart3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.activeLiteralEnd3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.activeOpenEnd3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

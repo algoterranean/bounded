@@ -1,0 +1,10 @@
+research/atg/continuation/C3137_C3144/G3140/Branch3140.lean:33:27: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵T̵r̵e̵e̵.̵r̵u̵n̵,̵h̵f̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲T̲r̲e̲e̲.̲r̲u̲n̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3140.path_run' depends on axioms: [propext, Quot.sound]
+'G3140.certified_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3140.certified_path' depends on axioms: [propext, Classical.choice, Quot.sound]

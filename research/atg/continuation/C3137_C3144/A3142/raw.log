@@ -1,0 +1,7 @@
+'A3142.parity_false_pad' depends on axioms: [propext]
+'A3142.pad_length' depends on axioms: [propext, Quot.sound]
+'A3142.pad_parity' depends on axioms: [propext]
+'A3142.tautPad_width' depends on axioms: [propext, Quot.sound]
+'A3142.tautPad_valid' depends on axioms: [propext, Quot.sound]
+'A3142.actual_selected_retract' depends on axioms: [propext, Quot.sound]
+'A3142.actual_free_padding_iff' depends on axioms: [propext, Quot.sound]

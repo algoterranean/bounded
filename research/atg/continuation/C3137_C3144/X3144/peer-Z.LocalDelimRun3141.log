@@ -1,0 +1,3 @@
+'ATG.PAResearch.L2781.actualOpenRun3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2781.actualCloseRun3141' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

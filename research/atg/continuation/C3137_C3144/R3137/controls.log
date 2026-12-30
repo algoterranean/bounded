@@ -1,0 +1,4 @@
+path certificate h 4 degrees [1, 2] fiber 6 isolated OR degree/fiber 4 1
+actual native path source 32 prep 32 Val distinct raw 12 exact full padded output rank 5 max prep 1293
+actual adaptive path Q checks4 states 1561 dense bits 50072199 signs [0, 0] [1, 1] raw changed True trace changed True
+random exact path certificates 180 nonzero even/support bound controls 105

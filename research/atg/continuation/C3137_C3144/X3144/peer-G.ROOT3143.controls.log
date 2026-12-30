@@ -1,0 +1,9 @@
+actual split source raw 0 vars 0 equations 5 tensor (48, 48, 49) rank threshold 80 tensorbits 112896 w4 bits 23201 F2 SAT True
+actual split source raw 6 vars 0 equations 7 tensor (69, 69, 72) rank threshold 117 tensorbits 342792 w4 bits 49141 F2 SAT False
+actual split source raw 15 vars 1 equations 9 tensor (93, 93, 98) rank threshold 159 tensorbits 847602 w4 bits 90313 F2 SAT True
+actual split source raw 30 vars 1 equations 12 tensor (126, 126, 133) rank threshold 216 tensorbits 2111508 w4 bits 166321 F2 SAT False
+actual split source raw 45 vars 2 equations 14 tensor (150, 150, 159) rank threshold 258 tensorbits 3577500 w4 bits 236845 F2 SAT True
+actual split source raw 33 vars 1 equations 10 tensor (105, 105, 112) rank threshold 181 tensorbits 1234800 w4 bits 116565 F2 SAT True
+strict small multiplication tensor F2 rank3 GF4 rank2, Boolean-only distinction 1573 gates 260387 packetbits rank1 tensors 28 rank2 tensors 190
+actual selector binary checks 24 known GF4 witness packets 6 F2 positive tensors 4 F2 negative tensors 2 truncated GF4 witness rejects 6 reverse actual rank witness controls 4 max actual dense tensorbits 3577500
+exit=0

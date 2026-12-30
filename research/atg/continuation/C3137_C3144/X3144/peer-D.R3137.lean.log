@@ -1,0 +1,7 @@
+'AdaptivePath3137.matches_cons' depends on axioms: [propext]
+'AdaptivePath3137.certified_evaluate' depends on axioms: [propext]
+'AdaptivePath3137.same_path_same_key' depends on axioms: [propext]
+'AdaptivePath3137.or_zero' depends on axioms: [propext]
+'AdaptivePath3137.repair_path4' does not depend on any axioms
+'AdaptivePath3137.path4_count' does not depend on any axioms
+'AdaptivePath3137.actual_offpath_key' depends on axioms: [propext, Quot.sound]

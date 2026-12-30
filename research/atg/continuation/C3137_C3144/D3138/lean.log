@@ -1,0 +1,5 @@
+'ATG.Path3138.fixed_index' does not depend on any axioms
+'ATG.Path3138.path_fiber' does not depend on any axioms
+'ATG.Path3138.offset_same' depends on axioms: [propext, Quot.sound]
+'ATG.Path3138.affine_offset' depends on axioms: [propext, Quot.sound]
+'ATG.Path3138.lifted_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

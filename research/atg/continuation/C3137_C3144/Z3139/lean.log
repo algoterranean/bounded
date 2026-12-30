@@ -1,0 +1,19 @@
+research/atg/continuation/C3137_C3144/Z3139/RankBlocks3139.lean:33:8: warning: This simp argument is unused:
+  sub_eq_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵_̵e̵q̵_̵z̵e̵r̵o̵,̵a̵d̵d̵_̵e̵q̵_̵z̵e̵r̵o̵_̵i̵f̵f̵_̵e̵q̵_̵n̵e̵g̵,̵e̵q̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲d̲d̲_̲e̲q̲_̲z̲e̲r̲o̲_̲i̲f̲f̲_̲e̲q̲_̲n̲e̲g̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3137_C3144/Z3139/RankBlocks3139.lean:40:0: warning: automatically included section variable(s) unused in theorem `ATG.C3139.derivative_weights_zero`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.C3139.block_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3139.block_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3139.add_block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3139.mul_block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.C3139.derivative_weights_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
