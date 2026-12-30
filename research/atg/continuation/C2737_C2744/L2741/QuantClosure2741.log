@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2741.quant_proof_append_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quant_provRel_MP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quant_provRel_Gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quant_provRel_Contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quant_trace_HBL2_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quant_trace_Gen_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]

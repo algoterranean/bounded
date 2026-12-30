@@ -1,0 +1,9 @@
+NOTE.md: OK
+CoefficientRaw2742.lean: OK
+lean.log: OK
+'ATG.PaperII.CoefficientRaw2742.pay_to_coefficient' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.CoefficientRaw2742.raw_record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CoefficientRaw2742.raw_accept_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CoefficientRaw2742.raw_coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CoefficientRaw2742.bounded_anchor_coefficient' depends on axioms: [propext, Quot.sound]
+EXIT 0

@@ -1,0 +1,10 @@
+'ATG.PAResearch.L2741.prop_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.prop_double_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.prop_imp_true_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.prop_imp_true_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.prop_imp_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.qfCode_eval' does not depend on any axioms
+'ATG.PAResearch.L2741.qf_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.qf_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.qfCode_standard' does not depend on any axioms
+'ATG.PAResearch.L2741.qf_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

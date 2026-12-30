@@ -1,0 +1,5 @@
+exact ordinary double-length markers 15
+polynomial length-bound checks 1600
+exponential physical length cap checks 1440
+good linear window containment 104 adjacent bad cube 11
+finite power gap inequalities 35987

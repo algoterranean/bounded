@@ -1,0 +1,15 @@
+'Z2739.dlog_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.marker_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.marker_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.double_length_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.cut_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.add_multiples' depends on axioms: [propext]
+'Z2739.cut_poly_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.exact_loglog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.next_power_unpaid' depends on axioms: [propext]
+'Z2739.finite_payment' depends on axioms: [propext, Quot.sound]
+'Z2739.good_shrink' does not depend on any axioms
+'Z2739.union_good' does not depend on any axioms
+'Z2739.exponential_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2739.linear_within_square' depends on axioms: [propext]
+'Z2739.cube_reaches_bad' depends on axioms: [propext, Classical.choice, Quot.sound]

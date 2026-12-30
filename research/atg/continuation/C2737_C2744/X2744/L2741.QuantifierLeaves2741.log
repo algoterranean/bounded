@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2741.quantLeavesSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quantLeaves_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.quantFormulas_proven' depends on axioms: [propext]
+'ATG.PAResearch.L2741.quantLeaf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.fixedTerm_subGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.fixedQF_subGuard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SuperBit2743.bounded_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperBit2743.range_error_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperBit2743.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperBit2743.half_range_constant_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuperBit2743.suffix_fix' depends on axioms: [propext, Quot.sound]

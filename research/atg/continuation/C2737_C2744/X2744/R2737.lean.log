@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C2737_C2744/R2737/CompilerLocal2737.lean:8:65: warning: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2737.fill_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2737.paid_compiler_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2737.paid_compiler_not_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2737.average_slice' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2741.subRead_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subTermLocal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subTermTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subTermSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subTermAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]

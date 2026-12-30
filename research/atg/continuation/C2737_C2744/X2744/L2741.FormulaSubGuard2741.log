@@ -1,0 +1,5 @@
+'ATG.PAResearch.L2741.subAtom_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subFormLocal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subFormTrace_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subFormSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2741.subFormAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]

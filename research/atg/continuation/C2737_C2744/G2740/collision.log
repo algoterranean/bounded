@@ -1,0 +1,1 @@
+'ATG.G2740.Collision.collision_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

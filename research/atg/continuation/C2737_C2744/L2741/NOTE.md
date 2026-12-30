@@ -1,0 +1,24 @@
+# L2741 — Quantifier-free truth-to-proof and actual one-binder substitution
+
+Direct PA proof-theoretic route. No BRCP/PaidEscape; no new independence result; no HBL3 claim. Actual arbitrary PA carriers, exact historical syntax and literal formulas, genuine β histories and literal induction.
+
+## Checked core
+
+1. PropTrace2741 / PropConcat2741 / PropClosure2741 / PropStandard2741 integrate the L2733 four propositional proof schemas into a literal trace predicate PropProvTrace. Nonstandard β concatenation, MP, generalization, contraposition, and all-model semantic HBL2 retained. Standard numerical checker and actual HilbertPA equivalence proved in both directions; no asserted arbitrary-model equivalence with earlier proof predicates.
+2. QFProof2741.qf_truth_to_proof: full literal arbitrary-model truth-to-proof for every fixed quantifier-free arithmetic formula, either truth polarity, finite variable guards, arbitrary internal numeral substitutions. Exact standard syntax and structural code evaluation are axiom-free; proof synthesis uses actual arithmetic atom synthesis, guarded propositional schema leaves and genuine internal MP. This completes the entire quantifier-free base.
+3. ClosedTerm2741 proves standard guarded term extraction is actually closed syntax, with exact substitution and lifting invariance. This is essential for avoiding malformed constant operands in a binder rule.
+4. TermSubGuard2741 / TermSubClosure2741: literal Sigma1 paired syntax-code history for substitution of one free bound variable (index 0) by a closed witness term. Each β row stores a pair of historical term codes, with witness-bearing variable or closed constant, and synchronized S,+,× constructors. Actual arbitrary-model pair uniqueness, constructor closure, concatenate/append, and exact standard extraction: subTerm_standard returns an actual term s with body code and the exact historical substT (instMap t) s instance code. No generic PR-defined graph agreement assumed.
+5. FormulaSubGuard2741 / FormulaSubClosure2741: same paired trace method for equality atoms (using the paired term guard) and negation/implication. Arbitrary-model constructor closure and exact standard subForm_standard: actual formula f with both body code and actual instAny f t instance code. Handles quantifier-free bodies, one binder, not nested bound variables yet.
+6. QuantifierLeaves2741: four literal guarded quantifier proof schema leaves for a quantifier-free body and arbitrarily internal closed witness code. The four exact instances are instance→∃body, ∀body→instance, ¬instance→¬∀body, ¬∃body→¬instance. Every accepted standard leaf is a theorem of the actual corrected Hilbert calculus (actual all_elim, derived ex_intro, contraposition). fixedQF_subGuard constructs actual paired code relation for any fixed QF body from ordinal binder variable code 0 and arbitrary model term-code parameters. These leaves are then integrated into the new QuantProvTrace below, distinct from PropProvTrace.
+
+7. Late checked: QuantTrace2741 / QuantConcat2741 / QuantClosure2741 / QuantStandard2741 integrate actual guarded quantifier leaves, prove genuine arbitrary-model β proof append/concat, semantic HBL2, and exact standard equivalence to corrected numeric checker and HilbertPA. OneBinderProof2741.exists_true_synthesis and forall_false_synthesis construct actual internal proofs of an existential true or universal false sentence for *any fixed QF body* and arbitrary-carrier numeral parameters. The existence/counterexample witness can be nonstandard. The paired substitution guard makes the actual instantiation leaf valid, and actual nonstandard QF proof and MP finish. This is genuine all-model proof synthesis, not standard truth transfer.
+
+## Scope and next route
+
+Full bounded truth-to-proof remains open. The new one-binder existential-true and universal-false direction does not establish negative existential or positive universal truth; for bounded variants that requires genuine PA proof of finite enumeration/exhaustion and nonstandard collection/conjunction. Nested quantifiers also need deeper substitution guard (not just QF body). HBL3 needs actual Sigma1 witness-introduction after all bounded formula cases, and conventional PA proof-theoretic identification. Nothing here shows ¬D→Con(PA) or independence.
+
+Replay from bounded-repro:
+
+    research/atg/continuation/C2737_C2744/L2741/replay.sh PropTrace2741 PropConcat2741 PropClosure2741 PropStandard2741 QFProof2741 ClosedTerm2741 TermSubGuard2741 TermSubClosure2741 FormulaSubGuard2741 FormulaSubClosure2741 QuantifierLeaves2741 QuantTrace2741 QuantConcat2741 QuantClosure2741 QuantStandard2741 OneBinderProof2741
+
+Historical dependencies pinned by earlier verified caches. Source/log/manifest are in this directory; restart archive is only compatible compilation cache.

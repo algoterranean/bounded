@@ -1,0 +1,3 @@
+Packed prefix omission exact: 16384 code/target comparisons incl malformed, 64 positive pairs, 7 image words. Omitted y=1, pointwise feasible.
+Actual native ER: vars=44, clauses=120, raw bits=17932, proof bits=18341, explicit steps=273; positive target and truncation rejected.
+Actual native EF: 970987 marked logical bits; independent EF checker accepts, positive target and truncation rejected.

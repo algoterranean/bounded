@@ -1,0 +1,3 @@
+'ATG.G2740.Herbrand.prepend_literal' depends on axioms: [propext]
+'ATG.G2740.Herbrand.ignored' depends on axioms: [propext, Quot.sound]
+'ATG.G2740.Herbrand.prefix_winning' depends on axioms: [propext, Quot.sound]

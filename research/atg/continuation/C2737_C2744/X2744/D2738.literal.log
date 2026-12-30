@@ -1,0 +1,5 @@
+'D2738.gate_cnf_exact' does not depend on any axioms
+'D2738.mux_exact_on_earlier' depends on axioms: [propext]
+'D2738.mux_exact_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2738.native_mux_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2738.actual_sound_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
