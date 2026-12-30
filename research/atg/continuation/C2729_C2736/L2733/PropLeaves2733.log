@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2733.contraposition_formula' depends on axioms: [propext]
+'ATG.PAResearch.L2733.implication_false_formula' depends on axioms: [propext]
+'ATG.PAResearch.L2733.propProofLeavesSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.propProofLeaves_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.propProofFormulas_proven' depends on axioms: [propext]
+'ATG.PAResearch.L2733.propProofLeaf_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

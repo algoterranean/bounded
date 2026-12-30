@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2733.termGuardSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.local_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.trace_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.guardAt_model' depends on axioms: [propext, Classical.choice, Quot.sound]

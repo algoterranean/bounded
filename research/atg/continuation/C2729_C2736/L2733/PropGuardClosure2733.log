@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2733.prop_local_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_copy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_guard_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_guard_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_guard_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.prop_guard_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

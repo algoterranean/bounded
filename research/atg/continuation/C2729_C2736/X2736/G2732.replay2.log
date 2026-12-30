@@ -1,0 +1,30 @@
+=== Menu2732.lean
+'ATG.G2732.Menu.address' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.mux_extract' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.mux_avoid' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.scaled' depends on axioms: [propext, Quot.sound]
+=== Packed2732.lean
+'ATG.G2732.Packed.rows_length' depends on axioms: [propext]
+'ATG.G2732.Packed.fields_bound' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Packed.native_fields' depends on axioms: [propext, Quot.sound]
+=== Padding2732.lean
+'ATG.G2732.Padding.const_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Padding.pad2_exact' does not depend on any axioms
+'ATG.G2732.Padding.pad3_exact' does not depend on any axioms
+'ATG.G2732.Padding.gap' depends on axioms: [propext, Quot.sound]
+=== Restriction2732.lean
+'ATG.G2732.read_old' depends on axioms: [propext]
+'ATG.G2732.read_new' depends on axioms: [propext]
+'ATG.G2732.read_missing' depends on axioms: [propext]
+'ATG.G2732.initial' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.parent_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.step' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.run_related' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.last_exact' depends on axioms: [propext, Quot.sound]
+=== Transcript2732.lean
+'ATG.G2732.Transcript.all_menu_refute' does not depend on any axioms
+'ATG.G2732.Transcript.winner_menu_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2732.Transcript.labels_count' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.labels_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.enumerate_covers' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.menu_count' depends on axioms: [propext, Quot.sound]

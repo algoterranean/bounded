@@ -1,0 +1,4 @@
+'ATG.PAResearch.L2733.instantiatedCode_standard' does not depend on any axioms
+'ATG.PAResearch.L2733.variableGuard_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.complete_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.atomic_truth_to_proof' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'D2730.row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.rows_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.matching_heavy_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.accepted_pair' depends on axioms: [propext, Quot.sound]
+'D2730.actual_pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

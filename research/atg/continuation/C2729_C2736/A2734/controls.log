@@ -1,0 +1,5 @@
+exact branch tapes exhaustive 682 canonical valid 57
+actual EF proof branch replays 3 functional UNSAT outputs 3 actual malformed rejects 9
+actual finite native fixed-guess paths 32 accept 1 reject with terminal complete trace 31 tamper rejects 32 all guessed tapes paid 5
+genuine original post-guess decision history case 0 input bits 59 record bits 240229 verdict False
+genuine original post-guess decision history case 1 input bits 65 record bits 289577 verdict True

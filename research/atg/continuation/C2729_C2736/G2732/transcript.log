@@ -1,0 +1,6 @@
+'ATG.G2732.Transcript.all_menu_refute' does not depend on any axioms
+'ATG.G2732.Transcript.winner_menu_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.G2732.Transcript.labels_count' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.labels_mem' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.enumerate_covers' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Transcript.menu_count' depends on axioms: [propext, Quot.sound]

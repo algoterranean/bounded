@@ -1,0 +1,7 @@
+'D2730.reduced_previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.reduced_last' depends on axioms: [propext, Quot.sound]
+'D2730.original_future_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.original_high_input_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.remap_legal' depends on axioms: [propext, Quot.sound]
+'D2730.remap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.reduced_gate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

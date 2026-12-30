@@ -1,0 +1,44 @@
+=== BranchHistory.lean
+'ATG.PaperII.FixedMachine2734.branchHistory_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branchHistory_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_history_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branchInput_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branchRecord_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branchBudget_poly' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.all_branch_fixed_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== BranchTape.lean
+BranchTape.lean:25:56: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [List.replicate_succ, ̲List.takeWhile,̵i̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BranchTape.lean:31:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PaperII.FixedMachine2734.branch_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.unary_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_payload' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== CrossBranch.lean
+CrossBranch.lean:22:0: error: no such file or directory (error code: 2)
+  file: research/atg/continuation/C2729_C2736/A2734/code.bits
+ERROR:CrossBranch.lean
+=== PhysicalCharge.lean
+'ATG.PaperII.FixedMachine2734.field_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.decode_time_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.accepted_time_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.accepted_record_pays_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.tiny_unsat' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.raw_only_bounds_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RefutationOutput.lean
+'ATG.PaperII.FixedMachine2734.refuteOut_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.refuteOut_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.refuteOut_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

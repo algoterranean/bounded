@@ -1,0 +1,3 @@
+actual physical restricted prefix comparisons 21600 malformed original rows 532
+actual selector concat source parts 7 combined gates 141 restricted exact padded gates 148 rows 128
+exact scaled width and padding checks 22674

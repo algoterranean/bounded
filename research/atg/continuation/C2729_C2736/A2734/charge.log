@@ -1,0 +1,6 @@
+'ATG.PaperII.FixedMachine2734.field_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.decode_time_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.accepted_time_paid' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.accepted_record_pays_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.tiny_unsat' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.raw_only_bounds_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]

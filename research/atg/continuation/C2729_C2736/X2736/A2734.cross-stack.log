@@ -1,0 +1,5 @@
+libc++abi: terminating due to uncaught exception of type lean::throwable: deep recursion was detected at 'interpreter' (potential solution: increase stack space in your system)
+interpreter stacktrace:
+#1 ATG.PaperII.RawParser.readUnaryHeader
+#2 ATG.PaperII.RawParser.readUnaryHeader
+#3 ATG.PaperII.RawParser.readUnaryHeader

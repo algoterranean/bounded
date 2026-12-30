@@ -1,0 +1,9 @@
+'DesignCapacity2735.label_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignCapacity2735.label_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignCapacity2735.choose_power' depends on axioms: [propext, Quot.sound]
+'DesignCapacity2735.label_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignCapacity2735.overlap_bits_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignCapacity2735.not_all_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignCapacity2735.complement_agreement' depends on axioms: [propext, Quot.sound]
+'DesignCapacity2735.window_truth' does not depend on any axioms
+'DesignCapacity2735.two_sided' does not depend on any axioms

@@ -1,0 +1,4 @@
+'ATG.G2732.Padding.const_exact' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Padding.pad2_exact' does not depend on any axioms
+'ATG.G2732.Padding.pad3_exact' does not depend on any axioms
+'ATG.G2732.Padding.gap' depends on axioms: [propext, Quot.sound]

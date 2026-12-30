@@ -1,0 +1,17 @@
+research/atg/continuation/C2729_C2736/A2734/BranchTape.lean:25:56: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [List.replicate_succ, ̲List.takeWhile,̵i̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C2729_C2736/A2734/BranchTape.lean:31:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PaperII.FixedMachine2734.branch_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.unary_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_payload' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'R2729.graphBlock_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.overlap_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.overlap_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.blocks_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

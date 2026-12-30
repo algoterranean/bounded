@@ -1,0 +1,8 @@
+'ATG.G2732.read_old' depends on axioms: [propext]
+'ATG.G2732.read_new' depends on axioms: [propext]
+'ATG.G2732.read_missing' depends on axioms: [propext]
+'ATG.G2732.initial' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.parent_legal' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.step' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.run_related' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.last_exact' depends on axioms: [propext, Quot.sound]

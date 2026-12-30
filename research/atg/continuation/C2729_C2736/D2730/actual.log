@@ -1,0 +1,2 @@
+'D2730.random_accept_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D2730.sampler_match_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

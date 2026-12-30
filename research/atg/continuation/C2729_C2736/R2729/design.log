@@ -1,0 +1,28 @@
+WindowDesign2729.lean:16:38: warning: This simp argument is unused:
+  coeff_X_mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵i̵t̵P̵o̵l̵y̵,̵c̵o̵e̵f̵f̵_̵a̵d̵d̵,̵c̵o̵e̵f̵f̵_̵X̵_̵m̵u̵l̵_̵z̵e̵r̵o̵]̵[̲b̲i̲t̲P̲o̲l̲y̲,̲ ̲c̲o̲e̲f̲f̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WindowDesign2729.lean:61:0: warning: automatically included section variable(s) unused in theorem `R2729.windowPoly_degree`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+WindowDesign2729.lean:67:0: warning: automatically included section variable(s) unused in theorem `R2729.windowPoly_injective`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'R2729.bitPoly_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.bitPoly_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.bitPoly_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.bitPoly_inj_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.windowPoly_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.windowPoly_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2729.window_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

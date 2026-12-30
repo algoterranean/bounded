@@ -1,0 +1,14 @@
+'Z2731.core_downward' depends on axioms: [propext, Quot.sound]
+'Z2731.anchor_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2731.core_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2731.core_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2731.linear_window_cost' depends on axioms: [propext]
+'Z2731.poly_window_cost' depends on axioms: [propext]
+'Z2731.padding_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2731.linear_add' depends on axioms: [propext]
+'Z2731.linear_seed' depends on axioms: [propext, Quot.sound]
+'Z2731.not_linear_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z2731.total_conversion_sound' does not depend on any axioms
+'Z2731.complete_sound_via_conversion' does not depend on any axioms
+'Z2731.padding_transfer' does not depend on any axioms
+'Z2731.false_padding_obstruction' does not depend on any axioms

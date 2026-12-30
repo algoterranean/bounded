@@ -1,0 +1,6 @@
+'ATG.PaperII.FixedMachine2734.refuteOut_sound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedMachine2734.refuteOut_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.refuteOut_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedMachine2734.outputHistory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

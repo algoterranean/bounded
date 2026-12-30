@@ -1,0 +1,4 @@
+'ATG.G2732.Menu.address' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.mux_extract' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.mux_avoid' depends on axioms: [propext, Quot.sound]
+'ATG.G2732.Menu.scaled' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L2733.eqLeaves_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.eqLeavesSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.hilbert_eq_sym' depends on axioms: [propext]
+'ATG.PAResearch.L2733.hilbert_eq_trans' depends on axioms: [propext]
+'ATG.PAResearch.L2733.eqFormulas_proven' depends on axioms: [propext]
+'ATG.PAResearch.L2733.eqLeaves_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

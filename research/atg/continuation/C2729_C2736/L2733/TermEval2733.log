@@ -1,0 +1,7 @@
+'ATG.PAResearch.L2733.instantiatedCode_eval' does not depend on any axioms
+'ATG.PAResearch.L2733.instantiated_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.instantiated_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.eq_neq_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.neq_transport_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.instantiated_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L2733.instantiated_eq_false' depends on axioms: [propext, Classical.choice, Quot.sound]

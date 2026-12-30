@@ -1,0 +1,9 @@
+b=0, H=0.000, good=1, accepted pairs=32, matched-good pairs=32
+b=1, H=1.000, good=2, accepted pairs=32, matched-good pairs=32
+b=2, H=2.000, good=4, accepted pairs=32, matched-good pairs=32
+b=3, H=3.000, good=8, accepted pairs=32, matched-good pairs=32
+b=4, H=4.000, good=16, accepted pairs=32, matched-good pairs=32
+b=5, H=5.000, good=32, accepted pairs=32, matched-good pairs=32
+nonuniform fibers {0: 24, 1: 2, 2: 2, 3: 2, 4: 2} H=1.311278, good=5, matched-good pairs=32
+PASS 64 actual full literal prefix tables (524288 bit rows), 384 scalar checks, 6144 pair checks, 224 heavy threshold checks.
+Non-power-of-two arbitrary packed source restriction: 24320 full low-assignment rows, 60 scalar comparisons; actual reduced budget G+3.
