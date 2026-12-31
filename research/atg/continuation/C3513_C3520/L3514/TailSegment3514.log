@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3514.tailSegment3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.blankTailSegment3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.carryBlank3514' depends on axioms: [propext, Classical.choice, Quot.sound]

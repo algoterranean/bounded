@@ -1,0 +1,8 @@
+'G3510.shape_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.shape_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.shape_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rowOut_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rowCap_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.row_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.row_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.row_model' depends on axioms: [propext, Classical.choice, Quot.sound]

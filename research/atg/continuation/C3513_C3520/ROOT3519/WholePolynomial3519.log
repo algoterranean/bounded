@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3519.rightScale3519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3519.wholeBudgetPolynomial3519' depends on axioms: [propext, Classical.choice, Quot.sound]

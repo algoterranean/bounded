@@ -1,0 +1,4 @@
+'G3510.msp_size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.shortCarrier_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.UOpen_smallFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.capAt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

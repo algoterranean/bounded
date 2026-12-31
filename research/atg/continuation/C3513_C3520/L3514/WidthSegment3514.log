@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3514.widthSegment3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.measuredTransport3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.carryWidthStable3514' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+# X3520 independent audit
+
+13 fresh distinct Lean checks passed: root conditional polynomial 2, A whole terminal 2, D macro prefix lower 1, R boundary 5, and A-peer root actualProvider 1/PASearch 2. All seven independently rerun native controls exit0 and byte-identical to final author outputs. A-peer actual provider and PA implication also reproduced exact final Lean output and source/object hashes. See A-peer.md. Scope: genuine forward machine theorem for legal satisfiable nonempty named CNFs, not fixed O or converse. R3517 model transfer is an external mathematical proof with checked finite/logical ingredients, not a full mechanization of Cook–Levin/witnessing/completeness.

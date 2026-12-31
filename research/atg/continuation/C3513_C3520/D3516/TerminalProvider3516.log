@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3516.callReserveMacro3516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3516.terminalFromLast3516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3516.wholeCall3516' depends on axioms: [propext, Classical.choice, Quot.sound]

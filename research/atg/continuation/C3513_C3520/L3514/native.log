@@ -1,0 +1,3 @@
+literal verifier and candidate control row certificates 176904 177 test states
+actual full single-test width and candidate invariants 500 77 YES 28506 rows
+actual whole fallback enumeration 127 cases 1 YES 126 NO 10795 checked candidates 1420579 rows

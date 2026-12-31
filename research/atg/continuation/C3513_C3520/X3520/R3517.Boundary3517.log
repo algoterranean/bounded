@@ -1,0 +1,5 @@
+'R3517.boundary_exact' depends on axioms: [propext, Quot.sound]
+'R3517.least_from_edge' depends on axioms: [propext, Quot.sound]
+'R3517.least_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3517.exists_replacement' does not depend on any axioms
+'R3517.all_replacement' does not depend on any axioms

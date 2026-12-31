@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3514.testNext3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.stateSetExact3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.testExact3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.testSegment3514' depends on axioms: [propext, Classical.choice, Quot.sound]

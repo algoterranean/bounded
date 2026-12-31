@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3515.prefixPacketLower3515' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3515.actualMacroSuccessor3515' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3515.actualLastMacro3515' depends on axioms: [propext, Classical.choice, Quot.sound]

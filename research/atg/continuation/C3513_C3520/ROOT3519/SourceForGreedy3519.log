@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3519.sourceForGreedy3519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3519.callReserveFits3519' depends on axioms: [propext, Classical.choice, Quot.sound]

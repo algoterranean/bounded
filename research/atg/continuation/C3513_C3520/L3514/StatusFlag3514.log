@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3514.statusLive3514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3514.statusWrite3514' depends on axioms: [propext, Classical.choice, Quot.sound]

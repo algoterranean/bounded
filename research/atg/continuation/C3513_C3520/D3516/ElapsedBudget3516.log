@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3516.elapsedOfRow3516' depends on axioms: [propext]
+'ATG.PAResearch.D3516.elapsedUnique3516' depends on axioms: [propext]
+'ATG.PAResearch.D3516.macroStepReserve3516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3516.lastMacroElapsed3516' depends on axioms: [propext, Classical.choice, Quot.sound]

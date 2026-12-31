@@ -1,0 +1,8 @@
+# Independent A-peer audit of ROOT3519 and Z3515
+
+Fresh replay in separate `/tmp/a-peer3520` using pinned Lean 4.26.0, `-s 131072 -j1`, with checked local role, archive and Mathlib dependencies. No author source changes. Verified final manifests: ROOT3519 18 source/log entries plus 7 objects; Z3515 11 source/log entries plus 4 objects, all pass.
+
+`ActualProvider3519` discharges exactly the former `WholeProvider3519` physical callback. It uses the actual historical original firstRecord, paid horizon on same physical W, Z3515 actualLastMacro and A3513 actual wholeCoreTerminal. It does not introduce a selected source oracle or an arbitrary later frame. The lower and upper chronological bounds are inherited from actual macro induction and additive physical arithmetic. The outer `PASearch3519` conclusion is precisely one represented actual search code and one internal exponent in any literal PA model satisfying historical PA_TDec. It is restricted to legal marked CNF with nonempty length and at least one name and NumericSat. The width maximum is derived from the checked actual width provider, and the conclusion is the literal independently witness-checked positiveSearchReceiptD3428. This is not a chosen standard external exponent, arbitrary ill-formed inputs, fixed universal O, converse, or independence theorem. No mathematical scope objections found.
+
+Fresh independent results below. Native and other root checks were assigned to other peer roles; do not count those here.
+ActualProvider3519 exit0, 1 clean principal; PASearch3519 exit0, 2 clean principals. All 3 independently replayed, only propext, Classical.choice, Quot.sound, no sorryAx; both stdout logs byte-identical to author.

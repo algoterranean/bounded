@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3516.scLower3516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3516.stepLower3516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3516.actualMarkerMoveLower3516' depends on axioms: [propext, Classical.choice, Quot.sound]

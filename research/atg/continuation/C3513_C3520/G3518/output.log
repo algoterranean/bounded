@@ -1,0 +1,5 @@
+'G3510.areaClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rowPred_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.prefixWord_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.prefixWord_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.prefixWord_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+research/atg/continuation/C3513_C3520/A3513/LivePhysical3513.lean:135:38: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵i̵v̵e̵F̵i̵n̵i̵s̵h̵R̵o̵w̵3̵5̵0̵5̵,̵h̵s̵t̵o̵p̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲l̲i̲v̲e̲F̲i̲n̲i̲s̲h̲R̲o̲w̲3̲5̲0̲5̲,̲ ̲h̲s̲t̲o̲p̲]̲ at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3513.livePreserve3513' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3513.liveSelected3513' depends on axioms: [propext, Classical.choice, Quot.sound]

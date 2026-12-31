@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3519.autoCore3519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3519.compiledPolynomial3519' depends on axioms: [propext, Classical.choice, Quot.sound]
