@@ -1,0 +1,25 @@
+# Next proof-sensitive target: base-two payment without changing ordinary D
+
+Status: new external proof proposal; independently verify next loop, not counted among C3352 audited theorems. The target remains ordinary signed D. The purpose is to strengthen construction of positive-fast models, not introduce a special paid separation claim (PaidEscape paused).
+
+## A proposed stronger U_FP positive-fast consistency theorem
+
+Use actual fixed O and timely positive first-YES receipt formula from G3325. Define BasePaid(d,X) using actual physical word length |X| and exact clipped comparison Cap(2,d,|X|+1)=|X|, i.e. |X|=2^d. Choose either binary or consistently unary degree d≥1. Claim: the universal standard-true **FP** theory U does not prove
+    ∀ d,X [BasePaid(d,X) → ∃F,w ∀Z (Val(F,w) ∧ ¬Timely(O,F,d,Z))].
+Therefore a model of U with positive-fast degree d AND an actual represented word of length 2^d exists. Under ordinary P≠NP, the standard truth of this negative statement also gives conditional independence for this auxiliary model property (not ordinary D independence). The important advance, if checked, is that the positive-fast model need not use a binary degree beyond all physically represented lengths. In particular every standard base c≥2 can be paid at d by a fixed-power FP constructor from X.
+
+Proof adaptation of G3325:
+- Herbrand/KPT for a hypothetical universal proof yields fixed finite terms of FP complexity on d,X and previous actual positive records. For standard d take canonical X=0^(2^d), i.e. genuine physical premise true, length exponential in numerical d.
+- Maintain induction that all preceding reply generators run in 2^{C_i d} time for some fixed exponent C_i. Each FP term evaluated on canonical X plus earlier real records is also computable in single exponential 2^{C d}; output size bounded similarly.
+- For a valid candidate (F,w), fixed partial program P_i(F) enumerates numerical h=1,2,..., generates canonical X_h=0^(2^h) and prior replies recursively, evaluates actual i-th candidate, validates and compares raw equality, yields actual w at or before h=d. Time on this candidate ≤2^{C' d} (finite geometric sum), plus input length within same bound. Fixed O positive-optimal search gives actual positive elapsed ≤2^{K_i d} with fixed K_i; actual record/clock construction polynomial in elapsed retains single-exponential rate. Invalid Val candidates use dummy reply.
+- The key new comparison avoids demanding polynomial-in-d: for |F|+2≥2^{K_i+1}, (|F|+2)^d≥2^{(K_i+1)d} dominates elapsed. For smaller raws F there are only finitely many standard positive inputs; O total gives a fixed finite max positive elapsed. At sufficiently large standard d their degree-d cap exceeds this max. Thus **every** valid candidate gets timely real positive reply at sufficiently large d. Fixed finitely many rounds yield common d cutoff and a failed Herbrand disjunction. No negative history or assumed power-totality needed.
+- Check exact KPT logical form with BasePaid quantifier-free and actual native firstYES records. Standard O correctness/optimality classical; no priority for Sazonov/Levin. New stronger model existence relative to physically paid base2 only.
+
+## Why this could matter for ordinary D
+
+C3352 proves in true U_FP: if some Good and not-D, then Bad=PowTotal. Base2 payment alone is not power-totality in a general FP length cut. But for **true universal quasipolynomial FP-closed models** (U_QP contains explicit unary constructor from represented word length L to length L^ceil(log2(L+2))), physical PowTotal(d) iff physical 2^d exists:
+- forward test base2;
+- reverse given physical X length 2^d and arbitrary physical base B, combine to represented L≥max(B,2^d). QP constructor produces length ≥L^d≥B^d; exact clipped comparison/truncation pays B^d. All are true universal identities in supplied words. This implication works for arbitrary internal d in that language, not a least-good induction.
+- Hence a positive-fast model with paid base2 **in U_QP** would give ordinary D by G3350/ROOT3351's native compiler transfer and extend consistency to PV1/any named sound universal subtheory via the original interpretations. Under P≠NP, ordinary D false so its two-sided independence would then follow. **Still missing.** The U_FP KPT proof above does not automatically work in U_QP: QP terms on X length 2^d run 2^{d^{O(1)}}. This exceeds degree bound on potentially intermediate-sized F (neither fixed small nor enormous). Need genuine new proof-sensitive normalization, not assume away arbitrary QP term behavior. Alternatively seek weaker theory extension that pays all powers at its chosen good degree while permitting the single-exponential KPT bound. No public claim until proof.
+
+This is focused attack: (1) prove/audit U_FP base-paid model strengthening, (2) prove actual U_QP power-cut equivalence, (3) attack intermediate-size barrier with explicit native/actual tool evidence or a different model construction. Do not simply add a new ad hoc payment premise to ordinary statement. 

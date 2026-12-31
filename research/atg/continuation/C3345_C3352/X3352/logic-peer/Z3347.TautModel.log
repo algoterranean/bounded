@@ -1,0 +1,7 @@
+'PaperI.PrefixReverse.Z3347.taut_pos_lit3347' does not depend on any axioms
+'PaperI.PrefixReverse.Z3347.taut_neg_lit3347' does not depend on any axioms
+'PaperI.PrefixReverse.Z3347.taut_grammar3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3347.taut_hit3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3347.taut_code_bound3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3347.taut_append_grammar3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3347.taut_append_hits3347' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3346.restoreMarkerLive3346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3346.restoreExit3346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3346.stage4Index3346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3346.restoreLive3346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3346.restoreAdvance3346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3346.restoreAll3346' depends on axioms: [propext, Classical.choice, Quot.sound]

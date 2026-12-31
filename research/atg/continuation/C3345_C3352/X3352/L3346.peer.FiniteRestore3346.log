@@ -1,0 +1,1 @@
+'ATG.PAResearch.L3346.finiteRestore3346' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.Macro3348.addr_unique' depends on axioms: [propext, Quot.sound]
+'ATG.Macro3348.change_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Macro3348.read_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Macro3348.other_track' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.Z3347Repeat.repeat_zero3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.repeat_succ3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.repeatD_exact3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.exactTokenD_exact3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.exactPadD_exact3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.exactPad_iterate3347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3347Repeat.exactStream_sat3347' depends on axioms: [propext, Classical.choice, Quot.sound]

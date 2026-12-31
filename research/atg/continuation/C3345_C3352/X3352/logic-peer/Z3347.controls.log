@@ -1,0 +1,2 @@
+historical actual raw queries 444 exact Val comparisons 2547 validated greedy positives 46 malformed/overlong rejects 71
+actual padded packets 80 sat equivalences 80 same-width Val comparisons 368 empty-CNF width lifts 14 malformed guard rejections 48

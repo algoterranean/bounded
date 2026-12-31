@@ -1,0 +1,4 @@
+rectangular mode 1 source q 1 target q 1018505 sampled rectangular labels 1170
+rectangular mode 0 source q 2 target q 2036938 sampled rectangular labels 1181
+rectangular mode 2 source q 1 target q 1018505 sampled rectangular labels 1172
+actual row windows 3888 exact rectangular row comparisons 126828 physical macro runs 18 source steps 76

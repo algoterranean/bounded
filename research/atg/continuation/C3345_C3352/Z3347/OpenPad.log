@@ -1,0 +1,7 @@
+'ATG.PaperII.OpenPad3347.padWidth' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OpenPad3347.tautBody' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OpenPad3347.liftVerifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OpenPad3347.projectVerifies' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OpenPad3347.padLiftRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.OpenPad3347.padProjectRaw' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.OpenPad3347.padRawLength' depends on axioms: [propext, Quot.sound]

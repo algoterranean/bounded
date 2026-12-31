@@ -1,0 +1,16 @@
+NOTE.md: OK
+replay.sh: OK
+RestoreSyntax3346.lean: OK
+RestoreSyntax3346.log: OK
+RestorePhase3346.lean: OK
+RestorePhase3346.log: OK
+FiniteRestore3346.lean: OK
+FiniteRestore3346.log: OK
+FiniteRank3346.lean: OK
+FiniteRank3346.log: OK
+controls.py: OK
+controls.log: OK
+RestoreSyntax3346.olean: OK
+RestorePhase3346.olean: OK
+FiniteRestore3346.olean: OK
+FiniteRank3346.olean: OK

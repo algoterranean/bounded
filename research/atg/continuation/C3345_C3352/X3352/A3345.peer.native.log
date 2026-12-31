@@ -1,0 +1,9 @@
+fixed wrapper grammar 67 closed physical static rows 2376
+full literal rectangular synthetic-core bytes 47267 all rows 2484 all bits 47267
+actual old q 1 rectangular target q 1018572 marked literal length 1174413518
+actual old q 2 rectangular target q 2037005 marked literal length 2421998947
+actual old q 4 rectangular target q 4073871 marked literal length 4990491977
+actual random-access literal row codec checks 2403 paid row bits 79299
+actual rectangular code executed via decoded paid row bits 1 1018572 1174413518 elapsed 549 calls 1 witness [0] Val True distinct decoded rows 296
+actual rectangular code executed via decoded paid row bits 1 1018572 1174413518 elapsed 618 calls 1 witness [1] Val True distinct decoded rows 319
+actual rectangular code executed via decoded paid row bits 4 4073871 4990491977 elapsed 246060 calls 2 witness [0, 1] Val True distinct decoded rows 2373
