@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3571.capErasedExact3571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3571.eraseCellExact3571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3571.erasePacketExact3571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3571.eraseGuardExact3571' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+padded exact good lengths (128, 192, 256) actual raw recovery cases 18 actual prefix queries 36 deliberately wrong off-menu 3
+actual two-key native Q checks 52 repeat pairs 10 fresh pairs 16 dense code bits 2727546 physical trace bits 349428 clipped clock bits 2515

@@ -1,0 +1,10 @@
+research/atg/continuation/C3569_C3576/ROOT3575/ReceiptBit3575.lean:28:44: warning: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ROOT3575.cell2_before_end' depends on axioms: [propext, Quot.sound]
+'ROOT3575.cell2_after_rank' depends on axioms: [propext, Quot.sound]
+'ROOT3575.final_cell_offset' depends on axioms: [propext]
+'ROOT3575.final_cell_two_bits_fit' depends on axioms: [propext, Quot.sound]
+'ROOT3575.highBit_reads' does not depend on any axioms
+'ROOT3575.unary_degree_cap' depends on axioms: [propext, Quot.sound]
+'ROOT3575.padded_runtime_bound' depends on axioms: [propext, Quot.sound]

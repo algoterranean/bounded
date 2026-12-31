@@ -1,0 +1,6 @@
+'R3573.truthful' does not depend on any axioms
+'R3573.lastFresh' depends on axioms: [propext]
+'R3573.failedNo' depends on axioms: [propext]
+'R3573.failedReuse' depends on axioms: [propext]
+'R3573.paidPad' does not depend on any axioms
+'R3573.paidRecord' depends on axioms: [propext, Quot.sound]

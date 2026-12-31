@@ -1,0 +1,8 @@
+'G3510.marked_nonzero3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.real_zero_iff3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zero_no_val3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.baseline_empty3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.baseline_z_unique3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.choose_baseline3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canon_z_unique3574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonical_baseline_signed3574' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+research/atg/continuation/C3569_C3576/Z3571/PreparedFrame3571.lean:81:23: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵f̵,̵a̵t̵H̵e̵a̵d̵3̵5̵5̵5̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵,̵s̵h̵o̵w̵[̲H̲f̲,̲ ̲a̲t̲H̲e̲a̲d̲3̲5̲5̲5̲,̲ ̲s̲h̲o̲w̲ num M 0̵=̵A̵.̵z̵e̵r̵o̵0̲ ̲=̲ ̲A̲.̲z̲e̲r̲o̲ from r̵f̵l̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵n̵1̵,̵N̵e̵.̵s̵y̵m̵m̵r̲f̲l̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲n̲1̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hn4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3569_C3576/Z3571/PreparedFrame3571.lean:84:23: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵f̵,̵a̵t̵H̵e̵a̵d̵3̵5̵5̵5̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵,̵h̵4̵c̵]̵[̲H̲f̲,̲ ̲a̲t̲H̲e̲a̲d̲3̲5̲5̲5̲,̲ ̲h̲4̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3571.actualPreparedFrame3571' depends on axioms: [propext, Classical.choice, Quot.sound]

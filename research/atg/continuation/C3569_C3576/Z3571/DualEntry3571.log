@@ -1,0 +1,11 @@
+research/atg/continuation/C3569_C3576/Z3571/DualEntry3571.lean:50:54: warning: This simp argument is unused:
+  hv2
+
+Hint: Omit it from the simp argument list.
+  simp [w, ̲entryWr3571, ̲scanAt3539, ̲numEq3370 A P, ̲hv0, ̲hv2̵,̵h̵v̵3, ̲hv4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3569_C3576/Z3571/DualEntry3571.lean:50:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.Z3571.actualDualEntry3571' depends on axioms: [propext, Classical.choice, Quot.sound]
