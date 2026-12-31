@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3377_C3384/L3378/MeasureEntry3378.lean:36:10: warning: This simp argument is unused:
+  initHead3370
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵i̵t̵H̵e̵a̵d̵3̵3̵7̵0̵,̵i̵n̵i̵t̵C̵e̵l̵l̵3̵3̵7̵0̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵[̲i̲n̲i̲t̲C̲e̲l̲l̲3̲3̲7̲0̲,̲ ̲n̲u̲m̲E̲q̲3̲3̲7̲0̲ A P̵,̵s̵h̵o̵w̵ ̵j̵≠̵4̵P̲,̲ ̲s̲h̲o̲w̲ ̲j̲ ̲≠̲ ̲4̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3378.entryMeasure3378' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Root3383.run_add' depends on axioms: [propext]
+'Root3383.run_absorb' depends on axioms: [propext]
+'Root3383.supplied_replay' depends on axioms: [propext]
+'Root3383.two_receipts_same_terminal' depends on axioms: [propext]
+'Root3383.common_bound_sign_iff' does not depend on any axioms
+'Root3383.finite_bound_widen' does not depend on any axioms

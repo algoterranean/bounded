@@ -1,0 +1,11 @@
+NOTE.md: OK
+WrapExact3377.lean: OK
+WrapExact3377.log: OK
+WrapAll3377.lean: OK
+WrapAll3377.log: OK
+CoreAdapter3377.lean: OK
+CoreAdapter3377.log: OK
+replay.sh: OK
+e7da52fdf5a50328f2d260d3ccf6af1e170f39bd98c5c4714a13d55862b6c13e  CoreAdapter3377.olean
+9cc331df6965a503e0539ffe99fe767139cdc3c71c54b6bdfee2cfa21cd0b9b2  WrapAll3377.olean
+b54d1b8b3bb7a9dec86c6ee6a902435dea35ddd320c5ab692656448157480a2d  WrapExact3377.olean

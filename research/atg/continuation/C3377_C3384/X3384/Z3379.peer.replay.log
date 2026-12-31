@@ -1,0 +1,19 @@
+'ATG.PAResearch.Z3379.searchShape_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3379.searchNextOut_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3379.searchStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.searchInitial_output_zero' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3379.sBitT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.sPayloadD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.readPhysicalPayload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.rawVal_sameWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.finalPayloadVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.outputLength_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.outputAction_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.emitZeroOne_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.finalCompletePayloadVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.bindSearchShape' does not depend on any axioms
+'ATG.PAResearch.Z3379.bindSearchStep' does not depend on any axioms
+'ATG.PAResearch.Z3379.boundSearchShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.boundSearchStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.searchBody_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual packed search packets/rows 120 546 exact chronological prefix preservation 426 output trit emits/silent 284 142 actual complete Val payload tests 4

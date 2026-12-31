@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3377_C3384/L3378/MeasureLive3378.lean:79:16: warning: Try `simp at hz` instead of `simpa using hz`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3377_C3384/L3378/MeasureLive3378.lean:88:61: warning: Try `simp at hz` instead of `simpa using hz`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L3378.measureLive3378' depends on axioms: [propext, Classical.choice, Quot.sound]

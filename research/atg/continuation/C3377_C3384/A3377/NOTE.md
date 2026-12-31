@@ -1,0 +1,25 @@
+# A3377 — complete actual PA wrapper row assembly and search-code packaging conditional on the closed literal core theorem
+
+A3369 established exact actual static wrapper rows, dynamic core body/route and all-model row-to-marked-search-code packing. This cycle proves the complete arbitrary-internal wrapper theorem, leaving only the **actual globally closed core row** output existence/uniqueness and destination legality. No rank, bit predicate, runtime, or wrapper-roster assumption is added.
+
+## Exact wrapper relation
+WrapExact3377 exposes the existential dynamic coordinate fields x,a,w,v,d0 of the actual coreWrapD and the actual static/dynamic disjunction wrappedRowsD, in arbitrary PA. The ordinal is precisely 2412+36x+9a+3w+v; x<C(q0)=1018433q0+72, a<4,w,v<3. Source q0,b0,E0,R0 come from the exact wrapper parameter environment [Q,b,q0,b0,E0,R0], Q=67+C. The source core relation is the actual ClosedRow3364.coreRowD3364, with source core destination d0, the same five action fields and source output explicitly zero. The actual route is retained: d0<C→67+d0, out0; d0=C→round13,out1 (emit bit0); d0=C+1→flipStart24,out0.
+
+CoreReady3377 is the sole remaining core premise: for every legal internal x,w,v the actual closed literal core row has a unique output tuple, destination ≤C+1, six trits≤2, output zero. This concerns actual syntax evaluation, not abstract oracle function or model existence.
+
+## Complete arbitrary internal wrapper arithmetic and packing
+WrapAll3377:
+- Exact finite radix remainder semantics and unique external trit recovery; actual arbitrary PA wrapOrdinal injectivity from real internal quotient/remainder uniqueness.
+- 36Q=2412+36C. Every represented physical ordinal r<36Q either is <2412 (actual static table's one legal output) or uniquely decomposes into internal x<C and the three legal scan symbols. This is actual internal arithmetic, not an exterior enumeration of nonstandard q.
+- Dynamic rows necessarily r≥2412; static rows necessarily r<2412, so competing branches impossible.
+- Route totality, output/target legality and tuple uniqueness for each bounded core destination; core uniqueness implies all inherited action fields equal. The target output replaces the core output zero exactly as in original physical wrapper.
+- wrappedLegalUnique gives actual literal wrappedRowsD globally unique legal row tuples for all r<36Q from CoreReady.
+- packedWrapped applies actual A3369 packFromRows and A3361 rank theorem, producing one represented historical native search-mode marked W_e code, actual canonical rank word, actual staticFormula .search validity and exact physical row bits. All output storage/marking/destination encoding is included, not postulated.
+
+CoreAdapter3377 maps the concrete D3372 seven-field Outputs3372/setOut3372 environment to RowVals and CoreReady. readyOfPlans consumes D's Planned3372 and ActionsLegal3372 on the **globally closed** coreRowD3364, plus destination bound, and directly yields the interface needed by packedWrapped. It must not be instantiated with decoded-local body uniqueness alone.
+
+D3380 continues the exact closed-core case/shape/provenance and destination proof. The resulting code-existence theorem here is conditional solely on global literal core legality/unique-totality. When discharged, this is actual arbitrary internal native W_e static code existence; still not all-model physical execution, greedy Val correctness, O universal-stage timing, or ordinary PA D equivalence. No new independence result.
+
+Replay final passing modules with pinned Lean4.26 from repo root via bash research/atg/continuation/C3377_C3384/A3377/replay.sh WrapExact3377 WrapAll3377 CoreAdapter3377. No separate standard native fixture is needed: these are exact PA-model compositions of prior actual wrapper code.
+
+Final axiom audit: WrapExact4 + WrapAll17 + CoreAdapter5 = **26 clean principal Lean prints**, two axiom-free, no sorryAx, all other axioms ordinary. All three source-local .oleans freshly checked. An additional proposed generic global closed-core action legality proof was not completed this cycle (large disjunction elaboration initially stack overflowed; increased-stack rerun stopped at deadline). It is not in the checked manifest or count. The exact next proof is: use D3380 literalMembers3380 and oldCaseSem3380 to extract actual old body from accepting case, or peel arrival/cleanup guards; external membership gives legal finite scans. Apply existing everyOldActions/arrivalLegal/cleanupLegal to the selected actual body. Then prove closeSetOut (the closedMap environment commutes with seven output replacement) and lift through closeFormulaExact3364 to the actual existentially closed core row. This would make global action legality unconditional, leaving just globally closed Planned and destination bounds for readyOfPlans. To avoid giant reducibility, parameterize the proof by a literal formula and supplied member-equivalence lemma, then specialize by exact application rather than unfolding the full disjunction.

@@ -1,0 +1,7 @@
+'ATG.PAResearch.D3380.oldMembers3380' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.D3380.outerMembers3380' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.D3380.literalMembers3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.stExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.paramSemExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.scanSemExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.oldCaseSem3380' depends on axioms: [propext, Classical.choice, Quot.sound]

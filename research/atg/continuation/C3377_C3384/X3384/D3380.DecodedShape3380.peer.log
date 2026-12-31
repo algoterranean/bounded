@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3380.oldIdxSize3380' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.D3380.oldIdxOff3380' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.D3380.shapeBound3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.shapeExists3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.shapeUnique3380' depends on axioms: [propext, Classical.choice, Quot.sound]

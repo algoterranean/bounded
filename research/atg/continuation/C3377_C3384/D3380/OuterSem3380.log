@@ -1,0 +1,7 @@
+'ATG.PAResearch.D3380.arrivalCaseSem3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.cleanupCaseSem3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.arrivalOffsetExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.affineConst3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.clearOffsetExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.qrewOffsetExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.arrivalSizeExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]

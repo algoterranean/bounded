@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3379.sBitT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.sPayloadD_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.readPhysicalPayload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.rawVal_sameWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.finalPayloadVal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3380.openEnvExact3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.openedLiteral3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.oldShapeCase3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.arrivalShapeCase3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.cleanShapeCase3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.qrewShapeCase3380' depends on axioms: [propext, Classical.choice, Quot.sound]

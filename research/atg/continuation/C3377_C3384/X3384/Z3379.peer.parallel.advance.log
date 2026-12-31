@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3379.outputLength_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.outputAction_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.emitZeroOne_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.finalCompletePayloadVal' depends on axioms: [propext, Classical.choice, Quot.sound]

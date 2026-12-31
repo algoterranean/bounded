@@ -1,0 +1,3 @@
+'ATG.PaperII.CollectedFuel3382.parseElapsedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CollectedFuel3382.suppliedFuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.CollectedFuel3382.collectedSignCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]

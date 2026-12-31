@@ -1,0 +1,14 @@
+NOTE.md: OK
+SearchOutput3379.lean: OK
+SearchStep3379.lean: OK
+OutputRead3379.lean: OK
+OutputAdvance3379.lean: OK
+SearchBody3379.lean: OK
+search.log: OK
+step.log: OK
+read.log: OK
+advance.log: OK
+body.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK

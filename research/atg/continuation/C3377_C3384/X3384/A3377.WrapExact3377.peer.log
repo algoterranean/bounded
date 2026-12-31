@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3377.innerCoreEnv' depends on axioms: [Quot.sound]
+'ATG.PAResearch.A3377.coreBodyExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3377.coreWrapExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3377.wrappedExact' depends on axioms: [propext, Classical.choice, Quot.sound]

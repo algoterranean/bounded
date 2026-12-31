@@ -1,0 +1,13 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3377_C3384/D3380/NoZ3380.lean:100:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3377_C3384/D3380/NoZ3380.lean:111:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3380.tevalNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.outNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.branchNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.destNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.oldNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.arrivalNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.cleanupNoZ3380' depends on axioms: [propext, Classical.choice, Quot.sound]

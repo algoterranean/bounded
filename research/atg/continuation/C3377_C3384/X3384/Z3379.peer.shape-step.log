@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3379.searchShape_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3379.searchNextOut_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3379.searchStep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3379.searchInitial_output_zero' depends on axioms: [propext, Quot.sound]

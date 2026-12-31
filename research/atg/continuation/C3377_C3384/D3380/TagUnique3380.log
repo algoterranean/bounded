@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3380.coreSplit3380' depends on axioms: [propext]
+'ATG.PAResearch.D3380.tagUnique3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.numLt3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.oldLocalBound3380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3380.oldLocalUnique3380' depends on axioms: [propext, Classical.choice, Quot.sound]
