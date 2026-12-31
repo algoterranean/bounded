@@ -1,0 +1,7 @@
+'ATG.PaperI.Clock3355.shortClip_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperI.Clock3355.shortClip_iff' depends on axioms: [propext, Quot.sound]
+'ATG.PaperI.Clock3355.shortClip_iters' depends on axioms: [propext]
+'ATG.PaperI.Clock3355.actual_clock_to_shortClip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperI.Clock3355.actual_clock_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperI.Clock3355.paidClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperI.Clock3355.paidClock_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]

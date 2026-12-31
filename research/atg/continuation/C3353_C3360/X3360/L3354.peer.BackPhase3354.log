@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3354.backLive3354' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3354.restoredTransport3354' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3354.backAdvance3354' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3354.backAll3354' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3354.backExit3354' depends on axioms: [propext, Classical.choice, Quot.sound]

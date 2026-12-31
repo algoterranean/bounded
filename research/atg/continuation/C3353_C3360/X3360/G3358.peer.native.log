@@ -1,0 +1,11 @@
+physical base2 word 2 degree 1 valid timely rows 0
+physical base2 word 4 degree 2 valid timely rows 2
+physical base2 word 8 degree 3 valid timely rows 3
+physical base2 word 16 degree 4 valid timely rows 3
+physical base2 word 32 degree 5 valid timely rows 3
+physical base2 word 256 degree 8 valid timely rows 3
+physical base2 word 4096 degree 12 valid timely rows 3
+physical base2 word 16384 degree 14 valid timely rows 3
+actual native accepted receipts 20 invalid-Val dummy 32 real late small input 4 corrupt rejects 20 adaptive changes 24 paid bits 20798 trace 350420 clock 4778 source code 176913
+physical base2 + base QP constructor controls 40 exact output bits 138508 wrong paid length reject 40
+intermediate-size numeric budget gaps 8

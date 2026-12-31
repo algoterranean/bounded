@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3353.rankCellExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3353.rankedWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3353.rankWordValid' depends on axioms: [propext, Classical.choice, Quot.sound]

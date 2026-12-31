@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3353.searchHeadExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3353.destFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3353.actionFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3353.literalSearchPack' depends on axioms: [propext, Classical.choice, Quot.sound]

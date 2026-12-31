@@ -1,0 +1,27 @@
+research/atg/continuation/C3353_C3360/Z3355/PaddingAlias3355.lean:143:58: warning: This simp argument is unused:
+  eval_triple
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵a̵n̵d̵a̵r̵d̵E̵v̵a̵l̵,̵n̵u̵m̵T̵e̵r̵m̵_̵e̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵e̵v̵a̵l̵_̵p̵a̵i̵r̵,̵e̵v̵a̵l̵_̵t̵r̵i̵p̵l̵e̵,̵S̵.̵v̵a̵l̵E̵q̵,̵S̵.̵p̵a̵d̵E̵q̵,̵S̵.̵p̵r̵o̵j̵e̵c̵t̵E̵q̵]̵[̲s̲t̲a̲n̲d̲a̲r̲d̲E̲v̲a̲l̲,̲ ̲n̲u̲m̲T̲e̲r̲m̲_̲e̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲e̲v̲a̲l̲_̲p̲a̲i̲r̲,̲ ̲S̲.̲v̲a̲l̲E̲q̲,̲ ̲S̲.̲p̲a̲d̲E̲q̲,̲ ̲S̲.̲p̲r̲o̲j̲e̲c̲t̲E̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3353_C3360/Z3355/PaddingAlias3355.lean:186:56: warning: This simp argument is unused:
+  value_triple
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵m̵b̵e̵d̵O̵p̵e̵n̵,̵H̵o̵l̵d̵s̵,̵v̵a̵l̵u̵e̵_̵o̵n̵e̵,̵v̵a̵l̵u̵e̵,̵v̵a̵l̵u̵e̵_̵p̵a̵i̵r̵,̵v̵a̵l̵u̵e̵_̵t̵r̵i̵p̵l̵e̵]̵[̲e̲m̲b̲e̲d̲O̲p̲e̲n̲,̲ ̲H̲o̲l̲d̲s̲,̲ ̲v̲a̲l̲u̲e̲_̲o̲n̲e̲,̲ ̲v̲a̲l̲u̲e̲,̲ ̲v̲a̲l̲u̲e̲_̲p̲a̲i̲r̲]̲ at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.PaddingAlias3355.numeric_pad_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numeric_lift_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numeric_project_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numeric_lift_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numeric_project_open' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numeric_pad_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.padSymbols_of_cobham' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.numTerm_eval' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.liftOpen_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.projectOpen_true' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.model_pad_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.model_pad_project' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.PaddingAlias3355.model_sat_pad' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3356.coreSize3356' does not depend on any axioms
+'ATG.PAResearch.D3356.affineZero3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.affineAdd3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.affineBlockCover3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.actualCoreBlockCover3356' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'PaidGenerator3357.no_timely_iff' does not depend on any axioms
+'PaidGenerator3357.pick_ok' depends on axioms: [propext, Quot.sound]
+'PaidGenerator3357.cap_qp' depends on axioms: [propext]
+'PaidGenerator3357.d_le_from_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaidGenerator3357.hard_query_log_bound' depends on axioms: [propext]
+'PaidGenerator3357.iterPow_eq' depends on axioms: [propext]
+'PaidGenerator3357.exp_payment' depends on axioms: [propext]
+'PaidGenerator3357.names_cost' depends on axioms: [propext, Quot.sound]
+'PaidGenerator3357.raw_distinct_width' depends on axioms: [propext, Quot.sound]

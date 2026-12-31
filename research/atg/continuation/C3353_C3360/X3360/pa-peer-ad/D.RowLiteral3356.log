@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3356.rowTExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.actionTExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.pairDExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.sourceActionExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.sourceDestExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.literalSourceRowTotal3356' depends on axioms: [propext, Classical.choice, Quot.sound]

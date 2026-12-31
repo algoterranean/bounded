@@ -1,0 +1,9 @@
+Bound3359.lean:53:25: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root3359.pos_le_two_pow' depends on axioms: [propext, Quot.sound]
+'Root3359.base_bound' depends on axioms: [propext, Quot.sound]
+'Root3359.cap_bound' depends on axioms: [propext, Quot.sound]
+'Root3359.cap_ge_base' depends on axioms: [propext, Quot.sound]
+'Root3359.simulation_budget' depends on axioms: [propext, Quot.sound]
+'Root3359.search_budget' depends on axioms: [propext, Quot.sound]

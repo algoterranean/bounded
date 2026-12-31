@@ -1,0 +1,13 @@
+RowLiteral3356.lean: OK
+BlockLiteral3356.lean: OK
+CoreBlocks3356.lean: OK
+ChooseRow3356.lean: OK
+RowLiteral3356.log: OK
+BlockLiteral3356.log: OK
+CoreBlocks3356.log: OK
+ChooseRow3356.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
+NOTE.md: OK
+object-hashes.txt: OK

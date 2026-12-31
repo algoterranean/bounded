@@ -1,0 +1,14 @@
+'G3358.expTimeLargeInput' depends on axioms: [propext]
+'G3358.natLeTwoPow' depends on axioms: [propext, Quot.sound]
+'G3358.smallInputTime' depends on axioms: [propext, Quot.sound]
+'G3358.exponentialReferee' depends on axioms: [propext, Quot.sound]
+'G3358.appendRound' depends on axioms: [propext]
+'G3358.finitePaidTeacher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3358.paidExact' depends on axioms: [propext, Quot.sound]
+'G3358.paidTwoQP' depends on axioms: [propext, Quot.sound]
+'G3358.actualTransfer' does not depend on any axioms
+'G3358.trueBoundary' does not depend on any axioms
+'G3358.standardPowerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3358.fixedBasePaid' depends on axioms: [propext, Quot.sound]
+'G3358.doubledIndexPow' depends on axioms: [propext, Quot.sound]
+'G3358.intermediateGap' depends on axioms: [propext, Classical.choice, Quot.sound]

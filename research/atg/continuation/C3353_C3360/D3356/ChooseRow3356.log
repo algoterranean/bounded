@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3356.chooseBound3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.chooseDExact3356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3356.actualChooseRow3356' depends on axioms: [propext, Classical.choice, Quot.sound]

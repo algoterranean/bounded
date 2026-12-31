@@ -1,0 +1,10 @@
+NOTE.md: OK
+EconomicalClock3355.lean: OK
+PaddingAlias3355.lean: OK
+ReplyClock3355.lean: OK
+Clock.log: OK
+PaddingAlias.log: OK
+ReplyClock.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
