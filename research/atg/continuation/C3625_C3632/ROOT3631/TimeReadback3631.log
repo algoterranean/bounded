@@ -1,0 +1,6 @@
+'G3510.readback_subA3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.readback_subB3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.term_congr3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.emit_unique_from_time3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_unique_from_emit_readback3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_emit_derives_iff3631' depends on axioms: [propext, Classical.choice, Quot.sound]

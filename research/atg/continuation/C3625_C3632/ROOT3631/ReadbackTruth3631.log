@@ -1,0 +1,4 @@
+'G3510.horizon_irrel3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.readAt5_standard3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.readback_standard3631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.readbackLaw_standard3631' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'R3629.atom_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3629.bare_negative_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

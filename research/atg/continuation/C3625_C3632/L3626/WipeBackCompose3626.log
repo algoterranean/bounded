@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3626.wipeBackAll3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeBackCoverage3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeBackQuiet3626' depends on axioms: [propext, Classical.choice, Quot.sound]

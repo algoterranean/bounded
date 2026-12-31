@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3604.tailLive3628' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.releaseReserve3628' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.actualSignedCutoff3628' depends on axioms: [propext, Classical.choice, Quot.sound]

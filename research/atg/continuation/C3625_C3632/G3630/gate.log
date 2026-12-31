@@ -1,0 +1,6 @@
+'G3630.not_one_iff_zero3630' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3630.nz_one_iff_nonzero3630' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3630.sharp_not_gate3630' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3630.sharp_some_gate3630' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3630.sharp_all_gate3630' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3630.not_gate_boolean3630' depends on axioms: [propext, Classical.choice, Quot.sound]

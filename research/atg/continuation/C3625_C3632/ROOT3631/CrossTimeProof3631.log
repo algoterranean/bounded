@@ -1,0 +1,3 @@
+'G3510.timeTemplate_instances3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sameTime_prime_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.crossTime_no_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]

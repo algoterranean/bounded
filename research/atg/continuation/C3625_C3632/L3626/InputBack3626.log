@@ -1,0 +1,12 @@
+'ATG.PAResearch.L3626.inputBackStep3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.inputBackExit3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3625_C3632/L3626/InputBack3626.lean:123:36: warning: unused variable `hip`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3625_C3632/L3626/InputBack3626.lean:123:87: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3626.inputBackExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.inputBackScanExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.inputBackAt3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.inputBackAll3626' depends on axioms: [propext, Classical.choice, Quot.sound]

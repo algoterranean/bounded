@@ -1,0 +1,8 @@
+research/atg/continuation/C3625_C3632/Z3627/ActionCells3627.lean:32:2: warning: unused variable `hOld`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3627.finalActWork3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.finalActOutput3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.finalActState3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.selectedPrepWork3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.selectedPrepUnary3627' depends on axioms: [propext, Classical.choice, Quot.sound]

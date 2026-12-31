@@ -1,0 +1,10 @@
+'R3629.tailConsistent' depends on axioms: [propext]
+'R3629.firstLabel_correct' depends on axioms: [propext]
+'R3629.firstLabel_append' depends on axioms: [propext]
+'R3629.pair_consistent' does not depend on any axioms
+'R3629.poly_reply_bound' depends on axioms: [propext, Quot.sound]
+'R3629.atom_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3629.bare_negative_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+toy pair verifier calls 512 physical native code bits 870946 states 32
+actual signed trace and clock 192 invalid witness dummies 96 identical repeated records 98 history changes 4
+paid clock bits 7248 paid trace bits 235584 opposite-sign rejects 192

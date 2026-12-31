@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3626.wipeMeasureEntry3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeMeasureStep3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeMeasureExit3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeMeasureExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeScanExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeMeasureAt3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.wipeMeasureAll3626' depends on axioms: [propext, Classical.choice, Quot.sound]

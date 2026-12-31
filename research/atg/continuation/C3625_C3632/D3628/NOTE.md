@@ -1,0 +1,4 @@
+# D3628 — actual complete signed cutoff stage from genuine represented initial frame
+
+Three checked endpoints tailLive3628, releaseReserve3628, actualSignedCutoff3628. Exact author source reconstructed and root replayed with SHA c5db8d0d78578746e37d531b5659e7330c424dd6590c0b0d9506e35616454256.
+From actual RoundFrame initialization and exact static selected-row packets, construct actual β quotient/elapsed histories, obtain final row i≤start+9x+5h. Exact threshold x+2≤pow(m,h)+1 gives genuine allow ReleaseFrame at i+2m+4≤T or deny gives original terminal NO q+1 at succ i≤T. Actual common W and real row semantics throughout, no abstract execution claims. The tail live and exact cleanup reserve are explicit. This completes both signed cutoff outcomes after init and supplied real table; physical initialization and literal static row-table construction remain. No new independence theorem, no native control count this cycle.

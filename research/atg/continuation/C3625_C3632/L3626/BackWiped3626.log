@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3626.backWipedStep3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.backWipedExit3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.backWipedExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.backWipedScanExact3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.backWipedAt3626' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3626.backWipedAll3626' depends on axioms: [propext, Classical.choice, Quot.sound]

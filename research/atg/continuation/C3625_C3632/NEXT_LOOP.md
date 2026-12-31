@@ -1,0 +1,11 @@
+# C3633–3640 next
+
+Primary conventional P vs NP independence/unprovability from bare PV₁ or stronger under credible minimal premises. BRCP/all variants/PaidEscape/ordinary unary-hull D paused. No public push/README; no denied-action retry. Continue until Patrick pauses; report each materialized verified loop.
+
+L3634: compose actual state5→9→11→15→19→21 from C3626/C3618 with exact cap after state5, all quiet tape/frame invariants including all-tail preservation; prep0 stage growth after state21 if feasible. Avoid repeating verified local kernels.
+Z3635: from Z3627 actual source movement, selected action, next SFrame/out map, connect START→target→selected→rewind on actual one common W; then literal source-history induction. Exact full physical simulation still not inferred by native controls.
+D3636: C3628 full signed cutoff from initialized actual RoundFrame and selected-row table completed. Prove actual physical initialization and exact static literal row-table pack or whichever is feasible, then wrapper composition; no repeated signed-cutoff theorem.
+R3637: R3629 has promising new recognized conditional independence of fixed disjoint NP-pair promise-separability under P≠UP or injective OWF. Explore whether full unpromised machine totality can be included without dangerous trace dependence, whether conventional formulation is robust, and more meaningful hard-pair assumptions/Oliveira connections. Do not conflate with P≠UP independence itself or conventional P vs NP. Primary D still open; use pair strategy only if transferable under valid computational premise.
+G3638: G3630 actual bare zero/tester gates done. Next actual finite first-match selectRaw invariant and real native Val/sign/clock object proof, not simply all-UOpen truth. Address precise conditionalSign3622 gap; earlier guarded notation overflow potential not a countermodel without actual proof. 
+ROOT3639: direct D via ROOT3631 actual bare readback/emit-uniqueness reduction. Target precise native readback/trace equality arithmetic proof, or credible premise on original D. Could also audit R3629 against primary prior art and improve precise promised formulation if useful. No further cosmetic field/ring variants.
+X3640: independent audit, private Markdown/Lean native logs, checked manifest, bundle/check cache backup, ChatGPT summary, next scheduled loop.

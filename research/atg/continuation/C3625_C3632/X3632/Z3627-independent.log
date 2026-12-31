@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3627.actualSelectedFromSource3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.sourceOutFrame3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual selected source actions 720 seven schedule frames 5040 work updates 10080 output prefixes 5040 physical action transitions 8640

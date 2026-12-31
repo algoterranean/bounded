@@ -1,0 +1,12 @@
+research/atg/continuation/C3625_C3632/Z3627/ActionSchedule3627.lean:67:48: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵t̵H̵e̵a̵d̵3̵5̵5̵5̵,̵a̵c̵t̵H̵e̵a̵d̵s̵3̵6̵2̵7̵,̵a̵c̵t̵M̵v̵3̵5̵9̵5̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲a̲t̲H̲e̲a̲d̲3̲5̲5̲5̲,̲ ̲a̲c̲t̲H̲e̲a̲d̲s̲3̲6̲2̲7̲,̲ ̲a̲c̲t̲M̲v̲3̲5̲9̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3627.actHeadsStart3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.actHeadsCode3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.inputScheduleMoves3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.inputScheduleScans3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.actHeadsMoves3627' depends on axioms: [propext, Classical.choice, Quot.sound]

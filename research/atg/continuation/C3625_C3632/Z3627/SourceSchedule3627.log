@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3627.sourceOutHeadMove3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.actualSourceSchedule3627' depends on axioms: [propext, Classical.choice, Quot.sound]

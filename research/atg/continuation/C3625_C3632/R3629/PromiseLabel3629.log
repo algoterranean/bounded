@@ -1,0 +1,5 @@
+'R3629.tailConsistent' depends on axioms: [propext]
+'R3629.firstLabel_correct' depends on axioms: [propext]
+'R3629.firstLabel_append' depends on axioms: [propext]
+'R3629.pair_consistent' does not depend on any axioms
+'R3629.poly_reply_bound' depends on axioms: [propext, Quot.sound]

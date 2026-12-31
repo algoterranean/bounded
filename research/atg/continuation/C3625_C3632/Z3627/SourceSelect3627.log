@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3627.sourceScanIndex3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.sourceNextFields3627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3627.sourceDestFromTable3627' depends on axioms: [propext, Classical.choice, Quot.sound]
