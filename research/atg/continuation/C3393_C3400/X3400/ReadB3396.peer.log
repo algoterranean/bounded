@@ -1,0 +1,27 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:18:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:18:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:19:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.D3396.phase10Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:33:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:33:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:34:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.D3396.phase11Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:46:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/ReadB3396.lean:47:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.D3396.phase12Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]

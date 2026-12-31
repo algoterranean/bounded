@@ -1,0 +1,4 @@
+'RawPrefix3397.narrow_nonempty' depends on axioms: [propext, Quot.sound]
+'RawPrefix3397.narrow_preserves' depends on axioms: [propext]
+'RawPrefix3397.selected_coherent' depends on axioms: [propext]
+'RawPrefix3397.sign_independent' depends on axioms: [propext]

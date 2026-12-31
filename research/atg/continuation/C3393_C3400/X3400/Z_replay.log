@@ -1,0 +1,85 @@
+research/atg/continuation/C3385_C3392/Z3387/SearchFrame3387.lean:31:61: warning: This simp argument is unused:
+  le
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵y̵n̵I̵n̵i̵t̵i̵a̵l̵,̵E̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵s̵t̵e̵p̵E̵n̵v̵I̵,̵s̵t̵r̵i̵n̵g̵s̵I̵,̵f̵r̵e̵e̵,̵e̵q̵,̵l̵e̵,̵b̵i̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵r̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵n̵o̵t̵,̵a̵d̵d̵,̵m̵u̵l̵,̵z̵e̵r̵o̵,̵o̵n̵e̵,̵s̵u̵c̵c̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵p̵u̵s̵h̵,̵d̵y̵n̵S̵t̵a̵t̵e̵,̵d̵y̵n̵I̵n̵,̵d̵y̵n̵H̵e̵a̵d̵,̵d̵y̵n̵C̵e̵l̵l̵,̵d̵y̵n̵O̵u̵t̵L̵e̵n̵,̵d̵y̵n̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵d̵y̵n̵R̵o̵w̵S̵i̵z̵e̵,̵d̵y̵n̵R̵a̵n̵k̵S̵i̵z̵e̵,̵d̵y̵n̵O̵u̵t̵B̵a̵s̵e̵,̵d̵y̵n̵C̵e̵l̵l̵B̵a̵s̵e̵,̵d̵y̵n̵H̵e̵a̵d̵B̵a̵s̵e̵,̵d̵y̵n̵T̵,̵d̵y̵n̵B̵,̵d̵y̵n̵N̵,̵d̵y̵n̵Q̵,̵d̵y̵n̵K̵,̵t̵a̵p̵e̵s̵,̵f̵i̵e̵l̵d̵s̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵c̵,̵s̵H̵e̵a̵d̵B̵a̵s̵e̵,̵s̵C̵e̵l̵l̵B̵a̵s̵e̵,̵s̵O̵u̵t̵B̵a̵s̵e̵,̵s̵R̵o̵w̵S̵i̵z̵e̵,̵s̵R̵o̵w̵B̵a̵s̵e̵,̵s̵O̵u̵t̵L̵e̵n̵,̵s̵S̵t̵a̵t̵e̵A̵t̵,̵s̵I̵n̵p̵u̵t̵A̵t̵,̵s̵H̵e̵a̵d̵A̵t̵,̵s̵C̵e̵l̵l̵A̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵e̵x̵i̵s̵t̵s̵N̵,̵a̵l̵l̵,̵i̵m̵p̵,̵l̵t̵,̵t̵w̵o̵B̵i̵t̵V̵a̵l̵u̵e̵,̵p̵a̵i̵r̵A̵t̵I̵,̵l̵t̵I̵,̵a̵n̵d̵_̵i̵m̵p̵]̵[̲d̲y̲n̲I̲n̲i̲t̲i̲a̲l̲,̲ ̲E̲v̲a̲l̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲s̲t̲e̲p̲E̲n̲v̲I̲,̲ ̲s̲t̲r̲i̲n̲g̲s̲I̲,̲ ̲f̲r̲e̲e̲,̲ ̲e̲q̲,̲ ̲b̲i̲t̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲r̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲n̲o̲t̲,̲ ̲a̲d̲d̲,̲ ̲m̲u̲l̲,̲ ̲z̲e̲r̲o̲,̲ ̲o̲n̲e̲,̲ ̲s̲u̲c̲c̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲p̲u̲s̲h̲,̲ ̲d̲y̲n̲S̲t̲a̲t̲e̲,̲ ̲d̲y̲n̲I̲n̲,̲ ̲d̲y̲n̲H̲e̲a̲d̲,̲ ̲d̲y̲n̲C̲e̲l̲l̲,̲ ̲d̲y̲n̲O̲u̲t̲L̲e̲n̲,̲ ̲d̲y̲n̲B̲a̲s̲e̲,̲ ̲d̲y̲n̲R̲o̲w̲S̲i̲z̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲d̲y̲n̲R̲a̲n̲k̲S̲i̲z̲e̲,̲ ̲d̲y̲n̲O̲u̲t̲B̲a̲s̲e̲,̲ ̲d̲y̲n̲C̲e̲l̲l̲B̲a̲s̲e̲,̲ ̲d̲y̲n̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲d̲y̲n̲T̲,̲ ̲d̲y̲n̲B̲,̲ ̲d̲y̲n̲N̲,̲ ̲d̲y̲n̲Q̲,̲ ̲d̲y̲n̲K̲,̲ ̲t̲a̲p̲e̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲f̲i̲e̲l̲d̲s̲,̲ ̲s̲c̲,̲ ̲s̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲s̲C̲e̲l̲l̲B̲a̲s̲e̲,̲ ̲s̲O̲u̲t̲B̲a̲s̲e̲,̲ ̲s̲R̲o̲w̲S̲i̲z̲e̲,̲ ̲s̲R̲o̲w̲B̲a̲s̲e̲,̲ ̲s̲O̲u̲t̲L̲e̲n̲,̲ ̲s̲S̲t̲a̲t̲e̲A̲t̲,̲ ̲s̲I̲n̲p̲u̲t̲A̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲H̲e̲a̲d̲A̲t̲,̲ ̲s̲C̲e̲l̲l̲A̲t̲,̲ ̲e̲x̲i̲s̲t̲s̲N̲,̲ ̲a̲l̲l̲,̲ ̲i̲m̲p̲,̲ ̲l̲t̲,̲ ̲t̲w̲o̲B̲i̲t̲V̲a̲l̲u̲e̲,̲ ̲p̲a̲i̲r̲A̲t̲I̲,̲ ̲l̲t̲I̲,̲ ̲a̲n̲d̲_̲i̲m̲p̲]̲ at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3385_C3392/Z3387/SearchFrame3387.lean:34:95: warning: This simp argument is unused:
+  fields
+
+Hint: Omit it from the simp argument list.
+  simp [dynInitial, ̲Eval, ̲evalTerm, ̲stepEnvI, ̲stringsI, ̲free, ̲eq, ̲le, ̲bit,
+        PaperI.NativeFormula.and, ̲PaperI.NativeFormula.or, ̲PaperI.NativeFormula.not, ̲add, ̲mul, ̲zero,o̵n̵e̵,̵s̵u̵c̵c̵,̵
+        o̲ne̲,̲ ̲s̲uc̲c̲,̲ ̲n̲u̲meral, ̲evalNumeral, ̲push, ̲dynState, ̲dynIn, ̲dynHead, ̲dynCell, ̲dynOutLen, ̲dynBase,
+        dynRowSize, ̲dynRankSize, ̲dynOutBase, ̲dynCellBase, ̲dynHeadBase, ̲dynT, ̲dynB, ̲dynN, ̲dynQ, ̲dynK,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲tapes,f̵i̵e̵l̵d̵s̵,̵
+  ̵  ̵ ̵ ̵ ̵ ̵sc, ̲sHeadBase, ̲sCellBase, ̲sOutBase, ̲sRowSize, ̲sRowBase, ̲sOutLen, ̲sStateAt, ̲sInputAt,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲sHeadAt, ̲sCellAt,
+  ̵  ̵ ̵ ̵ ̵ ̵existsN, ̲all, ̲imp, ̲lt, ̲twoBitValue, ̲pairAtI, ̲ltI, ̲and_imp] at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3385_C3392/Z3387/SearchFrame3387.lean:35:56: warning: This simp argument is unused:
+  sOutLen
+
+Hint: Omit it from the simp argument list.
+  simp [dynInitial, ̲Eval, ̲evalTerm, ̲stepEnvI, ̲stringsI, ̲free, ̲eq, ̲le, ̲bit,
+        PaperI.NativeFormula.and, ̲PaperI.NativeFormula.or, ̲PaperI.NativeFormula.not, ̲add, ̲mul, ̲zero,o̵n̵e̵,̵s̵u̵c̵c̵,̵
+        o̲ne̲,̲ ̲s̲uc̲c̲,̲ ̲n̲u̲meral, ̲evalNumeral, ̲push, ̲dynState, ̲dynIn, ̲dynHead, ̲dynCell, ̲dynOutLen, ̲dynBase,
+        dynRowSize, ̲dynRankSize, ̲dynOutBase, ̲dynCellBase, ̲dynHeadBase, ̲dynT, ̲dynB, ̲dynN, ̲dynQ, ̲dynK,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲tapes, ̲fields,
+  ̵  ̵ ̵ ̵ ̵ ̵sc, ̲sHeadBase, ̲sCellBase, ̲sOutBase, ̲sRowSize, ̲sRowBase, ̲sO̵u̵t̵L̵e̵n̵,̵s̵StateAt, ̲sInputAt,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲sHeadAt, ̲sCellAt,
+  ̵  ̵ ̵ ̵ ̵ ̵existsN, ̲all, ̲imp, ̲lt, ̲twoBitValue, ̲pairAtI, ̲ltI, ̲and_imp] at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3385_C3392/Z3387/SearchFrame3387.lean:36:6: warning: This simp argument is unused:
+  existsN
+
+Hint: Omit it from the simp argument list.
+  simp [dynInitial, ̲Eval, ̲evalTerm, ̲stepEnvI, ̲stringsI, ̲free, ̲eq, ̲le, ̲bit,
+        PaperI.NativeFormula.and, ̲PaperI.NativeFormula.or, ̲PaperI.NativeFormula.not, ̲add, ̲mul, ̲zero,o̵n̵e̵,̵s̵u̵c̵c̵,̵
+        o̲ne̲,̲ ̲s̲uc̲c̲,̲ ̲n̲u̲meral, ̲evalNumeral, ̲push, ̲dynState, ̲dynIn, ̲dynHead, ̲dynCell, ̲dynOutLen, ̲dynBase,
+        dynRowSize, ̲dynRankSize, ̲dynOutBase, ̲dynCellBase, ̲dynHeadBase, ̲dynT, ̲dynB, ̲dynN, ̲dynQ, ̲dynK,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲tapes, ̲fields,
+  ̵  ̵ ̵ ̵ ̵ ̵sc, ̲sHeadBase, ̲sCellBase, ̲sOutBase, ̲sRowSize, ̲sRowBase, ̲sOutLen, ̲sStateAt,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲sInputAt, ̲sHeadAt, ̲sCellAt,
+  ̵  ̵ ̵ ̵ ̵ ̵e̵x̵i̵s̵t̵s̵N̵,̵all, ̲imp, ̲lt, ̲twoBitValue, ̲pairAtI, ̲ltI, ̲and_imp] at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3387.blankSFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.searchReadUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.searchSelected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.sDestination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.searchChosenWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.searchFrameAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3393_C3400/Z3395/WrapperEntry3395.lean:57:39: warning: This simp argument is unused:
+  zero_add A C
+
+Hint: Omit it from the simp argument list.
+  simp [zero_mul A C̵,̵(̵C̵)̵.̵m̵u̵l̵0̵,̵(̵C̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵ ̵A̵ ̵C̵]̵C̲,̲ ̲(̲C̲)̲.̲m̲u̲l̲0̲,̲ ̲(̲C̲)̲.̲a̲d̲d̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3395.initRowLiteral' depends on axioms: [propext]
+'ATG.PAResearch.Z3395.initMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.initCellUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.zeroSScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.wrapperWidthEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.actualPackedWidthEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.addrSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.actionSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.actionFromBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.destFromBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.initPackedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual blank-to-width entry and first scanner symbol, decoded row and both physical frames 18
+EXIT=0

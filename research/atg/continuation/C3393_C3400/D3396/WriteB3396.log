@@ -1,0 +1,83 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:18:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:18:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:19:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:25:141: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:27:121: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:28:122: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3396.phase21Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:34:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:34:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:35:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:41:122: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:42:121: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3396.phase22Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:48:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:48:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:49:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:55:119: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3396.phase23Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:62:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:62:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:63:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:70:120: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:70:120: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:69:121: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3396.phase24Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:76:45: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:76:53: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:77:5: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:83:119: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/D3396/WriteB3396.lean:84:119: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3396.phase25Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]

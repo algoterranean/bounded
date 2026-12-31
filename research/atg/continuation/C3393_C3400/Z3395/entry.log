@@ -1,0 +1,12 @@
+research/atg/continuation/C3393_C3400/Z3395/WrapperEntry3395.lean:57:39: warning: This simp argument is unused:
+  zero_add A C
+
+Hint: Omit it from the simp argument list.
+  simp [zero_mul A C̵,̵(̵C̵)̵.̵m̵u̵l̵0̵,̵(̵C̵)̵.̵a̵d̵d̵0̵,̵z̵e̵r̵o̵_̵a̵d̵d̵ ̵A̵ ̵C̵]̵C̲,̲ ̲(̲C̲)̲.̲m̲u̲l̲0̲,̲ ̲(̲C̲)̲.̲a̲d̲d̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3395.initRowLiteral' depends on axioms: [propext]
+'ATG.PAResearch.Z3395.initMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.initCellUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.zeroSScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.wrapperWidthEntry' depends on axioms: [propext, Classical.choice, Quot.sound]

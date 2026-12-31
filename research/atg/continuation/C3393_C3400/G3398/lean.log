@@ -1,0 +1,37 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/G3398/FiberImage3398.lean:6:0: warning: automatically included section variable(s) unused in theorem `FiberImage3398.pinNonempty`:
+  [DecidableEq H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/G3398/FiberImage3398.lean:12:0: warning: automatically included section variable(s) unused in theorem `FiberImage3398.pinKeeps`:
+  [DecidableEq H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/G3398/FiberImage3398.lean:18:0: warning: automatically included section variable(s) unused in theorem `FiberImage3398.exactJointImage`:
+  [DecidableEq H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/G3398/FiberImage3398.lean:29:0: warning: automatically included section variable(s) unused in theorem `FiberImage3398.extendFiber`:
+  [DecidableEq H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/G3398/FiberImage3398.lean:36:0: warning: automatically included section variable(s) unused in theorem `FiberImage3398.pinExtendedFiber`:
+  [DecidableEq H]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq H] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'FiberImage3398.pinNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberImage3398.pinKeeps' depends on axioms: [propext, Quot.sound]
+'FiberImage3398.exactJointImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberImage3398.extendFiber' does not depend on any axioms
+'FiberImage3398.pinExtendedFiber' does not depend on any axioms
+'FiberImage3398.finalCoherence' does not depend on any axioms

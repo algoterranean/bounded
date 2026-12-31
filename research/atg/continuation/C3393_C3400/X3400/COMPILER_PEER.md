@@ -1,0 +1,13 @@
+# Independent X3400 compiler replay
+
+A3393 and D3396: all 18 and 16 sealed source/hash entries respectively verified; all 6 D3396 object digests verified. A3393 has no separately published object manifest in this directory at this audit. Fresh Lean 4.26.0 re-elaboration of all fourteen modules completed exit zero, with distinct temporary output objects and the existing exact historical/prior-role and current author prerequisite objects on LEAN_PATH. Every replay log is byte-identical to its source role's archived output. No role file was edited. This is a checked-source replay against the restored prerequisites, not a cold build of every historical dependency.
+
+- A3393: 22 principal #print axioms checks, 0 axiom-free.
+- D3396: 31 principal checks, 0 axiom-free (6 base, 9 ReadA, 3 ReadB, 7 WriteA, 5 WriteB, 1 static aggregation).
+- Total: **53 independently repeated checks**, all standard Lean axioms only; no sorryAx. No additional finite controls in these two theorem-only roles.
+
+## Mathematical scope
+
+D3396's staticAll3396 comprehensively dispatches the finite external phase indices 0..26 except 5 and 26, combining the actual literal phase formulas, source slot bounds, and live/terminal index comparisons. Phase13 is independently supplied by A3393. A3393's actualGlobalDest closes remaining dynamic and outer-branch bounds on the original coreRowD3364 existential relation; actualStatic carries no conditional static-destination oracle. SourcePlan proves genuine unique total planned rows for canonical wrapper parameters using the previous actualGlobalPlan3388 and source static acceptance. SourcePositive discharges q>0 directly from historical decision static acceptance.
+
+The actualWitnessCode theorem really quantifies over arbitrary genuine ModelsPA A and internal q,b,e,r satisfying the literal historical staticFormula .decision. Its conclusion is existence of internal b',R,W with historical .search static acceptance, canonical width length(Q+1), RankLocal, physical marked length successor(area), and bit-for-bit equivalence with the actual literal wrappedRowsD row formula at every legal internal row/bit index. Q=coreCnt(q)+67=1018433q+139. It does not assume a row-selection oracle, core action legality, destination legality, or a global Plan hypothesis. Checked static compiler existence is genuine progress on the PA translation, but does not yet prove that W executes the desired algorithm, any global polynomial elapsed bound, PA-provable D equivalence, or ordinary P vs NP independence. No new inference about unprovability is licensed by code existence alone.

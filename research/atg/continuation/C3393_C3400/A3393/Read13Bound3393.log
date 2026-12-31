@@ -1,0 +1,12 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/A3393/Read13Bound3393.lean:24:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/A3393/Read13Bound3393.lean:27:87: warning: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/A3393/Read13Bound3393.lean:27:95: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.A3393.readSlotLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.readSlotHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.phase13Dest3396' depends on axioms: [propext, Classical.choice, Quot.sound]

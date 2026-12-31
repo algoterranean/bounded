@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/A3393/ChooseBound3385.lean:15:47: warning: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3393_C3400/A3393/ChooseBound3385.lean:20:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.A3385.chooseRidBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.chooseDestBound' depends on axioms: [propext, Classical.choice, Quot.sound]

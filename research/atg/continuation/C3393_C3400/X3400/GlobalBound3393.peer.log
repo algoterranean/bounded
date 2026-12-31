@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3393.chooseBodyDest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.finishBodyDest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.allOldDest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.membersDest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.closeDest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3393.actualCoreDest' depends on axioms: [propext, Classical.choice, Quot.sound]

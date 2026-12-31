@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3399.searchPrefixExact3399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3399.searchPrefixFull3399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3399.searchPrefixDExact3399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3399.searchPrefixTotal3399' depends on axioms: [propext, Classical.choice, Quot.sound]

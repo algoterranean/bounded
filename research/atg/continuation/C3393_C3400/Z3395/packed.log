@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3395.actualPackedWidthEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.addrSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.actionSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.actionFromBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.destFromBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3395.initPackedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
