@@ -1,0 +1,4 @@
+'R3541.ordered_caps' depends on axioms: [propext]
+'R3541.paid_stage' depends on axioms: [propext, Quot.sound]
+'R3541.chained_pow' does not depend on any axioms
+'R3541.shifted_stage' does not depend on any axioms

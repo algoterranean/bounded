@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3539.twoHeadMove3539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3539.copyMarker3539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3539.actualEendMarker3539' depends on axioms: [propext, Classical.choice, Quot.sound]

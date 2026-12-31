@@ -1,0 +1,4 @@
+inside hit/cap 00,01,10,11 1212 1269 1270 1271
+outside seen/cap 00,01,10,11 1199 1300 1297 1300
+literal selected certificate rows 17739 SHA 051a3acdc8e8324c73a2e035fe080a67bf70bad470fda25969898dc9d73f0f7c
+complete legal nonempty verifier entry fixtures 2511 YES 230 wrong-hit in-range 1103 all-hit too-long 788 short controls 390 physical rows 78816

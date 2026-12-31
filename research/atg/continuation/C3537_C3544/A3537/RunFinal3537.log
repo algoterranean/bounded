@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3537.finalMarker3537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3537.outerFinal3537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3537.validCandidate3537' depends on axioms: [propext, Classical.choice, Quot.sound]

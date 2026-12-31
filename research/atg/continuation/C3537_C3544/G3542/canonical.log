@@ -1,0 +1,6 @@
+'G3510.game_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.game_legal_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.lengthCarrier_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonicalLead_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonicalLead_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonicalReply_game' depends on axioms: [propext, Classical.choice, Quot.sound]

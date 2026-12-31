@@ -1,0 +1,8 @@
+'G3510.lookup_good' depends on axioms: [propext]
+'G3510.memo_valid' depends on axioms: [propext]
+'G3510.lookup_append_some' depends on axioms: [propext, Quot.sound]
+'G3510.memo_new_lookup' depends on axioms: [propext, Quot.sound]
+'G3510.extend_good' depends on axioms: [propext]
+'G3510.literal_memo_valid' depends on axioms: [propext, Quot.sound]
+'G3510.fillSkolem_exact' depends on axioms: [propext]
+'G3510.fillSkolem_valid' depends on axioms: [propext]

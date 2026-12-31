@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3539.allHeadExact3539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3539.allCellExact3539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3539.echoExact3539' depends on axioms: [propext, Classical.choice, Quot.sound]

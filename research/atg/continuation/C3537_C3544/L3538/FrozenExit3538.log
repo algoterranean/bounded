@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3538.frozenExact3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.terminalPersistsAll3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.noEarlierYes3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.invalidFirstExit3538' depends on axioms: [propext, Classical.choice, Quot.sound]

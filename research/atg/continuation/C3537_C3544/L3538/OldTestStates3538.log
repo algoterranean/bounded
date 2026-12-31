@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3538.oldTestCount3538' does not depend on any axioms
+'ATG.PAResearch.L3538.oldTestLive3538' does not depend on any axioms
+'ATG.PAResearch.L3538.oldTestEntry3538' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L3538.oldTestNoExit3538' depends on axioms: [propext, Quot.sound]

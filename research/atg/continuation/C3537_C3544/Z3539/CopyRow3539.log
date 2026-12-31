@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3539.frameScan3539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3539.copyStep3539' depends on axioms: [propext, Classical.choice, Quot.sound]

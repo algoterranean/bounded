@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3537.closingToken3537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3537.completeClause3537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3537.openCompleteClause3537' depends on axioms: [propext, Classical.choice, Quot.sound]

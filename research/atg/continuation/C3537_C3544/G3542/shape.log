@@ -1,0 +1,8 @@
+'G3510.flat_shape' depends on axioms: [propext]
+'G3510.maps14_simple' depends on axioms: [propext, Quot.sound]
+'G3510.nEnv_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sEnv_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.game_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.std_game_equiv' depends on axioms: [propext, Quot.sound]
+'G3510.std_ordinary_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.game_carrier_congr' depends on axioms: [propext, Classical.choice, Quot.sound]

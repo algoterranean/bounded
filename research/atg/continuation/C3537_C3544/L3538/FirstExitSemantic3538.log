@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3538.quietPair3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.quietCandidate3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.quietCap3538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.firstExitSemantic3538' depends on axioms: [propext, Classical.choice, Quot.sound]

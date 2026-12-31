@@ -1,0 +1,5 @@
+'ATG.PAResearch.ROOT3543.eventualTerminal3543' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3543.timelyRaw3543' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3543.exactCapToStageCap3543' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3543.stageCapPositiveToOrdinary3543' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3543.actualExpandedStageEquiv3543' depends on axioms: [propext, Classical.choice, Quot.sound]
