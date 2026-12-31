@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3435.compiledGrammarReady3435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3435.compiledGrammarNonemptyReady3435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3435.compiledVerifierReady3435' depends on axioms: [propext, Classical.choice, Quot.sound]

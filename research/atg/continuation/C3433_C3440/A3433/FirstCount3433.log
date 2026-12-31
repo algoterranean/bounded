@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3433_C3440/A3433/FirstCount3433.lean:30:30: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3433_C3440/A3433/FirstCount3433.lean:51:36: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [RoundH,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3433.numOneSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.numTwoSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.firstCountPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.firstCountEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]

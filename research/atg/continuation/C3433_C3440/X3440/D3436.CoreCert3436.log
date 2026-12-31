@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3436.actualCoreReady3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3436.coreScan3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3436.coreOrdinalBound3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3436.corePackedCert3436' depends on axioms: [propext, Classical.choice, Quot.sound]

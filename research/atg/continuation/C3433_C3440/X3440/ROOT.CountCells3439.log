@@ -1,0 +1,5 @@
+'ATG.PAResearch.ROOT3439.countZero3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.consumedPrefix3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.scratchGrow3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.countConsume3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.unconsumedWidth3439' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3433.metaExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.metaAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.metaExit' depends on axioms: [propext, Classical.choice, Quot.sound]

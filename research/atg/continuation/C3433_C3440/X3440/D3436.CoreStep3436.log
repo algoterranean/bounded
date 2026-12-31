@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3436.dynWrCert3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3436.dynMvCert3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3436.actualCoreStep3436' depends on axioms: [propext, Classical.choice, Quot.sound]

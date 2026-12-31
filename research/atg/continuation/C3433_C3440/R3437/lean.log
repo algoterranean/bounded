@@ -1,0 +1,5 @@
+'Constructive3437.graph_sound' does not depend on any axioms
+'Constructive3437.graph_unbounded' does not depend on any axioms
+'Constructive3437.first_valid' depends on axioms: [propext, Quot.sound]
+'Constructive3437.signed_choice' does not depend on any axioms
+'Constructive3437.no_winning_refuter' does not depend on any axioms

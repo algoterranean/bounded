@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3433.setupPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.setupQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.actualSetupQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.setupMono' depends on axioms: [propext]
+'ATG.PAResearch.A3433.compiledSetupQuery' depends on axioms: [propext, Classical.choice, Quot.sound]

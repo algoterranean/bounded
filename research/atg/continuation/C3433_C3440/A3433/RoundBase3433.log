@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3433.roundTable' depends on axioms: [propext]
+'ATG.PAResearch.A3433.metaTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.countFirstTable' depends on axioms: [propext]
+'ATG.PAResearch.A3433.countEndTable' depends on axioms: [propext]
+'ATG.PAResearch.A3433.stillPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]

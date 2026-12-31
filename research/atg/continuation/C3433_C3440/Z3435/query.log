@@ -1,0 +1,1 @@
+'ATG.PAResearch.Z3435.compiledGrammarQuery3435' depends on axioms: [propext, Classical.choice, Quot.sound]

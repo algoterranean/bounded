@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3434.inputSymbolExists3434' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.rewindAdvance3434' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.rewindAll3434' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.rewindExit3434' depends on axioms: [propext, Classical.choice, Quot.sound]

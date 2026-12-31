@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3435.queryTapePay3435' depends on axioms: [propext]
+'ATG.PAResearch.Z3435.queryWidthValue3435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3435.queryTailBlank3435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3435.actualGrammarTape3435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3435.actualState13Read3435' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.ROOT3439.roundToCount3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.consumedWidth3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.countDelimiter3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.countRawPayload3439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3439.countRightDelimiter3439' depends on axioms: [propext, Classical.choice, Quot.sound]

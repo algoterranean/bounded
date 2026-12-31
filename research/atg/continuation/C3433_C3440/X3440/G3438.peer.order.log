@@ -1,0 +1,6 @@
+'G3438.pivot_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3438.pivot_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3438.pivot_lex' does not depend on any axioms
+'G3438.lex_irrefl' does not depend on any axioms
+'G3438.lex_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3438.literal_sign_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

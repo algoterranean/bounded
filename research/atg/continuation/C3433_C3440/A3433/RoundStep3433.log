@@ -1,0 +1,19 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3433_C3440/A3433/RoundStep3433.lean:46:16: warning: This simp argument is unused:
+  scanH
+
+Hint: Omit it from the simp argument list.
+  simp [̵Q̵V̵,̵s̵c̵a̵n̵H̵,̵s̵h̵o̵w̵[̲Q̲V̲,̲ ̲s̲h̲o̲w̲ num M 0̵=̵A̵.̵z̵e̵r̵o̵0̲ ̲=̲ ̲A̲.̲z̲e̲r̲o̲ by rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3433_C3440/A3433/RoundStep3433.lean:50:68: warning: This simp argument is unused:
+  show num M 0 = A.zero by rfl
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵c̵a̵n̵H̵,̵R̵o̵u̵n̵d̵V̵,̵Q̵V̵,̵h̵e̵,̵s̵h̵o̵w̵ ̵n̵u̵m̵ ̵M̵ ̵0̵=̵A̵.̵z̵e̵r̵o̵ ̵b̵y̵ ̵r̵f̵l̵]̵[̲s̲c̲a̲n̲H̲,̲ ̲R̲o̲u̲n̲d̲V̲,̲ ̲Q̲V̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3433.metaRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.roundEnter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.metaEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.metaLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3433.metaMarker' depends on axioms: [propext, Classical.choice, Quot.sound]
