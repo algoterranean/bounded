@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3465.unitPutRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.openMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitOpenRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitStrokeBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitSuffixBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitCloseRun' depends on axioms: [propext, Classical.choice, Quot.sound]

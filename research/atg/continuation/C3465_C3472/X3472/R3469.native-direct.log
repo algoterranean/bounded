@@ -1,0 +1,3 @@
+small exact native raw cases 600 SAT 314 Val comparisons 5138 minimum cover checks 600 actual residual Val equivalences 5138 assignment branches 792
+large actual guarded-Horn raw cases 30 SAT 15 UNSAT 15 raw bits 650976 maximum actual width 128 maximum min backdoor 3 assignment branches 85
+malformed raw rejects 4 symbolic finite-orbit time bounds 209

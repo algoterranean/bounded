@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3460.initTapeBeyond3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initialGridPos3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initialGridEnd3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initGridDigits3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initMatches3460' depends on axioms: [propext, Classical.choice, Quot.sound]

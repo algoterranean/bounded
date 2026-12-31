@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3466.closeUnique3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.rosterRawHit3466' depends on axioms: [propext, Classical.choice, Quot.sound]

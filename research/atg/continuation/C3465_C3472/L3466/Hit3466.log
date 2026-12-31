@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3466.hitPrefixExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.hitRosterExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.hitCompareExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.rosterPrefixHit3466' depends on axioms: [propext, Classical.choice, Quot.sound]

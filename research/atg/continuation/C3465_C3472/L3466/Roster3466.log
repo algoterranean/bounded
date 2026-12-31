@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3466.nameCollectExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.polCollectExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.rosterExists3466' depends on axioms: [propext, Classical.choice, Quot.sound]

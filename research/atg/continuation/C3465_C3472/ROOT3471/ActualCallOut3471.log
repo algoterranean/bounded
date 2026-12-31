@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3471.callOutPay3471' depends on axioms: [propext]
+'ATG.PAResearch.ROOT3471.actualCallOut3471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3471.wipeCallHead3471' depends on axioms: [propext]
+'ATG.PAResearch.ROOT3471.actualSealCall3471' depends on axioms: [propext, Classical.choice, Quot.sound]

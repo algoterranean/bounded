@@ -1,0 +1,5 @@
+'G3470.erase_noSE' depends on axioms: [propext]
+'G3470.strExt' depends on axioms: [propext]
+'G3470.erase_exact' depends on axioms: [propext, Quot.sound]
+'G3470.remap_exact' depends on axioms: [propext, Quot.sound]
+'G3470.all_param_raw_cook' depends on axioms: [propext, Classical.choice, Quot.sound]

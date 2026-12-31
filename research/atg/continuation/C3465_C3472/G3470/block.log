@@ -1,0 +1,3 @@
+'G3470.pack_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3470.project_block' depends on axioms: [propext, Quot.sound]
+'G3470.block_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

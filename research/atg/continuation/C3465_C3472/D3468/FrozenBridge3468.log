@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3468.pairBitsSame3468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.frozenToFrame3468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.frameToFrozen3468' depends on axioms: [propext, Classical.choice, Quot.sound]

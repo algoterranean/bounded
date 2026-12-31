@@ -1,0 +1,4 @@
+'G3470.guarded_noSE' depends on axioms: [propext]
+'G3470.guarded_marker' does not depend on any axioms
+'G3470.guarded_eval' depends on axioms: [propext]
+'G3470.generic_raw_cook' depends on axioms: [propext, Classical.choice, Quot.sound]

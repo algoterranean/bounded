@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3466.stopExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.cursorGoodExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.cursorEdgeExact3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.literalEndBound3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.cursorOwner3466' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3466.cursorWalk3466' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3468.rightPreserve3468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.phaseLive3468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.boundaryAdvance3468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.rightDataAdvance3468' depends on axioms: [propext, Classical.choice, Quot.sound]

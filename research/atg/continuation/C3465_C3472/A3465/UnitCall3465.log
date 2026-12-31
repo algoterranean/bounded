@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3465.unitCallPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.actualUnitCall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.roundUnitCallPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.actualRoundUnitCall' depends on axioms: [propext, Classical.choice, Quot.sound]

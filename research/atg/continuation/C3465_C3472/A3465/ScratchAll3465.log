@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3465.scratchExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.scratchAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.scratchExit' depends on axioms: [propext, Classical.choice, Quot.sound]

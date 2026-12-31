@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3465.unitAppendPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitAppendLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitLastBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.unitLengthSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.actualUnitAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3465.markedUnitAppend' depends on axioms: [propext, Classical.choice, Quot.sound]

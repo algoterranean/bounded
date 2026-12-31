@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3467.outAgreeDExact3467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3467.outPrefixSemDExact3467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3467.prefixSemBase3467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3467.outAgreeExtend3467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3467.prefixSemExtend3467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3467.prefixSemReadback3467' depends on axioms: [propext, Classical.choice, Quot.sound]

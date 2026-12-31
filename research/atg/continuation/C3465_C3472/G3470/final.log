@@ -1,0 +1,2 @@
+'G3470.all_param_graph_cook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3470.local_sat_sign' does not depend on any axioms

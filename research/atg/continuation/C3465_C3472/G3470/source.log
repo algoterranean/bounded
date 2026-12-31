@@ -1,0 +1,4 @@
+'G3470.table_source_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3470.emit_source_exact' depends on axioms: [propext, Quot.sound]
+'G3470.table_src_unique' depends on axioms: [propext]
+'G3470.emit_src_unique' depends on axioms: [propext]

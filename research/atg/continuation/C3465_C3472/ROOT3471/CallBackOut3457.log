@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3457.callBackEchoOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.callBackDataOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.callBackMarkerOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.actualCoreEntryOut' depends on axioms: [propext, Classical.choice, Quot.sound]
