@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3545.openingShort3545' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3545.unsafeExecution3545' depends on axioms: [propext, Classical.choice, Quot.sound]

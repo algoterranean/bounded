@@ -1,0 +1,8 @@
+# C3545–3552
+76 accepted formal theorem checks (19 independently materialized and replayed), six additional L author-only kernel checks with exact recovery patches. No sorryAx in accepted sources.
+
+R3549 establishes external **relativized** compatibility: an oracle with exponentially secure random one-way permutations even against exponential advice and a deterministic EXP oracle algorithm for compact witness service; for an explicit separately defined charged query-tape oracle-circuit SAT D^A the decision sentence is independent of its true universal-open FP^A theory. Also weakens R3541 compact witness premise to per-instance short time-bounded witness descriptions at isolated good lengths; not a mainstream conjecture or ordinary implication. This is a calibration, not unrelativized P vs NP independence. Prior contrary oracle construction and literature in R note.
+
+G3550 verified genuine standard reply projection to (Z,a), exact canonical capped K and inferred elapsed, and ∃2∀2∃2 all-UOpen equivalence conditional on actual formed decoder representatives. Full physical trace and assignment remain, no claim arbitrary proof source ignores either.
+
+Z3547 verified actual entire prepared payload 2L+4 copy to physical code lane, A3545 verified every legal nonempty returned witness width (including short) exactly Val iff YES, invalid returns live reset and no earlier YES. D3548 actual arbitrary PA base rewind, marker exit and source wipe, ROOT stage-watch polynomial and timely stage ordinal bound. Whole PA fixed-O equivalence still incomplete and cannot alone transfer UOpen Herbrand nonproof. No public push.

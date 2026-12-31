@@ -1,0 +1,3 @@
+actual selected short rows 2592 all bad-token and truncated-prefix rows 101331 serialized row SHA 85f61953f40c55971636d1cf9a3851ebbb4f157e283d8891b2199265020b759f
+short-width complete returned frames 3744 physical rows 239292
+malformed first/truncated token returned frames 3345 physical rows 51172

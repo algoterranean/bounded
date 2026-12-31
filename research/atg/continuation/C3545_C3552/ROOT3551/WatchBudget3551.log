@@ -1,0 +1,9 @@
+research/atg/continuation/C3545_C3552/ROOT3551/WatchBudget3551.lean:34:36: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.ROOT3551.twoNumeral3551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3551.stageScale3551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3551.watchCostLinear3551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3551.watchCostPolynomial3551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3551.stagePlusWatch3551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3551.completeStageBudget3551' depends on axioms: [propext, Classical.choice, Quot.sound]

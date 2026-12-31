@@ -1,0 +1,8 @@
+'ATG.PAResearch.D3548.baseBackAtLeft3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.readExact3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.actualBackExitSelected3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.actualBaseExit3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.actualBackSelected3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.backExact3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.baseBackAdvance3548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3548.actualBaseBack3548' depends on axioms: [propext, Classical.choice, Quot.sound]

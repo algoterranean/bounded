@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3474.actualClauseOrdered3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3546.crossExact3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3546.crossPaidBoundary3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.tokenThreeCovered3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.strokeCovered3546' depends on axioms: [propext, Classical.choice, Quot.sound]

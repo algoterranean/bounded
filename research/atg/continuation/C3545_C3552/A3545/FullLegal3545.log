@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3545.legalCandidate3545' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3545.fullLegalRelease3545' depends on axioms: [propext, Classical.choice, Quot.sound]

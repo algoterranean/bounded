@@ -1,0 +1,5 @@
+'R3549.payload_query_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3549.countWords_exact' depends on axioms: [propext, Quot.sound]
+'R3549.exposure_step' depends on axioms: [propext, Quot.sound]
+'R3549.dyadic_tail_cleared' depends on axioms: [propext]
+'R3549.service_table_bound' depends on axioms: [propext, Quot.sound]

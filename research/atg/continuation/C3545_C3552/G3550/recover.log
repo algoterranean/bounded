@@ -1,0 +1,7 @@
+'G3510.recover_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.terminal_positive_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.recover_realReply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.projectGame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.receipt_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.reduced_ordinary_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.std_twoField_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
