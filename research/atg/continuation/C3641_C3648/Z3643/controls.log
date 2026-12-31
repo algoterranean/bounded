@@ -1,0 +1,3 @@
+original source traces 72 live macros 170 YES terminal routes 13 NO terminal routes 13 all source macros 196 state blocks 103 target rows 427 actual physical transitions 150115
+exact clock-image checks 196 macro/cumulative bounds 392 timeouts to state203 46 total paid macro budget 631822
+actual terminal verifier output seal cases 13 output rewind transitions 43

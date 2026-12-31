@@ -1,0 +1,38 @@
+research/atg/continuation/C3641_C3648/ROOT3647/SearchSpecialize3647.lean:89:46: warning: This simp argument is unused:
+  List.getElem?_append_right
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵e̵c̵i̵a̵l̵i̵z̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵p̵r̵e̵f̵i̵x̵_̵l̵e̵n̵,̵h̵j̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵_̵l̵e̵f̵t̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵]̵[̲s̲p̲e̲c̲i̲a̲l̲i̲z̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲,̲ ̲p̲r̲e̲f̲i̲x̲_̲l̲e̲n̲,̲ ̲h̲j̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲s̲u̲b̲_̲c̲a̲n̲c̲e̲l̲_̲l̲e̲f̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲m̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/SearchSpecialize3647.lean:90:18: warning: This simp argument is unused:
+  Nat.add_sub_cancel_left
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵e̵c̵i̵a̵l̵i̵z̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵p̵r̵e̵f̵i̵x̵_̵l̵e̵n̵,̵h̵j̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵_̵l̵e̵f̵t̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵]̵[̲s̲p̲e̲c̲i̲a̲l̲i̲z̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲a̲p̲p̲e̲n̲d̲_̲r̲i̲g̲h̲t̲,̲ ̲p̲r̲e̲f̲i̲x̲_̲l̲e̲n̲,̲ ̲h̲j̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲m̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/SearchSpecialize3647.lean:90:42: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵e̵c̵i̵a̵l̵i̵z̵e̵,̵L̵i̵s̵t̵.̵g̵e̵t̵D̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵?̵_̵g̵e̵t̵D̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵p̵r̵e̵f̵i̵x̵_̵l̵e̵n̵,̵h̵j̵,̵N̵a̵t̵.̵a̵d̵d̵_̵s̵u̵b̵_̵c̵a̵n̵c̵e̵l̵_̵l̵e̵f̵t̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵m̵a̵p̵]̵[̲s̲p̲e̲c̲i̲a̲l̲i̲z̲e̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲D̲_̲e̲q̲_̲g̲e̲t̲E̲l̲e̲m̲?̲_̲g̲e̲t̲D̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲E̲l̲e̲m̲?̲_̲a̲p̲p̲e̲n̲d̲_̲r̲i̲g̲h̲t̲,̲ ̲p̲r̲e̲f̲i̲x̲_̲l̲e̲n̲,̲ ̲h̲j̲,̲
+  ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲s̲u̲b̲_̲c̲a̲n̲c̲e̲l̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ROOT3647.Loader.prefix_len' depends on axioms: [propext]
+'ROOT3647.Loader.load_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.shift_legal' depends on axioms: [propext, Quot.sound]
+'ROOT3647.Loader.table_len' depends on axioms: [propext]
+'ROOT3647.Loader.table_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.parse_specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.parse_from_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.prefix_lookup' depends on axioms: [propext, Quot.sound]
+'ROOT3647.Loader.shifted_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.q_linear' does not depend on any axioms
+'ROOT3647.Loader.physical_word_size' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3642.spentRestoreCore3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.restoreAt3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.restoreBackAt3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.restoreCoverage3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.restoreQuiet3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.restoredQuiet3642' depends on axioms: [propext, Classical.choice, Quot.sound]

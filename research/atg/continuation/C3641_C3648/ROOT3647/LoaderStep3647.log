@@ -1,0 +1,59 @@
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:39:41: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [List.set, ̲List.getD,̵i̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:49:4: warning: This simp argument is unused:
+  set_getD_self
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵a̵d̵R̵o̵w̵,̵s̵h̵a̵p̵e̵,̵h̵s̵,̵a̵p̵p̵l̵y̵R̵o̵w̵,̵t̵a̵p̵e̵s̵,̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵a̵p̵p̵e̵n̵d̵A̵c̵t̵i̵o̵n̵,̵h̵i̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵e̵t̵_̵g̵e̵t̵D̵_̵s̵e̵l̵f̵,̵s̵h̵o̵w̵[̲l̲o̲a̲d̲R̲o̲w̲,̲ ̲s̲h̲a̲p̲e̲,̲ ̲h̲s̲,̲ ̲a̲p̲p̲l̲y̲R̲o̲w̲,̲ ̲t̲a̲p̲e̲s̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲ ̲a̲p̲p̲e̲n̲d̲A̲c̲t̲i̲o̲n̲,̲ ̲h̲i̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ List.range 2̵=̵[̵0̵,̵1̵]̵2̲ ̲=̲ ̲[̲0̲,̲ ̲1̲]̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:49:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:49:57: warning: 'simp [← List.getD_eq_getElem?_getD, set_getD_self]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:58:39: warning: This simp argument is unused:
+  set_getD_self
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵a̵d̵R̵o̵w̵,̵s̵h̵a̵p̵e̵,̵s̵h̵o̵w̵ ̵¬̵s̵<̵p̵.̵l̵e̵n̵g̵t̵h̵[̲l̲o̲a̲d̲R̲o̲w̲,̲ ̲s̲h̲a̲p̲e̲,̲ ̲s̲h̲o̲w̲ ̲¬̲s̲ ̲<̲ ̲p̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵h̵s̵2̵,̵a̵p̵p̵l̵y̵R̵o̵w̵,̵t̵a̵p̵e̵s̵,̵
+  ̵ ̵ ̵ ̵ ̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵a̵p̵p̵e̵n̵d̵A̵c̵t̵i̵o̵n̵,̵h̵i̵,̵s̵e̵t̵_̵g̵e̵t̵D̵_̵s̵e̵l̵f̵,̵s̵h̵o̵w̵o̲m̲e̲g̲a̲,̲ ̲h̲s̲2̲,̲ ̲a̲p̲p̲l̲y̲R̲o̲w̲,̲ ̲t̲a̲p̲e̲s̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲p̲p̲e̲n̲d̲A̲c̲t̲i̲o̲n̲,̲ ̲h̲i̲,̲ ̲s̲h̲o̲w̲ List.range 2̵=̵[̵0̵,̵1̵]̵2̲ ̲=̲ ̲[̲0̲,̲ ̲1̲]̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:58:92: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:58:92: warning: 'simp [← List.getD_eq_getElem?_getD, set_getD_self]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:66:46: warning: This simp argument is unused:
+  set_getD_self
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵a̵d̵R̵o̵w̵,̵s̵h̵a̵p̵e̵,̵s̵h̵o̵w̵ ̵¬̵2̵*̵p̵.̵l̵e̵n̵g̵t̵h̵<̵p̵.̵l̵e̵n̵g̵t̵h̵[̲l̲o̲a̲d̲R̲o̲w̲,̲ ̲s̲h̲a̲p̲e̲,̲ ̲s̲h̲o̲w̲ ̲¬̲2̲ ̲*̲ ̲p̲.̲l̲e̲n̲g̲t̲h̲ ̲<̲ ̲p̲.̲l̲e̲n̲g̲t̲h̲ by o̵m̵e̵g̵a̵,̵a̵p̵p̵l̵y̵R̵o̵w̵,̵t̵a̵p̵e̵s̵,̵
+  ̵ ̵ ̵ ̵ ̵m̵o̵v̵e̵I̵n̵p̵u̵t̵,̵m̵o̵v̵e̵H̵e̵a̵d̵,̵a̵p̵p̵e̵n̵d̵A̵c̵t̵i̵o̵n̵,̵h̵i̵,̵o̵f̵f̵s̵e̵t̵,̵s̵e̵t̵_̵g̵e̵t̵D̵_̵s̵e̵l̵f̵,̵s̵h̵o̵w̵o̲m̲e̲g̲a̲,̲ ̲a̲p̲p̲l̲y̲R̲o̲w̲,̲ ̲t̲a̲p̲e̲s̲,̲ ̲m̲o̲v̲e̲I̲n̲p̲u̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲m̲o̲v̲e̲H̲e̲a̲d̲,̲ ̲a̲p̲p̲e̲n̲d̲A̲c̲t̲i̲o̲n̲,̲ ̲h̲i̲,̲ ̲o̲f̲f̲s̲e̲t̲,̲ ̲s̲h̲o̲w̲ List.range 2̵=̵[̵0̵,̵1̵]̵2̲ ̲=̲ ̲[̲0̲,̲ ̲1̲]̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:66:99: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/atg/continuation/C3641_C3648/ROOT3647/LoaderStep3647.lean:66:99: warning: 'simp [← List.getD_eq_getElem?_getD, set_getD_self]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ROOT3647.Loader.actual_load_rule' depends on axioms: [propext, Quot.sound]
+'ROOT3647.Loader.load_step_actual' depends on axioms: [propext, Quot.sound]
+'ROOT3647.Loader.shape_scan' does not depend on any axioms
+'ROOT3647.Loader.set_getD_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.write_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.rewind_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.Loader.enter_step' depends on axioms: [propext, Classical.choice, Quot.sound]

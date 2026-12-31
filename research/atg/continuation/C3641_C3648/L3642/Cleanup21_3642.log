@@ -1,0 +1,1 @@
+'ATG.PAResearch.L3642.cleanup15To21_3642' depends on axioms: [propext, Classical.choice, Quot.sound]

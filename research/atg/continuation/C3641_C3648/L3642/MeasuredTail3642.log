@@ -1,0 +1,46 @@
+'ATG.PAResearch.L3642.wipeBackTail3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.echoByCoverage3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3642.findMeasureCells3642' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:106:83: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:114:2: warning: unused variable `hCapHead`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:115:2: warning: unused variable `hCap`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:118:2: warning: unused variable `hCapEntry`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:126:2: warning: unused variable `hLeft`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:127:42: warning: unused variable `hQ5f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:128:42: warning: unused variable `hQ7c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:128:82: warning: unused variable `hQ7f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:129:2: warning: unused variable `hQ9w`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:129:42: warning: unused variable `hQ9c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:129:82: warning: unused variable `hQ9f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:130:2: warning: unused variable `hQ15w`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:131:2: warning: unused variable `hQ15c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/L3642/MeasuredTail3642.lean:132:2: warning: unused variable `hQ15f`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3642.spentMeasureTail15_3642' depends on axioms: [propext, Classical.choice, Quot.sound]

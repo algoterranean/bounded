@@ -1,0 +1,10 @@
+research/atg/continuation/C3641_C3648/Z3643/MacroBudget3643.lean:23:37: warning: unused variable `q`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3641_C3648/Z3643/MacroBudget3643.lean:23:39: warning: unused variable `L`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3643.selectTimeExact3643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3643.macroCostTranslate3643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3643.macroCostMono3643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3643.actualMacroBound3643' depends on axioms: [propext, Classical.choice, Quot.sound]

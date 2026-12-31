@@ -1,0 +1,7 @@
+research/atg/continuation/C3641_C3648/R3645/ActualVerifier3645.lean:35:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R3645.tuple_open_formed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3645.guardedVal_standard3645' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3645.guardedVal_formed3645' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3645.actual_pair_formed3645' depends on axioms: [propext, Classical.choice, Quot.sound]

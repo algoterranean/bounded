@@ -1,0 +1,4 @@
+'ROOT3647.first_sound' depends on axioms: [propext, Quot.sound]
+'ROOT3647.first_append_found' depends on axioms: [propext]
+'ROOT3647.first_append_empty' depends on axioms: [propext]
+'ROOT3647.own_valid_has_first' depends on axioms: [propext, Classical.choice, Quot.sound]

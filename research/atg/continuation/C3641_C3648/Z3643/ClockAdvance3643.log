@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3643.clockImageLive3643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3643.clockImageAdvance3643' depends on axioms: [propext, Classical.choice, Quot.sound]

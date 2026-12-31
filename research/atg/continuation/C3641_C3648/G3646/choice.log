@@ -1,0 +1,8 @@
+'G3646.chooseBound3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.chooseCongr3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.choose_zero_guard3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.chooseStepTerm_eq3646' depends on axioms: [propext]
+'G3646.choose_even_guard3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.choose_odd_guard3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.choose_nonzero_guard3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.choose_zero_right3646' depends on axioms: [propext, Classical.choice, Quot.sound]

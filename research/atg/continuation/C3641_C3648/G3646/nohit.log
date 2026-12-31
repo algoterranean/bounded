@@ -1,0 +1,7 @@
+'G3646.chooseCongrRight3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.chooseCongrLeft3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.noHit_next3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.noHit_guard3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.noHit_even3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.noHit_odd3646' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3646.noHit_parent3646' depends on axioms: [propext, Classical.choice, Quot.sound]

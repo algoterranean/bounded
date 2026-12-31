@@ -1,0 +1,4 @@
+'R3645.interval_robust' depends on axioms: [propext]
+'R3645.interval_anchors_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3645.aligned_anchor_safe' does not depend on any axioms
+'R3645.aligned_early_cost' does not depend on any axioms

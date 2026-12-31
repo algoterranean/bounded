@@ -1,0 +1,4 @@
+'ROOT3647.submission_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.capture_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.schema_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3647.schema_negative_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
