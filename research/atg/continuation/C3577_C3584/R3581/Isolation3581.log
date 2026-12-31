@@ -1,0 +1,4 @@
+'R3581.filterSplit' depends on axioms: [propext, Quot.sound]
+'R3581.chooseHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3581.halfLower' depends on axioms: [propext, Quot.sound]
+'R3581.pairIsolation' does not depend on any axioms

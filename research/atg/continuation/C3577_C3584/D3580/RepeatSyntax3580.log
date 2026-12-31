@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3580.blockRowSucc3580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3580.blockSrcSucc3580' depends on axioms: [propext]
+'ATG.PAResearch.D3580.blockDataIndex3580' depends on axioms: [propext]
+'ATG.PAResearch.D3580.blockCellsExact3580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3580.blockCoreExact3580' depends on axioms: [propext, Classical.choice, Quot.sound]

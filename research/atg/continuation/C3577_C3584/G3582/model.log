@@ -1,0 +1,4 @@
+'G3510.recovery_standard3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.recovery_model3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paid_atom_exact3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paid_deferred_equiv3582' depends on axioms: [propext, Classical.choice, Quot.sound]

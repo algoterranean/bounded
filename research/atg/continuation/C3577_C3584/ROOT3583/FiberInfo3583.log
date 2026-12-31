@@ -1,0 +1,6 @@
+'ROOT3583.decode_encode' depends on axioms: [propext]
+'ROOT3583.encode_decode' depends on axioms: [propext]
+'ROOT3583.card_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3583.gateCNF_true' depends on axioms: [propext, Quot.sound]
+'ROOT3583.gateCNF_false' depends on axioms: [propext, Quot.sound]
+'ROOT3583.sat_branch_at_least_half' depends on axioms: [propext, Quot.sound]

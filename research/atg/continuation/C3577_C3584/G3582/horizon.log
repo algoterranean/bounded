@@ -1,0 +1,7 @@
+'G3510.oneCarrier_exact3582' depends on axioms: [propext, Quot.sound]
+'G3510.oneCarrier_size3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.horizon_eq3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.horizon_empty3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paid_recover_standard3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paid_horizon_canonical3582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paid_horizon_empty3582' depends on axioms: [propext, Classical.choice, Quot.sound]

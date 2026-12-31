@@ -1,0 +1,10 @@
+research/atg/continuation/C3577_C3584/L3578/PaidTest3578.lean:22:54: warning: unused variable `inside`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3522.sealEntryCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.completeTestEnvelope3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3530.paidCapCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3577_C3584/L3578/PaidTest3578.lean:286:2: warning: unused variable `hCH`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3554.paidTestEnvelope3578' depends on axioms: [propext, Classical.choice, Quot.sound]

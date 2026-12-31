@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3579.timeoutTimeExact3579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3579.actualClockTimeout3579' depends on axioms: [propext, Classical.choice, Quot.sound]

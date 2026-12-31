@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3580.rowPair3580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3580.blockAdvance3580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3580.blockInitial3580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3580.actualRepeatedBlocks3580' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+research/atg/continuation/C3577_C3584/Z3579/ClockRows3579.lean:46:49: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵'̵,̵a̵t̵H̵e̵a̵d̵3̵5̵5̵5̵,̵l̵a̵n̵e̵M̵o̵v̵e̵s̵3̵5̵5̵5̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵]̵[̲H̲'̲,̲ ̲a̲t̲H̲e̲a̲d̲3̲5̲5̲5̲,̲ ̲l̲a̲n̲e̲M̲o̲v̲e̲s̲3̲5̲5̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3579.actualClockExit3579' depends on axioms: [propext, Classical.choice, Quot.sound]

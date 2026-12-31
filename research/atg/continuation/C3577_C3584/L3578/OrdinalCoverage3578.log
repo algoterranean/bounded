@@ -1,0 +1,14 @@
+'ATG.PAResearch.L3538.orderedExitSemantic3570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.rejectEndpointCarry3570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.rightPrefix3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.sameWidthCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3577_C3584/L3578/OrdinalCoverage3578.lean:256:29: warning: unused variable `hE28`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3577_C3584/L3578/OrdinalCoverage3578.lean:256:65: warning: unused variable `hE35`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3538.growWidthCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.quietByCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.controlByCoverage3578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.rejectOrdinalFull3578' depends on axioms: [propext, Classical.choice, Quot.sound]

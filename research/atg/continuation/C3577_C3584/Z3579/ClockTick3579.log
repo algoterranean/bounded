@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3579.tickTimeExact3579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3579.leftClockRange3579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3579.rightClockRange3579' depends on axioms: [propext]
+'ATG.PAResearch.Z3579.actualClockTick3579' depends on axioms: [propext, Classical.choice, Quot.sound]
