@@ -1,0 +1,13 @@
+'Selector3366.not_good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selector3366.not_exists_good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selector3366.firstHit_sound' depends on axioms: [propext]
+'Selector3366.firstHit_complete' depends on axioms: [propext, Quot.sound]
+'Selector3366.finite_selector' depends on axioms: [propext, Quot.sound]
+'Selector3366.not_good_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selector3366.estimated_child_loss' depends on axioms: [propext, Quot.sound]
+'Selector3366.path_loss' depends on axioms: [propext, Quot.sound]
+'Selector3366.path_positive' depends on axioms: [propext, Quot.sound]
+'Selector3366.planted_failure' depends on axioms: [propext]
+'Selector3366.model_selector_refutes' does not depend on any axioms
+'Selector3366.planted_bit_sound' depends on axioms: [propext]
+'Selector3366.planted_wrong_refutes' depends on axioms: [propext]

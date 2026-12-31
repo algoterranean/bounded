@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3362.standardRankValue3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.standardRankGet3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.standardRankStep3362' depends on axioms: [propext, Classical.choice, Quot.sound]

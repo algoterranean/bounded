@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3364.disjRowsExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3364.sourceDestGuardExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3364.outExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3364.sourceGuardExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3364.branchActionExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]

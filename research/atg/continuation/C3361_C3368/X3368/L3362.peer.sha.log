@@ -1,0 +1,16 @@
+NOTE.md: OK
+replay.sh: OK
+FiniteRankTransfer3362.lean: OK
+FiniteRankTransfer3362.log: OK
+FiniteCodeTransfer3362.lean: OK
+FiniteCodeTransfer3362.log: OK
+PhaseTableTransfer3362.lean: OK
+PhaseTableTransfer3362.log: OK
+FixedStatic3362.lean: OK
+FixedStatic3362.log: OK
+controls.py: OK
+controls.log: OK
+FiniteRankTransfer3362.olean: OK
+FiniteCodeTransfer3362.olean: OK
+PhaseTableTransfer3362.olean: OK
+FixedStatic3362.olean: OK

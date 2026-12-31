@@ -1,0 +1,1 @@
+'ATG.PAResearch.D3364.closeFormulaExact3364' depends on axioms: [propext, Classical.choice, Quot.sound]

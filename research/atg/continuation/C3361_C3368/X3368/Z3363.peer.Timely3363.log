@@ -1,0 +1,3 @@
+'ATG.PaperII.FixedReply3363.fixedPositive_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.fixedPositive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.hardCheck_timely' depends on axioms: [propext, Classical.choice, Quot.sound]

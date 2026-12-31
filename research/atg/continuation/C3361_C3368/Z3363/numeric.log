@@ -1,0 +1,4 @@
+'ATG.PaperII.FixedReply3363.replyWord_canon' depends on axioms: [propext]
+'ATG.PaperII.FixedReply3363.replyNum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedReply3363.numeric_Q_rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.numeric_Hard_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]

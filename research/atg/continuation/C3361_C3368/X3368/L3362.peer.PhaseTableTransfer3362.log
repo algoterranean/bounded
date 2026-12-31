@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3362.scanNum3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.moveIndex3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.embeddedRestore3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.embeddedBack3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.embeddedFullRestore3362' depends on axioms: [propext, Classical.choice, Quot.sound]

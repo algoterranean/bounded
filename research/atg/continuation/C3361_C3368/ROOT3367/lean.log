@@ -1,0 +1,5 @@
+'Root3367.literal_child_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3367.literal_child_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3367.robust_child_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3367.robust_blocks_selector' depends on axioms: [propext]
+'Root3367.robust_blocks_witness_selector' depends on axioms: [propext]

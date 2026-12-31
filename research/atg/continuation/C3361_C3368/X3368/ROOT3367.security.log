@@ -1,0 +1,7 @@
+bounded-repro/research/atg/continuation/C3361_C3368/ROOT3367/Security3367.lean:14:41: warning: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root3367.ell_le_two' depends on axioms: [propext, Quot.sound]
+'Root3367.cook_bound' depends on axioms: [propext, Quot.sound]
+'Root3367.padded_cap' depends on axioms: [propext, Quot.sound]
+'Root3367.eventual_cubic_dominates' does not depend on any axioms

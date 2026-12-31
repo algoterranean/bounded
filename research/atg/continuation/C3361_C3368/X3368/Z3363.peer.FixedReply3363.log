@@ -1,0 +1,8 @@
+'ATG.PaperII.FixedReply3363.fixedTime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.fixedPositive_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.actual_q_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.actual_positive_q_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.hardCheck_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.FixedReply3363.fixedReply_degree' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedReply3363.fixedReply_elapsed' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.FixedReply3363.fixedReply_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

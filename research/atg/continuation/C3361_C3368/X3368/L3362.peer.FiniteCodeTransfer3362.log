@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3362.codeRowNum3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.actionNum3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.embeddedDest3362' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3362.embeddedPair3362' depends on axioms: [propext, Classical.choice, Quot.sound]
