@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3452.gridPosBound3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridPosInject3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridPosSuccessor3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridPosAdjacent3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridPosCover3452' depends on axioms: [propext, Classical.choice, Quot.sound]

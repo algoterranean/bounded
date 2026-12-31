@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3444.virtualSideExact3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.virtualRead3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.virtualMove3444' depends on axioms: [propext, Classical.choice, Quot.sound]

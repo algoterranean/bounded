@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3449_C3456/ROOT3455/ClearCells3455.lean:24:22: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [AppendV,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.ROOT3455.appendScratchIndependent3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.wipeScratch3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearOrigin3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearQuery3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearQueryData3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearAppendedData3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearQueryMarker3455' depends on axioms: [propext, Classical.choice, Quot.sound]

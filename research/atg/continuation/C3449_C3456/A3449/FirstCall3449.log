@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3449.actualCallExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.wipeStartHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.actualFirstCall' depends on axioms: [propext, Classical.choice, Quot.sound]

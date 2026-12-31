@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3449.sealTable' depends on axioms: [propext]
+'ATG.PAResearch.A3449.wipeTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.firstSeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.wipeWidthOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.firstWipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.wipeOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]

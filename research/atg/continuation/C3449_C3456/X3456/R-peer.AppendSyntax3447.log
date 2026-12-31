@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3449_C3456/ROOT3455/AppendSyntax3447.lean:70:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.ROOT3447.appendRangeExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendHitExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendMarkerExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendPairExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendFrameDExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.directAppendFrameExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendFrameExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]

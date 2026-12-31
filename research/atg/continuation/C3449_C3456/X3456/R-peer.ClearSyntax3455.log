@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3455.clearFrameDExact3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.directClearFrameExact3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.clearFrameExact3455' depends on axioms: [propext, Classical.choice, Quot.sound]

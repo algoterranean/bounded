@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3449_C3456/D3452/InitRows3444.lean:60:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3444.oldOrdinalExact3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.initOrdinal3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.initCoreRow3444' depends on axioms: [propext, Classical.choice, Quot.sound]

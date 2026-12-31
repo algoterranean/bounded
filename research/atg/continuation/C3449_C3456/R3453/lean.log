@@ -1,0 +1,7 @@
+'ShortCounter3453.plain_not' does not depend on any axioms
+'ShortCounter3453.classical_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortCounter3453.short_menu_impossible' does not depend on any axioms
+'ShortCounter3453.all_counterexamples_long' depends on axioms: [propext, Quot.sound]
+'ShortCounter3453.orderedCost' depends on axioms: [propext, Quot.sound]
+'ShortCounter3453.unaryNameBound' depends on axioms: [propext, Quot.sound]
+'ShortCounter3453.unaryNameExact' depends on axioms: [propext, Quot.sound]

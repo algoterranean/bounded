@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3449.prefixPutMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.firstSixPut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.actualFirstSixPut' depends on axioms: [propext, Classical.choice, Quot.sound]

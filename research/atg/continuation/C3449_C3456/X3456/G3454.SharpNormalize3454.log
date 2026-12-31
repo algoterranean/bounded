@@ -1,0 +1,10 @@
+research/atg/continuation/C3449_C3456/G3454/SharpNormalize3454.lean:25:5: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3449_C3456/G3454/SharpNormalize3454.lean:85:7: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3446.normalize_sharp' depends on axioms: [propext]
+'G3446.numTerm_exact' depends on axioms: [propext, Quot.sound]
+'G3446.boundBind' depends on axioms: [propext, Quot.sound]
+'G3446.normalize_exact' depends on axioms: [propext, Quot.sound]

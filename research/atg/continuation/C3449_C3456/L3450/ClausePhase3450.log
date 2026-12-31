@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3450.clauseAdvance3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.clauseAll3450' depends on axioms: [propext, Classical.choice, Quot.sound]

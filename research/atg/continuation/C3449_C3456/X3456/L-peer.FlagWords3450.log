@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3450.truthEventExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.widthEventExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.actualEvents3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.prefixFlagWord3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.generatedFlags3450' depends on axioms: [propext, Classical.choice, Quot.sound]

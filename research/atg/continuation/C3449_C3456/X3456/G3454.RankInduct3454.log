@@ -1,0 +1,9 @@
+research/atg/continuation/C3449_C3456/G3454/RankInduct3454.lean:31:36: warning: unused variable `H`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3446.literalRank_exact' depends on axioms: [propext, Quot.sound]
+'G3446.rankCopy_base' does not depend on any axioms
+'G3446.rankCopy_step' does not depend on any axioms
+'G3446.rankCopyFormula_exact' depends on axioms: [propext, Quot.sound]
+'G3446.rankCopy_base_formula' depends on axioms: [propext, Quot.sound]
+'G3446.rankCopy_step_formula' depends on axioms: [propext, Quot.sound]

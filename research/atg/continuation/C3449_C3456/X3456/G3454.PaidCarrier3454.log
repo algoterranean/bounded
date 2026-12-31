@@ -1,0 +1,4 @@
+'G3446.termCarrier_dom' depends on axioms: [propext]
+'G3446.budgetCarrier_dom' depends on axioms: [propext]
+'G3446.literalSharp_syntax' depends on axioms: [propext]
+'G3446.literalSharp_exact' depends on axioms: [propext, Quot.sound]

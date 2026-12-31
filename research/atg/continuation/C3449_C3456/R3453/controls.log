@@ -1,0 +1,3 @@
+fixed actual native code bits 1860476 legal inputs 10 YES 9 NO 1 Val comparisons 310 elapsed 2563 literal terminal bits 25277807 actual clock bits 9928 opposite sign rejects 10
+actual distinct-name cost controls 163 literal raw bits 13056 Val 163
+uniform short-input / binary-degree bound controls 265

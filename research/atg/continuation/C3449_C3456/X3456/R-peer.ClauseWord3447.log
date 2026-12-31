@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3447.firstClauseExact3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.firstClauseWord3447' depends on axioms: [propext, Classical.choice, Quot.sound]

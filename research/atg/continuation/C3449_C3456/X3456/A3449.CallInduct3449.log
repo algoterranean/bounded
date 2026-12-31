@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3449.callExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callExit' depends on axioms: [propext, Classical.choice, Quot.sound]

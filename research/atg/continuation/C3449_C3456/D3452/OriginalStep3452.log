@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3452.originalReadUnique3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.selectedOriginal3452' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3455.rebindClearCell3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3455.rebindClearFrame3455' depends on axioms: [propext, Classical.choice, Quot.sound]

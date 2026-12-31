@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3447.appendTail3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendMeta3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendTailPhysical3447' depends on axioms: [propext, Classical.choice, Quot.sound]

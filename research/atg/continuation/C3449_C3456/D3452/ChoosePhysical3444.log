@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3444.scanFiveExact3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.chooseCoreRow3444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.chooseFiveRow3444' depends on axioms: [propext, Classical.choice, Quot.sound]

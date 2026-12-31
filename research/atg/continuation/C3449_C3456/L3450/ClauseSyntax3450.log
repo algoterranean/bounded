@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3450.guardExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.boolCasesExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.clauseFrameExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.clauseStateExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.clauseBoundaryExact3450' depends on axioms: [propext, Classical.choice, Quot.sound]

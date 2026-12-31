@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3451.tokenInside3451' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3451.concatenatedCodes3451' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3451.concatenatedHead3451' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3451.concatenatedUnitVal3451' depends on axioms: [propext, Classical.choice, Quot.sound]

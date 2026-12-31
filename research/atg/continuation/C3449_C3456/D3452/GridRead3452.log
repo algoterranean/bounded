@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3452.bitTritOne3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.bitTritZero3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridInteriorBinary3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridSelectedHead3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.gridReadActual3452' depends on axioms: [propext, Classical.choice, Quot.sound]

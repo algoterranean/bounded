@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3449.callBackTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callBackEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callBackData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.callBackMarker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3449.coreEntryTable' depends on axioms: [propext]
+'ATG.PAResearch.A3449.actualCoreEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
