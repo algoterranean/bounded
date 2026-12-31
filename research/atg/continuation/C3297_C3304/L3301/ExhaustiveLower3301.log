@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3301.exhaustiveRejectLower3301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3301.exhaustiveTimeoutLower3301' depends on axioms: [propext, Classical.choice, Quot.sound]

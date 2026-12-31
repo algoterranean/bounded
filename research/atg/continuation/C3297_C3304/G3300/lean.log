@@ -1,0 +1,5 @@
+'G3300.maximum_absent' does not depend on any axioms
+'G3300.slack_exact' depends on axioms: [propext, Quot.sound]
+'G3300.xorSum_map' depends on axioms: [propext]
+'G3300.xorSum_append' depends on axioms: [propext]
+'G3300.span_blocked' does not depend on any axioms

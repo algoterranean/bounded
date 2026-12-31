@@ -1,0 +1,5 @@
+'ATG.Lind3297.cutP_sigma' depends on axioms: [propext]
+'ATG.Lind3297.cutP_sem' depends on axioms: [propext, Quot.sound]
+'ATG.Lind3297.represented_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Lind3297.closeAll_elim' depends on axioms: [propext, Quot.sound]
+'ATG.Lind3297.actual_s2_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'A3302.omitted_product_zero' does not depend on any axioms
+'A3302.omitted_fold_left' does not depend on any axioms
+'A3302.omitted_fold_right' does not depend on any axioms
+'A3302.skip_zero' depends on axioms: [propext]

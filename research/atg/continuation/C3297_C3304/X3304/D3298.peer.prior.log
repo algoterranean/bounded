@@ -1,0 +1,8 @@
+'D3290.px_append' depends on axioms: [propext]
+'D3290.zero_terms' depends on axioms: [propext]
+'D3290.singleton_dual' depends on axioms: [propext]
+'D3290.px_distrib' depends on axioms: [propext, Quot.sound]
+'D3290.px_xor_map' does not depend on any axioms
+'D3290.px_swap' depends on axioms: [propext]
+'D3290.select_outer' depends on axioms: [propext, Quot.sound]
+'D3290.actual_projected_cp' depends on axioms: [propext, Quot.sound]

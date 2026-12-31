@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3301.reservedLegalTotal3301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3301.reservedLegalSound3301' depends on axioms: [propext, Classical.choice, Quot.sound]

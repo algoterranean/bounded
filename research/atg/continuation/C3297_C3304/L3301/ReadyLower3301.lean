@@ -1,0 +1,75 @@
+import ReadyInductionGood3189
+namespace ATG.PAResearch.L2781
+open PNP.Meta.PA ATG.PAResearch.L2517 ATG.PAResearch.L2525 ATG.PAResearch.L2533 ATG.PAResearch.L2541 ATG.PAResearch.L2549
+open ATG.PAResearch.L2573 ATG.PAResearch.L2581
+open ATG.PAResearch.NativeDynamic2957
+open ATG.TwoSorted PaperI.Native PaperI.NativeFormula PaperI.RankFormula PaperI.NativeSATCode
+open Arithmetic (feval)
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 15000
+variable (A:Arithmetic.{0})(P:ModelsPA A)
+local notation "C" => core_of_literal_PA A P
+local notation "M" => actual_PA_words A P
+local notation "E" => expanded A C
+local notation "H" => expanded_base A C
+local notation "q" => num M 66
+local notation "b" => num M 7
+local notation "codeW" => embedWord2973 A nativeWord
+local notation "rankW" => embedWord2973 A nativeRankMarked2981
+
+-- Actual assignment-index induction predicate, free
+-- [k,p,init,budget,n,T,F,code,rank].
+-- For each k<p store represented origin and full computation W,
+-- bounded origin≤init+budget*k and exact old parser-entry ready.
+-- Bound witness variables [W,origin,k,p,init,budget,n,T,F,code,rank].
+def readyIndD3301:DFormula:=
+  .imp (dlt (.var 0) (.var 9))
+    (.ex (.ex (dand (dle (.var 2) (.var 1)) (dand (dle (.var 1) (.add (.var 4) (.mul (.var 5) (.var 2)))) (substF readyIndMap3189 readyGoodD3181)))))
+include P in
+theorem readyIndExact3301(k p init budget n T F limit:A.α):
+    feval E (indEnv3189 A k p init budget n T F codeW rankW limit) readyIndD3301↔
+      (ltP A k limit→∃origin W,leP A k origin∧leP A origin (A.add init (A.mul budget k))∧ReadyGood3181 A P (A.add p k) origin W n T F):=by
+  unfold readyIndD3301
+  change (feval E _ (dlt _ _)→∃origin W,feval E _ (dand _ _))↔_
+  rw [Arithmetic.dlt_eval E H]
+  apply imp_congr Iff.rfl
+  apply exists_congr;intro origin;apply exists_congr;intro W
+  rw [Arithmetic.dand_eval,Arithmetic.dand_eval,Arithmetic.dle_eval E H,Arithmetic.dle_eval E H,Arithmetic.substF_eval]
+  have hm:Arithmetic.envT E (Arithmetic.push W (Arithmetic.push origin (indEnv3189 A k p init budget n T F codeW rankW limit))) readyIndMap3189=
+      readyEnv3157 A (A.add p k) origin W n T F codeW rankW:=by
+    funext j;rcases j with _|_|_|_|_|_|_|j <;> rfl
+  rw [hm,readyGoodExact3181 A P]
+  rfl
+
+-- Genuine internal induction on the actual literal Ready predicate,
+-- including computational prefix and actual entry row. The successor
+-- premise is now precisely the checked semantic advance lemma shape,
+-- not an abstract predicate with assumed induction.
+include P in
+theorem boundedReadyInduction3301(p init budget n T F limit:A.α)
+    (hbase:∃W,ReadyGood3181 A P p init W n T F)
+    (hstep:∀k origin W,ltP A (A.succ k) limit→
+      leP A k origin→leP A origin (A.add init (A.mul budget k))→ReadyGood3181 A P (A.add p k) origin W n T F→
+      ∃origin' W',leP A (A.succ k) origin'∧leP A origin' (A.add init (A.mul budget (A.succ k)))∧
+        ReadyGood3181 A P (A.add p (A.succ k)) origin' W' n T F):
+    ∀k,ltP A k limit→∃origin W,leP A k origin∧leP A origin (A.add init (A.mul budget k))∧ReadyGood3181 A P (A.add p k) origin W n T F:=by
+  have hb:feval E (indEnv3189 A A.zero p init budget n T F codeW rankW limit) readyIndD3301:=by
+    apply (readyIndExact3301 A P _ _ _ _ _ _ _ _).mpr
+    intro _
+    obtain ⟨W,hw⟩:=hbase
+    rw [(C).mul0,(C).add0,(C).add0]
+    exact ⟨init,W,zero_le A C _,le_refl A C _,hw⟩
+  have hs(k:A.α)(hk:feval E (indEnv3189 A k p init budget n T F codeW rankW limit) readyIndD3301):
+      feval E (indEnv3189 A (A.succ k) p init budget n T F codeW rankW limit) readyIndD3301:=by
+    apply (readyIndExact3301 A P _ _ _ _ _ _ _ _).mpr
+    intro hlt
+    obtain ⟨origin,W,hlower,ho,hw⟩:=(readyIndExact3301 A P _ _ _ _ _ _ _ _).mp hk (lt_trans A C _ _ _ (lt_self_succ A C _) hlt)
+    exact hstep k origin W hlt hlower ho hw
+  intro k hk
+  have hh:=expanded_induction A C readyIndD3301 (Arithmetic.push p (Arithmetic.push init (Arithmetic.push budget
+    (Arithmetic.push n (Arithmetic.push T (Arithmetic.push F (Arithmetic.push codeW (Arithmetic.push rankW (fun _=>limit))))))))) hb hs k
+  exact (readyIndExact3301 A P _ _ _ _ _ _ _ _).mp hh hk
+
+#print axioms readyIndExact3301
+#print axioms boundedReadyInduction3301
+end ATG.PAResearch.L2781

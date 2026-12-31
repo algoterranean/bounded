@@ -1,0 +1,4 @@
+actual ST j5 cross-state permutation at every digit; exact full equality, left/right projections; all D3290 active digits fail 5
+actual corrupted last active row detected 1
+literal sequential wrapper genuine j1 positive, Val projection and wrong schedule reject 1 1 1
+actual padded SAT base (j1 guard only), formal j4 sequential projection Val 152 253 3

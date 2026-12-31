@@ -1,0 +1,8 @@
+actual D3218 ordered rows/physical raw stream matches 8
+dense actual D3218 absolute occurrence identities 416
+actual dense absolute occurrences range 0 408937644862 unit ordinal 39403024090 reference digest ba0cf757e7de788bb4eacb1253d672f2a9e30704b94bb0d0e0d91f16b31c1fa2 cumulative unique refs 10592
+actual full original slots add 5954816 662 omitted-certified 659 active 3 raw streamed bits 180356521 sha 3889803d7fa767ff0f102ba7f964266791881437c544f70f97656d1c6051eb10 exact occurrences 10592 new ER records 15482 cumulative ER records 15594 seed bits 1784273 seed sha f93819f7a99ce12e9987450e8b18795aed449b1d60bd123883cb0e6bfd2739d7
+actual dense absolute occurrences range 0 515313179512 unit ordinal 394006002820 reference digest 86ab9f57f56228b3edcc5a17f9f4426df1017f4e0748c3da3eddb2928f70840b cumulative unique refs 20518
+actual full original slots last 59544506 662 omitted-certified 661 active 1 raw streamed bits 180356521 sha 3889803d7fa767ff0f102ba7f964266791881437c544f70f97656d1c6051eb10 exact occurrences 10592 new ER records 14382 cumulative ER records 29976 seed bits 3617460 seed sha e3bcc652201151c8bc6eb62d378014a96d67f3b2fd89b25acec1ee6ca0679435
+actual dense absolute occurrences range 0 397117335102 unit ordinal 6618 reference digest fd99c68a380a9cf6779315b3052d69ee624b3072c6816ec47e7541c104f1c1c6 cumulative unique refs 31106
+actual full original slots zero 0 662 omitted-certified 662 active 0 raw streamed bits 180356521 sha 3889803d7fa767ff0f102ba7f964266791881437c544f70f97656d1c6051eb10 exact occurrences 10592 new ER records 14570 cumulative ER records 44546 seed bits 5535595 seed sha e11c829f591978b0de9b18b56c3103490975f08c62778d6561ab656fb3372aa8

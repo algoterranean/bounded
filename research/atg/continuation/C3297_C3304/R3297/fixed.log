@@ -1,0 +1,4 @@
+'ATG.FixedPoint3297.max_history_saturated' depends on axioms: [propext, Quot.sound]
+'ATG.FixedPoint3297.frontier_max' depends on axioms: [propext, Quot.sound]
+'ATG.FixedPoint3297.first_escape_impossible' does not depend on any axioms
+'ATG.FixedPoint3297.closed_max_accept' does not depend on any axioms

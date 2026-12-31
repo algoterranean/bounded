@@ -1,0 +1,3 @@
+empty clauses=1, raw n=6, trials=64, elapsed=1095, expected floor=64
+empty clauses=2, raw n=12, trials=4096, elapsed=69651, expected floor=4096
+finite raw words=127, malformed=125, all matched ordinary marked-token grammar/SAT prediction

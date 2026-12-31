@@ -1,0 +1,5 @@
+'D3298.rowCol' depends on axioms: [propext, Quot.sound]
+'D3298.liveRow' depends on axioms: [propext, Quot.sound]
+'D3298.liveColumn' depends on axioms: [propext, Quot.sound]
+'D3298.pairLive' does not depend on any axioms
+'D3298.residualTensor' depends on axioms: [propext, Quot.sound]
