@@ -1,0 +1,4 @@
+'ROOT3591.best_correct' does not depend on any axioms
+'ROOT3591.correct_unique' depends on axioms: [propext, Quot.sound]
+'ROOT3591.signed_unique_pos' does not depend on any axioms
+'ROOT3591.signed_unique_neg' does not depend on any axioms

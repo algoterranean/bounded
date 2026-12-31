@@ -1,0 +1,8 @@
+'G3510.physicalCap_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.queryIndex_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.query_term_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.query_pred_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.formedPaid_zero3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.formedPaid_physical3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actualPaidTraceRep3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_paid_D3590' depends on axioms: [propext, Classical.choice, Quot.sound]

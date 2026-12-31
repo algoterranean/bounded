@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3530.flagGuardRow3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3538.growWidthFlag3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.rejectOrdinalGuarded3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.paidCandidateStep3586' depends on axioms: [propext, Classical.choice, Quot.sound]

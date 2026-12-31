@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3587.pairHeadNoop3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.pairHeadMerge3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.pairHeadComm3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.actualEchoToken3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.actualPlainToken3587' depends on axioms: [propext, Classical.choice, Quot.sound]

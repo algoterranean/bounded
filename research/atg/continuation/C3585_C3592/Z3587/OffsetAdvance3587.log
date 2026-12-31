@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3587.physicalRowLength3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.physicalOffsetAdvance3587' depends on axioms: [propext, Classical.choice, Quot.sound]

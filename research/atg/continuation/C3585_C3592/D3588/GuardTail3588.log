@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3588.finiteBaseDataEchoTable3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.actualBaseDataEchoStep3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.finiteShortEchoTable3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.actualShortEchoStep3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.actualBackDataEchoInterval3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.actualFullBaseReturn3588' depends on axioms: [propext, Classical.choice, Quot.sound]

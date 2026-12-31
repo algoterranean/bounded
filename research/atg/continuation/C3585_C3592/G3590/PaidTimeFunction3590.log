@@ -1,0 +1,4 @@
+'G3510.paidBaseline_standard3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidTimeUnique_standard3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidTimeUnique_model3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_paid_functional3590' depends on axioms: [propext, Classical.choice, Quot.sound]

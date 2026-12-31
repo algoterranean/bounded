@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3587.skipEndGe3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.skipChainMono3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.actualSkipPlainGroup3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.actualSkipGroupFinish3587' depends on axioms: [propext, Classical.choice, Quot.sound]

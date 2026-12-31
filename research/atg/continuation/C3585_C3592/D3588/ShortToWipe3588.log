@@ -1,0 +1,7 @@
+research/atg/continuation/C3585_C3592/D3588/ShortToWipe3588.lean:66:5: warning: unused variable `u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.D3588.rowOne3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.rowTwo3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.rowZero3588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3588.actualShortToWipe3588' depends on axioms: [propext, Classical.choice, Quot.sound]

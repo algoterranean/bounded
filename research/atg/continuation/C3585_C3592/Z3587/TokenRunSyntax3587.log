@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3587.pairPosZero3587' depends on axioms: [propext]
+'ATG.PAResearch.Z3587.pairPosSucc3587' depends on axioms: [propext]
+'ATG.PAResearch.Z3587.pairPosLe3587' depends on axioms: [propext]
+'ATG.PAResearch.Z3587.tokenRunExact3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.tokenRunGuardExact3587' depends on axioms: [propext, Classical.choice, Quot.sound]

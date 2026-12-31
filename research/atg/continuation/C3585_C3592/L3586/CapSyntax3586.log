@@ -1,0 +1,21 @@
+research/atg/continuation/C3585_C3592/L3586/CapSyntax3586.lean:59:53: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.teval, ̲actualCapEnv3586, ̲if_pos,i̵f̵_̵n̵e̵g̵,̵ ̲scEq3005 A P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3522.zeroBitsExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.onePairExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.twoPairExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.actualCapExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3585_C3592/L3586/CapSyntax3586.lean:109:53: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.teval, ̲actualCapEnv3586, ̲if_pos,i̵f̵_̵n̵e̵g̵,̵ ̲scEq3005 A P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3522.actualWitnessExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.actualBlankExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.actualMeasuredExact3586' depends on axioms: [propext, Classical.choice, Quot.sound]

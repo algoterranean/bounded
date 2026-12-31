@@ -1,0 +1,24 @@
+research/atg/continuation/C3585_C3592/G3590/NativePaidBit3590.lean:42:19: warning: This simp argument is unused:
+  sdTail3590
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵d̵H̵e̵a̵d̵3̵5̵9̵0̵,̵s̵d̵T̵a̵i̵l̵3̵5̵9̵0̵,̵e̵n̵c̵o̵d̵e̵_̵b̵i̵t̵s̵]̵[̲s̲d̲H̲e̲a̲d̲3̲5̲9̲0̲,̲ ̲e̲n̲c̲o̲d̲e̲_̲b̲i̲t̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3510.sd_fields_exact3590' depends on axioms: [propext, Quot.sound]
+'G3510.traceQueryBit_rep3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.traceQueryBit_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bRep_inP3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.traceQuery_inP3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.physicalCap_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.queryIndex_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.query_term_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.query_pred_exact3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.formedPaid_zero3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.formedPaid_physical3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actualPaidTraceRep3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_paid_D3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidBaseline_standard3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidTimeUnique_standard3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidTimeUnique_model3590' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_paid_functional3590' depends on axioms: [propext, Classical.choice, Quot.sound]

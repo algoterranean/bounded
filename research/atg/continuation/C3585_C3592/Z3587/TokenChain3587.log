@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3587.pairPosNumSucc3587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3587.actualPlainChain3587' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+actual raw inputs 56 Val evaluations 87216 separator masks 59 residual components 77 exact product lifts 487 normalized free slots 31
+padding fixture 128→1; disjoint XOR global teaching4/local1; connected center global5/cut-local1
+actual original full Q checks 25 packed trace bits 7577
+redundant equality triples original teaching4, all 24 one-bit masks leave connected width9/teaching3; easy all-zero witness
+total actual Val evaluations with obstruction 103793
