@@ -1,0 +1,4 @@
+actual detector rectangular source 3 4 5 rows×cols 15 16 gates 4576 CNF clauses 59048 bad original residuals 36
+actual detector rectangular source 5 6 7 rows×cols 35 36 gates 20785 CNF clauses 745332 bad original residuals 178
+valid original CP left inverse and exact elimination 3 3 4 steps 10 start dimensions 12 10
+exact field source block and elimination transport checks 526

@@ -1,0 +1,5 @@
+'ATG.Prefix3219.choose_prefix' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3219.prefix_budget' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3219.nonzero_endpoint' depends on axioms: [propext, Quot.sound]
+'ATG.Prefix3219.counterexample_bridge' does not depend on any axioms
+'ATG.Prefix3219.carrier_bridge' does not depend on any axioms

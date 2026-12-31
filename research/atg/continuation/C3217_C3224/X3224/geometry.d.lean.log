@@ -1,0 +1,5 @@
+'ATG.Witness3218.andGate_exact' does not depend on any axioms
+'ATG.Witness3218.xorGate_exact' does not depend on any axioms
+'ATG.Witness3218.represented_exists' does not depend on any axioms
+'ATG.Witness3218.represented_no' does not depend on any axioms
+'ATG.Witness3218.represented_correct_sign' depends on axioms: [propext]

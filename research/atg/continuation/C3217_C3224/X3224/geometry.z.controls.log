@@ -1,0 +1,5 @@
+actual IPS raw bits 30 packet bits 257 field bits 12 valid True rejection seeds 0 of 4096
+actual IPS raw bits 30 packet bits 101 field bits 10 valid False rejection seeds 1024 of 1024
+actual IPS raw bits 30 packet bits 101 field bits 10 valid False rejection seeds 1024 of 1024
+actual IPS raw bits 15 packet bits 99 field bits 9 valid False rejection seeds 511 of 512
+promise-prefix fixtures 12 threshold queries 119226 max point bits 12

@@ -1,0 +1,12 @@
+actual CP->raw SAT field 2 shape (1, 1, 1) k 1 vars 7 clauses 16 unary raw bits 687 positive/negative CP 1 7
+actual CP->raw SAT field 2 shape (2, 2, 1) k 1 vars 15 clauses 45 unary raw bits 3057 positive/negative CP 0 32
+actual CP->raw SAT field 2 shape (2, 2, 1) k 2 vars 32 clauses 102 unary raw bits 13899 positive/negative CP 6 1018
+actual CP->raw SAT field 4 shape (1, 1, 1) k 1 vars 22 clauses 74 unary raw bits 8181 positive/negative CP 9 55
+actual CP->raw SAT field 4 shape (1, 1, 1) k 0 vars 2 clauses 6 unary raw bits 117 positive/negative CP 0 1
+actual CP->raw SAT field 4 shape (1, 1, 1) k 0 vars 2 clauses 6 unary raw bits 117 positive/negative CP 1 0
+actual CP->raw SAT field 8 shape (1, 1, 1) k 1 vars 47 clauses 178 unary raw bits 36768 positive/negative CP 49 463
+actual SAT->ST field 2 raw 0 shape (60, 60, 62) k 101 SAT True
+actual SAT->ST field 2 raw 6 shape (90, 90, 93) k 152 SAT False
+actual SAT->ST field 4 raw 0 shape (72, 72, 75) k 122 SAT True
+actual SAT->ST field 4 raw 6 shape (102, 102, 106) k 173 SAT False
+actual CP->raw witness checks 1642 positive 66 negative 1576 gate mutant rejects 66 max unary raw bits 36768 fixed field source checks 12 actual reverse ST 2

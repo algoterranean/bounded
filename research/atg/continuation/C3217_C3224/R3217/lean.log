@@ -1,0 +1,4 @@
+'ATG.TokenBarrier3217.tagged_selector_forces_token' does not depend on any axioms
+'ATG.TokenBarrier3217.rebind_impossible' does not depend on any axioms
+'ATG.TokenBarrier3217.no_cover_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TokenBarrier3217.witness_omission_transfer' does not depend on any axioms

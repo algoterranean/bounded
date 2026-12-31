@@ -1,0 +1,3 @@
+'Horizon3223.fault_has_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon3223.bad_has_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon3223.horizon_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

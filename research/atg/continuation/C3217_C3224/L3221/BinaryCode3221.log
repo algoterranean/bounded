@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3213.embedTermExact3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.embedTermBound3213' does not depend on any axioms

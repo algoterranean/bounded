@@ -1,0 +1,12 @@
+# X3224 independent final audit
+
+37 fresh principal Lean checks, 12 axiom-free, no sorryAx; 19 D/G/Z role hashes and 16 principal replay checks (6 free), 10 R/ROOT hashes and 7 checks (3 free), 5 A hashes and 5 checks (2 free), 13 L manifest entries plus 5 checked object hashes and 9 checks (1 free). Every native replay byte-identical. A native control and principal log independently matched (warning path normalized by running relative). L all five modules freshly compiled in separate object directory and sequentially imported fresh predecessors; all 9 final outputs clean. No whole archive rebuild. 
+D and G and Z peer results detailed in GEOMETRY_AUDIT.md; R and ROOT in LOGIC_PEER.md. 
+- R3217 valid Proposition Q barrier for total polynomial token relation over coNP recognizable legitimacy, oracle Q+infinite PH, not general impossibility of NCO under NP≠coNP. Local TFNP omission and rebinding failure not global signed solver.
+- D3218 actual bidirectional SAT<->rank certificate transformations on fixed GF(2^e): true universal-open named maps yield exact witnessed predicate equivalence. Full D machine/clock transformation remains mathematical proposal, not formalized.
+- Z3219 actual IPS completeness I under PIT∈NP has same U_b provability as proof-carried deterministic CR completeness (not necessarily U_FP); NP≠coNP + PIT_F2∈NP ⇒ I independence U_b/full T2. Under promise BPP=P both directions true-open via explicit FP counterpoint. No novel generic PIT⇔CR theorem.
+- G3220 determinant/Frobenius rank detector has actual rectangular contradiction and external polynomial EF proof template. Thus sparse-hard family is EF-easy. Not an ordinary EF lower bound or arbitrary historical serialized EF proof.
+- L3221 exact reserved finite-window closed PA formula, all-model truth and conditional Hilbert proof existence via external first-order completeness (not full mechanized completeness). This closes finite window checker work; not global P vs NP independence.
+- A3222 timely ambient records omitted in full initial cut: genuine physical variable-degree local faults can all be absent although actual inner D fails. No global D inference or modified independence target.
+- ROOT3223 exact fixed-degree fault horizon and robust shared subpoly advice consequences, calibration by uniform subexp inversion with polynomially syndetic hard lengths. No inference of global D proof from all fixed degree proofs, no consensus extra premise for nonproof in opposite direction.
+No public push.

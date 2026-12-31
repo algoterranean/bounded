@@ -1,0 +1,6 @@
+'ATG.Split3220.Wleft_W' depends on axioms: [propext, Quot.sound]
+'ATG.Split3220.projector_id' depends on axioms: [propext]
+'ATG.Split3220.projector_annihilate' depends on axioms: [propext]
+'ATG.Split3220.column_inverse' depends on axioms: [propext]
+'ATG.Split3220.displacement_error' depends on axioms: [propext]
+'ATG.Split3220.trailing_product' depends on axioms: [propext, Classical.choice, Quot.sound]

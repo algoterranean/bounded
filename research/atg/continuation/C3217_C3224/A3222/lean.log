@@ -1,0 +1,8 @@
+research/atg/continuation/C3217_C3224/A3222/Gap3222.lean:25:5: warning: unused variable `timely`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A3222.timeout_not_short' depends on axioms: [propext, Quot.sound]
+'A3222.no_split_fault' does not depend on any axioms
+'A3222.no_leaf_fault' depends on axioms: [propext]
+'A3222.omitted_timely' depends on axioms: [propext, Quot.sound]
+'A3222.no_fault_not_total' does not depend on any axioms

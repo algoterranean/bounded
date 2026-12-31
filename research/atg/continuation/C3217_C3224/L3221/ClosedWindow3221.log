@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3213.reservedWindowClosed3213' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.L3213.reservedWindowTrue3213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3213.reservedWindowProvable3213' depends on axioms: [propext, Classical.choice, Quot.sound]
