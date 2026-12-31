@@ -1,0 +1,5 @@
+literal local raw queries 192 ambient-positive omitted 43 ambient-negative 25
+global outer-choice comparisons 256 explicit negative challenges 250
+input words 8 positive words 4 actual Val selector checks 192 max separator width 2
+collected outer assignments 4 actual strategy table rows 192
+exit=0

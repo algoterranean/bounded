@@ -1,0 +1,8 @@
+actual SAT-hard ST core (384, 384, 407) 662 source bits 55 literal cells 60014592 active cells 2551 active terms 3329 max support 3 DAG records 112 ER records 19990 seed bits 2469297
+full native marked ER prefix plus original unit resolution 1744579
+actual SAT-hard ST core (282, 282, 298) 485 source bits 31 literal cells 23698152 active cells 1767 active terms 2297 max support 3 DAG records 76 ER records 14564 seed bits 1744553
+actual source-derived projected gate seed const cell 1253966 active/original slots 2 662 raw/seed bits 2281 21868 exact rows 32 records 297
+actual source-derived projected gate seed last_zero cell 59544506 active/original slots 1 662 raw/seed bits 688 13016 exact rows 16 records 205
+actual source-derived projected gate seed eq cell 1724051 active/original slots 2 662 raw/seed bits 2281 21868 exact rows 32 records 297
+actual source-derived projected gate seed mul cell 7835156 active/original slots 2 662 raw/seed bits 2281 39222 exact rows 32 records 477
+actual source-derived projected gate seed add cell 5954816 active/original slots 3 662 raw/seed bits 4696 46188 exact rows 48 records 532

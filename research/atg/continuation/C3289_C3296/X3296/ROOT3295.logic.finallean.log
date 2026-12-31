@@ -1,0 +1,6 @@
+'Root3295.replayLength' depends on axioms: [propext]
+'Root3295.replayPass' depends on axioms: [propext]
+'Root3295.winningCanonical' depends on axioms: [propext]
+'Root3295.wireBound' depends on axioms: [propext, Quot.sound]
+'Root3295.sameBodyDecision' does not depend on any axioms
+exit=0

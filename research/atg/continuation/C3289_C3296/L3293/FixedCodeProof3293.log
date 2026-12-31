@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3293.fixedCertClosed3293' does not depend on any axioms
+'ATG.PAResearch.L3293.fixedTimeoutClosed3293' does not depend on any axioms
+'ATG.PAResearch.L3293.fixedTimeoutImp3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.fixedTimeoutProof3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.fixedTimeoutObstruction3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.fixedTimeoutInternal3293' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.LocalGame3291.local_universal' does not depend on any axioms
+'ATG.LocalGame3291.local_mask' depends on axioms: [propext]
+'ATG.LocalGame3291.all_challenges_selector' does not depend on any axioms
+'ATG.LocalGame3291.restricted_projection_counterexample' does not depend on any axioms

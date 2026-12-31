@@ -1,0 +1,4 @@
+'ATG.Eliminate3291.eliminate_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Eliminate3291.elimination_step' depends on axioms: [propext, Quot.sound]
+'ATG.Eliminate3291.chosen_good' depends on axioms: [propext]
+'ATG.Eliminate3291.collected' depends on axioms: [propext, Quot.sound]

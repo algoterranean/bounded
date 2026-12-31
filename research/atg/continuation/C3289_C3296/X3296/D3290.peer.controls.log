@@ -1,0 +1,4 @@
+actual ST j3 shared prefix-controlled active-layer permutation; exact equality, k-term extraction, wrong-layer rejected 8
+dependent paired columns, nonzero singleton dual success 1
+actual source marked wire Val projection 1
+actual padded SAT base (j1 guard only), formal j2 train permutation, recovered Val 152 253

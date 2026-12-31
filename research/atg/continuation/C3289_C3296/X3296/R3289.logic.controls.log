@@ -1,0 +1,12 @@
+actual monotone carry blocks 3 batch 2 updates/transfers/tentative signs/final reproduced/Val candidate uses (6, 6, 21, 3, 336)
+native globally dominated feasible profiles 48 uniform y evaluations 72 adjacent 4 5
+actual monotone carry blocks 5 batch 2 updates/transfers/tentative signs/final reproduced/Val candidate uses (10, 20, 55, 5, 880)
+actual monotone carry blocks 6 batch 1 updates/transfers/tentative signs/final reproduced/Val candidate uses (6, 15, 42, 6, 168)
+actual no-carry deepest context fixture 1 1 1 carry cap 1
+actual no-carry deepest context fixture 2 3 3 carry cap 2
+actual no-carry deepest context fixture 3 7 7 carry cap 3
+actual no-carry deepest context fixture 4 15 15 carry cap 4
+actual no-carry deepest context fixture 5 31 31 carry cap 5
+actual no-carry deepest context fixture 6 63 63 carry cap 6
+distinct actual improvement rows 62 distinct literal source raws 119
+exit=0

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3293.certMapExact3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.certSoundExact3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.certTotalExact3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.certBothExact3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.certTimeoutExact3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.certTimeoutConsequence3293' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3293.fixedTimeoutBody3293' does not depend on any axioms
+'ATG.PAResearch.L3293.compactTimeoutFamily3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.compactTimeoutObstruction3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.compactTimeoutStepObstruction3293' depends on axioms: [propext, Classical.choice, Quot.sound]

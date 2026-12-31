@@ -1,0 +1,9 @@
+'ATG.Carry3289.carry_mono' depends on axioms: [propext, Quot.sound]
+'ATG.Carry3289.carry_strict' depends on axioms: [propext, Quot.sound]
+'ATG.Carry3289.bounded_revisions' depends on axioms: [propext, Quot.sound]
+'ATG.Carry3289.base_context_mono' does not depend on any axioms
+'ATG.Carry3289.transport_no_lost_positive' does not depend on any axioms
+'ATG.Carry3289.local_max_truth' does not depend on any axioms
+'ATG.Carry3289.step_dominate' does not depend on any axioms
+'ATG.Carry3289.dominated_acceptance' does not depend on any axioms
+exit=0

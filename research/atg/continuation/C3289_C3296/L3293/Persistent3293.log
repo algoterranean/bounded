@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3293.permanentWrong3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.permanentWrongEventually3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.soundGood3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.goodImpliesSound3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.timeoutOnly3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3293.negativeTimeoutCharacter3293' depends on axioms: [propext, Classical.choice, Quot.sound]

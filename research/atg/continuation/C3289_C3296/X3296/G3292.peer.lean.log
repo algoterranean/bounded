@@ -1,0 +1,5 @@
+'G3292.combine_witness' does not depend on any axioms
+'G3292.certified_threshold' depends on axioms: [propext, Quot.sound]
+'G3292.bounded_local_excess' depends on axioms: [propext, Quot.sound]
+'G3292.disjoint_matching' does not depend on any axioms
+'G3292.augment_missing' does not depend on any axioms
