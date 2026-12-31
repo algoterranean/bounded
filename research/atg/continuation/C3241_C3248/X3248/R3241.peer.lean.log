@@ -1,0 +1,5 @@
+'ATG.MaxPack3241.maximal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MaxPack3241.exact_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.MaxPack3241.singleton_zero' depends on axioms: [propext, Quot.sound]
+'ATG.MaxPack3241.compressed_sound' does not depend on any axioms
+'ATG.MaxPack3241.keep_extension' does not depend on any axioms

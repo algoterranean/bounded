@@ -1,0 +1,7 @@
+'ATG.BinaryBoundary3243.bits_paid' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.word_boundary' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.narrow_good' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.narrow_shrink' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.run_good' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.run_shrink' depends on axioms: [propext, Quot.sound]
+'ATG.BinaryBoundary3243.paid_adjacent' depends on axioms: [propext, Quot.sound]

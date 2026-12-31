@@ -1,0 +1,5 @@
+'ATG.Guard3242.scalar_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Guard3242.detector_factor' depends on axioms: [propext, Quot.sound]
+'ATG.Guard3242.occurrence_padding' depends on axioms: [propext, Quot.sound]
+'ATG.Guard3242.delta_from_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Guard3242.affine_add_shift' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+field 2 extension 4 quadratic 1 1
+raw 0 shape 64 threshold 105 core 60 62 delta 41 detector [16, 14] lift/project 1
+raw 6 shape 95 threshold 157 core 90 93 delta 62 detector [17, 24] lift/project 0
+field 3 extension 9 quadratic 0 1
+raw 0 shape 65 threshold 107 core 60 63 delta 42 detector [14, 16] lift/project 1
+raw 6 shape 96 threshold 159 core 90 94 delta 63 detector [17, 20] lift/project 0
+raw 15 shape 179 threshold 299 core 168 177 delta 120 detector [47, 59] lift/project 1
+field 9 extension 81 quadratic 0 4
+raw 0 shape 69 threshold 113 core 66 67 delta 44 detector [10, 22] lift/project 1
+raw 6 shape 101 threshold 167 core 96 99 delta 66 detector [23, 34] lift/project 0
+marked actual guard 1265938 bits, ground CP 41731 bits, scaled invertible mask detector 16 malformed 3 rejects

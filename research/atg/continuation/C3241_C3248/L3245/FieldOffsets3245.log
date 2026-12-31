@@ -1,0 +1,14 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3241_C3248/L3245/FieldOffsets3245.lean:17:30: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3241_C3248/L3245/FieldOffsets3245.lean:22:30: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3245.qSizeSucc3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.stateOffBelow3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.inputOffBelow3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.headOffBound3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellOffBound3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.headAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellLowAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]

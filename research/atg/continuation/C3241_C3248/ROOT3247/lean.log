@@ -1,0 +1,6 @@
+'ROOT3247.update_off' depends on axioms: [propext, Quot.sound]
+'ROOT3247.update_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3247.update_twice' does not depend on any axioms
+'ROOT3247.exact_gap' depends on axioms: [propext, Quot.sound]
+'ROOT3247.gap_if_not_lower' depends on axioms: [propext, Quot.sound]
+'ROOT3247.pad_gap' depends on axioms: [propext, Quot.sound]

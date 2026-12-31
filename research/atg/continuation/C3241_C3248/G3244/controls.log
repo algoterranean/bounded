@@ -1,0 +1,3 @@
+actual dead-carrier seed/output decoding 16 coordinate Q 31 passing 15 mismatch stops 16 adaptive paths 10 real code bits 252732
+actual free-pad Q equivalences 168 (core seed,tail,raw bits,packet bits,clock bits) [(2, 0, 222, 1070, 5), (2, 3, 303, 1412, 11), (2, 4, 336, 1550, 13), (3, 0, 258, 1216, 5), (3, 3, 348, 1594, 11), (3, 9, 609, 2674, 23), (4, 0, 297, 1374, 5), (4, 3, 396, 1788, 11), (4, 16, 1137, 4830, 37)]
+actual parallel preimage Q and missing-block counts 22

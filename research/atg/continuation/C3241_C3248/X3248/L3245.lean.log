@@ -1,0 +1,40 @@
+==== WorkRule3245
+'ATG.PAResearch.L3245.cellRuleExact3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.headRuleExact3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== FivePlans3245
+'ATG.PAResearch.L3245.betaFive3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.plansFive3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== WorkOffsets3245
+'ATG.PAResearch.L3245.workRuleExact3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.workHeadOffset3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.workCellOffset3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== FieldOffsets3245
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3241_C3248/L3245/FieldOffsets3245.lean:17:30: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3241_C3248/L3245/FieldOffsets3245.lean:22:30: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3245.qSizeSucc3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.stateOffBelow3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.inputOffBelow3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.headOffBound3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellOffBound3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.headAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.cellLowAddress3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== PackedWork3245
+'ATG.PAResearch.L3245.packedFullRow3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== FullFields3245
+'ATG.PAResearch.L3245.packedFields3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== PackedRowsOps3245
+'ATG.PAResearch.L3245.keepState3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepInput3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepHead3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepCell3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.pairTransport3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.packedWrite3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.packedUnchanged3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== LivePatch3245
+'ATG.PAResearch.L3245.tritBound3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.livePatch3245' depends on axioms: [propext, Classical.choice, Quot.sound]

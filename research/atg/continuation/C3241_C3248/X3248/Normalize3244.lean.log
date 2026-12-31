@@ -1,0 +1,7 @@
+'ATG.Normalize3244.free_tail_range' does not depend on any axioms
+'ATG.Normalize3244.parallel_range' depends on axioms: [Classical.choice]
+'ATG.Normalize3244.tail_of_not_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Normalize3244.minimal_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Normalize3244.uncertified_absent' does not depend on any axioms
+'ATG.Normalize3244.honest_to_passing' does not depend on any axioms
+'ATG.Normalize3244.winning_forces_mismatch' does not depend on any axioms

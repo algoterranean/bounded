@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3245.keepState3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepInput3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepHead3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.keepCell3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.pairTransport3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.packedWrite3245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3245.packedUnchanged3245' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.Tower3243.tower_mono' does not depend on any axioms
+'ATG.Tower3243.tower_next' depends on axioms: [propext]
+'ATG.Tower3243.tower_paid' depends on axioms: [propext]

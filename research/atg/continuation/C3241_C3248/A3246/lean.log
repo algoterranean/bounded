@@ -1,0 +1,3 @@
+'A3246.long_nonpassable' does not depend on any axioms
+'A3246.forced_compression' depends on axioms: [propext, Quot.sound]
+'A3246.maximal_prefix_no_range' does not depend on any axioms
