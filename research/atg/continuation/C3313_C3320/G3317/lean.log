@@ -1,0 +1,13 @@
+'G3317.derivSound' does not depend on any axioms
+'G3317.localResolve' does not depend on any axioms
+'G3317.weakeningRefine' does not depend on any axioms
+'G3317.assignedLeftRefine' does not depend on any axioms
+'G3317.assignedRightRefine' does not depend on any axioms
+'G3317.missingLeftRefine' does not depend on any axioms
+'G3317.missingRightRefine' does not depend on any axioms
+'G3317.resolveRefine' does not depend on any axioms
+'G3317.leftUnsatisfied' does not depend on any axioms
+'G3317.rightUnsatisfied' does not depend on any axioms
+'G3317.componentRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3317.componentMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3317.directMissing' depends on axioms: [propext, Classical.choice, Quot.sound]

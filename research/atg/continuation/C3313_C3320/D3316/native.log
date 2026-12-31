@@ -1,0 +1,4 @@
+typed compact Cook width/layers 1 2 primary 34 total 82 raw bits 86691 actual Val roundtrip and corrupt coefficient reject 1 1
+typed width2 Cook explicit clause checks (raw stream unallocated) 13430 primary 276 total 3192 valid and tampered 1 1
+malformed descriptor to actual fixed contradiction 4
+symbolic actual growing source plans, no powered or huge base allocation 10

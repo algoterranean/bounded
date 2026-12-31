@@ -1,0 +1,8 @@
+'Root3319.stage_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3319.max_paid' depends on axioms: [propext, Quot.sound]
+'Root3319.poly_stage_absorb' depends on axioms: [propext, Quot.sound]
+'Root3319.timeout_forces_cost' depends on axioms: [propext, Quot.sound]
+'Root3319.greedy_step' depends on axioms: [propext]
+'Root3319.chain_preserves' does not depend on any axioms
+'Root3319.clocked_decision' depends on axioms: [propext]
+'Root3319.race_sound_complete' depends on axioms: [propext]

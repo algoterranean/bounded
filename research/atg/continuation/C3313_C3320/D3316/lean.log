@@ -1,0 +1,7 @@
+'ATG.CookSpan3316.image_sum' depends on axioms: [propext]
+'ATG.CookSpan3316.closure_image' depends on axioms: [propext, Quot.sound]
+'ATG.CookSpan3316.checked_reachable' depends on axioms: [propext, Quot.sound]
+'ATG.CookSpan3316.checked_zero' depends on axioms: [propext, Quot.sound]
+'ATG.CookSpan3316.parity_append' depends on axioms: [propext]
+'ATG.CookSpan3316.zero_pad' depends on axioms: [propext]
+'ATG.CookSpan3316.equality_clauses' does not depend on any axioms

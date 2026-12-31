@@ -1,0 +1,23 @@
+research/atg/continuation/C3313_C3320/Z3315/PaidTree3315.lean:55:94: warning: This simp argument is unused:
+  classicalLine_exact
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵h̵e̵c̵k̵L̵i̵n̵e̵P̵l̵u̵s̵,̵e̵n̵c̵o̵d̵e̵,̵d̵i̵r̵e̵c̵t̵,̵c̵h̵e̵c̵k̵L̵i̵n̵e̵,̵d̵e̵c̵o̵d̵e̵D̵F̵_̵g̵n̵u̵m̵D̵F̵,̵d̵e̵c̵o̵d̵e̵T̵e̵r̵m̵_̵g̵n̵u̵m̵T̵e̵r̵m̵,̵c̵l̵a̵s̵s̵i̵c̵a̵l̵L̵i̵n̵e̵_̵e̵x̵a̵c̵t̵]̵[̲c̲h̲e̲c̲k̲L̲i̲n̲e̲P̲l̲u̲s̲,̲ ̲e̲n̲c̲o̲d̲e̲,̲ ̲d̲i̲r̲e̲c̲t̲,̲ ̲c̲h̲e̲c̲k̲L̲i̲n̲e̲,̲ ̲d̲e̲c̲o̲d̲e̲D̲F̲_̲g̲n̲u̲m̲D̲F̲,̲ ̲d̲e̲c̲o̲d̲e̲T̲e̲r̲m̲_̲g̲n̲u̲m̲T̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3313_C3320/Z3315/PaidTree3315.lean:57:49: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3313_C3320/Z3315/PaidTree3315.lean:77:36: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z3315.direct_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Z3315.receipt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

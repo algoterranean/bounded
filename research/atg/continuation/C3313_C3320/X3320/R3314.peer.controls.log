@@ -1,0 +1,10 @@
+native advice slice 0 seedwidth 2 length-index 831776 safe bit 0
+native advice slice 1 seedwidth 3 length-index 2131632 safe bit 1
+native advice slice 2 seedwidth 4 length-index 4562528 safe bit 0
+native advice slice 3 seedwidth 5 length-index 8643632 safe bit 1
+native advice slice 4 seedwidth 6 length-index 14992416 safe bit 0
+native advice slice 5 seedwidth 7 length-index 24324656 safe bit 1
+native advice slice 6 seedwidth 8 length-index 37454432 safe bit 0
+native advice slice 7 seedwidth 9 length-index 55294128 safe bit 1
+native source/output checks 1020 unsafe 1-bit control 1
+length code roundtrip 512

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3313.fixedFamilyClosed3313' does not depend on any axioms
+'ATG.PAResearch.L3313.normConLocal3313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3313.fixedFamilyConExact3313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3313.familyIndependence3313' depends on axioms: [propext, Classical.choice, Quot.sound]

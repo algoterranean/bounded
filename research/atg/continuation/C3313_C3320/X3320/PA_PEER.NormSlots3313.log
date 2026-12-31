@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3313.normContrLiteral3313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3313.normSlotModel3313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3313.normSlotCofinal3313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3313.normContrMatrixLocal3313' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+actual complete target proof ancestry 14 137 total original rows 45
+actual complete target proof ancestry 12 135 total original rows 45
+actual source clause owner cell/row [(43352819, 295969702141), (49355459, 336949725421), (55358099, 377929748701)]
+actual omitted clause 0 assignment (0, 0) full k-slot CP defect cell 43352819 target prefix bits 1033 actual used units true 2 all other dense tensor cells exact 65862719
+actual omitted clause 1 assignment (1, 0) full k-slot CP defect cell 49355459 target prefix bits 1033 actual used units true 2 all other dense tensor cells exact 65862719
+actual omitted clause 2 assignment (0, 1) full k-slot CP defect cell 55358099 target prefix bits 1033 actual used units true 2 all other dense tensor cells exact 65862719
+actual duplicate clause owners (0,) defect count 2 distinct cell ids 2
+actual duplicate clause owners (1,) defect count 1 distinct cell ids 1
+actual ancestry slicing and core lift 1930 1506 source original/core bits 61 34 checked source seed bits 2491688 omitted owner gate touched True omitted unit absent True
+EXIT=0

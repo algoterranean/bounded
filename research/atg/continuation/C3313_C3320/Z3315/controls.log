@@ -1,0 +1,6 @@
+all nineteen actual normalized tree rule tags 20 tamper rejects 20
+actual bounded syntax table dimensions 2 0 1 gates 11724 clauses 54040
+actual native specialized theorem receipt raw bits 437832 Val bits 177
+actual normalized theorem receipt target-contradiction reject, output tamper reject 2
+quantifier capture-avoiding substitution circuit 10 6 106088 489693
+independent expanded syntax projections 3

@@ -1,0 +1,3 @@
+'A3318.checked_core_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3318.each_critical_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3318.one_bad_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
