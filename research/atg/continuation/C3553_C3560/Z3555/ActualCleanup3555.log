@@ -1,0 +1,31 @@
+'ATG.PAResearch.Z3555.blankBits3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeVZero3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeVPatch3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeReify3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeRepack3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.laneHeadMove3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.actualWipeAll3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3553_C3560/Z3555/ActualCleanup3555.lean:228:59: warning: This simp argument is unused:
+  nTermEval3101 A P
+
+Hint: Omit it from the simp argument list.
+  simp only [̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵d̵a̵n̵d̵_̵e̵v̵a̵l̵,̵b̵i̵t̵D̵_̵i̵n̵t̵e̵r̵n̵a̵l̵[̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲d̲a̲n̲d̲_̲e̲v̲a̲l̲,̲ ̲b̲i̲t̲D̲_̲i̲n̲t̲e̲r̲n̲a̲l̲ E H Q̵,̵s̵t̵a̵t̵e̵T̵E̵x̵a̵c̵t̵3̵3̵4̵6̵Q̲,̲ ̲s̲t̲a̲t̲e̲T̲E̲x̲a̲c̲t̲3̲3̲4̲6̲ A P̵,̵i̵n̵p̵u̵t̵T̵E̵x̵a̵c̵t̵3̵3̵8̵6̵P̲,̲ ̲i̲n̲p̲u̲t̲T̲E̲x̲a̲c̲t̲3̲3̲8̲6̲ A P̵,̵a̵l̵l̵H̵e̵a̵d̵E̵x̵a̵c̵t̵3̵5̵3̵9̵P̲,̲
+  ̲ ̲ ̲ ̲a̲l̲l̲H̲e̲a̲d̲E̲x̲a̲c̲t̲3̲5̲3̲9̲ A P, Arithmetic.dle_eval E H̵,̵r̵e̵w̵i̵n̵d̵N̵o̵w̵T̵3̵5̵5̵5̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵n̵T̵e̵r̵m̵E̵v̵a̵l̵3̵1̵0̵1̵ ̵A̵ ̵P̵]̵H̲,̲ ̲r̲e̲w̲i̲n̲d̲N̲o̲w̲T̲3̲5̲5̲5̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3555.rewindExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.rewindGuardExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.rewindReify3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.rewindRepack3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.actualRewindAll3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3553_C3560/Z3555/ActualCleanup3555.lean:393:44: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵t̵H̵e̵a̵d̵3̵5̵5̵5̵,̵l̵a̵n̵e̵M̵o̵v̵e̵s̵3̵5̵5̵5̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵]̵[̲a̲t̲H̲e̲a̲d̲3̲5̲5̲5̲,̲ ̲l̲a̲n̲e̲M̲o̲v̲e̲s̲3̲5̲5̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3555.cleanCounterExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.capEntryHeads3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.cleanTimeExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.actualCleanup3555' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'G3510.selectStage_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.selTerm_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.qMag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bMag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.nMag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.timePred_exact' depends on axioms: [propext, Quot.sound]
+'G3510.timeMag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

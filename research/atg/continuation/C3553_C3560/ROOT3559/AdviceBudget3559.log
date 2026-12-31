@@ -1,0 +1,10 @@
+research/atg/continuation/C3553_C3560/ROOT3559/AdviceBudget3559.lean:47:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ROOT3559.n_k_ratio' depends on axioms: [propext]
+'ROOT3559.queryScale' depends on axioms: [propext, Quot.sound]
+'ROOT3559.successScale' depends on axioms: [propext, Quot.sound]
+'ROOT3559.adviceScale' depends on axioms: [propext, Quot.sound]
+'ROOT3559.lowHitBudget' depends on axioms: [propext, Quot.sound]
+'ROOT3559.freshHitDyadic' depends on axioms: [propext, Quot.sound]
+'ROOT3559.lowHitDyadic' depends on axioms: [propext]

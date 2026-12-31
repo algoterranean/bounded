@@ -1,0 +1,16 @@
+research/atg/continuation/C3553_C3560/A3553/LiteralPrefix3553.lean:83:14: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [hp̵,̵h̵n]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3553_C3560/A3553/LiteralPrefix3553.lean:85:14: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [hp̵,̵h̵eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3553.literalPrefixSchedule3553' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3553.literalPrefixFrame3553' depends on axioms: [propext, Classical.choice, Quot.sound]

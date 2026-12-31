@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3546.tripleCrossExact3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3546.tripleCross3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.strokeRange3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.rewindRange3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerOrderedExact3546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.outerPrefixOrdered3546' depends on axioms: [propext, Classical.choice, Quot.sound]

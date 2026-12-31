@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3555.wipedExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeCellExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipePacketExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3555.wipeGuardExact3555' depends on axioms: [propext, Classical.choice, Quot.sound]

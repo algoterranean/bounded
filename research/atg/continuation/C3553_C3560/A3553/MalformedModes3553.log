@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3553.modeBound3553' does not depend on any axioms
+'ATG.PAResearch.A3553.anyPhysicalToken3553' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3553.invalidModeToken3553' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3553.unfinishedMode3553' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3553.truncatedMode3553' depends on axioms: [propext, Classical.choice, Quot.sound]

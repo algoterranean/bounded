@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3556.actualPartialExit3556' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3556.wipeAtLeft3556' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3556.actualWipeExitSelected3556' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3556.actualWipeExit3556' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3556.actualFullWipe3556' depends on axioms: [propext, Classical.choice, Quot.sound]

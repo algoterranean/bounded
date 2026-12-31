@@ -1,0 +1,6 @@
+'G3510.rankAreaClock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rawBit_testBit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rankPred_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rankEmit_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rankEmit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rankEmit_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

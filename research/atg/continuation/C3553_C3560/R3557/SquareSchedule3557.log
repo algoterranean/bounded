@@ -1,0 +1,5 @@
+'R3557.squareStage' depends on axioms: [propext]
+'R3557.squareSlack' depends on axioms: [propext]
+'R3557.stageLogCap' depends on axioms: [propext, Quot.sound]
+'R3557.badNo' depends on axioms: [propext]
+'R3557.noSmallWitness' does not depend on any axioms
