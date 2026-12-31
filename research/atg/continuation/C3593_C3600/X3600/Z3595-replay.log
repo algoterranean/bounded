@@ -1,0 +1,8 @@
+'ATG.PAResearch.Z3595.liveDestTimeExact3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actualLiveDest3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.sourceTagBit03595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.sourceTagBit13595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actualSourceTag3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actStreamCode3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actStreamNext3595' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.Z3595.actualSixActions3595' depends on axioms: [propext, Classical.choice, Quot.sound]

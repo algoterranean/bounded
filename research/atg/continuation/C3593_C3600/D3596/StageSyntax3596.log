@@ -1,0 +1,8 @@
+'ATG.PAResearch.D3596.roundCellsExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundMarkedExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundTailExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundBlankExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundFrameExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundParityExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundStageExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.actualRoundStages3596' depends on axioms: [propext, Classical.choice, Quot.sound]

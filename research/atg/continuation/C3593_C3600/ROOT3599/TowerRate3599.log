@@ -1,0 +1,6 @@
+'ROOT3599.tower_mono' does not depend on any axioms
+'ROOT3599.tower_commute_two' depends on axioms: [propext]
+'ROOT3599.tower_reindex' depends on axioms: [propext]
+'ROOT3599.stage_under_degree' depends on axioms: [propext]
+'ROOT3599.physical_clock_bound' depends on axioms: [propext, Quot.sound]
+'ROOT3599.total_work_bound' depends on axioms: [propext]

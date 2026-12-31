@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3595.destRunReify3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.destRunRepack3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.destVPatch3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.destHeadsPatch3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actualDestRun3595' depends on axioms: [propext, Classical.choice, Quot.sound]

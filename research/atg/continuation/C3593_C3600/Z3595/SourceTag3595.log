@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3595.sourceTagBit03595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.sourceTagBit13595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actualSourceTag3595' depends on axioms: [propext, Classical.choice, Quot.sound]

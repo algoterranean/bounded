@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3596.quotientNoninc3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.quotBoundExact3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.allQuotBound3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.allStageTimeBound3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.roundFinalState3596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3596.actualBoundedRoundStages3596' depends on axioms: [propext, Classical.choice, Quot.sound]

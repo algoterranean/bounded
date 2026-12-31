@@ -1,0 +1,6 @@
+h 1 states 22 materialized rows 21384
+h 2 states 28 materialized rows 27216
+h 3 states 34 materialized rows 33048
+h 4 states 40 materialized rows 38880
+D3524 actual native stage cut controls 508 max physical elapsed 28144
+D3596 full exponent-stage exact controls {'chains': 508, 'rounds': 1441, 'rows': 225641, 'cells': 466494, 'zero_x': 521, 'zero_r': 718}

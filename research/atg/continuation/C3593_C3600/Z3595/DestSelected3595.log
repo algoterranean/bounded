@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3595.liveDestTimeExact3595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3595.actualLiveDest3595' depends on axioms: [propext, Classical.choice, Quot.sound]

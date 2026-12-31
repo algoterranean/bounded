@@ -1,0 +1,6 @@
+'R3597.chainStep' depends on axioms: [propext]
+'R3597.inWindow' depends on axioms: [propext, Quot.sound]
+'R3597.paidChain' depends on axioms: [propext, Quot.sound]
+'R3597.logPay' depends on axioms: [propext]
+'R3597.leavesPowerWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3597.gapTooLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
