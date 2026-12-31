@@ -1,0 +1,7 @@
+'ATG.Profile3275.budget_pos' depends on axioms: [propext, Quot.sound]
+'ATG.Profile3275.map_flat_length' depends on axioms: [propext, Quot.sound]
+'ATG.Profile3275.profiles_length' depends on axioms: [propext, Quot.sound]
+'ATG.Profile3275.profiles_complete' depends on axioms: [propext, Quot.sound]
+'ATG.Profile3275.profiles_sound' depends on axioms: [propext, Quot.sound]
+'ATG.Profile3275.prefix_repair' does not depend on any axioms
+'ATG.Profile3275.roster_excludes_repair' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+threshold raw 61953 missing 2 lower 3 slack -1
+threshold raw 61953 missing 3 lower 3 slack 0
+threshold raw 61953 missing 4 lower 3 slack 1
+native threshold Val 192 actual Q 46 passing terminal 1 actual ER records 1066 proof bits 445565 miter bits 645637

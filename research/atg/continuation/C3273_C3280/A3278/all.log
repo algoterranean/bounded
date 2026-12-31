@@ -1,0 +1,12 @@
+'A3278.positive_product_macro' does not depend on any axioms
+'A3278.negative_product_macro' does not depend on any axioms
+'A3278.positive_macro_fresh' does not depend on any axioms
+'A3278.negative_macro_fresh' does not depend on any axioms
+'A3278.positive_constraint' does not depend on any axioms
+'A3278.negative_constraint' does not depend on any axioms
+(1, 0, 0, 1) source,target,seed,targetER,pulledER bits [421, 3058, 1567, 6731, 8665] exact mapped rows 45 seed records 41
+(0, 1, 1, 0) source,target,seed,targetER,pulledER bits [421, 3058, 1565, 6897, 8771] exact mapped rows 45 seed records 41
+(1, 1, 1, 0) source,target,seed,targetER,pulledER bits [433, 3058, 1569, 6685, 8625] exact mapped rows 45 seed records 41
+totals [1275, 9174, 4701, 20313, 26061]
+three signed alias seeds/output bits/actual mapped rows [4006, 22534, 135]
+all 16 binary 2x2 product patterns, 512 source and literal rank valuations

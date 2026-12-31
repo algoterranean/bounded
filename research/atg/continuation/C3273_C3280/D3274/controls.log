@@ -1,0 +1,4 @@
+actual dense known-SAT base 152 253 all modified CP masks 16 invalid 15 explicit mismatch coords 32
+succinct variable j 4 side bits 69 CP length bits 140 mismatch coords bits 4 58 0
+succinct variable j 12 side bits 230 CP length bits 461 mismatch coords bits 12 217 0
+succinct variable j 25 side bits 506 CP length bits 1014 mismatch coords bits 25 492 0

@@ -1,0 +1,5 @@
+'ATG.Dictionary3273.fresh_add' depends on axioms: [propext]
+'ATG.Dictionary3273.cardinal_progress' depends on axioms: [propext, Quot.sound]
+'ATG.Dictionary3273.positive_class_progress' depends on axioms: [propext]
+'ATG.Dictionary3273.final_mask_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Dictionary3273.tentative_slots' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3277.terminalDisjoint3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.runGraphExact3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.runGraphLocal3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.runGraphTotalUnique3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.runGraphPhysical3277' depends on axioms: [propext, Classical.choice, Quot.sound]

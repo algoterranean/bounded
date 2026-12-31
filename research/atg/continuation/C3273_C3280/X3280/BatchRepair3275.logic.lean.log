@@ -1,0 +1,4 @@
+'ATG.BatchRepair3275.repair_count' depends on axioms: [propext, Quot.sound]
+'ATG.BatchRepair3275.repair_valid' depends on axioms: [propext]
+'ATG.BatchRepair3275.repair_raws' depends on axioms: [propext]
+exit=0

@@ -1,0 +1,5 @@
+'G3276.blocked_threshold' does not depend on any axioms
+'G3276.slack_min_upper' depends on axioms: [propext, Quot.sound]
+'G3276.exact_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3276.countTrue_cons' depends on axioms: [propext, Quot.sound]
+'G3276.atleast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

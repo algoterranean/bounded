@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3273_C3280/L3277/Outcome3277.lean:32:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L3277.validStatic3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.nonzeroLength3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.powerFirst3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.verdictUnique3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.timeoutImplies3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.physicalTotal3277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3277.physicalTimeoutExact3277' depends on axioms: [propext, Classical.choice, Quot.sound]
