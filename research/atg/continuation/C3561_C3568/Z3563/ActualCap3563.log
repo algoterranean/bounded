@@ -1,0 +1,7 @@
+'ATG.PAResearch.Z3563.capVPatch3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capVZero3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capReify3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.oneBits3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capRepack3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capHeadMove3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.actualCapCopy3563' depends on axioms: [propext, Classical.choice, Quot.sound]

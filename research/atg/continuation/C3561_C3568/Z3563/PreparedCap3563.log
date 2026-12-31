@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3563.preparedCapTimeExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.actualPreparedCap3563' depends on axioms: [propext, Classical.choice, Quot.sound]

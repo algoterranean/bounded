@@ -1,0 +1,7 @@
+'ATG.PAResearch.D3564.allDivideRows3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.allBaseBackRows3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.allWipeRows3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.allDestBackRows3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.echoWholePhase3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.transportMarked3564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3564.transportBlank3564' depends on axioms: [propext, Classical.choice, Quot.sound]

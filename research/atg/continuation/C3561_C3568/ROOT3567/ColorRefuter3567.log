@@ -1,0 +1,22 @@
+research/atg/continuation/C3561_C3568/ROOT3567/ColorRefuter3567.lean:63:35: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.false_eq_true, i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵iff_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3561_C3568/ROOT3567/ColorRefuter3567.lean:66:15: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵t̵r̵u̵e̵,̵ ̵i̵f̵f̵_̵t̵r̵u̵e̵]̵[̲i̲f̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ROOT3567.oneHot_injective' depends on axioms: [propext]
+'ROOT3567.alternateColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3567.commonColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3567.actualFalseNO' depends on axioms: [propext, Quot.sound]
+'ROOT3567.acceptDefault' depends on axioms: [propext, Quot.sound]
+'ROOT3567.rejectNever' depends on axioms: [propext]
+'ROOT3567.aliasTransfer' depends on axioms: [propext, Quot.sound]
+'ROOT3567.aliasUnionGeometric' depends on axioms: [propext]

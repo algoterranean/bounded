@@ -1,0 +1,11 @@
+'ATG.PAResearch.L3450.coveredMachineBase3554' does not depend on any axioms
+'ATG.PAResearch.L3450.clauseScheduledCoverage3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.closingCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.completeClauseCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3450.openCompleteCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.actualClauseCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerRangeExact3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerCoveredExact3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.outerPrefixCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.coveredNoExit3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.validFirstMarker3554' depends on axioms: [propext, Classical.choice, Quot.sound]

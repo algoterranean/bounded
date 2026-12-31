@@ -1,0 +1,4 @@
+'R3565.exponentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3565.shortServicePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3565.descendantLe' does not depend on any axioms
+'R3565.lowerDescendant' does not depend on any axioms

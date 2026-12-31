@@ -1,0 +1,8 @@
+'G3510.leadTerms_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.leadActual_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_expand_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_expand_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_open_project_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_project_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_reduced_model_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

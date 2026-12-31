@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3561.shortPrefixBudget3561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3561.shortLiteralPrefix3561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3561.literalSafeOrReset3561' depends on axioms: [propext, Classical.choice, Quot.sound]

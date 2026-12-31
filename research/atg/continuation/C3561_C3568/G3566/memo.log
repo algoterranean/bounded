@@ -1,0 +1,4 @@
+'G3510.terminal_same_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.real_reply_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.reducedGame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.reduced_reply_cache' depends on axioms: [propext, Classical.choice, Quot.sound]

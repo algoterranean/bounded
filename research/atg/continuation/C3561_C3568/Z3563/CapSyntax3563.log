@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3563.capWrittenExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capCellExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capPacketExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capGuardExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]

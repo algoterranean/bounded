@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3554.threePositions3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.stateSubset3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.capRewindCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.literalEndCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3434.fullLiteralCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.signPreludeCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.clauseLiteralCovered3554' depends on axioms: [propext, Classical.choice, Quot.sound]

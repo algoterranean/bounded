@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3563.capSealedBits3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.capTimeExact3563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3563.actualCapFinish3563' depends on axioms: [propext, Classical.choice, Quot.sound]

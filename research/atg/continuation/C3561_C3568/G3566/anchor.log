@@ -1,0 +1,5 @@
+'G3510.anchor_reuse_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.anchor_env3566' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.anchorLaw_true3566' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.anchor_model3566' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.anchor_quantifier_equiv3566' depends on axioms: [propext, Classical.choice, Quot.sound]

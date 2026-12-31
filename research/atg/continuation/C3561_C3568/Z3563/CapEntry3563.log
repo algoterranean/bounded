@@ -1,0 +1,1 @@
+'ATG.PAResearch.Z3563.actualCapEntry3563' depends on axioms: [propext, Classical.choice, Quot.sound]

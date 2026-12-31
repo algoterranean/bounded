@@ -1,0 +1,2 @@
+'G3510.packed_canonical_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.firstRecord_word_functional' depends on axioms: [propext, Classical.choice, Quot.sound]

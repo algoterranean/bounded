@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3561.actualSignOnly3561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3561.actualStem3561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3561.stemRead3561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3561.stemSentinelReset3561' depends on axioms: [propext, Classical.choice, Quot.sound]
