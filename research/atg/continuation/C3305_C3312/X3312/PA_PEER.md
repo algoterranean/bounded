@@ -1,0 +1,13 @@
+# X3312 independent PA peer audit
+
+L3305 final 17 role hashes and all six author object hashes independently matched. Fresh parallel elaborations of all six final Lean sources with pinned Lean 4.26.0, using the exact SHA-verified author prerequisite objects in the role's declared historical LEAN_PATH, completed. Every fresh log is byte-for-byte identical to its author counterpart (including the harmless unused-variable linter on Reflection). 11 principal `#print axioms` outputs, zero axiom-free, no sorryAx, only ordinary Lean axioms. No author objects were overwritten. This is a fresh source check against verified cached imports, not a from-scratch rebuild of the entire archive.
+
+Independent Python native control also completed and exactly matched its author log: 1,860,476 bits actual reserved native table, 18,102,013 bits actual negative receipt, elapsed 1095 on raw one-empty-clause input; honest degree 4 clock verified, dishonest elapsed rejected. This is an actual serialized trace finite control, not an all-model theorem.
+
+## Mathematical scope review
+
+- The actual reserved first-record predicate is the historical literal formula with its actual model parameters. Soundness and completeness for NO receipts require legal raw syntax. Proof-size lower bound for every accepted receipt follows from uniqueness of its actual input width and first terminal time plus the PA exponent graph. Exact marked-record length pays elapsed. This gives only the specific replay proof system's runtime/size correspondence; no lower bound for other proof systems, no all-input malformed behavior.
+- PaidRelease checks an implication from an explicit all-model no-record-to-proof extraction hypothesis with length bounded by time. It assumes the common Good run on every nonzero input; this is not established for any newly proposed solver. The external proof-bearing Levin equivalence uses a genuine sound complete polynomial-time verifier and no bypass; proof length and proof search remain separate.
+- The reflection trap uses the existing normalized consistency unprovability theorem with explicit HilbertComplete2805 interface. It requires actual wrong first terminal on a nonzero input whenever normalized contradiction is inhabited, not mere acceptance of some bad proof that other racing checks could suppress. The exact checker reflection and fixed-formula explosion statements are appropriately scoped. No PA completeness Lean theorem or conventional P vs NP independence is newly obtained.
+
+Audit result: all 11 author endpoints independently freshly checked (0 free), both hash manifests complete, native controls passed.

@@ -1,0 +1,7 @@
+'Root3311.threshold_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3311.cutoff_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3311.cutoff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3311.extend_accept' depends on axioms: [propext]
+'Root3311.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3311.some_automaton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3311.checked_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

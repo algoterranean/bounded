@@ -1,0 +1,9 @@
+'G3309.cut_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3309.violated_negative_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3309.violated_positive_inactive' does not depend on any axioms
+'G3309.extract_split_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3309.nodup_subset_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3309.sparse_split_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3309.maximum_label_absent' depends on axioms: [propext, Quot.sound]
+'G3309.pool_missing' does not depend on any axioms
+'G3309.contextual_counterexample' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'ATG.SpanCrop3308.sum_append' depends on axioms: [propext, Quot.sound]
+'ATG.SpanCrop3308.span_xor' depends on axioms: [propext, Quot.sound]
+'ATG.SpanCrop3308.span_sum' depends on axioms: [propext, Quot.sound]
+'ATG.SpanCrop3308.linear_on_sum' depends on axioms: [propext]
+'ATG.SpanCrop3308.annihilate_span' depends on axioms: [propext]
+'ATG.SpanCrop3308.dotv_xor' depends on axioms: [propext, Quot.sound]
+'ATG.SpanCrop3308.left_crop' depends on axioms: [propext, Quot.sound]
+'ATG.SpanCrop3308.right_crop' depends on axioms: [propext, Quot.sound]

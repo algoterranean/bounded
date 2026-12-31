@@ -1,0 +1,7 @@
+full actual small original occurrence oracle matches 443
+actual complete refutation input/output 6731 8665 initial rows accessed 14 target original rows 45
+actual complete refutation input/output 6897 8771 initial rows accessed 12 target original rows 45
+actual complete refutation input/output 6685 8625 initial rows accessed 14 target original rows 45
+actual huge original D3218 initial vars/rows 119129742972 516246298238 proof prefix bits 1072 cells charged 3 initial rows accessed 3 source ER records 30502 source seed bits 3449514 terminal nonempty 1
+malformed actual huge target records rejected 3
+EXIT=0

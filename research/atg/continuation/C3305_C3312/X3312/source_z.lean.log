@@ -1,0 +1,13 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3305_C3312/Z3307/Family3307.lean:13:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵sound f w (good f w h)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Z3307.safe_choice' depends on axioms: [propext]
+'Z3307.bounded_search_includes' does not depend on any axioms
+'Z3307.family_fast_upper' depends on axioms: [propext]
+'Z3307.no_timeout_family' does not depend on any axioms
+'Z3307.independent_polarity' does not depend on any axioms
+EXIT=0

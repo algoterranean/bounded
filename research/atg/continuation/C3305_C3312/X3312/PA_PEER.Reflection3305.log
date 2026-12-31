@@ -1,0 +1,5 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3305_C3312/L3305/Reflection3305.lean:34:34: warning: unused variable `P`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3305.badProofReflection3305' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3305.badProofChecker3305' depends on axioms: [propext, Classical.choice, Quot.sound]

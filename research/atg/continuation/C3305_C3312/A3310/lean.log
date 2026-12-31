@@ -1,0 +1,4 @@
+'A3310.lookup_exact' depends on axioms: [propext]
+'A3310.step_exact' depends on axioms: [propext, Quot.sound]
+'A3310.run_exact' depends on axioms: [propext, Quot.sound]
+'A3310.terminal_exact' depends on axioms: [propext]

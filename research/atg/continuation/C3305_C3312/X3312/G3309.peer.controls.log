@@ -1,0 +1,7 @@
+split proof actual guard raw bits 8677 affine bits 7993 full source bits 16669
+guard-only miter proof data [{"records": 4, "raw_bits": 8857, "proof_bits": 259}, {"records": 4, "raw_bits": 8773, "proof_bits": 261}] final split affine refutation {"records": 7, "raw_bits": 8263, "proof_bits": 487}
+merged actual native ER DAG split provenance {"guard_rows": 7, "affine_rows": 7, "records": 14, "raw_bits": 16669, "proof_bits": 994, "cutids": [81, 84], "extracted": {"boundary": [81, 84], "guard_miters": [{"records": 6, "raw_bits": 8857, "proof_bits": 364}, {"records": 4, "raw_bits": 8773, "proof_bits": 261}], "final_slice": {"records": 7, "raw_bits": 8263, "proof_bits": 487}}}
+full rank 5 positive rank 2, rank deficiency 3; target one-column sparse solution; extracted clause negative support 1
+actual native Val comparisons 192 guard consequence masks 128 affine solution masks 2
+context-dependent fake absent label: genuine positive preimage, guard-only satisfying counterexample, full source SAT, contextual native ER proof accepted {"records": 3, "raw_bits": 4831, "proof_bits": 187}
+all original, merged, extracted split and contextual proofs reject truncation

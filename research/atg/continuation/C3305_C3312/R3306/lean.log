@@ -1,0 +1,5 @@
+'R3306.diagonal_nonproof' does not depend on any axioms
+'R3306.proof_trigger_absent' does not depend on any axioms
+'R3306.later_trigger' does not depend on any axioms
+'R3306.physical_delay_fault' depends on axioms: [propext, Quot.sound]
+'R3306.true_timeout_independent' does not depend on any axioms
