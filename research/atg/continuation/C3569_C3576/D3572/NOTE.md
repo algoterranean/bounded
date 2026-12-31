@@ -5,3 +5,6 @@ Native author exact full-block snapshots: 9419 blocks, 141974 physical transitio
 Source recovery exact author hashes:
 BlockEcho3572.lean 19826 bytes SHA256 418843ecf440a631a18355504a3c2bfb3fb481e20953385565a09b171093052e. zlib base64 length5528 SHA cfda4e027b94ae826419eb8fb1165c46591143f8a36a4bc9f28c6904f588afeb. First two chunks in repository verified, 2000 each; final chunk 1528 SHA 216990c9c890c2223b8701155127f9d0c6b40c5c684878791757d89ef9b5a9ce. Root copy truncation failed hash; author retained exact source and must relay remaining chunk.
 FullBlock3572.lean 11086 bytes SHA ceaa64d520f2815fff66cd1fce10af5668539f2f6e633d94483221db350c0a73, zlib b64 length4192 SHA d6c794598ef823bff35ba31abf03b1b477ccda7e5a4e23985371aa37e81de30a. OtherBlock3572.lean 7603 bytes SHA ed2a69a1cb712ba378e2af8e4aa691767f5da358ddf51a47735fe39fc606bcd5. Author can relay exact source; root count separately until materialized.
+
+## Materialization addendum
+All three exact source files successfully reconstructed and author SHA verified; fresh independent Lean replay 14 clean ordinary axiom sets, no sorryAx. This supersedes earlier incomplete-source status above. The source-only partial chunks are unnecessary for future restoration; full .lean and logs are now authoritative. Whole repeated-block arithmetic induction remains.

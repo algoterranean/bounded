@@ -7,3 +7,5 @@
 - Z3571 actual prepared state60→START182 in arbitrary PA same W exact 5L+3a+15, both source/counter lanes erased, code/cap and output initialization correct. Whole interpreter and stage iteration remain.
 - D3572 actual full divisor block preserves all unrelated cells and advances quotient/source/restores base, exact 2m+2; author 14, source reconstruction incomplete; 9419 actual blocks author native, 40317413 cell comparisons. No full round yet.
 No classical ordinary P vs NP independence under credible minimal premises proved. No BRCP/PaidEscape revival. 
+
+Late D source recovery complete (three modules, 14 independent clean results). Final 77 materialized +2 author-only, not 63+16. Next D role can immediately use actualFullBlock3572 and actualFullBlockUnchanged3572.
