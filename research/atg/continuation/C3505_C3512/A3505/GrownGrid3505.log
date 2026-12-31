@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3505.firstRecordGrowth3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.grownMatches3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedScratchBounds3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.patchScratchBounds3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.scratchLegal3505' depends on axioms: [propext, Classical.choice, Quot.sound]

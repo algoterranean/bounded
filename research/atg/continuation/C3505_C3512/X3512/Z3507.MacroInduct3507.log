@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3507.macroLoopExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.macroAll3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.macroBudgetStep3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.macroLast3507' depends on axioms: [propext, Classical.choice, Quot.sound]

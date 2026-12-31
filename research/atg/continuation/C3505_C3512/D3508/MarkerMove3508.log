@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3508.stepPaid3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.stepBudget3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.markerPredZero3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.binaryRange3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.actualMarkerMove3508' depends on axioms: [propext, Classical.choice, Quot.sound]

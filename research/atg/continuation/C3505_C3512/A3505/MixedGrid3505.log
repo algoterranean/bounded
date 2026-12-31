@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3505.mixedZero3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedFive3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedBinary3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedBounds3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedUnprocessed3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.mixedTrackPacket3505' depends on axioms: [propext, Classical.choice, Quot.sound]

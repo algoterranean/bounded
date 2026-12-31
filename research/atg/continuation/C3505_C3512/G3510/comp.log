@@ -1,0 +1,6 @@
+'G3510.collect_exact' depends on axioms: [propext, Quot.sound]
+'G3510.collect_bound_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.collect_bit_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.collect_bit_law_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.collect_bound_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.collect_bit_model' depends on axioms: [propext, Classical.choice, Quot.sound]

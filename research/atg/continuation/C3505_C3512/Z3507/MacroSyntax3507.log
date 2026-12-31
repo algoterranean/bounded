@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3507.macroOrdinalExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.virtualSideDExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.sideExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.posesExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.macroExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]

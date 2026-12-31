@@ -1,0 +1,7 @@
+research/atg/continuation/C3505_C3512/ROOT3511/BlankTail3511.lean:71:33: warning: unused variable `hnext`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.ROOT3511.tailFormulaExact3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3511.tailDExact3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3511.tailStart3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3511.tailStep3511' depends on axioms: [propext, Classical.choice, Quot.sound]

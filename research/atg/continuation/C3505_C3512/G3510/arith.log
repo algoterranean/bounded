@@ -1,0 +1,3 @@
+'G3510.divTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.subTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.modTerm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

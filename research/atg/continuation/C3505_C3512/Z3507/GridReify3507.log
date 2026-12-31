@@ -1,0 +1,18 @@
+research/atg/continuation/C3505_C3512/Z3507/GridReify3507.lean:23:25: warning: This simp argument is unused:
+  hL
+
+Hint: Omit it from the simp argument list.
+  simp [readTrit3507, ̲hH,̵h̵L̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3505_C3512/Z3507/GridReify3507.lean:64:11: warning: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  simp [V̵,̵scratchRead3507, ̲hpay]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3507.readTritExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.scratchReadExact3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.packedGridReify3507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3507.frameGridPacked3507' depends on axioms: [propext, Classical.choice, Quot.sound]

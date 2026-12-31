@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3506.markerExact3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.carryExact3506' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ATG.R3509.factor_sound' depends on axioms: [propext]
+'ATG.R3509.nonsquare_only_factor' depends on axioms: [propext]
+'ATG.R3509.quarter_coset_pairs' depends on axioms: [propext, Quot.sound]
+'ATG.R3509.quarter_mixed_pairs' depends on axioms: [propext, Quot.sound]
+'ATG.R3509.remove_true_axiom_alternative' does not depend on any axioms

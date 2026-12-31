@@ -1,0 +1,19 @@
+# A3505 — actual mixed-grid invariant and source-tail closure
+
+All accepted lemmas over arbitrary ModelsPA, using existing native source/grid representation and literal physical scratch updates. No new SAT checker or artificial source state.
+
+- MixedGrid3505 (6): exact scratch grid where every processed track refers to next original source row and every unprocessed track refers to old row. Delimiters/tail and binary interior retained. mixedZero and mixedFive connect original complete grids; mixedTrackPacket obtains actual source old/new heads and write/move actions from real source workI, shape and previously matched grown old grid, so current active-track digit targets are not arbitrary assumptions.
+- TrackPatch3505 (8): actual high/low write, old marker clear and new marker set, with nonaliasing across tracks, delimiters and tail via historical gridPosInject3452. Track stay collapses clear/set to the same literal write1, left clamp restores same marker. Query lane unchanged. applyTrackPatch derives next mixed invariant with exactly one additional processed track from source target equations; hence finite five-track physical composition uses original packed source row semantics.
+- GrownGrid3505 (5): firstRecordGrowth imports actual root FirstTail3511, obtaining original source column succ i genuinely blank and no head from actual firstRecord via PA induction. The exact two marker updates appendTape now match original source row on grown cols=succ(succ i). Thus no new-column blank premise for actual source. ScratchBounds preserves both markers, binary interior and blank tail under arbitrary valid intermediate interior binary patch; every scanned trit legal. D3508 consumes these checks for five physical write/move paths.
+
+Actual native controls: extended D3500 historical Rect literal physical macro controls to check every one of 378 mixed grid boundaries between 315 track updates, against genuine independently stepped next original source row. 28,350 physical scratch bit comparisons, 315 genuine newly exposed old source column blank checks. 63 actual whole native macro executions; unchanged query, delimiters and prior output; 630 selected writes, 60 left clamps, 201 actual marker sets. The controls are finite and do not imply full arbitrary-PA recurrence.
+
+No claim ordinary independence or whole source simulation. Live phase26→next boundary and source terminal packet drafts separately assessed in final audit below.
+
+Replay checked modules with
+    bash research/atg/continuation/C3505_C3512/A3505/replay.sh MixedGrid3505 TrackPatch3505 GrownGrid3505
+    python research/atg/continuation/C3505_C3512/A3505/controls.py
+
+19 accepted principal Lean checks (0 axiom-free), all ordinary axioms only, no sorryAx. FinishMacro3505 and LiveRows3505/LivePhysical3505 are draft terminal packet and live-route continuation; the final seal includes only modules with successful complete Lean replay. Source phase26 live transition is needed to iterate source macro. No assumed later phase.
+
+Late accepted LiveRows3505 (4): actual literal live-source phase26 dispatcher (real original destRel and action5, live destination strictly below q) selects exact next phase1 boundary row if stationary/clamped, otherwise original arrival row paying real input move. Actual live arrival selects exact next side's phase1, writes same scanned trits, stays on scratch origin, no output. Both destination rows and state/arrival bounds checked, without assuming the future physical frame. LivePhysical3505 is the unverified next-cycle composition of these rows with silentCoreStep3452 and actual original input movement; FinishMacro3505 is also an unverified source draft. Exclude both from counts and manifest. Final total 23 checked principal Lean in four modules, all ordinary axioms only, no sorryAx. Replay additionally LiveRows3505.

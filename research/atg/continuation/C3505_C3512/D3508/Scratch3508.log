@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3508.scratchLegal3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.scratchBinaryPatch3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.patchAtSame3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.trackPatchBounds3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.patchReadOther3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.patchReadSame3508' depends on axioms: [propext, Classical.choice, Quot.sound]

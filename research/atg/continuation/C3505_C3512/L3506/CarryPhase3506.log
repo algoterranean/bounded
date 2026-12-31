@@ -1,0 +1,18 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3505_C3512/L3506/CarryPhase3506.lean:45:33: warning: This simp argument is unused:
+  Ne.symm h02
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵1̵,̵h̵0̵2̵,̵h̵1̵2̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵0̵1̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵0̵2̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵1̵2̵,̵s̵h̵o̵w̵ ̵(̵M̵)̵.̵z̵e̵r̵o̵=̵n̵u̵m̵[̲h̲0̲1̲,̲ ̲h̲0̲2̲,̲ ̲h̲1̲2̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲0̲1̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲1̲2̲,̲ ̲s̲h̲o̲w̲ ̲(̲M̲)̲.̲z̲e̲r̲o̲ ̲=̲ ̲n̲u̲m̲ M 0 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3505_C3512/L3506/CarryPhase3506.lean:45:45: warning: This simp argument is unused:
+  Ne.symm h12
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵1̵,̵h̵0̵2̵,̵h̵1̵2̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵0̵1̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵0̵2̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵1̵2̵,̵s̵h̵o̵w̵ ̵(̵M̵)̵.̵z̵e̵r̵o̵=̵n̵u̵m̵[̲h̲0̲1̲,̲ ̲h̲0̲2̲,̲ ̲h̲1̲2̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲0̲1̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲0̲2̲,̲ ̲s̲h̲o̲w̲ ̲(̲M̲)̲.̲z̲e̲r̲o̲ ̲=̲ ̲n̲u̲m̲ M 0 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3506.payloadPair3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.carryBase3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.carryActive3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.carryZero3506' depends on axioms: [propext, Classical.choice, Quot.sound]

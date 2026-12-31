@@ -1,0 +1,19 @@
+research/atg/continuation/C3505_C3512/A3505/TrackPatch3505.lean:77:63: warning: This simp argument is unused:
+  hMark
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵r̵a̵c̵k̵P̵a̵t̵c̵h̵3̵5̵0̵5̵,̵w̵r̵i̵t̵e̵D̵i̵g̵i̵t̵s̵3̵5̵0̵5̵,̵p̵a̵t̵c̵h̵S̵c̵r̵a̵t̵c̵h̵3̵4̵6̵8̵,̵s̵h̵o̵w̵[̲t̲r̲a̲c̲k̲P̲a̲t̲c̲h̲3̲5̲0̲5̲,̲ ̲w̲r̲i̲t̲e̲D̲i̲g̲i̲t̲s̲3̲5̲0̲5̲,̲ ̲p̲a̲t̲c̲h̲S̲c̲r̲a̲t̲c̲h̲3̲4̲6̲8̲,̲ ̲s̲h̲o̲w̲ num M 0̵=̵A̵.̵z̵e̵r̵o̵0̲ ̲=̲ ̲A̲.̲z̲e̲r̲o̲ by rfl, h̵e̵0̵0̵,̵h̵e̵0̵1̵,̵h̵e̵0̵2̵,̵h̵e̵0̵n̵,̵h̵e̵1̵0̵,̵h̵e̵1̵1̵,̵h̵e̵1̵2̵,̵h̵e̵1̵n̵,̵h̵e̵2̵0̵,̵h̵e̵2̵1̵,̵h̵e̵2̵2̵,̵h̵e̵2̵n̵,̵h̵M̵a̵r̵k̵]̵h̲e̲0̲0̲,̲ ̲h̲e̲0̲1̲,̲
+  ̲ ̲ ̲ ̲h̲e̲0̲2̲,̲ ̲h̲e̲0̲n̲,̲ ̲h̲e̲1̲0̲,̲ ̲h̲e̲1̲1̲,̲ ̲h̲e̲1̲2̲,̲ ̲h̲e̲1̲n̲,̲ ̲h̲e̲2̲0̲,̲ ̲h̲e̲2̲1̲,̲ ̲h̲e̲2̲2̲,̲ ̲h̲e̲2̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3505_C3512/A3505/TrackPatch3505.lean:78:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.A3505.positionEq3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchOther3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchQuery3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchStay3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchDigits3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchOtherTrack3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.trackPatchOutside3505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3505.applyTrackPatch3505' depends on axioms: [propext, Classical.choice, Quot.sound]

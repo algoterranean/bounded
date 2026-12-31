@@ -1,0 +1,1 @@
+'ATG.PAResearch.L3506.carryPivot3506' depends on axioms: [propext, Classical.choice, Quot.sound]

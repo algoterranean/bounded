@@ -1,0 +1,8 @@
+'G3510.standard_model_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.some_forward_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.some_backward_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.all_forward_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.all_backward_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.model_some_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.model_all_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sharp_test_model' depends on axioms: [propext, Classical.choice, Quot.sound]

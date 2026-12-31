@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3508.writeSeekCap3508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3508.actualOneWrite3508' depends on axioms: [propext, Classical.choice, Quot.sound]

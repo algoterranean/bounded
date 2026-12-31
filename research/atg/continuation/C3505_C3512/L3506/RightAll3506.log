@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3506.rightAll3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.rightExit3506' depends on axioms: [propext, Classical.choice, Quot.sound]

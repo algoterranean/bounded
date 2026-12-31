@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3506.carryAll3506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3506.carryAllZero3506' depends on axioms: [propext, Classical.choice, Quot.sound]

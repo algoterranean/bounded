@@ -1,0 +1,4 @@
+'G3510.closeAll_elim' depends on axioms: [propext, Quot.sound]
+'G3510.closed_open_iff' depends on axioms: [propext, Quot.sound]
+'G3510.universal_sharp_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.universal_sharp_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

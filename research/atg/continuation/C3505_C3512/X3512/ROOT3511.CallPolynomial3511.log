@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3511.twoPowNumeral3511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3511.callPolynomial3511' depends on axioms: [propext, Classical.choice, Quot.sound]
