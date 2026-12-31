@@ -1,0 +1,33 @@
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:35: warning: unused variable `mx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:38: warning: unused variable `K`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:40: warning: unused variable `U`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:42: warning: unused variable `r`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:44: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:27:46: warning: unused variable `B`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:60:66: warning: This simp argument is unused:
+  dynWr
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵d̵y̵n̵W̵r̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3489_C3496/A3489/CleanStep3489.lean:61:65: warning: This simp argument is unused:
+  dynWr
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵d̵y̵n̵W̵r̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3489.cleanStep3489' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3490.hugeExact3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.hugeAppExact3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.unsafeExact3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.leastUnsafe3490' depends on axioms: [propext, Classical.choice, Quot.sound]

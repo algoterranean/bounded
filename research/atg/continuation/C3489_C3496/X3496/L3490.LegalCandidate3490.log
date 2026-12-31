@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3490.validRange3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.legalCandidate3490' depends on axioms: [propext, Classical.choice, Quot.sound]

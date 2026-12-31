@@ -1,0 +1,6 @@
+'G3494.D_signed' does not depend on any axioms
+'G3494.signed_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.shift_eval' depends on axioms: [propext, Quot.sound]
+'G3494.valChallenge_exact' depends on axioms: [propext, Quot.sound]
+'G3494.signed_formula_exact' depends on axioms: [propext, Quot.sound]
+'G3494.binary_signed_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

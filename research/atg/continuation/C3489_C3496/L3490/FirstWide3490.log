@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3490.nameBoundTokenLength3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.wideExact3490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3490.firstWide3490' depends on axioms: [propext, Classical.choice, Quot.sound]

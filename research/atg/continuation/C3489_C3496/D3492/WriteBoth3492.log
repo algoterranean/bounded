@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3489_C3496/D3492/WriteBoth3492.lean:34:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3492.actualWritePair3492' depends on axioms: [propext, Classical.choice, Quot.sound]

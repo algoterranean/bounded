@@ -1,0 +1,4 @@
+'G3494.noHit_exact' does not depend on any axioms
+'G3494.firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.crop_to_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.minimal_clock' depends on axioms: [propext, Classical.choice, Quot.sound]

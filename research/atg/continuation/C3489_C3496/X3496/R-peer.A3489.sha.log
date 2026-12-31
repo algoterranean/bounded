@@ -1,0 +1,16 @@
+NOTE.md: OK
+replay.sh: OK
+controls.py: OK
+controls.log: OK
+CleanRows3489.lean: OK
+CleanRows3489.log: OK
+CleanStep3489.lean: OK
+CleanStep3489.log: OK
+ScanClean3489.lean: OK
+ScanClean3489.log: OK
+CleanSyntax3489.lean: OK
+CleanSyntax3489.log: OK
+CleanInduct3489.lean: OK
+CleanInduct3489.log: OK
+FullClean3489.lean: OK
+FullClean3489.log: OK

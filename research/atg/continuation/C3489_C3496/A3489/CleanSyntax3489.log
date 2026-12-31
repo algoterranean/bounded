@@ -1,0 +1,10 @@
+research/atg/continuation/C3489_C3496/A3489/CleanSyntax3489.lean:51:11: warning: This simp argument is unused:
+  Arithmetic.teval
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3489.scratchKeepExact3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.cleanDirectExact3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.cleanDirectFrame3489' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3489.findBound3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.cleanRows3489' depends on axioms: [propext, Classical.choice, Quot.sound]

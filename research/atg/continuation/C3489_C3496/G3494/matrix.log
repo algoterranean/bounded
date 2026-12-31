@@ -1,0 +1,18 @@
+research/atg/continuation/C3489_C3496/G3494/ReceiptMatrix3494.lean:36:44: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [subNEnv, ̲evalTerm, ̲nRec, ̲ns, ̲push, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3489_C3496/G3494/ReceiptMatrix3494.lean:46:45: warning: This simp argument is unused:
+  ATGPaperIIIModEntail.evalNatTerm_generic
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵u̵b̵N̵E̵n̵v̵,̵e̵v̵a̵l̵T̵e̵r̵m̵,̵n̵R̵e̵c̵,̵n̵s̵,̵p̵u̵s̵h̵,̵h̵0̵,̵A̵T̵G̵P̵a̵p̵e̵r̵I̵I̵I̵M̵o̵d̵E̵n̵t̵a̵i̵l̵.̵e̵v̵a̵l̵N̵a̵t̵T̵e̵r̵m̵_̵g̵e̵n̵e̵r̵i̵c̵]̵[̲s̲u̲b̲N̲E̲n̲v̲,̲ ̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲n̲R̲e̲c̲,̲ ̲n̲s̲,̲ ̲p̲u̲s̲h̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3494.signedMatrix_exact' depends on axioms: [propext, Quot.sound]
+'G3494.matrixFull_exact' depends on axioms: [propext, Quot.sound]
+'G3494.matrix_D_exact' depends on axioms: [propext, Quot.sound]
+'G3494.binary_matrix_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

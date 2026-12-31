@@ -1,0 +1,18 @@
+research/atg/continuation/C3489_C3496/A3489/ScanClean3489.lean:94:33: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵v̵3̵4̵8̵9̵,̵w̵i̵p̵e̵V̵3̵4̵8̵9̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲w̲v̲3̲4̲8̲9̲,̲ ̲w̲i̲p̲e̲V̲3̲4̲8̲9̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3489_C3496/A3489/ScanClean3489.lean:118:50: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵v̵3̵4̵8̵9̵,̵w̵i̵p̵e̵V̵3̵4̵8̵9̵,̵f̵v̵3̵4̵8̵9̵,̵f̵u̵l̵l̵V̵3̵4̵8̵9̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲w̲v̲3̲4̲8̲9̲,̲ ̲w̲i̲p̲e̲V̲3̲4̲8̲9̲,̲ ̲f̲v̲3̲4̲8̲9̲,̲ ̲f̲u̲l̲l̲V̲3̲4̲8̲9̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3489.findAdvance3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.wipeAdvance3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.turnWipe3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.wipeOrigin3489' depends on axioms: [propext, Classical.choice, Quot.sound]

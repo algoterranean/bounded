@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3489_C3496/D3492/ReadAcc3492.lean:30:50: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.D3492.prefixAccBound3492' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.D3492.slotAtBound3492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3492.slotRead3492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3492.slotNext3492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3492.accFive3492' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3492.writeCore3492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3492.actualWriteDigit3492' depends on axioms: [propext, Classical.choice, Quot.sound]

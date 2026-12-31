@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3492.actualChooseDest3492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3492.actualChooseStep3492' depends on axioms: [propext, Classical.choice, Quot.sound]

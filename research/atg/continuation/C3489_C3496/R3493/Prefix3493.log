@@ -1,0 +1,9 @@
+'ATG.R3493.extend_prefix' does not depend on any axioms
+'ATG.R3493.reach_zero' does not depend on any axioms
+'ATG.R3493.reach_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3493.reach_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3493.max_prefix_blocks' depends on axioms: [propext]
+'ATG.R3493.max_excludes_actual_val' depends on axioms: [propext, Quot.sound]
+'ATG.R3493.max_excludes_actual_er' depends on axioms: [propext, Quot.sound]
+'ATG.R3493.bracket_step' depends on axioms: [propext, Quot.sound]
+'ATG.R3493.adjacent_max' depends on axioms: [propext, Quot.sound]

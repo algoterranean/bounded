@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3491.actualSourceFirst3491' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3491.firstPredecessor3491' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3491.lastDestination3491' depends on axioms: [propext, Classical.choice, Quot.sound]

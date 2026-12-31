@@ -1,0 +1,2 @@
+actual arbitrary-width legal candidate phase: 7296 cases {'YES': 1311, 'short': 3111, 'miss': 2320, 'oversize': 554} 1541608 physical rows
+successful preceding clauses before reject: 11226 in-range preceding literals before short: 5250

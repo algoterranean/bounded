@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3495.sourceWindow3495' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3495.extractedSourceWindow3495' depends on axioms: [propext, Classical.choice, Quot.sound]

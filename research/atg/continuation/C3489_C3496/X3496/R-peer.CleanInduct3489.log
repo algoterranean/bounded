@@ -1,0 +1,18 @@
+research/atg/continuation/C3489_C3496/A3489/CleanInduct3489.lean:47:59: warning: This simp argument is unused:
+  cleanEnv3489
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵i̵n̵d̵M̵a̵p̵3̵4̵8̵9̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵e̵n̵v̵T̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵c̵l̵e̵a̵n̵E̵n̵v̵3̵4̵8̵9̵]̵[̲f̲i̲n̲d̲M̲a̲p̲3̲4̲8̲9̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲e̲n̲v̲T̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3489_C3496/A3489/CleanInduct3489.lean:71:59: warning: This simp argument is unused:
+  cleanEnv3489
+
+Hint: Omit it from the simp argument list.
+  simp only [̵w̵i̵p̵e̵M̵a̵p̵3̵4̵8̵9̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵e̵n̵v̵T̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵c̵l̵e̵a̵n̵E̵n̵v̵3̵4̵8̵9̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵f̵e̵v̵a̵l̵]̵[̲w̲i̲p̲e̲M̲a̲p̲3̲4̲8̲9̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲e̲n̲v̲T̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲f̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3489.findExact3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.wipeExact3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.findAll3489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3489.wipeAll3489' depends on axioms: [propext, Classical.choice, Quot.sound]

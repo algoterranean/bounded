@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3489_C3496/D3492/ReadLow3484.lean:44:154: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3484.lowNextBound3484' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3484.readLow3484' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3484.actualReadHit3484' depends on axioms: [propext, Classical.choice, Quot.sound]

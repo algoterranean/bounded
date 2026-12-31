@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3495.wholeBudgetPays3495' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3495.compiledPositiveReceipt3495' depends on axioms: [propext, Classical.choice, Quot.sound]

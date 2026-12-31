@@ -1,0 +1,6 @@
+'G3494.firstClock_exact' depends on axioms: [propext, Quot.sound]
+'G3494.earliest_upto_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.earliestFull_exact' depends on axioms: [propext, Quot.sound]
+'G3494.earliestUpTo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.earliest_D_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3494.binary_earliest_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
