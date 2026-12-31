@@ -1,0 +1,3 @@
+'G3510.paidCheck_exact3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidCheck_standard3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidCheck_model3606' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.Z3603.rowActEnd3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.rowActBound3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.physicalStrokeAddr3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.physicalStrokeLowAddr3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.physicalActionAddr3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.physicalUnaryLayout3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.physicalActionLayout3603' depends on axioms: [propext, Classical.choice, Quot.sound]

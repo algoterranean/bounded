@@ -1,0 +1,4 @@
+'G3510.split_semantics3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.noFalse_exact3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.paidSplit_equiv3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_paid_split3606' depends on axioms: [propext, Classical.choice, Quot.sound]

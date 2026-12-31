@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3603.stateEraseVStart3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.stateEraseVPatch3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.stateEraseReify3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.stateEraseRepack3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.actualStateErase3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.actualOldStateErase3603' depends on axioms: [propext, Classical.choice, Quot.sound]

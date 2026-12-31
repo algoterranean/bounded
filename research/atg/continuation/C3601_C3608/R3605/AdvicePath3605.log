@@ -1,0 +1,4 @@
+'R3605.correct_feasible' depends on axioms: [propext]
+'R3605.feasible_eq_or_smaller' depends on axioms: [propext]
+'R3605.strict_irrefl' does not depend on any axioms
+'R3605.roster_max_correct' depends on axioms: [propext]

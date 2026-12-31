@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3604.actualCutRounds3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.actualFinalSelected3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.finalReject3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.finalZeroActive3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.finalZeroClear3604' depends on axioms: [propext, Classical.choice, Quot.sound]

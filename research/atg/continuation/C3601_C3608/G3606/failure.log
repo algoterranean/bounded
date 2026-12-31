@@ -1,0 +1,4 @@
+'G3510.falseNO_exact3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.negD_failure3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.total_baseline_failure3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.certified_falseNO3606' depends on axioms: [propext, Classical.choice, Quot.sound]

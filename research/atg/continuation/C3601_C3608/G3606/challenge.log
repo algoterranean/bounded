@@ -1,0 +1,1 @@
+'G3510.canonical_check3606' depends on axioms: [propext, Classical.choice, Quot.sound]

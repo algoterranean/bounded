@@ -1,0 +1,5 @@
+'G3510.checkLaw_standard3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.localLaws_true3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.local_check3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.local_no3606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.local_paid_split3606' depends on axioms: [propext, Classical.choice, Quot.sound]

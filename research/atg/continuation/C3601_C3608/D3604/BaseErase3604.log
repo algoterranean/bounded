@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3604.actualBaseSelected3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.baseEraseExact3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.baseEraseAdvance3604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.allBaseErase3604' depends on axioms: [propext, Classical.choice, Quot.sound]

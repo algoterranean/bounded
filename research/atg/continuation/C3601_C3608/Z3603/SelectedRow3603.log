@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3603.selectedRowTimeExact3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.selectedPrepCode3603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3603.actualSelectedRow3603' depends on axioms: [propext, Classical.choice, Quot.sound]
