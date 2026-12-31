@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3257_C3264/L3261/CropStep3261.lean:14:60: warning: unused variable `hZ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3261.headWithin3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropRead3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropWork3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropNextState3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropNextInput3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropLiveStep3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.cropStep3261' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+actual repeated-key reversal vs passing fresh key, same code and first NO, same second YES full trace/clock [(1, True, False), (0, False, True)] q 7 elapsed 7 rank raw bits 38655

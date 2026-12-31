@@ -1,0 +1,7 @@
+integer robust budgets 1200
+merged actual ST 5 designated bad [] extracted good [0, 1, 2, 3, 4] rank residual budget 20 slack 0
+merged actual ST 5 designated bad [0] extracted good [1, 2, 3, 4] rank residual budget 21 slack 1
+merged actual ST 5 designated bad [1, 3] extracted good [0, 2, 4] rank residual budget 22 slack 2
+merged actual ST 5 designated bad [0, 1, 3] extracted good [2, 4] rank residual budget 23 slack 3
+mixed constant actual matrix [[0, 1, 1], [1, 0, 1], [1, 1, 1]] local counts [8, 8, 8, 8, 8] [8, 8, 10, 8, 8] good blocks [0, 1, 2, 3, 4] global count 40 residual 20 slack 0
+actual native empty SAT merged (432, 432, 448) nonzero 1647 factors 736 good [0, 2] residual 289 slack 1

@@ -1,0 +1,4 @@
+'ATG.InternalTrace3259.all_no_feasible' does not depend on any axioms
+'ATG.InternalTrace3259.max_exact' depends on axioms: [propext]
+'ATG.InternalTrace3259.exact_is_feasible' does not depend on any axioms
+'ATG.InternalTrace3259.exact_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]

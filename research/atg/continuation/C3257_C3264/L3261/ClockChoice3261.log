@@ -1,0 +1,5 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3257_C3264/L3261/ClockChoice3261.lean:20:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L3261.clippedClock3261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3261.actualClockChoice3261' depends on axioms: [propext, Classical.choice, Quot.sound]

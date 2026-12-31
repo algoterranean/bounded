@@ -1,0 +1,4 @@
+'ROOT3263.selectorDecides' does not depend on any axioms
+'ROOT3263.signedPullback' does not depend on any axioms
+'ROOT3263.cutFailure' does not depend on any axioms
+'ROOT3263.proofBound' depends on axioms: [propext, Quot.sound]

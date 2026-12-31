@@ -1,0 +1,4 @@
+'A3262.pivot_killed' does not depend on any axioms
+'A3262.block_budget' depends on axioms: [propext, Quot.sound]
+'A3262.schur_scalar' depends on axioms: [propext]
+'A3262.no_extra_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

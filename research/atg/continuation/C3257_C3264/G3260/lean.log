@@ -1,0 +1,6 @@
+'ATG.OneWay3260.source_lift' does not depend on any axioms
+'ATG.OneWay3260.strict_alternative' does not depend on any axioms
+'ATG.OneWay3260.negative_forces_mismatch' does not depend on any axioms
+'ATG.OneWay3260.coordinate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.OneWay3260.label_separation' does not depend on any axioms
+'ATG.OneWay3260.parity_perm' depends on axioms: [propext]
