@@ -1,0 +1,6 @@
+research/atg/continuation/C3609_C3616/Z3611/BlockFrames3611.lean:16:23: warning: unused variable `N`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3611.blockReify3611' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3611.blockRepack3611' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3611.blockChainShift3611' depends on axioms: [propext, Classical.choice, Quot.sound]

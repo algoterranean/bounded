@@ -1,0 +1,20 @@
+research/atg/continuation/C3609_C3616/L3610/ReentryFull3610.lean:44:10: warning: This simp argument is unused:
+  reentryHead3610
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵e̵e̵n̵t̵r̵y̵H̵e̵a̵d̵3̵6̵1̵0̵,̵r̵e̵e̵n̵t̵r̵y̵C̵e̵l̵l̵3̵6̵1̵0̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵[̲r̲e̲e̲n̲t̲r̲y̲C̲e̲l̲l̲3̲6̲1̲0̲,̲ ̲n̲u̲m̲E̲q̲3̲3̲7̲0̲ A P̵,̵s̵h̵o̵w̵ ̵j̵≠̵4̵P̲,̲ ̲s̲h̲o̲w̲ ̲j̲ ̲≠̲ ̲4̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3378.entryMeasureReentry3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.candidateFromReentry3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3394.widthReentryCoverage3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.readyFromReentry3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.spentFrameExit3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.flagCandidateLive3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.flagCandidateStep3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3609_C3616/L3610/ReentryFull3610.lean:605:45: warning: unused variable `width`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3554.clearCandidateEntry3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateAdvance3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateExit3610' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3611.actualRewindCode3611' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual rewind table rows 1944 state-block runs 270 skipped rows 12960 block transitions 235332 actual live rewind runs 653 rewind transitions 860778

@@ -1,0 +1,11 @@
+# C3617–3624
+
+Primary ordinary P vs NP independence/unprovability from bare PV₁ or stronger under credible minimal premises. No BRCP or variants, PaidEscape, ordinary unary-hull D, public push/README or denied-action retry.
+
+L3618: from materialized ReentryFull3610, prove actual internally many state7 candidate erasures then tape3 width erase (state9→11→13), cap restoration/inputback and genuine state3 reentry. Already four arbitrary measured-entry endpoints and six spent/local erase endpoints; no need repeat.
+Z3619: use verified Z3611 code rewind and physical block packet. Split full block recurrence into elapsed arithmetic, one-step actual block skip and internal induction separately; previous aggregate draft unverified. Then actual history/macro recurrence.
+D3620: complete actual release frame after D3604 if the existing role is available and permitted; if unavailable, record blocker and continue other independent work. No denied-A retry.
+R3621: use G3606 false-NO exact and R3613 output-sensitive diagonal to find a genuinely credible premise excluding arbitrary finite refuter, not another restricted-runtime normalization. Consider constructive separations prior art and modern unconditional SAT upper bounds with real physical receipt cost. If no plausible route, document exact obstruction and switch to meaningful independence theorem rather than proliferating variants.
+G3622: G3614 closed actual bare proof soundness through PIND and sharp successor induction; pursue actual bare PV derivation of the concrete checkLaw3606/fiberLaw3598 or other proof-source transport still missing. Soundness in UOpen does not suffice for converse.
+ROOT3623: direct conventional D route primary. Useful independent target: finish ROOT3615's physically paid variable-extension sparse PC/NS checker and formula/encoding scope, ensure arbitrary finite extension cannot evade the C3159/3175 proof-transfer independence. This is a finite, targeted representation-robustness task, not a geometric variant program. User values meaningful other independence, but no claims beyond exact theorem.
+X3624: audit, private Markdown/Lean source/manifest/backup, outcome to ChatGPT. Continue until user explicitly pauses.

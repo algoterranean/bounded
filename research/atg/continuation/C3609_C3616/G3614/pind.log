@@ -1,0 +1,8 @@
+'G3510.headMap_exact3614' depends on axioms: [propext, Quot.sound]
+'G3510.half_value3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.boundaryLaw_exact3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.boundaryLaw_standard3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.pind_UOpen3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.axioms_UOpen3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.proof_sound_UOpen3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.closed_sound_UOpen3614' depends on axioms: [propext, Classical.choice, Quot.sound]

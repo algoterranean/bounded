@@ -1,0 +1,12 @@
+research/atg/continuation/C3609_C3616/ROOT3615/FieldDescent3615.lean:133:46: warning: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ROOT3615.proj_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.proj_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.ns_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.pc_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.pc_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.coordinate_recombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.normalized_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.pc_descends_any_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3615.ns_descends_any_field' depends on axioms: [propext, Classical.choice, Quot.sound]

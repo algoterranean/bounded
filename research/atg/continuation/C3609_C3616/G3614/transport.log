@@ -1,0 +1,8 @@
+'G3510.UOpen_standard3614' depends on axioms: [propext, Quot.sound]
+'G3510.bare_positive_split3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bare_negative_failure3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bare_negative_total3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.positive_model_no_bare_negative3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.negative_model_no_bare_positive3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bare_independent_from_models3614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.bare_independent_reverse_models3614' depends on axioms: [propext, Classical.choice, Quot.sound]

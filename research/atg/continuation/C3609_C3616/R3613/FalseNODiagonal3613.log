@@ -1,0 +1,5 @@
+'R3613.choose_sound' depends on axioms: [propext]
+'R3613.self_reply' depends on axioms: [propext]
+'R3613.false_no_needs_late' depends on axioms: [propext]
+'R3613.budget_power' depends on axioms: [propext, Quot.sound]
+'R3613.minimum_time' depends on axioms: [propext, Quot.sound]
