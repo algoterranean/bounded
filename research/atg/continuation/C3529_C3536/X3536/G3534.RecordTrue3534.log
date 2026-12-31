@@ -1,0 +1,19 @@
+research/atg/continuation/C3529_C3536/G3534/RecordTrue3534.lean:35:49: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [recN, ̲terminalNums, ̲subNEnv, ̲evalTerm, ̲h0̵,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3529_C3536/G3534/RecordTrue3534.lean:47:36: warning: This simp argument is unused:
+  evalTerm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵g̵r̵e̵e̵R̵e̵c̵,̵E̵v̵a̵l̵,̵r̵e̵c̵_̵e̵v̵a̵l̵,̵e̵v̵a̵l̵T̵e̵r̵m̵]̵[̲a̲g̲r̲e̲e̲R̲e̲c̲,̲ ̲E̲v̲a̲l̲,̲ ̲r̲e̲c̲_̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3510.rec_eval' depends on axioms: [propext, Quot.sound]
+'G3510.agreeRec_exact' depends on axioms: [propext, Quot.sound]
+'G3510.agreeRec_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_open_record_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_open_clocked_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

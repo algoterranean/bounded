@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3535.roundPotential3535' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3535.budgetExact3535' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3535.cumulativeRoundBudget3535' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+research/atg/continuation/C3529_C3536/G3534/NormalizeTrue3534.lean:17:5: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3510.normalizeCode_exact' depends on axioms: [propext]
+'G3510.normTester_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.compileNorm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.closedNorm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.normalized_matrix_D_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+# ROOT3535 — correct expanded-program source and amortized divider time
+
+ExpandedSource3535: two clean Lean checks. receiptStatic3535 extracts literal native search static correctness from an actual positiveSearchReceiptD3428, by restricting the original static formula's environments. expandedSource3535 chooses ONE fixed *expanded numeric index p* for the native search code whose output is guaranteed by the actual all-input PAtoAllSearch3521. It ties expansion and receipt to the SAME q,b,e while R is the rank certificate. No confusion of historical e with O's expanded payload. The generic assumption is totality of expansion on actual well-formed static code, not assumed physical release. No statement yet that O loads or runs p correctly.
+
+RoundBudget3535: three clean Lean checks. Given genuine PA DivRel(x,m,y,r), m≥2, a native division round with elapsed ≤3x+3y+5 satisfies cost+9y≤9x+5. Literal PA induction over the internally represented quotient and physical elapsed sequences gives total divide cost ≤9x_initial+5h, without any external standard-length induction or an enormous unary power. This is a conditional arithmetic budget for represented physical phase increments; not yet an arbitrary-model proof that native divider rounds have these costs. D3532 separately materializes and tests the actual native integrated wrapper.
+
+No new conventional P versus NP independence claim.
+
+ActualIndex3535 adds three clean checks: instantiate the preceding expansion totality with Z3531 actualExpanded3531 (actual internally represented marked payload, exact row bits/addresses). Thus the fixed expanded-index source condition is fully discharged, not only abstract. actualExpandedEquiv3535 leaves *only the specified physical release, soundness and reverse cap compiler hypotheses* visible; in particular it does not assert O equivalence yet.

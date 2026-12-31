@@ -1,0 +1,15 @@
+research/atg/continuation/C3529_C3536/G3534/CanonicalV03534.lean:93:43: warning: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [̵x̵,̵s̵h̵o̵w̵ ̵¬̵k̵+̵k̵<̵k̵[̲x̲,̲ ̲s̲h̲o̲w̲ ̲¬̲k̲ ̲+̲ ̲k̲ ̲<̲ ̲k̲ from by o̵m̵e̵g̵a̵,̵d̵i̵f̵_̵n̵e̵g̵,̵l̵t̵_̵i̵r̵r̵e̵f̵l̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵o̲m̲e̲g̲a̲,̲ ̲l̲t̲_̲i̲r̲r̲e̲f̲l̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3510.boundC_dom' depends on axioms: [propext, Quot.sound]
+'G3510.mapC_dom' depends on axioms: [propext, Quot.sound]
+'G3510.numMapJ_exact' depends on axioms: [propext, Quot.sound]
+'G3510.strMapJ_exact' depends on axioms: [propext, Quot.sound]
+'G3510.canonical_comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonical_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_open_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_open_binary_offset_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3530.capPrefixLeft3530' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3530.capPrefixRight3530' depends on axioms: [propext, Classical.choice, Quot.sound]

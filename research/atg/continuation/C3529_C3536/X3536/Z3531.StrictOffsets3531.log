@@ -1,0 +1,7 @@
+'ATG.PAResearch.Z3531.offsetStepStrict3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offStrictExact3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offsetsStrict3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offsetsMono3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offCoverExact3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offsetsCover3531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3531.offsetsUniqueInterval3531' depends on axioms: [propext, Classical.choice, Quot.sound]

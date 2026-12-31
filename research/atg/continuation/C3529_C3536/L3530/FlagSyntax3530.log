@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3529_C3536/L3530/FlagSyntax3530.lean:60:89: warning: This simp argument is unused:
+  sc
+
+Hint: Omit it from the simp argument list.
+  simp only [bitD_internal E H Q, ̲flagCellExact3530 A P, ̲Arithmetic.teval, ̲nTermEval3101 A P,̵s̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3530.flagHeadExact3530' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3530.flagCellExact3530' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3530.flagExact3530' depends on axioms: [propext, Classical.choice, Quot.sound]

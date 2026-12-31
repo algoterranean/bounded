@@ -1,0 +1,21 @@
+h 1 states 22 materialized rows 21384
+h 2 states 28 materialized rows 27216
+h 3 states 34 materialized rows 33048
+h 4 states 40 materialized rows 38880
+D3524 actual native stage cut controls 508 max physical elapsed 28144
+degree 1 states 22 literal indexed rows 21384
+degree 2 states 28 literal indexed rows 27216
+degree 3 states 34 literal indexed rows 33048
+degree 4 states 40 literal indexed rows 38880
+degree 5 states 46 literal indexed rows 44712
+degree 6 states 52 literal indexed rows 50544
+degree 7 states 58 literal indexed rows 56376
+rectangular cut source conjugacy 272160
+fixed O 2202 init2 2 f_before 91 fb_START 3 redirect 1296
+integrated degrees 1 states 2224 rows 2161728 bits 73500978 SHA 6b86b58ef50e93f0cf571c66efdfc0433ac83085046c1b6b64b8ab7fcd8e6c26
+blank-init integrated 0 YES elapsed 43
+blank-init integrated 1 NO elapsed 482
+blank-init integrated 1 NO elapsed 482
+blank-init integrated 15 YES elapsed 518
+blank-init integrated 15 YES elapsed 1008
+integrated stage ready controls 35

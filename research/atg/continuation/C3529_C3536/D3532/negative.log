@@ -1,0 +1,8 @@
+h 1 states 22 materialized rows 21384
+h 2 states 28 materialized rows 27216
+h 3 states 34 materialized rows 33048
+h 4 states 40 materialized rows 38880
+D3524 actual native stage cut controls 508 max physical elapsed 28144
+fixed O 2202 init2 2 f_before 91 fb_START 3 redirect 1296
+integrated degrees 1 states 2224 rows 2161728 bits 73500978 SHA 6b86b58ef50e93f0cf571c66efdfc0433ac83085046c1b6b64b8ab7fcd8e6c26
+blank-init legal negative cutoff 6 NO elapsed 8296 stage entries [(3, 1), (200, 2), (514, 3), (968, 4), (1604, 5), (2434, 6), (3482, 7), (4768, 8), (6339, 9), (8205, 10)]

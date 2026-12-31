@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3530.flagQuietSegment3530' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3530.spentFlag3530' depends on axioms: [propext, Classical.choice, Quot.sound]

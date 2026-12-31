@@ -1,0 +1,3 @@
+actual hardwired codes 12 dense code bits 3376884 elapsed physical 174 trace bits 72198 physical clock bits 954 timely signed checks 20 late clocks rejected 4 Bad fixed SAT witness 13
+binary exponent pay parameter cases 48 max physical degree bits 4097
+fixed tag-source states 69 dense code bits 1945043 actual taut inputs 7 YES-only physical elapsed 812 trace bits 2521326 clock bits 4109 timely clocks 11 pure late clocks 3
