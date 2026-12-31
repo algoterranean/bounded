@@ -1,0 +1,3 @@
+actual finite raw dictionary 10 positive 5 code bits 1832287 complete degree1 Q checks 60 truncated rejects 10 total elapsed 147
+scrubbed actual native intermediate checkpoint row 7 true packed bit index 1979 same header initial terminal clock True hidden bits [1, 0] actual Q checks 2
+explicit predecessor length/cap budget comparisons 90

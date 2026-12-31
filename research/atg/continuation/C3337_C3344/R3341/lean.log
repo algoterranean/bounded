@@ -1,0 +1,7 @@
+'R3341.acc_pow' does not depend on any axioms
+'R3341.multiplyCost_mono' does not depend on any axioms
+'R3341.initCost_bound' depends on axioms: [propext, Quot.sound]
+'R3341.elapsed_bound' depends on axioms: [propext, Quot.sound]
+'R3341.tick_frozen' depends on axioms: [propext]
+'R3341.halted_stays' depends on axioms: [propext]
+'R3341.cap_sign_valid' does not depend on any axioms

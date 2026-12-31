@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3338.stageSumExact3338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3338.stageSum3338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3338.fullStageBudget3338' depends on axioms: [propext, Classical.choice, Quot.sound]

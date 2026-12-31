@@ -1,0 +1,7 @@
+actual blank-init timed wrapper h 1 states 29 bits 761107 sha b6fc806ac842cb4e656e828527a2827ec45700564a820ff9e544664fb933955a
+actual full positive Q raw/time/trace/clock 15 224 770331 676
+actual blank-init timed wrapper h 2 states 41 bits 1115899 sha b601300bd35389d19aa2f56027b7eccc1168b960a746a8cc0e8d97c7b7845b97
+actual blank-init timed wrapper h 3 states 43 bits 1170333 sha 70d332ac7f947b55df0bf8193ffbf087932e20c1f24339fa235f9c103fd78c3f
+blank-init exact time/sign/cap/scrub native controls 93
+actual cleaned false NO same raw/time; Q invalid challenge pass true challenge fail 15 224
+generic four-active finite table wrapped in actual five-native code 41 1115899 8f304f9c0fe573e7a6cce24007b24bd066586cc5b44b6cd60284ed69b92067fd controls 15

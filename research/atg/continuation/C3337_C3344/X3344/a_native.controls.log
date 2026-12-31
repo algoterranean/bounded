@@ -1,0 +1,9 @@
+actual native W_e code/source states/target states/bits/hash 1 31440 30591122 3072e7a412da050747ab4c769105cfb0d40be41ce8777945a0ce5bc8aebdb607 raw/witness/queries/elapsed 36 [0, 0, 0] 3 1849 Val True
+actual native W_e code/source states/target states/bits/hash 1 31440 30591122 6791d13607df78f6dadd3ce907c1a4ed7fa76e314903a790bf587b4dc4a460ba raw/witness/queries/elapsed 33 [1, 1] 2 1462 Val True
+actual native W_e code/source states/target states/bits/hash 1 31440 30591122 3072e7a412da050747ab4c769105cfb0d40be41ce8777945a0ce5bc8aebdb607 raw/witness/queries/elapsed 15 [0] 1 549 Val False
+actual native W_e code/source states/target states/bits/hash 1 31440 30591122 3072e7a412da050747ab4c769105cfb0d40be41ce8777945a0ce5bc8aebdb607 raw/witness/queries/elapsed 0 [] 0 10 Val True
+mixed source raw length 54
+actual native W_e code/source states/target states/bits/hash 4 225896 244193578 fc358a414c12b1d45730c25f357c20d65353ed266f09ac9345c67d3892daf0b7 raw/witness/queries/elapsed 54 [0, 1] 2 246060 Val True
+actual mixed child independent source sign and brute Val 0 True 71
+actual mixed child independent source sign and brute Val 1 False 89
+EXIT=0

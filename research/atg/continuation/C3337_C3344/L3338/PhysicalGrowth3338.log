@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3338.twoMarkerGrowth3338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3338.overwriteRight3338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3338.overwriteLeft3338' depends on axioms: [propext, Classical.choice, Quot.sound]

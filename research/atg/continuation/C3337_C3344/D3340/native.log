@@ -1,0 +1,5 @@
+query-source mode 0 compiled states/rows 22128 796608
+query-source mode 1 compiled states/rows 3380 121680
+actual independently parsed query-simulator native marked code bits 2923702
+query-source mode 2 compiled states/rows 10156 365616
+actual query data/metadata physical comparisons 18 source steps 76 completed cleanup 12 live prefixes 6 max target elapsed 11113

@@ -1,0 +1,7 @@
+'ATG.Virtual3340.left_symbol' does not depend on any axioms
+'ATG.Virtual3340.right_symbol' does not depend on any axioms
+'ATG.Virtual3340.data_symbol' does not depend on any axioms
+'ATG.Virtual3340.virtual_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Virtual3340.stays_in_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Virtual3340.rewind_to_offset' depends on axioms: [propext, Quot.sound]
+'ATG.Virtual3340.chosen_bit' does not depend on any axioms

@@ -1,0 +1,6 @@
+'A3337.strokes_len' depends on axioms: [propext, Quot.sound]
+'A3337.unit_len' depends on axioms: [propext, Quot.sound]
+'A3337.flip_negative' depends on axioms: [propext]
+'A3337.query_length_bound' depends on axioms: [propext, Quot.sound]
+'A3337.greedy_step' does not depend on any axioms
+EXIT=0

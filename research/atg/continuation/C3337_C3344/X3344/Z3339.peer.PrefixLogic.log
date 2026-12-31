@@ -1,0 +1,7 @@
+'ATG.PAResearch.Z3339.validRaw_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.validD_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.maxD_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.checkD_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.agreeD_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.prefixValD_exact3339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3339.agree_succ3339' depends on axioms: [propext, Classical.choice, Quot.sound]

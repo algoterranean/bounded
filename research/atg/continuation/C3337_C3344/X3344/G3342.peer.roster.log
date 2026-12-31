@@ -1,0 +1,4 @@
+'G3342.correctSignPass' does not depend on any axioms
+'G3342.actualFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3342.rosterTeacher' depends on axioms: [propext]
+'G3342.dictionaryClock' depends on axioms: [propext, Quot.sound]
