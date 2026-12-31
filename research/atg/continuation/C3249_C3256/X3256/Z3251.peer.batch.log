@@ -1,0 +1,3 @@
+'ATG.BatchMax3251.repair_prefix' does not depend on any axioms
+'ATG.BatchMax3251.max_no_repair' does not depend on any axioms
+'ATG.BatchMax3251.add_missing' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,31 @@
+==== StaticKeep3253
+'ATG.PAResearch.L3253.rankOffset3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.rankLocalKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.fullCodeKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.staticKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== GridKeep3253
+'ATG.PAResearch.L3253.gridState3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridInput3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridHead3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridCell3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridShape3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridInit3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== StepKeep3253
+'ATG.PAResearch.L3253.gridStep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== InitialGrid3253
+'ATG.PAResearch.L3253.initialGrid3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== LiveGood3253
+'ATG.PAResearch.L3253.liveGood3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== FreezeGood3253
+'ATG.PAResearch.L3253.copyShape3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.freezeGood3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== PrefixFormula3253
+'ATG.PAResearch.L3253.prefixExact3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== PrefixInduct3253
+'ATG.PAResearch.L3253.prefixStart3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixAdvance3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixDExact3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixTotal3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.actualTraceTotal3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+==== VariableBound3253
+'ATG.PAResearch.L3253.variableBoundTrace3253' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ROOT3255.reciprocalBernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3255.defectEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3255.powIncrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3255.residualBudget' depends on axioms: [propext, Quot.sound]
+'ROOT3255.oneGoodBlock' depends on axioms: [propext, Classical.choice, Quot.sound]

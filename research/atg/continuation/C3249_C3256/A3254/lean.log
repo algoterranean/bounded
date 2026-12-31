@@ -1,0 +1,7 @@
+'A3254.add_res' does not depend on any axioms
+'A3254.mul_res' does not depend on any axioms
+'A3254.eq_res' does not depend on any axioms
+'A3254.const_res' does not depend on any axioms
+'A3254.xor_cancel' does not depend on any axioms
+'A3254.bool_guard' does not depend on any axioms
+'A3254.final_residual' depends on axioms: [propext, Quot.sound]

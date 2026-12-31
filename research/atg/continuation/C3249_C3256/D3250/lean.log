@@ -1,0 +1,4 @@
+'ATG.Rigidity3250.edit_card_lower' depends on axioms: [propext, Quot.sound]
+'ATG.Rigidity3250.pinned_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Rigidity3250.pure_projection' depends on axioms: [propext]
+'ATG.Rigidity3250.changed_not_retained' does not depend on any axioms

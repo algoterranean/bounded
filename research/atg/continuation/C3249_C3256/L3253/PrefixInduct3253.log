@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3253.prefixStart3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixAdvance3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixDExact3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.prefixTotal3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.actualTraceTotal3253' depends on axioms: [propext, Classical.choice, Quot.sound]

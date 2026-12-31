@@ -1,0 +1,6 @@
+'ATG.Mass3252.terminal_gap' depends on axioms: [propext, Quot.sound]
+'ATG.Mass3252.prefix_extension' depends on axioms: [propext]
+'ATG.Mass3252.prefix_stop' depends on axioms: [propext, Quot.sound]
+'ATG.Mass3252.predictor_advantage' depends on axioms: [propext, Quot.sound]
+'ATG.Mass3252.failed_conjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mass3252.sole_mismatch' depends on axioms: [propext]

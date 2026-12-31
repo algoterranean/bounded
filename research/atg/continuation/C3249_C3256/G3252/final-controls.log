@@ -1,0 +1,8 @@
+actual block student 4 1 max probes 5 selected trace length 2 terminal/continue mass 3 1 slice gap 1 prediction correct 3 of 4
+actual block student 4 2 max probes 5 selected trace length 5 terminal/continue mass 2 0 slice gap 1 prediction correct 3 of 4
+actual block student 4 3 max probes 5 selected trace length 5 terminal/continue mass 2 0 slice gap 1 prediction correct 3 of 4
+actual block student 5 1 max probes 6 selected trace length 3 terminal/continue mass 2 0 slice gap 1 prediction correct 3 of 4
+actual block student 5 2 max probes 6 selected trace length 6 terminal/continue mass 2 0 slice gap 1 prediction correct 3 of 4
+actual block student 5 3 max probes 6 selected trace length 6 terminal/continue mass 2 0 slice gap 1 prediction correct 3 of 4
+native cases 6 genuine passing block Q 66 actual prefix-table predictor evaluations 24 max overlap 1
+actual sole-coordinate sensitivity and proper deletion Val 192

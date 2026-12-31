@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3253.rankOffset3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.rankLocalKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.fullCodeKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.staticKeep3253' depends on axioms: [propext, Classical.choice, Quot.sound]

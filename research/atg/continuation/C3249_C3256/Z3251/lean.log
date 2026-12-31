@@ -1,0 +1,8 @@
+'ATG.BranchScore3251.super_sum' depends on axioms: [propext, Quot.sound]
+'ATG.BranchScore3251.truth_exists' does not depend on any axioms
+'ATG.BranchScore3251.all_true_feasible' does not depend on any axioms
+'ATG.BranchScore3251.realize_pair' does not depend on any axioms
+'ATG.BranchScore3251.truthful_feasible' does not depend on any axioms
+'ATG.BranchScore3251.truth_greater' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.BranchScore3251.scores_strict' does not depend on any axioms
+'ATG.BranchScore3251.strict_levels' depends on axioms: [propext, Quot.sound]

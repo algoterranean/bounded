@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3253.copyShape3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.freezeGood3253' depends on axioms: [propext, Classical.choice, Quot.sound]

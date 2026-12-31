@@ -1,0 +1,8 @@
+research/atg/continuation/C3249_C3256/R3249/Boundary3249.lean:39:5: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Boundary3249.threshold_adjacent' depends on axioms: [propext, Quot.sound]
+'ATG.Boundary3249.maximal_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary3249.midpoint_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary3249.midpoint_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary3249.midpoint_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

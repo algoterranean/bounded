@@ -1,0 +1,5 @@
+literal rank update 0 n 152 k 253 cell 140 ground SAT True
+literal rank update 6 n 178 k 297 cell 164 ground SAT False
+literal rank update 15 n 261 k 437 cell 242 ground SAT True
+literal rank update 30 n 300 k 503 cell 278 ground SAT False
+guard packets, actual k+1 upper CP, wrong update reject, Val roundtrip [4, 4, 4, 2]

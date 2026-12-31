@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3253.gridState3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridInput3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridHead3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridCell3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridShape3253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3253.gridInit3253' depends on axioms: [propext, Classical.choice, Quot.sound]

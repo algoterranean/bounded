@@ -1,0 +1,4 @@
+actual powered projection 15 2 225 source factors 529 projected 328 merged matrix quotient 16 solutions 2
+actual powered projection 15 2 225 source factors 531 projected 330 merged matrix quotient 16 solutions 2
+exact padding inequalities, actual powers/mixed, removed terms, extracted solutions 600 2 402 4
+actual native SAT j1 wrapper 152 253 projected 245 quotient 96 Val ()

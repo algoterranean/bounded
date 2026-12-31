@@ -1,0 +1,3 @@
+actual raw truth tables 138 SAT queries 1207 some count-max wrong 29 all count-max wrong 4
+strict wrong max [((0, 1, 1), 3, 4)] truthful lex max ((1, 0, 0), 4, 5)
+actual adaptive batch truth types 64 valid branch profiles 810 lex maximum truthful controls 64 total SAT queries 1591

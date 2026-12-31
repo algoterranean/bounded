@@ -1,0 +1,5 @@
+literal 0 n 152 k 253 d 149 canonical (96, 53, 17, 74, (), 0, 0)
+mixed CP [('cross-core-block', 149, 244, 2), ('derivative-residual', 87, 158, 0), ('equalizer', 245, 246, 2)] result (95, 53, 17, 80, (), 0, 0)
+literal 15 n 261 k 437 d 258 canonical (143, 115, 37, 160, (1,), 0, 0)
+mixed CP [('cross-core-block', 258, 421, 2), ('derivative-residual', 146, 267, 0), ('equalizer', 422, 423, 2)] result (142, 115, 37, 166, (1,), 0, 0)
+four actual minimal CP audits, two mixed witnesses
