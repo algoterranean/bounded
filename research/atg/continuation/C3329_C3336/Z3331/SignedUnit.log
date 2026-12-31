@@ -1,0 +1,6 @@
+'PaperI.PrefixReverse.Z3331.signedUnitGrammar3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.signedUnitLiteral3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.signedUnitHit3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.literal_no_delimiter3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.clause_open3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.clause_close3331' depends on axioms: [propext, Classical.choice, Quot.sound]

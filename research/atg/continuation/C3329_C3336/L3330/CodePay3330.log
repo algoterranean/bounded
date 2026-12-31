@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3330.markedNumericLength3330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3330.candidateCodePaid3330' depends on axioms: [propext, Classical.choice, Quot.sound]

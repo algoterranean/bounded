@@ -1,0 +1,8 @@
+'G3334.replayStep' does not depend on any axioms
+'G3334.readyComplete' depends on axioms: [propext, Quot.sound]
+'G3334.negativeCertificate' depends on axioms: [propext, Quot.sound]
+'G3334.weakNegativeCertificate' does not depend on any axioms
+'G3334.sizeBound' depends on axioms: [propext, Quot.sound]
+'G3334.taggedTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3334.taggedSound' does not depend on any axioms
+'G3334.canonicalCounter' does not depend on any axioms

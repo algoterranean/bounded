@@ -1,0 +1,13 @@
+CodePay3330.lean: OK
+NumericLengthReplay3330.lean: OK
+PhysicalClock3330.lean: OK
+PhysicalToken3330.lean: OK
+CodePay3330.log: OK
+NumericLengthReplay3330.log: OK
+PhysicalClock3330.log: OK
+PhysicalToken3330.log: OK
+controls.log: OK
+NOTE.md: OK
+controls.py: OK
+replay.sh: OK
+object-hashes.txt: OK

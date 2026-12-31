@@ -1,0 +1,7 @@
+'PaperI.PrefixReverse.Z3331.shifted_block3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.append_block3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.old_window3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.new_window3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.append_grammar3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.append_owners3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

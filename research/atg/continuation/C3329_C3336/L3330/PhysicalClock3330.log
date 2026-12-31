@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3330.preserveRight3330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3330.chosenWork3330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3330.blankLeft3330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3330.consumeRight3330' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+native cleaned timed verdict pair width 1 raw length 15 same time,clock bits,virtual trace checks (33, 103, 1279)
+native cleaned timed verdict pair width 2 raw length 33 same time,clock bits,virtual trace checks (69, 211, 2783)
+native cleaned timed verdict pair width 3 raw length 54 same time,clock bits,virtual trace checks (111, 337, 4463)
+native six cleaned transcripts; total t,clock payload,virtual trace bit checks [426, 1302, 17050]
+huge virtual clock pointer checks 12

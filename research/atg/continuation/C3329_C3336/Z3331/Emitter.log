@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3331.emitD_exact3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3331.signed_code_bound3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3331.physical_emit3331' depends on axioms: [propext, Classical.choice, Quot.sound]

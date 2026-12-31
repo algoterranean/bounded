@@ -1,0 +1,8 @@
+'PaperI.PrefixReverse.Z3331.literal_congr3331' does not depend on any axioms
+'PaperI.PrefixReverse.Z3331.hit_congr3331' does not depend on any axioms
+'PaperI.PrefixReverse.Z3331.clause_bound3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.names_append3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.hits_append3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.maxName_append3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.maxName_unique3331' does not depend on any axioms
+EXIT=0

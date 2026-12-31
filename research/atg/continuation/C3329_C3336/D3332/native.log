@@ -1,0 +1,6 @@
+compiled actual source mode 1 running states 3567 native rows 128412
+actual materialized marked two-work code bits 3085457 native parser and run 1
+compiled actual source mode 2 running states 3378 native rows 121608
+compiled actual source mode 3 running states 7377 native rows 265572
+compiled actual source mode 4 running states 3397 native rows 122292
+actual source/compiled physical trace comparisons 12 sim steps 33 max host elapsed 4348

@@ -1,0 +1,6 @@
+'R3333.rows_len' depends on axioms: [propext, Quot.sound]
+'R3333.row_bit' depends on axioms: [propext, Quot.sound]
+'R3333.clock_payload_bit' depends on axioms: [propext, Quot.sound]
+'R3333.clock_marker' depends on axioms: [propext, Quot.sound]
+'R3333.clean_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3333.cover_signs' depends on axioms: [propext, Quot.sound]

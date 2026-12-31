@@ -1,0 +1,6 @@
+'PaperI.PrefixReverse.Z3331.clause_window_positive3331' does not depend on any axioms
+'PaperI.PrefixReverse.Z3331.clause_window_open_global3331' does not depend on any axioms
+'PaperI.PrefixReverse.Z3331.clause_window_close_global3331' does not depend on any axioms
+'PaperI.PrefixReverse.Z3331.clause_window_inside_open3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.clause_same_start3331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperI.PrefixReverse.Z3331.clause_owner_unique3331' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+actual fixed A3326 clock/start/back all scan rows 2916 state ids (0, 1, 2, 3)
+actual clock microstage physical cap/count/slot tests 105
+actual code read/low selected all scan rows and two-read controls 2916 4

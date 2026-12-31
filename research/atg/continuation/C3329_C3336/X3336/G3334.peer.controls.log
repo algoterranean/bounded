@@ -1,0 +1,3 @@
+tagged guaranteed-positive native source formulas 84 SAT 44 UNSAT 40
+actual tagged Val assignments checked 4384 valid adaptive completed transcripts 312 corrupt second receipts rejected 312 sources with genuinely varied second query 52
+canonical-only dependence: 2 actual valid witnesses give opposite decisions on same positive raw input; local replay insufficient

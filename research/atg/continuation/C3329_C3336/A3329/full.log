@@ -1,0 +1,9 @@
+actual integrated O fixed states/rows/bits/SHA 2202 2140344 72773900 cb46ee958ad1344cf65a33b18c774cc25b3839f17f75a32a128e5bb03ed7c691
+integrated raw length/sign/stages/candidate launches/elapsed 0 True 1 0 15
+integrated raw length/sign/stages/candidate launches/elapsed 1 False 3 3 375
+integrated raw length/sign/stages/candidate launches/elapsed 1 False 3 3 375
+integrated raw length/sign/stages/candidate launches/elapsed 15 True 3 3 691
+integrated raw length/sign/stages/candidate launches/elapsed 15 True 2 1 311
+integrated raw length/sign/stages/candidate launches/elapsed 24 True 2 1 395
+integrated raw length/sign/stages/candidate launches/elapsed 33 True 6 15 3724
+integrated genuine legal negative prefix steps/sign 250000 still live

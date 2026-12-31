@@ -1,0 +1,3 @@
+fixed bounded exhaustive native table 184 178848 5365626 7b1e5051859159b6f5c41d971be5dd2f5974a795600e65c23c61b6326189ad43
+actual bounded exhaustive controls 174 {'CONTINUE': 107, 'YES': 51, 'EXHAUSTED': 16} max physical elapsed 19728
+all short raw bodies through five bits 63 exhausted negatives 62 validated positives 1

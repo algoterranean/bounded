@@ -1,0 +1,7 @@
+'A3329.payload_lt' depends on axioms: [propext, Quot.sound]
+'A3329.index_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3329.stage_admission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3329.count_words' depends on axioms: [propext, Quot.sound]
+'A3329.restore_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3329.next_stage' depends on axioms: [propext, Quot.sound]
+EXIT=0
