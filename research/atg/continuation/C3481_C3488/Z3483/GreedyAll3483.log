@@ -1,0 +1,1 @@
+'ATG.PAResearch.Z3483.actualPaidGreedyAll3483' depends on axioms: [propext, Classical.choice, Quot.sound]

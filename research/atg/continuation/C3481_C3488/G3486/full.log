@@ -1,0 +1,4 @@
+'G3486.evalTerm_extend' depends on axioms: [propext]
+'G3486.extend_push' depends on axioms: [propext, Quot.sound]
+'G3486.bounded_magnitude_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.big_bounded_paid' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+actual arbitrary short raw verifier 15345 cases 1 YES 15344 carry 52949 rows
+actual first short literal width=0..16 306 carry 13770 rows
+actual next candidate arithmetic 502 cases 466 increment 28 grow 8 exhaustion 3148 rows

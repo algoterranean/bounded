@@ -1,0 +1,4 @@
+actual random cases 220 positive 91 negative 129 width stages 236 resolution pairs 23 records 21 proved prefix flips 68
+actual odd-parity fixtures 8 SAT profile 0, UNSAT profile 3, deletion-Horn lower 32
+actual failed narrow stage rejected; width2 recovers valid witness
+actual connected clique fixtures 6 primal and incidence clique minor order 12 SAT 0/UNSAT 3

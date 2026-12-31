@@ -1,0 +1,33 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3481_C3488/G3486/PaidTransport3486.lean:33:32: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3481_C3488/G3486/PaidTransport3486.lean:34:28: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵]̵[̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3481_C3488/G3486/PaidTransport3486.lean:34:30: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵1̵,̵h̵2̵]̵[̲h̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3486.paid_by_length' depends on axioms: [propext]
+'G3486.extend_pair' depends on axioms: [propext, Quot.sound]
+'G3486.extend_terminal' depends on axioms: [propext, Quot.sound]
+'G3486.extend_clock' depends on axioms: [propext, Quot.sound]
+'G3486.static_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.record_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.clock_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.big_marked_iff' depends on axioms: [propext]
+'G3486.ordinary_sat_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.valid_code_absolute' depends on axioms: [propext, Quot.sound]
+'G3486.clocked_terminal_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3486.degree_paid_by_actual_clock' depends on axioms: [propext]

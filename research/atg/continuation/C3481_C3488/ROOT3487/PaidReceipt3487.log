@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3487.greedyFinalHorizonPays3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.fromPaidPacket3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.paidEndReceipt3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.paidLoopReceipt3487' depends on axioms: [propext, Classical.choice, Quot.sound]

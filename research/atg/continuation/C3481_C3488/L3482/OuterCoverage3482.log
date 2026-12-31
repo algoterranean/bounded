@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3482.beforeOuterExact3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.coveredOuterExact3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.coverOuterExact3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.outerPrefixCovered3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.outerCovered3482' depends on axioms: [propext, Classical.choice, Quot.sound]

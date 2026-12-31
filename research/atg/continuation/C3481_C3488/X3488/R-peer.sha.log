@@ -1,0 +1,14 @@
+CoreReceipt3487.lean: OK
+GreedyReceipt3487.lean: OK
+PaidReceipt3487.lean: OK
+RoundInduct3487.lean: OK
+RoundInvariant3487.lean: OK
+CoreReceipt3487.log: OK
+GreedyReceipt3487.log: OK
+PaidReceipt3487.log: OK
+RoundInduct3487.log: OK
+RoundInvariant3487.log: OK
+controls.log: OK
+controls.py: OK
+NOTE.md: OK
+replay.sh: OK

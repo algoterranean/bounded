@@ -1,0 +1,6 @@
+research/atg/continuation/C3481_C3488/Z3483/GreedyPaidReturn3483.lean:25:32: warning: unused variable `F`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3483.unitRawLengthAdd3483' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3483.nextRoundGap3483' depends on axioms: [propext]
+'ATG.PAResearch.Z3483.greedyPaidStep3483' depends on axioms: [propext, Classical.choice, Quot.sound]

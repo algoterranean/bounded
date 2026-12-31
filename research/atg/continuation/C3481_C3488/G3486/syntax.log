@@ -1,0 +1,5 @@
+'G3486.mag_lift' depends on axioms: [propext, Quot.sound]
+'G3486.mag_bind' depends on axioms: [propext, Quot.sound]
+'G3486.magTerm_exact' depends on axioms: [propext, Quot.sound]
+'G3486.magBound_exact' depends on axioms: [propext, Quot.sound]
+'G3486.magCompile_exact' depends on axioms: [propext, Quot.sound]

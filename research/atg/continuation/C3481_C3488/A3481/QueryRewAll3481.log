@@ -1,0 +1,24 @@
+research/atg/continuation/C3481_C3488/A3481/QueryRewAll3481.lean:41:60: warning: This simp argument is unused:
+  coeffTExact3356 A P
+
+Hint: Omit it from the simp argument list.
+  simp only [̵q̵r̵e̵w̵A̵l̵l̵M̵a̵p̵3̵4̵8̵1̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵e̵n̵v̵T̵,̵A̵r̵i̵t̵h̵m̵e̵t̵i̵c̵.̵t̵e̵v̵a̵l̵,̵c̵o̵e̵f̵f̵T̵E̵x̵a̵c̵t̵3̵3̵5̵6̵ ̵A̵ ̵P̵,̵q̵r̵e̵w̵E̵n̵v̵3̵4̵8̵1̵,̵c̵a̵l̵l̵O̵u̵t̵E̵n̵v̵3̵4̵7̵1̵]̵[̲q̲r̲e̲w̲A̲l̲l̲M̲a̲p̲3̲4̲8̲1̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲e̲n̲v̲T̲,̲ ̲A̲r̲i̲t̲h̲m̲e̲t̲i̲c̲.̲t̲e̲v̲a̲l̲,̲ ̲q̲r̲e̲w̲E̲n̲v̲3̲4̲8̲1̲,̲ ̲c̲a̲l̲l̲O̲u̲t̲E̲n̲v̲3̲4̲7̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3481_C3488/A3481/QueryRewAll3481.lean:41:80: warning: This simp argument is unused:
+  qrewEnv3481
+
+Hint: Omit it from the simp argument list.
+  simp only [qrewAllMap3481, ̲Arithmetic.envT, ̲Arithmetic.teval, ̲coeffTExact3356 A P,q̵r̵e̵w̵E̵n̵v̵3̵4̵8̵1̵,̵ ̲callOutEnv3471]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3481_C3488/A3481/QueryRewAll3481.lean:41:92: warning: This simp argument is unused:
+  callOutEnv3471
+
+Hint: Omit it from the simp argument list.
+  simp only [qrewAllMap3481, ̲Arithmetic.envT, ̲Arithmetic.teval, ̲coeffTExact3356 A P, ̲qrewEnv3481,̵c̵a̵l̵l̵O̵u̵t̵E̵n̵v̵3̵4̵7̵1̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3481.qrewExact3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.qrewAll3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.qrewMarkerFrame3481' depends on axioms: [propext, Classical.choice, Quot.sound]

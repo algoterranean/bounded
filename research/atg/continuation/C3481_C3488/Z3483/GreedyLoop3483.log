@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3483.greedyLoopExact3483' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3483.greedyLoop3483' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3483.greedyBudgetBase3483' depends on axioms: [propext, Classical.choice, Quot.sound]

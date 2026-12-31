@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3481_C3488/L3482/RejectRewind3482.lean:19:53: warning: unused variable `dst`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3482.rejectRewindAdvance3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.rejectRewindAll3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.rejectRewindExit3482' depends on axioms: [propext, Classical.choice, Quot.sound]

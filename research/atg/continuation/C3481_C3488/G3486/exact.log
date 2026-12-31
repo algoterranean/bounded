@@ -1,0 +1,4 @@
+'G3486.small_paid_order' depends on axioms: [propext]
+'G3486.magnitude_D_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3486.marked_one_of_elementary' depends on axioms: [propext]
+'G3486.magnitude_D_equiv_v0' depends on axioms: [propext, Classical.choice, Quot.sound]

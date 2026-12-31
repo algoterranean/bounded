@@ -1,0 +1,4 @@
+'ATG.R3485.along_append' depends on axioms: [propext]
+'ATG.R3485.walk_path' depends on axioms: [propext]
+'ATG.R3485.walk_along' depends on axioms: [propext]
+'ATG.R3485.chosenOne_excludesEarlier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3481_C3488/D3484/ColumnSeek3484.lean:62:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3484.seekExact3484' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3484.actualColumnSeek3484' depends on axioms: [propext, Classical.choice, Quot.sound]

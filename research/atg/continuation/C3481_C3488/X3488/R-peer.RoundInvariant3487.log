@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3487.roundStateDExact3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.roundExistsDExact3487' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,39 @@
+'NativeERSound2537.res_sound' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.extend_new' depends on axioms: [propext, Quot.sound]
+'NativeERSound2537.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.refutation_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.native_open_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeERSound2537.checkRaw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.histER_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.semanticVerify_ER' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.histER_excludes_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.sign_positive' depends on axioms: [propext]
+'ATG.R3477.sign_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.sign_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3465_C3472/R3469/Backdoor3469.lean:150:35: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵r̵e̵m̵o̵v̵e̵H̵i̵t̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵f̵i̵l̵t̵e̵r̵,̵ ̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]̵s̲i̲m̲p̲ ̲[̲r̲e̲m̲o̲v̲e̲H̲i̲t̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲f̲i̲l̲t̲e̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.R3469.restriction_correct' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.restriction_horn' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.cover_iff_deletionHorn' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.uncovered_branch' depends on axioms: [propext]
+'ATG.R3469.coverSearch_sound' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.coverSearch_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3469.actual_backdoor_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3469.dense_lit' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.dense_raw_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3469.exact_residual_to_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3469.guarded_source_backdoor' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.guarded_raw_parser' depends on axioms: [propext, Quot.sound]
+'ATG.R3469.backdoor_append' depends on axioms: [propext]
+'ATG.R3469.exact_append_bits' depends on axioms: [propext]
+'ATG.R3469.horn_head_forced' depends on axioms: [propext]
+'ATG.R3469.horn_negative_trigger' depends on axioms: [propext]
+'ATG.R3469.horn_forward_add' depends on axioms: [propext]
+'ATG.R3469.closed_true_set_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3469.closed_true_set_actual_val' depends on axioms: [propext, Classical.choice, Quot.sound]

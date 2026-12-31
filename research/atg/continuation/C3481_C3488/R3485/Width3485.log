@@ -1,0 +1,9 @@
+'ATG.R3485.saturation_complete' does not depend on any axioms
+'ATG.R3485.empty_detected' depends on axioms: [propext, Quot.sound]
+'ATG.R3485.prefix_extend' depends on axioms: [propext, Quot.sound]
+'ATG.R3485.residual_sat_of_prefixAgrees' depends on axioms: [propext, Quot.sound]
+'ATG.R3485.actual_prefix_proof_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3485.no_false_prefix_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3485.walk_exact' depends on axioms: [propext]
+'ATG.R3485.coverage_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3485.actual_covered_walk' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3487.greedyEndReceiptFromFrame3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.greedyEndReceipt3487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3487.greedyInductReceipt3487' depends on axioms: [propext, Classical.choice, Quot.sound]

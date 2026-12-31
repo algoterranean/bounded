@@ -1,0 +1,6 @@
+'G3486.marked_exists_v0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3486.full_degree_paid' depends on axioms: [propext]
+'G3486.full_tdec_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3486.marked_full_sem' does not depend on any axioms
+'G3486.full_formula_sem' depends on axioms: [propext, Quot.sound]
+'G3486.full_magnitude_closed_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

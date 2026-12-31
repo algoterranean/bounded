@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3481.originOrdinalBound3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.originLeftReturn3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.originRewCore3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.originRewStep3481' depends on axioms: [propext, Classical.choice, Quot.sound]

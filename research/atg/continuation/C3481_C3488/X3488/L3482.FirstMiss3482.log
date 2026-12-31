@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3482.rawHitPrefix3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.badExact3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.beforeBadExact3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.leastMiss3482' depends on axioms: [propext, Classical.choice, Quot.sound]

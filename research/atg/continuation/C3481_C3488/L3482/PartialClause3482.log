@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3482.partialLiteralFrame3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.shortCost3482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3482.shortPrefixBudget3482' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+research/atg/continuation/C3481_C3488/A3481/QueryReturn3481.lean:81:12: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵ ̵at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3481.qrewMarkerReturn3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.actualQrewReturn3481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3481.returnZeroRebound3481' depends on axioms: [propext, Classical.choice, Quot.sound]
