@@ -1,0 +1,21 @@
+# C3617–3624 synthesis
+
+86 distinct principal Lean checks, 57 independently replayed or root checked. L3618 15, Z3619 10, D3620 2, R3621 9, G3622 38, ROOT3623 12. Clean ordinary Lean axioms, no sorryAx. Conventional P vs NP independence under credible minimal assumptions remains unresolved. No user-requested pause, public push, README change or revival of paused BRCP/PaidEscape/unary-hull route.
+
+## Actual proof-theory milestone
+
+G3622 proves in the literal historical bare PV proof calculus (actual Derives constructors, not merely UOpen semantics) that same-time canonical baseline zero forces answer a=0. The actual deferred checker is provably equivalent to the lifted canonical baseline conjoined with the reconstructed native changed-w checker. Consequently checkLaw3606 has a bare derivation **iff** the precise conditional real-sign identity B→[rawW↔(F=0∨a≠0∨¬Val(F,w))] has a bare derivation. The proof uses exact intrinsic substitution and propositional rules, with no new axioms. The other remaining computational law is cross-time functionality paidTimeUniqueLaw3590, not the broader full positive witness fiber. This is a genuine reduction of missing proof obligations in the original ordinary D presentation, not a proof of the two missing laws or a model satisfying opposite truth.
+
+## ATG representation-robustness
+
+R3621 generalizes last cycle's dimension-free descent to arbitrary vector-space coefficient PC/PCR: replace coefficient multiplication by independently chosen binary linear operators per parent line, permit any nonzero embedded base direction and any nonzero constant vector at terminal. Projection to scalar GF2 PC/PCR yields no new distinct monomials, no degree increase and polynomial DAG size independent of ambient dimension. Captures same-equation noncommutative matrix coefficients with central variables; for ring reduction require the precise hypotheses in R3621, not a claim about arbitrary noncommutative IPS. 9 checked local kernels, 40 explicit vector proof controls. The same geometric full-to-sparse transfer independence survives this enlarged sparse proof format (external checker/model argument), not conventional P vs NP.
+
+ROOT3623 implements an actual paid variable-extension NS/PCR checker for the unchanged rank and Boolean/PCR equations, exact physically represented irreducible binary polynomial modulus, field arithmetic, explicit monomials and line checks. Native verification and deterministic projection back to the binary checker: nine NS and eight PCR full packet fixtures, including the genuine old rank-split F4 proof lifted/descended, and seven C3159/C3175 actual families with 14,572 exact coordinate/Boolean/complement specialization rows. Lean checks formal sequence inference, lift/descent and distinct monomial support preservation (12 endpoints). No full Lean bit-parser/model proof; the published lower bound and same prior cut argument are external. The prior Grigoriev–Hirsch succinct/sparse gap is not novel; explicit tensor families and representation-robust transfer are the contribution under study.
+
+## PA actual machine
+
+L3618 verifies arbitrary internal-width candidate cleanup from actual spent state5 through state9 (width+2 elapsed, every partial row, preserving stationary tapes while in state7), then exact measured-width tape rewind through state11, preserving the measured tape. Actual state11 erase, cap restore and input rewind remain. 
+Z3619 completes actual arbitrary internally many source-state blocks in a single original history (exact elapsed start+N+offset(36N), correct heads, no abstract body-provider premise), plus real target selection, clock+block and selected original source action value. Native source macro controls match. Whole source-action motion adapter / actual source history induction remains.
+D3620 completes actual successful release after zero quotient from the known round frame: 2m+4 elapsed, blank scratch lanes0..3 and reset heads, preserved input and stage lane4. Remaining integrate with actualCutRounds and finalReject, reserve arithmetic, preparation and static table pack.
+
+The next loop returns direct D to priority and completes targeted PA glue; no general field/ring variation program.

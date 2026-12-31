@@ -1,0 +1,6 @@
+'G3510.deferred_map3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_shape3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_emit3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_maps3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_time3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.liftedB_shape3622' depends on axioms: [propext, Classical.choice, Quot.sound]

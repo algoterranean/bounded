@@ -1,0 +1,5 @@
+'G3510.sameTime_no_model3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.timeLaws_true3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_no3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_check3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_paid_split3622' depends on axioms: [propext, Classical.choice, Quot.sound]

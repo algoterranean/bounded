@@ -1,0 +1,5 @@
+# D3620 — full literal successful release after the actual cutoff rounds
+
+Exact reconstructed Release3620.lean SHA ddf591edd37447da321fd350a9f53a9e0894ee2a76f254f802112aa0da5a8dca. Both author-replayed releaseTime3620 and actualRelease3620 prove arbitrary PA model arithmetic and physical composition from round state0 with zero quotient, the exact selected-row table packet, supplied valid full W, marked base and initially blank lane3. Real finalZeroActive/Clear, tail echo, base cleanup compose: exact 2m+4 elapsed, scratch lanes0..3 blank/head0, input head and stage lane4 exact raw cells/head preserved, actual target D state. No arbitrary row behavior premise.
+
+Remaining adapter: combine actualCutRounds3604 histories and hThreshold with actualRelease3620 when quotient zero and finalReject3604 for positive quotient NO; exact end from releaseTime3620 and allStageTimeBound3596 plus monotonic reserve. Initial physical preparation and static table pack remain. No full independent solver or independence claim from release. No native controls claimed this cycle.

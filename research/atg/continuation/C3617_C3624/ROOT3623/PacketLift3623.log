@@ -1,0 +1,25 @@
+research/atg/continuation/C3617_C3624/ROOT3623/PacketLift3623.lean:22:31: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3617_C3624/ROOT3623/PacketLift3623.lean:25:54: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hi̵,̵h̵j]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3617_C3624/ROOT3623/PacketLift3623.lean:25:57: warning: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  simp [hi,̵h̵j̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ROOT3623.expected_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.run_lift_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.verify_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.verifyNS_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+vector dimension 1 span ranks [1, 1, 1, 1, 1]
+vector dimension 2 span ranks [2, 2, 2, 2, 2]
+vector dimension 4 span ranks [4, 4, 4, 4, 4]
+vector dimension 8 span ranks [8, 8, 8, 8, 8]
+vector dimension 16 span ranks [15, 13, 10, 16, 15]
+vector dimension 32 span ranks [10, 14, 12, 11, 11]
+vector dimension 64 span ranks [17, 14, 14, 19, 11]
+vector dimension 128 span ranks [19, 14, 11, 18, 12]
+vector proofs 40 scalar DAG lines 26080 scalar monomials 9160 coordinate tests 4914
+matrix left/right actions 512 even residue reductions 720

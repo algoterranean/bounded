@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3619.actualBlockRun3619' depends on axioms: [propext, Classical.choice, Quot.sound]
+actual genuine source/interpreter traces 45 source macro steps 150 state blocks 97 target skipped rows 621 physical transitions 162123

@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3618.measureLive3618' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3618.measureStep3618' depends on axioms: [propext, Classical.choice, Quot.sound]

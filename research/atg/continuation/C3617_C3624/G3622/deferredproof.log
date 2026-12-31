@@ -1,0 +1,6 @@
+'G3510.deferred_form3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.lifted_form3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_base_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_rawW_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.base_rawW_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_split_raw_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]

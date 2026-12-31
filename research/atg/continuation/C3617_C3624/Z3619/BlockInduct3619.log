@@ -1,0 +1,1 @@
+'ATG.PAResearch.Z3619.blockInternalInduct3619' depends on axioms: [propext, Classical.choice, Quot.sound]

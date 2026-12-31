@@ -1,0 +1,5 @@
+'ROOT3623.expected_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.verify_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3623.verifyNS_descend' depends on axioms: [propext, Classical.choice, Quot.sound]

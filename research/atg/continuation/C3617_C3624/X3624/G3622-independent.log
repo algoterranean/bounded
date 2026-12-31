@@ -1,0 +1,24 @@
+research/atg/continuation/C3617_C3624/G3622/NoGuardProof3622.lean:54:6: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3617_C3624/G3622/NoGuardProof3622.lean:55:4: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3510.raw_from_B3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.guard_from_B3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.rawZ_from_BZero3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sameTime_no_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.close_derives3622' depends on axioms: [propext]
+'G3510.closed_sameTime_no_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_sameTime_no_derives3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sameTime_no_model3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.timeLaws_true3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_no3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_check3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.time_paid_split3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_map3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.deferred_shape3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_emit3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_maps3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.zeroW_time3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.liftedB_shape3622' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'G3510.paidCheck_form3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.checkLaw_from_sign3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sign_from_checkLaw3622' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.actual_check_proof_iff3622' depends on axioms: [propext, Classical.choice, Quot.sound]

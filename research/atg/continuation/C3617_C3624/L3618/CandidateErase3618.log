@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3554.clearPrefixExact3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearScanExact3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateAll3610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearSpentCandidate3618' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateAt3618' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateCoverage3618' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3554.clearCandidateQuiet3618' depends on axioms: [propext, Classical.choice, Quot.sound]
