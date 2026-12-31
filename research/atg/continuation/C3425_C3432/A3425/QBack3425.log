@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3425.qBackTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.qBackPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.qBackData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.qBackMarker' depends on axioms: [propext, Classical.choice, Quot.sound]

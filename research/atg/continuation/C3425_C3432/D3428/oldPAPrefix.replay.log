@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3323.prefixD_exact3323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3323.greedy_step3323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3323.invariant_exact3323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3323.greedy_prefix_induction3323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3323.greedy_marked_endpoint3323' depends on axioms: [propext, Classical.choice, Quot.sound]

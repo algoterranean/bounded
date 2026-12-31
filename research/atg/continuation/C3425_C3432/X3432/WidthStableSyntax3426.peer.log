@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3426.widthHeadTExact3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthCellTExact3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.iffDExact3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthStableExact3426' depends on axioms: [propext, Classical.choice, Quot.sound]

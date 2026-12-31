@@ -1,0 +1,15 @@
+research/atg/continuation/C3425_C3432/ROOT3431/QuerySyntax3431.lean:57:146: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [Arithmetic.dand_eval, ̲Arithmetic.feval, ̲pairDExact3356 A P, ̲widthPairExact A P,
+  ̲ ̲ ̲ ̲ ̲Arithmetic.teval, ̲coeffTExact3356 A P, ̲nOneNe A P, ̲if_false,̵t̵r̵u̵e̵_̵a̵n̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.ROOT3431.copyHitExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryMarkerExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.markedPairExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryPairExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryFrameDExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.directQueryFrameExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryFrameExact3431' depends on axioms: [propext, Classical.choice, Quot.sound]

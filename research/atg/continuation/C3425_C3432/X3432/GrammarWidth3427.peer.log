@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3427.semanticGrammarWidth3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.rawHeadWidth3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.compiledGrammarWidth3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.verifierGrammarWidth3427' depends on axioms: [propext, Classical.choice, Quot.sound]

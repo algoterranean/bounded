@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3428.positiveSearchReceiptSound3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.positiveReceiptFunctional3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.positiveReceiptClip3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.positiveReceiptGreedy3428' depends on axioms: [propext, Classical.choice, Quot.sound]

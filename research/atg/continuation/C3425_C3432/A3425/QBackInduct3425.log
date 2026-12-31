@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3425.qBackExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.qBackAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.qBackExit' depends on axioms: [propext, Classical.choice, Quot.sound]

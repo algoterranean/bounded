@@ -1,0 +1,5 @@
+'CutCertificate3429.maximalDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutCertificate3429.tailNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutCertificate3429.certifiedSound' does not depend on any axioms
+'CutCertificate3429.unboundedCertificates' does not depend on any axioms
+'CutCertificate3429.eventualHardCut' depends on axioms: [propext, Classical.choice, Quot.sound]

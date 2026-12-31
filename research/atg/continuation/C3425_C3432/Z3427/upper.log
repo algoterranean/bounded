@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3427.nvInj3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.namePlusTwo3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.strokeBlockOwner3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.strokeBlockUpper3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.maxNameUpper3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.maxNameExact3427' depends on axioms: [propext, Classical.choice, Quot.sound]

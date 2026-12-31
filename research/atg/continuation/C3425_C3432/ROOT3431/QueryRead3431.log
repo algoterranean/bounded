@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3431.queryPayload3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryLeftMarker3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryRightMarker3431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3431.queryBackPayload3431' depends on axioms: [propext, Classical.choice, Quot.sound]

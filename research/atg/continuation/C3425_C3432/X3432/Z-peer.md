@@ -1,0 +1,1 @@
+All 15 Z3427 sealed source checks independently re-elaborated against pinned prerequisite objects; principal query logs match, no sorryAx, standard axioms only. Native rerun byte-identical. Exact original raw grammar maxName iff nonzero maximum stroke length (plus one), no supplied name cap for full grammatical width exit, no-name branch width0. No solver correctness inference.

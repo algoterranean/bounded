@@ -1,0 +1,10 @@
+QDefs3431.lean: OK
+QDefs3431.log: OK
+QuerySyntax3431.lean: OK
+QuerySyntax3431.log: OK
+QueryRead3431.lean: OK
+QueryRead3431.log: OK
+QueryTape3431.lean: OK
+QueryTape3431.log: OK
+NOTE.md: OK
+replay.sh: OK

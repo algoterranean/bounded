@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3426.measuredKeep3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthFrameEcho3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthCap3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthSeal3426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3426.widthRewind3426' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+# A3425 — actual native query initialization after paid width scan
+
+All claims concern the original compiled two-work historical W_e, in an arbitrary literal PA model, using the same actual packed history W and exact code fields. No abstract query construction substitutes for physical execution.
+
+- InputBack3425, BlankSyntax3425, InputInduct3425: exact original state10 left movement and state10→11 delimiter transition; literal PA bit/cell formula for the full width-marked tape; literal induction proves every input-back row and remaining input coordinate. Starting at right sentinel n+1 with genuine width metadata, state11 reached after n+2 moves, input head1, work1 head mx+2, unchanged metadata, scratch and output blank.
+- CopyCells3425, CopyStep3425, CopyInduct3425: exact original raw F bit i at physical work1 index mx+2+i, preserve every other physical cell, exact append/marker operations; literal frame induction from state11 through all internal n copied bits, then writes marker2 and enters state12. After n+1 more transitions input remains at right sentinel n+1, work1 head at mx+1+n; genuine sealed query tape [2,1^mx,2,F bits,2], all other cells blank, scratch untouched, output0. ROOT3431 supplies independently checked QV literal physical frame and exact marker/payload read (not counted here).
+- QBack3425: actual state12 physical original row reads input right sentinel, rewinds over data values0/1, leaves all cells unchanged; at left query marker2 enters state13 without movement. No source decision call inferred.
+- QBackInduct3425: literal PA induction every internal remaining-query head h with k+h=n at physical row start+k; exact complete rewind and marker exit at n+1 transitions. Read premises are only the concrete QV input bit/delimiter equations, established unconditionally by ROOT3431 QueryRead3431.
+
+Native controls: 75 actual full post-width state10→13 setup fixtures (three actual source sizes, empty, all-stroke, random token sequences), 3,117 exact copied-prefix tape checks, 9,426 post-width physical transitions; each actual run asserts exact 3*n+4 elapsed, raw copied bits and markers, unchanged scratch/output and final query-left head. Code uses original random-access Rect literal row parser.
+
+No legal-CNF parser, greedy unit append, simulated arbitrary internal source termination or output completion proved here. This is the entire query initialization phase only; conventional D↔PosFast(O) remains open.
+Replay in order: InputBack3425 BlankSyntax3425 InputInduct3425 CopyCells3425 CopyStep3425 CopyInduct3425 QBack3425 QBackInduct3425. Principal Lean checks: 31, no sorryAx/errors.

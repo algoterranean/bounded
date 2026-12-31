@@ -1,0 +1,10 @@
+research/atg/continuation/C3425_C3432/G3430/LocalIND3430.lean:28:6: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3425_C3432/G3430/LocalIND3430.lean:43:6: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LocalIND3430.signedCommonCap' does not depend on any axioms
+'LocalIND3430.nestedExists' depends on axioms: [propext]
+'LocalIND3430.nestedAll' depends on axioms: [propext]
+'LocalIND3430.guardedInd' does not depend on any axioms

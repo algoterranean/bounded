@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3428.sLenT_exact3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.terminalPayloadBitsExact3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.terminalReadbackExact3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.firstSearchCheckExact3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.receiptValExact3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.positiveSearchReceiptExact3428' depends on axioms: [propext, Classical.choice, Quot.sound]

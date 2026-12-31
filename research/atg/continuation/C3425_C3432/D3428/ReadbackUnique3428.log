@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3428.orderedSearchFirst3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.orderedSearchPayload3428' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3428.searchPayloadFunctional3428' depends on axioms: [propext, Classical.choice, Quot.sound]

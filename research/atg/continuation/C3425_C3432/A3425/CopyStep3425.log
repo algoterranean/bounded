@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3425.copyTable' depends on axioms: [propext]
+'ATG.PAResearch.A3425.sealTable' depends on axioms: [propext]
+'ATG.PAResearch.A3425.copyPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.copyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3425.copySeal' depends on axioms: [propext, Classical.choice, Quot.sound]

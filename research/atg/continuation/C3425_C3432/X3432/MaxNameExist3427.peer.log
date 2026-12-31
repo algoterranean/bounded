@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3427.positiveMaxName3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.positiveMaxIffName3427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3427.zeroMaxIffNoName3427' depends on axioms: [propext, Classical.choice, Quot.sound]
