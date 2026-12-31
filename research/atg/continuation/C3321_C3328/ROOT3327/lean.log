@@ -1,0 +1,5 @@
+'Root3327.compose_exponent' depends on axioms: [propext, Quot.sound]
+'Root3327.enumerate_envelope' depends on axioms: [propext, Quot.sound]
+'Root3327.physical_overhead' depends on axioms: [propext, Quot.sound]
+'Root3327.timely_of_subdegree' depends on axioms: [propext, Quot.sound]
+'Root3327.roster_no_win' does not depend on any axioms

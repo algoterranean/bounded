@@ -1,0 +1,12 @@
+native adaptive reply fixture degree 1 rounds 7 valid 3 clipped clock max 67
+native adaptive reply fixture degree 2 rounds 7 valid 3 clipped clock max 100
+native adaptive reply fixture degree 3 rounds 7 valid 3 clipped clock max 133
+native adaptive reply fixture degree 5 rounds 7 valid 3 clipped clock max 199
+native adaptive reply fixture degree 12 rounds 7 valid 3 clipped clock max 430
+native adaptive reply fixture degree 32 rounds 7 valid 3 clipped clock max 1090
+native adaptive reply fixture degree 64 rounds 7 valid 3 clipped clock max 2146
+native adaptive reply fixture degree 128 rounds 7 valid 3 clipped clock max 4258
+native adaptive reply fixture degree 256 rounds 7 valid 3 clipped clock max 8482
+new native firstRecord/clock/Val checks accepted 27 invalid-Val dummy 36 corrupt rejects 81 actual history-derived candidate changes 6 clock bits 50715 trace bits 472419 code bits 23331
+explicit polynomial dominance checks 66
+economical binary-degree clock comparisons 16929 huge-degree capped comparisons 5

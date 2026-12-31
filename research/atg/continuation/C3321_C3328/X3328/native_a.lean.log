@@ -1,0 +1,8 @@
+'A3326.scan_lt' depends on axioms: [propext, Quot.sound]
+'A3326.state_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3326.token_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3326.invalid_pair' does not depend on any axioms
+'A3326.consume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3326.clock_exhausted' depends on axioms: [propext, Quot.sound]
+'A3326.elapsed_bound' depends on axioms: [propext, Quot.sound]
+EXIT=0

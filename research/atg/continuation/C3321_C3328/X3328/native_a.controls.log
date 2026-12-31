@@ -1,0 +1,4 @@
+literal fixed table states/rows/serialized bits/SHA 1954 1899288 62678460 ff57e6327a6a666eedeae29ac3e95075c4f171564b193300abdb326c2c7ba944
+physical target stage vs direct literal sources tests/YES/sim steps/timeout/wrong witness/max physical elapsed [600, 31, 901, 273, 192] 24565
+malformed literal source code loader rejects 4
+EXIT=0

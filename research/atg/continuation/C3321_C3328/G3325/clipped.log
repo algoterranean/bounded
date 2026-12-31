@@ -1,0 +1,4 @@
+'G3325.cpExact' depends on axioms: [propext, Quot.sound]
+'G3325.cpTest' depends on axioms: [propext, Quot.sound]
+'G3325.cpStable' depends on axioms: [propext, Quot.sound]
+'G3325.cpBudget' depends on axioms: [propext, Quot.sound]

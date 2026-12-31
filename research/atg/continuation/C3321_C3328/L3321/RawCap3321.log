@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3321.rawChoice3321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3321.liveExcludesRaw3321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3321.rawTerminalUnique3321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3321.rawOrdinaryClock3321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3321.rawCapMono3321' depends on axioms: [propext, Classical.choice, Quot.sound]

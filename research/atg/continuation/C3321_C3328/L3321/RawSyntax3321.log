@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3321_C3328/L3321/RawSyntax3321.lean:41:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L3321.rawCapSyntaxExact3321' depends on axioms: [propext, Classical.choice, Quot.sound]

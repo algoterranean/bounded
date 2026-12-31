@@ -1,0 +1,5 @@
+'ATG.Occurrence3324.mapped_lookup' depends on axioms: [propext]
+'ATG.Occurrence3324.clause_agrees' depends on axioms: [propext]
+'ATG.Occurrence3324.eval_agrees' depends on axioms: [propext]
+'ATG.Occurrence3324.cover_eval' depends on axioms: [propext]
+'ATG.Occurrence3324.dense_repack' depends on axioms: [propext]

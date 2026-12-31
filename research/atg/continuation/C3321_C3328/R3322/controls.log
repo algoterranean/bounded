@@ -1,0 +1,8 @@
+native conditional observation fixture width 1 Q/menu/history1/history2 (3, 2, 6223, 30295)
+native conditional observation fixture width 1 Q/menu/history1/history2 (3, 2, 6223, 30295)
+native conditional observation fixture width 2 Q/menu/history1/history2 (3, 4, 23305, 61633)
+native conditional observation fixture width 2 Q/menu/history1/history2 (3, 4, 23305, 61633)
+native conditional observation fixture width 3 Q/menu/history1/history2 (3, 8, 57240, 112200)
+native totals [15, 20, 116296, 296056]
+advice menu budget controls 399
+actual finite projected-bit diagonal controls 12

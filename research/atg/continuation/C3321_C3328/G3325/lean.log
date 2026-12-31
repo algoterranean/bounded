@@ -1,0 +1,8 @@
+'G3325.twicePow' depends on axioms: [propext, Quot.sound]
+'G3325.indexPow' depends on axioms: [propext, Quot.sound]
+'G3325.linearIndexPow' depends on axioms: [propext, Quot.sound]
+'G3325.polyDominated' depends on axioms: [propext, Quot.sound]
+'G3325.elapsedEventually' depends on axioms: [propext, Quot.sound]
+'G3325.clippedSize' depends on axioms: [propext, Quot.sound]
+'G3325.chronoAppend' depends on axioms: [propext]
+'G3325.finiteTeacher' depends on axioms: [propext, Classical.choice, Quot.sound]
