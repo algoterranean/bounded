@@ -1,0 +1,35 @@
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:147:14: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:147:16: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:221:15: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:221:17: warning: unused variable `e`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:221:19: warning: unused variable `v`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:244:13: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/R3461/LengthTaint3461.lean:244:15: warning: unused variable `q`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.R3461.measure_upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.measure_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.measure_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.measure_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.measure_smash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.codeProf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.termProf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.short_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.arbitrary_body_short_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3461.codePoly_exact' depends on axioms: [propext]
+'ATG.R3461.termPoly_exact' depends on axioms: [propext]
+'ATG.R3461.codeTag_exact' depends on axioms: [propext]
+'ATG.R3461.termTag_exact' depends on axioms: [propext]
+'ATG.R3461.static_short_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

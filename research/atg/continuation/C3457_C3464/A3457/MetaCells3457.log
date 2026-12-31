@@ -1,0 +1,24 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/A3457/MetaCells3457.lean:56:0: warning: automatically included section variable(s) unused in theorem `ATG.PAResearch.A3457.countTableZero`:
+  P
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit P in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/A3457/MetaCells3457.lean:58:0: warning: automatically included section variable(s) unused in theorem `ATG.PAResearch.A3457.countTableOne`:
+  P
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit P in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/A3457/MetaCells3457.lean:60:0: warning: automatically included section variable(s) unused in theorem `ATG.PAResearch.A3457.countTableEnd`:
+  P
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit P in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ATG.PAResearch.A3457.metadataOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.metadataData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.countScratchBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.countTableZero' depends on axioms: [propext]
+'ATG.PAResearch.A3457.countTableOne' depends on axioms: [propext]
+'ATG.PAResearch.A3457.countTableEnd' depends on axioms: [propext]

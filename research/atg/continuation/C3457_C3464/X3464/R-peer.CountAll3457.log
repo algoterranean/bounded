@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3457.countOutExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.countOutAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.countOutNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.countOutEnd' depends on axioms: [propext, Classical.choice, Quot.sound]

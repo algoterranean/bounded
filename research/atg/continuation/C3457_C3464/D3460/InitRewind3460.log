@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/InitRewind3460.lean:68:6: warning: 'change moveI M (num M l) (num M (l - 1)) (num M (if w = 2 then 1 else 0))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.D3460.initTapeAt3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initWriteRange3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initWriteMarker3460' depends on axioms: [propext]
+'ATG.PAResearch.D3460.initRewindStep3460' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+research/atg/continuation/C3457_C3464/G3462/History3462.lean:78:29: warning: unused variable `J`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3462.boundShape' depends on axioms: [propext, Quot.sound]
+'G3462.boundStep' depends on axioms: [propext, Quot.sound]
+'G3462.static_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.history_of_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.live_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.stepLiveUnique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,140 @@
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:4: warning: This simp argument is unused:
+  stateAtI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:13: warning: This simp argument is unused:
+  inputAtI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:22: warning: This simp argument is unused:
+  headAtI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:30: warning: This simp argument is unused:
+  cellAtI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:38: warning: This simp argument is unused:
+  rowBaseI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:47: warning: This simp argument is unused:
+  rowSizeI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲s̲c̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:56: warning: This simp argument is unused:
+  sc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲l̲t̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3457_C3464/G3462/RowInduct3462.lean:48:59: warning: This simp argument is unused:
+  ltI
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵o̵w̵I̵n̵d̵u̵c̵t̵F̵o̵r̵m̵u̵l̵a̵,̵i̵m̵p̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵e̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵l̵t̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵n̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵i̵f̵f̵,̵f̵r̵e̵e̵,̵b̵i̵t̵,̵a̵l̵l̵,̵s̵u̵c̵c̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵a̵d̵d̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵z̵e̵r̵o̵,̵P̵a̵p̵e̵r̵I̵.̵N̵a̵t̵i̵v̵e̵F̵o̵r̵m̵u̵l̵a̵.̵o̵n̵e̵,̵n̵u̵m̵e̵r̵a̵l̵,̵e̵v̵a̵l̵N̵u̵m̵e̵r̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵r̵S̵t̵a̵t̵e̵,̵r̵I̵n̵p̵u̵t̵,̵r̵H̵e̵a̵d̵,̵r̵C̵e̵l̵l̵,̵r̵B̵a̵s̵e̵,̵r̵R̵a̵n̵k̵,̵r̵H̵e̵a̵d̵B̵a̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵v̵a̵l̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵e̵v̵a̵l̵T̵e̵r̵m̵,̵A̵T̵G̵.̵T̵w̵o̵S̵o̵r̵t̵e̵d̵.̵p̵u̵s̵h̵,̵r̵o̵w̵N̵u̵m̵,̵r̵o̵w̵S̵t̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵t̵a̵t̵e̵A̵t̵I̵,̵i̵n̵p̵u̵t̵A̵t̵I̵,̵h̵e̵a̵d̵A̵t̵I̵,̵c̵e̵l̵l̵A̵t̵I̵,̵r̵o̵w̵B̵a̵s̵e̵I̵,̵r̵o̵w̵S̵i̵z̵e̵I̵,̵s̵c̵,̵l̵t̵I̵]̵[̲r̲o̲w̲I̲n̲d̲u̲c̲t̲F̲o̲r̲m̲u̲l̲a̲,̲ ̲i̲m̲p̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲e̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲n̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲i̲f̲f̲,̲ ̲f̲r̲e̲e̲,̲ ̲b̲i̲t̲,̲ ̲a̲l̲l̲,̲ ̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲a̲d̲d̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲m̲u̲l̲,̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲z̲e̲r̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲a̲p̲e̲r̲I̲.̲N̲a̲t̲i̲v̲e̲F̲o̲r̲m̲u̲l̲a̲.̲o̲n̲e̲,̲ ̲n̲u̲m̲e̲r̲a̲l̲,̲ ̲e̲v̲a̲l̲N̲u̲m̲e̲r̲a̲l̲,̲ ̲r̲S̲t̲a̲t̲e̲,̲ ̲r̲I̲n̲p̲u̲t̲,̲ ̲r̲H̲e̲a̲d̲,̲ ̲r̲C̲e̲l̲l̲,̲ ̲r̲B̲a̲s̲e̲,̲ ̲r̲R̲a̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲H̲e̲a̲d̲B̲a̲s̲e̲,̲ ̲E̲v̲a̲l̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲e̲v̲a̲l̲T̲e̲r̲m̲,̲ ̲A̲T̲G̲.̲T̲w̲o̲S̲o̲r̲t̲e̲d̲.̲p̲u̲s̲h̲,̲ ̲r̲o̲w̲N̲u̲m̲,̲ ̲r̲o̲w̲S̲t̲r̲,̲ ̲s̲t̲a̲t̲e̲A̲t̲I̲,̲ ̲i̲n̲p̲u̲t̲A̲t̲I̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲e̲a̲d̲A̲t̲I̲,̲ ̲c̲e̲l̲l̲A̲t̲I̲,̲ ̲r̲o̲w̲B̲a̲s̲e̲I̲,̲ ̲r̲o̲w̲S̲i̲z̲e̲I̲,̲ ̲s̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3462.rowInduct_exact' depends on axioms: [Quot.sound]
+'G3462.row_base_formula' depends on axioms: [propext, Quot.sound]
+'G3462.row_step_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.actual_trace_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3463.prefixRunExact3463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3463.outputPrefixAll3463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3463.outputPrefixEnd3463' depends on axioms: [propext, Classical.choice, Quot.sound]

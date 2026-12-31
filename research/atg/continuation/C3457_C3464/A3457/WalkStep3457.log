@@ -1,0 +1,7 @@
+'ATG.PAResearch.A3457.queryEchoTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.endEchoTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.queryWalkEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.queryWalkData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.queryWalkMarker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.queryEndData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.queryEndMarker' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3457.putPhysicalOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.putBlankOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.putAnyOut' depends on axioms: [propext, Classical.choice, Quot.sound]

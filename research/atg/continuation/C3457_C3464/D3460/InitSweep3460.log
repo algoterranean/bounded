@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3460.addTimeSucc3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.paidStep3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initSweep3460' depends on axioms: [propext, Classical.choice, Quot.sound]

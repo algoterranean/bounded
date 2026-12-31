@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3459.emptyRawCode3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.emptyRawGrammar3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.actualUnitWord3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitWordCode3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitWordUnique3459' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3458.numMul3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.scAdd3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.next3Add3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.literalCost3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.literalInput3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.rowCost3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.ipCost3458' depends on axioms: [propext, Classical.choice, Quot.sound]

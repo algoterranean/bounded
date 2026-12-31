@@ -1,0 +1,8 @@
+research/atg/continuation/C3457_C3464/ROOT3463/RoundOut3463.lean:22:22: warning: This simp argument is unused:
+  CountH
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵e̵b̵o̵u̵n̵d̵V̵,̵C̵o̵u̵n̵t̵H̵,̵s̵h̵o̵w̵[̲R̲e̲b̲o̲u̲n̲d̲V̲,̲ ̲s̲h̲o̲w̲ num M 0̵=̵A̵.̵z̵e̵r̵o̵0̲ ̲=̲ ̲A̲.̲z̲e̲r̲o̲ by rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.ROOT3463.roundEnterOut' depends on axioms: [propext, Classical.choice, Quot.sound]

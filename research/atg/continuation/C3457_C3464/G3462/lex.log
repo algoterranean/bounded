@@ -1,0 +1,8 @@
+'G3462.rankLex_trans' does not depend on any axioms
+'G3462.rankLex_step' does not depend on any axioms
+'G3462.rankLexFormula_exact' does not depend on any axioms
+'G3462.rankLex_base_formula' does not depend on any axioms
+'G3462.rankLex_step_formula' does not depend on any axioms
+'G3462.lex_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.rank_lex_in_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.lex_excludes_same' does not depend on any axioms

@@ -1,0 +1,3 @@
+'G3462.literalTerminal_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.actual_TerminalI_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.actual_ClockedTerminalI_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

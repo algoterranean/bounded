@@ -1,0 +1,8 @@
+'ATG.PAResearch.Z3459.unitTokenBit3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitLengthStrokes3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitOpenBits3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitSignBits3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitOpening3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitStroke3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitTermBits3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitCloseBits3459' depends on axioms: [propext, Classical.choice, Quot.sound]

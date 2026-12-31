@@ -1,0 +1,7 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/RewindRows3460.lean:61:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.D3460.rewindAddr3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.rewindBound3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.boundaryBound3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.initRewindCore3460' depends on axioms: [propext, Classical.choice, Quot.sound]

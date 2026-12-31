@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3457.walkOutExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.walkOutAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.walkOutExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.endOutExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.endOutAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.endOutExit' depends on axioms: [propext, Classical.choice, Quot.sound]

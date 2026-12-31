@@ -1,0 +1,9 @@
+'G3462.pairUnique' does not depend on any axioms
+'G3462.pairBits' does not depend on any axioms
+'G3462.pairTransport' depends on axioms: [propext]
+'G3462.moveUnique' does not depend on any axioms
+'G3462.inputMoveUnique' does not depend on any axioms
+'G3462.inputSymbolUnique' does not depend on any axioms
+'G3462.shapeHot' does not depend on any axioms
+'G3462.rowZero' does not depend on any axioms
+'G3462.readCopies' depends on axioms: [propext]

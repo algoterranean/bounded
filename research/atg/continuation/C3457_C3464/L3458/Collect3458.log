@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3458.affineCollectExact3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.affineCollection3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.signEventExact3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.signCollection3458' depends on axioms: [propext, Classical.choice, Quot.sound]

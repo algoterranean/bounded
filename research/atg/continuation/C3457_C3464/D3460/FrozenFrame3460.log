@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3460.bitEqExact3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.sameCellExact3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.frozenFrameExact3460' depends on axioms: [propext, Classical.choice, Quot.sound]

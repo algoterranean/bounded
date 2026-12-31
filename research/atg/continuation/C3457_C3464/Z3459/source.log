@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3459.firstRecordSigns3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.headMarkCheck3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.sourceRecordCorrect3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.numericSatGlobal3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.unitTokensPositive3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.sourceUnitReply3459' depends on axioms: [propext, Classical.choice, Quot.sound]

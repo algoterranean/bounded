@@ -1,0 +1,2 @@
+'G3462.workUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.liveUnique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/InitMicro3452.lean:72:36: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵n̵i̵t̵H̵e̵a̵d̵3̵4̵5̵2̵,̵d̵y̵n̵M̵v̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵c̵,̵i̵n̵i̵t̵C̵o̵r̵e̵O̵u̵t̵3̵4̵4̵4̵,̵i̵f̵_̵p̵o̵s̵[̲i̲n̲i̲t̲H̲e̲a̲d̲3̲4̲5̲2̲,̲ ̲d̲y̲n̲M̲v̲,̲ ̲c̲,̲ ̲i̲n̲i̲t̲C̲o̲r̲e̲O̲u̲t̲3̲4̲4̲4̲,̲ ̲i̲f̲_̲p̲o̲s̲ hl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/InitMicro3452.lean:81:36: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵n̵i̵t̵H̵e̵a̵d̵3̵4̵5̵2̵,̵d̵y̵n̵W̵r̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵c̵,̵i̵n̵i̵t̵C̵o̵r̵e̵O̵u̵t̵3̵4̵4̵4̵,̵i̵n̵i̵t̵T̵a̵p̵e̵3̵4̵5̵2̵,̵t̵r̵u̵e̵_̵a̵n̵d̵]̵[̲i̲n̲i̲t̲H̲e̲a̲d̲3̲4̲5̲2̲,̲ ̲d̲y̲n̲W̲r̲,̲ ̲c̲,̲ ̲i̲n̲i̲t̲C̲o̲r̲e̲O̲u̲t̲3̲4̲4̲4̲,̲ ̲i̲n̲i̲t̲T̲a̲p̲e̲3̲4̲5̲2̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/InitMicro3452.lean:83:36: warning: This simp argument is unused:
+  if_neg hn
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵n̵i̵t̵H̵e̵a̵d̵3̵4̵5̵2̵,̵d̵y̵n̵W̵r̵,̵i̵f̵_̵n̵e̵g̵ ̵h̵n̵,̵c̵,̵i̵n̵i̵t̵C̵o̵r̵e̵O̵u̵t̵3̵4̵4̵4̵,̵i̵n̵i̵t̵T̵a̵p̵e̵3̵4̵5̵2̵,̵h̵n̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲i̲n̲i̲t̲H̲e̲a̲d̲3̲4̲5̲2̲,̲ ̲d̲y̲n̲W̲r̲,̲ ̲c̲,̲ ̲i̲n̲i̲t̲C̲o̲r̲e̲O̲u̲t̲3̲4̲4̲4̲,̲ ̲i̲n̲i̲t̲T̲a̲p̲e̲3̲4̲5̲2̲,̲ ̲h̲n̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.D3452.initTapeBlank3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.initTapeQuery3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.initOrdinalBound3452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3452.initMicro3452' depends on axioms: [propext, Classical.choice, Quot.sound]

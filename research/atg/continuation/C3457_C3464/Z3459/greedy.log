@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3459.actualZeroProbeChoice3459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3459.actualChosenChildSat3459' depends on axioms: [propext, Classical.choice, Quot.sound]

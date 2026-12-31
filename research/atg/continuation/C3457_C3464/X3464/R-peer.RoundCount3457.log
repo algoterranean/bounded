@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3457.roundCountPay' depends on axioms: [propext]
+'ATG.PAResearch.A3457.roundCountEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.nextRoundPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3457.nextRoundTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]

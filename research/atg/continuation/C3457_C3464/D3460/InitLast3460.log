@@ -1,0 +1,6 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3457_C3464/D3460/InitLast3460.lean:59:6: warning: 'change
+  (p = h → initTape3452 A P query 17 (num M 1) p = num M 2) ∧
+    (p ≠ h → initTape3452 A P query 17 (num M 1) p = initTape3452 A P query 16 (num M 1) p)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.D3460.initLast3460' depends on axioms: [propext, Classical.choice, Quot.sound]

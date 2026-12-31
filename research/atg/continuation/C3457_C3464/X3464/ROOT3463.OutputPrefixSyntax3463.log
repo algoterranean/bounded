@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3463.outBitTExact3463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3463.bothImpExact3463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3463.prefixDExact3463' depends on axioms: [propext, Classical.choice, Quot.sound]

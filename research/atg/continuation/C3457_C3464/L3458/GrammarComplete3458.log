@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3458.rawScheduleBudget3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.lastRowBudget3458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3458.grammarComplete3458' depends on axioms: [propext, Classical.choice, Quot.sound]

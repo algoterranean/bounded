@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3460.phaseOutExact3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.boundaryCore3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.rightCore3460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3460.appendCore3460' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+research/atg/continuation/C3457_C3464/G3462/RankUnique3462.lean:54:22: warning: unused variable `n`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/G3462/RankUnique3462.lean:54:24: warning: unused variable `T`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/G3462/RankUnique3462.lean:54:26: warning: unused variable `Z`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3457_C3464/G3462/RankUnique3462.lean:54:28: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'G3462.rank_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.rank_cross_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.sameDest' depends on axioms: [propext, Classical.choice, Quot.sound]

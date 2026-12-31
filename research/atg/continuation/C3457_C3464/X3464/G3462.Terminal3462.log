@@ -1,0 +1,4 @@
+'G3462.hist_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.trace_compare_in_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.ordered_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3462.actual_firstRecord_functionality' depends on axioms: [propext, Classical.choice, Quot.sound]
