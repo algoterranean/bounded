@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3285.positiveTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.negativeTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.literalProvableTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.normalizedTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.independenceTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3285.closedRunScope3285' does not depend on any axioms
+'ATG.PAResearch.L3285.runCorrectExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.runEquivalent3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.closedRunEquivalent3285' depends on axioms: [propext, Classical.choice, Quot.sound]

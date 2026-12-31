@@ -1,0 +1,6 @@
+forced-flow certificates 3 exact subsets 32 optimal threshold 2
+actual menu missing [0] matching (1, 3, 2) literal accepted matchings 4 raw bits 12546
+actual local Hall proof 11 records 1411 raw bits 577 proof bits deficiency 1 local slack 0
+actual menu missing [0, 1] matching None literal accepted matchings 0 raw bits 12546
+actual menu missing [3, 4] matching (0, 1, 2) literal accepted matchings 1 raw bits 12546
+actual native Val 54 Q 34 ER records 332 miter bits 212714 proof bits 113216

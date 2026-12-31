@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3285.closedFailureScope3285' does not depend on any axioms
+'ATG.PAResearch.L3285.failureSentenceExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.failureEquivalent3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.closedFailureEquivalent3285' depends on axioms: [propext, Classical.choice, Quot.sound]

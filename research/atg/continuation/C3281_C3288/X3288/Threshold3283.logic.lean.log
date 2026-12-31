@@ -1,0 +1,5 @@
+'ATG.Threshold3283.count_le' depends on axioms: [propext, Quot.sound]
+'ATG.Threshold3283.count_strict' depends on axioms: [propext, Quot.sound]
+'ATG.Threshold3283.ones_length' depends on axioms: [propext, Quot.sound]
+'ATG.Threshold3283.distinct_threshold_bound' depends on axioms: [propext, Quot.sound]
+exit=0

@@ -1,0 +1,4 @@
+symbolic growing descriptor j, base side, powered side bits 149 7608535 3407
+actual ST (6, 6, 5) 8 all-leg valid powers 4 width3 cancellation all legs 1 small arbitrary matrix product comparisons 16
+actual guarded native compact wire 152 253 input/witness bits 30405317 923080 malformed/unpaid growing rejects 3
+exit=0

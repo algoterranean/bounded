@@ -1,0 +1,3 @@
+actual native width-one compact SAT Val roundtrip, growing guard reject 2 1
+actual ST individually permuted layer CPs 9 corrupt layer mismatch 1
+exit=0

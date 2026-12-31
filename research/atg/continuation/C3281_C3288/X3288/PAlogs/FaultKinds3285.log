@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3285.timeoutDExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.faultDExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.physicalFaultExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]

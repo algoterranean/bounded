@@ -1,0 +1,2 @@
+'ATG.Factor3283.macro_correct' depends on axioms: [propext, Quot.sound]
+'ATG.Factor3283.sum_budget' depends on axioms: [propext, Quot.sound]

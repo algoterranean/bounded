@@ -1,0 +1,21 @@
+'A3286.xor_row_0' does not depend on any axioms
+'A3286.xor_row_1' does not depend on any axioms
+'A3286.xor_row_2' does not depend on any axioms
+'A3286.xor_row_3' does not depend on any axioms
+'A3286.xor_swap' does not depend on any axioms
+'A3286.xor_cancel' does not depend on any axioms
+'A3286.xor_zero' does not depend on any axioms
+'A3286.xor_suffix' does not depend on any axioms
+actual two-term cancellation (1, 2, 3) 5351 2281 32 [2, 0, 1] 108
+actual two-term cancellation (1, -2, 1) 17331 2281 32 [2, 0, 1] 247
+actual two-term cancellation (3, 2, -3) 14835 2281 32 [2, 0, 1] 226
+actual ST cell ('const', 0, 0, None) (6, 6, 5) 8 (0, 0, 0) source/target/seed 40 29101 110416 mapped rows 128 terms/remaining/cells [8, 0, 1] records 1224
+actual ST cell ('const', 0, 0, None) (6, 6, 5) 8 (1, 1, 4) source/target/seed 40 29101 173848 mapped rows 128 terms/remaining/cells [8, 1, 1] records 1822
+actual ST cell ('const', 0, 0, None) (6, 6, 5) 8 (2, 2, 4) source/target/seed 40 29101 146546 mapped rows 128 terms/remaining/cells [8, 1, 1] records 1563
+actual ST cell ('const', 0, 0, None) (6, 6, 5) 8 (0, 1, 4) source/target/seed 40 29101 110308 mapped rows 128 terms/remaining/cells [8, 0, 1] records 1221
+actual ST cell ('const', 0, 0, None) (6, 6, 5) 8 (5, 5, 4) source/target/seed 40 29101 182604 mapped rows 128 terms/remaining/cells [8, 0, 1] records 1910
+actual ST cell ('add', 2, 0, 1) (12, 12, 13) 20 (0, 0, 0) source/target/seed 259 171517 335177 mapped rows 320 terms/remaining/cells [20, 0, 1] records 3202
+actual ST cell ('add', 2, 0, 1) (12, 12, 13) 20 (1, 1, 12) source/target/seed 259 171517 850266 mapped rows 320 terms/remaining/cells [20, 1, 1] records 7286
+actual ST cell ('add', 2, 0, 1) (12, 12, 13) 20 (2, 2, 12) source/target/seed 259 171517 1034913 mapped rows 320 terms/remaining/cells [20, 3, 1] records 8686
+actual ST cell ('add', 2, 0, 1) (12, 12, 13) 20 (0, 1, 12) source/target/seed 259 171517 342264 mapped rows 320 terms/remaining/cells [20, 0, 1] records 3253
+actual ST cell ('add', 2, 0, 1) (12, 12, 13) 20 (11, 11, 12) source/target/seed 259 171517 899829 mapped rows 320 terms/remaining/cells [20, 0, 1] records 7675

@@ -1,0 +1,6 @@
+'ATG.ProfileDict3281.update_sum' depends on axioms: [propext, Quot.sound]
+'ATG.ProfileDict3281.sum_cap' depends on axioms: [propext, Quot.sound]
+'ATG.ProfileDict3281.context_budget' depends on axioms: [propext, Quot.sound]
+'ATG.ProfileDict3281.no_better_forces_truth' does not depend on any axioms
+'ATG.ProfileDict3281.monotone_mask_context_bound' depends on axioms: [propext]
+exit=0

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3285.failureProofTransport3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.failureProvable3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.failureNormalized3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.exactFaultIndependence3285' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+actual canonical gate schedule j 4 frontier 3 width 8 words 16
+actual canonical gate schedule j 31 frontier 3 width 8 words 100
+actual cut equality h 1 rank 2 gate count 6
+actual cut equality h 2 rank 4 gate count 11
+actual cut equality h 3 rank 8 gate count 16
+actual cut equality h 4 rank 16 gate count 21
+actual cut equality h 5 rank 32 gate count 26
+actual cut equality h 6 rank 64 gate count 31
+four exact local contraction words
+full actual guarded base alphabet 38456 exact compiled bits width 2 digit substitution 2
+false frontier certificate rejected 1

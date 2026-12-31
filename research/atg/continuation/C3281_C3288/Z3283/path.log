@@ -1,0 +1,4 @@
+'ATG.Path3283.scan_path' depends on axioms: [propext, Quot.sound]
+'ATG.Path3283.advance_spec' depends on axioms: [propext, Quot.sound]
+'ATG.Path3283.scan_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Path3283.edge_agreement' does not depend on any axioms

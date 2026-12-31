@@ -1,0 +1,5 @@
+'Root3287.tripleContract' depends on axioms: [propext, Quot.sound]
+'Root3287.two_term_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3287.wordProduct' depends on axioms: [propext, Quot.sound]
+'Root3287.bounded_witness_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3287.anchor_local' depends on axioms: [propext, Quot.sound]

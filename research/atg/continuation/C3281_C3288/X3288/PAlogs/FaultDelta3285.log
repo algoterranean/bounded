@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3285.signedCorrectSigma3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.faultSigma3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.faultWitness3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.correctWitness3285' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+research/atg/continuation/C3281_C3288/G3284/Hall3284.lean:28:34: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [hx,̵i̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3284.survive' depends on axioms: [propext, Quot.sound]
+'G3284.exact_destruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3284.cut_slack' depends on axioms: [propext, Quot.sound]
+'G3284.deletion_count' depends on axioms: [propext, Quot.sound]
+'G3284.retained_capacity' depends on axioms: [propext, Quot.sound]
+'G3284.local_slack' depends on axioms: [propext, Classical.choice, Quot.sound]

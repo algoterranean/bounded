@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3285.pinnedSatExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.pinnedRunExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3285.signedCorrectExact3285' depends on axioms: [propext, Classical.choice, Quot.sound]

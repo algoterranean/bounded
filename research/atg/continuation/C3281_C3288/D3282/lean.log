@@ -1,0 +1,5 @@
+'ATG.Width3282.identity_prefix_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Width3282.local_and_distribute' does not depend on any axioms
+'ATG.Width3282.eq_gate' does not depend on any axioms
+'ATG.Width3282.selected_probe' depends on axioms: [propext, Quot.sound]
+'ATG.Width3282.gate_schedule_same' does not depend on any axioms
