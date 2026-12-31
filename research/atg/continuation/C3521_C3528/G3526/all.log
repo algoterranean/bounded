@@ -1,0 +1,2 @@
+'G3510.all_bounded_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.canonical_basic' depends on axioms: [propext, Classical.choice, Quot.sound]

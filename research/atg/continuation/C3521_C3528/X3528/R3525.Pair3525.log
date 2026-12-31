@@ -1,0 +1,5 @@
+'R3525.prefix_adjacent_absent' depends on axioms: [propext, Quot.sound]
+'R3525.one_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3525.local_prefix_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3525.omitted_boundary_pair' depends on axioms: [propext, Quot.sound]
+'R3525.endpoint_or_pair' depends on axioms: [propext, Quot.sound]

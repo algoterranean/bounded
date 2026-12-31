@@ -1,0 +1,8 @@
+'ATG.PAResearch.Z3523.rowLenExact3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.offStepExact3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.offPrefixExact3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.actualOffsets3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.offsetBound3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.rowBitExact3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.rowReverseExact3523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3523.actualExpandedRow3523' depends on axioms: [propext, Classical.choice, Quot.sound]

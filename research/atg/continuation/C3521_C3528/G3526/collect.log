@@ -1,0 +1,1 @@
+'G3510.mapped_bounded_collect' depends on axioms: [propext, Classical.choice, Quot.sound]

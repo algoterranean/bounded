@@ -1,0 +1,2 @@
+literal raw prefixes 2379 native Val checks 18678 physical bits 787818
+candidate label tables 131064 empty wrong 65532 full wrong 32766 equivalent opposite-label pair 16314 both SAT 12339 both UNSAT 3975 actual witness edge 16452 pair all visited avoid witness 1928

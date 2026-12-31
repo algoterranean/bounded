@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3527.allOutputSource3527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3527.allOPositive3527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3527.ordinaryFixedOEquiv3527' depends on axioms: [propext, Classical.choice, Quot.sound]

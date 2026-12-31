@@ -1,0 +1,5 @@
+'G3510.std_order' does not depend on any axioms
+'G3510.std_carriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.sharp_surj' does not depend on any axioms
+'G3510.listCarrier_dom' depends on axioms: [propext]
+'G3510.literal_bounded_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

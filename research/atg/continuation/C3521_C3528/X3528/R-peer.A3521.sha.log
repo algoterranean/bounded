@@ -1,0 +1,12 @@
+NOTE.md: OK
+replay.sh: OK
+CompiledAll3521.lean: OK
+EmptyReceipt3521.lean: OK
+EmptySat3521.lean: OK
+StartAll3521.lean: OK
+CompiledAll3521.log: OK
+EmptyReceipt3521.log: OK
+EmptySat3521.log: OK
+StartAll3521.log: OK
+controls.log: OK
+controls.py: OK

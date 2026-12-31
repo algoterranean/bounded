@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3522.capTapeTransport3522' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3522.capPivot3522' depends on axioms: [propext, Classical.choice, Quot.sound]

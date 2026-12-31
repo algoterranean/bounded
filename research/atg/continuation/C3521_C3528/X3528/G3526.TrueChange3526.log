@@ -1,0 +1,6 @@
+'G3510.true_clock_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_clock_smaller_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_offset_2_to_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_offset_3_to_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.true_offset_D_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3510.binary_true_offset_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
