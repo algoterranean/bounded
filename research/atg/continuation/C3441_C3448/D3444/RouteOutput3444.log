@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3444.routeYes3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.routeNo3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.routeYesBits3436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3444.routeNoBits3436' depends on axioms: [propext, Classical.choice, Quot.sound]

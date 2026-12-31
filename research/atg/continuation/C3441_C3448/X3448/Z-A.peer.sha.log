@@ -1,0 +1,14 @@
+FirstRound3441.lean: OK
+FirstRound3441.log: OK
+ToQuery3441.lean: OK
+ToQuery3441.log: OK
+ToQueryInduct3441.lean: OK
+ToQueryInduct3441.log: OK
+ToEnd3441.lean: OK
+ToEnd3441.log: OK
+ToEndInduct3441.lean: OK
+ToEndInduct3441.log: OK
+NOTE.md: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3442.scLt3442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.scLe3442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.inputRight3442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.tokenThree3442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.openingToken3442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3442.closingToken3442' depends on axioms: [propext, Classical.choice, Quot.sound]

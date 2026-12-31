@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3441.toEndExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toEndAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toEndExit' depends on axioms: [propext, Classical.choice, Quot.sound]

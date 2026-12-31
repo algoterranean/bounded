@@ -1,0 +1,6 @@
+'ATG.PAResearch.Z3443.copiedPayloadExact3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.tritLow3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.queryPayloadBits3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.actualQueryReadback3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.queryReadbackUnique3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.queryReadbackEqual3443' depends on axioms: [propext, Classical.choice, Quot.sound]

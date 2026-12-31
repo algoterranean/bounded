@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3443.firstQueryGap3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.grammarFirstEnd3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.grammarFirstEndRead3443' depends on axioms: [propext, Classical.choice, Quot.sound]

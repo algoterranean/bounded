@@ -1,0 +1,21 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3441_C3448/A3441/ToQuery3441.lean:43:50: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵i̵r̵s̵t̵C̵o̵u̵n̵t̵V̵,̵C̵o̵u̵n̵t̵V̵,̵R̵o̵u̵n̵d̵V̵,̵w̵i̵d̵t̵h̵C̵e̵l̵l̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲f̲i̲r̲s̲t̲C̲o̲u̲n̲t̲V̲,̲ ̲C̲o̲u̲n̲t̲V̲,̲ ̲R̲o̲u̲n̲d̲V̲,̲ ̲w̲i̲d̲t̲h̲C̲e̲l̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3441_C3448/A3441/ToQuery3441.lean:47:13: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [hp̵,̵h̵z, ̲Ne.symm (nOneNe A P)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3441.oneSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.firstCountCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.firstCountAsFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toQueryTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toQueryEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toQueryData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toQueryMarker' depends on axioms: [propext, Classical.choice, Quot.sound]

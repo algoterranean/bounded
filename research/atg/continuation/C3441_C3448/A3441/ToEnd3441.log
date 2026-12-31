@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3441.toEndTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toEndEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toEndData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3441.toEndMarker' depends on axioms: [propext, Classical.choice, Quot.sound]

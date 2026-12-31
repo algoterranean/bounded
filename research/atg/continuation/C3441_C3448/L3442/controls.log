@@ -1,0 +1,6 @@
+all source code rows valid destination and trits 2140344
+actual full O serialized code bits and digest 2202 12 72773900 cb46ee958ad1344cf65a33b18c774cc25b3839f17f75a32a128e5bb03ed7c691
+actual serialized finite phase bit certificates 1944
+actual opening/sign/first-stroke/closing families 23 serialized rows 5589
+actual local full clause recurrence tests 805 clauses 2223 literals 9986 rows 597654 YES 310 fallback 495
+actual seen outside final-marker rows 162

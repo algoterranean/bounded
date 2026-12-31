@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3447.appendFirstEnd3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendLaterEnd3447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3447.appendEndRead3447' depends on axioms: [propext, Classical.choice, Quot.sound]

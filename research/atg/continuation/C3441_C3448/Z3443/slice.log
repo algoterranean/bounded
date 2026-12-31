@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3443.actualQuerySlice3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.querySliceUnique3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.querySliceEqual3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.countedQuerySlice3443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3443.countedQueryVal3443' depends on axioms: [propext, Classical.choice, Quot.sound]
