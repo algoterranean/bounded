@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3420.searchFlagExact3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.searchLiveFlagsExact3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.firstSearchRecordExact3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.prefixFromSearchTrace3420' depends on axioms: [propext, Classical.choice, Quot.sound]

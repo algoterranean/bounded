@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3420.cropFirstSearchRecord3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.actualSearchFirstChoice3420' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3418.rewindStartEmpty3418' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3418.tokenRowEmpty3418' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3418.validFromPrefix3418' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3418.emptyFirstRecord3418' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+research/atg/continuation/C3417_C3424/Z3419/CropUniqueFields3419.lean:15:5: warning: unused variable `hz`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3419.searchCropRead3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropStateUnique3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropInputUnique3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropWorkUnique3419' depends on axioms: [propext, Classical.choice, Quot.sound]

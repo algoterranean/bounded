@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3420.rankHeaderEqual3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.firstSearchClipUnique3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.searchFirstTraceChoice3420' depends on axioms: [propext, Classical.choice, Quot.sound]

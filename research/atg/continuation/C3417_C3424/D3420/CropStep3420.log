@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3420.cropSearchRead3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropSearchWork3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropSearchOut3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropSearchLive3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropSearchStep3420' depends on axioms: [propext, Classical.choice, Quot.sound]

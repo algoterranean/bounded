@@ -1,0 +1,7 @@
+'Adjacent3422.thresholdAntitone' depends on axioms: [propext, Quot.sound]
+'Adjacent3422.terminalFalse' depends on axioms: [propext, Quot.sound]
+'Adjacent3422.zeroBoundary' depends on axioms: [propext, Quot.sound]
+'Adjacent3422.boundaryMax' depends on axioms: [propext, Quot.sound]
+'Adjacent3422.maxBoundary' depends on axioms: [propext, Quot.sound]
+'Adjacent3422.greedyHighBit' does not depend on any axioms
+'Adjacent3422.indOfSelector' does not depend on any axioms

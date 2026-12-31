@@ -1,0 +1,1 @@
+L3418 native rerun finished exit zero and stdout byte-identical to final author controls; no independently completed Lean counts before cutoff. Role hash and object hash review separately sealed; 18 author checks verified by author, not independent.

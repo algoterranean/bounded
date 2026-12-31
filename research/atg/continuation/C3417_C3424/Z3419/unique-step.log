@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3419.searchCropLiveUnique3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropFreeze3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropStepUnique3419' depends on axioms: [propext, Classical.choice, Quot.sound]

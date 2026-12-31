@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3417.finishPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.fullWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.compiledFullWidth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.ROOT3423.strokeExact3423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3423.blockExact3423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3423.endingExact3423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3423.maximalExact3423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3423.symbolBit3423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3423.strokeSymbols3423' depends on axioms: [propext, Classical.choice, Quot.sound]

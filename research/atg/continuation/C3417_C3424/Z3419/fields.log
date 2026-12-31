@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3419.searchHeadWithin3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchLenWithin3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropOutputTail3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropShape3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.searchCropInit3419' depends on axioms: [propext, Classical.choice, Quot.sound]

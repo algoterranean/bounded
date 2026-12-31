@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3420.cropCtrl3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropHead3420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3420.cropCell3420' depends on axioms: [propext, Classical.choice, Quot.sound]

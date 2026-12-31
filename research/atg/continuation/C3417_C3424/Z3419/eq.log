@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3419.cropEqExact3419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3419.cropBoundEqExact3419' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'NamedHardness3421.noise_const' does not depend on any axioms
+'NamedHardness3421.volume_const' does not depend on any axioms
+'NamedHardness3421.noise_decay' depends on axioms: [propext]
+'NamedHardness3421.volume_decay' depends on axioms: [propext]
+'NamedHardness3421.distinction_from_accuracy' depends on axioms: [propext, Quot.sound]
+'NamedHardness3421.advantage_lower' depends on axioms: [propext, Quot.sound]
+'NamedHardness3421.collision_budget' depends on axioms: [propext, Quot.sound]
+'NamedHardness3421.compression_gap' depends on axioms: [propext]

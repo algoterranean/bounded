@@ -1,0 +1,10 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3417_C3424/A3417/TokenStats3417.lean:52:22: warning: This simp argument is unused:
+  statsMap
+
+Hint: Omit it from the simp argument list.
+  simp only [tokenMap,s̵t̵a̵t̵s̵M̵a̵p̵,̵ ̲Arithmetic.envT, ̲Arithmetic.teval, ̲coeffTExact3356 A P, ̲paidRow, ̲tokenPos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.A3417.statsExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.statsAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.statsAll' depends on axioms: [propext, Classical.choice, Quot.sound]

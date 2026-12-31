@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3417.actualStatsExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.actualStatsBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.actualStatsStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3417.semanticTokenAll' depends on axioms: [propext, Classical.choice, Quot.sound]
