@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3498.maxTrialsExists3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.maxTrialsUnique3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.noEarlyStopStageRange3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.noEarlyStopStageFull3498' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'G3502.capped_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.recurrence_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.recurrence_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.double_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.double_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.double_zero' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3500.leftMovePartial3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.rightMovePartial3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.clampSkip3500' depends on axioms: [propext, Classical.choice, Quot.sound]

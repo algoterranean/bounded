@@ -1,0 +1,5 @@
+'G3502.appendBit_exact' does not depend on any axioms
+'G3502.physical_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.capped_exists' depends on axioms: [propext]
+'G3502.prefix_extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3500.beginWrite3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.skipWriteMore3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.skipWriteEnd3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.writeMiss3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.writeHit3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.writeBack3500' depends on axioms: [propext, Classical.choice, Quot.sound]

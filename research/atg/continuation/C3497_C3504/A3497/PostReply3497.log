@@ -1,0 +1,17 @@
+research/atg/continuation/C3497_C3504/A3497/PostReply3497.lean:25:36: warning: unused variable `F`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/A3497/PostReply3497.lean:62:35: warning: unused variable `b0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/A3497/PostReply3497.lean:62:41: warning: unused variable `R0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/A3497/PostReply3497.lean:62:50: warning: unused variable `e`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/A3497/PostReply3497.lean:63:21: warning: unused variable `hmx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.A3497.postReplyFromReturn3497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3497.actualYesPostGreedy3497' depends on axioms: [propext, Classical.choice, Quot.sound]

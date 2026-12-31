@@ -1,0 +1,4 @@
+'ATG.R3501.triples_complete' depends on axioms: [propext]
+'ATG.R3501.invalid_blocker_mem' depends on axioms: [propext, Quot.sound]
+'ATG.R3501.actual_db_path' depends on axioms: [propext, Quot.sound]
+'ATG.R3501.actual_raw_mask_excludes' depends on axioms: [propext, Quot.sound]

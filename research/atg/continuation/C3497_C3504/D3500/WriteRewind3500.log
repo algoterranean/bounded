@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3500.writeRewindData3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.writeRewindExit3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.afterWrite3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.actualWriteRewind3500' depends on axioms: [propext, Classical.choice, Quot.sound]

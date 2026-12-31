@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3500.wAdvance3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.wLegal3500' depends on axioms: [propext, Classical.choice, Quot.sound]

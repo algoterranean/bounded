@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3499.terminalDirect3499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3499.terminalMoving3499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3499.terminalArrival3499' depends on axioms: [propext, Classical.choice, Quot.sound]

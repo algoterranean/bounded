@@ -1,0 +1,30 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3497_C3504/D3500/MoveRows3500.lean:39:68: warning: This simp argument is unused:
+  hr'
+
+Hint: Omit it from the simp argument list.
+  simp [oldDispatch3364, ̲WD.D.hg, ̲Id.run, ̲pure, ̲Bind.bind, ̲slotRad3364, ̲hr̵'̵,̵h̵m', ̲hk', ̲hneq, ̲hk.1, ̲hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3497_C3504/D3500/MoveRows3500.lean:54:72: warning: This simp argument is unused:
+  hm'
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵l̵d̵D̵i̵s̵p̵a̵t̵c̵h̵3̵3̵6̵4̵,̵W̵D̵.̵D̵.̵h̵g̵,̵I̵d̵.̵r̵u̵n̵,̵p̵u̵r̵e̵,̵B̵i̵n̵d̵.̵b̵i̵n̵d̵,̵s̵l̵o̵t̵R̵a̵d̵3̵3̵6̵4̵,̵h̵r̵'̵,̵h̵m̵'̵,̵h̵k̵'̵,̵s̵h̵o̵w̵ ̵w̵≠̵2̵[̲o̲l̲d̲D̲i̲s̲p̲a̲t̲c̲h̲3̲3̲6̲4̲,̲ ̲W̲D̲.̲D̲.̲h̲g̲,̲ ̲I̲d̲.̲r̲u̲n̲,̲ ̲p̲u̲r̲e̲,̲ ̲B̲i̲n̲d̲.̲b̲i̲n̲d̲,̲ ̲s̲l̲o̲t̲R̲a̲d̲3̲3̲6̲4̲,̲ ̲h̲r̲'̲,̲ ̲h̲k̲'̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ ̲w̲ ̲≠̲ ̲2̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3497_C3504/D3500/MoveRows3500.lean:71:76: warning: This simp argument is unused:
+  hk'
+
+Hint: Omit it from the simp argument list.
+  simp [oldDispatch3364, ̲WD.D.hg, ̲Id.run, ̲pure, ̲Bind.bind, ̲slotRad3364, ̲hr', ̲hm',̵h̵k̵'̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.D3500.countdownDecode3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.moveMore3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.moveEnd3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.moveClamp3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.clampMore3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.clampEnd3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.markSetCore3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.actualMarkSet3500' depends on axioms: [propext, Classical.choice, Quot.sound]

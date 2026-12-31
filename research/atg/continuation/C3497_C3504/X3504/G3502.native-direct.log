@@ -1,0 +1,1 @@
+base/time/degree cases=14080, bounded row comparisons=126720, actual one-hot append controls=49280, exact bit comparisons=5075840, same-degree forward terminal transfers=11177, doubled-degree reverse terminal transfers=11808

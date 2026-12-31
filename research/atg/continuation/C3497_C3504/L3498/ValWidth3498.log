@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3498.historicalWitnessWidth3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.historicalWitnessRange3498' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3500.patchAdvance3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.moveCore3500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3500.actualMoveStart3500' depends on axioms: [propext, Classical.choice, Quot.sound]

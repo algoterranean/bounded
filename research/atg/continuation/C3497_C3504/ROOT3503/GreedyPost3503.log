@@ -1,0 +1,11 @@
+research/atg/continuation/C3497_C3504/ROOT3503/GreedyPost3503.lean:27:2: warning: unused variable `hsrc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/ROOT3503/GreedyPost3503.lean:28:2: warning: unused variable `hBits`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/atg/continuation/C3497_C3504/ROOT3503/GreedyPost3503.lean:29:2: warning: unused variable `hR`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.ROOT3503.greedyPaidStepPost3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.actualPaidGreedyAllPost3503' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'ATG.PAResearch.ROOT3503.compiledPostReceipt3503' depends on axioms: [propext, Classical.choice, Quot.sound]

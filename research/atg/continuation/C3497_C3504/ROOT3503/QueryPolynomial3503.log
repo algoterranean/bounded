@@ -1,0 +1,7 @@
+research/atg/continuation/C3497_C3504/ROOT3503/QueryPolynomial3503.lean:88:1: warning: 'change leP A (A.add (A.add n (A.mul (unitCap3479 A P mx) mx)) (num M 2)) _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.ROOT3503.powerTwoFour3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.unitPolynomial3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.queryPolynomial3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.sourcePolynomial3503' depends on axioms: [propext, Classical.choice, Quot.sound]

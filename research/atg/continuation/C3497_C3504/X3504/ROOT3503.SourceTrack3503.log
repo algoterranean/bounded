@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3503.sourceMoveCases3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.sourceMoveBound3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.sourceCellUpdate3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.selectedWorkTrack3503' depends on axioms: [propext, Classical.choice, Quot.sound]

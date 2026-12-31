@@ -1,0 +1,7 @@
+research/atg/continuation/C3497_C3504/Z3499/TerminalRoute3499.lean:79:3: warning: 'change destNeeded3380 A P (coreEnv3444 A P ρ x 2 v c) (.old side 26 0 r) v z' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.Z3499.clearFindBound3499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3499.arriveShape3499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3499.terminalFinishCore3499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3499.terminalArrivalCore3499' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+research/atg/continuation/C3497_C3504/Z3499/ArrivalSide3499.lean:21:2: warning: unused variable `hmove`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3499.arrivalSideExact3499' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3498.verifierNonempty3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.globalWitnessSameWidth3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.allWitnessesSameWidth3498' depends on axioms: [propext, Classical.choice, Quot.sound]

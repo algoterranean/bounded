@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3498.valExact3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.leastWitnessExists3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.leastWitnessUnique3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.leastWitnessIffSat3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.leastWitnessOrder3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.leastWitnessStage3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.enumExhaustion3498' depends on axioms: [propext, Classical.choice, Quot.sound]

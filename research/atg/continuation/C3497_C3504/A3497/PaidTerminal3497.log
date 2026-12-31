@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3497.cleanupCostBound3497' depends on axioms: [propext]
+'ATG.PAResearch.A3497.terminalEntryReply3497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3497.entryUniformCost3497' depends on axioms: [propext]

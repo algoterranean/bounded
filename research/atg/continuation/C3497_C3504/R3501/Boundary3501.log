@@ -1,0 +1,7 @@
+'ATG.R3501.boundary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3501.boundary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3501.checked_cut_terminal' depends on axioms: [propext]
+'ATG.R3501.checked_cut_excludes_val' depends on axioms: [propext, Quot.sound]
+'ATG.R3501.checked_cut_excludes_er' depends on axioms: [propext, Quot.sound]
+'ATG.R3501.mask_path' depends on axioms: [propext, Quot.sound]
+'ATG.R3501.empty_mask_no_path' depends on axioms: [propext, Quot.sound]

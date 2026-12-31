@@ -1,0 +1,2 @@
+'ATG.PAResearch.ROOT3503.pairTritDigits3503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3503.gridTrackTransition3503' depends on axioms: [propext, Classical.choice, Quot.sound]

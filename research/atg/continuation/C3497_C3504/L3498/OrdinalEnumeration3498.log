@@ -1,0 +1,7 @@
+'ATG.PAResearch.L3498.succLt3498' depends on axioms: [propext]
+'ATG.PAResearch.L3498.enumExists3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.enumEntryValid3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.enumComplete3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.enumAdjacent3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.stageCoverage3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3498.stageExhaustive3498' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'G3502.clock_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.clock_smaller_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.base_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.offset2_exact' does not depend on any axioms
+'G3502.offset_2_to_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.offset_3_to_2' depends on axioms: [propext, Classical.choice, Quot.sound]

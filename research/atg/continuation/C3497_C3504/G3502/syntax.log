@@ -1,0 +1,6 @@
+'G3502.offset3_physical_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.offset_D_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.offsetFull_exact' depends on axioms: [propext, Quot.sound]
+'G3502.offset_formula_exact' depends on axioms: [propext, Quot.sound]
+'G3502.offset_formula_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3502.binary_offset_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
