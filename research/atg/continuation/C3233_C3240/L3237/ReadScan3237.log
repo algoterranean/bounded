@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3237.inputSymbolTotal3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.readWorkTotal3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.scanDigitBound3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.scanBound3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.selectedScan3237' depends on axioms: [propext, Classical.choice, Quot.sound]

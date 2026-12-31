@@ -1,0 +1,22 @@
+field 3
+rank→literal 81 27 3 maxRaw 62724
+literal→rank 0 (12, 12, 9) 16 1
+literal→rank 15 (57, 57, 58) 95 1
+literal→rank 15 (45, 45, 45) 74 1
+literal→rank 30 (78, 78, 79) 130 0
+literal→rank 6 (21, 21, 19) 32 0
+field 5
+rank→literal 11 5 9 maxRaw 577917
+literal→rank 0 (12, 12, 9) 16 1
+literal→rank 15 (57, 57, 58) 95 1
+literal→rank 15 (45, 45, 45) 74 1
+literal→rank 30 (78, 78, 79) 130 0
+literal→rank 6 (21, 21, 19) 32 0
+field 9
+rank→literal 3 1 0 maxRaw 147
+literal→rank 0 (12, 12, 9) 16 1
+literal→rank 15 (57, 57, 58) 95 1
+literal→rank 15 (45, 45, 45) 74 1
+literal→rank 30 (78, 78, 79) 130 0
+literal→rank 6 (21, 21, 19) 32 0
+marked round trips 2, malformed guards 5

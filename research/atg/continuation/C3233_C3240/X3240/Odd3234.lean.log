@@ -1,0 +1,6 @@
+'ATG.Odd3234.cancellation' depends on axioms: [propext, Quot.sound]
+'ATG.Odd3234.signed_mul_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Odd3234.gaussian_sign' depends on axioms: [propext, Quot.sound]
+'ATG.Odd3234.range_exact' depends on axioms: [propext, Quot.sound]
+'ATG.Odd3234.distinct_selectors' depends on axioms: [propext]
+'ATG.Odd3234.no_transport' does not depend on any axioms

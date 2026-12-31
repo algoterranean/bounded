@@ -1,0 +1,3 @@
+actual generator range checks 64 genuine adaptive Q 768 all-core guard tuples 2 passing all rounds 2 failing 254 index paths 4
+additional menu4 actual native checks 128 total Q 896 total distinct index paths 25
+actual immediate-YES degree-scale paid Q (degree,packet bits,clock bits) [(1, 1070, 5), (8, 1098, 19), (64, 1322, 131), (128, 1578, 259), (256, 2090, 515)]

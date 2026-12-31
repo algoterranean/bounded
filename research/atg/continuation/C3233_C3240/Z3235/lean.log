@@ -1,0 +1,8 @@
+'ATG.Relative3235.choose_sound' depends on axioms: [propext]
+'ATG.Relative3235.choose_complete' depends on axioms: [propext, Quot.sound]
+'ATG.Relative3235.relative_obstruction' does not depend on any axioms
+'ATG.Relative3235.cofinal_trans' does not depend on any axioms
+'ATG.Relative3235.complete_with_guards' does not depend on any axioms
+'ATG.Relative3235.dual_immutable' does not depend on any axioms
+'ATG.Relative3235.satSearch_total' does not depend on any axioms
+'ATG.Relative3235.satSearch_extract' depends on axioms: [propext]

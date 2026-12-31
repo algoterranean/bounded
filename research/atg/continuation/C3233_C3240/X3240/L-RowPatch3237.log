@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3237.patchRuleExact3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.patchHeaderExact3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.patchWholeRow3237' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'ATG.Menu3236.append_rounds' depends on axioms: [propext, Quot.sound]
+'ATG.Menu3236.all_passing' does not depend on any axioms
+'ATG.Menu3236.menu_contradiction' does not depend on any axioms
+'ATG.Menu3236.lit_transport' does not depend on any axioms
+'ATG.Menu3236.clause_transport' does not depend on any axioms
+'ATG.Menu3236.cnf_transport' does not depend on any axioms
+'ATG.Menu3236.not_unbounded_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Menu3236.maximal_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Menu3236.exhausted_prefix_bad' does not depend on any axioms

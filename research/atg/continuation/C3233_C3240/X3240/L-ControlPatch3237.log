@@ -1,0 +1,44 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:64:24: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:64:34: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:64:43: warning: This simp argument is unused:
+  not_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:74:24: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:74:34: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3233_C3240/L3237/ControlPatch3237.lean:74:43: warning: This simp argument is unused:
+  not_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵]̵[̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3237.controlsExact3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.packedControlPatch3237' depends on axioms: [propext, Classical.choice, Quot.sound]

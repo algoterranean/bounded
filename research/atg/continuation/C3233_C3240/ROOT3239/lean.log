@@ -1,0 +1,3 @@
+'ROOT3239.pad_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROOT3239.residual_budget' depends on axioms: [propext, Quot.sound]
+'ROOT3239.binary_shift' depends on axioms: [propext]

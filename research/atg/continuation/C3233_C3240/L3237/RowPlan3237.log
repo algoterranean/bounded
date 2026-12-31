@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3237.workPlan3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.inputPlan3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.liveRowPlan3237' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+research/atg/continuation/C3233_C3240/A3238/Drop3238.lean:17:19: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵o̵r̵S̵u̵m̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵h̵p̵]̵[̲x̲o̲r̲S̲u̲m̲,̲ ̲h̲p̲]̲ at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3233_C3240/A3238/Drop3238.lean:20:19: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵o̵r̵S̵u̵m̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵h̵p̵,̵h̵x̵]̵[̲x̲o̲r̲S̲u̲m̲,̲ ̲h̲p̲,̲ ̲h̲x̲]̲ at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3238.drop_zero' depends on axioms: [propext]

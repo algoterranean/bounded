@@ -1,0 +1,4 @@
+'A3238.mapped_length' depends on axioms: [propext]
+'A3238.target_image' does not depend on any axioms
+'A3238.allpass_transfer' does not depend on any axioms
+'A3238.winning_rounds' depends on axioms: [propext]

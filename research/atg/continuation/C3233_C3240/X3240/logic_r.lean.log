@@ -1,0 +1,4 @@
+'ATG.Compressed3233.packed_sound' depends on axioms: [propext, Quot.sound]
+'ATG.Compressed3233.exact_claims' depends on axioms: [propext, Quot.sound]
+'ATG.Compressed3233.packed_cost' depends on axioms: [propext, Quot.sound]
+EXIT=0

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3237.sameRankZero3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.sameRankStep3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.sameRankExact3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.rankCopies3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.staticRankCopies3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.codeDestCopies3237' depends on axioms: [propext, Classical.choice, Quot.sound]

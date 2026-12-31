@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3237.copyRowExact3237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3237.freezePatch3237' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+actual descent packet 0 n 51 k 83 defect 32 core 48 s0 49 ground SAT True
+actual descent packet 6 n 82 k 135 defect 53 core 78 s0 80 ground SAT False
+actual descent packet 15 n 165 k 275 defect 110 core 156 s0 163 ground SAT True
+actual guarded packets, sampled binary detector, pivot mutation rejection, witness roundtrips, higher-power padding arithmetic [3, 24, 3, 2, 120]
+EXIT=0
