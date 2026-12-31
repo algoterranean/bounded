@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3370.initScan3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initMove3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initUpdate3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initStep3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initReach3370' depends on axioms: [propext, Classical.choice, Quot.sound]

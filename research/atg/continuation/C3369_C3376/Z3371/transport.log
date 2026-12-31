@@ -1,0 +1,6 @@
+'ATG.PaperII.Transport3371.zeroChild_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.queryNum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_zeroChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_zeroChild_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]

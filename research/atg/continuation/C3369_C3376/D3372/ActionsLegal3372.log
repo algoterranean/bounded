@@ -1,0 +1,7 @@
+'ATG.PAResearch.D3372.leafLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.actionLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.destLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.finishLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.everyOldActions3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.arrivalLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.cleanupLegal3372' depends on axioms: [propext, Classical.choice, Quot.sound]

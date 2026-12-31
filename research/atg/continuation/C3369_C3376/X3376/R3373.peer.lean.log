@@ -1,0 +1,8 @@
+'LastYes3373.ordered_find' depends on axioms: [propext]
+'LastYes3373.fin_order' depends on axioms: [propext, Quot.sound]
+'LastYes3373.firstDiff_spec' depends on axioms: [propext, Quot.sound]
+'LastYes3373.firstDiff_exists' depends on axioms: [propext, Quot.sound]
+'LastYes3373.lastYes_spec' depends on axioms: [propext, Quot.sound]
+'LastYes3373.lastYes_none' depends on axioms: [propext, Quot.sound]
+'LastYes3373.last_yes_contradiction' depends on axioms: [propext, Quot.sound]
+'LastYes3373.model_last_yes' depends on axioms: [propext, Quot.sound]

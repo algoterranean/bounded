@@ -1,0 +1,7 @@
+'ATG.PAResearch.A3369.coreMapExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.coreWrapBodyExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.staticDestExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.staticCaseExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.staticRowsExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.staticLegalUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3369.coreRouteExact' depends on axioms: [propext, Classical.choice, Quot.sound]

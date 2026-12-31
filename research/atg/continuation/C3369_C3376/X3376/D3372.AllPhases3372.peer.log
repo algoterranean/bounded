@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3372.sourceReady_of_static3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.finishPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.arrivalPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.cleanupPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.everyOldPhase3372' depends on axioms: [propext, Classical.choice, Quot.sound]

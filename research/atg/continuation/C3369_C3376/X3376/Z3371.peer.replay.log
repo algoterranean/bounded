@@ -1,0 +1,56 @@
+'ATG.PaperII.Prefix3323.units_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.restricted_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.units_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.restricted_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.raw_query_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.raw_query_budget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.prefix_iff_take' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.prefix_extend' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.prefix_complete' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.hasPrefix_split' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.raw_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.greedy_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.greedy_length' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.greedy_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3323.raw_query_legal_budget' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.cube_bound' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3323.raw_query_cube' depends on axioms: [propext, Quot.sound]
+research/atg/continuation/C3369_C3376/Z3371/Signed3371.lean:99:5: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.Signed3371.accepted_fixed_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.accepted_positive_payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.fixedReply_sign_independent' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.val_canon' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_payload_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_last_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_missed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3369_C3376/Z3371/Prefix3371.lean:36:36: warning: This simp argument is unused:
+  List.take
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵s̵u̵c̵c̵_̵a̵d̵d̵,̵L̵i̵s̵t̵.̵t̵a̵k̵e̵,̵i̵h̵]̵[̲N̲a̲t̲.̲s̲u̲c̲c̲_̲a̲d̲d̲,̲ ̲i̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.Prefix3371.firstFalse_spec' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3371.take_append_full' depends on axioms: [propext]
+'ATG.PaperII.Prefix3371.last_yes_zero_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3371.last_yes_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.zeroChild_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.queryNum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_body' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_zeroChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_zeroChild_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3369_C3376/Z3371/Alignment3371.lean:43:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.Transport3371.numeric_zeroIndex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_aligned_zero_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawCode3371.rawQ_to_canon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawCode3371.numeric_rawQ_to_canon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawCode3371.raw_numeric_last_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawCode3371.raw_numeric_missed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.RawCode3371.raw_numeric_aligned_zero_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+noninjective Val prefix checks 32 first zero child transports 17 identical final projection 15 actual same-code YES/NO Q controls 3 parent/child raw lengths 177 198

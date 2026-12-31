@@ -1,0 +1,11 @@
+research/atg/continuation/C3369_C3376/Z3371/Prefix3371.lean:36:36: warning: This simp argument is unused:
+  List.take
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵s̵u̵c̵c̵_̵a̵d̵d̵,̵L̵i̵s̵t̵.̵t̵a̵k̵e̵,̵i̵h̵]̵[̲N̲a̲t̲.̲s̲u̲c̲c̲_̲a̲d̲d̲,̲ ̲i̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PaperII.Prefix3371.firstFalse_spec' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Prefix3371.take_append_full' depends on axioms: [propext]
+'ATG.PaperII.Prefix3371.last_yes_zero_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Prefix3371.last_yes_marked' depends on axioms: [propext, Classical.choice, Quot.sound]

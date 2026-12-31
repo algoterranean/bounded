@@ -1,0 +1,4 @@
+actual raw greedy-prefix Val comparisons/accept/reject 15472 2666 12806
+noninvertible paths / lastYES witnessed / impossible lastYES / noYES 748 69 679 21
+same native source paths / lastYES passing Q / firstDiff NO blocked / falseYES rejected 18 2 8 7 codebits 72905
+actual tautological raw source-codec roundtrips 255

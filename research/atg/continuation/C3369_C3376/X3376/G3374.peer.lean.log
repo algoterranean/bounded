@@ -1,0 +1,11 @@
+research/atg/continuation/C3369_C3376/G3374/AdviceGrid3374.lean:21:40: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AdviceGrid3374.target_congruent' depends on axioms: [propext, Quot.sound]
+'AdviceGrid3374.target_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceGrid3374.target_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceGrid3374.power_grid_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceGrid3374.sparse_grid_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceGrid3374.target_in_robust_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdviceGrid3374.bundle_budget' depends on axioms: [propext, Quot.sound]
+'AdviceGrid3374.hardwire_window_runtime' depends on axioms: [propext, Quot.sound]

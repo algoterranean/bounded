@@ -1,0 +1,5 @@
+'ATG.PAResearch.D3372.finiteLt3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.boundedRadix3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.actualProfile3372' does not depend on any axioms
+'ATG.PAResearch.D3372.actualRadPos3372' does not depend on any axioms
+'ATG.PAResearch.D3372.decodeOldSlot3372' depends on axioms: [propext, Classical.choice, Quot.sound]

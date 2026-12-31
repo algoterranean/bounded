@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3372.coreTagTable3372' does not depend on any axioms
+'ATG.PAResearch.D3372.locateCore3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.locatedUnique3372' depends on axioms: [propext, Classical.choice, Quot.sound]

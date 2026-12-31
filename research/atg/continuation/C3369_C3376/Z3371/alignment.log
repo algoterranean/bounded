@@ -1,0 +1,6 @@
+research/atg/continuation/C3369_C3376/Z3371/Alignment3371.lean:43:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PaperII.Transport3371.numeric_zeroIndex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.childNum_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Transport3371.numeric_aligned_zero_noQ' depends on axioms: [propext, Classical.choice, Quot.sound]

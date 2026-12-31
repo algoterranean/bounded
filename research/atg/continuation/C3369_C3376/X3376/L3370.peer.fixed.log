@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3370.blankFrame3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.actualReadUnique3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.zeroScan3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.frameAdvance3370' depends on axioms: [propext, Classical.choice, Quot.sound]

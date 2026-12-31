@@ -1,0 +1,19 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/L3370/InitReach3370.lean:63:62: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵i̵t̵C̵e̵l̵l̵3̵3̵7̵0̵,̵i̵n̵i̵t̵H̵e̵a̵d̵3̵3̵7̵0̵,̵i̵n̵i̵t̵W̵r̵3̵3̵7̵0̵,̵h̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵]̵[̲i̲n̲i̲t̲C̲e̲l̲l̲3̲3̲7̲0̲,̲ ̲i̲n̲i̲t̲H̲e̲a̲d̲3̲3̲7̲0̲,̲ ̲i̲n̲i̲t̲W̲r̲3̲3̲7̲0̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/L3370/InitReach3370.lean:70:66: warning: This simp argument is unused:
+  numEq3370 A P
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵i̵t̵C̵e̵l̵l̵3̵3̵7̵0̵,̵i̵n̵i̵t̵H̵e̵a̵d̵3̵3̵7̵0̵,̵i̵n̵i̵t̵W̵r̵3̵3̵7̵0̵,̵h̵,̵h̵0̵,̵h̵1̵,̵h̵2̵,̵n̵u̵m̵E̵q̵3̵3̵7̵0̵ ̵A̵ ̵P̵]̵[̲i̲n̲i̲t̲C̲e̲l̲l̲3̲3̲7̲0̲,̲ ̲i̲n̲i̲t̲H̲e̲a̲d̲3̲3̲7̲0̲,̲ ̲i̲n̲i̲t̲W̲r̲3̲3̲7̲0̲,̲ ̲h̲,̲ ̲h̲0̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3370.initScan3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initMove3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initUpdate3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initStep3370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3370.initReach3370' depends on axioms: [propext, Classical.choice, Quot.sound]

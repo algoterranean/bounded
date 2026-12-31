@@ -1,0 +1,10 @@
+research/atg/continuation/C3369_C3376/Z3371/Signed3371.lean:99:5: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PaperII.Signed3371.accepted_fixed_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.accepted_positive_payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.fixedReply_sign_independent' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.val_canon' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_payload_exact' depends on axioms: [propext, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_last_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PaperII.Signed3371.numeric_missed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

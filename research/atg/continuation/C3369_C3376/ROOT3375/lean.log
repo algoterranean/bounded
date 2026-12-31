@@ -1,0 +1,11 @@
+AdviceCut3375.lean:40:36: warning: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root3375.padTarget_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3375.padTarget_residue' depends on axioms: [propext, Quot.sound]
+'Root3375.padded_exact_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3375.ordinary_pad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Root3375.square_grid' depends on axioms: [propext]
+'Root3375.scale_absorb' does not depend on any axioms
+'Root3375.scale_compose' depends on axioms: [propext]
+'Root3375.cut_time_bound' does not depend on any axioms

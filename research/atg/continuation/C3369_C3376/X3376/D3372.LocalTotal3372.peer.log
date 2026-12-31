@@ -1,0 +1,76 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:76:19: warning: This simp argument is unused:
+  pT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲q̲T̲,̲ ̲z̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:76:25: warning: This simp argument is unused:
+  zT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲q̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:77:42: warning: This simp argument is unused:
+  qT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲z̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:77:45: warning: This simp argument is unused:
+  zT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲q̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:79:38: warning: This simp argument is unused:
+  pT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲q̲T̲,̲ ̲z̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:79:44: warning: This simp argument is unused:
+  zT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲q̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:81:38: warning: This simp argument is unused:
+  pT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲q̲T̲,̲ ̲z̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:81:44: warning: This simp argument is unused:
+  zT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲q̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:83:38: warning: This simp argument is unused:
+  pT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲q̲T̲,̲ ̲z̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3369_C3376/D3372/LocalTotal3372.lean:83:44: warning: This simp argument is unused:
+  zT
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵a̵i̵l̵3̵3̵7̵2̵,̵p̵T̵,̵q̵T̵,̵z̵T̵]̵[̲t̲a̲i̲l̲3̲3̲7̲2̲,̲ ̲p̲T̲,̲ ̲q̲T̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.D3372.tevalTail3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.leafPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.guardInvariant3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.actionPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.destCases3372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3372.destPlanned3372' depends on axioms: [propext, Classical.choice, Quot.sound]
