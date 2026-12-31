@@ -1,0 +1,3 @@
+'ATG.PAResearch.A3409.endMarkerTable' depends on axioms: [propext]
+'ATG.PAResearch.A3409.widthCellBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.endMarkerStep' depends on axioms: [propext, Classical.choice, Quot.sound]

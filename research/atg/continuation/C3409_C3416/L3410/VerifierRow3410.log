@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3410.verifyLive3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.verifyStep3410' depends on axioms: [propext, Classical.choice, Quot.sound]

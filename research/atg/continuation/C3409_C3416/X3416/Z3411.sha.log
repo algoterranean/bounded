@@ -1,0 +1,10 @@
+SearchReadKeep3411.lean: OK
+read.log: OK
+SearchStepKeep3411.lean: OK
+step.log: OK
+SearchInitKeep3411.lean: OK
+init.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
+NOTE.md: OK

@@ -1,0 +1,2 @@
+'ATG.PAResearch.D3412.packedWrite3412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3412.packedUnchanged3412' depends on axioms: [propext, Classical.choice, Quot.sound]

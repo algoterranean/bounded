@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3409.finishWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.widthInitial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+SearchFirst3412 independently re-elaborated, four author principal queries match, no sorryAx. Actual finite-horizon least positive terminal flag or all-live dichotomy, not a terminal existence guarantee.

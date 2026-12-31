@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3410.pairTwoBits3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.rewindAdvance3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.rewindAllAt3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.rewindExit3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.rewindFrame3410' depends on axioms: [propext, Classical.choice, Quot.sound]

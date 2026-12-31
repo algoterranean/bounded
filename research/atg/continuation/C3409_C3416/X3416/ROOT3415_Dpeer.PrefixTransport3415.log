@@ -1,0 +1,4 @@
+'ATG.PAResearch.ROOT3415.initTransport3415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3415.stepTransport3415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3415.prefixAdvanceWithLive3415' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

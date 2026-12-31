@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3412.tailExact3412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3412.searchFreezeAt3412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3412.searchFrozenTail3412' depends on axioms: [propext, Classical.choice, Quot.sound]

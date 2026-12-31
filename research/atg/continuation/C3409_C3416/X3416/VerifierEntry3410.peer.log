@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3410.verifyMarkerStep3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.sealToInleft3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.nonleftSymbol3410' depends on axioms: [propext, Classical.choice, Quot.sound]

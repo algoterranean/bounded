@@ -1,0 +1,5 @@
+'Tradeoff3413.joint_mass' depends on axioms: [propext]
+'Tradeoff3413.repeated_domination' depends on axioms: [propext]
+'Tradeoff3413.coherent' does not depend on any axioms
+'Tradeoff3413.inverse_power_upper' depends on axioms: [propext, Quot.sound]
+'Tradeoff3413.qp_budget' depends on axioms: [propext, Quot.sound]

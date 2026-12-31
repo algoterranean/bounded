@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3415.patchByState3415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3415.prefixFromPatch3415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3415.actualSearchBody3415' depends on axioms: [propext, Classical.choice, Quot.sound]

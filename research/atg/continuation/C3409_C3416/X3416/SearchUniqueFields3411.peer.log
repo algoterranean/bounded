@@ -1,0 +1,5 @@
+'ATG.PAResearch.Z3411.searchSameSymm3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchSameTrans3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchNextStateUnique3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchNextInputUnique3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchNextWorkUnique3411' depends on axioms: [propext, Classical.choice, Quot.sound]

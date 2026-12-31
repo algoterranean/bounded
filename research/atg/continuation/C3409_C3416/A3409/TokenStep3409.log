@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3409.widthCellNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.canonicalPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.canonicalThirdOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.strokeHCanon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.strokeVCanon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.canonicalThirdStroke' depends on axioms: [propext, Classical.choice, Quot.sound]

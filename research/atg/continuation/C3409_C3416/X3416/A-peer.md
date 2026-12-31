@@ -1,0 +1,1 @@
+A3409 final 26 role hashes verified; fresh independent selected rewind and whole-token source replays match 5 axiom query endpoints, no sorryAx; native fresh byte-identical. Other 39 author-verified endpoints not independently replayed by cutoff. Genuine exact arbitrary internal rewind/width token operations; outer all-token induction and later execution remain.

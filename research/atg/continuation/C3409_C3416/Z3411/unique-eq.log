@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3411.searchEqExact3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchBoundEqExact3411' depends on axioms: [propext, Classical.choice, Quot.sound]

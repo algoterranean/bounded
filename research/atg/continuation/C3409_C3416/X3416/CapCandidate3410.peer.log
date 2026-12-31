@@ -1,0 +1,17 @@
+research/atg/continuation/C3409_C3416/L3410/CapCandidate3410.lean:37:13: warning: This simp argument is unused:
+  hN
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵N̵,̵if_false] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/atg/continuation/C3409_C3416/L3410/CapCandidate3410.lean:37:16: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hN,̵i̵f̵_̵f̵a̵l̵s̵e̵] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3410.echoCandidate3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.capCandidateThree3410' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3410.capCandidateFromBlank3410' depends on axioms: [propext, Classical.choice, Quot.sound]

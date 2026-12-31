@@ -1,0 +1,5 @@
+'ParallelPIND3414.existsTruth' does not depend on any axioms
+'ParallelPIND3414.allTruth' does not depend on any axioms
+'ParallelPIND3414.boundary' depends on axioms: [propext, Quot.sound]
+'ParallelPIND3414.pindOfSelector' does not depend on any axioms
+'ParallelPIND3414.batchExact' does not depend on any axioms

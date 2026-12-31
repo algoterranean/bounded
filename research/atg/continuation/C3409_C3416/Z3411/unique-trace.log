@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3411.searchRowZero3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchPrefixRank3411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3411.searchTraceUnique3411' depends on axioms: [propext, Classical.choice, Quot.sound]

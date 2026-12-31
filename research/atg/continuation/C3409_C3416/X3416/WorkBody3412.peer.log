@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3412.packedWorkShape3412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3412.packedNextWork3412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3412.searchReadKeep3412' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'ATG.PAResearch.A3409.stateTExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.inputTExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.headTExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.cellTExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.outLenTExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.widthPairExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.frameDExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3409.directFrameExact' depends on axioms: [propext, Classical.choice, Quot.sound]
