@@ -1,0 +1,3 @@
+'ATG.PAResearch.Z3475.flipBackRunExact3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.flipBackAll3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.flipBackExit3475' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.L3474.beforeExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.coveredExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.coverExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.literalPrefixCovered3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.literalCovered3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.rosterCap3464' depends on axioms: [propext, Classical.choice, Quot.sound]

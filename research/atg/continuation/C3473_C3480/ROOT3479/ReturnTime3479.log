@@ -1,0 +1,9 @@
+research/atg/continuation/C3473_C3480/ROOT3479/ReturnTime3479.lean:18:34: warning: This simp argument is unused:
+  add_assoc A C
+
+Hint: Omit it from the simp argument list.
+  simp only [succ_add A C̵,̵(̵C̵)̵.̵a̵d̵d̵S̵,̵a̵d̵d̵_̵a̵s̵s̵o̵c̵ ̵A̵ ̵C̵]̵C̲,̲ ̲(̲C̲)̲.̲a̲d̲d̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.ROOT3479.positiveTimeExact3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.sweepTimeExact3479' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'ATG.PAResearch.ROOT3479.mulMono3479' depends on axioms: [propext]
+'ATG.PAResearch.ROOT3479.capMono3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.queryMono3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.wrapperMono3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.tapeMono3479' depends on axioms: [propext, Classical.choice, Quot.sound]

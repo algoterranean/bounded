@@ -1,0 +1,26 @@
+MANIFEST SHA256SUMS count 16
+NOTE.md: OK
+replay.sh: OK
+FlipBits3473.lean: OK
+FlipEcho3473.lean: OK
+FlipPosition3473.lean: OK
+FlipSweep3473.lean: OK
+ReverseAll3473.lean: OK
+ReverseToken3473.lean: OK
+FlipBits3473.log: OK
+FlipEcho3473.log: OK
+FlipPosition3473.log: OK
+FlipSweep3473.log: OK
+ReverseAll3473.log: OK
+ReverseToken3473.log: OK
+controls.log: OK
+controls.py: OK
+Exit:0
+MANIFEST object-hashes.txt count 6
+FlipBits3473.olean: OK
+FlipEcho3473.olean: OK
+FlipPosition3473.olean: OK
+FlipSweep3473.olean: OK
+ReverseAll3473.olean: OK
+ReverseToken3473.olean: OK
+Exit:0

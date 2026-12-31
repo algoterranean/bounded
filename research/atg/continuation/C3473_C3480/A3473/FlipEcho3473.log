@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3473.clearEcho3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.clearLeft3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.clearRight3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.flipStartStep3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.flipEndStep3473' depends on axioms: [propext, Classical.choice, Quot.sound]

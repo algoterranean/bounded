@@ -1,0 +1,7 @@
+'ATG.PAResearch.A3473.pos3_3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.posNext3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.offLt3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.readStroke3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.readTerm3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.readClose3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.readOpen3473' depends on axioms: [propext, Classical.choice, Quot.sound]

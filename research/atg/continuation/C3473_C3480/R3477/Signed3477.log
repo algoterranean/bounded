@@ -1,0 +1,6 @@
+'ATG.R3477.histER_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.semanticVerify_ER' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.histER_excludes_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.sign_positive' depends on axioms: [propext]
+'ATG.R3477.sign_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.sign_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

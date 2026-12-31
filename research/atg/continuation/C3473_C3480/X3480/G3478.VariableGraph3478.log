@@ -1,0 +1,1 @@
+'G3478.variable_bound_graph_cook' depends on axioms: [propext, Classical.choice, Quot.sound]

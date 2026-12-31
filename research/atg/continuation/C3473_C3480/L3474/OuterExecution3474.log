@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3474.outerBudget3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.clausePayEq3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerExecution3474' depends on axioms: [propext, Classical.choice, Quot.sound]

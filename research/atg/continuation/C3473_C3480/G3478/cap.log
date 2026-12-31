@@ -1,0 +1,3 @@
+'G3478.local_signU' does not depend on any axioms
+'G3478.forget_bound' does not depend on any axioms
+'G3478.actual_cap_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

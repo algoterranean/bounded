@@ -1,0 +1,20 @@
+MANIFEST SHA256SUMS count 18
+NOTE.md: OK
+Controls3477.lean: OK
+Guard3477.lean: OK
+Search3477.lean: OK
+Signed3477.lean: OK
+controls.py: OK
+native_search_controls.py: OK
+producer.py: OK
+replay.sh: OK
+Controls3477.log: OK
+Guard3477.log: OK
+Search3477.log: OK
+Signed3477.log: OK
+controls.log: OK
+dependency.log: OK
+native_search_controls.log: OK
+sample.raw.bits: OK
+sample.er.bits: OK
+Exit:0

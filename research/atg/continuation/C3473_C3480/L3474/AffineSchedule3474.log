@@ -1,0 +1,15 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3473_C3480/L3474/AffineSchedule3474.lean:72:14: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [hp̵,̵h̵n]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3473_C3480/L3474/AffineSchedule3474.lean:74:14: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  simp [hp̵,̵h̵eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.L3474.affineSchedule3474' depends on axioms: [propext, Classical.choice, Quot.sound]

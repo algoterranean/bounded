@@ -1,0 +1,4 @@
+'G3478.trimTerm_exact' depends on axioms: [propext]
+'G3478.lift_eval' depends on axioms: [propext]
+'G3478.trimF_exact' depends on axioms: [propext]
+'G3478.noSE_sub' depends on axioms: [propext]

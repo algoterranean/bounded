@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3479.flipPositionExact3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.fullReturnTimeExact3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.fullReturnedChild3479' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,72 @@
+from pathlib import Path
+from itertools import product
+import sys
+R=Path(__file__).resolve().parents[2]
+sys.path[:0]=[str(R/'C3345_C3352/D3348'),str(R/'C3345_C3352/A3345')]
+import indexed_kernel as K
+from rect import Rect,S,N
+q=2
+rows=[]
+for s,a,w in product(range(q),range(4),product(range(3),repeat=5)):
+    rows.append(N.Row(1-s,tuple((x+a+j+s)%3 for j,x in enumerate(w))+(2,)+tuple((s+j+a)%3 for j in range(5))))
+E=N.serialize(rows,q,5)
+C=K.IndexedKernel(E); X=Rect(C,K)
+def literal(s,a,w):
+    bs=X.row_bits(N.scan_index(s,a,w)); val=lambda bits:int(''.join(map(str,bits)),2)
+    return N.Row(val(bs[:X.b]),tuple(val(bs[X.b+2*j:X.b+2*j+2])for j in range(6)))
+cases=scans=retained=payloads=appends=rewinds=0
+for QUERY,offset in product(((),(0,1),(1,0,0,1)),(0,3,8)):
+    src=N.Machine(QUERY,5,q,lambda s,a,w:C.rows[N.scan_index(s,a,w)])
+    P=N.Machine((1,),2,X.q,literal)
+    payload=(1,)*offset+(2,)+QUERY+(2,)
+    P.tapes[1]=dict(enumerate(payload));P.head[1]=offset
+    P.s=S+C.encode_core(K.START);P.out=[1,0,1,1,0]
+    for _ in range(33):P.step()
+    assert C.decode_core(P.s-S)==('core','L',('boundary',0))
+    for k in range(7):
+        assert P.head[0]==0 and P.head[1]==offset+src.h
+        before=dict(P.tapes[0]);side='L' if src.h==0 else 'R' if src.h==len(QUERY)+1 else 'D'
+        stop=1+15*(k+1)
+        prev_count=scans+appends+rewinds
+        z=C.decode_core(P.s-S);assert z==('core',side,('boundary',src.s))
+        P.step()
+        for pos in range(1,stop+1):
+            assert P.head[0]==pos and C.decode_core(P.s-S)==('core',side,('right',src.s))
+            assert {i:v for i,v in P.tapes[0].items()if v}=={i:v for i,v in before.items()if v}
+            assert P.head[1]==offset+src.h and tuple(P.tapes[1].get(i,0)for i in range(len(payload)))==payload
+            assert P.out==[1,0,1,1,0]
+            scans+=1;retained+=stop+1;payloads+=len(P.out)
+            P.step()
+        assert P.head[0]==stop+1 and C.decode_core(P.s-S)==('core',side,('append',src.s,1))
+        assert not P.tapes[0][stop]
+        assert all(P.tapes[0].get(i,0)==before.get(i,0)for i in range(stop))
+        for slot in range(1,16):
+            assert P.head[0]==stop+slot
+            assert C.decode_core(P.s-S)==('core',side,('append',src.s,slot))
+            assert P.tapes[0].get(stop+slot,0)==0
+            P.step();appends+=1
+        newend=stop+15
+        assert P.head[0]==newend-1 and P.tapes[0][newend]==2
+        expected=dict(before);expected[stop]=0;expected[newend]=2
+        assert all(P.tapes[0].get(i,0)==expected.get(i,0)for i in range(newend+1))
+        for pos in reversed(range(newend)):
+            assert P.head[0]==pos
+            assert C.decode_core(P.s-S)==('core',side,('rew',('beginread',src.s,0,())))
+            assert all(P.tapes[0].get(i,0)==expected.get(i,0)for i in range(newend+1))
+            assert P.head[1]==offset+src.h and tuple(P.tapes[1].get(i,0)for i in range(len(payload)))==payload
+            assert P.out==[1,0,1,1,0]
+            P.step();rewinds+=1
+        assert P.head[0]==0 and C.decode_core(P.s-S)==('core',side,('beginread',src.s,0,()))
+        assert 1+scans+appends+rewinds-prev_count==2*newend+1
+        # Actual macro rest to boundary: never rely on direct high-level
+        # source transition for destination of the target.
+        for _ in range(200000):
+            P.step()
+            z=C.decode_core(P.s-S)
+            if z[0]=='core' and z[2][0]=='boundary':break
+        else:raise AssertionError('macro')
+        src.step()
+        assert z[2][1]==src.s
+        cases+=1
+print('actual right sweeps',cases,'literal phase2 rows',scans,'retained physical cells',retained,'old output bits',payloads)
+print('literal append rows',appends,'literal rewind rows',rewinds,'exact grown grids',cases)

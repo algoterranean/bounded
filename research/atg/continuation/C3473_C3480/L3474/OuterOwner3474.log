@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3474.clauseLengthUnique3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerFirst3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerNext3474' depends on axioms: [propext, Classical.choice, Quot.sound]

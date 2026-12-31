@@ -1,0 +1,5 @@
+'ATG.R3477.firstChecked_sound' depends on axioms: [propext]
+'ATG.R3477.firstChecked_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.checked_stages_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R3477.budget_step' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.budget_domination' depends on axioms: [propext, Quot.sound]

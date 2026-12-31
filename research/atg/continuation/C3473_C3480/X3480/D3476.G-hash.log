@@ -1,0 +1,39 @@
+MANIFEST SHA256SUMS.txt count 25
+AppendFill3468.lean: OK
+AppendFull3476.lean: OK
+AppendGrid3476.lean: OK
+AppendMarker3476.lean: OK
+GrowPath3476.lean: OK
+PreparePath3476.lean: OK
+RewindMarker3476.lean: OK
+RewindMicro3476.lean: OK
+RewindSweep3476.lean: OK
+RightPath3468.lean: OK
+AppendFill3468.log: OK
+AppendFull3476.log: OK
+AppendGrid3476.log: OK
+AppendMarker3476.log: OK
+GrowPath3476.log: OK
+PreparePath3476.log: OK
+RewindMarker3476.log: OK
+RewindMicro3476.log: OK
+RewindSweep3476.log: OK
+RightPath3468.log: OK
+native.log: OK
+controls.py: OK
+replay.sh: OK
+NOTE.md: OK
+object-hashes.txt: OK
+Exit:0
+MANIFEST object-hashes.txt count 10
+AppendFill3468.olean: OK
+AppendFull3476.olean: OK
+AppendGrid3476.olean: OK
+AppendMarker3476.olean: OK
+GrowPath3476.olean: OK
+PreparePath3476.olean: OK
+RewindMarker3476.olean: OK
+RewindMicro3476.olean: OK
+RewindSweep3476.olean: OK
+RightPath3468.olean: OK
+Exit:0

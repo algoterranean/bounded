@@ -1,0 +1,5 @@
+'ATG.PAResearch.A3473.time3Next3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.reverseOneStroke3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.revAllExact3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.reverseStrokeAll3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.reverseStrokeExit3473' depends on axioms: [propext, Classical.choice, Quot.sound]

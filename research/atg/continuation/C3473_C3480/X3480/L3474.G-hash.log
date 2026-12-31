@@ -1,0 +1,39 @@
+MANIFEST SHA256SUMS.txt count 25
+ActualClause3474.lean: OK
+AffineSchedule3474.lean: OK
+LiteralCoverage3474.lean: OK
+OuterCap3474.lean: OK
+OuterExecution3474.lean: OK
+OuterFinal3474.lean: OK
+OuterFrame3474.lean: OK
+OuterOwner3474.lean: OK
+OuterWalk3474.lean: OK
+VerifiedCandidate3474.lean: OK
+ActualClause3474.log: OK
+AffineSchedule3474.log: OK
+LiteralCoverage3474.log: OK
+OuterCap3474.log: OK
+OuterExecution3474.log: OK
+OuterFinal3474.log: OK
+OuterFrame3474.log: OK
+OuterOwner3474.log: OK
+OuterWalk3474.log: OK
+VerifiedCandidate3474.log: OK
+native.log: OK
+NOTE.md: OK
+controls.py: OK
+replay.sh: OK
+object-hashes.txt: OK
+Exit:0
+MANIFEST object-hashes.txt count 10
+ActualClause3474.olean: OK
+AffineSchedule3474.olean: OK
+LiteralCoverage3474.olean: OK
+OuterCap3474.olean: OK
+OuterExecution3474.olean: OK
+OuterFinal3474.olean: OK
+OuterFrame3474.olean: OK
+OuterOwner3474.olean: OK
+OuterWalk3474.olean: OK
+VerifiedCandidate3474.olean: OK
+Exit:0

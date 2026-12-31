@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3474.frameAppExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerFlagsExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerExecExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]

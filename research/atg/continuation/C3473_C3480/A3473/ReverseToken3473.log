@@ -1,0 +1,7 @@
+'ATG.PAResearch.A3473.triplePay3473' depends on axioms: [propext]
+'ATG.PAResearch.A3473.reverse3_3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.revClose3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.revTerm3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.revStroke3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.revSign3473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3473.flipSeek3473' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ATG.PAResearch.ROOT3479.terminalTimeExact3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.terminalWithin3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.paidTerminal3479' depends on axioms: [propext, Classical.choice, Quot.sound]

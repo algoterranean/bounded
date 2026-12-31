@@ -1,0 +1,11 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3473_C3480/R3477/Guard3477.lean:15:57: warning: unused variable `h2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3473_C3480/R3477/Guard3477.lean:33:49: warning: unused variable `h2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.R3477.guarded_resolution' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.guarded_unit' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.blocker_merge' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.blocker_weaken' depends on axioms: [propext, Quot.sound]
+'ATG.R3477.stage_cost' depends on axioms: [propext, Quot.sound]

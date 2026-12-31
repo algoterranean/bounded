@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3474.clauseAppExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.actualClauseExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerGoodExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerEdgeExact3474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3474.outerWalk3474' depends on axioms: [propext, Classical.choice, Quot.sound]

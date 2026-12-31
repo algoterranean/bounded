@@ -1,0 +1,9 @@
+# C3481–3488 priorities
+A3481: use full actual sign-position + return and complete arbitrary actual branch start/coupling from source return state to 24, particularly zero branch rewind from arbitrary last query head; coordinate D/Z, no assumed later frames.
+L3482: actual first-miss/oversized and malformed/short candidate rejection from original frame, then arbitrary internal candidate enumeration, validCandidate3474 checked; do not silently assume total history exists.
+Z3483: compose actual fullReturnedChild3479 with genuine negative firstRecord and positive/YES branch into complete local greedy invariant across internal next round; actual mapping from core sign still needed, coordinate D.
+D3484: actualPreparePath3476 complete arbitrary grid setup; now prioritize actual arbitrary internal read/choose transition, write/move sweeps and terminal/source firstRecord correspondence, no shortcut.
+R3485: signed Kt source barrier is restricted. Try credible negative D direct proof, standard machine formulations, stronger arbitrary finite-source structural coverage if possible; avoid tautological proof-complexity restatements. R3477 replay builds NativeERSound2537 fresh temporary; use archived source.
+G3486: positive D truth-side argument audited. Prioritize new credible P≠NP-side or concrete proof-level representation-invariance to standard machine statements (not mere standard equivalence); no unclocked substitute, no unrestricted clock assumption. If no route, identify crisp barrier and work direct Oliveira open problems with primary evidence.
+ROOT3487: combine actual round source mapping and local greedy sem/time, close bounded whole PA simulation as possible; build on fullReturnedChild and validCandidate instead of further arithmetic variants.
+X3488: audit independently, exact source/Lean/native checks and conservative claims; no push/readme. Continue eight roles until Patrick directs stop. BRCP/PaidEscape/ordinary unary-hull D paused.

@@ -1,0 +1,9 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3473_C3480/D3476/RewindMarker3476.lean:74:13: warning: This simp argument is unused:
+  if_pos (show 2 = 2 by rfl)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵(̵s̵h̵o̵w̵ ̵2̵=̵2̵ ̵b̵y̵ ̵r̵f̵l̵)̵]̵ ̵at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.D3468.stayPreserve3476' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3468.rewindMarker3476' depends on axioms: [propext, Classical.choice, Quot.sound]

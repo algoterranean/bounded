@@ -1,0 +1,4 @@
+'ATG.PAResearch.Z3475.flipBackDataTable3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.flipBackEcho3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.reboundRawRead3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.flipBackData3475' depends on axioms: [propext, Classical.choice, Quot.sound]

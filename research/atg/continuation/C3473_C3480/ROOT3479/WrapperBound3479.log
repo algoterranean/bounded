@@ -1,0 +1,7 @@
+'ATG.PAResearch.ROOT3479.addMono3479' depends on axioms: [propext]
+'ATG.PAResearch.ROOT3479.mulMonoRight3479' depends on axioms: [propext]
+'ATG.PAResearch.ROOT3479.unitCapBound3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.queryCapStep3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.queryCapUniform3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.wrapperCallBound3479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3479.totalPotentialStep3479' depends on axioms: [propext, Classical.choice, Quot.sound]

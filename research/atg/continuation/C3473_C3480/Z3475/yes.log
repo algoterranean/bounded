@@ -1,0 +1,9 @@
+research/atg/continuation/C3473_C3480/Z3475/YesReturn3475.lean:48:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵s̵c̵E̵q̵3̵0̵0̵5̵[̲s̲c̲E̲q̲3̲0̲0̲5̲ A P] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ATG.PAResearch.Z3475.actualYesRebound3475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3475.yesPrefixChoice3475' depends on axioms: [propext, Classical.choice, Quot.sound]
