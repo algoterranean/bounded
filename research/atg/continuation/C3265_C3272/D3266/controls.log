@@ -1,0 +1,7 @@
+actual canonical base raw 0 side 152 terms 253 bits 115369
+actual canonical base raw 15 side 261 terms 437 bits 342172
+symbolic powered j 2 side bits 35 length bits 71 witness address bits 45
+symbolic powered j 7 side bits 139 length bits 280 witness address bits 249
+symbolic powered j 31 side bits 687 length bits 1375 witness address bits 1339
+exact base CP bits 457541 symbolic powered references 1050 direct witness probes 4 actual native Q canonicalizations 2
+single actual CP read gate 71 independent witness-coordinate flips 8 all witnesses SAT; black-box input probes necessary 8

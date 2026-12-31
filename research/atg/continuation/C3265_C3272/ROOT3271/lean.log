@@ -1,0 +1,3 @@
+'Root3271.paidSearch' does not depend on any axioms
+'Root3271.paidDense' depends on axioms: [propext, Quot.sound]
+'Root3271.nearLinear' depends on axioms: [propext, Quot.sound]

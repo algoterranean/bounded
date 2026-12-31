@@ -1,0 +1,7 @@
+depth 1 optimal fresh witnesses 1 reachable acquisition states 2 actual valid reply probes 1
+depth 2 optimal fresh witnesses 3 reachable acquisition states 4 actual valid reply probes 6
+depth 3 optimal fresh witnesses 7 reachable acquisition states 8 actual valid reply probes 28
+depth 4 optimal fresh witnesses 15 reachable acquisition states 16 actual valid reply probes 120
+native all-positive tree rows 26 BFS states 30 actual witness probes 155
+mixed near/far correction controls 768 all updates 2570 bounded-lag updates 2380
+exit=0

@@ -1,0 +1,5 @@
+'ATG.Quotient3267.class_truth' does not depend on any axioms
+'ATG.Quotient3267.replay_row' depends on axioms: [propext]
+'ATG.Quotient3267.replay_truth' depends on axioms: [propext]
+'ATG.Quotient3267.advice_decision' depends on axioms: [propext]
+exit=0

@@ -1,0 +1,16 @@
+research/atg/continuation/C3265_C3272/A3270/MapER3270.lean:79:15: warning: This simp argument is unused:
+  getV
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵,̵g̵e̵t̵V̵,̵s̵u̵b̵V̵,̵b̵d̵]̵[̲s̲t̲e̲p̲,̲ ̲s̲u̲b̲V̲,̲ ̲b̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3270.ml_flip' depends on axioms: [propext]
+'A3270.mc_subset' depends on axioms: [propext, Quot.sound]
+'A3270.mc_taut' depends on axioms: [propext, Quot.sound]
+'A3270.mapped_res_subset' depends on axioms: [propext, Quot.sound]
+'A3270.mapped_res_two_steps' depends on axioms: [propext, Quot.sound]
+'A3270.mapped_extension_clauses' depends on axioms: [propext]
+'A3270.mapped_taut_step' depends on axioms: [propext, Quot.sound]
+'A3270.mapped_weak_step' depends on axioms: [propext, Quot.sound]
+'A3270.map_empty' does not depend on any axioms

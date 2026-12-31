@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3269.liveState3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.stepLiveUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]

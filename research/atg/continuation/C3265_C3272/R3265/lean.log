@@ -1,0 +1,5 @@
+'ATG.Counterexample3265.spine_closed_full' does not depend on any axioms
+'ATG.Counterexample3265.full_count' depends on axioms: [propext]
+'ATG.Counterexample3265.all_spine_requires_all' depends on axioms: [propext]
+'ATG.Counterexample3265.rise_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Counterexample3265.binary_block_rise' depends on axioms: [propext, Quot.sound]

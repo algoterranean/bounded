@@ -1,0 +1,5 @@
+'G3268.blocked_menu' does not depend on any axioms
+'G3268.dedup_guard' does not depend on any axioms
+'G3268.positive_guess' does not depend on any axioms
+'G3268.unguessed_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3268.gap_projection' does not depend on any axioms

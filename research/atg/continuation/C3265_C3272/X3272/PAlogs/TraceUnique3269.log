@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3269.boundedEqExact3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.traceUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]

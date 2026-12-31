@@ -1,0 +1,5 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3265_C3272/L3269/TimeoutExact3269.lean:30:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATG.PAResearch.L3269.prefixFromTrace3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.timeoutNoTerminal3269' depends on axioms: [propext, Classical.choice, Quot.sound]

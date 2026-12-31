@@ -1,0 +1,7 @@
+actual affine ST (6, 6, 5) derivatives 4 decision True
+actual affine ST (6, 6, 5) derivatives 4 decision True
+actual affine ST (12, 12, 10) derivatives 9 decision False
+actual affine ST (18, 18, 18) derivatives 17 decision True
+paid gap controls 200 affine ST 4 huge degree reject 1
+actual native guarded base before payment restriction 152 253 48 150
+exit=0

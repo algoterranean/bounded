@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3269.digitSeparation3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.moveUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.inputMoveUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3269.inputSymbolUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]

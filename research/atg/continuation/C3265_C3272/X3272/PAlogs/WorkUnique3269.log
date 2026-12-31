@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3265_C3272/L3269/WorkUnique3269.lean:14:5: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.L3269.workUnique3269' depends on axioms: [propext, Classical.choice, Quot.sound]

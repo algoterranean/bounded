@@ -1,0 +1,4 @@
+'ATG.Canon3266.unique_canonical' does not depend on any axioms
+'ATG.Canon3266.pure_scalar_probe' depends on axioms: [propext, Quot.sound]
+'ATG.Canon3266.conjunction_reads' depends on axioms: [propext]
+'ATG.Canon3266.all_zero_flip' depends on axioms: [propext, Quot.sound]
