@@ -1,0 +1,6 @@
+'ATG.PAResearch.A3385.clearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.qrewBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.shapeAddressBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.stBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.termBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.arrBound' depends on axioms: [propext, Classical.choice, Quot.sound]

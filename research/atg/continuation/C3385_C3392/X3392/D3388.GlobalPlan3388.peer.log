@@ -1,0 +1,8 @@
+'ATG.PAResearch.D3388.openSetOut3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.openNoZ3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.oldSourceBound3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.chooseDest3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.bodyPlanned3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.bodyNoZ3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectedPlan3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.literalGlobalPlan3388' depends on axioms: [propext, Classical.choice, Quot.sound]

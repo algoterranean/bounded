@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3385.arrAnyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.indexAnyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.indexLiveBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.arrSourceBound' depends on axioms: [propext, Classical.choice, Quot.sound]

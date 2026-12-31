@@ -1,0 +1,8 @@
+research/atg/continuation/C3385_C3392/ROOT3391/Chain3391.lean:25:5: warning: unused variable `hH`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Root3391.stage_cap_fits' depends on axioms: [propext]
+'Root3391.ratio_iterate' depends on axioms: [propext]
+'Root3391.scale_from_first' depends on axioms: [propext]
+'Root3391.base2_clock' depends on axioms: [propext, Quot.sound]
+'Root3391.validated_sign_same' does not depend on any axioms

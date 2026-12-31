@@ -1,0 +1,6 @@
+'Chronology3389.carries_exact' depends on axioms: [propext, Quot.sound]
+'Chronology3389.elapsed_exact' depends on axioms: [propext, Quot.sound]
+'Chronology3389.exponential_payment' depends on axioms: [propext, Quot.sound]
+'Chronology3389.unique_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chronology3389.forced_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chronology3389.repeat_inverts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3387.searchChosenWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3387.searchFrameAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]

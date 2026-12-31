@@ -1,0 +1,14 @@
+# A3385 — actual globally closed core legality and destination address range
+
+Uses the same original `coreRowD3364` and `wrappedRowsD`, actual arbitrary `ModelsPA`, actual static code/RankLocal and full wrapper pack from A3377. No variant interpreter.
+
+* `CoreAction3385` (4): `membersLegal` derives all genuine core action fields from any actual row-case member; `openSetOut` proves exact closed-variable renaming commutes with output replacement; `closeActions` abstracts over literal membership to avoid giant disjunction eager reduction; **`actualCoreActions`** all-output legality of the actual existentially closed relation for every internal environment (including exact `im=1`, `out=0` and four trit bounds), with no source validity premise. This discharges the global action obligation.
+* `TargetBound3385` (6): `shapeAddressBound` every valid exact shape address is strictly below `1018433q+72`; `stBound` legal old-block state address; `termBound` exact two terminal tags at most `C+1`; `arrBound`, `clearBound`, `qrewBound` actual affine arrival/cleanup/rewind terms.
+* `DynamicBound3385` (4): `arrAnyBound`, `indexAnyBound`, `indexLiveBound`, `arrSourceBound` generalize to arbitrary literal destination term and actual source destination value, with exact target block bounds, including source signed terminal `q+1` arriving at the next internal side block.
+* `WrapCompose3385` (2): `readyOfPlanBound` combines globally legal actions with only actual closed Plan and destination bound; `compileFromPlans` canonical all-internal wrapper parameter env [Q,b,q,b0,E0,R0] with Q=67+C and b=length(Q+1), returns actual historical search staticFormula and RankLocal plus exact all-row physical bit semantics. D3388 independently verifies actual closed Plan; remaining destination bound must use actual phase transitions.
+
+The complete all-model search-code compilation remains conditional on full global destination legality (and Plan in the current wrapper composition statement). The valid target shape/affine address lemmas do not alone establish every phase's actual destination fits the target block. No complete physical arbitrary-internal W_e execution/cost or PA conventional D equivalence/independence.
+
+Replay from repo root `bash research/atg/continuation/C3385_C3392/A3385/replay.sh CoreAction3385 TargetBound3385 DynamicBound3385 WrapCompose3385` (pinned Lean4.26 and prior source-linked role caches). All named principal audits ordinary axioms only, no sorryAx.
+
+Drafts (not counted, not kernel verified): `drafts/ChooseBound3385.lean.draft` choose-row literal source/rid and target; `PhaseBound3385.lean.draft` dynamic finish/arrival/cleanup DestOK; `SourcePlan3385.lean.draft` actual D3388 Plan specialization. Saved separately as unverified work-in-progress for next cycle; not in the verified source manifest. The checked count is 16 principal prints.

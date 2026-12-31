@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3385.readyOfPlanBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3385.compileFromPlans' depends on axioms: [propext, Classical.choice, Quot.sound]

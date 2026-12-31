@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3386.inputTExact3386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3386.headTExact3386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3386.cellTExact3386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3386.measureExact3386' depends on axioms: [propext, Classical.choice, Quot.sound]

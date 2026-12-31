@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3386.measureAdvance3386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3386.measureAll3386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3386.measureExit3386' depends on axioms: [propext, Classical.choice, Quot.sound]

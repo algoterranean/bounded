@@ -1,0 +1,24 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3385_C3392/G3390/ViewImage3390.lean:8:0: warning: automatically included section variable(s) unused in theorem `ViewImage3390.exactImage`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3385_C3392/G3390/ViewImage3390.lean:23:0: warning: automatically included section variable(s) unused in theorem `ViewImage3390.teacherView`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3385_C3392/G3390/ViewImage3390.lean:28:0: warning: automatically included section variable(s) unused in theorem `ViewImage3390.factorPreserves`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ViewImage3390.exactImage' depends on axioms: [propext, Quot.sound]
+'ViewImage3390.minimumView' depends on axioms: [propext, Quot.sound]
+'ViewImage3390.teacherView' depends on axioms: [propext, Quot.sound]
+'ViewImage3390.factorPreserves' does not depend on any axioms
+'ViewImage3390.anyVisitCorrect' depends on axioms: [propext]
+'ViewImage3390.repeatedCorrect' depends on axioms: [propext]

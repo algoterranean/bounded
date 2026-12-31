@@ -1,0 +1,7 @@
+'ATG.PAResearch.D3388.selectOld3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectArrival3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectClean3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectRew3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectForward3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectReverse3388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3388.selectClosed3388' depends on axioms: [propext, Classical.choice, Quot.sound]
