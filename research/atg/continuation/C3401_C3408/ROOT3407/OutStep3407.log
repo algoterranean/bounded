@@ -1,0 +1,6 @@
+research/atg/continuation/C3401_C3408/ROOT3407/OutStep3407.lean:48:5: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.ROOT3407.outMotionExists3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.outTail3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.outPackedStep3407' depends on axioms: [propext, Classical.choice, Quot.sound]

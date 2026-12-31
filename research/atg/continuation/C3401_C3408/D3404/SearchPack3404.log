@@ -1,0 +1,18 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/D3404/SearchPack3404.lean:65:21: warning: This simp argument is unused:
+  eq_self_iff_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵e̵_̵e̵q̵,̵e̵q̵_̵s̵e̵l̵f̵_̵i̵f̵f̵_̵t̵r̵u̵e̵,̵n̵o̵t̵_̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵t̵r̵u̵e̵_̵a̵n̵d̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵]̵[̲n̲e̲_̲e̲q̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/D3404/SearchPack3404.lean:68:4: warning: 'change
+  (_ ∨
+      _ ∨
+        (_ ∧
+          (feval E (Arithmetic.push off (Arithmetic.push target ρ)) workRule3404 ∨
+            feval E (Arithmetic.push off (Arithmetic.push target ρ)) outRule3407))) ↔
+    _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ATG.PAResearch.D3404.searchWorkBelow3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.packSearchFields3404' depends on axioms: [propext, Classical.choice, Quot.sound]

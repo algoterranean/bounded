@@ -1,0 +1,18 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/A3401/StaticCert3401.lean:54:0: warning: automatically included section variable(s) unused in theorem `ATG.PAResearch.A3401.staticActionRange`:
+  P
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit P in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/A3401/StaticCert3401.lean:54:35: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/A3401/StaticCert3401.lean:54:46: warning: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.A3401.staticPackedRel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticRowRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticActVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticActionRange' depends on axioms: [propext]
+'ATG.PAResearch.A3401.staticPackedCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticScanNum' depends on axioms: [propext, Classical.choice, Quot.sound]

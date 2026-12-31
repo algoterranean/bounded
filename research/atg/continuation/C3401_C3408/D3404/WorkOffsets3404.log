@@ -1,0 +1,3 @@
+'ATG.PAResearch.D3404.workRuleExact3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.workHeadOffset3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.workCellOffset3404' depends on axioms: [propext, Classical.choice, Quot.sound]

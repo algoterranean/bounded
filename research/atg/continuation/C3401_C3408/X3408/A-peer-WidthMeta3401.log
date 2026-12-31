@@ -1,0 +1,5 @@
+research/atg/continuation/C3401_C3408/A3401/WidthMeta3401.lean:14:33: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.A3401.widthMaxGrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.widthCellGrow' depends on axioms: [propext, Classical.choice, Quot.sound]

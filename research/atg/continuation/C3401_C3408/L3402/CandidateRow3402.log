@@ -1,0 +1,4 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3401_C3408/L3402/CandidateRow3402.lean:75:58: warning: Try `simp at hz` instead of `simpa using hz`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATG.PAResearch.L3402.candidateWidthStep3402' depends on axioms: [propext, Classical.choice, Quot.sound]

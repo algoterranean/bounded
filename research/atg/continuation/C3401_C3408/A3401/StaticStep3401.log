@@ -1,0 +1,4 @@
+'ATG.PAResearch.A3401.finiteTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticWrCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticMvCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.A3401.staticSilentStep' depends on axioms: [propext, Classical.choice, Quot.sound]

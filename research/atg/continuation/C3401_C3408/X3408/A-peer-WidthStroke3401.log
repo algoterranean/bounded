@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3401.strokeTable' depends on axioms: [propext]
+'ATG.PAResearch.A3401.widthStrokeStep' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.ROOT3407.searchReadTotal3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.searchScanBound3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.selectedSearchScan3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.searchWorkPlan3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.searchInputPlan3407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.ROOT3407.searchLivePlan3407' depends on axioms: [propext, Classical.choice, Quot.sound]

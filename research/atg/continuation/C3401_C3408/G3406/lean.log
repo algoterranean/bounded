@@ -1,0 +1,3 @@
+'Isolation3406.uniqueCountPositive' depends on axioms: [propext, Quot.sound]
+'Isolation3406.bitUnique' does not depend on any axioms
+'Isolation3406.countMoment' depends on axioms: [propext, Quot.sound]

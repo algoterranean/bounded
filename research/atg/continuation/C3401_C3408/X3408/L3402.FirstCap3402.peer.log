@@ -1,0 +1,5 @@
+'ATG.PAResearch.L3402.capReadExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.capMoveExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.capWriteExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.firstCapAdvance3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.firstCapThree3402' depends on axioms: [propext, Classical.choice, Quot.sound]

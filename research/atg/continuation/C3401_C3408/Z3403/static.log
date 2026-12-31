@@ -1,0 +1,2 @@
+'ATG.PAResearch.Z3403.fullSearchCodeKeep3403' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.staticSearchKeep3403' depends on axioms: [propext, Classical.choice, Quot.sound]

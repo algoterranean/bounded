@@ -1,0 +1,2 @@
+'ATG.PAResearch.L3402.capLive3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.capStep3402' depends on axioms: [propext, Classical.choice, Quot.sound]

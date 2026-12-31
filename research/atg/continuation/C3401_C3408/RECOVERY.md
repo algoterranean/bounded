@@ -1,0 +1,2 @@
+# Recovery checkpoint C3408
+Private Git sources and checked audit artifacts only, no public push. Recent recovery archive ATG-checked-oleans-3313-3408.tar.zst SHA-256 a00a1afe27641f1fb8f8df6ab3617b373cda44e1d9dd035266153031d29c377f holds 164 checked objects, verified by its embedded ATG-checked-objects-3313-3408.sha256. Historical base, Lean4.26 and older recovery archives unchanged. No unverified drafts added.

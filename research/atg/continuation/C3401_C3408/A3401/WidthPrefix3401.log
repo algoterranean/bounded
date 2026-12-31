@@ -1,0 +1,2 @@
+'ATG.PAResearch.A3401.prefixTable' depends on axioms: [propext, Quot.sound]
+'ATG.PAResearch.A3401.widthPrefixStep' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ATG.PAResearch.D3404.cellLowSearch3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.cellHighSearch3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.searchCellBound3404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3404.searchSame3404' depends on axioms: [propext, Classical.choice, Quot.sound]

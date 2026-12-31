@@ -1,0 +1,4 @@
+'ATG.PAResearch.L3402.candHeadTExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.candCellTExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.iffDExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3402.stableExact3402' depends on axioms: [propext, Classical.choice, Quot.sound]

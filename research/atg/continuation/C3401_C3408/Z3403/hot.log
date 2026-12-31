@@ -1,0 +1,8 @@
+'ATG.PAResearch.Z3403.initialHotExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.hotRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.stateHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.inputHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.headHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.cellHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.lenHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.Z3403.bitHot' depends on axioms: [propext, Classical.choice, Quot.sound]

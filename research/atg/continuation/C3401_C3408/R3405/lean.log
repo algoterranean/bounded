@@ -1,0 +1,8 @@
+research/atg/continuation/C3401_C3408/R3405/HashLift3405.lean:40:38: warning: unused variable `hlen`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'HashLift3405.local_moment' depends on axioms: [propext, Quot.sound]
+'HashLift3405.moment_bound' depends on axioms: [propext, Quot.sound]
+'HashLift3405.domination' does not depend on any axioms
+'HashLift3405.good_left' depends on axioms: [propext, Quot.sound]
+'HashLift3405.bits_exact' depends on axioms: [propext]

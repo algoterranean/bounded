@@ -1,0 +1,12 @@
+SearchInitGeometry3403.lean: OK
+geometry.log: OK
+SearchStatic3403.lean: OK
+static.log: OK
+SearchHot3403.lean: OK
+hot.log: OK
+SearchInitial3403.lean: OK
+initial.log: OK
+controls.py: OK
+controls.log: OK
+replay.sh: OK
+NOTE.md: OK
