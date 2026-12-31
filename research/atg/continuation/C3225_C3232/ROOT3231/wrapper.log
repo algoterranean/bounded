@@ -1,0 +1,8 @@
+/workspace/scratch/b5b7365c2bdb/bounded-repro/research/atg/continuation/C3225_C3232/ROOT3231/Wrapper3231.lean:31:40: warning: unused variable `I`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ROOT3231.original_is_generic' depends on axioms: [propext, Quot.sound]
+'ROOT3231.wrapped_states' depends on axioms: [propext, Quot.sound]
+'ROOT3231.wrapped_halt' depends on axioms: [propext, Quot.sound]
+'ROOT3231.clean_precompose_halt' depends on axioms: [propext, Quot.sound]
+'ROOT3231.build_generic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

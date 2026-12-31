@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3229.header3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.headerStateUnique3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.headerWidthUnique3229' depends on axioms: [propext, Classical.choice, Quot.sound]

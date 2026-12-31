@@ -1,0 +1,2 @@
+actual hardwired board agreement 15 positive rows 13 total positive bits 516 states 355 actual code bits 10697217
+actual board-selected checked local faults {'timeout': 15, 'leaf': 45, 'split': 180} candidate machines 16

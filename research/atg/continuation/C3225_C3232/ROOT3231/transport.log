@@ -1,0 +1,5 @@
+'ROOT3231.clock_shift' depends on axioms: [propext, Quot.sound]
+'ROOT3231.direct_clock_shift' depends on axioms: [propext, Quot.sound]
+'ROOT3231.witness_iff' does not depend on any axioms
+'ROOT3231.signed_reply' does not depend on any axioms
+'ROOT3231.decision_transport' does not depend on any axioms

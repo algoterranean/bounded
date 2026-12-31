@@ -1,0 +1,4 @@
+'ATG.Board3228.union_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Board3228.board_probability_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Board3228.firstBad_none' depends on axioms: [propext, Quot.sound]
+'ATG.Board3228.firstBad_of_exists' depends on axioms: [propext, Quot.sound]

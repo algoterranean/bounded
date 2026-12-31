@@ -1,0 +1,9 @@
+research/atg/continuation/C3225_C3232/D3226/Shared3226.lean:17:42: warning: unused variable `hi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.Shared3226.next_marker' depends on axioms: [propext, Quot.sound]
+'ATG.Shared3226.prev_marker' depends on axioms: [propext, Quot.sound]
+'ATG.Shared3226.marker_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Shared3226.raw_move_clamp' depends on axioms: [propext]
+'ATG.Shared3226.per_step_budget' depends on axioms: [propext, Quot.sound]
+'ATG.Shared3226.summed_budget' does not depend on any axioms

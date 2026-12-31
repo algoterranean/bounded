@@ -1,0 +1,11 @@
+'A3190.actual_yes_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3190.last_yes_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/atg/continuation/C3225_C3232/A3230/Coverage3230.lean:52:29: warning: This simp argument is unused:
+  hC
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵C̵,̵h̵g̵,̵h̵b̵]̵[̲h̲g̲,̲ ̲h̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A3230.full_coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3230.circuit_coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

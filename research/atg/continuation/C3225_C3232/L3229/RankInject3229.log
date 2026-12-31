@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3229.increasingExact3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.rankIncreasing3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.rankInject3229' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.Extension3227.tagged_sound' does not depend on any axioms
+'ATG.Extension3227.tagged_complete' does not depend on any axioms
+'ATG.Extension3227.tagged_diagram' does not depend on any axioms
+'ATG.Extension3227.extension_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Extension3227.single_checker_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Extension3227.immutable_obstruction' does not depend on any axioms

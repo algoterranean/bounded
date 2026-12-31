@@ -1,0 +1,11 @@
+wrapper states 1443 prefix ()
+actual wrapper translated raw 0 -> 0 target/physical elapsed 4 309 sign True trace bits 1905966
+actual wrapper translated raw 1 -> 1 target/physical elapsed 4 380 sign True trace bits 2744999
+actual wrapper translated raw 2 -> 2 target/physical elapsed 4 394 sign False trace bits 2928626
+actual serialized code bits 46287113 rows verified 1402596
+wrapper states 1451 prefix (1,)
+actual wrapper translated raw 0 -> 1 target/physical elapsed 4 380 sign True trace bits 2747754
+actual wrapper translated raw 1 -> 2 target/physical elapsed 4 394 sign False trace bits 2931479
+actual wrapper translated raw 2 -> 3 target/physical elapsed 4 408 sign False trace bits 3121112
+actual serialized code bits 46543729 rows verified 1410372
+code transport fixtures 6 actual historical traces/clocks 12 wrapper snapshots 2271 max elapsed 408 max dense bits 46543729

@@ -1,0 +1,3 @@
+'ATG.Identity3227.embed_identity' depends on axioms: [propext, Quot.sound]
+'ATG.Identity3227.embed_first' depends on axioms: [propext]
+'ATG.Identity3227.combine_exact' does not depend on any axioms

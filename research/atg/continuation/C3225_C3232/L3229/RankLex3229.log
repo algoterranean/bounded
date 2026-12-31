@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3229.rankAdjacent3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.rankLexTrans3229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3229.lexExact3229' depends on axioms: [propext, Classical.choice, Quot.sound]

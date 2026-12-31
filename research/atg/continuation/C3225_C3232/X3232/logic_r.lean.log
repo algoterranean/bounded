@@ -1,0 +1,5 @@
+'ATG.ProofStream3225.failed_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProofStream3225.hard_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ProofStream3225.negative_selection' does not depend on any axioms
+'ATG.ProofStream3225.prefix_constraint' does not depend on any axioms
+EXIT=0
