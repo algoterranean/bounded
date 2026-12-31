@@ -1,0 +1,4 @@
+research/atg/continuation/C3633_C3640/Z3635/LiveMacro3635.lean:47:5: warning: unused variable `d`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ATG.PAResearch.Z3635.actualLiveMacro3635' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ATG.PAResearch.D3604.prepLive3636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.actualPrepSelected3636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.prepEchoStay3636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.prepEchoLeft3636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.actualPrepCopy3636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.D3604.actualPrepSkip3636' depends on axioms: [propext, Classical.choice, Quot.sound]

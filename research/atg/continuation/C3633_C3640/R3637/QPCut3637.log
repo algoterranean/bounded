@@ -1,0 +1,5 @@
+'R3637.monotone_bound' does not depend on any axioms
+'R3637.polynomial_closure' depends on axioms: [propext]
+'R3637.qp_closure' depends on axioms: [propext]
+'R3637.qp_timely' depends on axioms: [propext, Quot.sound]
+'R3637.degree_in_cut' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'ROOT3639.map15_simple' depends on axioms: [propext, Quot.sound]
+'ROOT3639.atom_exact' depends on axioms: [propext]
+'ROOT3639.bare_negative_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

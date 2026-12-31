@@ -1,0 +1,3 @@
+'ATG.PAResearch.L3634.flagCapLive3634' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3634.flagCapStep3634' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.PAResearch.L3634.capFromSpent3634' depends on axioms: [propext, Classical.choice, Quot.sound]

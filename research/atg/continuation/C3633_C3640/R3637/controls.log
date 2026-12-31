@@ -1,0 +1,5 @@
+GI explicit bijection checks 393 isomorphic pair cases 23 nonisomorphic 46
+parity games 1454 positional certificate checks 8202 unique winning-player cases 1454
+native full signed histories 62 malformed total histories 54 clock bits 1432 trace bits 23160
+exact symbolic Ladner cut gap inequalities 1060 non-eventual small parameter omissions 160
+actual raw SAT frozen decider/reduction errors 602

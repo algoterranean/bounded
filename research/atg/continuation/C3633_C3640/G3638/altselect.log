@@ -1,0 +1,6 @@
+'G3638.alt_choose3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_step3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.altStage_spec3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_stepCode3638' depends on axioms: [propext, Quot.sound]
+'G3638.alt_selectRaw3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_selectRaw_sentinel3638' depends on axioms: [propext, Classical.choice, Quot.sound]

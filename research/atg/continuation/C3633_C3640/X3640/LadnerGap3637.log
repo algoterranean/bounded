@@ -1,0 +1,4 @@
+'R3637.anchor_power_before_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3637.active_in_cut_is_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R3637.frozen_error' does not depend on any axioms
+'R3637.frozen_reduction_error' does not depend on any axioms

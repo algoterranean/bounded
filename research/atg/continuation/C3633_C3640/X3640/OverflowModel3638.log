@@ -1,0 +1,24 @@
+research/atg/continuation/C3633_C3640/G3638/OverflowModel3638.lean:102:56: warning: This simp argument is unused:
+  alt_notation_push
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵l̵t̵_̵a̵p̵p̵Y̵,̵a̵l̵t̵_̵a̵p̵p̵S̵t̵e̵p̵,̵a̵l̵t̵_̵a̵p̵p̵B̵a̵s̵e̵,̵a̵l̵t̵_̵n̵o̵t̵a̵t̵i̵o̵n̵_̵p̵u̵s̵h̵,̵
+  ̵ ̵ ̵ ̵ ̵y̵V̵a̵r̵,̵z̵,̵o̵n̵e̵,̵t̵w̵o̵,̵m̵u̵l̵,̵s̵u̵c̵c̵,̵a̵l̵t̵T̵e̵r̵m̵,̵a̵l̵t̵C̵o̵d̵e̵,̵a̵l̵t̵S̵t̵r̵u̵c̵t̵u̵r̵e̵,̵F̵i̵n̵.̵i̵s̵V̵a̵l̵u̵e̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵o̵n̵e̵]̵[̲a̲l̲t̲_̲a̲p̲p̲Y̲,̲ ̲a̲l̲t̲_̲a̲p̲p̲S̲t̲e̲p̲,̲ ̲a̲l̲t̲_̲a̲p̲p̲B̲a̲s̲e̲,̲ ̲y̲V̲a̲r̲,̲ ̲z̲,̲ ̲o̲n̲e̲,̲ ̲t̲w̲o̲,̲ ̲m̲u̲l̲,̲ ̲s̲u̲c̲c̲,̲ ̲a̲l̲t̲T̲e̲r̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲l̲t̲C̲o̲d̲e̲,̲ ̲a̲l̲t̲S̲t̲r̲u̲c̲t̲u̲r̲e̲,̲ ̲F̲i̲n̲.̲i̲s̲V̲a̲l̲u̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'G3638.alt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_value' depends on axioms: [propext, Quot.sound]
+'G3638.alt_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_termAx' depends on axioms: [propext, Quot.sound]
+'G3638.alt_notationAx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.alt_pind' depends on axioms: [propext, Quot.sound]
+'G3638.alt_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.overflow_standard3638' depends on axioms: [propext, Quot.sound]
+'G3638.overflow_alt_false3638' depends on axioms: [propext, Quot.sound]
+'G3638.overflow_not_bare3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.overflow_not_neg_bare3638' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G3638.overflow_independent3638' depends on axioms: [propext, Classical.choice, Quot.sound]
